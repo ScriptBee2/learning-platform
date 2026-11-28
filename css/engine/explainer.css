@@ -82,7 +82,7 @@
 
 .expl-card__head { flex: none; display: flex; align-items: center; gap: var(--sp-3); margin-bottom: var(--sp-3); }
 .expl-narrator { flex: none; width: 64px; height: 64px; }
-.mascot-narrator { width: 64px; height: 64px; }
+.expl-narrator .mascot-narrator { width: 64px; height: 64px; }
 .expl-card__step { color: var(--accent); }
 .expl-card__title { margin-top: 2px; font-size: var(--fs-xl); }
 

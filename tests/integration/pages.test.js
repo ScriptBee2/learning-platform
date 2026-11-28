@@ -55,6 +55,13 @@ function assertNoErrors() {
   assert.deepEqual(page.errors, []);
 }
 
+function boxSizes(slot, stage) {
+  return page.evaluate(`[${JSON.stringify(slot)}, ${JSON.stringify(slot + " ." + stage)}].map(selector => {
+    const node = document.querySelector(selector);
+    return [node.offsetWidth, node.offsetHeight];
+  })`);
+}
+
 test("without a profile ID the start page asks for the personal link and shows no subjects", async () => {
   await visit("index.html", HERO_READY);
   assert.deepEqual(await texts(".hero__subtitle"), ["Bitte verwende deinen persönlichen Link."]);
@@ -247,6 +254,20 @@ test("the exercise solution and the explainer use the profile's mascot as narrat
   await page.waitFor("document.querySelector('#uebNarrator .nacho-stage svg')");
   await visit(`html/periodensystem.html?id=${TEACHER}#lewis`, "document.querySelector('#explNarrator .nacho-stage svg')");
   assertNoErrors();
+});
+
+test("the narrator fills its 64 px slot for both mascots", async () => {
+  for (const [id, stage] of [[TEACHER, "nacho-stage"], [STUDENT, "hamster-stage"]]) {
+    await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${id}#binomische-formeln`, `document.querySelector('#explNarrator .${stage} svg')`);
+    assert.deepEqual(await boxSizes("#explNarrator", stage), [[64, 64], [64, 64]]);
+    assertNoErrors();
+    await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${id}`, THEMA_READY);
+    await page.click("#uebBtn");
+    await page.click("#uebSolutionBtn");
+    await page.waitFor(`document.querySelector('#uebNarrator .${stage} svg')`);
+    assert.deepEqual(await boxSizes("#uebNarrator", stage), [[64, 64], [64, 64]]);
+    assertNoErrors();
+  }
 });
 
 test("finishing an exercise set shows the result with the profile's mascot", async () => {
