@@ -1,13 +1,16 @@
 import { loadCatalog } from "./catalog.js";
 import { parseProfileId, loadProfile } from "./profile.js";
 import { resolveLanguage, loadTranslator, localized } from "./i18n.js";
+import { loadMascot } from "./mascot.js";
 
-async function applyLanguage(catalog, lang) {
+async function applyLanguage(catalog, profile, lang) {
   document.documentElement.lang = lang;
+  const t = await loadTranslator(lang, catalog.standardSprache);
   return {
     lang,
-    t: await loadTranslator(lang, catalog.standardSprache),
-    text: value => localized(value, lang, catalog.standardSprache)
+    t,
+    text: value => localized(value, lang, catalog.standardSprache),
+    mascot: profile ? await loadMascot(profile.maskottchen, t) : null
   };
 }
 
@@ -27,11 +30,11 @@ export async function startSession(search) {
     profile,
     profileId: profile ? profileId : null,
     langParam: catalog.sprachen.includes(requestedLang) ? requestedLang : null,
-    ...await applyLanguage(catalog, lang)
+    ...await applyLanguage(catalog, profile, lang)
   };
 }
 
 export async function withLanguage(session, lang) {
   if (lang === session.lang) return session;
-  return { ...session, ...await applyLanguage(session.catalog, lang) };
+  return { ...session, ...await applyLanguage(session.catalog, session.profile, lang) };
 }

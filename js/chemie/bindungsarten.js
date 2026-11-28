@@ -1,5 +1,4 @@
 import { runCustomPage } from "../page/custom.js";
-import { showTips, showResult } from "../core/mascot.js";
 import { shuffle } from "../core/random.js";
 import { isVisible } from "../core/profile.js";
 import { modulLink } from "../core/navigation.js";
@@ -158,7 +157,7 @@ function startBindungsarten({ session, content, texts }) {
       quizStage.hidden = true;
       quizResult.hidden = false;
       quizScore.textContent = texts("quiz.score", { score, total: quizSet.length });
-      showResult(document.getElementById("hamsterContainer"), score, quizSet.length, session.t);
+      session.mascot.showResult(document.getElementById("mascotResult"), score, quizSet.length);
     }
   }
 
@@ -185,7 +184,7 @@ function startBindungsarten({ session, content, texts }) {
     document.getElementById("oktettPanel").hidden = true;
   }
 
-  showTips(content.tipps.tips, session.profile.maskottchen, session.t);
+  session.mascot.showTips(content.tipps.tips);
   return {
     close() {
       closeCard();

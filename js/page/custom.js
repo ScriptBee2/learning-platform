@@ -36,7 +36,7 @@ export function runCustomPage(modulId, start) {
     const page = await enter(modulId);
     if (!page) return;
     const dialogs = await start(page);
-    initExplainer(page.session.t, dialogs.close);
+    initExplainer(page.session.t, page.session.mascot, dialogs.close);
     document.body.hidden = false;
     openFromHash();
   });

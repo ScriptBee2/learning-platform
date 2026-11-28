@@ -1,5 +1,10 @@
 {
-  "module": ["*"],
+  "module": [
+    "*"
+  ],
   "sprache": "de",
-  "maskottchen": { "typ": "hamster", "name": "Testi" }
+  "maskottchen": {
+    "typ": "nacho",
+    "name": "Nacho"
+  }
 }

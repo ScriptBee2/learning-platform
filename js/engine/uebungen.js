@@ -1,6 +1,5 @@
 import { appendHtml, escapeHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
 import { shuffle } from "../core/random.js";
-import { showResult, createNarrator } from "../core/mascot.js";
 
 const LEVELS = ["easy", "medium", "hard"];
 const LEVEL_ACCENT = { easy: "var(--blue)", medium: "var(--amber)", hard: "var(--red)" };
@@ -49,7 +48,7 @@ function dialogHtml(t) {
       '<div id="uebSolutionStage" hidden>' +
         '<div class="expl-card">' +
           '<div class="expl-card__head">' +
-            '<div class="expl-narrator" id="uebHamster"></div>' +
+            '<div class="expl-narrator" id="uebNarrator"></div>' +
             '<div><span class="eyebrow expl-card__step" id="uebStepNo"></span><h3 class="expl-card__title" id="uebStepTitle"></h3></div>' +
           "</div>" +
           '<div class="ueb-step-prompt" id="uebStepPrompt"></div>' +
@@ -63,7 +62,7 @@ function dialogHtml(t) {
         '<button type="button" class="btn btn--block ueb-back" id="uebBackBtn">&#8592; ' + t("uebungen.backToTask") + "</button>" +
       "</div>" +
       '<div class="quiz__result" id="uebResult" hidden>' +
-        '<div id="uebHamsterContainer"></div>' +
+        '<div id="uebMascotResult"></div>' +
         '<p class="quiz__score" id="uebScore"></p>' +
         '<button type="button" class="btn btn--primary btn--block" id="uebRestart">' + t("common.again") + "</button>" +
       "</div>" +
@@ -80,7 +79,7 @@ function stepSectionHtml(step, math) {
 }
 
 export function mount(slot, data, ctx) {
-  const { t, sections, math } = ctx;
+  const { t, sections, math, mascot } = ctx;
   const panel = appendHtml(slot, panelHtml(sections, ctx.typ.accent, t));
   const overlay = appendHtml(document.body, dialogHtml(t));
   const $ = id => overlay.querySelector("#" + id);
@@ -89,7 +88,7 @@ export function mount(slot, data, ctx) {
   const prompt = $("uebPrompt"), tippBtn = $("uebTippBtn"), tippBody = $("uebTippBody");
   const resultBtn = $("uebResultBtn"), resultBody = $("uebResultBody");
   const solutionBtn = $("uebSolutionBtn"), nextBtn = $("uebNext");
-  const stage = $("uebStage"), solutionStage = $("uebSolutionStage"), hamsterEl = $("uebHamster");
+  const stage = $("uebStage"), solutionStage = $("uebSolutionStage"), narratorEl = $("uebNarrator");
   const stepNoEl = $("uebStepNo"), stepTitleEl = $("uebStepTitle"), stepContent = $("uebStepContent");
   const stepPromptEl = $("uebStepPrompt"), stepDots = $("uebStepDots");
   const stepPrevBtn = $("uebStepPrev"), stepNextBtn = $("uebStepNext"), backBtn = $("uebBackBtn");
@@ -182,7 +181,7 @@ export function mount(slot, data, ctx) {
     stage.hidden = true;
     solutionStage.hidden = false;
     stepPromptEl.innerHTML = math.big(task.q);
-    if (!narrator) narrator = createNarrator(hamsterEl);
+    if (!narrator) narrator = mascot.createNarrator(narratorEl);
     showStep(0);
     stepPrevBtn.focus();
   }
@@ -217,7 +216,7 @@ export function mount(slot, data, ctx) {
     solutionStage.hidden = true;
     resultEl.hidden = false;
     scoreEl.textContent = t("uebungen.allDone", { total: taskSet.length });
-    showResult($("uebHamsterContainer"), taskSet.length, taskSet.length, t);
+    mascot.showResult($("uebMascotResult"), taskSet.length, taskSet.length);
   }
 
   function close() {

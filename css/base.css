@@ -98,11 +98,15 @@
   --sidebar-w: 260px;
   --content-max: 1100px;
 
-  /* Hamster-Maskottchen (lib/hamster) an das Design anbinden */
+  /* Maskottchen (lib/hamster, lib/nacho) an das Design anbinden */
   --hamster-label-color: var(--text);
   --hamster-size: 150px;
   --hamster-tip-size: 120px;
   --hamster-z: var(--z-float);
+  --nacho-label-color: var(--text);
+  --nacho-size: 150px;
+  --nacho-tip-size: 120px;
+  --nacho-z: var(--z-float);
 
   color-scheme: dark;
 }

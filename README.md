@@ -38,7 +38,7 @@ Details: [`docs/architektur.md`](docs/architektur.md). Design and writing rules:
 | Styling | Custom CSS design system (`css/base.css`, `css/engine/*.css`) |
 | Logic | Vanilla JS ES modules, no framework, no bundler, no npm dependencies |
 | Math | [KaTeX](https://katex.org/), bundled under `lib/katex/` |
-| Mascot | Custom Hamster animation library, bundled under `lib/hamster/` |
+| Mascots | Animated SVG figures: Hamster (`lib/hamster/`) and Nacho the cat (`lib/nacho/`), chosen per profile |
 | Tests | `node --test`: unit tests, data consistency, page tests in headless Chrome |
 
 ---

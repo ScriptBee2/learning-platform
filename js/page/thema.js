@@ -47,12 +47,12 @@ export async function renderThema(session, modulId) {
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
   const slots = renderShell(session, modul, catalog.findFach(modul.fach), withSidebar);
   if (withSidebar) initSidebar(document.getElementById("sidebar"), document.querySelector(".sidebar__toggle"));
-  initExplainer(t, closeDialogs);
+  initExplainer(t, session.mascot, closeDialogs);
 
   const sections = content.regelkarten?.sections ?? [];
   const math = createMath(lang);
   for (const entry of modul.typen) {
-    const ctx = { t, profile, modul, typ: entry, sections, math };
+    const ctx = { t, profile, modul, typ: entry, sections, math, mascot: session.mascot };
     mounted.push(ENGINES[entry.typ].mount(slots[entry.slot] ?? null, content[entry.typ], ctx));
   }
   openFromHash();

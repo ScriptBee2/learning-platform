@@ -231,3 +231,20 @@ test("when the catalog cannot be loaded, the page says so in both languages inst
     await brokenServer.close();
   }
 });
+
+test("each profile gets its own mascot: Nacho for the teacher, the hamster for the student", async () => {
+  await visit(`?${TEACHER}`, "document.querySelector('.nacho-tip svg')");
+  assert.equal(await page.evaluate("!!document.querySelector('.hamster-tip')"), false);
+  await visit(`?${STUDENT}`, "document.querySelector('.hamster-tip svg')");
+  assert.equal(await page.evaluate("!!document.querySelector('.nacho-tip')"), false);
+  assertNoErrors();
+});
+
+test("the exercise solution and the explainer use the profile's mascot as narrator", async () => {
+  await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${TEACHER}`, THEMA_READY);
+  await page.click("#uebBtn");
+  await page.click("#uebSolutionBtn");
+  await page.waitFor("document.querySelector('#uebNarrator .nacho-stage svg')");
+  await visit(`html/periodensystem.html?id=${TEACHER}#lewis`, "document.querySelector('#explNarrator .nacho-stage svg')");
+  assertNoErrors();
+});

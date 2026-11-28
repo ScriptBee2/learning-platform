@@ -8,9 +8,9 @@ import { ENGINES } from "../../js/engine/registry.js";
 import { PROFILE_ID_PATTERN } from "../../js/core/profile.js";
 import { ELEMENTS, CATEGORY_KEYS } from "../../js/chemie/elements.js";
 import { LANGUAGE_MACROS } from "../../js/core/math.js";
+import { MASCOT_TYPES } from "../../js/core/mascot.js";
 
 const SLOTS = ["main", "aside"];
-const SUPPORTED_MASKOTTCHEN = ["hamster"];
 
 const repoFile = relative => path.join(REPO_ROOT, relative);
 const readJson = relative => JSON.parse(fs.readFileSync(repoFile(relative), "utf8"));
@@ -103,6 +103,13 @@ test("every localized catalog text has the default language", () => {
   for (const text of texts) assert.ok(text[catalog.standardSprache], JSON.stringify(text));
 });
 
+test("every mascot type has a greeting in every UI language", () => {
+  for (const lang of catalog.sprachen) {
+    const strings = readJson(`data/i18n/${lang}.json`);
+    for (const typ of MASCOT_TYPES) assert.ok(`mascot.greeting.${typ}` in strings, `${lang}: ${typ}`);
+  }
+});
+
 test("every catalog language has formula macros", () => {
   for (const lang of catalog.sprachen) assert.ok(lang in LANGUAGE_MACROS, lang);
 });
@@ -119,7 +126,7 @@ test("every profile has a valid ID, known modules, a supported language and masc
       assert.match(path.basename(file, ".json"), PROFILE_ID_PATTERN, file);
       for (const id of profile.module) assert.ok(id === "*" || catalog.module.some(modul => modul.id === id), `${file}: ${id}`);
       assert.ok(catalog.sprachen.includes(profile.sprache), file);
-      assert.ok(SUPPORTED_MASKOTTCHEN.includes(profile.maskottchen.typ), file);
+      assert.ok(MASCOT_TYPES.includes(profile.maskottchen.typ), file);
       assert.ok(profile.maskottchen.name, file);
     }
   }

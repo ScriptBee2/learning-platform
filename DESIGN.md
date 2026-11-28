@@ -226,14 +226,14 @@ Ausnahme: Die Sprechblase des Tipp-Hamsters zeigt reinen Text. Dort sind Unicode
 - Bindungsstriche in Text: Cl–Cl (Halbgeviertstrich), O=O, N≡N.
 - Farben der Stoffgruppen nur über `data-cat` und die Variablen `--c-alkali` … in `periodensystem.css`.
 
-## 9. Hamster-Maskottchen
+## 9. Maskottchen
 
-Das Modul liegt unverändert in `lib/hamster/`. Änderungen am Hamster selbst passieren im Modul-Projekt und werden dann komplett hierher kopiert.
+Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hamster/` (unverändert, Änderungen passieren im Modul-Projekt) und die Katze Nacho in `lib/nacho/` (gleiche Engine, eigene Figur mit Schwanz; Vorschau: `lib/nacho/dev/animationen.html`). Welche Figur erscheint, bestimmt `maskottchen.typ` im Profil; `js/core/mascot.js` lädt sie bei Bedarf. Generierte Bilder dienen nur als Vorlage, nie als Grafik.
 
-- **Tipp-Hamster** auf jeder Lernseite: Typ `tipps` im Katalog (`tipps.<sprache>.json`), eigene Seiten rufen `showTips(…)` aus `js/core/mascot.js`. Name des Hamsters aus dem Profil. 4–7 kurze Tipps zum Thema, in Du-Form, je höchstens zwei Sätze. Die Begrüßung kommt automatisch einmal pro Sitzung.
-- **Ergebnis-Hamster** nach jedem Quiz: `showResult(container, punkte, gesamt, t)` aus `js/core/mascot.js`. Die Stimmung richtet sich nach dem Prozentwert (ab 80 % „Super“, ab 50 % „Schon gut“).
+- **Tipp-Hamster** auf jeder Lernseite: Typ `tipps` im Katalog (`tipps.<sprache>.json`), eigene Seiten rufen `session.mascot.showTips(…)`. Name aus dem Profil. 4–7 kurze Tipps zum Thema, in Du-Form, je höchstens zwei Sätze. Die Begrüßung kommt automatisch einmal pro Sitzung.
+- **Ergebnis** nach jedem Quiz: `session.mascot.showResult(container, punkte, gesamt)`. Die Stimmung richtet sich nach dem Prozentwert (ab 80 % „Super“, ab 50 % „Schon gut“).
 - **Erzähler** in Schritt-für-Schritt-Erklärungen: übernimmt der Erklär-Player automatisch (`D.cheer()` für einen Freudensprung).
-- Größen und Ebene kommen aus `base.css` (`--hamster-size`, `--hamster-tip-size`, `--hamster-z`).
+- Größen und Ebene kommen aus `base.css` (`--hamster-…` bzw. `--nacho-size`, `--nacho-tip-size`, `--nacho-z`).
 - Scroll-Seiten haben unten genug Abstand (`page--scroll`), damit der Hamster keinen Inhalt dauerhaft verdeckt.
 
 ## 10. Texte

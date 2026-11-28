@@ -1,5 +1,4 @@
 import { runCustomPage } from "../page/custom.js";
-import { showTips, showResult } from "../core/mascot.js";
 import { shuffle } from "../core/random.js";
 import { ELEMENTS, loadElementNames } from "./elements.js";
 
@@ -592,7 +591,7 @@ async function startPeriodensystem({ session, content, texts }) {
       quizStage.hidden = true;
       quizResult.hidden = false;
       quizScore.textContent = texts("quiz.score", { points: quizPts, total: quizSet.length });
-      showResult(document.getElementById("hamsterContainer"), quizPts, quizSet.length, session.t);
+      session.mascot.showResult(document.getElementById("mascotResult"), quizPts, quizSet.length);
     }
   }
   function closeQuiz() { quizOverlay.hidden = true; }
@@ -609,7 +608,7 @@ async function startPeriodensystem({ session, content, texts }) {
     if (e.key === "Escape" && !bondOverlay.hidden) resetBondPick();
   });
 
-  showTips(content.tipps.tips, session.profile.maskottchen, session.t);
+  session.mascot.showTips(content.tipps.tips);
   return {
     close() {
       closeDetail();

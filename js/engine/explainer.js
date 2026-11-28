@@ -1,12 +1,11 @@
 import { appendHtml } from "../core/dom.js";
 import { siteUrl, fetchJson } from "../core/site.js";
 import { createTranslator } from "../core/i18n.js";
-import { createNarrator } from "../core/mascot.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const explanations = {};
 
-let ui = null, closeOthers = null;
+let ui = null, closeOthers = null, mascot = null;
 let currentId = null, current = null, sceneIndex = 0, token = 0, narrator = null, accentClass = null;
 
 export function register(id, definition) {
@@ -80,7 +79,7 @@ function dialogHtml(t) {
         '<div class="expl-stage"><svg id="explStage" viewBox="0 0 600 340" role="img" aria-label="' + t("explainer.stage") + '"></svg></div>' +
         '<div class="expl-card">' +
           '<div class="expl-card__head">' +
-            '<div class="expl-narrator" id="explHamster"></div>' +
+            '<div class="expl-narrator" id="explNarrator"></div>' +
             '<div><span class="eyebrow expl-card__step" id="explStepNo"></span><h3 class="expl-card__title" id="explStepTitle"></h3></div>' +
           "</div>" +
           '<div class="expl-steps" id="explSteps" aria-live="polite"></div>' +
@@ -150,7 +149,7 @@ function open(id) {
   current = explanations[id];
   build();
   ui.overlay.hidden = false;
-  if (!narrator) narrator = createNarrator(ui.narrator);
+  if (!narrator) narrator = mascot.createNarrator(ui.narrator);
   show(0);
   ui.dialog.scrollTop = 0;
   ui.next.focus({ preventScroll: true });
@@ -164,8 +163,9 @@ function close() {
   if (currentId && location.hash === "#" + currentId) history.replaceState(null, "", location.pathname + location.search);
 }
 
-export function initExplainer(t, closeOtherDialogs) {
+export function initExplainer(t, pageMascot, closeOtherDialogs) {
   if (Object.keys(explanations).length === 0) return;
+  mascot = pageMascot;
   closeOthers = closeOtherDialogs;
   const overlay = appendHtml(document.body, dialogHtml(t));
   const $ = id => overlay.querySelector("#" + id);
@@ -174,7 +174,7 @@ export function initExplainer(t, closeOtherDialogs) {
     dialog: overlay.querySelector(".expl-dialog"),
     svg: $("explStage"), steps: $("explSteps"), dots: $("explDots"),
     title: $("explTitle"), subtitle: $("explSubtitle"), stepNo: $("explStepNo"), stepTitle: $("explStepTitle"),
-    narrator: $("explHamster"), prev: $("explPrev"), next: $("explNext")
+    narrator: $("explNarrator"), prev: $("explPrev"), next: $("explNext")
   };
   ui.prev.addEventListener("click", () => show(sceneIndex - 1));
   ui.next.addEventListener("click", () => {
