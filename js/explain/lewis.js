@@ -1,24 +1,12 @@
 import { register } from "../engine/explainer.js";
-import { chemieWerkzeug } from "../chemie/zeichnen.js";
-import { ELEMENTS, loadElementNames } from "../chemie/elements.js";
+import { chemieWerkzeug, prepareChemie } from "../chemie/zeichnen.js";
+import { ELEMENTS } from "../chemie/elements.js";
 
 function catColor(cat) {
   return getComputedStyle(document.documentElement).getPropertyValue("--c-" + cat).trim() || "#94a3b8";
 }
 const SLOTS = [-90, 0, 90, 180, -45, 45, 135, 225];
 const ROM = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
-
-function atomLabel(D, sym) {
-  return sym + "  (" + D.names.elements[sym] + ")";
-}
-function dotCount(D, k) {
-  const pairs = Math.max(0, k - 4), singles = k <= 4 ? k : 8 - k;
-  if (k === 8) return D.t("dotsFull");
-  if (k === 1) return D.t("oneDot");
-  if (pairs === 0) return D.t("dotsSingles", { n: k, singles: singles });
-  if (pairs === 1) return D.t("dotsOnePair", { n: k, singles: singles });
-  return D.t("dotsPairs", { n: k, pairs: pairs, singles: singles });
-}
 
 const SIDE = { top: [0, -1], right: [1, 0], bottom: [0, 1], left: [-1, 0] };
 function sideOffsets(side, k, R, d) {
@@ -92,7 +80,7 @@ function cl2(D, y) {
 const SCENES = [
   {
     run: async function (D) {
-      const A = D.makeAtom(300, 150, { sym: atomLabel(D, "N"), color: catColor("nichtmetall"),
+      const A = D.makeAtom(300, 150, { sym: D.atomLabel("N"), color: catColor("nichtmetall"),
         shells: [{ n: 2 }, { n: 5, angles: SLOTS.slice(0, 5) }] });
       await D.buildAtom(A);
       D.markOuter(A, 1);
@@ -269,6 +257,6 @@ register("lewis", {
   accent: "cyan",
   werkzeug: chemieWerkzeug,
   next: "oktettregel",
-  prepare: async lang => ({ names: await loadElementNames(lang) }),
+  prepare: prepareChemie,
   scenes: SCENES
 });

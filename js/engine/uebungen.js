@@ -1,4 +1,3 @@
-import * as MathTex from "../core/math.js";
 import { appendHtml, escapeHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
 import { shuffle } from "../core/random.js";
 import { showResult, createNarrator } from "../core/mascot.js";
@@ -72,16 +71,16 @@ function dialogHtml(t) {
   "</div>";
 }
 
-function stepSectionHtml(step) {
+function stepSectionHtml(step, math) {
   let html = "";
-  if (step.rule) html += "<div class='ueb-rule-box'>" + MathTex.big(step.rule) + "</div>";
-  if (step.text) html += "<div class='ueb-step-explain'>" + MathTex.html(step.text) + "</div>";
-  if (step.tex) html += "<div class='ueb-step-formula'>" + MathTex.big(step.tex) + "</div>";
+  if (step.rule) html += "<div class='ueb-rule-box'>" + math.big(step.rule) + "</div>";
+  if (step.text) html += "<div class='ueb-step-explain'>" + math.html(step.text) + "</div>";
+  if (step.tex) html += "<div class='ueb-step-formula'>" + math.big(step.tex) + "</div>";
   return "<section>" + html + "</section>";
 }
 
 export function mount(slot, data, ctx) {
-  const { t, sections } = ctx;
+  const { t, sections, math } = ctx;
   const panel = appendHtml(slot, panelHtml(sections, ctx.typ.accent, t));
   const overlay = appendHtml(document.body, dialogHtml(t));
   const $ = id => overlay.querySelector("#" + id);
@@ -145,17 +144,17 @@ export function mount(slot, data, ctx) {
     typeEl.hidden = !task.type;
     if (task.type) typeEl.textContent = task.type.toUpperCase();
 
-    prompt.innerHTML = MathTex.big(task.q);
-    tippBody.innerHTML = MathTex.html(task.note);
+    prompt.innerHTML = math.big(task.q);
+    tippBody.innerHTML = math.html(task.note);
     tippBody.hidden = true;
     tippBtn.setAttribute("aria-expanded", "false");
 
-    resultBody.innerHTML = task.ergebnis ? MathTex.big(task.ergebnis) : "";
+    resultBody.innerHTML = task.ergebnis ? math.big(task.ergebnis) : "";
     resultBody.hidden = true;
     resultBtn.hidden = !task.ergebnis;
     resultBtn.setAttribute("aria-expanded", "false");
 
-    stepContent.innerHTML = task.solution.map(stepSectionHtml).join("");
+    stepContent.innerHTML = task.solution.map(step => stepSectionHtml(step, math)).join("");
     stepDots.innerHTML = task.solution.map((_, i) => "<span" + (i === 0 ? " class='on'" : "") + "></span>").join("");
 
     nextBtn.hidden = false;
@@ -182,7 +181,7 @@ export function mount(slot, data, ctx) {
   function openSolution() {
     stage.hidden = true;
     solutionStage.hidden = false;
-    stepPromptEl.innerHTML = MathTex.big(task.q);
+    stepPromptEl.innerHTML = math.big(task.q);
     if (!narrator) narrator = createNarrator(hamsterEl);
     showStep(0);
     stepPrevBtn.focus();

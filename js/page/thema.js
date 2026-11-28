@@ -5,7 +5,7 @@ import { escapeHtml } from "../core/dom.js";
 import { initSidebar } from "../core/sidebar.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { ENGINES } from "../engine/registry.js";
-import { useMathLanguage } from "../core/math.js";
+import { createMath } from "../core/math.js";
 import { showUnavailable } from "./messages.js";
 
 function renderShell(session, modul, fach, withSidebar) {
@@ -43,7 +43,6 @@ export async function renderThema(session, modulId) {
   const mounted = [];
   const closeDialogs = () => mounted.forEach(engine => engine.close());
   const lang = contentLanguage(modul, session.lang);
-  useMathLanguage(lang);
   const [content] = await Promise.all([loadModulContent(modul, lang), loadExplanations(modul.explain, lang)]);
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
   const slots = renderShell(session, modul, catalog.findFach(modul.fach), withSidebar);
@@ -51,8 +50,9 @@ export async function renderThema(session, modulId) {
   initExplainer(t, closeDialogs);
 
   const sections = content.regelkarten?.sections ?? [];
+  const math = createMath(lang);
   for (const entry of modul.typen) {
-    const ctx = { t, profile, modul, typ: entry, sections };
+    const ctx = { t, profile, modul, typ: entry, sections, math };
     mounted.push(ENGINES[entry.typ].mount(slots[entry.slot] ?? null, content[entry.typ], ctx));
   }
   openFromHash();

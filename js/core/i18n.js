@@ -9,11 +9,16 @@ export function localized(value, lang, fallback) {
   return value[lang] ?? value[fallback];
 }
 
-export function createTranslator(strings, fallbackStrings) {
+function fill(template, params) {
+  return template.replace(/\{(\w+)\}/g, (_, name) => String(params[name]));
+}
+
+export function createTranslator(strings, fallback = strings) {
   return function t(key, params = {}) {
-    const template = strings[key] ?? fallbackStrings[key];
-    if (template === undefined) throw new Error(`Missing UI text: ${key}`);
-    return template.replace(/\{(\w+)\}/g, (_, name) => String(params[name]));
+    if (key in strings) return fill(strings[key], params);
+    if (typeof fallback === "function") return fallback(key, params);
+    if (key in fallback) return fill(fallback[key], params);
+    throw new Error(`Missing text: ${key}`);
   };
 }
 

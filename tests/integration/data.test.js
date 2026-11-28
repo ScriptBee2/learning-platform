@@ -7,6 +7,7 @@ import { modulId, contentPath, contentNames, CUSTOM_TYP } from "../../js/core/ca
 import { ENGINES } from "../../js/engine/registry.js";
 import { PROFILE_ID_PATTERN } from "../../js/core/profile.js";
 import { ELEMENTS, CATEGORY_KEYS } from "../../js/chemie/elements.js";
+import { LANGUAGE_MACROS } from "../../js/core/math.js";
 
 const SLOTS = ["main", "aside"];
 const SUPPORTED_MASKOTTCHEN = ["hamster"];
@@ -102,6 +103,10 @@ test("every localized catalog text has the default language", () => {
   for (const text of texts) assert.ok(text[catalog.standardSprache], JSON.stringify(text));
 });
 
+test("every catalog language has formula macros", () => {
+  for (const lang of catalog.sprachen) assert.ok(lang in LANGUAGE_MACROS, lang);
+});
+
 test("every UI language has exactly the keys of the default language", () => {
   const expected = Object.keys(readJson(`data/i18n/${catalog.standardSprache}.json`)).sort();
   for (const lang of catalog.sprachen) assert.deepEqual(Object.keys(readJson(`data/i18n/${lang}.json`)).sort(), expected, lang);
@@ -117,5 +122,66 @@ test("every profile has a valid ID, known modules, a supported language and masc
       assert.ok(SUPPORTED_MASKOTTCHEN.includes(profile.maskottchen.typ), file);
       assert.ok(profile.maskottchen.name, file);
     }
+  }
+});
+
+function placeholdersOf(strings) {
+  return Object.fromEntries(Object.entries(strings).map(([key, text]) =>
+    [key, [...text.matchAll(/\{(\w+)\}/g)].map(match => match[1]).sort()]));
+}
+
+function textFiles(lang) {
+  return [
+    `data/i18n/${lang}.json`,
+    ...catalog.module.filter(modul => contentNames(modul).includes("texte")).map(modul => contentPath(modul, "texte", lang)),
+    ...catalog.module.flatMap(modul => modul.explain).map(name => `data/explain/${name}.${lang}.json`)
+  ];
+}
+
+function stringsOf(file) {
+  const json = readJson(file);
+  return file.startsWith("data/explain/") ? json.labels : json;
+}
+
+test("UI texts, page texts and explanation labels use the same placeholders in every language", () => {
+  const defaults = textFiles(catalog.standardSprache);
+  for (const lang of catalog.sprachen) {
+    textFiles(lang).forEach((file, i) => assert.deepEqual(placeholdersOf(stringsOf(file)), placeholdersOf(stringsOf(defaults[i])), file));
+  }
+});
+
+function usedKeys(source, pattern) {
+  return [...source.matchAll(pattern)].map(match => match[1]);
+}
+
+test("every text key used in code and markup exists in its text file", () => {
+  const shared = readJson(`data/i18n/${catalog.standardSprache}.json`);
+  for (const file of fs.readdirSync(repoFile("js"), { recursive: true }).filter(name => name.endsWith(".js") && !name.startsWith("explain"))) {
+    const source = fs.readFileSync(repoFile(path.join("js", file)), "utf8");
+    for (const key of usedKeys(source, /\bt\("([\w.]+)"[,)]/g)) assert.ok(key in shared, `${file}: ${key}`);
+  }
+  for (const modul of catalog.module) {
+    for (const name of modul.explain) {
+      const labels = readJson(`data/explain/${name}.${catalog.standardSprache}.json`).labels;
+      const source = fs.readFileSync(repoFile(`js/explain/${name}.js`), "utf8");
+      for (const key of usedKeys(source, /D\.t\("([\w.]+)"[,)]/g)) assert.ok(key in labels, `${name}: ${key}`);
+    }
+    const custom = modul.typen.find(entry => entry.typ === CUSTOM_TYP);
+    if (!custom) continue;
+    const pageTexts = { ...shared, ...readJson(contentPath(modul, "texte", catalog.standardSprache)) };
+    const markup = fs.readFileSync(repoFile(custom.href), "utf8");
+    const script = fs.readFileSync(repoFile(`js/${modul.fach}/${modul.thema}.js`), "utf8");
+    const keys = [
+      ...usedKeys(markup, /data-t(?:-html)?="([\w.]+)"/g),
+      ...usedKeys(markup, /data-t-attr="([^"]+)"/g).flatMap(pairs => pairs.split(";").map(pair => pair.split(":")[1])),
+      ...usedKeys(script, /\btexts\("([\w.]+)"[,)]/g)
+    ];
+    for (const key of keys) assert.ok(key in pageTexts, `${modul.id}: ${key}`);
+  }
+});
+
+test("every custom module provides page texts", () => {
+  for (const modul of catalog.module.filter(candidate => candidate.typen.some(entry => entry.typ === CUSTOM_TYP))) {
+    assert.ok(contentNames(modul).includes("texte"), modul.id);
   }
 });

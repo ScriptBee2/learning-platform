@@ -1,4 +1,3 @@
-/* ---------- Übungsaufgaben: Sidebar-Filter ---------- */
 .ueb-filter { display: flex; flex-direction: column; gap: var(--sp-2); margin-bottom: var(--sp-4); }
 .ueb-filter__label { font-size: var(--fs-sm); color: var(--text-muted); font-weight: 600; }
 .ueb-filter__select {
@@ -29,7 +28,6 @@
 .ueb-level__btn:hover { background: var(--surface-hover); color: var(--text); }
 .ueb-level__btn.is-active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 
-/* ---------- Übungsaufgaben: Level-Chip im Dialog ---------- */
 .ueb-level-chip {
   padding: 2px var(--sp-3);
   border-radius: var(--r-pill);
@@ -42,7 +40,6 @@
   white-space: nowrap;
 }
 
-/* ---------- Übungsaufgaben: Tipp ---------- */
 .ueb-tipp { margin-top: var(--sp-4); }
 .ueb-tipp__btns { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
 .ueb-tipp__body {
@@ -63,11 +60,9 @@
   font-size: var(--fs-lg);
 }
 
-/* ---------- Übungsaufgaben: Button-Gruppe + Zurück ---------- */
 .ueb-actions { display: flex; flex-direction: column; gap: var(--sp-2); margin-top: var(--sp-5); }
 .ueb-back { margin-top: var(--sp-4); }
 
-/* Regel-Box im Lösungsweg-Stepper */
 .ueb-rule-box {
   display: flex;
   justify-content: center;
@@ -77,22 +72,15 @@
   border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
   border-radius: var(--r-sm);
 }
-/* Lösungsweg-Stepper: expl-steps ohne flex-grow, damit der Dialog die Contenthöhe nutzt */
 #uebSolutionStage .expl-steps { flex: none; overflow-y: visible; }
-/* Dots immer zeigen (Container-Query greift wegen Padding auf content-box) */
 #uebSolutionStage .expl-dots { display: flex; }
-/* Schritttitel nicht fett */
 #uebSolutionStage .expl-card__title { font-weight: 400; font-size: var(--fs-lg); }
-/* Formel-Step: zentriert, großzügig Luft */
 .ueb-step-formula { display: flex; justify-content: center; padding: var(--sp-4) 0; }
-/* Erklärungstext im Lösungsweg */
 .ueb-step-explain { font-size: var(--fs-sm); line-height: var(--lh-relaxed); margin-bottom: var(--sp-2); }
 .ueb-step-explain b { color: var(--accent); }
 .ueb-step-explain .hl-b { color: var(--blue); font-weight: 700; }
 .ueb-step-explain .hl-muted { color: var(--text-muted); }
-/* Aufgabentyp-Eyebrow über der Aufgabe */
 .ueb-type { margin-bottom: var(--sp-1); color: var(--accent); }
-/* Originalaufgabe als Kontext im Lösungsweg-Stepper */
 .ueb-step-prompt {
   padding: var(--sp-2) var(--sp-3);
   margin-bottom: var(--sp-3);

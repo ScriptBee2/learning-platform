@@ -1,4 +1,3 @@
-import * as MathTex from "../core/math.js";
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
 
 function cardDialogHtml(t) {
@@ -11,14 +10,14 @@ function cardDialogHtml(t) {
   "</div>";
 }
 
-function cardBodyHtml(card, t) {
+function cardBodyHtml(card, t, math) {
   const listTag = card.ordered ? "ol" : "ul";
   return (card.intro ? "<p>" + card.intro + "</p>" : "") +
     "<" + listTag + ' class="formula-list">' +
       card.items.map(item =>
         "<li>" +
           '<span class="formula-list__label">' + item.label + "</span>" +
-          '<span class="formula-list__math">' + (item.tex ? MathTex.big(item.tex) : "<strong>" + item.text + "</strong>") + "</span>" +
+          '<span class="formula-list__math">' + (item.tex ? math.big(item.tex) : "<strong>" + item.text + "</strong>") + "</span>" +
         "</li>"
       ).join("") +
     "</" + listTag + ">" +
@@ -28,7 +27,7 @@ function cardBodyHtml(card, t) {
 }
 
 export function mount(slot, data, ctx) {
-  const { t, sections } = ctx;
+  const { t, sections, math } = ctx;
   const panel = appendHtml(slot,
     '<section class="panel"><h2 class="panel__title">' + t("lernkarten.title") + '</h2><div class="card-stack"></div></section>');
   const overlay = appendHtml(document.body, cardDialogHtml(t));
@@ -42,7 +41,7 @@ export function mount(slot, data, ctx) {
   function open(card) {
     dialog.style.setProperty("--accent", accentOf(card));
     title.textContent = card.front;
-    body.innerHTML = cardBodyHtml(card, t);
+    body.innerHTML = cardBodyHtml(card, t, math);
     overlay.hidden = false;
     closeButton.focus();
   }

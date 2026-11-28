@@ -125,7 +125,7 @@ export const ELEMENTS = [
 
 const namesByLanguage = {};
 
-export async function loadElementNames(lang) {
-  namesByLanguage[lang] ??= await fetchJson(`data/chemie/elemente.${lang}.json`);
+export function loadElementNames(lang) {
+  namesByLanguage[lang] ??= fetchJson(`data/chemie/elemente.${lang}.json`);
   return namesByLanguage[lang];
 }

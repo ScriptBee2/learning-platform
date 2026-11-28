@@ -1,10 +1,10 @@
 import { register } from "../engine/explainer.js";
-import { chemieWerkzeug } from "../chemie/zeichnen.js";
+import { chemieWerkzeug, prepareChemie } from "../chemie/zeichnen.js";
 
 const SCENES = [
   {
     run: async function (D) {
-      const cl = D.makeAtom(300, 150, { sym: D.t("chlorine"), color: "#4ade80",
+      const cl = D.makeAtom(300, 150, { sym: D.atomLabel("Cl"), color: "#4ade80",
         shells: [{ n: 2 }, { n: 8 }, { n: 7, angles: [-90, -45, 0, 45, 90, 135, 225] }], seats: [180] });
       cl.face("neutral");
       await D.buildAtom(cl);
@@ -17,7 +17,7 @@ const SCENES = [
   },
   {
     run: async function (D) {
-      const ne = D.makeAtom(300, 150, { sym: D.t("neon"), color: "#c084fc", shells: [{ n: 2 }, { n: 8 }] });
+      const ne = D.makeAtom(300, 150, { sym: D.atomLabel("Ne"), color: "#c084fc", shells: [{ n: 2 }, { n: 8 }] });
       await D.buildAtom(ne);
       D.markOuter(ne, 1);
       ne.face("happy");
@@ -135,5 +135,6 @@ async function shareScene(D, o) {
 register("oktettregel", {
   accent: "cyan",
   werkzeug: chemieWerkzeug,
+  prepare: prepareChemie,
   scenes: SCENES
 });

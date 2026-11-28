@@ -29,8 +29,6 @@
     }
   ],
   "labels": {
-    "chlorine": "Cl  (Chlor)",
-    "neon": "Ne  (Neon)",
     "outerShellSeven": "Außenschale: 7 von 8 Plätzen besetzt",
     "outerShellFull": "Außenschale: 8 von 8 ✓",
     "outer": "außen: {n} von {cap}",

@@ -29,7 +29,15 @@ test("the translator fills parameters and falls back to the default language", (
   assert.equal(t("close"), "Schließen");
 });
 
+test("a translator can fall back to another translator", () => {
+  const shared = createTranslator({ "common.close": "Close" });
+  const page = createTranslator({ "title": "Types of bonds" }, shared);
+  assert.equal(page("title"), "Types of bonds");
+  assert.equal(page("common.close"), "Close");
+  assert.throws(() => page("missing"), /Missing text: missing/);
+});
+
 test("a key missing in every language is an error", () => {
   const t = createTranslator({}, {});
-  assert.throws(() => t("missing"), /Missing UI text: missing/);
+  assert.throws(() => t("missing"), /Missing text: missing/);
 });

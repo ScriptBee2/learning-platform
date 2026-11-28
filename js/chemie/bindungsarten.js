@@ -3,7 +3,6 @@ import { showTips, showResult } from "../core/mascot.js";
 import { shuffle } from "../core/random.js";
 import { isVisible } from "../core/profile.js";
 import { modulLink } from "../core/navigation.js";
-import { escapeHtml } from "../core/dom.js";
 
 function startBindungsarten({ session, content, texts }) {
   const CARDS = content.karten.cards;
@@ -28,7 +27,7 @@ function startBindungsarten({ session, content, texts }) {
       cardBody.innerHTML = c.body;
     } else {
       cardBody.classList.add("bigcard__body--covered");
-      cardBody.innerHTML = '<span class="bigcard__cover">' + escapeHtml(texts("card.cover")) + "</span>";
+      cardBody.innerHTML = '<span class="bigcard__cover">' + texts("card.cover") + "</span>";
     }
 
     if (practice) {

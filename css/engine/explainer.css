@@ -1,21 +1,13 @@
-/* ---------- Farben der Animation ---------- */
 .expl-dialog {
-  --e:        var(--yellow);  /* Elektronen */
-  --e-stroke: #92400e;
-  --ring:     #475569;        /* innere Schalen */
-  --mark:     #fde68a;        /* hervorgehobene Wörter */
-  --pt-row:   var(--cyan);    /* Mini-PSE: markierte Zeile */
-  --pt-col:   var(--amber);   /* Mini-PSE: markierte Spalte */
-}
+  --e:        var(--yellow);  --e-stroke: #92400e;
+  --ring:     #475569;  --mark:     #fde68a;  --pt-row:   var(--cyan);  --pt-col:   var(--amber);}
 
-/* ---------- Dialog ---------- */
 .expl-dialog {
   display: flex;
   flex-direction: column;
   max-width: 1180px;
   padding: var(--sp-5) var(--sp-6) var(--sp-6);
-  overflow: hidden;             /* nie den ganzen Dialog scrollen */
-}
+  overflow: hidden;}
 .expl-dialog__head {
   flex: none;
   display: flex;
@@ -27,7 +19,6 @@
 .expl-dialog__title { font-size: var(--fs-2xl); }
 .expl-dialog__head .muted { font-size: var(--fs-sm); }
 
-/* Bühne links, Erklärkarte rechts. Die Zeile darf schrumpfen (minmax(0, …)). */
 .expl {
   flex: 1 1 auto;
   min-height: 0;
@@ -37,7 +28,6 @@
   gap: var(--sp-5);
 }
 
-/* ---------- Bühne (SVG-Animation) ---------- */
 .expl-stage {
   min-height: 0;
   display: flex;
@@ -48,7 +38,6 @@
   border-radius: var(--r-lg);
   background: var(--surface-sunken);
 }
-/* Breite 100 %, Höhe höchstens die der Bühne – viewBox sorgt für das Seitenverhältnis */
 .expl-stage svg { width: 100%; height: 100%; max-height: 100%; }
 
 .expl-stage .ring       { fill: none; stroke: var(--ring); stroke-width: 2; }
@@ -70,9 +59,6 @@
 .expl-stage .glow      { filter: drop-shadow(0 0 6px rgba(251, 191, 36, 0.95)); }
 .expl-stage .vline     { stroke: var(--text); stroke-width: 3.5; stroke-linecap: round; }
 
-/* ---------- Mini-Periodensystem (D.miniTable) ----------
-   Zellen sind grau. Klassen färben sie: on = Stoffgruppe (data-cat → --accent), row/col = Zeile/Spalte,
-   hot = ein einzelnes Element, dim = in den Hintergrund. */
 .expl-stage .pt rect   { fill: #334155; transition: fill 0.35s ease, opacity 0.35s ease; }
 .expl-stage .pt-sym    { fill: #94a3b8; font-family: var(--font); font-size: 10px; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; transition: fill 0.35s ease; }
 .expl-stage .pt.on rect  { fill: var(--accent); }
@@ -84,10 +70,8 @@
 .expl-stage .pt.dim rect { opacity: 0.35; }
 .expl-stage .pt-label  { fill: var(--text-muted); font-family: var(--font); font-size: 12px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
 
-/* ---------- Erklärkarte ---------- */
 .expl-card {
-  container-type: inline-size;   /* Navigation passt sich der Kartenbreite an (siehe @container unten) */
-  min-height: 0;
+  container-type: inline-size;  min-height: 0;
   display: flex;
   flex-direction: column;
   padding: var(--sp-4) var(--sp-5);
@@ -96,15 +80,12 @@
   background: var(--surface-sunken);
 }
 
-/* Kopf: Erzähler-Hamster neben Schrittnummer und Titel */
 .expl-card__head { flex: none; display: flex; align-items: center; gap: var(--sp-3); margin-bottom: var(--sp-3); }
 .expl-narrator { flex: none; width: 64px; height: 64px; }
 .expl-narrator .hamster-stage { width: 64px; height: 64px; }
 .expl-card__step { color: var(--accent); }
 .expl-card__title { margin-top: 2px; font-size: var(--fs-xl); }
 
-/* Alle Schritt-Texte liegen übereinander: Die Karte ist so hoch wie der längste,
-   beim Blättern springt nichts. Reicht der Platz nicht, scrollt nur dieser Bereich. */
 .expl-steps {
   flex: 1 1 auto;
   min-height: 0;
@@ -132,27 +113,22 @@
 }
 .expl-nav { flex-wrap: wrap; }
 .expl-nav .btn { white-space: nowrap; }
-/* Am letzten Schritt: „Weiter mit …“ zur nächsten Erklärung als breiter Knopf in eigener Zeile */
 .expl-nav .btn.is-chain { order: 10; flex: 1 1 100%; }
 .expl-nav .btn.is-done { --accent: var(--success); }
 .expl-dots { display: flex; gap: 6px; }
 .expl-dots span { width: 9px; height: 9px; border-radius: 50%; background: var(--border-strong); }
 .expl-dots span.on { background: var(--accent); }
 
-/* Mittlere Breite: beide Spalten gleich breit, damit der Text Platz hat */
 @media (max-width: 1100px) {
   .expl { grid-template-columns: minmax(0, 1fr) minmax(300px, 1fr); }
 }
 
-/* Schmale Karte: Punkte ausblenden (Fortschritt steht als „Schritt x von 6“ im Kopf), Knöpfe kompakter */
 @container (max-width: 400px) {
   .expl-dots { display: none; }
   .expl-nav { gap: var(--sp-1); }
   .expl-nav .btn { padding: var(--sp-2) var(--sp-3); }
 }
 
-/* ---------- Schmal im Hochformat: untereinander, Dialog nutzt die ganze Höhe ----------
-   (schmal im Querformat bleibt es nebeneinander, dort ist die Höhe knapp) */
 @media (max-width: 860px) and (orientation: portrait), (max-width: 560px) {
   .expl-dialog { height: calc(100dvh - 2 * var(--sp-3)); max-height: none; padding: var(--sp-4); }
   .expl {
@@ -160,7 +136,6 @@
     grid-template-rows: auto minmax(0, 1fr);
     gap: var(--sp-3);
   }
-  /* Bühne nur so hoch wie die Zeichnung, der Rest gehört dem Text */
   .expl-stage svg { height: auto; max-height: 34dvh; }
   .expl-dialog__head .muted { display: none; }
 }
@@ -168,7 +143,6 @@
   .expl-card { padding: var(--sp-3); }
 }
 
-/* ---------- Binomische Formeln: Flächen & Formeltext ---------- */
 .expl-stage .area        { stroke: none; }
 .expl-stage .area-blue   { fill: var(--blue); }
 .expl-stage .area-amber  { fill: var(--amber); }
@@ -190,7 +164,5 @@
 .expl-stage .num-done    { fill: var(--success); font-family: var(--font); font-size: 16px; font-weight: 700; text-anchor: middle; }
 .expl-stage .sep         { stroke: var(--border-strong); stroke-width: 1.5; }
 
-/* Schritt-Pfeil (js/explain/formel-umstellen.js) – via <svg-icon> eingebundene Datei.
-   Datei nutzt stroke="currentColor", Farbe kommt hier aus dem Theme. */
 .step-arrow { color: var(--text-muted); }
 .step-arrow, .step-arrow svg { display: block; width: 100%; height: 100%; }

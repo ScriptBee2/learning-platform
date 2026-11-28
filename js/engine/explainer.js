@@ -136,7 +136,7 @@ function show(i) {
   const last = sceneIndex === current.scenes.length - 1;
   ui.next.disabled = false;
   ui.next.textContent = chain
-    ? t("explainer.continueWith", { title: explanations[chain].short || explanations[chain].title })
+    ? t("explainer.continueWith", { title: explanations[chain].short })
     : last ? t("common.done") : t("common.next");
   ui.next.classList.toggle("is-chain", !!chain);
   ui.next.classList.toggle("is-done", last && !chain);
@@ -203,6 +203,7 @@ export function initExplainer(t, closeOtherDialogs) {
 
 function addTexts(id, texts, prepared) {
   const definition = explanations[id];
+  if (texts.scenes.length !== definition.scenes.length) throw new Error(`${id}: ${texts.scenes.length} scene texts for ${definition.scenes.length} scenes`);
   explanations[id] = {
     ...definition,
     prepared,
@@ -210,7 +211,7 @@ function addTexts(id, texts, prepared) {
     short: texts.short,
     subtitle: texts.subtitle,
     scenes: definition.scenes.map((scene, i) => ({ ...scene, ...texts.scenes[i] })),
-    t: createTranslator(texts.labels, texts.labels)
+    t: createTranslator(texts.labels)
   };
 }
 

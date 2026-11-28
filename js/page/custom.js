@@ -25,8 +25,7 @@ async function enter(modulId) {
   const pageSession = await withLanguage(session, contentLanguage(modul, session.lang));
   const [content] = await Promise.all([loadModulContent(modul, pageSession.lang), loadExplanations(modul.explain, pageSession.lang)]);
   document.querySelector(".back").href = hubLink(session.catalog.findFach(modul.fach), pageSession);
-  const pageTexts = createTranslator(content.texte, content.texte);
-  const texts = (key, params) => key in content.texte ? pageTexts(key, params) : pageSession.t(key, params);
+  const texts = createTranslator(content.texte, pageSession.t);
   translateDom(document.documentElement, texts);
   initSidebar(document.getElementById("sidebar"), document.getElementById("sidebarToggle"));
   return { session: pageSession, modul, content, texts };

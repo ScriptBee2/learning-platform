@@ -1,9 +1,13 @@
-import { ELEMENTS } from "./elements.js";
+import { ELEMENTS, loadElementNames } from "./elements.js";
 
 const SHELL_RADII = [0, 22, 40, 58, 76];
 const ROMAN = { 1: "I", 2: "II", 13: "III", 14: "IV", 15: "V", 16: "VI", 17: "VII", 18: "VIII" };
 
-export function chemieWerkzeug({ el, txt, tween, wait, pol, ease }) {
+export async function prepareChemie(lang) {
+  return { names: await loadElementNames(lang) };
+}
+
+export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
   const back = ease.back;
 
   function makeAtom(x, y, o) {
@@ -153,8 +157,12 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease }) {
     return L;
   }
 
+  function atomLabel(sym) {
+    return sym + "  (" + names.elements[sym] + ")";
+  }
+
   return {
-    R: SHELL_RADII, ROMAN,
+    R: SHELL_RADII, ROMAN, atomLabel,
     makeAtom, popCore, popElectron, drawShell, buildAtom, showAll, markOuter, miniTable, lewis, lewisPos
   };
 }

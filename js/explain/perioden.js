@@ -1,14 +1,10 @@
 import { register } from "../engine/explainer.js";
-import { chemieWerkzeug } from "../chemie/zeichnen.js";
-import { ELEMENTS, loadElementNames } from "../chemie/elements.js";
+import { chemieWerkzeug, prepareChemie } from "../chemie/zeichnen.js";
+import { ELEMENTS } from "../chemie/elements.js";
 
 function catColor(cat) {
   return getComputedStyle(document.documentElement).getPropertyValue("--c-" + cat).trim() || "#94a3b8";
 }
-function atomLabel(D, sym) {
-  return sym + "  (" + D.names.elements[sym] + ")";
-}
-
 const SLOTS = [-90, 0, 90, 180, -45, 45, 135, 225];
 
 const ALKALI = [
@@ -18,7 +14,7 @@ const ALKALI = [
 ];
 const ALKALI_Y = 140;
 function makeAlkali(D, a) {
-  return D.makeAtom(a.x, ALKALI_Y, { sym: atomLabel(D, a.sym), color: catColor("alkali"), shells: a.shells, labelR: 76 });
+  return D.makeAtom(a.x, ALKALI_Y, { sym: D.atomLabel(a.sym), color: catColor("alkali"), shells: a.shells, labelR: 76 });
 }
 
 const SCENES = [
@@ -82,7 +78,7 @@ const SCENES = [
         const e = row[k - 1];
         cells.forEach(function (g, i) { g.classList.toggle("on", i < k - 1); g.classList.toggle("hot", i === k - 1); });
         if (A) A.g.remove();
-        A = D.makeAtom(300, 172, { sym: atomLabel(D, e.sym), color: catColor(e.cat),
+        A = D.makeAtom(300, 172, { sym: D.atomLabel(e.sym), color: catColor(e.cat),
           shells: [{ n: 2 }, { n: k, angles: SLOTS.slice(0, k) }] });
         if (k === 1) await D.buildAtom(A, true);
         else {
@@ -131,7 +127,7 @@ const SCENES = [
       T.mark(function (c) { return c.group === 17; }, "col");
       await D.fadeIn(D.txt(D.t("mainGroup", { group: "VII" }), { class: "note small", x: colX, y: 14, style: "fill: var(--pt-col)", opacity: 0 }));
       await D.wait(600);
-      const A = D.makeAtom(170, 232, { sym: atomLabel(D, "Cl"), color: catColor("halogen"), shells: [{ n: 2 }, { n: 8 }, { n: 7 }] });
+      const A = D.makeAtom(170, 232, { sym: D.atomLabel("Cl"), color: catColor("halogen"), shells: [{ n: 2 }, { n: 8 }, { n: 7 }] });
       await D.buildAtom(A, true);
       D.markOuter(A, 2);
       const l1 = D.txt(D.t("periodShells", { n: 3 }), { class: "note", x: 268, y: 218, style: "fill: var(--pt-row); font-weight: 700; text-anchor: start", opacity: 0 });
@@ -147,6 +143,6 @@ register("perioden", {
   accent: "cyan",
   werkzeug: chemieWerkzeug,
   next: "lewis",
-  prepare: async lang => ({ names: await loadElementNames(lang) }),
+  prepare: prepareChemie,
   scenes: SCENES
 });

@@ -68,7 +68,7 @@ Texte in Inhaltsdateien und in `data/i18n/` dürfen HTML und Formeln in `$…$` 
 
 ## Engines: `js/engine/<typ>.js`
 
-Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (schließt ihre Dialoge, z. B. wenn eine Erklärung aufgeht). `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, profile, modul, typ, sections }`: Übersetzer, Profil, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`) und die Themen-Abschnitte des Moduls (aus den Regelkarten; Lernkarten und Übungen nehmen daraus Titel und Farben). Dialoge legt die Engine selbst an, einmal pro Seite. Neue Engines in `js/engine/registry.js` eintragen. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
+Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (schließt ihre Dialoge, z. B. wenn eine Erklärung aufgeht). `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, profile, modul, typ, sections, math }`: Übersetzer, Profil, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`), KaTeX-Helfer in der Inhaltssprache (`createMath(lang)`) und die Themen-Abschnitte des Moduls (aus den Regelkarten; Lernkarten und Übungen nehmen daraus Titel und Farben). Dialoge legt die Engine selbst an, einmal pro Seite. Neue Engines in `js/engine/registry.js` eintragen. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
 
 ## Sprachen
 
@@ -79,7 +79,7 @@ Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (sc
 - **Eigene Seiten:** sichtbare Texte im HTML tragen einen Schlüssel (`data-t`, `data-t-html` für Text mit Markup, `data-t-attr="aria-label:key;title:key"`), JS-Texte laufen über `texts(key, params)`. Die Texte stehen in `texte.<sprache>.json` des Moduls.
 - **Erklärungen:** Titel, Szenentexte und Beschriftungen in der Animation stehen in `data/explain/<id>.<sprache>.json` (`{ title, short, subtitle, scenes: [{ title, text }], labels }`). Im Code nur `D.t("key", params)`. Optional liefert `prepare(lang)` zusätzliche Daten in den Werkzeugkasten (Chemie: Elementnamen).
 - **Elementnamen:** `data/chemie/elemente.<sprache>.json`, geladen über `loadElementNames(lang)` aus `js/chemie/elements.js`.
-- **Formeln** bleiben gleich. Sprachabhängig gesetzt werden nur `\div` (Deutsch „:“) und `\kgV`/`\ggT` (Englisch lcm/hcf), siehe `js/core/math.js`. Wörter in `\text{…}` werden übersetzt, Dezimalkomma wird zum Punkt.
+- **Formeln** bleiben gleich. Sprachabhängig gesetzt werden nur `\div` (Deutsch „:“) und `\kgV`/`\ggT` (Englisch LCM/HCF), siehe `LANGUAGE_MACROS` in `js/core/math.js`; jede Sprache braucht dort einen Eintrag. Wörter in `\text{…}` werden übersetzt, Dezimalkomma wird zum Punkt.
 - Der Test prüft, dass jede Übersetzung genau die Struktur der deutschen Datei hat.
 
 ## Tests
