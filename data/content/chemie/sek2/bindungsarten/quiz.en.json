@@ -1,0 +1,539 @@
+{
+  "questions": [
+    {
+      "q": "NaCl (table salt)",
+      "a": "ion",
+      "note": "Metal (Na) + non-metal (Cl) → ionic lattice."
+    },
+    {
+      "q": "MgO (magnesium oxide)",
+      "a": "ion",
+      "note": "Metal (Mg) + non-metal (O)."
+    },
+    {
+      "q": "KBr (potassium bromide)",
+      "a": "ion",
+      "note": "Alkali metal + halogen → ionic bond."
+    },
+    {
+      "q": "CaO (calcium oxide)",
+      "a": "ion",
+      "note": "Alkaline earth metal + non-metal."
+    },
+    {
+      "q": "LiF (lithium fluoride)",
+      "a": "ion",
+      "note": "Alkali metal + halogen."
+    },
+    {
+      "q": "NaF (sodium fluoride)",
+      "a": "ion",
+      "note": "Alkali metal + halogen."
+    },
+    {
+      "q": "KCl (potassium chloride)",
+      "a": "ion",
+      "note": "Alkali metal + halogen."
+    },
+    {
+      "q": "MgCl₂ (magnesium chloride)",
+      "a": "ion",
+      "note": "Metal (Mg) + non-metal (Cl)."
+    },
+    {
+      "q": "CaCl₂ (calcium chloride)",
+      "a": "ion",
+      "note": "Alkaline earth metal + halogen."
+    },
+    {
+      "q": "NaBr (sodium bromide)",
+      "a": "ion",
+      "note": "Alkali metal + halogen."
+    },
+    {
+      "q": "KI (potassium iodide)",
+      "a": "ion",
+      "note": "Alkali metal + halogen."
+    },
+    {
+      "q": "CaF₂ (calcium fluoride, fluorspar)",
+      "a": "ion",
+      "note": "Alkaline earth metal + halogen."
+    },
+    {
+      "q": "BaO (barium oxide)",
+      "a": "ion",
+      "note": "Alkaline earth metal + oxygen."
+    },
+    {
+      "q": "FeCl₂ (iron chloride)",
+      "a": "ion",
+      "note": "Transition metal + halogen."
+    },
+    {
+      "q": "CuO (copper(II) oxide)",
+      "a": "ion",
+      "note": "Transition metal + non-metal."
+    },
+    {
+      "q": "ZnO (zinc oxide)",
+      "a": "ion",
+      "note": "Transition metal + non-metal."
+    },
+    {
+      "q": "FeO (iron oxide)",
+      "a": "ion",
+      "note": "Transition metal + non-metal."
+    },
+    {
+      "q": "Na₂O (sodium oxide)",
+      "a": "ion",
+      "note": "Alkali metal + non-metal."
+    },
+    {
+      "q": "MgS (magnesium sulfide)",
+      "a": "ion",
+      "note": "Metal + non-metal (sulfur)."
+    },
+    {
+      "q": "CaS (calcium sulfide)",
+      "a": "ion",
+      "note": "Alkaline earth metal + non-metal."
+    },
+    {
+      "q": "NaI (sodium iodide)",
+      "a": "ion",
+      "note": "Alkali metal + halogen."
+    },
+    {
+      "q": "SrO (strontium oxide)",
+      "a": "ion",
+      "note": "Alkaline earth metal + non-metal."
+    },
+    {
+      "q": "BaCl₂ (barium chloride)",
+      "a": "ion",
+      "note": "Alkaline earth metal + halogen."
+    },
+    {
+      "q": "AgCl (silver chloride)",
+      "a": "ion",
+      "note": "Metal + halogen."
+    },
+    {
+      "q": "PbO (lead(II) oxide)",
+      "a": "ion",
+      "note": "Metal + non-metal."
+    },
+    {
+      "q": "NiO (nickel oxide)",
+      "a": "ion",
+      "note": "Transition metal + non-metal."
+    },
+    {
+      "q": "CoO (cobalt oxide)",
+      "a": "ion",
+      "note": "Transition metal + non-metal."
+    },
+    {
+      "q": "Li₂O (lithium oxide)",
+      "a": "ion",
+      "note": "Alkali metal + non-metal."
+    },
+    {
+      "q": "K₂S (potassium sulfide)",
+      "a": "ion",
+      "note": "Alkali metal + non-metal."
+    },
+    {
+      "q": "CuCl₂ (copper(II) chloride)",
+      "a": "ion",
+      "note": "Transition metal + halogen."
+    },
+    {
+      "q": "Al₂O₃ (aluminium oxide, corundum)",
+      "a": "ion",
+      "note": "Metal + non-metal."
+    },
+    {
+      "q": "FeCl₃ (iron trichloride)",
+      "a": "ion",
+      "note": "Transition metal + halogen."
+    },
+    {
+      "q": "MnO (manganese oxide)",
+      "a": "ion",
+      "note": "Transition metal + non-metal."
+    },
+    {
+      "q": "Hard, brittle and crystalline",
+      "a": "ion",
+      "note": "Typical property of ionic crystals."
+    },
+    {
+      "q": "Conducts electricity when molten",
+      "a": "ion",
+      "note": "The ions can move in the melt."
+    },
+    {
+      "q": "Conducts electricity in aqueous solution (electrolyte)",
+      "a": "ion",
+      "note": "The ions dissociate in water."
+    },
+    {
+      "q": "High melting point, breaks when bent",
+      "a": "ion",
+      "note": "Strong ionic lattice, but brittle layers."
+    },
+    {
+      "q": "Made of an ordered lattice of + and − ions",
+      "a": "ion",
+      "note": "Definition of an ionic lattice."
+    },
+    {
+      "q": "Solid with a regular crystal lattice of oppositely charged ions",
+      "a": "ion",
+      "note": "Ionic lattice structure."
+    },
+    {
+      "q": "CsCl (caesium chloride)",
+      "a": "ion",
+      "note": "Alkali metal + halogen."
+    },
+    {
+      "q": "RbF (rubidium fluoride)",
+      "a": "ion",
+      "note": "Alkali metal + halogen."
+    },
+    {
+      "q": "SrCl₂ (strontium chloride)",
+      "a": "ion",
+      "note": "Alkaline earth metal + halogen."
+    },
+    {
+      "q": "O₂ (oxygen)",
+      "a": "atom",
+      "note": "Two non-metals share electron pairs."
+    },
+    {
+      "q": "H₂O (water)",
+      "a": "atom",
+      "note": "Only non-metals → molecules."
+    },
+    {
+      "q": "CO₂ (carbon dioxide)",
+      "a": "atom",
+      "note": "Only non-metals (C + O)."
+    },
+    {
+      "q": "N₂ (nitrogen)",
+      "a": "atom",
+      "note": "Two identical non-metal atoms, triple bond."
+    },
+    {
+      "q": "HCl (hydrogen chloride)",
+      "a": "atom",
+      "note": "H + Cl → two non-metals."
+    },
+    {
+      "q": "NH₃ (ammonia)",
+      "a": "atom",
+      "note": "N + H → only non-metals."
+    },
+    {
+      "q": "CH₄ (methane)",
+      "a": "atom",
+      "note": "C + H → only non-metals."
+    },
+    {
+      "q": "H₂ (hydrogen)",
+      "a": "atom",
+      "note": "Identical non-metal atoms, one electron pair."
+    },
+    {
+      "q": "Cl₂ (chlorine gas)",
+      "a": "atom",
+      "note": "Two identical halogen atoms."
+    },
+    {
+      "q": "F₂ (fluorine)",
+      "a": "atom",
+      "note": "Two identical halogen atoms."
+    },
+    {
+      "q": "HF (hydrogen fluoride)",
+      "a": "atom",
+      "note": "H + F → two non-metals."
+    },
+    {
+      "q": "SO₂ (sulfur dioxide)",
+      "a": "atom",
+      "note": "S + O → only non-metals."
+    },
+    {
+      "q": "H₂S (hydrogen sulfide)",
+      "a": "atom",
+      "note": "H + S → only non-metals."
+    },
+    {
+      "q": "NO₂ (nitrogen dioxide)",
+      "a": "atom",
+      "note": "N + O → only non-metals."
+    },
+    {
+      "q": "HBr (hydrogen bromide)",
+      "a": "atom",
+      "note": "H + Br → two non-metals."
+    },
+    {
+      "q": "C₂H₆ (ethane)",
+      "a": "atom",
+      "note": "Only non-metals (C, H)."
+    },
+    {
+      "q": "C₃H₈ (propane)",
+      "a": "atom",
+      "note": "Only non-metals (C, H)."
+    },
+    {
+      "q": "C₆H₆ (benzene)",
+      "a": "atom",
+      "note": "Only non-metals (C, H)."
+    },
+    {
+      "q": "CCl₄ (tetrachloromethane)",
+      "a": "atom",
+      "note": "C + Cl → only non-metals."
+    },
+    {
+      "q": "HI (hydrogen iodide)",
+      "a": "atom",
+      "note": "H + I → two non-metals."
+    },
+    {
+      "q": "N₂O (dinitrogen oxide, laughing gas)",
+      "a": "atom",
+      "note": "N + O → only non-metals."
+    },
+    {
+      "q": "CO (carbon monoxide)",
+      "a": "atom",
+      "note": "C + O → only non-metals, triple bond."
+    },
+    {
+      "q": "I₂ (iodine)",
+      "a": "atom",
+      "note": "Two identical halogen atoms."
+    },
+    {
+      "q": "PCl₃ (phosphorus trichloride)",
+      "a": "atom",
+      "note": "P + Cl → only non-metals."
+    },
+    {
+      "q": "SO₃ (sulfur trioxide)",
+      "a": "atom",
+      "note": "S + O → only non-metals."
+    },
+    {
+      "q": "CS₂ (carbon disulfide)",
+      "a": "atom",
+      "note": "C + S → only non-metals."
+    },
+    {
+      "q": "P₄ (white phosphorus)",
+      "a": "atom",
+      "note": "Only phosphorus atoms → covalent bond."
+    },
+    {
+      "q": "S₈ (sulfur, solid)",
+      "a": "atom",
+      "note": "Only sulfur atoms → covalent bond."
+    },
+    {
+      "q": "NO (nitrogen monoxide)",
+      "a": "atom",
+      "note": "N + O → only non-metals."
+    },
+    {
+      "q": "CF₄ (tetrafluoromethane)",
+      "a": "atom",
+      "note": "C + F → only non-metals."
+    },
+    {
+      "q": "Does not conduct electricity",
+      "a": "atom",
+      "note": "Molecular substances have no free charge carriers."
+    },
+    {
+      "q": "Usually low melting and boiling points",
+      "a": "atom",
+      "note": "Weak intermolecular forces."
+    },
+    {
+      "q": "Made of molecules (e.g. H₂O, CO₂)",
+      "a": "atom",
+      "note": "Covalent bonds form molecules."
+    },
+    {
+      "q": "Atoms share electron pairs (covalent)",
+      "a": "atom",
+      "note": "Definition of a covalent bond."
+    },
+    {
+      "q": "Br₂ (liquid bromine)",
+      "a": "atom",
+      "note": "Two identical halogen atoms."
+    },
+    {
+      "q": "C₂H₄ (ethene)",
+      "a": "atom",
+      "note": "Only non-metals (C, H), double bond."
+    },
+    {
+      "q": "BCl₃ (boron trichloride)",
+      "a": "atom",
+      "note": "B + Cl → only non-metals."
+    },
+    {
+      "q": "Copper",
+      "a": "metall",
+      "note": "Pure metal → atomic cores + electron gas."
+    },
+    {
+      "q": "Iron",
+      "a": "metall",
+      "note": "Pure metal."
+    },
+    {
+      "q": "Aluminium (pure)",
+      "a": "metall",
+      "note": "Pure metal."
+    },
+    {
+      "q": "Gold",
+      "a": "metall",
+      "note": "Pure precious metal."
+    },
+    {
+      "q": "Silver",
+      "a": "metall",
+      "note": "Pure precious metal."
+    },
+    {
+      "q": "Zinc",
+      "a": "metall",
+      "note": "Pure metal."
+    },
+    {
+      "q": "Nickel",
+      "a": "metall",
+      "note": "Pure transition metal."
+    },
+    {
+      "q": "Titanium",
+      "a": "metall",
+      "note": "Pure metal."
+    },
+    {
+      "q": "Tungsten",
+      "a": "metall",
+      "note": "Pure metal, highest melting point of all metals."
+    },
+    {
+      "q": "Chromium",
+      "a": "metall",
+      "note": "Pure metal."
+    },
+    {
+      "q": "Platinum",
+      "a": "metall",
+      "note": "Pure precious metal."
+    },
+    {
+      "q": "Cobalt",
+      "a": "metall",
+      "note": "Pure metal."
+    },
+    {
+      "q": "Lead",
+      "a": "metall",
+      "note": "Pure metal."
+    },
+    {
+      "q": "Tin",
+      "a": "metall",
+      "note": "Pure metal."
+    },
+    {
+      "q": "Sodium (pure)",
+      "a": "metall",
+      "note": "Pure alkali metal."
+    },
+    {
+      "q": "Potassium (pure)",
+      "a": "metall",
+      "note": "Pure alkali metal."
+    },
+    {
+      "q": "Calcium (pure)",
+      "a": "metall",
+      "note": "Pure alkaline earth metal."
+    },
+    {
+      "q": "Steel (iron–carbon alloy)",
+      "a": "metall",
+      "note": "Alloy → metallic bond."
+    },
+    {
+      "q": "Brass (copper–zinc alloy)",
+      "a": "metall",
+      "note": "Alloy → metallic bond."
+    },
+    {
+      "q": "Bronze (copper–tin alloy)",
+      "a": "metall",
+      "note": "Alloy → metallic bond."
+    },
+    {
+      "q": "Easy to shape (ductile and malleable)",
+      "a": "metall",
+      "note": "The electron gas lets the atomic cores slide past each other."
+    },
+    {
+      "q": "Metallic lustre (reflects light)",
+      "a": "metall",
+      "note": "Free-moving electrons reflect light."
+    },
+    {
+      "q": "Conducts electricity and heat well",
+      "a": "metall",
+      "note": "Free-moving electrons carry charge and energy."
+    },
+    {
+      "q": "Free-moving electrons (electron gas)",
+      "a": "metall",
+      "note": "Characteristic feature of the metallic bond."
+    },
+    {
+      "q": "Can be shaped and stretched, not brittle",
+      "a": "metall",
+      "note": "The electron gas acts as a buffer between the atomic cores."
+    },
+    {
+      "q": "Iridium",
+      "a": "metall",
+      "note": "Pure precious metal."
+    },
+    {
+      "q": "Osmium",
+      "a": "metall",
+      "note": "Pure metal, densest element."
+    },
+    {
+      "q": "Palladium",
+      "a": "metall",
+      "note": "Pure precious metal."
+    }
+  ]
+}

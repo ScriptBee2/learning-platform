@@ -1,0 +1,64 @@
+{
+  "title": "Lewis notation",
+  "short": "Lewis notation",
+  "subtitle": "Drawing atoms with dots, step by step",
+  "scenes": [
+    {
+      "title": "Only the outer shell counts",
+      "text": "<p>Here you see <b>nitrogen</b> in the shell model: 2 electrons on the inside, <b>5</b> on the outside.</p><p>When atoms bond, only the <b>outer electrons</b> take part. The inner electrons just watch.</p><p class=\"hint\">That's why you simply leave them out in Lewis notation.</p>"
+    },
+    {
+      "title": "The atom becomes a symbol",
+      "text": "<p>Now it gets simpler: the <b>element symbol</b> N replaces the nucleus and the inner shell.</p><p>You put the 5 outer electrons as <b>dots</b> around the symbol, on <b>four sides</b>: top, right, bottom, left.</p><p class=\"hint\">That is Lewis notation: the symbol plus the outer electrons as dots.</p>"
+    },
+    {
+      "title": "First one by one, then in pairs",
+      "text": "<p>The dots go on in a fixed order: <b>first one on each side</b>. Only then does a side get a second dot.</p><p>So each side has at most 2 dots. With 8 outer electrons, everything all round is full.</p><p class=\"hint\">The main group tells you how many dots an element has: group I has 1, group VIII has 8.</p>"
+    },
+    {
+      "title": "Single dots are free hands",
+      "text": "<p>A <b>single dot</b> is like a free hand: the atom can use it to hold hands with a partner. That is a <b>bond</b>.</p><p>The two dots of a <b>pair</b> are already holding on to each other. A pair like this is called a <b>lone pair</b>, and it doesn't take part in bonds.</p><p class=\"hint\">Number of single dots = number of bonds. Neon has no single dot, so it doesn't bond.</p>"
+    },
+    {
+      "title": "Two singles become a pair",
+      "text": "<p>Two <b>hydrogen atoms</b> each have one single dot. They move together, and the two dots become a <b>shared pair</b> between them. That is the bond.</p><p>It's the same with <b>chlorine</b>: each chlorine atom puts its single dot in the middle. After that, each chlorine atom has <b>8 dots</b> around it, the octet.</p>"
+    },
+    {
+      "title": "Shorthand: lines instead of dots",
+      "text": "<p>Drawing pairs is fiddly. That's why there is a <b>shorthand</b>: <b>two dots become one line</b>.</p><p>This is called a <b>line formula</b>. It says exactly the same as Lewis notation, it just looks tidier.</p><p class=\"hint\">The line between the atoms is the bond. The lines on the outside are the lone pairs.</p>"
+    },
+    {
+      "title": "Putting it to use: ammonia",
+      "text": "<p>Nitrogen has <b>3 single dots</b>, so 3 free hands. Each one grabs a <b>hydrogen atom</b>.</p><p>This makes ammonia, <b>NH₃</b>. Afterwards, nitrogen has 8 dots around it and each hydrogen has 2.</p><p class=\"hint\"><b>Remember:</b> Lewis notation = outer electrons as dots, first one by one, then in pairs. Every single dot can form a bond.</p>"
+    }
+  ],
+  "labels": {
+    "outerElectrons": "{n} outer electrons",
+    "innerNotInvolved": "The inner electrons don't take part in bonds",
+    "top": "top",
+    "right": "right",
+    "bottom": "bottom",
+    "left": "left",
+    "nitrogenLewis": "Nitrogen in Lewis notation",
+    "elementMainGroup": "{name} · main group {group}",
+    "oneDot": "1 dot: 1 single",
+    "dotsSingles": "{n} dots: {singles} single",
+    "dotsOnePair": "{n} dots: 1 pair, {singles} single",
+    "dotsPairs": "{n} dots: {pairs} pairs, {singles} single",
+    "dotsFull": "8 dots: 4 pairs, all full ✓",
+    "singleOne": "1 single dot",
+    "singleMany": "{n} single dots",
+    "noBond": "no bond",
+    "bondOne": "→ 1 bond",
+    "bondMany": "→ {n} bonds",
+    "freeHand": "single dot = free hand · pair = already taken",
+    "sharedPairBond": "one shared pair = one bond",
+    "chlorineOctet": "each chlorine atom now has 8 dots around it ✓",
+    "lewisNotation": "Lewis notation",
+    "valenceFormula": "Line formula (shorthand)",
+    "bond": "bond",
+    "pairBecomesLine": "each pair becomes a line",
+    "ammonia": "NH₃ (ammonia)",
+    "ammoniaCount": "nitrogen: 8 dots ✓ · each hydrogen: 2 ✓"
+  }
+}

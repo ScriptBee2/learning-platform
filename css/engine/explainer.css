@@ -1,14 +1,3 @@
-/* =====================================================================
-   Erklär-Player (js/engine/explainer.js): Schritt-für-Schritt-Erklärungen mit Animation.
-   Gemeinsame Bausteine (Overlay, Dialog, Knöpfe …): base.css
-
-   Ziel: Der Dialog passt immer komplett ins Fenster, ohne zu scrollen.
-   - Der Dialog ist höchstens so hoch wie das Fenster (Flex-Spalte).
-   - Die Animation schrumpft mit (SVG skaliert, Seitenverhältnis bleibt).
-   - Die Navigation steht immer unten in der Karte.
-   - Nur wenn es extrem eng wird, scrollt der Erklärtext in sich.
-   ===================================================================== */
-
 /* ---------- Farben der Animation ---------- */
 .expl-dialog {
   --e:        var(--yellow);  /* Elektronen */

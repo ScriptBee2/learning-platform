@@ -5,7 +5,7 @@ function showMessage(session, text, backHref) {
   document.title = t("start.documentTitle");
   document.body.className = "page page--hub";
   document.body.innerHTML =
-    (backHref ? '<a class="back" href="' + backHref + '">&#8592; ' + t("common.back") + "</a>" : "") +
+    (backHref ? '<a class="back" href="' + backHref + '">' + t("common.backLink") + "</a>" : "") +
     '<header class="hero"><h1 class="hero__title">' + t("start.title") + '</h1><p class="hero__subtitle">' + text + "</p></header>";
   document.body.hidden = false;
 }

@@ -1,0 +1,1379 @@
+{
+  "tasks": [
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "3 + 4 \\cdot 2",
+      "note": "Multiplication and division before addition and subtraction: first times, then plus.",
+      "ergebnis": "11",
+      "solution": [
+        {
+          "title": "Multiplication before addition",
+          "text": "<p>First work out <b>4 · 2</b> (multiplication binds more strongly):</p>",
+          "tex": "3 + \\mathbf{4 \\cdot 2} = 3 + 8"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Then the addition:</p>",
+          "tex": "= 11"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "(3 + 4) \\cdot 2",
+      "note": "Work out the bracket first.",
+      "ergebnis": "14",
+      "solution": [
+        {
+          "title": "Bracket first",
+          "text": "<p>What is in the bracket comes first:</p>",
+          "tex": "(3 + 4) \\cdot 2 = 7 \\cdot 2"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Then multiply:</p>",
+          "tex": "= 14"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "(-3) \\cdot (-4)",
+      "note": "Minus times minus gives plus.",
+      "ergebnis": "+12",
+      "solution": [
+        {
+          "title": "Find the sign",
+          "text": "<p>Equal signs (both minus) give <b>plus</b>.</p>",
+          "tex": "(-3) \\cdot (-4) = +(3 \\cdot 4)"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Multiply the numbers:</p>",
+          "tex": "= +12"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "(-5) \\cdot 3",
+      "note": "Minus times plus gives minus.",
+      "ergebnis": "-15",
+      "solution": [
+        {
+          "title": "Find the sign",
+          "text": "<p>Different signs (minus and plus) give <b>minus</b>.</p>",
+          "tex": "(-5) \\cdot 3 = -(5 \\cdot 3)"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Multiply the numbers:</p>",
+          "tex": "= -15"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "5 \\div 0",
+      "note": "Dividing is multiplying backwards. Which number times 0 gives 5?",
+      "ergebnis": "\\text{undefined}",
+      "solution": [
+        {
+          "title": "Dividing as the reverse",
+          "text": "<p>$5 \\div 0 = c$ would mean: $c \\cdot 0 = 5$.</p>"
+        },
+        {
+          "title": "There is no result",
+          "text": "<p>But <b>anything times 0 is 0</b>, never 5. No number works.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>You must not divide by 0:</p>",
+          "tex": "5 \\div 0 \\quad \\text{is undefined}"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "12 \\div 4 \\cdot 3",
+      "note": "Times and divide are equally strong: go from left to right.",
+      "ergebnis": "9",
+      "solution": [
+        {
+          "title": "From left to right",
+          "text": "<p>Same level → in order. First <b>12 ÷ 4</b>:</p>",
+          "tex": "12 \\div 4 \\cdot 3 = 3 \\cdot 3"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Then multiply:</p>",
+          "tex": "= 9"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "2 + 3^2",
+      "note": "Power before plus.",
+      "ergebnis": "11",
+      "solution": [
+        {
+          "title": "Power first",
+          "text": "<p>Powers come before addition and subtraction: $3^2 = 9$.</p>",
+          "tex": "2 + 3^2 = 2 + 9"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Then add:</p>",
+          "tex": "= 11"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "-(-8)",
+      "note": "Two minuses become a plus.",
+      "ergebnis": "8",
+      "solution": [
+        {
+          "title": "Double minus",
+          "text": "<p>The opposite of the opposite is the original:</p>",
+          "tex": "-(-8) = +8"
+        },
+        {
+          "title": "Result",
+          "text": "<p>So:</p>",
+          "tex": "= 8"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "-3^2",
+      "note": "Without a bracket, the exponent belongs only to the number, not to the minus.",
+      "ergebnis": "-9",
+      "solution": [
+        {
+          "title": "What belongs to the power?",
+          "text": "<p>Without a bracket, the exponent only binds to the <b>3</b>. The minus stands in front:</p>",
+          "tex": "-3^2 = -(3 \\cdot 3)"
+        },
+        {
+          "title": "Result",
+          "text": "<p>First square, then the minus: &nbsp;<span class='hl-muted'>only $(-3)^2 = 9$</span></p>",
+          "tex": "= -9"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "(-12) \\div (-3)",
+      "note": "Minus divided by minus gives plus.",
+      "ergebnis": "+4",
+      "solution": [
+        {
+          "title": "Find the sign",
+          "text": "<p>Equal signs give <b>plus</b> — for dividing too.</p>",
+          "tex": "(-12) \\div (-3) = +(12 \\div 3)"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Divide the numbers:</p>",
+          "tex": "= +4"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "\\frac{1}{2} + \\frac{1}{3}",
+      "note": "First make the denominators the same, then add the numerators.",
+      "ergebnis": "\\frac{5}{6}",
+      "solution": [
+        {
+          "title": "Find a common denominator",
+          "text": "<p>$\\text{LCM}(2,3) = 6$. Give both fractions the denominator 6:</p>",
+          "tex": "\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6}"
+        },
+        {
+          "title": "Add the numerators",
+          "text": "<p>With the same denominator, only the numerators:</p>",
+          "tex": "= \\frac{5}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "\\frac{3}{4} - \\frac{1}{4}",
+      "note": "Same denominator: work only with the numerators, then simplify.",
+      "ergebnis": "\\frac{1}{2}",
+      "solution": [
+        {
+          "title": "Subtract the numerators",
+          "text": "<p>Same denominator → only the numerators:</p>",
+          "tex": "\\frac{3}{4} - \\frac{1}{4} = \\frac{2}{4}"
+        },
+        {
+          "title": "Simplify",
+          "text": "<p>Simplify $\\frac{2}{4}$ by 2:</p>",
+          "tex": "= \\frac{1}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "\\frac{2}{3} \\cdot \\frac{3}{4}",
+      "note": "Top times top, bottom times bottom.",
+      "ergebnis": "\\frac{1}{2}",
+      "solution": [
+        {
+          "title": "Multiply numerator and denominator",
+          "text": "<p>Numerator times numerator, denominator times denominator:</p>",
+          "tex": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12}"
+        },
+        {
+          "title": "Simplify",
+          "text": "<p>Simplify $\\frac{6}{12}$ by 6:</p>",
+          "tex": "= \\frac{1}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "\\frac{3}{4} \\div \\frac{3}{8}",
+      "note": "Dividing by a fraction means: times the reciprocal.",
+      "ergebnis": "2",
+      "solution": [
+        {
+          "title": "Times the reciprocal",
+          "text": "<p>Flip the second fraction and multiply:</p>",
+          "tex": "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3}"
+        },
+        {
+          "title": "Work out and simplify",
+          "text": "<p>$\\frac{24}{12} = 2$:</p>",
+          "tex": "= \\frac{24}{12} = 2"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "type": "Simplify fully",
+      "q": "\\frac{12}{18}",
+      "note": "Divide top and bottom by the same number. What is the HCF of 12 and 18?",
+      "ergebnis": "\\frac{2}{3}",
+      "solution": [
+        {
+          "title": "Find a common factor",
+          "text": "<p>$\\text{HCF}(12, 18) = 6$.</p>"
+        },
+        {
+          "title": "Divide by 6",
+          "text": "<p>Top and bottom by 6:</p>",
+          "tex": "\\frac{12}{18} = \\frac{12 \\div 6}{18 \\div 6} = \\frac{2}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "1 + \\frac{1}{2}",
+      "note": "Write the 1 as a fraction with the same denominator.",
+      "ergebnis": "\\frac{3}{2}",
+      "solution": [
+        {
+          "title": "Write 1 as a fraction",
+          "text": "<p>$1 = \\frac{2}{2}$:</p>",
+          "tex": "1 + \\frac{1}{2} = \\frac{2}{2} + \\frac{1}{2}"
+        },
+        {
+          "title": "Add the numerators",
+          "text": "<p>Same denominator:</p>",
+          "tex": "= \\frac{3}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "\\frac{2}{3} + \\frac{1}{6}",
+      "note": "If one denominator is a multiple of the other, the bigger one is enough.",
+      "ergebnis": "\\frac{5}{6}",
+      "solution": [
+        {
+          "title": "Find a common denominator",
+          "text": "<p>$\\text{LCM}(3,6) = 6$. Expand the first fraction:</p>",
+          "tex": "\\frac{2}{3} + \\frac{1}{6} = \\frac{4}{6} + \\frac{1}{6}"
+        },
+        {
+          "title": "Add the numerators",
+          "text": "<p>Same denominator:</p>",
+          "tex": "= \\frac{5}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "\\frac{1}{4} \\div \\frac{1}{2}",
+      "note": "Dividing by a fraction means: times the reciprocal.",
+      "ergebnis": "\\frac{1}{2}",
+      "solution": [
+        {
+          "title": "Times the reciprocal",
+          "text": "<p>The reciprocal of $\\frac{1}{2}$ is <b>2</b>:</p>",
+          "tex": "\\frac{1}{4} \\div \\frac{1}{2} = \\frac{1}{4} \\cdot 2"
+        },
+        {
+          "title": "Work it out",
+          "text": "<p>$\\frac{2}{4} = \\frac{1}{2}$:</p>",
+          "tex": "= \\frac{2}{4} = \\frac{1}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "3 \\cdot \\frac{2}{5}",
+      "note": "Multiply only the numerator by the whole number.",
+      "ergebnis": "\\frac{6}{5}",
+      "solution": [
+        {
+          "title": "Number times numerator",
+          "text": "<p>The whole number only affects the numerator:</p>",
+          "tex": "3 \\cdot \\frac{2}{5} = \\frac{3 \\cdot 2}{5}"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= \\frac{6}{5}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "\\frac{2}{3} \\div 4",
+      "note": "Dividing by a number means: times its reciprocal.",
+      "ergebnis": "\\frac{1}{6}",
+      "solution": [
+        {
+          "title": "Times the reciprocal",
+          "text": "<p>The reciprocal of 4 is $\\frac{1}{4}$:</p>",
+          "tex": "\\frac{2}{3} \\div 4 = \\frac{2}{3} \\cdot \\frac{1}{4}"
+        },
+        {
+          "title": "Work out and simplify",
+          "text": "<p>$\\frac{2}{12} = \\frac{1}{6}$:</p>",
+          "tex": "= \\frac{2}{12} = \\frac{1}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "2^3",
+      "note": "The exponent counts how many times the base appears as a factor.",
+      "ergebnis": "8",
+      "solution": [
+        {
+          "title": "Write out the factors",
+          "text": "<p>The exponent 3 means: multiply 2 by itself three times.</p>",
+          "tex": "2^3 = 2 \\cdot 2 \\cdot 2"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 8"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "2^3 + 2^2",
+      "note": "There is no law of indices for plus: work out each power on its own.",
+      "ergebnis": "12",
+      "solution": [
+        {
+          "title": "Each power on its own",
+          "text": "<p>You must <b>not</b> combine $a^m + a^n$. Work them out first:</p>",
+          "tex": "2^3 + 2^2 = 8 + 4"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Then add:</p>",
+          "tex": "= 12"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "\\left(\\frac{2}{3}\\right)^{-1}",
+      "note": "To the power of −1 means: flip the fraction (reciprocal).",
+      "ergebnis": "\\frac{3}{2}",
+      "solution": [
+        {
+          "title": "Find the reciprocal",
+          "text": "<p>$\\left(\\frac{a}{b}\\right)^{-1} = \\frac{b}{a}$ — swap the numerator and denominator:</p>",
+          "tex": "\\left(\\frac{2}{3}\\right)^{-1} = \\frac{3}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "2^3 \\cdot 2^2",
+      "note": "Same base when multiplying: add the exponents.",
+      "ergebnis": "2^5 = 32",
+      "solution": [
+        {
+          "title": "Add the exponents",
+          "text": "<p>$a^m \\cdot a^n = a^{m+n}$ with the same base:</p>",
+          "tex": "2^3 \\cdot 2^2 = 2^{3+2} = 2^5"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$2^5 = 32$.</p>",
+          "tex": "= 32"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "3^5 \\div 3^2",
+      "note": "Same base when dividing: subtract the exponents.",
+      "ergebnis": "3^3 = 27",
+      "solution": [
+        {
+          "title": "Subtract the exponents",
+          "text": "<p>$a^m \\div a^n = a^{m-n}$:</p>",
+          "tex": "3^5 \\div 3^2 = 3^{5-2} = 3^3"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$3^3 = 27$.</p>",
+          "tex": "= 27"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "(2^3)^2",
+      "note": "Power of a power: multiply the exponents.",
+      "ergebnis": "2^6 = 64",
+      "solution": [
+        {
+          "title": "Multiply the exponents",
+          "text": "<p>$\\left(a^m\\right)^n = a^{m \\cdot n}$:</p>",
+          "tex": "(2^3)^2 = 2^{3 \\cdot 2} = 2^6"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$2^6 = 64$.</p>",
+          "tex": "= 64"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "5^0",
+      "note": "Any number except 0 to the power of 0 is 1.",
+      "ergebnis": "1",
+      "solution": [
+        {
+          "title": "Apply the rule",
+          "text": "<p>$a^0 = 1$ for every number $a \\neq 0$.</p>",
+          "tex": "5^0 = 1"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "2^{-3}",
+      "note": "Negative exponent: move it below the fraction line.",
+      "ergebnis": "\\frac{1}{8}",
+      "solution": [
+        {
+          "title": "Negative exponent",
+          "text": "<p>$a^{-n} = \\frac{1}{a^n}$:</p>",
+          "tex": "2^{-3} = \\frac{1}{2^3}"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$2^3 = 8$:</p>",
+          "tex": "= \\frac{1}{8}"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "10^2 \\cdot 10^3",
+      "note": "Same base: add the exponents.",
+      "ergebnis": "10^5 = 100\\,000",
+      "solution": [
+        {
+          "title": "Add the exponents",
+          "text": "<p>$10^{2+3} = 10^5$:</p>",
+          "tex": "10^2 \\cdot 10^3 = 10^5"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$10^5$ is a 1 with 5 zeros:</p>",
+          "tex": "= 100\\,000"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "2^3 \\cdot 3^3",
+      "note": "Same exponent: multiply the bases.",
+      "ergebnis": "6^3 = 216",
+      "solution": [
+        {
+          "title": "Combine the bases",
+          "text": "<p>$a^n \\cdot b^n = (a \\cdot b)^n$:</p>",
+          "tex": "2^3 \\cdot 3^3 = (2 \\cdot 3)^3 = 6^3"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$6^3 = 216$.</p>",
+          "tex": "= 216"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "\\sqrt{9}",
+      "note": "Which number times itself gives 9?",
+      "ergebnis": "3",
+      "solution": [
+        {
+          "title": "What the root means",
+          "text": "<p>$\\sqrt{9} = b$ means $b \\cdot b = 9$.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$3 \\cdot 3 = 9$:</p>",
+          "tex": "\\sqrt{9} = 3"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "\\sqrt{25}",
+      "note": "Which number times itself gives 25?",
+      "ergebnis": "5",
+      "solution": [
+        {
+          "title": "What the root means",
+          "text": "<p>$\\sqrt{25} = b$ means $b \\cdot b = 25$.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$5 \\cdot 5 = 25$:</p>",
+          "tex": "\\sqrt{25} = 5"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{12}",
+      "note": "Take out a square number as a factor. Which one is in 12?",
+      "ergebnis": "2\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Split off a square number",
+          "text": "<p>$12 = 4 \\cdot 3$, and <b>4</b> is a square:</p>",
+          "tex": "\\sqrt{12} = \\sqrt{4 \\cdot 3}"
+        },
+        {
+          "title": "Take the root",
+          "text": "<p>$\\sqrt{4} = 2$, the 3 stays under the root:</p>",
+          "tex": "= 2\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{18}",
+      "note": "Take out a square number as a factor. Which one is in 18?",
+      "ergebnis": "3\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Split off a square number",
+          "text": "<p>$18 = 9 \\cdot 2$, and <b>9</b> is a square:</p>",
+          "tex": "\\sqrt{18} = \\sqrt{9 \\cdot 2}"
+        },
+        {
+          "title": "Take the root",
+          "text": "<p>$\\sqrt{9} = 3$, the 2 stays under the root:</p>",
+          "tex": "= 3\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "\\sqrt{\\frac{9}{4}}",
+      "note": "Take the root of the top and bottom separately.",
+      "ergebnis": "\\frac{3}{2}",
+      "solution": [
+        {
+          "title": "Numerator and denominator separately",
+          "text": "<p>$\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$:</p>",
+          "tex": "\\sqrt{\\frac{9}{4}} = \\frac{\\sqrt{9}}{\\sqrt{4}}"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$\\sqrt{9} = 3$, $\\sqrt{4} = 2$:</p>",
+          "tex": "= \\frac{3}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "type": "Write as a power",
+      "q": "\\sqrt{a}",
+      "note": "A root is a power with a fraction as the exponent.",
+      "ergebnis": "a^{\\frac{1}{2}}",
+      "solution": [
+        {
+          "title": "Root as a power",
+          "text": "<p>$\\sqrt[n]{a} = a^{\\frac{1}{n}}$. The square root has $n = 2$:</p>",
+          "tex": "\\sqrt{a} = a^{\\frac{1}{2}}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "\\sqrt{4} \\cdot \\sqrt{9}",
+      "note": "When multiplying, you may combine roots.",
+      "ergebnis": "6",
+      "solution": [
+        {
+          "title": "Take each root separately",
+          "text": "<p>$\\sqrt{4} = 2$ and $\\sqrt{9} = 3$:</p>",
+          "tex": "\\sqrt{4} \\cdot \\sqrt{9} = 2 \\cdot 3"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out &nbsp;<span class='hl-muted'>(just like $\\sqrt{4 \\cdot 9} = \\sqrt{36} = 6$)</span>:</p>",
+          "tex": "= 6"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "\\sqrt{9 + 16}",
+      "note": "First work out what is under the root. You must not split the root with plus.",
+      "ergebnis": "5",
+      "solution": [
+        {
+          "title": "First under the root",
+          "text": "<p>$\\sqrt{a+b} \\neq \\sqrt{a} + \\sqrt{b}$! Add first:</p>",
+          "tex": "\\sqrt{9 + 16} = \\sqrt{25}"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$\\sqrt{25} = 5$.</p>",
+          "tex": "= 5"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "type": "Calculate",
+      "q": "\\sqrt[3]{8}",
+      "note": "Which number multiplied by itself three times gives 8?",
+      "ergebnis": "2",
+      "solution": [
+        {
+          "title": "What the cube root means",
+          "text": "<p>$\\sqrt[3]{8} = b$ means $b \\cdot b \\cdot b = 8$.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$2 \\cdot 2 \\cdot 2 = 8$:</p>",
+          "tex": "\\sqrt[3]{8} = 2"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "type": "Calculate",
+      "q": "\\sqrt{\\sqrt{81}}",
+      "note": "Work from the inside out.",
+      "ergebnis": "3",
+      "solution": [
+        {
+          "title": "Inner root",
+          "text": "<p>First $\\sqrt{81} = 9$:</p>",
+          "tex": "\\sqrt{\\sqrt{81}} = \\sqrt{9}"
+        },
+        {
+          "title": "Outer root",
+          "text": "<p>$\\sqrt{9} = 3$ &nbsp;<span class='hl-muted'>(this is the 4th root of 81)</span>:</p>",
+          "tex": "= 3"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "type": "Write as a power",
+      "q": "\\sqrt[3]{a^2}",
+      "note": "The root index goes into the denominator, the exponent under the root goes into the numerator.",
+      "ergebnis": "a^{\\frac{2}{3}}",
+      "solution": [
+        {
+          "title": "Root as a power",
+          "text": "<p>$\\sqrt[n]{a^m} = a^{\\frac{m}{n}}$. Here $m = 2$, $n = 3$:</p>",
+          "tex": "\\sqrt[3]{a^2} = a^{\\frac{2}{3}}"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "type": "Expand",
+      "q": "(a + b)^2",
+      "note": "1st binomial formula. What goes in the middle?",
+      "ergebnis": "a^2 + 2ab + b^2",
+      "solution": [
+        {
+          "title": "1st binomial formula",
+          "text": "<p>Square of the first term, plus twice the product, plus square of the second:</p>",
+          "tex": "(a + b)^2 = a^2 + 2ab + b^2"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "type": "Expand",
+      "q": "(a - b)^2",
+      "note": "2nd binomial formula. Watch the sign in the middle.",
+      "ergebnis": "a^2 - 2ab + b^2",
+      "solution": [
+        {
+          "title": "2nd binomial formula",
+          "text": "<p>Like the first, but the middle term has a <b>minus</b>:</p>",
+          "tex": "(a - b)^2 = a^2 - 2ab + b^2"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "type": "Expand",
+      "q": "(a + b)(a - b)",
+      "note": "3rd binomial formula. The middle term drops out.",
+      "ergebnis": "a^2 - b^2",
+      "solution": [
+        {
+          "title": "3rd binomial formula",
+          "text": "<p>Sum times difference — the middle cancels out:</p>",
+          "tex": "(a + b)(a - b) = a^2 - b^2"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x + 3)^2",
+      "note": "1st binomial formula with $a = x$ and $b = 3$.",
+      "ergebnis": "x^2 + 6x + 9",
+      "solution": [
+        {
+          "title": "Set up the formula",
+          "text": "<p>$(a+b)^2 = a^2 + 2ab + b^2$ with $a = x$, $b = 3$:</p>",
+          "tex": "(x + 3)^2 = x^2 + 2 \\cdot x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "Work it out",
+          "text": "<p>$2 \\cdot x \\cdot 3 = 6x$ and $3^2 = 9$:</p>",
+          "tex": "= x^2 + 6x + 9"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x - 4)^2",
+      "note": "2nd binomial formula with $a = x$ and $b = 4$.",
+      "ergebnis": "x^2 - 8x + 16",
+      "solution": [
+        {
+          "title": "Set up the formula",
+          "text": "<p>$(a-b)^2 = a^2 - 2ab + b^2$ with $a = x$, $b = 4$:</p>",
+          "tex": "(x - 4)^2 = x^2 - 2 \\cdot x \\cdot 4 + 4^2"
+        },
+        {
+          "title": "Work it out",
+          "text": "<p>$2 \\cdot x \\cdot 4 = 8x$ and $4^2 = 16$:</p>",
+          "tex": "= x^2 - 8x + 16"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x + 5)(x - 5)",
+      "note": "3rd binomial formula with $a = x$ and $b = 5$.",
+      "ergebnis": "x^2 - 25",
+      "solution": [
+        {
+          "title": "Set up the formula",
+          "text": "<p>$(a+b)(a-b) = a^2 - b^2$ with $a = x$, $b = 5$:</p>",
+          "tex": "(x + 5)(x - 5) = x^2 - 5^2"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$5^2 = 25$:</p>",
+          "tex": "= x^2 - 25"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "x^2 + 6x + 9",
+      "note": "1st binomial formula backwards. Check: $\\sqrt{9} = 3$ and $2 \\cdot 3 = 6$.",
+      "ergebnis": "(x + 3)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$x^2 = x^2$ and $9 = 3^2$, so $a = x$, $b = 3$. Middle term: $2 \\cdot x \\cdot 3 = 6x$ ✓</p>"
+        },
+        {
+          "title": "1st binomial formula backwards",
+          "text": "<p>$a^2 + 2ab + b^2 = (a+b)^2$:</p>",
+          "tex": "= (x + 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "x^2 - 16",
+      "note": "3rd binomial formula backwards. $16 = 4^2$.",
+      "ergebnis": "(x + 4)(x - 4)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = x$, $b = 4$:</p>",
+          "tex": "x^2 - 16 = x^2 - 4^2"
+        },
+        {
+          "title": "3rd binomial formula backwards",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (x + 4)(x - 4)"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(2x + 1)^2",
+      "note": "1st binomial formula. The number in front of the x is squared too.",
+      "ergebnis": "4x^2 + 4x + 1",
+      "solution": [
+        {
+          "title": "Set up the formula",
+          "text": "<p>$(a+b)^2$ with $a = 2x$, $b = 1$:</p>",
+          "tex": "(2x + 1)^2 = (2x)^2 + 2 \\cdot 2x \\cdot 1 + 1^2"
+        },
+        {
+          "title": "Work it out",
+          "text": "<p>$(2x)^2 = 4x^2$, &nbsp; $2 \\cdot 2x \\cdot 1 = 4x$, &nbsp; $1^2 = 1$:</p>",
+          "tex": "= 4x^2 + 4x + 1"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "4x^2 - 12x + 9",
+      "note": "2nd binomial formula backwards. Check: $2 \\cdot 2x \\cdot 3 = 12x$.",
+      "ergebnis": "(2x - 3)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$4x^2 = (2x)^2$ and $9 = 3^2$, so $a = 2x$, $b = 3$. Middle term: $2 \\cdot 2x \\cdot 3 = 12x$ ✓</p>"
+        },
+        {
+          "title": "2nd binomial formula backwards",
+          "text": "<p>The minus shows it's the 2nd formula: $a^2 - 2ab + b^2 = (a-b)^2$:</p>",
+          "tex": "= (2x - 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "x^2 - 10x + 25",
+      "note": "2nd binomial formula backwards. Check: $\\sqrt{25} = 5$ and $2 \\cdot 5 = 10$.",
+      "ergebnis": "(x - 5)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$x^2 = x^2$ and $25 = 5^2$, so $a = x$, $b = 5$. Middle term: $2 \\cdot x \\cdot 5 = 10x$ ✓</p>"
+        },
+        {
+          "title": "2nd binomial formula backwards",
+          "text": "<p>$a^2 - 2ab + b^2 = (a-b)^2$:</p>",
+          "tex": "= (x - 5)^2"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "2 + 3 \\cdot (4 - 2)^2",
+      "note": "Order: brackets → powers → times and divide → plus and minus.",
+      "ergebnis": "14",
+      "solution": [
+        {
+          "title": "Bracket first",
+          "text": "<p>What is in the bracket comes first: $4 - 2 = 2$.</p>",
+          "tex": "2 + 3 \\cdot (4 - 2)^2 = 2 + 3 \\cdot 2^2"
+        },
+        {
+          "title": "Power before multiplication",
+          "text": "<p>$2^2 = 4$, then the multiplication $3 \\cdot 4 = 12$:</p>",
+          "tex": "= 2 + 3 \\cdot 4 = 2 + 12"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Finally the addition:</p>",
+          "tex": "= 14"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "(-2)^3 + (-3)^2",
+      "note": "Powers with signs: watch out for even and odd exponents.",
+      "ergebnis": "1",
+      "solution": [
+        {
+          "title": "Each power on its own",
+          "text": "<p>An odd exponent keeps the minus, an even one makes it plus:</p>",
+          "tex": "(-2)^3 = -8, \\qquad (-3)^2 = +9"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Add them up:</p>",
+          "tex": "-8 + 9 = 1"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "12 \\div (-2) - (-3) \\cdot 4",
+      "note": "First multiplication and division (with signs), then the difference. Watch out for minus minus.",
+      "ergebnis": "6",
+      "solution": [
+        {
+          "title": "Multiplication and division first",
+          "text": "<p>$12 \\div (-2) = -6$ and $(-3) \\cdot 4 = -12$:</p>",
+          "tex": "12 \\div (-2) - (-3) \\cdot 4 = -6 - (-12)"
+        },
+        {
+          "title": "Double minus",
+          "text": "<p>$-(-12) = +12$:</p>",
+          "tex": "= -6 + 12"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 6"
+        }
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "-2^2 + (-2)^2",
+      "note": "Bracket or not? That decides whether the minus is squared too.",
+      "ergebnis": "0",
+      "solution": [
+        {
+          "title": "Without a bracket",
+          "text": "<p>In $-2^2$ the minus is <b>not</b> part of the power: $-2^2 = -(2 \\cdot 2) = -4$.</p>"
+        },
+        {
+          "title": "With a bracket",
+          "text": "<p>In $(-2)^2$ the minus is squared too: $(-2) \\cdot (-2) = +4$.</p>",
+          "tex": "-2^2 + (-2)^2 = -4 + 4"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Together:</p>",
+          "tex": "= 0"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "\\frac{2}{3} + \\frac{1}{4} \\cdot \\frac{2}{3}",
+      "note": "Multiplication before addition – with fractions too: the product first.",
+      "ergebnis": "\\frac{5}{6}",
+      "solution": [
+        {
+          "title": "Product first",
+          "text": "<p>$\\frac{1}{4} \\cdot \\frac{2}{3} = \\frac{2}{12} = \\frac{1}{6}$:</p>",
+          "tex": "\\frac{2}{3} + \\frac{1}{4} \\cdot \\frac{2}{3} = \\frac{2}{3} + \\frac{1}{6}"
+        },
+        {
+          "title": "Same denominator, then add",
+          "text": "<p>$\\frac{2}{3} = \\frac{4}{6}$, then $\\frac{4}{6} + \\frac{1}{6}$:</p>",
+          "tex": "= \\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "\\frac{3}{4} - \\frac{1}{2} \\div \\frac{2}{3}",
+      "note": "Division before subtraction: first the division (times the reciprocal), then subtract.",
+      "ergebnis": "0",
+      "solution": [
+        {
+          "title": "Division first",
+          "text": "<p>$\\frac{1}{2} \\div \\frac{2}{3} = \\frac{1}{2} \\cdot \\frac{3}{2} = \\frac{3}{4}$:</p>",
+          "tex": "\\frac{3}{4} - \\frac{1}{2} \\div \\frac{2}{3} = \\frac{3}{4} - \\frac{3}{4}"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Subtract fractions with the same denominator:</p>",
+          "tex": "= 0"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "\\frac{\\frac{1}{2}}{\\frac{3}{4}}",
+      "note": "Compound fraction: dividing by a fraction means times the reciprocal.",
+      "ergebnis": "\\frac{2}{3}",
+      "solution": [
+        {
+          "title": "Write as a division",
+          "text": "<p>The compound fraction is $\\frac{1}{2} \\div \\frac{3}{4}$. Times the reciprocal:</p>",
+          "tex": "\\frac{\\frac{1}{2}}{\\frac{3}{4}} = \\frac{1}{2} \\cdot \\frac{4}{3}"
+        },
+        {
+          "title": "Work out and simplify",
+          "text": "<p>$\\frac{4}{6} = \\frac{2}{3}$:</p>",
+          "tex": "= \\frac{4}{6} = \\frac{2}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "\\left(\\frac{2}{3} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5}",
+      "note": "Bracket first (find a common denominator), then multiply and simplify.",
+      "ergebnis": "\\frac{1}{3}",
+      "solution": [
+        {
+          "title": "Bracket first",
+          "text": "<p>$\\frac{2}{3} = \\frac{4}{6}$, so $\\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}$:</p>",
+          "tex": "\\left(\\frac{2}{3} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5} = \\frac{5}{6} \\cdot \\frac{2}{5}"
+        },
+        {
+          "title": "Multiply and simplify",
+          "text": "<p>$\\frac{10}{30} = \\frac{1}{3}$:</p>",
+          "tex": "= \\frac{10}{30} = \\frac{1}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "\\frac{2^5 \\cdot 2^3}{2^6}",
+      "note": "Add the exponents on top, then subtract when dividing.",
+      "ergebnis": "2^2 = 4",
+      "solution": [
+        {
+          "title": "Combine the numerator",
+          "text": "<p>Same base, times: add the exponents. $2^5 \\cdot 2^3 = 2^8$:</p>",
+          "tex": "\\frac{2^5 \\cdot 2^3}{2^6} = \\frac{2^8}{2^6}"
+        },
+        {
+          "title": "Dividing: subtract the exponents",
+          "text": "<p>$2^{8-6} = 2^2$:</p>",
+          "tex": "= 2^2 = 4"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "(3^2)^2 \\div 3^3",
+      "note": "First the power of a power, then subtract the exponents when dividing.",
+      "ergebnis": "3",
+      "solution": [
+        {
+          "title": "Power of a power",
+          "text": "<p>$(3^2)^2 = 3^{2 \\cdot 2} = 3^4$:</p>",
+          "tex": "(3^2)^2 \\div 3^3 = 3^4 \\div 3^3"
+        },
+        {
+          "title": "Dividing",
+          "text": "<p>$3^{4-3} = 3^1$:</p>",
+          "tex": "= 3^1 = 3"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "\\left(\\frac{2}{3}\\right)^{-2}",
+      "note": "Negative exponent on a fraction: flip it, then square.",
+      "ergebnis": "\\frac{9}{4}",
+      "solution": [
+        {
+          "title": "Flip the fraction",
+          "text": "<p>$\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^{n}$:</p>",
+          "tex": "\\left(\\frac{2}{3}\\right)^{-2} = \\left(\\frac{3}{2}\\right)^{2}"
+        },
+        {
+          "title": "Square",
+          "text": "<p>Numerator and denominator separately: $\\frac{3^2}{2^2}$:</p>",
+          "tex": "= \\frac{9}{4}"
+        }
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{a^5 \\cdot a}{a^3}",
+      "note": "Combine the top ($a = a^1$), then subtract when dividing.",
+      "ergebnis": "a^2",
+      "solution": [
+        {
+          "title": "Combine the numerator",
+          "text": "<p>$a^5 \\cdot a = a^5 \\cdot a^1 = a^6$:</p>",
+          "tex": "\\frac{a^5 \\cdot a}{a^3} = \\frac{a^6}{a^3}"
+        },
+        {
+          "title": "Dividing",
+          "text": "<p>$a^{6-3} = a^3$:</p>",
+          "tex": "= a^3"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt{200}",
+      "note": "Which big square number is in 200?",
+      "ergebnis": "10\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Split off a square number",
+          "text": "<p>$200 = 100 \\cdot 2$, and <b>100</b> is a square:</p>",
+          "tex": "\\sqrt{200} = \\sqrt{100 \\cdot 2}"
+        },
+        {
+          "title": "Take the root",
+          "text": "<p>$\\sqrt{100} = 10$, the 2 stays under the root:</p>",
+          "tex": "= 10\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "3\\sqrt{2} \\cdot \\sqrt{8}",
+      "note": "First simplify $\\sqrt{8}$, then combine the roots.",
+      "ergebnis": "12",
+      "solution": [
+        {
+          "title": "Simplify the second root",
+          "text": "<p>$\\sqrt{8} = \\sqrt{4 \\cdot 2} = 2\\sqrt{2}$:</p>",
+          "tex": "3\\sqrt{2} \\cdot \\sqrt{8} = 3\\sqrt{2} \\cdot 2\\sqrt{2}"
+        },
+        {
+          "title": "Numbers and roots",
+          "text": "<p>$3 \\cdot 2 = 6$ and $\\sqrt{2} \\cdot \\sqrt{2} = 2$:</p>",
+          "tex": "= 6 \\cdot 2 = 12"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "type": "Calculate",
+      "q": "\\sqrt{\\frac{50}{2}}",
+      "note": "First simplify under the root, then take the root.",
+      "ergebnis": "5",
+      "solution": [
+        {
+          "title": "Simplify under the root",
+          "text": "<p>$\\frac{50}{2} = 25$:</p>",
+          "tex": "\\sqrt{\\frac{50}{2}} = \\sqrt{25}"
+        },
+        {
+          "title": "Take the root",
+          "text": "<p>$\\sqrt{25} = 5$:</p>",
+          "tex": "= 5"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "type": "Rationalise the denominator",
+      "q": "\\frac{6}{\\sqrt{2}}",
+      "note": "Multiply top and bottom by $\\sqrt{2}$, then simplify.",
+      "ergebnis": "3\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Expand with the root",
+          "text": "<p>Top and bottom times $\\sqrt{2}$:</p>",
+          "tex": "\\frac{6}{\\sqrt{2}} = \\frac{6}{\\sqrt{2}} \\cdot \\frac{\\sqrt{2}}{\\sqrt{2}} = \\frac{6\\sqrt{2}}{2}"
+        },
+        {
+          "title": "Simplify",
+          "text": "<p>$\\frac{6}{2} = 3$:</p>",
+          "tex": "= 3\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(3x - 2)^2",
+      "note": "2nd binomial formula. The number in front of the x is squared too.",
+      "ergebnis": "9x^2 - 12x + 4",
+      "solution": [
+        {
+          "title": "Set up the formula",
+          "text": "<p>$(a-b)^2$ with $a = 3x$, $b = 2$:</p>",
+          "tex": "(3x - 2)^2 = (3x)^2 - 2 \\cdot 3x \\cdot 2 + 2^2"
+        },
+        {
+          "title": "Work it out",
+          "text": "<p>$(3x)^2 = 9x^2$, &nbsp; $2 \\cdot 3x \\cdot 2 = 12x$, &nbsp; $2^2 = 4$:</p>",
+          "tex": "= 9x^2 - 12x + 4"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "9x^2 - 25",
+      "note": "3rd binomial formula backwards. $9x^2 = (3x)^2$ and $25 = 5^2$.",
+      "ergebnis": "(3x + 5)(3x - 5)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = 3x$ and $b = 5$:</p>",
+          "tex": "9x^2 - 25 = (3x)^2 - 5^2"
+        },
+        {
+          "title": "3rd binomial formula backwards",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (3x + 5)(3x - 5)"
+        }
+      ]
+    }
+  ]
+}

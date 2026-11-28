@@ -3,6 +3,8 @@ import { contentLanguage, loadModulContent } from "../core/catalog.js";
 import { isVisible } from "../core/profile.js";
 import { hubLink } from "../core/navigation.js";
 import { initSidebar } from "../core/sidebar.js";
+import { translateDom } from "../core/dom.js";
+import { createTranslator } from "../core/i18n.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { showWelcome, showUnavailable } from "./messages.js";
 import { runPage } from "./startup.js";
@@ -21,17 +23,20 @@ async function enter(modulId) {
   }
 
   const pageSession = await withLanguage(session, contentLanguage(modul, session.lang));
-  const [content] = await Promise.all([loadModulContent(modul, pageSession.lang), loadExplanations(modul.explain)]);
+  const [content] = await Promise.all([loadModulContent(modul, pageSession.lang), loadExplanations(modul.explain, pageSession.lang)]);
   document.querySelector(".back").href = hubLink(session.catalog.findFach(modul.fach), pageSession);
+  const pageTexts = createTranslator(content.texte, content.texte);
+  const texts = (key, params) => key in content.texte ? pageTexts(key, params) : pageSession.t(key, params);
+  translateDom(document.documentElement, texts);
   initSidebar(document.getElementById("sidebar"), document.getElementById("sidebarToggle"));
-  return { session: pageSession, modul, content };
+  return { session: pageSession, modul, content, texts };
 }
 
 export function runCustomPage(modulId, start) {
   return runPage(async () => {
     const page = await enter(modulId);
     if (!page) return;
-    const dialogs = start(page);
+    const dialogs = await start(page);
     initExplainer(page.session.t, dialogs.close);
     document.body.hidden = false;
     openFromHash();

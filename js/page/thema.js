@@ -5,6 +5,7 @@ import { escapeHtml } from "../core/dom.js";
 import { initSidebar } from "../core/sidebar.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { ENGINES } from "../engine/registry.js";
+import { useMathLanguage } from "../core/math.js";
 import { showUnavailable } from "./messages.js";
 
 function renderShell(session, modul, fach, withSidebar) {
@@ -12,7 +13,7 @@ function renderShell(session, modul, fach, withSidebar) {
   document.title = text(fach.titel) + " – " + text(modul.titel);
   document.body.className = "page page--scroll" + (withSidebar ? " page--with-sidebar" : "");
   document.body.innerHTML =
-    '<a class="back" href="' + hubLink(fach, session) + '">&#8592; ' + t("common.back") + "</a>" +
+    '<a class="back" href="' + hubLink(fach, session) + '">' + t("common.backLink") + "</a>" +
     '<header class="topbar"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1></header>" +
     '<main class="container"></main>' +
     (withSidebar
@@ -41,10 +42,9 @@ export async function renderThema(session, modulId) {
 
   const mounted = [];
   const closeDialogs = () => mounted.forEach(engine => engine.close());
-  const [content] = await Promise.all([
-    loadModulContent(modul, contentLanguage(modul, session.lang)),
-    loadExplanations(modul.explain)
-  ]);
+  const lang = contentLanguage(modul, session.lang);
+  useMathLanguage(lang);
+  const [content] = await Promise.all([loadModulContent(modul, lang), loadExplanations(modul.explain, lang)]);
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
   const slots = renderShell(session, modul, catalog.findFach(modul.fach), withSidebar);
   if (withSidebar) initSidebar(document.getElementById("sidebar"), document.querySelector(".sidebar__toggle"));

@@ -42,7 +42,7 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 - Texte für die Oberfläche (`titel`, `text`, `seitentitel`) sind Objekte je Sprache. Fehlt eine Sprache, gilt `standardSprache`.
 - `sprachen` eines Moduls: in welchen Sprachen Inhaltsdateien existieren. Die erste ist der Ersatz, wenn die gewünschte fehlt.
 - `typen`: Reihenfolge = Reihenfolge auf der Seite. `slot` ist `main` (Hauptfläche) oder `aside` (Seitenleiste). `tipps` hat keinen Slot.
-- Typ `custom`: `{ "typ": "custom", "href": "html/<thema>.html", "inhalte": ["quiz", "tipps"] }`. Die Seite startet mit `runCustomPage("<modul-id>", start)`: Profil prüfen, die genannten Inhaltsdateien laden, dann `start({ session, modul, content })`, das `{ close }` für die eigenen Dialoge zurückgibt. Sie zeigt sich ganz in der Inhaltssprache.
+- Typ `custom`: `{ "typ": "custom", "href": "html/<thema>.html", "inhalte": ["texte", "quiz", "tipps"] }`. Die Seite startet mit `runCustomPage("<modul-id>", start)`: Profil prüfen, die genannten Inhaltsdateien laden, die Texte der Seite einsetzen, dann `start({ session, modul, content, texts })`, das `{ close }` für die eigenen Dialoge zurückgibt. Sie zeigt sich ganz in der Inhaltssprache.
 
 ## Profile: `profiles/<id>.json`
 
@@ -76,7 +76,11 @@ Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (sc
 - **Sprachwahl:** `?lang=` in der URL, sonst `sprache` im Profil, sonst `standardSprache`.
 - **Inhalte:** pro Sprache eine Datei. Fehlt die Übersetzung, kommt der Inhalt in der ersten Sprache des Moduls, die Oberfläche bleibt in der gewählten Sprache.
 - Neue Sprache: in `catalog.sprachen` eintragen, `data/i18n/<sprache>.json` anlegen, Inhalte nach und nach übersetzen und in `sprachen` des Moduls ergänzen.
-- **Noch ohne Übersetzungsweg** (nur Deutsch): Texte der Schritt-für-Schritt-Erklärungen (`js/explain/*.js`), das HTML der eigenen Chemie-Seiten samt Lernkarten des Periodensystems, die Elementnamen (`js/chemie/elements.js`). Eigene Seiten erscheinen deshalb immer in ihrer Inhaltssprache.
+- **Eigene Seiten:** sichtbare Texte im HTML tragen einen Schlüssel (`data-t`, `data-t-html` für Text mit Markup, `data-t-attr="aria-label:key;title:key"`), JS-Texte laufen über `texts(key, params)`. Die Texte stehen in `texte.<sprache>.json` des Moduls.
+- **Erklärungen:** Titel, Szenentexte und Beschriftungen in der Animation stehen in `data/explain/<id>.<sprache>.json` (`{ title, short, subtitle, scenes: [{ title, text }], labels }`). Im Code nur `D.t("key", params)`. Optional liefert `prepare(lang)` zusätzliche Daten in den Werkzeugkasten (Chemie: Elementnamen).
+- **Elementnamen:** `data/chemie/elemente.<sprache>.json`, geladen über `loadElementNames(lang)` aus `js/chemie/elements.js`.
+- **Formeln** bleiben gleich. Sprachabhängig gesetzt werden nur `\div` (Deutsch „:“) und `\kgV`/`\ggT` (Englisch lcm/hcf), siehe `js/core/math.js`. Wörter in `\text{…}` werden übersetzt, Dezimalkomma wird zum Punkt.
+- Der Test prüft, dass jede Übersetzung genau die Struktur der deutschen Datei hat.
 
 ## Tests
 

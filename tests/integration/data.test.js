@@ -6,6 +6,7 @@ import { REPO_ROOT } from "../harness/static-server.js";
 import { modulId, contentPath, contentNames, CUSTOM_TYP } from "../../js/core/catalog.js";
 import { ENGINES } from "../../js/engine/registry.js";
 import { PROFILE_ID_PATTERN } from "../../js/core/profile.js";
+import { ELEMENTS, CATEGORY_KEYS } from "../../js/chemie/elements.js";
 
 const SLOTS = ["main", "aside"];
 const SUPPORTED_MASKOTTCHEN = ["hamster"];
@@ -53,10 +54,43 @@ test("every flashcard without its own accent names a rule card section of its mo
   }
 });
 
-test("every icon and explanation named in the catalog exists", () => {
+test("every icon and explanation named in the catalog exists, with texts in each module language", () => {
   for (const entry of [...catalog.faecher, ...catalog.module]) assert.ok(exists(entry.icon), entry.icon);
   for (const modul of catalog.module) {
-    for (const name of modul.explain) assert.ok(exists(`js/explain/${name}.js`), name);
+    for (const name of modul.explain) {
+      assert.ok(exists(`js/explain/${name}.js`), name);
+      for (const lang of modul.sprachen) readJson(`data/explain/${name}.${lang}.json`);
+    }
+  }
+});
+
+function shapeOf(value) {
+  if (Array.isArray(value)) return value.map(shapeOf);
+  if (value && typeof value === "object") return Object.fromEntries(Object.keys(value).sort().map(key => [key, shapeOf(value[key])]));
+  return typeof value;
+}
+
+function translatedFiles(dir) {
+  return fs.readdirSync(repoFile(dir), { recursive: true })
+    .filter(file => file.endsWith(`.${catalog.standardSprache}.json`))
+    .map(file => path.join(dir, file));
+}
+
+test("every translation has exactly the structure of its default-language file", () => {
+  for (const file of [...translatedFiles("data/content"), ...translatedFiles("data/explain"), ...translatedFiles("data/chemie")]) {
+    const expected = shapeOf(readJson(file));
+    for (const lang of catalog.sprachen.filter(lang => lang !== catalog.standardSprache)) {
+      const translation = file.replace(`.${catalog.standardSprache}.json`, `.${lang}.json`);
+      if (exists(translation)) assert.deepEqual(shapeOf(readJson(translation)), expected, translation);
+    }
+  }
+});
+
+test("element names exist in every language for every element and category", () => {
+  for (const lang of catalog.sprachen) {
+    const names = readJson(`data/chemie/elemente.${lang}.json`);
+    assert.deepEqual(Object.keys(names.elements).sort(), ELEMENTS.map(element => element.sym).sort(), lang);
+    assert.deepEqual(Object.keys(names.categories).sort(), [...CATEGORY_KEYS].sort(), lang);
   }
 });
 

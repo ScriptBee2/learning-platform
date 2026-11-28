@@ -1,0 +1,64 @@
+{
+  "title": "Die Lewis-Schreibweise",
+  "short": "Lewis-Schreibweise",
+  "subtitle": "Atome mit Punkten zeichnen, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Nur die Außenschale zählt",
+      "text": "<p>Hier siehst du <b>Stickstoff</b> im Schalenmodell: innen 2 Elektronen, außen <b>5</b>.</p><p>Wenn sich Atome verbinden, machen nur die <b>Außenelektronen</b> mit. Die inneren Elektronen schauen nur zu.</p><p class=\"hint\">Darum lässt man sie in der Lewis-Schreibweise einfach weg.</p>"
+    },
+    {
+      "title": "Aus dem Atom wird ein Symbol",
+      "text": "<p>Jetzt wird es einfacher: Kern und innere Schale ersetzt das <b>Elementsymbol</b> N.</p><p>Die 5 Außenelektronen setzt du als <b>Punkte</b> rund um das Symbol, auf <b>vier Seiten</b>: oben, rechts, unten, links.</p><p class=\"hint\">Das ist die Lewis-Schreibweise: Symbol plus Außenelektronen als Punkte.</p>"
+    },
+    {
+      "title": "Erst einzeln, dann paarweise",
+      "text": "<p>Die Punkte kommen in einer festen Reihenfolge: <b>erst einer auf jede Seite</b>. Erst danach bekommt eine Seite einen zweiten Punkt.</p><p>So hat jede Seite höchstens 2 Punkte. Bei 8 Außenelektronen ist rundum alles voll.</p><p class=\"hint\">Wie viele Punkte ein Element hat, verrät die Hauptgruppe: Gruppe I hat 1, Gruppe VIII hat 8.</p>"
+    },
+    {
+      "title": "Einzelne Punkte sind freie Hände",
+      "text": "<p>Ein <b>einzelner Punkt</b> ist wie eine freie Hand: Damit kann das Atom einem Partner die Hand geben. Das ist eine <b>Bindung</b>.</p><p>Ein <b>Paar</b> hält sich schon gegenseitig fest. Es heißt <b>freies Elektronenpaar</b> und macht bei Bindungen nicht mit.</p><p class=\"hint\">Zahl der einzelnen Punkte = Zahl der Bindungen. Neon hat keinen einzelnen Punkt, deshalb bindet es nicht.</p>"
+    },
+    {
+      "title": "Zwei einzelne werden ein Paar",
+      "text": "<p>Zwei <b>Wasserstoffatome</b> haben je einen einzelnen Punkt. Sie rücken zusammen, und die beiden Punkte werden ein <b>gemeinsames Paar</b> zwischen ihnen. Das ist die Bindung.</p><p>Bei <b>Chlor</b> genauso: Jedes Chloratom gibt seinen einzelnen Punkt in die Mitte. Danach hat jedes Chloratom <b>8 Punkte</b> um sich, das Oktett.</p>"
+    },
+    {
+      "title": "Kurzschrift: Striche statt Punkte",
+      "text": "<p>Paare zu zeichnen ist mühsam. Deshalb gibt es eine <b>Kurzschrift</b>: Aus <b>zwei Punkten wird ein Strich</b>.</p><p>Das heißt <b>Valenzstrich-Formel</b>. Sie sagt genau dasselbe wie die Lewis-Schreibweise, sieht nur aufgeräumter aus.</p><p class=\"hint\">Der Strich zwischen den Atomen ist die Bindung. Die Striche außen sind die freien Paare.</p>"
+    },
+    {
+      "title": "Anwenden: Ammoniak",
+      "text": "<p>Stickstoff hat <b>3 einzelne Punkte</b>, also 3 freie Hände. Jede greift sich ein <b>Wasserstoffatom</b>.</p><p>So entsteht Ammoniak, <b>NH₃</b>. Stickstoff hat danach 8 Punkte um sich, jeder Wasserstoff 2.</p><p class=\"hint\"><b>Merke:</b> Lewis-Schreibweise = Außenelektronen als Punkte, erst einzeln, dann paarweise. Jeder einzelne Punkt kann eine Bindung eingehen.</p>"
+    }
+  ],
+  "labels": {
+    "outerElectrons": "{n} Außenelektronen",
+    "innerNotInvolved": "Die inneren Elektronen machen bei Bindungen nicht mit",
+    "top": "oben",
+    "right": "rechts",
+    "bottom": "unten",
+    "left": "links",
+    "nitrogenLewis": "Stickstoff in Lewis-Schreibweise",
+    "elementMainGroup": "{name} · Hauptgruppe {group}",
+    "oneDot": "1 Punkt: 1 einzeln",
+    "dotsSingles": "{n} Punkte: {singles} einzeln",
+    "dotsOnePair": "{n} Punkte: 1 Paar, {singles} einzeln",
+    "dotsPairs": "{n} Punkte: {pairs} Paare, {singles} einzeln",
+    "dotsFull": "8 Punkte: 4 Paare, alles voll ✓",
+    "singleOne": "1 einzelner",
+    "singleMany": "{n} einzelne",
+    "noBond": "keine Bindung",
+    "bondOne": "→ 1 Bindung",
+    "bondMany": "→ {n} Bindungen",
+    "freeHand": "einzelner Punkt = freie Hand · Paar = schon belegt",
+    "sharedPairBond": "ein gemeinsames Paar = eine Bindung",
+    "chlorineOctet": "jedes Chloratom hat jetzt 8 Punkte um sich ✓",
+    "lewisNotation": "Lewis-Schreibweise",
+    "valenceFormula": "Valenzstrich-Formel (Kurzschrift)",
+    "bond": "Bindung",
+    "pairBecomesLine": "jedes Paar wird ein Strich",
+    "ammonia": "NH₃ (Ammoniak)",
+    "ammoniaCount": "Stickstoff: 8 Punkte ✓ · jeder Wasserstoff: 2 ✓"
+  }
+}

@@ -1,8 +1,3 @@
-/* =====================================================================
-   Regelkarten (js/engine/regelkarten.js): Abschnitte, Karten und Detail-Dialog.
-   Gemeinsame Bausteine und Formel-Styles (.math-block, .math-lines): base.css
-   ===================================================================== */
-
 /* ---------- Abschnitte ---------- */
 .rule-section + .rule-section { margin-top: var(--sp-10); }
 .rule-section__head {

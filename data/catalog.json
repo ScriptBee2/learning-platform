@@ -28,7 +28,7 @@
       "accent": "green",
       "icon": "assets/icons/mathe-grundlagen.svg",
       "draft": false,
-      "sprachen": ["de"],
+      "sprachen": ["de", "en"],
       "typen": [
         { "typ": "regelkarten", "slot": "main" },
         { "typ": "lernkarten", "slot": "aside" },
@@ -46,7 +46,7 @@
       "accent": "amber",
       "icon": "assets/icons/mathe-termumformung.svg",
       "draft": false,
-      "sprachen": ["de"],
+      "sprachen": ["de", "en"],
       "typen": [
         { "typ": "regelkarten", "slot": "main" },
         { "typ": "lernkarten", "slot": "aside" },
@@ -63,9 +63,9 @@
       "accent": "green",
       "icon": "assets/icons/chemie-periodensystem.svg",
       "draft": false,
-      "sprachen": ["de"],
+      "sprachen": ["de", "en"],
       "typen": [
-        { "typ": "custom", "href": "html/periodensystem.html", "inhalte": ["quiz", "tipps"] }
+        { "typ": "custom", "href": "html/periodensystem.html", "inhalte": ["texte", "quiz", "tipps"] }
       ],
       "explain": ["perioden", "lewis", "oktettregel"]
     },
@@ -77,9 +77,9 @@
       "accent": "indigo",
       "icon": "assets/icons/chemie-bindungsarten.svg",
       "draft": false,
-      "sprachen": ["de"],
+      "sprachen": ["de", "en"],
       "typen": [
-        { "typ": "custom", "href": "html/bindungsarten.html", "inhalte": ["karten", "quiz", "tipps"] }
+        { "typ": "custom", "href": "html/bindungsarten.html", "inhalte": ["texte", "karten", "quiz", "tipps"] }
       ],
       "explain": []
     }

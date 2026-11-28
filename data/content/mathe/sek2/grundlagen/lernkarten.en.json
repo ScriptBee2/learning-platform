@@ -1,0 +1,160 @@
+{
+  "cards": [
+    {
+      "front": "Order of operations",
+      "section": "rechenregeln",
+      "ordered": true,
+      "intro": "Work things out in this order:",
+      "items": [
+        {
+          "label": "Brackets first",
+          "tex": "(3 + 4) \\cdot 2 = 14"
+        },
+        {
+          "label": "Powers",
+          "tex": "2 + 3^2 = 2 + 9 = 11"
+        },
+        {
+          "label": "Multiplication and division before addition and subtraction",
+          "tex": "3 + 4 \\cdot 2 = 11"
+        },
+        {
+          "label": "Equal rank from left to right",
+          "tex": "12 \\div 4 \\cdot 3 = 9"
+        }
+      ]
+    },
+    {
+      "front": "Signs",
+      "section": "rechenregeln",
+      "accent": "cyan",
+      "items": [
+        {
+          "label": "Minus times minus gives plus",
+          "tex": "(-3) \\cdot (-4) = +12"
+        },
+        {
+          "label": "Minus times plus gives minus",
+          "tex": "(-5) \\cdot 3 = -15"
+        },
+        {
+          "label": "Same for dividing",
+          "tex": "(-12) \\div (-3) = +4"
+        },
+        {
+          "label": "Double minus",
+          "tex": "-(-a) = +a"
+        },
+        {
+          "label": "Careful with powers",
+          "tex": "-3^2 = -9 \\qquad (-3)^2 = 9"
+        },
+        {
+          "label": "Dividing by 0",
+          "text": "is impossible"
+        }
+      ]
+    },
+    {
+      "front": "Fractions",
+      "section": "brueche",
+      "items": [
+        {
+          "label": "Expanding and simplifying: same top and bottom",
+          "tex": "\\frac{12}{18} = \\frac{2}{3}"
+        },
+        {
+          "label": "Adding: common denominator first",
+          "tex": "\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{1}{2}"
+        },
+        {
+          "label": "Multiplying: numerator times numerator, denominator times denominator",
+          "tex": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}"
+        },
+        {
+          "label": "Dividing: times the reciprocal",
+          "tex": "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3} = 2"
+        }
+      ]
+    },
+    {
+      "front": "Laws of indices",
+      "section": "potenzen",
+      "items": [
+        {
+          "label": "Multiplying with the same base",
+          "tex": "a^m \\cdot a^n = a^{m+n}"
+        },
+        {
+          "label": "Dividing with the same base",
+          "tex": "a^m \\div a^n = a^{m-n}"
+        },
+        {
+          "label": "Power of a power",
+          "tex": "(a^m)^n = a^{m \\cdot n}"
+        },
+        {
+          "label": "Same exponent",
+          "tex": "a^n \\cdot b^n = (a \\cdot b)^n"
+        },
+        {
+          "label": "Exponent 0 and negative exponent",
+          "tex": "a^0 = 1 \\qquad a^{-n} = \\frac{1}{a^n}"
+        },
+        {
+          "label": "Careful",
+          "text": "There are no laws of indices for plus and minus."
+        }
+      ]
+    },
+    {
+      "front": "Roots",
+      "section": "wurzeln",
+      "items": [
+        {
+          "label": "Basic idea",
+          "tex": "\\sqrt{9} = 3, \\;\\text{because}\\; 3^2 = 9"
+        },
+        {
+          "label": "Multiplying",
+          "tex": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}"
+        },
+        {
+          "label": "Dividing",
+          "tex": "\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}"
+        },
+        {
+          "label": "Root as a power",
+          "tex": "\\sqrt[n]{a^m} = a^{\\frac{m}{n}}"
+        },
+        {
+          "label": "Careful: don't split with plus",
+          "tex": "\\sqrt{9 + 16} = 5, \\;\\text{not}\\; \\sqrt{9} + \\sqrt{16} = 7"
+        }
+      ]
+    },
+    {
+      "front": "Binomial formulas",
+      "section": "binom",
+      "explainBtn": "binomische-formeln",
+      "items": [
+        {
+          "label": "1st formula",
+          "tex": "(a + b)^2 = a^2 + 2ab + b^2"
+        },
+        {
+          "label": "2nd formula",
+          "tex": "(a - b)^2 = a^2 - 2ab + b^2"
+        },
+        {
+          "label": "3rd formula",
+          "tex": "(a + b)(a - b) = a^2 - b^2"
+        },
+        {
+          "label": "Backwards (factorising)",
+          "tex": "x^2 + 6x + 9 = (x + 3)^2"
+        }
+      ]
+    }
+  ]
+}

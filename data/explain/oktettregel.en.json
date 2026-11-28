@@ -1,0 +1,47 @@
+{
+  "title": "The octet rule",
+  "short": "Octet rule",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "Electrons live on shells",
+      "text": "<p>An atom has a <b>nucleus</b> in the middle. Around it, the <b>electrons</b> (yellow) sit on shells, like the layers of an onion.</p><p>Only the <b>outermost shell</b> matters (it glows blue). Think of it as an <b>egg box with 8 hollows</b>.</p><p>Chlorine has <b>7 electrons</b> on the outside. One place is still free, so chlorine looks unhappy.</p>"
+    },
+    {
+      "title": "Neon is completely happy",
+      "text": "<p><b>Neon</b> is a noble gas. Its outer shell is completely full with <b>8 electrons</b>. The egg box is done.</p><p>So neon needs nothing from other atoms and hardly ever reacts.</p><p><b>The octet rule:</b> All atoms want 8 electrons on the outside, just like a noble gas. “Octet” simply means “group of eight”.</p>"
+    },
+    {
+      "title": "Way 1: give and take",
+      "text": "<p><b>Sodium</b> has only <b>1 electron</b> on the outside. Giving that one away is much easier than collecting 7 new ones.</p><p><b>Chlorine</b> is missing exactly <b>one</b>. So the electron moves from sodium to chlorine.</p><p>Now both are full: for sodium, the full shell underneath is now the outer one. Sodium has lost a (negative) electron and is now <b>positive: Na⁺</b>. Chlorine is <b>negative: Cl⁻</b>.</p><p class=\"hint\">Plus and minus attract each other: that is an <b>ionic bond</b>. This is how table salt (NaCl) forms.</p>"
+    },
+    {
+      "title": "Way 2: share",
+      "text": "<p>Two <b>chlorine atoms</b> have 7 electrons each. Neither wants to give one away, both want one more.</p><p>The solution: they move together and <b>share an electron pair</b>. The two electrons in the middle belong to both at the same time.</p><p>Each atom counts: <b>6 of its own + 2 shared = 8</b>.</p><p class=\"hint\">That is a <b>covalent bond</b>. This is how the chlorine molecule Cl₂ forms.</p>"
+    },
+    {
+      "title": "Exception: hydrogen",
+      "text": "<p><b>Hydrogen</b> has only one tiny shell. It holds just <b>2 electrons</b>, not 8.</p><p>So for hydrogen, “full” means 2. This is also called a <b>duet</b>.</p><p>Two hydrogen atoms share one pair, then each has 2. This is how H₂ forms.</p><p class=\"hint\">Helium is already full with its 2 electrons, a noble gas like neon.</p>"
+    },
+    {
+      "title": "Key rule",
+      "text": "<p><b>Atoms want 8 electrons on the outside, just like a noble gas.</b> (Hydrogen: 2)</p><p>There are three ways to get there:</p><p>① <b>give away</b>: atoms with only a few outer electrons, usually metals like sodium<br>② <b>take</b>: atoms missing only a few, usually non-metals like chlorine<br>③ <b>share</b>: when two non-metals meet</p><p class=\"hint\">Tip: the number of outer electrons is in the periodic table. Main group I has 1, main group VII has 7, main group VIII has 8.</p>"
+    }
+  ],
+  "labels": {
+    "chlorine": "Cl  (Chlorine)",
+    "neon": "Ne  (Neon)",
+    "outerShellSeven": "Outer shell: 7 of 8 places taken",
+    "outerShellFull": "Outer shell: 8 of 8 ✓",
+    "outer": "outside: {n} of {cap}",
+    "outerFull": "outside: {cap} of {cap} ✓",
+    "attract": "Plus and minus attract → table salt (NaCl)",
+    "satisfied": "outer electrons = happy",
+    "give": "① give away",
+    "take": "② take",
+    "share": "③ share",
+    "sharedPair": "shared electron pair",
+    "eachAtomOwnShared": "each atom: {own} own + 2 shared = {cap} ✓",
+    "eachAtomShared": "each atom: 2 shared = {cap} ✓"
+  }
+}

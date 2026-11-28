@@ -1,5 +1,6 @@
 import { appendHtml } from "../core/dom.js";
-import { siteUrl } from "../core/site.js";
+import { siteUrl, fetchJson } from "../core/site.js";
+import { createTranslator } from "../core/i18n.js";
 import { createNarrator } from "../core/mascot.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
@@ -64,9 +65,10 @@ function calm() { if (narrator) narrator.calm(); }
 function toolbox() {
   const tools = {
     svg: ui.svg, ease: { io: easeInOut, back: easeBack },
-    el, txt, tween, wait, fadeIn, fadeOut, pol, sparkle, cheer, calm
+    el, txt, tween, wait, fadeIn, fadeOut, pol, sparkle, cheer, calm, t: current.t
   };
-  return current.werkzeug ? { ...tools, ...current.werkzeug(tools) } : tools;
+  const withPrepared = { ...tools, ...current.prepared };
+  return current.werkzeug ? { ...withPrepared, ...current.werkzeug(withPrepared) } : withPrepared;
 }
 
 function dialogHtml(t) {
@@ -199,8 +201,27 @@ export function initExplainer(t, closeOtherDialogs) {
   }, true);
 }
 
-export async function loadExplanations(names) {
-  await Promise.all(names.map(name => import(siteUrl(`js/explain/${name}.js`).href)));
+function addTexts(id, texts, prepared) {
+  const definition = explanations[id];
+  explanations[id] = {
+    ...definition,
+    prepared,
+    title: texts.title,
+    short: texts.short,
+    subtitle: texts.subtitle,
+    scenes: definition.scenes.map((scene, i) => ({ ...scene, ...texts.scenes[i] })),
+    t: createTranslator(texts.labels, texts.labels)
+  };
+}
+
+export async function loadExplanations(names, lang) {
+  await Promise.all(names.map(async name => {
+    const [, texts] = await Promise.all([
+      import(siteUrl(`js/explain/${name}.js`).href),
+      fetchJson(`data/explain/${name}.${lang}.json`)
+    ]);
+    addTexts(name, texts, await explanations[name].prepare?.(lang));
+  }));
 }
 
 export function openFromHash() {

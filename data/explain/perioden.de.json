@@ -1,0 +1,44 @@
+{
+  "title": "Das Periodensystem lesen",
+  "short": "Periodensystem lesen",
+  "subtitle": "Periode und Hauptgruppe, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Zeilen heißen Perioden",
+      "text": "<p>Das Periodensystem hat <b>7 Zeilen</b>. Jede Zeile heißt <b>Periode</b>.</p><p>Gelesen wird wie in einem Buch: von links nach rechts, Zeile für Zeile. Jedes Element hat ein Proton mehr als das Element davor.</p>"
+    },
+    {
+      "title": "Periode = Anzahl der Schalen",
+      "text": "<p><b>Lithium</b>, <b>Natrium</b> und <b>Kalium</b> stehen untereinander, in den Perioden 2, 3 und 4.</p><p>Mit jeder Periode kommt <b>eine Schale dazu</b>: Lithium hat 2 Schalen, Natrium 3 und Kalium 4.</p><p class=\"hint\">Die Nummer der Periode verrät dir also, wie viele Schalen ein Atom hat.</p>"
+    },
+    {
+      "title": "Spalten heißen Gruppen",
+      "text": "<p>Die senkrechten Spalten heißen <b>Gruppen</b>.</p><p>Wichtig sind die <b>8 Hauptgruppen</b>, nummeriert mit I bis VIII. Die schmalen Spalten in der Mitte heißen <b>Nebengruppen</b>. Um die geht es hier nicht.</p>"
+    },
+    {
+      "title": "Hauptgruppe = Außenelektronen",
+      "text": "<p>Wir gehen die <b>2. Periode</b> von links nach rechts durch. Mit jedem Schritt kommt <b>ein Außenelektron dazu</b>.</p><p>Lithium in Hauptgruppe I hat 1 Außenelektron, Kohlenstoff in Hauptgruppe IV hat 4, Neon in Hauptgruppe VIII hat 8.</p><p class=\"hint\">Die Nummer der Hauptgruppe verrät dir, wie viele Elektronen auf der äußersten Schale sitzen.</p>"
+    },
+    {
+      "title": "Eine Gruppe ist eine Familie",
+      "text": "<p>Lithium, Natrium und Kalium haben verschieden viele Schalen, aber alle <b>genau 1 Außenelektron</b>.</p><p>Beim Reagieren kommt es auf die Außenelektronen an. Darum verhalten sich Elemente einer Gruppe <b>ähnlich</b>, wie Geschwister. Diese drei sind <b>Alkalimetalle</b>: Sie geben ihr einzelnes Außenelektron sehr gern ab.</p>"
+    },
+    {
+      "title": "Merksatz",
+      "text": "<p><b>Periode (Zeile) = Anzahl der Schalen</b></p><p><b>Hauptgruppe (Spalte) = Anzahl der Außenelektronen</b></p><p>Beispiel Chlor: Periode 3, also 3 Schalen. Hauptgruppe VII, also 7 Außenelektronen.</p><p class=\"hint\">Ausnahme Helium: Es hat nur 2 Außenelektronen, steht aber in Hauptgruppe VIII. Seine einzige Schale ist mit 2 schon voll, wie bei den anderen Edelgasen.</p>"
+    }
+  ],
+  "labels": {
+    "readLikeBook": "Lesen wie ein Buch: von links nach rechts, Zeile für Zeile",
+    "period": "Periode {n}",
+    "shells": "{n} Schalen",
+    "mainGroupsNote": "Hauptgruppen I bis VIII · in der Mitte die Nebengruppen",
+    "mainGroupOuterOne": "Hauptgruppe {group}: 1 Außenelektron",
+    "mainGroupOuterMany": "Hauptgruppe {group}: {n} Außenelektronen",
+    "oneOuterElectron": "1 Außenelektron",
+    "alkaliMetals": "Hauptgruppe I: die Alkalimetalle",
+    "mainGroup": "Hauptgruppe {group}",
+    "periodShells": "Periode {n}  →  {n} Schalen",
+    "mainGroupOuter": "Hauptgruppe {group}  →  {n} Außenelektronen"
+  }
+}

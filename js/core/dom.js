@@ -23,3 +23,14 @@ export function closeOnEscape(overlay, close) {
     if (event.key === "Escape" && !overlay.hidden) close();
   });
 }
+
+export function translateDom(root, t) {
+  for (const node of root.querySelectorAll("[data-t]")) node.textContent = t(node.dataset.t);
+  for (const node of root.querySelectorAll("[data-t-html]")) node.innerHTML = t(node.dataset.tHtml);
+  for (const node of root.querySelectorAll("[data-t-attr]")) {
+    for (const pair of node.dataset.tAttr.split(";")) {
+      const [attribute, key] = pair.split(":");
+      node.setAttribute(attribute, t(key));
+    }
+  }
+}

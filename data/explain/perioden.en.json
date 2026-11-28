@@ -1,0 +1,44 @@
+{
+  "title": "Reading the periodic table",
+  "short": "Reading the periodic table",
+  "subtitle": "Period and main group, step by step",
+  "scenes": [
+    {
+      "title": "Rows are called periods",
+      "text": "<p>The periodic table has <b>7 rows</b>. Each row is called a <b>period</b>.</p><p>You read it like a book: from left to right, row by row. Each element has one more proton than the element before it.</p>"
+    },
+    {
+      "title": "Period = number of shells",
+      "text": "<p><b>Lithium</b>, <b>sodium</b> and <b>potassium</b> sit one below the other, in periods 2, 3 and 4.</p><p>With each period, <b>one more shell</b> is added: lithium has 2 shells, sodium 3 and potassium 4.</p><p class=\"hint\">So the period number tells you how many shells an atom has.</p>"
+    },
+    {
+      "title": "Columns are called groups",
+      "text": "<p>The vertical columns are called <b>groups</b>.</p><p>The important ones are the <b>8 main groups</b>, numbered I to VIII. The narrow columns in the middle are called <b>transition groups</b>. We won't look at those here.</p>"
+    },
+    {
+      "title": "Main group = outer electrons",
+      "text": "<p>Let's go through <b>period 2</b> from left to right. With each step, <b>one more outer electron</b> is added.</p><p>Lithium in main group I has 1 outer electron, carbon in main group IV has 4, neon in main group VIII has 8.</p><p class=\"hint\">The main group number tells you how many electrons sit on the outermost shell.</p>"
+    },
+    {
+      "title": "A group is a family",
+      "text": "<p>Lithium, sodium and potassium have different numbers of shells, but they all have <b>exactly 1 outer electron</b>.</p><p>When elements react, it's the outer electrons that matter. That's why elements in the same group behave <b>in a similar way</b>, like brothers and sisters. These three are <b>alkali metals</b>: they are very keen to give away their single outer electron.</p>"
+    },
+    {
+      "title": "Key rule",
+      "text": "<p><b>Period (row) = number of shells</b></p><p><b>Main group (column) = number of outer electrons</b></p><p>Example, chlorine: period 3, so 3 shells. Main group VII, so 7 outer electrons.</p><p class=\"hint\">Helium is an exception: it has only 2 outer electrons, but it is in main group VIII. Its only shell is already full with 2, just like the other noble gases.</p>"
+    }
+  ],
+  "labels": {
+    "readLikeBook": "Read it like a book: left to right, row by row",
+    "period": "Period {n}",
+    "shells": "{n} shells",
+    "mainGroupsNote": "Main groups I to VIII · transition groups in the middle",
+    "mainGroupOuterOne": "Main group {group}: 1 outer electron",
+    "mainGroupOuterMany": "Main group {group}: {n} outer electrons",
+    "oneOuterElectron": "1 outer electron",
+    "alkaliMetals": "Main group I: the alkali metals",
+    "mainGroup": "Main group {group}",
+    "periodShells": "Period {n}  →  {n} shells",
+    "mainGroupOuter": "Main group {group}  →  {n} outer electrons"
+  }
+}

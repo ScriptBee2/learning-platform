@@ -1,0 +1,35 @@
+{
+  "title": "Binomial formulas",
+  "short": "Binomial formulas",
+  "subtitle": "Explained with areas, step by step",
+  "scenes": [
+    {
+      "title": "Your three tools",
+      "text": "<p>There are <b>three binomial formulas</b>. Think of them as <b>three tools</b> you need again and again.</p><p>With them you can expand brackets in a flash – and, the other way round, spot how to <b>split a term back into brackets</b>.</p><p class=\"hint\">The next steps show <b>why</b> each formula is true – with areas instead of just letters.</p>"
+    },
+    {
+      "title": "1st formula: (a + b)²",
+      "text": "<p>Imagine a square with side length <b>(a + b)</b>. If you split it with one horizontal and one vertical line, you get <b>4 parts</b>.</p><p>① top left: <b>a²</b><br>② top right: <b>ab</b><br>③ bottom left: <b>ab</b><br>④ bottom right: <b>b²</b></p><p>So the total area is <b>a² + 2ab + b²</b>.</p>"
+    },
+    {
+      "title": "2nd formula: (a − b)²",
+      "text": "<p>Now we take an a×a square and <b>cut a b×b piece out of the corner</b>.</p><p>What's left? An odd-shaped piece that we split into <b>three parts</b>:</p><p>① the <b>(a−b)²</b> piece (blue)<br>② two strips of <b>ab</b> each (red, they get subtracted)<br>③ the b² corner gets subtracted twice → add it back once (+b²)</p><p>Result: <b>a² − 2ab + b²</b>.</p><p class=\"hint\">The <b>+b²</b> at the end surprises lots of people. It's there because otherwise the b² corner would be taken away twice.</p>"
+    },
+    {
+      "title": "3rd formula: (a + b)(a − b)",
+      "text": "<p>Another a×a square. This time we cut away the <b>b×b corner</b> at the bottom right.</p><p>The piece that's left has an area of <b>a² − b²</b>.</p><p>You can rearrange it into a rectangle: <b>(a − b) × a</b> plus a strip <b>b × (a − b)</b> = <b>(a − b)(a + b)</b>.</p><p class=\"hint\">That's why the middle term always cancels out: the <b>+ab</b> and the <b>−ab</b> disappear when you expand the brackets.</p>"
+    },
+    {
+      "title": "Check with numbers",
+      "text": "<p>Don't believe the formulas? Then check them! We put in <b>a = 3</b> and <b>b = 4</b>.</p><p><b>Directly:</b> 3 + 4 = 7, and 7² = 49.<br><b>With the formula:</b> 3² + 2·3·4 + 4² = 9 + 24 + 16 = 49.</p><p>Both ways give <b>49</b>. So the formula really works.</p><p class=\"hint\">Remember: in (a − b)² only the <b>middle term is negative</b> (−2ab) – the <b>+b²</b> at the end stays plus.</p>"
+    }
+  ],
+  "labels": {
+    "tagExpand": "for expanding brackets",
+    "tagMinus": "with a minus in the bracket",
+    "tagFactorise": "for factorising",
+    "directly": "Work it out directly",
+    "withFormula": "With the formula",
+    "bothWays": "Both ways give {n} ✓"
+  }
+}

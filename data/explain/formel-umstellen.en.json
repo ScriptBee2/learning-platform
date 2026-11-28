@@ -1,0 +1,37 @@
+{
+  "title": "Rearranging a formula",
+  "short": "Rearranging a formula",
+  "subtitle": "Solving for x, step by step",
+  "scenes": [
+    {
+      "title": "The idea: three magnet strengths",
+      "text": "<p>Imagine the parts of a formula as <b>metal plates</b> held in place by <b>magnets</b> of different strengths. The goal is to free the <b>x</b> you're looking for.</p><p>① <b>+ and −</b> are <b>weak magnets</b> – just pull them off.<br>② <b>· and ÷</b> are <b>strong magnets</b> – they only come off once nothing else is attached.<br>③ <b>Brackets, fractions, roots</b> are an <b>armoured casing</b> – only crack it open once it's exposed.</p><p class=\"hint\">The order follows naturally: first the weak magnets, then the strong ones, the casing last.</p>"
+    },
+    {
+      "title": "Dividing out the factor",
+      "text": "<p>In front of the x there's a <b>factor</b> (here the 5) – a <b>strong magnet</b>. You release it by <b>dividing by 5</b> – on both sides.</p><p>On the left only <b>x</b> is left, on the right you work out <b>30 ÷ 5 = 6</b>.</p>"
+    },
+    {
+      "title": "Variable in the denominator",
+      "text": "<p>If the x is <b>below the fraction line</b>, it's stuck in the <b>casing</b>. Get it out first: <b>multiply by x</b> on both sides.</p><p>Now it's a normal factor – <b>divide by y</b>, and x stands on its own.</p><p class=\"hint\">Two steps: first get it out of the denominator, then get it on its own.</p>"
+    },
+    {
+      "title": "x appears twice",
+      "text": "<p>If x is in <b>more than one term</b>, first bring them all to <b>one side</b> (here: − b·x).</p><p>The trick: <b>factor out x</b>. Then x only appears <b>once</b> and you can divide by the bracket.</p><p class=\"hint\">Factoring out is the key step here – without it you can't get x on its own.</p>"
+    },
+    {
+      "title": "Tricky example: everything together",
+      "text": "<p>Here x appears <b>twice</b> – once on top and once in the denominator. We need all the tricks, one after another:</p><p>① <b>multiply by (x + n)</b> – undo the fraction (casing)<br>② <b>expand the brackets</b><br>③ <b>− m·x</b> – all the x terms to one side<br>④ <b>factor out x</b><br>⑤ <b>divide by (1 − m)</b></p><p class=\"hint\">Exactly in this order: first crack the casing, then collect the x terms, factor out, divide.</p>"
+    }
+  ],
+  "labels": {
+    "weak": "weak",
+    "weakHint": "just pull it off",
+    "strong": "strong",
+    "strongHint": "only comes off once x is free",
+    "strongOps": "·  ÷",
+    "case": "casing",
+    "caseHint": "crack it open last",
+    "divideBy": "÷ {d}"
+  }
+}

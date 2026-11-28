@@ -18,7 +18,9 @@ let server, browser, page;
 
 before(async () => {
   const catalog = JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/catalog.json"), "utf8"));
-  catalog.module.find(modul => modul.id === DRAFT_MODUL).draft = true;
+  const draftModul = catalog.module.find(modul => modul.id === DRAFT_MODUL);
+  draftModul.draft = true;
+  draftModul.sprachen = ["de"];
   server = await startStaticServer({
     overrides: { "/profiles/": path.join(REPO_ROOT, "tests/fixtures/profiles") },
     files: { "/data/catalog.json": JSON.stringify(catalog) }
@@ -172,14 +174,33 @@ test("a custom page links back to its hub with the profile ID and runs its quiz"
   assertNoErrors();
 });
 
-test("an English profile gets the English interface, while untranslated content stays German", async () => {
+test("an English profile gets English interface, content and explanations", async () => {
   await visit(`?${ENGLISH_STUDENT}`, CARDS_READY);
   assert.equal(await page.evaluate("document.documentElement.lang"), "en");
   assert.deepEqual(await texts(".hero__title"), ["My Learning Centre"]);
   assert.deepEqual(await cardTitles(), ["Maths"]);
-  await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${ENGLISH_STUDENT}`, THEMA_READY);
+  await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${ENGLISH_STUDENT}#binomische-formeln`, "document.getElementById('explOverlay')?.hidden === false");
   assert.deepEqual(await texts(".panel__title"), ["Flashcards", "Exercises"]);
-  assert.equal((await texts(".rule-section__title"))[0], "Rechenregeln");
+  assert.equal((await texts(".rule-section__title"))[0], "Rules of arithmetic");
+  assert.deepEqual(await texts("#explTitle"), ["Binomial formulas"]);
+  assertNoErrors();
+});
+
+test("content missing in the requested language falls back to German under an English interface", async () => {
+  await visit(`html/page.html?view=thema&modul=${DRAFT_MODUL}&id=${TEACHER}&lang=en`, THEMA_READY);
+  assert.deepEqual(await texts(".panel__title"), ["Flashcards", "Exercises"]);
+  assert.equal((await texts(".rule-section__title"))[0], "Ausklammern");
+  assertNoErrors();
+});
+
+test("custom pages and their explanations render completely in English", async () => {
+  await visit(`html/bindungsarten.html?id=${TEACHER}&lang=en`, PAGE_SHOWN);
+  assert.deepEqual(await texts(".topbar__title"), ["Types of bonds compared"]);
+  assert.deepEqual(await texts(".back"), ["← Back"]);
+  await page.click("#quizBtn");
+  assert.match((await texts("#quizCounter"))[0], /^Question 1 of 10/);
+  await visit(`html/periodensystem.html?id=${TEACHER}&lang=en#lewis`, "document.getElementById('explOverlay')?.hidden === false");
+  assert.deepEqual(await texts("#explTitle"), ["Lewis notation"]);
   assertNoErrors();
 });
 

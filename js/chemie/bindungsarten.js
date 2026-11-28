@@ -3,9 +3,9 @@ import { showTips, showResult } from "../core/mascot.js";
 import { shuffle } from "../core/random.js";
 import { isVisible } from "../core/profile.js";
 import { modulLink } from "../core/navigation.js";
+import { escapeHtml } from "../core/dom.js";
 
-function startBindungsarten({ session, content }) {
-  // ---------- Lernkarten ----------
+function startBindungsarten({ session, content, texts }) {
   const CARDS = content.karten.cards;
 
   const cardOverlay = document.getElementById("cardOverlay");
@@ -28,17 +28,17 @@ function startBindungsarten({ session, content }) {
       cardBody.innerHTML = c.body;
     } else {
       cardBody.classList.add("bigcard__body--covered");
-      cardBody.innerHTML = '<span class="bigcard__cover">Tippen zum Aufdecken</span>';
+      cardBody.innerHTML = '<span class="bigcard__cover">' + escapeHtml(texts("card.cover")) + "</span>";
     }
 
     if (practice) {
       cardCounter.hidden = false;
-      cardCounter.textContent = "Karte " + (cardIdx + 1) + " von " + CARDS.length;
+      cardCounter.textContent = texts("card.counter", { n: cardIdx + 1, total: CARDS.length });
       if (!revealed) {
         cardAction.hidden = true;
       } else {
         cardAction.hidden = false;
-        cardAction.textContent = (cardIdx + 1 < CARDS.length) ? "Weiter" : "Fertig";
+        cardAction.textContent = (cardIdx + 1 < CARDS.length) ? texts("next") : session.t("common.finish");
       }
     } else {
       cardCounter.hidden = true;
@@ -76,11 +76,10 @@ function startBindungsarten({ session, content }) {
   cardClose.addEventListener("click", function (e) { e.stopPropagation(); closeCard(); });
   cardOverlay.addEventListener("click", function (e) { if (e.target === cardOverlay) closeCard(); });
 
-  // ---------- Quiz ----------
   const KINDS = {
-    ion:    { label: "Ionenbindung",  color: "var(--blue)" },
-    atom:   { label: "Atombindung",   color: "var(--cyan)" },
-    metall: { label: "Metallbindung", color: "var(--yellow)" }
+    ion:    { label: texts("kind.ion"),    color: "var(--blue)" },
+    atom:   { label: texts("kind.atom"),   color: "var(--cyan)" },
+    metall: { label: texts("kind.metall"), color: "var(--yellow)" }
   };
   const QUIZ_LEN = 10;
   let ALL_QUESTIONS = [];
@@ -97,6 +96,9 @@ function startBindungsarten({ session, content }) {
 
   let quizSet = [], qIdx = 0, score = 0, answered = false;
 
+  function renderCounter() {
+    quizCounter.textContent = texts("quiz.counter", { n: qIdx + 1, total: quizSet.length, score });
+  }
 
   function startQuiz() {
     quizSet = shuffle(ALL_QUESTIONS).slice(0, QUIZ_LEN);
@@ -110,7 +112,7 @@ function startBindungsarten({ session, content }) {
   function renderQuestion() {
     answered = false;
     const item = quizSet[qIdx];
-    quizCounter.textContent = "Frage " + (qIdx + 1) + " von " + quizSet.length + "  ·  " + score + " richtig";
+    renderCounter();
     quizPrompt.textContent = item.q;
     quizFeedback.textContent = "";
     quizFeedback.className = "quiz__feedback";
@@ -139,16 +141,16 @@ function startBindungsarten({ session, content }) {
     });
     if (key === item.a) {
       score++;
-      quizFeedback.textContent = "Richtig! " + item.note;
+      quizFeedback.textContent = texts("quiz.correct", { note: item.note });
       quizFeedback.classList.add("quiz__feedback--ok");
     } else {
       btn.classList.add("quiz__opt--wrong");
-      quizFeedback.textContent = "Richtig wäre: " + KINDS[item.a].label + ". " + item.note;
+      quizFeedback.textContent = texts("quiz.wrong", { label: KINDS[item.a].label, note: item.note });
       quizFeedback.classList.add("quiz__feedback--no");
     }
-    quizCounter.textContent = "Frage " + (qIdx + 1) + " von " + quizSet.length + "  ·  " + score + " richtig";
+    renderCounter();
     quizNext.hidden = false;
-    quizNext.textContent = (qIdx + 1 < quizSet.length) ? "Weiter" : "Ergebnis";
+    quizNext.textContent = (qIdx + 1 < quizSet.length) ? texts("next") : texts("quiz.result");
   }
 
   function nextQuestion() {
@@ -156,7 +158,7 @@ function startBindungsarten({ session, content }) {
     else {
       quizStage.hidden = true;
       quizResult.hidden = false;
-      quizScore.textContent = score + " von " + quizSet.length + " richtig";
+      quizScore.textContent = texts("quiz.score", { score, total: quizSet.length });
       showResult(document.getElementById("hamsterContainer"), score, quizSet.length, session.t);
     }
   }

@@ -845,7 +845,7 @@
       "answer": "Zinn",
       "wrongs": [
         "Scandium",
-        "Stronium",
+        "Strontium",
         "Silber"
       ],
       "note": "Sn = Zinn (lat. Stannum), Ordnungszahl 50."
@@ -856,7 +856,7 @@
       "wrongs": [
         "Wasserstoff",
         "Wismut",
-        "Wolfram"
+        "Vanadium"
       ],
       "note": "W = Wolfram, Ordnungszahl 74."
     },
