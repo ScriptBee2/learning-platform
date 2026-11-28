@@ -185,6 +185,12 @@ function startBindungsarten({ session, content }) {
   }
 
   showTips(content.tipps.tips, session.profile.maskottchen, session.t);
+  return {
+    close() {
+      closeCard();
+      closeQuiz();
+    }
+  };
 }
 
 await runCustomPage("chemie-sek2-bindungsarten", startBindungsarten);

@@ -1,7 +1,6 @@
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
-import os from "node:os";
 import path from "node:path";
 import { startStaticServer, REPO_ROOT } from "../harness/static-server.js";
 import { launchBrowser } from "../harness/browser.js";
@@ -15,19 +14,14 @@ const THEMA_READY = "document.querySelector('.card-chip')";
 const CARDS_READY = "document.querySelector('.choice')";
 const PAGE_SHOWN = "document.body.hidden === false";
 
-let server, browser, page, fixtureDir;
+let server, browser, page;
 
 before(async () => {
-  fixtureDir = await fs.mkdtemp(path.join(os.tmpdir(), "learning-platform-catalog-"));
   const catalog = JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/catalog.json"), "utf8"));
   catalog.module.find(modul => modul.id === DRAFT_MODUL).draft = true;
-  const catalogFile = path.join(fixtureDir, "catalog.json");
-  await fs.writeFile(catalogFile, JSON.stringify(catalog));
   server = await startStaticServer({
-    overrides: {
-      "/profiles/": path.join(REPO_ROOT, "tests/fixtures/profiles"),
-      "/data/catalog.json": catalogFile
-    }
+    overrides: { "/profiles/": path.join(REPO_ROOT, "tests/fixtures/profiles") },
+    files: { "/data/catalog.json": JSON.stringify(catalog) }
   });
   browser = await launchBrowser();
   page = browser.page;
@@ -36,7 +30,6 @@ before(async () => {
 after(async () => {
   await browser.close();
   await server.close();
-  await fs.rm(fixtureDir, { recursive: true, force: true });
 });
 
 async function visit(pathAndQuery, readyExpression) {
@@ -193,7 +186,7 @@ test("an English profile gets the English interface, while untranslated content 
 test("switching explainer scenes mid-animation stops the old scene without errors", async () => {
   await visit(`html/periodensystem.html?id=${TEACHER}#perioden`, "document.getElementById('explOverlay')?.hidden === false");
   for (const button of ["#explNext", "#explNext", "#explNext", "#explAgain"]) await page.click(button);
-  await new Promise(resolve => setTimeout(resolve, 1000));
+  await page.waitFor("document.getElementById('explStage').childElementCount > 0");
   assert.match((await texts("#explStepNo"))[0], /^Schritt 4 von \d+$/);
   assertNoErrors();
 });
@@ -205,10 +198,7 @@ test("an explainer deep link also opens on a topic page", async () => {
 });
 
 test("when the catalog cannot be loaded, the page says so in both languages instead of staying blank", async () => {
-  const brokenDir = await fs.mkdtemp(path.join(os.tmpdir(), "learning-platform-broken-"));
-  const brokenCatalog = path.join(brokenDir, "catalog.json");
-  await fs.writeFile(brokenCatalog, "{ not json");
-  const brokenServer = await startStaticServer({ overrides: { "/data/catalog.json": brokenCatalog } });
+  const brokenServer = await startStaticServer({ files: { "/data/catalog.json": "{ not json" } });
   try {
     await page.goto(brokenServer.url(`index.html?${TEACHER}`));
     await page.waitFor(HERO_READY);
@@ -218,6 +208,5 @@ test("when the catalog cannot be loaded, the page says so in both languages inst
     assert.match(page.errors[0], /SyntaxError/);
   } finally {
     await brokenServer.close();
-    await fs.rm(brokenDir, { recursive: true, force: true });
   }
 });

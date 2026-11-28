@@ -19,10 +19,10 @@ export function showTips(tips, maskottchen, t) {
 const TALK_MS = 2600;
 const CALM_LOOP = ["idleCalm", "idleLook"];
 
-export function createNarrator(container, { talking }) {
+export function createNarrator(container) {
   const stage = document.createElement("div");
   container.appendChild(stage);
-  const hamster = window.Hamster.create(stage, { clip: talking ? "tipTalk" : "idleCalm" });
+  const hamster = window.Hamster.create(stage, { clip: "idleCalm" });
   let calmTimer = null;
 
   const calm = () => {
@@ -34,7 +34,6 @@ export function createNarrator(container, { talking }) {
     hamster.setLoop("tipTalk");
     calmTimer = setTimeout(calm, TALK_MS);
   };
-  if (talking) calmTimer = setTimeout(calm, TALK_MS);
 
   return {
     talk,

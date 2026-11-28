@@ -24,9 +24,14 @@ function resolveFile(urlPath, overrides) {
   return path.join(REPO_ROOT, urlPath);
 }
 
-export async function startStaticServer({ overrides = {} } = {}) {
+export async function startStaticServer({ overrides = {}, files = {} } = {}) {
   const server = http.createServer(async (request, response) => {
     const urlPath = decodeURIComponent(new URL(request.url, "http://localhost").pathname);
+    if (urlPath in files) {
+      response.writeHead(200, { "Content-Type": CONTENT_TYPES[path.extname(urlPath)] });
+      response.end(files[urlPath]);
+      return;
+    }
     const file = resolveFile(urlPath.endsWith("/") ? urlPath + "index.html" : urlPath, overrides);
     try {
       const body = await fs.readFile(file);

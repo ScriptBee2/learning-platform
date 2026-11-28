@@ -313,9 +313,6 @@ function startPeriodensystem({ session, content }) {
     if (e.key === "Escape" && !overlay.hidden) closeDetail();
   });
 
-  // Lernkarten in der Reihenfolge eines Lernwegs: Überblick → Tabelle lesen → Lewis → Oktettregel.
-  // cat = Akzentfarbe (teilt sich die Stoffgruppen-Farben). Knöpfe mit data-explain öffnen die
-  // Schritt-für-Schritt-Erklärung (js/engine/explainer.js, Inhalte in js/explain/).
   const FLASHCARDS = [
     { front: "Stoffgruppen", cat: "nichtmetall", back: legendHTML() },
     {
@@ -652,6 +649,14 @@ function startPeriodensystem({ session, content }) {
   });
 
   showTips(content.tipps.tips, session.profile.maskottchen, session.t);
+  return {
+    close() {
+      closeDetail();
+      closeCard();
+      closeQuiz();
+      bondOverlay.hidden = true;
+    }
+  };
 }
 
 await runCustomPage("chemie-sek2-periodensystem", startPeriodensystem);

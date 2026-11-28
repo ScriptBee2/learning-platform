@@ -7,10 +7,6 @@ import { loadExplanations, initExplainer, openFromHash } from "../engine/explain
 import { showWelcome, showUnavailable } from "./messages.js";
 import { runPage } from "./startup.js";
 
-function closePageDialogs() {
-  document.querySelectorAll(".overlay:not(#explOverlay)").forEach(overlay => { overlay.hidden = true; });
-}
-
 async function enter(modulId) {
   const session = await startSession(location.search);
   const modul = session.catalog.findModul(modulId);
@@ -28,7 +24,6 @@ async function enter(modulId) {
   const [content] = await Promise.all([loadModulContent(modul, pageSession.lang), loadExplanations(modul.explain)]);
   document.querySelector(".back").href = hubLink(session.catalog.findFach(modul.fach), pageSession);
   initSidebar(document.getElementById("sidebar"), document.getElementById("sidebarToggle"));
-  initExplainer(pageSession.t, closePageDialogs);
   return { session: pageSession, modul, content };
 }
 
@@ -36,7 +31,8 @@ export function runCustomPage(modulId, start) {
   return runPage(async () => {
     const page = await enter(modulId);
     if (!page) return;
-    start(page);
+    const dialogs = start(page);
+    initExplainer(page.session.t, dialogs.close);
     document.body.hidden = false;
     openFromHash();
   });

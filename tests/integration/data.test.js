@@ -42,6 +42,17 @@ test("every content file exists and parses in each of the module's languages", (
   for (const lang of catalog.start.sprachen) readJson(`data/content/start/tipps.${lang}.json`);
 });
 
+test("every flashcard without its own accent names a rule card section of its module", () => {
+  for (const modul of catalog.module.filter(candidate => contentNames(candidate).includes("lernkarten"))) {
+    for (const lang of modul.sprachen) {
+      const sectionIds = readJson(contentPath(modul, "regelkarten", lang)).sections.map(section => section.id);
+      for (const card of readJson(contentPath(modul, "lernkarten", lang)).cards) {
+        assert.ok(card.accent || sectionIds.includes(card.section), `${modul.id}: ${card.front}`);
+      }
+    }
+  }
+});
+
 test("every icon and explanation named in the catalog exists", () => {
   for (const entry of [...catalog.faecher, ...catalog.module]) assert.ok(exists(entry.icon), entry.icon);
   for (const modul of catalog.module) {

@@ -42,7 +42,7 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 - Texte für die Oberfläche (`titel`, `text`, `seitentitel`) sind Objekte je Sprache. Fehlt eine Sprache, gilt `standardSprache`.
 - `sprachen` eines Moduls: in welchen Sprachen Inhaltsdateien existieren. Die erste ist der Ersatz, wenn die gewünschte fehlt.
 - `typen`: Reihenfolge = Reihenfolge auf der Seite. `slot` ist `main` (Hauptfläche) oder `aside` (Seitenleiste). `tipps` hat keinen Slot.
-- Typ `custom`: `{ "typ": "custom", "href": "html/<thema>.html", "inhalte": ["quiz", "tipps"] }`. Die Seite startet mit `runCustomPage("<modul-id>", start)`: Profil prüfen, die genannten Inhaltsdateien laden, dann `start({ session, modul, content })`. Sie zeigt sich ganz in der Inhaltssprache.
+- Typ `custom`: `{ "typ": "custom", "href": "html/<thema>.html", "inhalte": ["quiz", "tipps"] }`. Die Seite startet mit `runCustomPage("<modul-id>", start)`: Profil prüfen, die genannten Inhaltsdateien laden, dann `start({ session, modul, content })`, das `{ close }` für die eigenen Dialoge zurückgibt. Sie zeigt sich ganz in der Inhaltssprache.
 
 ## Profile: `profiles/<id>.json`
 

@@ -183,7 +183,7 @@ export function mount(slot, data, ctx) {
     stage.hidden = true;
     solutionStage.hidden = false;
     stepPromptEl.innerHTML = MathTex.big(task.q);
-    if (!narrator) narrator = createNarrator(hamsterEl, { talking: true });
+    if (!narrator) narrator = createNarrator(hamsterEl);
     showStep(0);
     stepPrevBtn.focus();
   }

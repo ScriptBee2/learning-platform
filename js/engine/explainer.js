@@ -148,7 +148,7 @@ function open(id) {
   current = explanations[id];
   build();
   ui.overlay.hidden = false;
-  if (!narrator) narrator = createNarrator(ui.narrator, { talking: false });
+  if (!narrator) narrator = createNarrator(ui.narrator);
   show(0);
   ui.dialog.scrollTop = 0;
   ui.next.focus({ preventScroll: true });

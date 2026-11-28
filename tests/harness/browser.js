@@ -28,6 +28,7 @@ function connect(webSocketUrl) {
   const socket = new WebSocket(webSocketUrl);
   const pending = new Map();
   const listeners = [];
+  const closeListeners = [];
   let nextId = 1;
   socket.addEventListener("message", event => {
     const message = JSON.parse(event.data);
@@ -43,6 +44,7 @@ function connect(webSocketUrl) {
   socket.addEventListener("close", () => {
     for (const { reject } of pending.values()) reject(new Error("DevTools connection closed"));
     pending.clear();
+    closeListeners.forEach(listener => listener());
   });
   return new Promise((resolve, reject) => {
     socket.addEventListener("error", reject);
@@ -53,6 +55,7 @@ function connect(webSocketUrl) {
         socket.send(JSON.stringify({ id, method, params }));
       }),
       on: listener => listeners.push(listener),
+      onClose: listener => closeListeners.push(listener),
       close: () => socket.close()
     }));
   });
@@ -74,12 +77,13 @@ function describeError(message) {
 
 function createPage(client) {
   const errors = [];
-  let loaded = null;
+  let pendingLoad = null;
   client.on(message => {
     const error = describeError(message);
     if (error) errors.push(error);
-    if (message.method === "Page.loadEventFired" && loaded) loaded();
+    if (message.method === "Page.loadEventFired" && pendingLoad) pendingLoad.resolve();
   });
+  client.onClose(() => pendingLoad?.reject(new Error("DevTools connection closed")));
 
   const evaluate = async expression => {
     const { result, exceptionDetails } = await client.send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
@@ -92,7 +96,7 @@ function createPage(client) {
     evaluate,
     async goto(url) {
       errors.length = 0;
-      const load = new Promise(resolve => { loaded = resolve; });
+      const load = new Promise((resolve, reject) => { pendingLoad = { resolve, reject }; });
       const { errorText } = await client.send("Page.navigate", { url });
       if (errorText) throw new Error(`Navigation to ${url} failed: ${errorText}`);
       await load;
@@ -125,7 +129,7 @@ export async function launchBrowser() {
     page: createPage(client),
     async close() {
       client.close();
-      if (chrome.exitCode === null) {
+      if (chrome.exitCode === null && chrome.signalCode === null) {
         const exited = new Promise(resolve => chrome.once("exit", resolve));
         chrome.kill();
         await exited;
