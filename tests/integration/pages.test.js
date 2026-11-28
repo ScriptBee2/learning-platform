@@ -189,3 +189,35 @@ test("an English profile gets the English interface, while untranslated content 
   assert.equal((await texts(".rule-section__title"))[0], "Rechenregeln");
   assertNoErrors();
 });
+
+test("switching explainer scenes mid-animation stops the old scene without errors", async () => {
+  await visit(`html/periodensystem.html?id=${TEACHER}#perioden`, "document.getElementById('explOverlay')?.hidden === false");
+  for (const button of ["#explNext", "#explNext", "#explNext", "#explAgain"]) await page.click(button);
+  await new Promise(resolve => setTimeout(resolve, 1000));
+  assert.match((await texts("#explStepNo"))[0], /^Schritt 4 von \d+$/);
+  assertNoErrors();
+});
+
+test("an explainer deep link also opens on a topic page", async () => {
+  await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${STUDENT}#binomische-formeln`, "document.getElementById('explOverlay')?.hidden === false");
+  assert.deepEqual(await texts("#explTitle"), ["Binomische Formeln"]);
+  assertNoErrors();
+});
+
+test("when the catalog cannot be loaded, the page says so in both languages instead of staying blank", async () => {
+  const brokenDir = await fs.mkdtemp(path.join(os.tmpdir(), "learning-platform-broken-"));
+  const brokenCatalog = path.join(brokenDir, "catalog.json");
+  await fs.writeFile(brokenCatalog, "{ not json");
+  const brokenServer = await startStaticServer({ overrides: { "/data/catalog.json": brokenCatalog } });
+  try {
+    await page.goto(brokenServer.url(`index.html?${TEACHER}`));
+    await page.waitFor(HERO_READY);
+    assert.match((await texts(".hero__subtitle"))[0], /^Die Seite konnte nicht geladen werden\..*The page could not be loaded\./);
+    assert.equal(await page.evaluate("document.body.hidden"), false);
+    assert.equal(page.errors.length, 1);
+    assert.match(page.errors[0], /SyntaxError/);
+  } finally {
+    await brokenServer.close();
+    await fs.rm(brokenDir, { recursive: true, force: true });
+  }
+});

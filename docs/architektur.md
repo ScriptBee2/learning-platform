@@ -76,6 +76,7 @@ Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (sc
 - **Sprachwahl:** `?lang=` in der URL, sonst `sprache` im Profil, sonst `standardSprache`.
 - **Inhalte:** pro Sprache eine Datei. Fehlt die Übersetzung, kommt der Inhalt in der ersten Sprache des Moduls, die Oberfläche bleibt in der gewählten Sprache.
 - Neue Sprache: in `catalog.sprachen` eintragen, `data/i18n/<sprache>.json` anlegen, Inhalte nach und nach übersetzen und in `sprachen` des Moduls ergänzen.
+- **Noch ohne Übersetzungsweg** (nur Deutsch): Texte der Schritt-für-Schritt-Erklärungen (`js/explain/*.js`), das HTML der eigenen Chemie-Seiten samt Lernkarten des Periodensystems, die Elementnamen (`js/chemie/elements.js`). Eigene Seiten erscheinen deshalb immer in ihrer Inhaltssprache.
 
 ## Tests
 
