@@ -249,6 +249,26 @@ test("the exercise solution and the explainer use the profile's mascot as narrat
   assertNoErrors();
 });
 
+function boxSizes(slot, stage) {
+  return page.evaluate(`[${JSON.stringify(slot)}, ${JSON.stringify(slot + " ." + stage)}].map(selector => {
+    const node = document.querySelector(selector);
+    return [node.offsetWidth, node.offsetHeight];
+  })`);
+}
+
+test("the narrator fills its 64 px slot for both mascots", async () => {
+  for (const [id, stage] of [[TEACHER, "nacho-stage"], [STUDENT, "hamster-stage"]]) {
+    await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${id}#binomische-formeln`, `document.querySelector('#explNarrator .${stage} svg')`);
+    assert.deepEqual(await boxSizes("#explNarrator", stage), [[64, 64], [64, 64]]);
+    await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${id}`, THEMA_READY);
+    await page.click("#uebBtn");
+    await page.click("#uebSolutionBtn");
+    await page.waitFor(`document.querySelector('#uebNarrator .${stage} svg')`);
+    assert.deepEqual(await boxSizes("#uebNarrator", stage), [[64, 64], [64, 64]]);
+  }
+  assertNoErrors();
+});
+
 test("finishing an exercise set shows the result with the profile's mascot", async () => {
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${TEACHER}`, THEMA_READY);
   await page.click("#uebBtn");
