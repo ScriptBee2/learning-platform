@@ -50,18 +50,17 @@ export async function renderThema(session, modulId) {
     return;
   }
 
-  const content = await loadContent(modul, contentLanguage(modul, session.lang));
+  const [content] = await Promise.all([
+    loadContent(modul, contentLanguage(modul, session.lang)),
+    loadExplanations(modul.explain)
+  ]);
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
   const slots = renderShell(session, modul, catalog.findFach(modul.fach), withSidebar);
   if (withSidebar) initSidebar(document.getElementById("sidebar"), document.querySelector(".sidebar__toggle"));
+  if (modul.explain.length > 0) initExplainer(t);
 
   for (const entry of modul.typen) {
     ENGINES[entry.typ].mount(slots[entry.slot] ?? null, content[entry.typ], { t, profile, modul, typ: entry, content });
   }
-
-  if (modul.explain.length > 0) {
-    await loadExplanations(modul.explain);
-    initExplainer(t);
-    openFromHash();
-  }
+  openFromHash();
 }

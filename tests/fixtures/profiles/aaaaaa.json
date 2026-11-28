@@ -1,0 +1,5 @@
+{
+  "module": ["*"],
+  "sprache": "de",
+  "maskottchen": { "typ": "hamster", "name": "Testi" }
+}
