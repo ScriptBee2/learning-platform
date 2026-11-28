@@ -1,0 +1,1034 @@
+{
+  "questions": [
+    {
+      "prompt": "Which element has the symbol <strong>H</strong>?",
+      "answer": "Hydrogen",
+      "wrongs": [
+        "Helium",
+        "Nitrogen",
+        "Oxygen"
+      ],
+      "note": "H = hydrogen, atomic number 1."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>He</strong>?",
+      "answer": "Helium",
+      "wrongs": [
+        "Hydrogen",
+        "Neon",
+        "Argon"
+      ],
+      "note": "He = helium, atomic number 2."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Li</strong>?",
+      "answer": "Lithium",
+      "wrongs": [
+        "Sodium",
+        "Potassium",
+        "Beryllium"
+      ],
+      "note": "Li = lithium, atomic number 3."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>C</strong>?",
+      "answer": "Carbon",
+      "wrongs": [
+        "Calcium",
+        "Cobalt",
+        "Chlorine"
+      ],
+      "note": "C = carbon, atomic number 6."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>N</strong>?",
+      "answer": "Nitrogen",
+      "wrongs": [
+        "Sodium",
+        "Neon",
+        "Nickel"
+      ],
+      "note": "N = nitrogen, atomic number 7."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>O</strong>?",
+      "answer": "Oxygen",
+      "wrongs": [
+        "Osmium",
+        "Ozone",
+        "Titanium"
+      ],
+      "note": "O = oxygen, atomic number 8."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>F</strong>?",
+      "answer": "Fluorine",
+      "wrongs": [
+        "Iron",
+        "Francium",
+        "Fermium"
+      ],
+      "note": "F = fluorine, atomic number 9."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Ne</strong>?",
+      "answer": "Neon",
+      "wrongs": [
+        "Neptunium",
+        "Nickel",
+        "Niobium"
+      ],
+      "note": "Ne = neon, atomic number 10."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Na</strong>?",
+      "answer": "Sodium",
+      "wrongs": [
+        "Neon",
+        "Nitrogen",
+        "Nickel"
+      ],
+      "note": "Na = sodium (Latin: natrium), atomic number 11."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Mg</strong>?",
+      "answer": "Magnesium",
+      "wrongs": [
+        "Manganese",
+        "Molybdenum",
+        "Meitnerium"
+      ],
+      "note": "Mg = magnesium, atomic number 12."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Al</strong>?",
+      "answer": "Aluminium",
+      "wrongs": [
+        "Argon",
+        "Actinium",
+        "Americium"
+      ],
+      "note": "Al = aluminium, atomic number 13."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Si</strong>?",
+      "answer": "Silicon",
+      "wrongs": [
+        "Silver",
+        "Sulfur",
+        "Scandium"
+      ],
+      "note": "Si = silicon, atomic number 14."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>P</strong>?",
+      "answer": "Phosphorus",
+      "wrongs": [
+        "Platinum",
+        "Palladium",
+        "Polonium"
+      ],
+      "note": "P = phosphorus, atomic number 15."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>S</strong>?",
+      "answer": "Sulfur",
+      "wrongs": [
+        "Silver",
+        "Silicon",
+        "Scandium"
+      ],
+      "note": "S = sulfur, atomic number 16."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Cl</strong>?",
+      "answer": "Chlorine",
+      "wrongs": [
+        "Cobalt",
+        "Calcium",
+        "Chromium"
+      ],
+      "note": "Cl = chlorine, atomic number 17."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Ar</strong>?",
+      "answer": "Argon",
+      "wrongs": [
+        "Arsenic",
+        "Aluminium",
+        "Actinium"
+      ],
+      "note": "Ar = argon, atomic number 18."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>K</strong>?",
+      "answer": "Potassium",
+      "wrongs": [
+        "Carbon",
+        "Krypton",
+        "Calcium"
+      ],
+      "note": "K = potassium (Latin: kalium), atomic number 19."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Ca</strong>?",
+      "answer": "Calcium",
+      "wrongs": [
+        "Cobalt",
+        "Cadmium",
+        "Caesium"
+      ],
+      "note": "Ca = calcium, atomic number 20."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Fe</strong>?",
+      "answer": "Iron",
+      "wrongs": [
+        "Fermium",
+        "Francium",
+        "Fluorine"
+      ],
+      "note": "Fe = iron (Latin: ferrum), atomic number 26."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Cu</strong>?",
+      "answer": "Copper",
+      "wrongs": [
+        "Cobalt",
+        "Curium",
+        "Californium"
+      ],
+      "note": "Cu = copper (Latin: cuprum), atomic number 29."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Zn</strong>?",
+      "answer": "Zinc",
+      "wrongs": [
+        "Zirconium",
+        "Tin",
+        "Germanium"
+      ],
+      "note": "Zn = zinc, atomic number 30."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Br</strong>?",
+      "answer": "Bromine",
+      "wrongs": [
+        "Beryllium",
+        "Bismuth",
+        "Boron"
+      ],
+      "note": "Br = bromine, atomic number 35."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Ag</strong>?",
+      "answer": "Silver",
+      "wrongs": [
+        "Silicon",
+        "Sulfur",
+        "Argon"
+      ],
+      "note": "Ag = silver (Latin: argentum), atomic number 47."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>I</strong>?",
+      "answer": "Iodine",
+      "wrongs": [
+        "Iridium",
+        "Indium",
+        "Iron"
+      ],
+      "note": "I = iodine, atomic number 53."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Au</strong>?",
+      "answer": "Gold",
+      "wrongs": [
+        "Gallium",
+        "Germanium",
+        "Gadolinium"
+      ],
+      "note": "Au = gold (Latin: aurum), atomic number 79."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Hg</strong>?",
+      "answer": "Mercury",
+      "wrongs": [
+        "Hafnium",
+        "Holmium",
+        "Hassium"
+      ],
+      "note": "Hg = mercury (Latin: hydrargyrum), atomic number 80."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Pb</strong>?",
+      "answer": "Lead",
+      "wrongs": [
+        "Platinum",
+        "Palladium",
+        "Polonium"
+      ],
+      "note": "Pb = lead (Latin: plumbum), atomic number 82."
+    },
+    {
+      "prompt": "What is the symbol for <strong>hydrogen</strong>?",
+      "answer": "H",
+      "wrongs": [
+        "He",
+        "Hy",
+        "Ho"
+      ],
+      "note": "Hydrogen = H, atomic number 1."
+    },
+    {
+      "prompt": "What is the symbol for <strong>oxygen</strong>?",
+      "answer": "O",
+      "wrongs": [
+        "Ox",
+        "Os",
+        "Or"
+      ],
+      "note": "Oxygen = O, atomic number 8."
+    },
+    {
+      "prompt": "What is the symbol for <strong>nitrogen</strong>?",
+      "answer": "N",
+      "wrongs": [
+        "Nt",
+        "Ni",
+        "No"
+      ],
+      "note": "Nitrogen = N, atomic number 7."
+    },
+    {
+      "prompt": "What is the symbol for <strong>sodium</strong>?",
+      "answer": "Na",
+      "wrongs": [
+        "So",
+        "S",
+        "N"
+      ],
+      "note": "Sodium = Na (Latin: natrium), atomic number 11."
+    },
+    {
+      "prompt": "What is the symbol for <strong>potassium</strong>?",
+      "answer": "K",
+      "wrongs": [
+        "Po",
+        "P",
+        "Pt"
+      ],
+      "note": "Potassium = K (Latin: kalium), atomic number 19."
+    },
+    {
+      "prompt": "What is the symbol for <strong>iron</strong>?",
+      "answer": "Fe",
+      "wrongs": [
+        "Ir",
+        "I",
+        "In"
+      ],
+      "note": "Iron = Fe (Latin: ferrum), atomic number 26."
+    },
+    {
+      "prompt": "What is the symbol for <strong>copper</strong>?",
+      "answer": "Cu",
+      "wrongs": [
+        "Co",
+        "Cp",
+        "Cr"
+      ],
+      "note": "Copper = Cu (Latin: cuprum), atomic number 29."
+    },
+    {
+      "prompt": "What is the symbol for <strong>silver</strong>?",
+      "answer": "Ag",
+      "wrongs": [
+        "Si",
+        "Sv",
+        "Sl"
+      ],
+      "note": "Silver = Ag (Latin: argentum), atomic number 47."
+    },
+    {
+      "prompt": "What is the symbol for <strong>gold</strong>?",
+      "answer": "Au",
+      "wrongs": [
+        "Go",
+        "Gd",
+        "Ga"
+      ],
+      "note": "Gold = Au (Latin: aurum), atomic number 79."
+    },
+    {
+      "prompt": "What is the symbol for <strong>mercury</strong>?",
+      "answer": "Hg",
+      "wrongs": [
+        "Me",
+        "Hs",
+        "Hf"
+      ],
+      "note": "Mercury = Hg (Latin: hydrargyrum), atomic number 80."
+    },
+    {
+      "prompt": "What is the symbol for <strong>lead</strong>?",
+      "answer": "Pb",
+      "wrongs": [
+        "Le",
+        "Ld",
+        "Po"
+      ],
+      "note": "Lead = Pb (Latin: plumbum), atomic number 82."
+    },
+    {
+      "prompt": "What is the symbol for <strong>chlorine</strong>?",
+      "answer": "Cl",
+      "wrongs": [
+        "Ch",
+        "C",
+        "Co"
+      ],
+      "note": "Chlorine = Cl, atomic number 17."
+    },
+    {
+      "prompt": "What is the symbol for <strong>sulfur</strong>?",
+      "answer": "S",
+      "wrongs": [
+        "Su",
+        "Si",
+        "Sc"
+      ],
+      "note": "Sulfur = S, atomic number 16."
+    },
+    {
+      "prompt": "What is the symbol for <strong>phosphorus</strong>?",
+      "answer": "P",
+      "wrongs": [
+        "Ph",
+        "Po",
+        "Pt"
+      ],
+      "note": "Phosphorus = P, atomic number 15."
+    },
+    {
+      "prompt": "What is the symbol for <strong>calcium</strong>?",
+      "answer": "Ca",
+      "wrongs": [
+        "C",
+        "Co",
+        "Cs"
+      ],
+      "note": "Calcium = Ca, atomic number 20."
+    },
+    {
+      "prompt": "What is the symbol for <strong>magnesium</strong>?",
+      "answer": "Mg",
+      "wrongs": [
+        "Ma",
+        "Mn",
+        "Mo"
+      ],
+      "note": "Magnesium = Mg, atomic number 12."
+    },
+    {
+      "prompt": "What is the symbol for <strong>aluminium</strong>?",
+      "answer": "Al",
+      "wrongs": [
+        "Am",
+        "Ac",
+        "At"
+      ],
+      "note": "Aluminium = Al, atomic number 13."
+    },
+    {
+      "prompt": "What does <strong>Lewis notation</strong> show?",
+      "answer": "The valence electrons as dots",
+      "wrongs": [
+        "The protons in the nucleus",
+        "The number of shells",
+        "The atomic mass"
+      ],
+      "note": "It shows the outer electrons as dots around the symbol."
+    },
+    {
+      "prompt": "How is an electron pair shown in a <strong>Lewis structure with lines</strong>?",
+      "answer": "As a line",
+      "wrongs": [
+        "As a single dot",
+        "As a circle",
+        "As an arrow"
+      ],
+      "note": "Each electron pair = a line, each single electron = a dot."
+    },
+    {
+      "prompt": "What does the <strong>period</strong> (row in the periodic table) stand for?",
+      "answer": "Number of electron shells",
+      "wrongs": [
+        "Number of outer electrons",
+        "Number of protons",
+        "Atomic mass"
+      ],
+      "note": "The period gives the number of electron shells."
+    },
+    {
+      "prompt": "What does the <strong>main group</strong> (column in the periodic table) stand for?",
+      "answer": "Number of outer electrons",
+      "wrongs": [
+        "Number of electron shells",
+        "Number of neutrons",
+        "Charge number"
+      ],
+      "note": "Main group number = number of valence electrons."
+    },
+    {
+      "prompt": "What does the <strong>octet rule</strong> say?",
+      "answer": "Atoms aim for 8 outer electrons",
+      "wrongs": [
+        "Atoms aim for 2 outer electrons",
+        "Atoms always have 8 protons",
+        "Atoms always form 8 bonds"
+      ],
+      "note": "Goal: a stable noble gas configuration with 8 valence electrons (H: 2)."
+    },
+    {
+      "prompt": "How many outer electrons does an atom in <strong>main group 1</strong> have?",
+      "answer": "1",
+      "wrongs": [
+        "2",
+        "3",
+        "7"
+      ],
+      "note": "Main group 1 → 1 valence electron (e.g. Na, K)."
+    },
+    {
+      "prompt": "How many outer electrons does an atom in <strong>main group 7</strong> have?",
+      "answer": "7",
+      "wrongs": [
+        "1",
+        "5",
+        "8"
+      ],
+      "note": "Main group 7 → 7 valence electrons (halogens: F, Cl, Br, I)."
+    },
+    {
+      "prompt": "How many outer electrons does an atom in <strong>main group 4</strong> have?",
+      "answer": "4",
+      "wrongs": [
+        "2",
+        "6",
+        "8"
+      ],
+      "note": "Main group 4 → 4 valence electrons (e.g. C, Si)."
+    },
+    {
+      "prompt": "How many outer electrons does an atom in <strong>main group 6</strong> have?",
+      "answer": "6",
+      "wrongs": [
+        "2",
+        "4",
+        "8"
+      ],
+      "note": "Main group 6 → 6 valence electrons (e.g. O, S)."
+    },
+    {
+      "prompt": "Which group is <strong>sodium (Na)</strong> in?",
+      "answer": "Main group 1 (alkali metals)",
+      "wrongs": [
+        "Main group 2",
+        "Main group 7",
+        "Transition group 1"
+      ],
+      "note": "Na is in group 1 → alkali metal, 1 valence electron."
+    },
+    {
+      "prompt": "Which group is <strong>calcium (Ca)</strong> in?",
+      "answer": "Main group 2 (alkaline earth metals)",
+      "wrongs": [
+        "Main group 1",
+        "Main group 4",
+        "Group 12"
+      ],
+      "note": "Ca is in group 2 → alkaline earth metal, 2 valence electrons."
+    },
+    {
+      "prompt": "Which period is <strong>sodium (Na)</strong> in?",
+      "answer": "Period 3",
+      "wrongs": [
+        "Period 1",
+        "Period 2",
+        "Period 4"
+      ],
+      "note": "Na has 3 electron shells → period 3."
+    },
+    {
+      "prompt": "Which period is <strong>carbon (C)</strong> in?",
+      "answer": "Period 2",
+      "wrongs": [
+        "Period 1",
+        "Period 3",
+        "Period 4"
+      ],
+      "note": "C has 2 electron shells → period 2."
+    },
+    {
+      "prompt": "Which category does <strong>sodium (Na)</strong> belong to?",
+      "answer": "Alkali metal",
+      "wrongs": [
+        "Alkaline earth metal",
+        "Halogen",
+        "Noble gas"
+      ],
+      "note": "Na is an alkali metal (group 1)."
+    },
+    {
+      "prompt": "Which category does <strong>calcium (Ca)</strong> belong to?",
+      "answer": "Alkaline earth metal",
+      "wrongs": [
+        "Alkali metal",
+        "Transition metal",
+        "Halogen"
+      ],
+      "note": "Ca is an alkaline earth metal (group 2)."
+    },
+    {
+      "prompt": "Which category does <strong>chlorine (Cl)</strong> belong to?",
+      "answer": "Halogen",
+      "wrongs": [
+        "Noble gas",
+        "Alkali metal",
+        "Non-metal"
+      ],
+      "note": "Cl is a halogen (group 17)."
+    },
+    {
+      "prompt": "Which category does <strong>neon (Ne)</strong> belong to?",
+      "answer": "Noble gas",
+      "wrongs": [
+        "Halogen",
+        "Non-metal",
+        "Metalloid"
+      ],
+      "note": "Ne is a noble gas (group 18)."
+    },
+    {
+      "prompt": "Which category does <strong>iron (Fe)</strong> belong to?",
+      "answer": "Transition metal",
+      "wrongs": [
+        "Alkali metal",
+        "Alkaline earth metal",
+        "Metalloid"
+      ],
+      "note": "Fe is a transition metal (group 8)."
+    },
+    {
+      "prompt": "Which category does <strong>silicon (Si)</strong> belong to?",
+      "answer": "Metalloid",
+      "wrongs": [
+        "Non-metal",
+        "Metal",
+        "Transition metal"
+      ],
+      "note": "Si is a metalloid (group 14, period 3)."
+    },
+    {
+      "prompt": "Which element has the atomic number <strong>1</strong>?",
+      "answer": "Hydrogen (H)",
+      "wrongs": [
+        "Helium (He)",
+        "Lithium (Li)",
+        "Carbon (C)"
+      ],
+      "note": "Atomic number 1 = number of protons = hydrogen."
+    },
+    {
+      "prompt": "Which element has the atomic number <strong>6</strong>?",
+      "answer": "Carbon (C)",
+      "wrongs": [
+        "Nitrogen (N)",
+        "Oxygen (O)",
+        "Boron (B)"
+      ],
+      "note": "Atomic number 6 = carbon."
+    },
+    {
+      "prompt": "Which element has the atomic number <strong>8</strong>?",
+      "answer": "Oxygen (O)",
+      "wrongs": [
+        "Nitrogen (N)",
+        "Fluorine (F)",
+        "Neon (Ne)"
+      ],
+      "note": "Atomic number 8 = oxygen."
+    },
+    {
+      "prompt": "What is the <strong>atomic number</strong> of an element?",
+      "answer": "The number of protons in the nucleus",
+      "wrongs": [
+        "The atomic mass",
+        "The number of neutrons",
+        "The number of electrons in the shells"
+      ],
+      "note": "Atomic number = number of protons (= number of electrons in a neutral atom)."
+    },
+    {
+      "prompt": "What does the <strong>atomic mass</strong> tell you?",
+      "answer": "The average mass of an atom in u",
+      "wrongs": [
+        "The number of protons",
+        "The number of neutrons",
+        "The density of the element"
+      ],
+      "note": "Atomic mass in atomic mass units (u); the average of all isotopes."
+    },
+    {
+      "prompt": "What is <strong>electronegativity</strong>?",
+      "answer": "The ability of an atom to attract bonding electrons",
+      "wrongs": [
+        "The number of outer electrons",
+        "The charge of the atom",
+        "The bond energy"
+      ],
+      "note": "EN (Pauling scale): higher → stronger attraction of electrons."
+    },
+    {
+      "prompt": "Which element has the <strong>highest electronegativity</strong>?",
+      "answer": "Fluorine (F)",
+      "wrongs": [
+        "Oxygen (O)",
+        "Nitrogen (N)",
+        "Chlorine (Cl)"
+      ],
+      "note": "Fluorine has EN = 3.98 – the highest value in the periodic table."
+    },
+    {
+      "prompt": "Which group do the <strong>alkali metals</strong> belong to?",
+      "answer": "Main group 1",
+      "wrongs": [
+        "Main group 2",
+        "Main group 7",
+        "Group 18 (noble gases)"
+      ],
+      "note": "Alkali metals are in group 1 of the periodic table."
+    },
+    {
+      "prompt": "Which period is the <strong>noble gas</strong> with 2 electrons in?",
+      "answer": "Period 1",
+      "wrongs": [
+        "Period 2",
+        "Period 3",
+        "Period 6"
+      ],
+      "note": "Helium (He, z=2) is the only noble gas in period 1."
+    },
+    {
+      "prompt": "How many valence electrons does <strong>oxygen (O)</strong> have?",
+      "answer": "6",
+      "wrongs": [
+        "2",
+        "4",
+        "8"
+      ],
+      "note": "O is in main group 6 → 6 valence electrons."
+    },
+    {
+      "prompt": "How many valence electrons does <strong>nitrogen (N)</strong> have?",
+      "answer": "5",
+      "wrongs": [
+        "3",
+        "7",
+        "2"
+      ],
+      "note": "N is in main group 5 → 5 valence electrons."
+    },
+    {
+      "prompt": "How many valence electrons does <strong>carbon (C)</strong> have?",
+      "answer": "4",
+      "wrongs": [
+        "2",
+        "6",
+        "8"
+      ],
+      "note": "C is in main group 4 → 4 valence electrons."
+    },
+    {
+      "prompt": "How many valence electrons does <strong>chlorine (Cl)</strong> have?",
+      "answer": "7",
+      "wrongs": [
+        "1",
+        "5",
+        "8"
+      ],
+      "note": "Cl is in main group 7 → 7 valence electrons."
+    },
+    {
+      "prompt": "What is the symbol for <strong>zinc</strong>?",
+      "answer": "Zn",
+      "wrongs": [
+        "Zi",
+        "Zr",
+        "Z"
+      ],
+      "note": "Zinc = Zn, atomic number 30."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Zn</strong>?",
+      "answer": "Zinc",
+      "wrongs": [
+        "Zirconium",
+        "Tin",
+        "Germanium"
+      ],
+      "note": "Zn = zinc, atomic number 30."
+    },
+    {
+      "prompt": "What is the symbol for <strong>bromine</strong>?",
+      "answer": "Br",
+      "wrongs": [
+        "B",
+        "Ba",
+        "Be"
+      ],
+      "note": "Bromine = Br, atomic number 35."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>K</strong>?",
+      "answer": "Potassium",
+      "wrongs": [
+        "Krypton",
+        "Copper",
+        "Cobalt"
+      ],
+      "note": "K = potassium (Latin: kalium), atomic number 19."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Mn</strong>?",
+      "answer": "Manganese",
+      "wrongs": [
+        "Molybdenum",
+        "Magnesium",
+        "Mendelevium"
+      ],
+      "note": "Mn = manganese, atomic number 25."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Cr</strong>?",
+      "answer": "Chromium",
+      "wrongs": [
+        "Cobalt",
+        "Calcium",
+        "Caesium"
+      ],
+      "note": "Cr = chromium, atomic number 24."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Co</strong>?",
+      "answer": "Cobalt",
+      "wrongs": [
+        "Chromium",
+        "Calcium",
+        "Caesium"
+      ],
+      "note": "Co = cobalt, atomic number 27."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Ni</strong>?",
+      "answer": "Nickel",
+      "wrongs": [
+        "Niobium",
+        "Neon",
+        "Neptunium"
+      ],
+      "note": "Ni = nickel, atomic number 28."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Sn</strong>?",
+      "answer": "Tin",
+      "wrongs": [
+        "Scandium",
+        "Strontium",
+        "Silver"
+      ],
+      "note": "Sn = tin (Latin: stannum), atomic number 50."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>W</strong>?",
+      "answer": "Tungsten",
+      "wrongs": [
+        "Tantalum",
+        "Titanium",
+        "Bismuth"
+      ],
+      "note": "W = tungsten (also called wolfram), atomic number 74."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Pt</strong>?",
+      "answer": "Platinum",
+      "wrongs": [
+        "Phosphorus",
+        "Palladium",
+        "Praseodymium"
+      ],
+      "note": "Pt = platinum, atomic number 78."
+    },
+    {
+      "prompt": "What is the symbol for <strong>nitrogen</strong>?",
+      "answer": "N",
+      "wrongs": [
+        "Nt",
+        "Ni",
+        "Na"
+      ],
+      "note": "Nitrogen = N, atomic number 7."
+    },
+    {
+      "prompt": "Which period is <strong>potassium (K)</strong> in?",
+      "answer": "Period 4",
+      "wrongs": [
+        "Period 1",
+        "Period 2",
+        "Period 3"
+      ],
+      "note": "K has 4 electron shells → period 4."
+    },
+    {
+      "prompt": "Which element is in period 2, group 17?",
+      "answer": "Fluorine (F)",
+      "wrongs": [
+        "Chlorine (Cl)",
+        "Neon (Ne)",
+        "Oxygen (O)"
+      ],
+      "note": "Period 2, group 17 = 2 shells, 7 valence electrons → fluorine."
+    },
+    {
+      "prompt": "Which statement about the <strong>noble gases</strong> is correct?",
+      "answer": "They have a full octet",
+      "wrongs": [
+        "They lose electrons easily",
+        "They gain electrons easily",
+        "They form compounds easily"
+      ],
+      "note": "Noble gases have 8 valence electrons → very unreactive."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Ti</strong>?",
+      "answer": "Titanium",
+      "wrongs": [
+        "Thallium",
+        "Tantalum",
+        "Thorium"
+      ],
+      "note": "Ti = titanium, atomic number 22."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>V</strong>?",
+      "answer": "Vanadium",
+      "wrongs": [
+        "Tungsten",
+        "Bismuth",
+        "Osmium"
+      ],
+      "note": "V = vanadium, atomic number 23."
+    },
+    {
+      "prompt": "What is the symbol for <strong>silicon</strong>?",
+      "answer": "Si",
+      "wrongs": [
+        "S",
+        "Sc",
+        "Sr"
+      ],
+      "note": "Silicon = Si, atomic number 14."
+    },
+    {
+      "prompt": "What is the symbol for <strong>nickel</strong>?",
+      "answer": "Ni",
+      "wrongs": [
+        "Na",
+        "N",
+        "No"
+      ],
+      "note": "Nickel = Ni, atomic number 28."
+    },
+    {
+      "prompt": "Which category does <strong>bromine (Br)</strong> belong to?",
+      "answer": "Halogen",
+      "wrongs": [
+        "Noble gas",
+        "Non-metal",
+        "Alkaline earth metal"
+      ],
+      "note": "Br is a halogen (group 17)."
+    },
+    {
+      "prompt": "Which category does <strong>argon (Ar)</strong> belong to?",
+      "answer": "Noble gas",
+      "wrongs": [
+        "Halogen",
+        "Non-metal",
+        "Alkali metal"
+      ],
+      "note": "Ar is a noble gas (group 18)."
+    },
+    {
+      "prompt": "Which category does <strong>copper (Cu)</strong> belong to?",
+      "answer": "Transition metal",
+      "wrongs": [
+        "Alkali metal",
+        "Alkaline earth metal",
+        "Metalloid"
+      ],
+      "note": "Cu is a transition metal (group 11)."
+    },
+    {
+      "prompt": "Which element has the symbol <strong>Ba</strong>?",
+      "answer": "Barium",
+      "wrongs": [
+        "Beryllium",
+        "Bismuth",
+        "Boron"
+      ],
+      "note": "Ba = barium, atomic number 56."
+    },
+    {
+      "prompt": "What is the symbol for <strong>tungsten</strong>?",
+      "answer": "W",
+      "wrongs": [
+        "Tu",
+        "Tg",
+        "Tn"
+      ],
+      "note": "Tungsten = W (from its other name, wolfram), atomic number 74."
+    },
+    {
+      "prompt": "What is the symbol for <strong>tin</strong>?",
+      "answer": "Sn",
+      "wrongs": [
+        "Ti",
+        "Tn",
+        "Se"
+      ],
+      "note": "Tin = Sn (Latin: stannum), atomic number 50."
+    },
+    {
+      "prompt": "What is the symbol for <strong>platinum</strong>?",
+      "answer": "Pt",
+      "wrongs": [
+        "Pl",
+        "Po",
+        "Pd"
+      ],
+      "note": "Platinum = Pt, atomic number 78."
+    },
+    {
+      "prompt": "Which period is <strong>chlorine (Cl)</strong> in?",
+      "answer": "Period 3",
+      "wrongs": [
+        "Period 2",
+        "Period 4",
+        "Period 1"
+      ],
+      "note": "Cl has 3 electron shells → period 3."
+    }
+  ]
+}

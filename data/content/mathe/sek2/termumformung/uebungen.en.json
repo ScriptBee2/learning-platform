@@ -1,0 +1,4579 @@
+{
+  "tasks": [
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "8x + 12",
+      "note": "Which number goes into both 8 and 12? Try 2, 4...",
+      "ergebnis": "4(2x + 3)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Look at the numbers: <b>8</b> and <b>12</b>. Which number goes into both? <b>4</b>.</p><p><span class='hl-muted'>8 = 4 · 2 &nbsp;&nbsp; and &nbsp;&nbsp; 12 = 4 · 3</span></p>",
+          "tex": "8x + 12 = \\mathbf{4} \\cdot 2x + \\mathbf{4} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>4</b> in front of a bracket. The remaining parts stay inside:</p>",
+          "tex": "= 4(2x + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "10a + 15",
+      "note": "Which number goes into 10 and into 15? Try 5.",
+      "ergebnis": "5(2a + 3)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>The numbers are <b>10</b> and <b>15</b>. Which number goes into both? <b>5</b>.</p><p><span class='hl-muted'>10 = 5 · 2 &nbsp;&nbsp; and &nbsp;&nbsp; 15 = 5 · 3</span></p>",
+          "tex": "10a + 15 = \\mathbf{5} \\cdot 2a + \\mathbf{5} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>5</b> in front of the bracket:</p>",
+          "tex": "= 5(2a + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "6x + 10",
+      "note": "Both numbers are even. Which small number goes into both?",
+      "ergebnis": "2(3x + 5)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p><b>6</b> and <b>10</b> are both even — <b>2</b> goes into both.</p><p><span class='hl-muted'>6 = 2 · 3 &nbsp;&nbsp; and &nbsp;&nbsp; 10 = 2 · 5</span></p>",
+          "tex": "6x + 10 = \\mathbf{2} \\cdot 3x + \\mathbf{2} \\cdot 5"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>2</b> in front of the bracket:</p>",
+          "tex": "= 2(3x + 5)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "9y + 12",
+      "note": "Which number goes into 9 and into 12? Think of 3.",
+      "ergebnis": "3(3y + 4)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Which number goes into <b>9</b> and <b>12</b>? <b>3</b>.</p><p><span class='hl-muted'>9 = 3 · 3 &nbsp;&nbsp; and &nbsp;&nbsp; 12 = 3 · 4</span></p>",
+          "tex": "9y + 12 = \\mathbf{3} \\cdot 3y + \\mathbf{3} \\cdot 4"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>3</b> in front of the bracket:</p>",
+          "tex": "= 3(3y + 4)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "3a^2 + 6a",
+      "note": "Which number goes into 3 and 6? Which variable is in a² and a?",
+      "ergebnis": "3a(a + 2)",
+      "solution": [
+        {
+          "title": "Check the number and the variable",
+          "text": "<p><b>3</b> goes into <b class='hl-b'>3</b> and <b class='hl-b'>6</b> &nbsp;(6 = 3 · 2).</p><p><b>a</b> is in <b class='hl-b'>a²</b> (= a · a) and in <b class='hl-b'>a</b>. The fewest times it appears is once: <b>a</b>.</p>",
+          "tex": "3a^2 + 6a = \\mathbf{3a} \\cdot a + \\mathbf{3a} \\cdot 2"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>3a</b> in front of the bracket:</p>",
+          "tex": "= 3a(a + 2)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "7x^2 - 14x",
+      "note": "Which number goes into 7 and 14? Which variable is in x² and x?",
+      "ergebnis": "7x(x - 2)",
+      "solution": [
+        {
+          "title": "Check the number and the variable",
+          "text": "<p><b>7</b> goes into <b class='hl-b'>7</b> and <b class='hl-b'>14</b> &nbsp;(14 = 7 · 2).</p><p><b>x</b> is in <b class='hl-b'>x²</b> (= x · x) and in <b class='hl-b'>x</b>. The fewest times it appears is once: <b>x</b>.</p>",
+          "tex": "7x^2 - 14x = \\mathbf{7x} \\cdot x - \\mathbf{7x} \\cdot 2"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>7x</b> in front of the bracket:</p>",
+          "tex": "= 7x(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "12x - 8",
+      "note": "Which number goes into 12 and into 8? Try 4.",
+      "ergebnis": "4(3x - 2)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Which number goes into <b>12</b> and <b>8</b>? <b>4</b>.</p><p><span class='hl-muted'>12 = 4 · 3 &nbsp;&nbsp; and &nbsp;&nbsp; 8 = 4 · 2</span></p>",
+          "tex": "12x - 8 = \\mathbf{4} \\cdot 3x - \\mathbf{4} \\cdot 2"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>4</b> in front of the bracket. The minus stays:</p>",
+          "tex": "= 4(3x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "2x^2 + 6x",
+      "note": "Which number goes into 2 and 6? Which variable is in x² and x?",
+      "ergebnis": "2x(x + 3)",
+      "solution": [
+        {
+          "title": "Check the number and the variable",
+          "text": "<p><b>2</b> goes into <b class='hl-b'>2</b> and <b class='hl-b'>6</b> &nbsp;(6 = 2 · 3).</p><p><b>x</b> is in <b class='hl-b'>x²</b> (= x · x) and in <b class='hl-b'>x</b>. The fewest times it appears is once: <b>x</b>.</p>",
+          "tex": "2x^2 + 6x = \\mathbf{2x} \\cdot x + \\mathbf{2x} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>2x</b> in front of the bracket:</p>",
+          "tex": "= 2x(x + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "15b + 20",
+      "note": "Which number goes into 15 and into 20? Think of 5.",
+      "ergebnis": "5(3b + 4)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Which number goes into <b>15</b> and <b>20</b>? <b>5</b>.</p><p><span class='hl-muted'>15 = 5 · 3 &nbsp;&nbsp; and &nbsp;&nbsp; 20 = 5 · 4</span></p>",
+          "tex": "15b + 20 = \\mathbf{5} \\cdot 3b + \\mathbf{5} \\cdot 4"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>5</b> in front of the bracket:</p>",
+          "tex": "= 5(3b + 4)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "type": "Factor out",
+      "q": "6a^2 - 9a",
+      "note": "Which number goes into 6 and 9? Which variable is in a² and a?",
+      "ergebnis": "3a(2a - 3)",
+      "solution": [
+        {
+          "title": "Check the number and the variable",
+          "text": "<p><b>3</b> goes into <b class='hl-b'>6</b> and <b class='hl-b'>9</b> &nbsp;(6 = 3 · 2, 9 = 3 · 3).</p><p><b>a</b> is in <b class='hl-b'>a²</b> (= a · a) and in <b class='hl-b'>a</b>. The fewest times it appears is once: <b>a</b>.</p>",
+          "tex": "6a^2 - 9a = \\mathbf{3a} \\cdot 2a - \\mathbf{3a} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>3a</b> in front of the bracket:</p>",
+          "tex": "= 3a(2a - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "10x^2y - 15xy^2",
+      "note": "What goes into 10 and 15? Which variables appear in both terms?",
+      "ergebnis": "5xy(2x - 3y)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>10</b> and <b class='hl-b'>15</b>? <b>5</b> &nbsp;(10 = 5·2, 15 = 5·3).</p>"
+        },
+        {
+          "title": "Check the variables",
+          "text": "<p><b>x</b> is in x² (= x·x) and in x → at least one <b>x</b>.</p><p><b>y</b> is in y (1st term) and y² (= y·y, 2nd term) → at least one <b>y</b>.</p>",
+          "tex": "10x^2y - 15xy^2 = \\mathbf{5xy} \\cdot 2x - \\mathbf{5xy} \\cdot 3y"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>5xy</b> in front of the bracket:</p>",
+          "tex": "= 5xy(2x - 3y)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "-2x^2 - 6x",
+      "note": "Both terms are negative. What happens when you factor out −2x?",
+      "ergebnis": "-2x(x + 3)",
+      "solution": [
+        {
+          "title": "Common factor with sign",
+          "text": "<p><b>2</b> goes into <b>2</b> and <b>6</b>, and <b>x</b> is in both. The first sign is negative → factor out <b>−2x</b>.</p><p>Important: when you factor out <b>−2x</b>, <em>every</em> sign inside the bracket flips! &nbsp;<span class='hl-muted'>(−2x)·(+3) = −6x ✓</span></p>",
+          "tex": "-2x^2 - 6x = (-2x) \\cdot x + (-2x) \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>With <b>−2x</b> in front of the bracket — the signs inside are flipped:</p>",
+          "tex": "= -2x(x + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "-4a^2 + 8a",
+      "note": "a is in both terms. What happens to the signs when you factor out −4a?",
+      "ergebnis": "-4a(a - 2)",
+      "solution": [
+        {
+          "title": "Common factor with sign",
+          "text": "<p><b>4</b> goes into <b>4</b> and <b>8</b>, and <b>a</b> is in both. The first sign is negative → factor out <b>−4a</b>.</p><p>Important: when you factor out <b>−4a</b>, <em>every</em> sign inside the bracket flips! &nbsp;<span class='hl-muted'>(−4a)·(−2) = +8a ✓</span></p>",
+          "tex": "-4a^2 + 8a = (-4a) \\cdot a + (-4a) \\cdot (-2)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>With <b>−4a</b> in front of the bracket — the signs inside are flipped:</p>",
+          "tex": "= -4a(a - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "6x^2y + 9xy^2",
+      "note": "What goes into 6 and 9? Which variables appear in both terms?",
+      "ergebnis": "3xy(2x + 3y)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>6</b> and <b class='hl-b'>9</b>? <b>3</b> &nbsp;(6 = 3·2, 9 = 3·3).</p>"
+        },
+        {
+          "title": "Check the variables",
+          "text": "<p><b>x</b> is in x² and in x → at least one <b>x</b>.</p><p><b>y</b> is in y and in y² → at least one <b>y</b>.</p>",
+          "tex": "6x^2y + 9xy^2 = \\mathbf{3xy} \\cdot 2x + \\mathbf{3xy} \\cdot 3y"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>3xy</b> in front of the bracket:</p>",
+          "tex": "= 3xy(2x + 3y)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "14a^3 - 21a^2",
+      "note": "What goes into 14 and 21? Which power of a is in both terms?",
+      "ergebnis": "7a^2(2a - 3)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>14</b> and <b class='hl-b'>21</b>? <b>7</b> &nbsp;(14 = 7·2, 21 = 7·3).</p>"
+        },
+        {
+          "title": "Check the variable",
+          "text": "<p>Both terms contain at least <b>a²</b>:</p><p><span class='hl-muted'>a³ = a²·a, &nbsp; a² = a²·1</span></p>",
+          "tex": "14a^3 - 21a^2 = \\mathbf{7a^2} \\cdot 2a - \\mathbf{7a^2} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>7a²</b> in front of the bracket:</p>",
+          "tex": "= 7a^2(2a - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "-3x^3 + 6x^2",
+      "note": "The first sign is negative. Factor out −3x² and flip the signs.",
+      "ergebnis": "-3x^2(x - 2)",
+      "solution": [
+        {
+          "title": "Common factor with sign",
+          "text": "<p><b>3</b> goes into <b>3</b> and <b>6</b>. x³ and x² both contain at least <b>x²</b>. First sign negative → factor out <b>−3x²</b>.</p><p>Important: every sign inside the bracket flips! &nbsp;<span class='hl-muted'>(−3x²)·(−2) = +6x² ✓</span></p>",
+          "tex": "-3x^3 + 6x^2 = (-3x^2) \\cdot x + (-3x^2) \\cdot (-2)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>With <b>−3x²</b> in front of the bracket — the signs inside are flipped:</p>",
+          "tex": "= -3x^2(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "8m^2n - 12mn",
+      "note": "What goes into 8 and 12? Which variables appear in both terms?",
+      "ergebnis": "4mn(2m - 3)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>8</b> and <b class='hl-b'>12</b>? <b>4</b> &nbsp;(8 = 4·2, 12 = 4·3).</p>"
+        },
+        {
+          "title": "Check the variables",
+          "text": "<p><b>m</b> is in m² and in m → at least one <b>m</b>.</p><p><b>n</b> is in both terms → one <b>n</b>.</p>",
+          "tex": "8m^2n - 12mn = \\mathbf{4mn} \\cdot 2m - \\mathbf{4mn} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>4mn</b> in front of the bracket:</p>",
+          "tex": "= 4mn(2m - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "20a^2b^2 - 15ab",
+      "note": "What goes into 20 and 15? How many times do a and b appear at least in both terms?",
+      "ergebnis": "5ab(4ab - 3)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>20</b> and <b class='hl-b'>15</b>? <b>5</b> &nbsp;(20 = 5·4, 15 = 5·3).</p>"
+        },
+        {
+          "title": "Check the variables",
+          "text": "<p><b>a</b> is in a² and in a → at least one <b>a</b>.</p><p><b>b</b> is in b² and in b → at least one <b>b</b>.</p>",
+          "tex": "20a^2b^2 - 15ab = \\mathbf{5ab} \\cdot 4ab - \\mathbf{5ab} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>5ab</b> in front of the bracket:</p>",
+          "tex": "= 5ab(4ab - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "-6xy - 9x",
+      "note": "x is in both terms. The first sign is negative.",
+      "ergebnis": "-3x(2y + 3)",
+      "solution": [
+        {
+          "title": "Common factor with sign",
+          "text": "<p><b>3</b> goes into <b>6</b> and <b>9</b>, and <b>x</b> is in both. First sign negative → factor out <b>−3x</b>.</p><p>Important: every sign inside the bracket flips! &nbsp;<span class='hl-muted'>(−3x)·(+3) = −9x ✓</span></p>",
+          "tex": "-6xy - 9x = (-3x) \\cdot 2y + (-3x) \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>With <b>−3x</b> in front of the bracket — the signs inside are flipped:</p>",
+          "tex": "= -3x(2y + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "18x^2y - 24xy^2",
+      "note": "What is the highest common factor of 18 and 24? Which variables are in both?",
+      "ergebnis": "6xy(3x - 4y)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>18</b> and <b class='hl-b'>24</b>? Try: <b>6?</b> 18 = 6·3 ✓, 24 = 6·4 ✓ → common factor: <b>6</b>.</p>"
+        },
+        {
+          "title": "Check the variables",
+          "text": "<p><b>x</b> is in x² and in x → at least one <b>x</b>.</p><p><b>y</b> is in y and in y² → at least one <b>y</b>.</p>",
+          "tex": "18x^2y - 24xy^2 = \\mathbf{6xy} \\cdot 3x - \\mathbf{6xy} \\cdot 4y"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>6xy</b> in front of the bracket:</p>",
+          "tex": "= 6xy(3x - 4y)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "8x^4 - 12x^3 + 4x^2",
+      "note": "What goes into 8, 12 and 4? Which power of x is in all three terms?",
+      "ergebnis": "4x^2(2x^2 - 3x + 1)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>8</b>, <b class='hl-b'>12</b> and <b class='hl-b'>4</b>? <b>4</b> &nbsp;(8 = 4·2, 12 = 4·3, 4 = 4·1).</p>"
+        },
+        {
+          "title": "Check the variable",
+          "text": "<p>All three terms contain at least <b>x²</b>:</p><p><span class='hl-muted'>x⁴ = x²·x², &nbsp; x³ = x²·x, &nbsp; x² = x²·1</span></p>",
+          "tex": "8x^4 - 12x^3 + 4x^2 = \\mathbf{4x^2} \\cdot 2x^2 - \\mathbf{4x^2} \\cdot 3x + \\mathbf{4x^2} \\cdot 1"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>4x²</b> in front of the bracket — don't forget the <b>1</b>!</p>",
+          "tex": "= 4x^2(2x^2 - 3x + 1)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "5(a+3) + a(a+3)",
+      "note": "Look closely: which bracket appears in BOTH terms?",
+      "ergebnis": "(a+3)(a + 5)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>The first term has <b>(a+3)</b>, and the second term has <b>(a+3)</b> too.</p><p>That is the common factor — just like a number! You factor out whole brackets.</p>",
+          "tex": "5 \\cdot (a+3) + a \\cdot (a+3)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>(a+3)</b> in front of the bracket. The other factors (5 and a) stay inside:</p>",
+          "tex": "= (a+3)(a + 5)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "2x(y-4) - 3(y-4)",
+      "note": "Which bracket appears in both terms? The minus belongs with it.",
+      "ergebnis": "(y-4)(2x - 3)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Both terms contain <b>(y−4)</b>. That is the common factor.</p><p>In front of the brackets are <b>2x</b> and <b>−3</b> — the minus stays with the second part.</p>",
+          "tex": "2x \\cdot (y-4) - 3 \\cdot (y-4)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>(y−4)</b> in front of the bracket. The other factors stay inside:</p>",
+          "tex": "= (y-4)(2x - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "10a^3 - 25a^2 + 15a",
+      "note": "What goes into 10, 25 and 15? Which power of a is in all three terms?",
+      "ergebnis": "5a(2a^2 - 5a + 3)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>10</b>, <b class='hl-b'>25</b> and <b class='hl-b'>15</b>? <b>5</b> &nbsp;(10 = 5·2, 25 = 5·5, 15 = 5·3).</p>"
+        },
+        {
+          "title": "Check the variable",
+          "text": "<p>All three terms contain at least <b>a</b>:</p><p><span class='hl-muted'>a³ = a·a², &nbsp; a² = a·a, &nbsp; a = a·1</span></p>",
+          "tex": "10a^3 - 25a^2 + 15a = \\mathbf{5a} \\cdot 2a^2 - \\mathbf{5a} \\cdot 5a + \\mathbf{5a} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>5a</b> in front of the bracket:</p>",
+          "tex": "= 5a(2a^2 - 5a + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "12x^3y - 18x^2y^2 + 6x^2y",
+      "note": "What goes into 12, 18 and 6? Which powers of x and y are in all three terms?",
+      "ergebnis": "6x^2y(2x - 3y + 1)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>12</b>, <b class='hl-b'>18</b> and <b class='hl-b'>6</b>? <b>6</b> &nbsp;(12 = 6·2, 18 = 6·3, 6 = 6·1).</p>"
+        },
+        {
+          "title": "Check the variables",
+          "text": "<p><b>x²</b> is in all three terms (x³ = x²·x).</p><p><b>y</b> is in all three terms (y² = y·y). Common to all: <b>6x²y</b>.</p>",
+          "tex": "12x^3y - 18x^2y^2 + 6x^2y = \\mathbf{6x^2y} \\cdot 2x - \\mathbf{6x^2y} \\cdot 3y + \\mathbf{6x^2y} \\cdot 1"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>6x²y</b> in front of the bracket — don't forget the <b>1</b>!</p>",
+          "tex": "= 6x^2y(2x - 3y + 1)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "x(a+b) + 2(a+b)",
+      "note": "Which bracket appears in both terms?",
+      "ergebnis": "(a+b)(x + 2)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Both terms contain <b>(a+b)</b>. That is the common factor.</p><p>In front of the brackets are <b>x</b> and <b>2</b> — they stay inside.</p>",
+          "tex": "x \\cdot (a+b) + 2 \\cdot (a+b)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>(a+b)</b> in front of the bracket:</p>",
+          "tex": "= (a+b)(x + 2)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "9a^4 + 6a^3 - 12a^2",
+      "note": "What goes into 9, 6 and 12? Which power of a is in all three terms?",
+      "ergebnis": "3a^2(3a^2 + 2a - 4)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>9</b>, <b class='hl-b'>6</b> and <b class='hl-b'>12</b>? <b>3</b> &nbsp;(9 = 3·3, 6 = 3·2, 12 = 3·4).</p>"
+        },
+        {
+          "title": "Check the variable",
+          "text": "<p>All three terms contain at least <b>a²</b>:</p><p><span class='hl-muted'>a⁴ = a²·a², &nbsp; a³ = a²·a, &nbsp; a² = a²·1</span></p>",
+          "tex": "9a^4 + 6a^3 - 12a^2 = \\mathbf{3a^2} \\cdot 3a^2 + \\mathbf{3a^2} \\cdot 2a - \\mathbf{3a^2} \\cdot 4"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>3a²</b> in front of the bracket:</p>",
+          "tex": "= 3a^2(3a^2 + 2a - 4)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "7x(2a+b) - (2a+b)",
+      "note": "The second term is (2a+b) with factor 1. Which bracket appears in both?",
+      "ergebnis": "(2a+b)(7x - 1)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Both terms contain <b>(2a+b)</b>. In front of the second term there is a hidden <b>1</b>:</p><p><span class='hl-muted'>−(2a+b) = −1 · (2a+b)</span></p>",
+          "tex": "7x \\cdot (2a+b) - 1 \\cdot (2a+b)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>(2a+b)</b> in front of the bracket — don't forget the <b>1</b>!</p>",
+          "tex": "= (2a+b)(7x - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "16x^3 - 8x^2 + 24x",
+      "note": "What goes into 16, 8 and 24? Which power of x is in all three terms?",
+      "ergebnis": "8x(2x^2 - x + 3)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>16</b>, <b class='hl-b'>8</b> and <b class='hl-b'>24</b>? <b>8</b> &nbsp;(16 = 8·2, 8 = 8·1, 24 = 8·3).</p>"
+        },
+        {
+          "title": "Check the variable",
+          "text": "<p>All three terms contain at least <b>x</b>:</p><p><span class='hl-muted'>x³ = x·x², &nbsp; x² = x·x, &nbsp; x = x·1</span></p>",
+          "tex": "16x^3 - 8x^2 + 24x = \\mathbf{8x} \\cdot 2x^2 - \\mathbf{8x} \\cdot x + \\mathbf{8x} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>8x</b> in front of the bracket:</p>",
+          "tex": "= 8x(2x^2 - x + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "3a(x+y) - 6b(x+y) + 9(x+y)",
+      "note": "Two common parts: the bracket (x+y) AND a number that goes into 3, 6, 9.",
+      "ergebnis": "3(x+y)(a - 2b + 3)",
+      "solution": [
+        {
+          "title": "Spot the common bracket",
+          "text": "<p>All three terms contain <b>(x+y)</b>. In front of the brackets are <b>3a</b>, <b>−6b</b> and <b>9</b>.</p>",
+          "tex": "3a \\cdot (x+y) - 6b \\cdot (x+y) + 9 \\cdot (x+y)"
+        },
+        {
+          "title": "Check the number",
+          "text": "<p><b>3</b> also goes into <b class='hl-b'>3</b>, <b class='hl-b'>6</b> and <b class='hl-b'>9</b>. Factor out both together: <b>3(x+y)</b>.</p>",
+          "tex": "3a - 6b + 9 = \\mathbf{3} \\cdot a - \\mathbf{3} \\cdot 2b + \\mathbf{3} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>3(x+y)</b> in front of the bracket:</p>",
+          "tex": "= 3(x+y)(a - 2b + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "3(x+2)",
+      "note": "Multiply the 3 by each term in the bracket separately.",
+      "ergebnis": "3x + 6",
+      "solution": [
+        {
+          "title": "Multiply each term by 3",
+          "text": "<p>The <b>3</b> multiplies <em>both</em> parts of the bracket: first <b class='hl-b'>x</b>, then <b class='hl-b'>2</b>.</p>",
+          "tex": "3(x+2) = 3 \\cdot x + 3 \\cdot 2"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 3x + 6"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "5(2x-3)",
+      "note": "5 times 2x and 5 times 3. The minus stays.",
+      "ergebnis": "10x - 15",
+      "solution": [
+        {
+          "title": "Multiply each term by 5",
+          "text": "<p>The <b>5</b> multiplies <b class='hl-b'>2x</b> and <b class='hl-b'>3</b>. The minus sign belongs to the 3.</p>",
+          "tex": "5(2x-3) = 5 \\cdot 2x - 5 \\cdot 3"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 10x - 15"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "-(x-4)",
+      "note": "A minus in front of the bracket is like multiplying by (−1). What happens to the signs inside?",
+      "ergebnis": "-x + 4",
+      "solution": [
+        {
+          "title": "Minus in front of the bracket",
+          "text": "<p>The minus is a hidden <b>·(−1)</b>. It flips <em>every</em> sign inside the bracket.</p>",
+          "tex": "-(x-4) = (-1) \\cdot x + (-1) \\cdot (-4)"
+        },
+        {
+          "title": "Result",
+          "text": "<p>From <b>−x</b> and <b>+4</b>:</p>",
+          "tex": "= -x + 4"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "4(a+3)",
+      "note": "Multiply the 4 by each term separately.",
+      "ergebnis": "4a + 12",
+      "solution": [
+        {
+          "title": "Multiply each term by 4",
+          "text": "<p>The <b>4</b> multiplies <b class='hl-b'>a</b> and <b class='hl-b'>3</b>.</p>",
+          "tex": "4(a+3) = 4 \\cdot a + 4 \\cdot 3"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 4a + 12"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "2(3x+5)",
+      "note": "2 times 3x and 2 times 5.",
+      "ergebnis": "6x + 10",
+      "solution": [
+        {
+          "title": "Multiply each term by 2",
+          "text": "<p>The <b>2</b> multiplies <b class='hl-b'>3x</b> and <b class='hl-b'>5</b>.</p>",
+          "tex": "2(3x+5) = 2 \\cdot 3x + 2 \\cdot 5"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 6x + 10"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "7(x-1)",
+      "note": "7 times x and 7 times 1. The minus stays.",
+      "ergebnis": "7x - 7",
+      "solution": [
+        {
+          "title": "Multiply each term by 7",
+          "text": "<p>The <b>7</b> multiplies <b class='hl-b'>x</b> and <b class='hl-b'>1</b>.</p>",
+          "tex": "7(x-1) = 7 \\cdot x - 7 \\cdot 1"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 7x - 7"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "-(2x+5)",
+      "note": "A minus in front of the bracket flips every sign inside.",
+      "ergebnis": "-2x - 5",
+      "solution": [
+        {
+          "title": "Minus in front of the bracket",
+          "text": "<p>The minus is a <b>·(−1)</b>. <b>+2x</b> becomes <b>−2x</b>, and <b>+5</b> becomes <b>−5</b>.</p>",
+          "tex": "-(2x+5) = (-1) \\cdot 2x + (-1) \\cdot 5"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Both signs flipped:</p>",
+          "tex": "= -2x - 5"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "6(2a-1)",
+      "note": "6 times 2a and 6 times 1.",
+      "ergebnis": "12a - 6",
+      "solution": [
+        {
+          "title": "Multiply each term by 6",
+          "text": "<p>The <b>6</b> multiplies <b class='hl-b'>2a</b> and <b class='hl-b'>1</b>.</p>",
+          "tex": "6(2a-1) = 6 \\cdot 2a - 6 \\cdot 1"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 12a - 6"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "x(x+4)",
+      "note": "Multiply the x in front of the bracket by each term. Remember x · x = x².",
+      "ergebnis": "x^2 + 4x",
+      "solution": [
+        {
+          "title": "Multiply each term by x",
+          "text": "<p>The <b>x</b> multiplies <b class='hl-b'>x</b> and <b class='hl-b'>4</b>. And <b>x · x = x²</b>.</p>",
+          "tex": "x(x+4) = x \\cdot x + x \\cdot 4"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= x^2 + 4x"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "3(4x+2)",
+      "note": "3 times 4x and 3 times 2.",
+      "ergebnis": "12x + 6",
+      "solution": [
+        {
+          "title": "Multiply each term by 3",
+          "text": "<p>The <b>3</b> multiplies <b class='hl-b'>4x</b> and <b class='hl-b'>2</b>.</p>",
+          "tex": "3(4x+2) = 3 \\cdot 4x + 3 \\cdot 2"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 12x + 6"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "2x^2(3x-1)",
+      "note": "The factor 2x² multiplies both parts. For x² · x, you add the exponents.",
+      "ergebnis": "6x^3 - 2x^2",
+      "solution": [
+        {
+          "title": "Multiply each term by the factor",
+          "text": "<p><b>2x²</b> multiplies <b class='hl-b'>3x</b> and <b class='hl-b'>1</b>.</p><p>Powers: <span class='hl-muted'>x² · x = x³</span>.</p>",
+          "tex": "2x^2(3x-1) = 2x^2 \\cdot 3x - 2x^2 \\cdot 1"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 6x^3 - 2x^2"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x-1)(x+4)",
+      "note": "Each part of the first bracket times each part of the second — four products.",
+      "ergebnis": "x^2 + 3x - 4",
+      "solution": [
+        {
+          "title": "Form four products",
+          "text": "<p>Each term in the first bracket multiplies each term in the second: <b>x·x</b>, <b>x·4</b>, <b>−1·x</b>, <b>−1·4</b>.</p>",
+          "tex": "(x-1)(x+4) = x^2 + 4x - x - 4"
+        },
+        {
+          "title": "Collect like terms",
+          "text": "<p><b>+4x</b> and <b>−x</b> together make <b>+3x</b>:</p>",
+          "tex": "= x^2 + 3x - 4"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x+2)(x-5)",
+      "note": "Four products. Watch the signs in x·(−5) and 2·(−5).",
+      "ergebnis": "x^2 - 3x - 10",
+      "solution": [
+        {
+          "title": "Form four products",
+          "text": "<p>Each part times each part: <b>x·x</b>, <b>x·(−5)</b>, <b>2·x</b>, <b>2·(−5)</b>.</p>",
+          "tex": "(x+2)(x-5) = x^2 - 5x + 2x - 10"
+        },
+        {
+          "title": "Collect like terms",
+          "text": "<p><b>−5x</b> and <b>+2x</b> make <b>−3x</b>:</p>",
+          "tex": "= x^2 - 3x - 10"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "-3(2x-4)",
+      "note": "Negative factor: −3 times each part. What does −3 · (−4) give?",
+      "ergebnis": "-6x + 12",
+      "solution": [
+        {
+          "title": "Multiply each term by −3",
+          "text": "<p>The <b>−3</b> multiplies <b class='hl-b'>2x</b> and <b class='hl-b'>−4</b>. Note: <b>−3 · (−4) = +12</b>.</p>",
+          "tex": "-3(2x-4) = -3 \\cdot 2x - 3 \\cdot (-4)"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Minus times minus makes plus:</p>",
+          "tex": "= -6x + 12"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x+3)(x+2)",
+      "note": "Four products, then collect the two x terms.",
+      "ergebnis": "x^2 + 5x + 6",
+      "solution": [
+        {
+          "title": "Form four products",
+          "text": "<p>Each part times each part: <b>x·x</b>, <b>x·2</b>, <b>3·x</b>, <b>3·2</b>.</p>",
+          "tex": "(x+3)(x+2) = x^2 + 2x + 3x + 6"
+        },
+        {
+          "title": "Collect like terms",
+          "text": "<p><b>+2x</b> and <b>+3x</b> make <b>+5x</b>:</p>",
+          "tex": "= x^2 + 5x + 6"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "2a(a^2-3a+1)",
+      "note": "The factor 2a multiplies all three parts. For a·a², add the exponents.",
+      "ergebnis": "2a^3 - 6a^2 + 2a",
+      "solution": [
+        {
+          "title": "Multiply each term by the factor",
+          "text": "<p><b>2a</b> multiplies <b class='hl-b'>a²</b>, <b class='hl-b'>3a</b> and <b class='hl-b'>1</b>.</p><p>Powers: <span class='hl-muted'>a · a² = a³, &nbsp; a · a = a²</span>.</p>",
+          "tex": "2a(a^2-3a+1) = 2a \\cdot a^2 - 2a \\cdot 3a + 2a \\cdot 1"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 2a^3 - 6a^2 + 2a"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(2x+1)(x-3)",
+      "note": "Four products. The coefficient 2 comes along in 2x·x.",
+      "ergebnis": "2x^2 - 5x - 3",
+      "solution": [
+        {
+          "title": "Form four products",
+          "text": "<p>Each part times each part: <b>2x·x</b>, <b>2x·(−3)</b>, <b>1·x</b>, <b>1·(−3)</b>.</p>",
+          "tex": "(2x+1)(x-3) = 2x^2 - 6x + x - 3"
+        },
+        {
+          "title": "Collect like terms",
+          "text": "<p><b>−6x</b> and <b>+x</b> make <b>−5x</b>:</p>",
+          "tex": "= 2x^2 - 5x - 3"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "-x(x^2-2x+5)",
+      "note": "Negative factor −x times all three parts. Every sign flips.",
+      "ergebnis": "-x^3 + 2x^2 - 5x",
+      "solution": [
+        {
+          "title": "Multiply each term by −x",
+          "text": "<p><b>−x</b> multiplies <b class='hl-b'>x²</b>, <b class='hl-b'>2x</b> and <b class='hl-b'>5</b>. Note: <b>−x · (−2x) = +2x²</b>.</p>",
+          "tex": "-x(x^2-2x+5) = -x \\cdot x^2 - x \\cdot (-2x) - x \\cdot 5"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= -x^3 + 2x^2 - 5x"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x-4)(x-2)",
+      "note": "Four products. Minus times minus ends up as plus.",
+      "ergebnis": "x^2 - 6x + 8",
+      "solution": [
+        {
+          "title": "Form four products",
+          "text": "<p>Each part times each part: <b>x·x</b>, <b>x·(−2)</b>, <b>−4·x</b>, <b>−4·(−2)</b>.</p><p>Note: <b>−4 · (−2) = +8</b>.</p>",
+          "tex": "(x-4)(x-2) = x^2 - 2x - 4x + 8"
+        },
+        {
+          "title": "Collect like terms",
+          "text": "<p><b>−2x</b> and <b>−4x</b> make <b>−6x</b>:</p>",
+          "tex": "= x^2 - 6x + 8"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "3x(2x+5)",
+      "note": "The factor 3x multiplies both parts. In 3x·2x, multiply the numbers and the x's.",
+      "ergebnis": "6x^2 + 15x",
+      "solution": [
+        {
+          "title": "Multiply each term by the factor",
+          "text": "<p><b>3x</b> multiplies <b class='hl-b'>2x</b> and <b class='hl-b'>5</b>. Here <b>3x · 2x = 6x²</b>.</p>",
+          "tex": "3x(2x+5) = 3x \\cdot 2x + 3x \\cdot 5"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 6x^2 + 15x"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(3x+2)^2",
+      "note": "First binomial formula: $(a+b)^2 = a^2 + 2ab + b^2$. Here $a = 3x$ and $b = 2$.",
+      "ergebnis": "9x^2 + 12x + 4",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>First binomial formula with <b>a = 3x</b> and <b>b = 2</b>:</p>",
+          "tex": "(3x+2)^2 = (3x)^2 + 2 \\cdot 3x \\cdot 2 + 2^2"
+        },
+        {
+          "title": "Work out each part",
+          "text": "<p><b>(3x)² = 9x²</b>, &nbsp; <b>2·3x·2 = 12x</b>, &nbsp; <b>2² = 4</b>.</p>",
+          "tex": "= 9x^2 + 12x + 4"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(5a-1)^2",
+      "note": "Second binomial formula: $(a-b)^2 = a^2 - 2ab + b^2$. Here $a = 5a$ and $b = 1$.",
+      "ergebnis": "25a^2 - 10a + 1",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>Second binomial formula with <b>a = 5a</b> and <b>b = 1</b> — the middle term is negative:</p>",
+          "tex": "(5a-1)^2 = (5a)^2 - 2 \\cdot 5a \\cdot 1 + 1^2"
+        },
+        {
+          "title": "Work out each part",
+          "text": "<p><b>(5a)² = 25a²</b>, &nbsp; <b>2·5a·1 = 10a</b>, &nbsp; <b>1² = 1</b>.</p>",
+          "tex": "= 25a^2 - 10a + 1"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(x+4)(x-4)",
+      "note": "Third binomial formula: $(a+b)(a-b) = a^2 - b^2$. Here $a = x$ and $b = 4$.",
+      "ergebnis": "x^2 - 16",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>Plus bracket times minus bracket with the same parts → third binomial formula. <b>a = x</b>, <b>b = 4</b>. The middle term drops out.</p>",
+          "tex": "(x+4)(x-4) = x^2 - 4^2"
+        },
+        {
+          "title": "Result",
+          "text": "<p><b>4² = 16</b>:</p>",
+          "tex": "= x^2 - 16"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(2x-3)^2",
+      "note": "Second binomial formula: $(a-b)^2 = a^2 - 2ab + b^2$. Here $a = 2x$ and $b = 3$.",
+      "ergebnis": "4x^2 - 12x + 9",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>Second binomial formula with <b>a = 2x</b> and <b>b = 3</b>:</p>",
+          "tex": "(2x-3)^2 = (2x)^2 - 2 \\cdot 2x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "Work out each part",
+          "text": "<p><b>(2x)² = 4x²</b>, &nbsp; <b>2·2x·3 = 12x</b>, &nbsp; <b>3² = 9</b>.</p>",
+          "tex": "= 4x^2 - 12x + 9"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(4x+5)(4x-5)",
+      "note": "Third binomial formula: $(a+b)(a-b) = a^2 - b^2$. Here $a = 4x$ and $b = 5$.",
+      "ergebnis": "16x^2 - 25",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>Same parts, once plus, once minus → third binomial formula. <b>a = 4x</b>, <b>b = 5</b>.</p>",
+          "tex": "(4x+5)(4x-5) = (4x)^2 - 5^2"
+        },
+        {
+          "title": "Result",
+          "text": "<p><b>(4x)² = 16x²</b> and <b>5² = 25</b>:</p>",
+          "tex": "= 16x^2 - 25"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(2a+3b)^2",
+      "note": "First binomial formula: $(a+b)^2 = a^2 + 2ab + b^2$. Here $a = 2a$ and $b = 3b$.",
+      "ergebnis": "4a^2 + 12ab + 9b^2",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>First binomial formula with <b>a = 2a</b> and <b>b = 3b</b>:</p>",
+          "tex": "(2a+3b)^2 = (2a)^2 + 2 \\cdot 2a \\cdot 3b + (3b)^2"
+        },
+        {
+          "title": "Work out each part",
+          "text": "<p><b>(2a)² = 4a²</b>, &nbsp; <b>2·2a·3b = 12ab</b>, &nbsp; <b>(3b)² = 9b²</b>.</p>",
+          "tex": "= 4a^2 + 12ab + 9b^2"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(3x-2y)^2",
+      "note": "Second binomial formula: $(a-b)^2 = a^2 - 2ab + b^2$. Here $a = 3x$ and $b = 2y$.",
+      "ergebnis": "9x^2 - 12xy + 4y^2",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>Second binomial formula with <b>a = 3x</b> and <b>b = 2y</b>:</p>",
+          "tex": "(3x-2y)^2 = (3x)^2 - 2 \\cdot 3x \\cdot 2y + (2y)^2"
+        },
+        {
+          "title": "Work out each part",
+          "text": "<p><b>(3x)² = 9x²</b>, &nbsp; <b>2·3x·2y = 12xy</b>, &nbsp; <b>(2y)² = 4y²</b>.</p>",
+          "tex": "= 9x^2 - 12xy + 4y^2"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(5x+2)(5x-2)",
+      "note": "Third binomial formula: $(a+b)(a-b) = a^2 - b^2$. Here $a = 5x$ and $b = 2$.",
+      "ergebnis": "25x^2 - 4",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>Same parts, once plus, once minus → third binomial formula. <b>a = 5x</b>, <b>b = 2</b>.</p>",
+          "tex": "(5x+2)(5x-2) = (5x)^2 - 2^2"
+        },
+        {
+          "title": "Result",
+          "text": "<p><b>(5x)² = 25x²</b> and <b>2² = 4</b>:</p>",
+          "tex": "= 25x^2 - 4"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(2x+7)^2",
+      "note": "First binomial formula: $(a+b)^2 = a^2 + 2ab + b^2$. Here $a = 2x$ and $b = 7$.",
+      "ergebnis": "4x^2 + 28x + 49",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>First binomial formula with <b>a = 2x</b> and <b>b = 7</b>:</p>",
+          "tex": "(2x+7)^2 = (2x)^2 + 2 \\cdot 2x \\cdot 7 + 7^2"
+        },
+        {
+          "title": "Work out each part",
+          "text": "<p><b>(2x)² = 4x²</b>, &nbsp; <b>2·2x·7 = 28x</b>, &nbsp; <b>7² = 49</b>.</p>",
+          "tex": "= 4x^2 + 28x + 49"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(6a-1)(6a+1)",
+      "note": "Third binomial formula: $(a+b)(a-b) = a^2 - b^2$. Here $a = 6a$ and $b = 1$.",
+      "ergebnis": "36a^2 - 1",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>Same parts, once minus, once plus → third binomial formula. <b>a = 6a</b>, <b>b = 1</b>.</p>",
+          "tex": "(6a-1)(6a+1) = (6a)^2 - 1^2"
+        },
+        {
+          "title": "Result",
+          "text": "<p><b>(6a)² = 36a²</b> and <b>1² = 1</b>:</p>",
+          "tex": "= 36a^2 - 1"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "6x^2 + 4x",
+      "note": "Which number goes into 6 and 4? Which variable is in both terms?",
+      "ergebnis": "2x(3x + 2)",
+      "solution": [
+        {
+          "title": "Find the common factor",
+          "text": "<p><b>2</b> goes into <b class='hl-b'>6</b> and <b class='hl-b'>4</b>. x² and x both contain one <b>x</b>.</p><p>Common factor: <b>2x</b>.</p>",
+          "tex": "6x^2 + 4x = \\mathbf{2x} \\cdot 3x + \\mathbf{2x} \\cdot 2"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>2x</b> in front of the bracket:</p>",
+          "tex": "= 2x(3x + 2)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "x^2 - 9",
+      "note": "Two squares with a minus between them. Can you spot the 3rd binomial formula $a^2 - b^2$?",
+      "ergebnis": "(x + 3)(x - 3)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>This is $a^2 - b^2$. Here $a = x$ and $b = 3$, because $9 = 3^2$.</p>",
+          "tex": "x^2 - 9 = x^2 - 3^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (x + 3)(x - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "x^2 - 16",
+      "note": "Both are squares, with a minus between them. What is $\\sqrt{16}$?",
+      "ergebnis": "(x + 4)(x - 4)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = x$ and $b = 4$, because $16 = 4^2$.</p>",
+          "tex": "x^2 - 16 = x^2 - 4^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (x + 4)(x - 4)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "10x^2 + 15x",
+      "note": "Which number goes into 10 and 15? Which variable is in both terms?",
+      "ergebnis": "5x(2x + 3)",
+      "solution": [
+        {
+          "title": "Find the common factor",
+          "text": "<p><b>5</b> goes into <b class='hl-b'>10</b> and <b class='hl-b'>15</b>. x² and x both contain one <b>x</b>.</p><p>Common factor: <b>5x</b>.</p>",
+          "tex": "10x^2 + 15x = \\mathbf{5x} \\cdot 2x + \\mathbf{5x} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>5x</b> in front of the bracket:</p>",
+          "tex": "= 5x(2x + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "x^2 - 25",
+      "note": "Two squares, with a minus between them. What is $\\sqrt{25}$?",
+      "ergebnis": "(x + 5)(x - 5)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = x$ and $b = 5$, because $25 = 5^2$.</p>",
+          "tex": "x^2 - 25 = x^2 - 5^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (x + 5)(x - 5)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "3a^2 + 6a",
+      "note": "Which number goes into 3 and 6? Which variable is in a² and a?",
+      "ergebnis": "3a(a + 2)",
+      "solution": [
+        {
+          "title": "Find the common factor",
+          "text": "<p><b>3</b> goes into <b class='hl-b'>3</b> and <b class='hl-b'>6</b>. a² and a both contain one <b>a</b>.</p><p>Common factor: <b>3a</b>.</p>",
+          "tex": "3a^2 + 6a = \\mathbf{3a} \\cdot a + \\mathbf{3a} \\cdot 2"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>3a</b> in front of the bracket:</p>",
+          "tex": "= 3a(a + 2)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "x^2 - 1",
+      "note": "1 is a square too: $1 = 1^2$. Minus between them → 3rd binomial formula.",
+      "ergebnis": "(x + 1)(x - 1)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = x$ and $b = 1$, because $1 = 1^2$.</p>",
+          "tex": "x^2 - 1 = x^2 - 1^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (x + 1)(x - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "8y^2 - 12y",
+      "note": "Which number goes into 8 and 12? Which variable is in both terms?",
+      "ergebnis": "4y(2y - 3)",
+      "solution": [
+        {
+          "title": "Find the common factor",
+          "text": "<p><b>4</b> goes into <b class='hl-b'>8</b> and <b class='hl-b'>12</b>. y² and y both contain one <b>y</b>.</p><p>Common factor: <b>4y</b>.</p>",
+          "tex": "8y^2 - 12y = \\mathbf{4y} \\cdot 2y - \\mathbf{4y} \\cdot 3"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>4y</b> in front of the bracket:</p>",
+          "tex": "= 4y(2y - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "x^2 - 49",
+      "note": "Two squares, with a minus between them. What is $\\sqrt{49}$?",
+      "ergebnis": "(x + 7)(x - 7)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = x$ and $b = 7$, because $49 = 7^2$.</p>",
+          "tex": "x^2 - 49 = x^2 - 7^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (x + 7)(x - 7)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "7x^2 + 14x",
+      "note": "Which number goes into 7 and 14? Which variable is in both terms?",
+      "ergebnis": "7x(x + 2)",
+      "solution": [
+        {
+          "title": "Find the common factor",
+          "text": "<p><b>7</b> goes into <b class='hl-b'>7</b> and <b class='hl-b'>14</b> &nbsp;(14 = 7 · 2). x² and x both contain one <b>x</b>.</p><p>Common factor: <b>7x</b>.</p>",
+          "tex": "7x^2 + 14x = \\mathbf{7x} \\cdot x + \\mathbf{7x} \\cdot 2"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>7x</b> in front of the bracket:</p>",
+          "tex": "= 7x(x + 2)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "9a^2 - 6a + 1",
+      "note": "Three terms; the first and last are squares. Think of $(a-b)^2 = a^2 - 2ab + b^2$.",
+      "ergebnis": "(3a - 1)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$9a^2 = (3a)^2$ and $1 = 1^2$. So $a = 3a$ and $b = 1$.</p>"
+        },
+        {
+          "title": "Check the middle term",
+          "text": "<p>Does $-2ab$ fit? &nbsp;<span class='hl-muted'>$-2 \\cdot 3a \\cdot 1 = -6a$ ✓</span></p>",
+          "tex": "9a^2 - 6a + 1 = (3a)^2 - 2 \\cdot 3a \\cdot 1 + 1^2"
+        },
+        {
+          "title": "2nd binomial formula in reverse",
+          "text": "<p>$a^2 - 2ab + b^2 = (a-b)^2$:</p>",
+          "tex": "= (3a - 1)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "4m^2 - 1",
+      "note": "Both are squares, with a minus between them. What is $\\sqrt{4m^2}$?",
+      "ergebnis": "(2m + 1)(2m - 1)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = 2m$ (because $4m^2 = (2m)^2$) and $b = 1$.</p>",
+          "tex": "4m^2 - 1 = (2m)^2 - 1^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (2m + 1)(2m - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "x^2 + 8x + 16",
+      "note": "Three terms; the first and last are squares. Think of $(a+b)^2 = a^2 + 2ab + b^2$.",
+      "ergebnis": "(x + 4)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$x^2 = x^2$ and $16 = 4^2$. So $a = x$ and $b = 4$.</p>"
+        },
+        {
+          "title": "Check the middle term",
+          "text": "<p>Does $2ab$ fit? &nbsp;<span class='hl-muted'>$2 \\cdot x \\cdot 4 = 8x$ ✓</span></p>",
+          "tex": "x^2 + 8x + 16 = x^2 + 2 \\cdot x \\cdot 4 + 4^2"
+        },
+        {
+          "title": "1st binomial formula in reverse",
+          "text": "<p>$a^2 + 2ab + b^2 = (a+b)^2$:</p>",
+          "tex": "= (x + 4)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "9a^2 - 4",
+      "note": "Both are squares, with a minus between them. What are $\\sqrt{9a^2}$ and $\\sqrt{4}$?",
+      "ergebnis": "(3a + 2)(3a - 2)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = 3a$ (because $9a^2 = (3a)^2$) and $b = 2$.</p>",
+          "tex": "9a^2 - 4 = (3a)^2 - 2^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (3a + 2)(3a - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "x^2 - 10x + 25",
+      "note": "Three terms; the first and last are squares, and the middle term is negative. Think of $(a-b)^2$.",
+      "ergebnis": "(x - 5)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$x^2 = x^2$ and $25 = 5^2$. So $a = x$ and $b = 5$.</p>"
+        },
+        {
+          "title": "Check the middle term",
+          "text": "<p>Does $-2ab$ fit? &nbsp;<span class='hl-muted'>$-2 \\cdot x \\cdot 5 = -10x$ ✓</span></p>",
+          "tex": "x^2 - 10x + 25 = x^2 - 2 \\cdot x \\cdot 5 + 5^2"
+        },
+        {
+          "title": "2nd binomial formula in reverse",
+          "text": "<p>$a^2 - 2ab + b^2 = (a-b)^2$:</p>",
+          "tex": "= (x - 5)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "25 - x^2",
+      "note": "This way round it is still $a^2 - b^2$: first comes the square of 5, then $x^2$.",
+      "ergebnis": "(5 + x)(5 - x)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = 5$ (because $25 = 5^2$) and $b = x$.</p>",
+          "tex": "25 - x^2 = 5^2 - x^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (5 + x)(5 - x)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "16x^2 - 24x + 9",
+      "note": "The first and last terms are squares, and the middle term is negative. Think of $(a-b)^2$.",
+      "ergebnis": "(4x - 3)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$16x^2 = (4x)^2$ and $9 = 3^2$. So $a = 4x$ and $b = 3$.</p>"
+        },
+        {
+          "title": "Check the middle term",
+          "text": "<p>Does $-2ab$ fit? &nbsp;<span class='hl-muted'>$-2 \\cdot 4x \\cdot 3 = -24x$ ✓</span></p>",
+          "tex": "16x^2 - 24x + 9 = (4x)^2 - 2 \\cdot 4x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "2nd binomial formula in reverse",
+          "text": "<p>$a^2 - 2ab + b^2 = (a-b)^2$:</p>",
+          "tex": "= (4x - 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "49 - a^2",
+      "note": "This way round it is $a^2 - b^2$: first the square of 7, then $a^2$.",
+      "ergebnis": "(7 + a)(7 - a)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with first part $7^2 = 49$ and second part $a^2$.</p>",
+          "tex": "49 - a^2 = 7^2 - a^2"
+        },
+        {
+          "title": "3rd binomial formula in reverse",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (7 + a)(7 - a)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "x^2 + 6x + 9",
+      "note": "The first and last terms are squares, and the middle term is positive. Think of $(a+b)^2$.",
+      "ergebnis": "(x + 3)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$x^2 = x^2$ and $9 = 3^2$. So $a = x$ and $b = 3$.</p>"
+        },
+        {
+          "title": "Check the middle term",
+          "text": "<p>Does $2ab$ fit? &nbsp;<span class='hl-muted'>$2 \\cdot x \\cdot 3 = 6x$ ✓</span></p>",
+          "tex": "x^2 + 6x + 9 = x^2 + 2 \\cdot x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "1st binomial formula in reverse",
+          "text": "<p>$a^2 + 2ab + b^2 = (a+b)^2$:</p>",
+          "tex": "= (x + 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "4x^2 + 12x + 9",
+      "note": "The first and last terms are squares, and the middle term is positive. Think of $(a+b)^2$.",
+      "ergebnis": "(2x + 3)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$4x^2 = (2x)^2$ and $9 = 3^2$. So $a = 2x$ and $b = 3$.</p>"
+        },
+        {
+          "title": "Check the middle term",
+          "text": "<p>Does $2ab$ fit? &nbsp;<span class='hl-muted'>$2 \\cdot 2x \\cdot 3 = 12x$ ✓</span></p>",
+          "tex": "4x^2 + 12x + 9 = (2x)^2 + 2 \\cdot 2x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "1st binomial formula in reverse",
+          "text": "<p>$a^2 + 2ab + b^2 = (a+b)^2$:</p>",
+          "tex": "= (2x + 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "2x^3 - 8x",
+      "note": "First factor out the common factor. What is left inside the bracket?",
+      "ergebnis": "2x(x + 2)(x - 2)",
+      "solution": [
+        {
+          "title": "Factor out the common factor",
+          "text": "<p>Both terms contain <b>2x</b>:</p>",
+          "tex": "2x^3 - 8x = 2x(x^2 - 4)"
+        },
+        {
+          "title": "The rest as a 3rd binomial formula",
+          "text": "<p>The bracket contains $x^2 - 4 = x^2 - 2^2$:</p>",
+          "tex": "= 2x(x^2 - 2^2)"
+        },
+        {
+          "title": "Fully factorised",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= 2x(x + 2)(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "3x^4 - 48",
+      "note": "First factor out the 3. Then look closely: $x^4 = (x^2)^2$.",
+      "ergebnis": "3(x^2 + 4)(x + 2)(x - 2)",
+      "solution": [
+        {
+          "title": "Factor out the number",
+          "text": "<p>Both terms contain <b>3</b> &nbsp;(48 = 3 · 16):</p>",
+          "tex": "3x^4 - 48 = 3(x^4 - 16)"
+        },
+        {
+          "title": "First 3rd binomial formula",
+          "text": "<p>$x^4 = (x^2)^2$ and $16 = 4^2$:</p>",
+          "tex": "= 3\\left((x^2)^2 - 4^2\\right) = 3(x^2 + 4)(x^2 - 4)"
+        },
+        {
+          "title": "Second 3rd binomial formula",
+          "text": "<p>$x^2 + 4$ is a <b>sum</b> of two squares and stays as it is. Only $x^2 - 4$ can be broken down further:</p>",
+          "tex": "= 3(x^2 + 4)(x + 2)(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "x^2 + 4",
+      "note": "Careful: there is a <b>plus</b> here. Check whether the 3rd binomial formula $a^2 - b^2$ fits at all.",
+      "ergebnis": "x^2 + 4 \\ \\text{(cannot be factorised)}",
+      "solution": [
+        {
+          "title": "Check the pattern",
+          "text": "<p>The 3rd binomial formula needs a <b>minus</b>: $a^2 - b^2$. But here we have $a^2 + b^2$.</p>"
+        },
+        {
+          "title": "Sum of two squares",
+          "text": "<p>A <b>sum</b> of two squares <b>cannot</b> be factorised over the real numbers. There is no common factor and no formula that fits.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The term stays as it is — it is already in its simplest form:</p>",
+          "tex": "x^2 + 4 \\quad \\text{(cannot be factorised)}"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "5x^2 + 20",
+      "note": "There is a common factor. After that, look closely at the sign inside the bracket.",
+      "ergebnis": "5(x^2 + 4)",
+      "solution": [
+        {
+          "title": "Factor out the number",
+          "text": "<p><b>5</b> goes into <b class='hl-b'>5</b> and <b class='hl-b'>20</b> &nbsp;(20 = 5 · 4):</p>",
+          "tex": "5x^2 + 20 = 5(x^2 + 4)"
+        },
+        {
+          "title": "Check the bracket",
+          "text": "<p>The bracket contains $x^2 + 4$ — a <b>sum</b> of two squares. It cannot be broken down further over the real numbers.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Only the common factor was possible:</p>",
+          "tex": "= 5(x^2 + 4)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "a^3 - a",
+      "note": "First factor out the common factor. What is left inside the bracket?",
+      "ergebnis": "a(a + 1)(a - 1)",
+      "solution": [
+        {
+          "title": "Factor out the common factor",
+          "text": "<p>Both terms contain <b>a</b>:</p>",
+          "tex": "a^3 - a = a(a^2 - 1)"
+        },
+        {
+          "title": "The rest as a 3rd binomial formula",
+          "text": "<p>$a^2 - 1 = a^2 - 1^2$:</p>",
+          "tex": "= a(a^2 - 1^2)"
+        },
+        {
+          "title": "Fully factorised",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= a(a + 1)(a - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "3x^2 - 12x + 12",
+      "note": "First factor out the common factor of the three numbers. What is left inside the bracket?",
+      "ergebnis": "3(x - 2)^2",
+      "solution": [
+        {
+          "title": "Factor out the number",
+          "text": "<p><b>3</b> goes into <b class='hl-b'>3</b>, <b class='hl-b'>12</b> and <b class='hl-b'>12</b>:</p>",
+          "tex": "3x^2 - 12x + 12 = 3(x^2 - 4x + 4)"
+        },
+        {
+          "title": "The bracket as a 2nd binomial formula",
+          "text": "<p>$x^2 - 4x + 4 = x^2 - 2 \\cdot x \\cdot 2 + 2^2$, so $a = x$ and $b = 2$.</p>",
+          "tex": "= 3\\left(x^2 - 2 \\cdot x \\cdot 2 + 2^2\\right)"
+        },
+        {
+          "title": "Fully factorised",
+          "text": "<p>$a^2 - 2ab + b^2 = (a-b)^2$:</p>",
+          "tex": "= 3(x - 2)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "2a^2 - 18",
+      "note": "First factor out the common factor. What is left inside the bracket?",
+      "ergebnis": "2(a + 3)(a - 3)",
+      "solution": [
+        {
+          "title": "Factor out the number",
+          "text": "<p><b>2</b> goes into <b class='hl-b'>2</b> and <b class='hl-b'>18</b> &nbsp;(18 = 2 · 9):</p>",
+          "tex": "2a^2 - 18 = 2(a^2 - 9)"
+        },
+        {
+          "title": "The rest as a 3rd binomial formula",
+          "text": "<p>$a^2 - 9 = a^2 - 3^2$:</p>",
+          "tex": "= 2(a^2 - 3^2)"
+        },
+        {
+          "title": "Fully factorised",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= 2(a + 3)(a - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "x^4 - 16",
+      "note": "There is no common factor here. But: $x^4 = (x^2)^2$ and $16 = 4^2$.",
+      "ergebnis": "(x^2 + 4)(x + 2)(x - 2)",
+      "solution": [
+        {
+          "title": "First 3rd binomial formula",
+          "text": "<p>$x^4 - 16 = (x^2)^2 - 4^2$:</p>",
+          "tex": "x^4 - 16 = (x^2 + 4)(x^2 - 4)"
+        },
+        {
+          "title": "Second 3rd binomial formula",
+          "text": "<p>$x^2 + 4$ is a sum and stays as it is. $x^2 - 4 = x^2 - 2^2$ can be broken down further:</p>",
+          "tex": "= (x^2 + 4)(x + 2)(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "8x^3 + 8x^2 + 2x",
+      "note": "First factor out the common factor. The bracket then looks like a binomial formula.",
+      "ergebnis": "2x(2x + 1)^2",
+      "solution": [
+        {
+          "title": "Factor out the common factor",
+          "text": "<p><b>2</b> goes into <b class='hl-b'>8</b>, <b class='hl-b'>8</b> and <b class='hl-b'>2</b>, and every term contains at least one <b>x</b>. Factor: <b>2x</b>.</p>",
+          "tex": "8x^3 + 8x^2 + 2x = 2x(4x^2 + 4x + 1)"
+        },
+        {
+          "title": "The bracket as a 1st binomial formula",
+          "text": "<p>$4x^2 = (2x)^2$, $1 = 1^2$ and $2 \\cdot 2x \\cdot 1 = 4x$ ✓. So $a = 2x$, $b = 1$.</p>",
+          "tex": "= 2x\\left((2x)^2 + 2 \\cdot 2x \\cdot 1 + 1^2\\right)"
+        },
+        {
+          "title": "Fully factorised",
+          "text": "<p>$a^2 + 2ab + b^2 = (a+b)^2$:</p>",
+          "tex": "= 2x(2x + 1)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "x^2 + 9",
+      "note": "Careful: there is a <b>plus</b> here. Check whether the 3rd binomial formula $a^2 - b^2$ works here at all.",
+      "ergebnis": "x^2 + 9 \\ \\text{(cannot be factorised)}",
+      "solution": [
+        {
+          "title": "Check the pattern",
+          "text": "<p>The 3rd binomial formula needs a <b>minus</b> between the squares. Here we have $x^2 + 9$ with a plus.</p>"
+        },
+        {
+          "title": "Sum of two squares",
+          "text": "<p>$9 = 3^2$, so this is $x^2 + 3^2$ — a <b>sum</b> of two squares. It <b>cannot</b> be factorised over the real numbers.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The term stays as it is:</p>",
+          "tex": "x^2 + 9 \\quad \\text{(cannot be factorised)}"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{x^2 + x}{x}",
+      "note": "What do x² and x have in common? Factor it out in the numerator.",
+      "ergebnis": "x + 1 \\quad (x \\neq 0)",
+      "solution": [
+        {
+          "title": "Factor the numerator",
+          "text": "<p>Both terms in the numerator contain an <b>x</b>. Factor it out:</p>",
+          "tex": "\\frac{x^2 + x}{x} = \\frac{x \\cdot (x + 1)}{x}"
+        },
+        {
+          "title": "Cancel the common factor",
+          "text": "<p>The factor <b>x</b> is on the top and on the bottom. You may cancel it (only factors, never terms that are added!).</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Condition: the denominator must never be 0, so <b>$x \\neq 0$</b>.</p>",
+          "tex": "= x + 1 \\quad (x \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 3x}{x}",
+      "note": "Which factor is in x² and in 3x? Factor it out.",
+      "ergebnis": "x - 3 \\quad (x \\neq 0)",
+      "solution": [
+        {
+          "title": "Factor the numerator",
+          "text": "<p><b>x²</b> and <b>3x</b> each contain an <b>x</b>. Factor it out:</p>",
+          "tex": "\\frac{x^2 - 3x}{x} = \\frac{x \\cdot (x - 3)}{x}"
+        },
+        {
+          "title": "Cancel the factor x",
+          "text": "<p>The factor <b>x</b> is on the top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq 0$</b>.</p>",
+          "tex": "= x - 3 \\quad (x \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{4x + 8}{x + 2}",
+      "note": "Factor out the 4 in the numerator. What then also appears in the denominator?",
+      "ergebnis": "4 \\quad (x \\neq -2)",
+      "solution": [
+        {
+          "title": "Factorise the numerator",
+          "text": "<p>In the numerator, <b>4</b> goes into both numbers: $4x = 4 \\cdot x$ and $8 = 4 \\cdot 2$.</p>",
+          "tex": "\\frac{4x + 8}{x + 2} = \\frac{4 \\cdot (x + 2)}{x + 2}"
+        },
+        {
+          "title": "Cancel the bracket (x+2)",
+          "text": "<p>The whole bracket <b>(x + 2)</b> is on the top and on the bottom → it is a common factor and cancels.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $(x + 2) \\neq 0$, so <b>$x \\neq -2$</b>.</p>",
+          "tex": "= 4 \\quad (x \\neq -2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{6x^2}{2x}",
+      "note": "Cancel the numbers (6 and 2) and the powers of x separately.",
+      "ergebnis": "3x \\quad (x \\neq 0)",
+      "solution": [
+        {
+          "title": "Look at the numbers and the x",
+          "text": "<p>Numbers: $6 \\div 2 = 3$. Variables: <b>x²</b> divided by <b>x</b> is <b>x</b> &nbsp;<span class='hl-muted'>(x² = x · x)</span>.</p>",
+          "tex": "\\frac{6x^2}{2x} = \\frac{2x \\cdot 3x}{2x}"
+        },
+        {
+          "title": "Cancel the factor 2x",
+          "text": "<p>The common factor <b>2x</b> is on the top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq 0$</b>.</p>",
+          "tex": "= 3x \\quad (x \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{a^2 b}{a b}",
+      "note": "Which letters are on the top AND on the bottom? You may cancel those.",
+      "ergebnis": "a \\quad (a \\neq 0,\\ b \\neq 0)",
+      "solution": [
+        {
+          "title": "Compare the factors",
+          "text": "<p>Top: <b>a · a · b</b>. Bottom: <b>a · b</b>. In common: one <b>a</b> and one <b>b</b>.</p>",
+          "tex": "\\frac{a^2 b}{a b} = \\frac{a \\cdot (a b)}{a b}"
+        },
+        {
+          "title": "Cancel ab",
+          "text": "<p>The factor <b>a b</b> is on the top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $a b \\neq 0$, so <b>$a \\neq 0$</b> and <b>$b \\neq 0$</b>.</p>",
+          "tex": "= a \\quad (a \\neq 0,\\ b \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Find the domain",
+      "q": "\\frac{1}{x - 3}",
+      "note": "You can never divide by 0. For which x does the denominator become 0?",
+      "ergebnis": "D = \\mathbb{R} \\setminus \\{3\\}",
+      "solution": [
+        {
+          "title": "Set the denominator = 0",
+          "text": "<p>We are looking for the x that makes the denominator 0. Set it equal to 0:</p>",
+          "tex": "x - 3 = 0"
+        },
+        {
+          "title": "Solve for x",
+          "text": "<p>Add 3 to both sides:</p>",
+          "tex": "x = 3"
+        },
+        {
+          "title": "Result",
+          "text": "<p>For <b>$x = 3$</b> the denominator would be 0 → not allowed. All other numbers are allowed.</p>",
+          "tex": "D = \\mathbb{R} \\setminus \\{3\\}"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Find the domain",
+      "q": "\\frac{5}{x + 4}",
+      "note": "Set the denominator equal to 0 and solve for x.",
+      "ergebnis": "D = \\mathbb{R} \\setminus \\{-4\\}",
+      "solution": [
+        {
+          "title": "Set the denominator = 0",
+          "text": "<p>Only the denominator can cause problems:</p>",
+          "tex": "x + 4 = 0"
+        },
+        {
+          "title": "Solve for x",
+          "text": "<p>Subtract 4 from both sides:</p>",
+          "tex": "x = -4"
+        },
+        {
+          "title": "Result",
+          "text": "<p><b>$x = -4$</b> is not allowed, otherwise you would be dividing by 0.</p>",
+          "tex": "D = \\mathbb{R} \\setminus \\{-4\\}"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{10x}{5x^2}",
+      "note": "Cancel the numbers and one power of x. One x is left on the bottom.",
+      "ergebnis": "\\frac{2}{x} \\quad (x \\neq 0)",
+      "solution": [
+        {
+          "title": "Write out the factors",
+          "text": "<p>Numbers: $10 \\div 5 = 2$. The bottom contains <b>x²</b> = x · x, the top only one <b>x</b>.</p>",
+          "tex": "\\frac{10x}{5x^2} = \\frac{5x \\cdot 2}{5x \\cdot x}"
+        },
+        {
+          "title": "Cancel the factor 5x",
+          "text": "<p><b>5x</b> is on the top and on the bottom → cancel it. One <b>x</b> is left on the bottom.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq 0$</b>.</p>",
+          "tex": "= \\frac{2}{x} \\quad (x \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{x^2 + 2x}{x}",
+      "note": "Factor out x in the numerator. Then the factor x is on the top and on the bottom.",
+      "ergebnis": "x + 2 \\quad (x \\neq 0)",
+      "solution": [
+        {
+          "title": "Factor the numerator",
+          "text": "<p><b>x²</b> and <b>2x</b> each contain an <b>x</b>:</p>",
+          "tex": "\\frac{x^2 + 2x}{x} = \\frac{x \\cdot (x + 2)}{x}"
+        },
+        {
+          "title": "Cancel the factor x",
+          "text": "<p>The factor <b>x</b> on the top and on the bottom cancels.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq 0$</b>.</p>",
+          "tex": "= x + 2 \\quad (x \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{x + 3}{x}",
+      "note": "Careful: x + 3 is a sum, not a product. Can it be cancelled?",
+      "ergebnis": "\\frac{x + 3}{x} \\ \\text{(cannot be simplified)} \\quad (x \\neq 0)",
+      "solution": [
+        {
+          "title": "Cancelling means removing factors",
+          "text": "<p>You may only cancel <b>common factors</b> (things that are multiplied) — <span class='hl-b'>never single terms of a sum</span>.</p>"
+        },
+        {
+          "title": "Look at the numerator",
+          "text": "<p>The top is the <b>sum</b> $x + 3$. The x there is <em>not</em> a factor of the whole numerator, just part of the sum.</p><p>It would be wrong to cancel the x on the bottom against the x in $x + 3$!</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>There is no common factor here. The term stays as it is:</p>",
+          "tex": "\\frac{x + 3}{x} \\ \\text{(cannot be simplified)} \\quad (x \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 4}{x - 2}",
+      "note": "x² − 4 is a binomial formula: a² − b² = (a + b)(a − b).",
+      "ergebnis": "x + 2 \\quad (x \\neq 2)",
+      "solution": [
+        {
+          "title": "Numerator with the 3rd binomial formula",
+          "text": "<p>$x^2 - 4 = x^2 - 2^2$. This is <b>a² − b²</b> with $a = x$, $b = 2$:</p>",
+          "tex": "\\frac{x^2 - 4}{x - 2} = \\frac{(x - 2)(x + 2)}{x - 2}"
+        },
+        {
+          "title": "Cancel the bracket (x−2)",
+          "text": "<p>The bracket <b>(x − 2)</b> is on the top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $(x - 2) \\neq 0$, so <b>$x \\neq 2$</b> (write this down even after cancelling!).</p>",
+          "tex": "= x + 2 \\quad (x \\neq 2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 9}{x + 3}",
+      "note": "x² − 9 = x² − 3². Which binomial formula fits?",
+      "ergebnis": "x - 3 \\quad (x \\neq -3)",
+      "solution": [
+        {
+          "title": "Factorise the numerator",
+          "text": "<p>$x^2 - 9 = x^2 - 3^2 = (x - 3)(x + 3)$ (3rd binomial formula).</p>",
+          "tex": "\\frac{x^2 - 9}{x + 3} = \\frac{(x - 3)(x + 3)}{x + 3}"
+        },
+        {
+          "title": "Cancel the bracket (x+3)",
+          "text": "<p><b>(x + 3)</b> is on the top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $(x + 3) \\neq 0$, so <b>$x \\neq -3$</b>.</p>",
+          "tex": "= x - 3 \\quad (x \\neq -3)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x^2 + 6x + 9}{x + 3}",
+      "note": "x² + 6x + 9 is a perfect square: (x + 3)².",
+      "ergebnis": "x + 3 \\quad (x \\neq -3)",
+      "solution": [
+        {
+          "title": "Recognise the numerator as a square",
+          "text": "<p>$x^2 + 6x + 9 = (x + 3)^2$ (1st binomial formula, because $2 \\cdot x \\cdot 3 = 6x$).</p>",
+          "tex": "\\frac{x^2 + 6x + 9}{x + 3} = \\frac{(x + 3)(x + 3)}{x + 3}"
+        },
+        {
+          "title": "Cancel (x+3) once",
+          "text": "<p>One factor <b>(x + 3)</b> is on the top and on the bottom → cancel it. One bracket is still left on the top.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq -3$</b>.</p>",
+          "tex": "= x + 3 \\quad (x \\neq -3)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 10x + 25}{x - 5}",
+      "note": "x² − 10x + 25 = (x − 5)². Check: 2 · x · 5 = 10x.",
+      "ergebnis": "x - 5 \\quad (x \\neq 5)",
+      "solution": [
+        {
+          "title": "Recognise the numerator as a square",
+          "text": "<p>$x^2 - 10x + 25 = (x - 5)^2$ (2nd binomial formula).</p>",
+          "tex": "\\frac{x^2 - 10x + 25}{x - 5} = \\frac{(x - 5)(x - 5)}{x - 5}"
+        },
+        {
+          "title": "Cancel (x−5) once",
+          "text": "<p>One factor <b>(x − 5)</b> on the top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq 5$</b>.</p>",
+          "tex": "= x - 5 \\quad (x \\neq 5)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 1}{x + 1}",
+      "note": "x² − 1 = x² − 1². This is a² − b² again.",
+      "ergebnis": "x - 1 \\quad (x \\neq -1)",
+      "solution": [
+        {
+          "title": "Factorise the numerator",
+          "text": "<p>$x^2 - 1 = (x - 1)(x + 1)$ (3rd binomial formula, $b = 1$).</p>",
+          "tex": "\\frac{x^2 - 1}{x + 1} = \\frac{(x - 1)(x + 1)}{x + 1}"
+        },
+        {
+          "title": "Cancel the bracket (x+1)",
+          "text": "<p><b>(x + 1)</b> is on the top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq -1$</b>.</p>",
+          "tex": "= x - 1 \\quad (x \\neq -1)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{2x^2 - 8}{x + 2}",
+      "note": "First factor out the 2 in the numerator. Then you have 2(x² − 4).",
+      "ergebnis": "2x - 4 \\quad (x \\neq -2)",
+      "solution": [
+        {
+          "title": "Factor out the number",
+          "text": "<p>$2x^2 - 8 = 2 \\cdot (x^2 - 4)$. The bracket is a² − b²:</p>",
+          "tex": "2x^2 - 8 = 2 \\cdot (x - 2)(x + 2)"
+        },
+        {
+          "title": "Substitute and cancel",
+          "text": "<p>Now <b>(x + 2)</b> is on the top and on the bottom → cancel it.</p>",
+          "tex": "\\frac{2(x - 2)(x + 2)}{x + 2}"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq -2$</b>.</p>",
+          "tex": "= 2(x - 2) = 2x - 4 \\quad (x \\neq -2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x - 3}{x^2 - 9}",
+      "note": "This time the binomial formula is in the denominator: x² − 9.",
+      "ergebnis": "\\frac{1}{x + 3} \\quad (x \\neq 3,\\ x \\neq -3)",
+      "solution": [
+        {
+          "title": "Factorise the denominator",
+          "text": "<p>$x^2 - 9 = (x - 3)(x + 3)$. The numerator already has <b>(x − 3)</b>.</p>",
+          "tex": "\\frac{x - 3}{x^2 - 9} = \\frac{x - 3}{(x - 3)(x + 3)}"
+        },
+        {
+          "title": "Cancel the bracket (x−3)",
+          "text": "<p>The factor <b>(x − 3)</b> is on top and on the bottom → cancel it. A <b>1</b> is left on top.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$: <b>$x \\neq 3$</b> and <b>$x \\neq -3$</b> (both values come from the original denominator).</p>",
+          "tex": "= \\frac{1}{x + 3} \\quad (x \\neq 3,\\ x \\neq -3)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Find the domain",
+      "q": "\\frac{x + 1}{x^2 - 16}",
+      "note": "x² − 16 = 0 has two solutions. Think of the binomial formula.",
+      "ergebnis": "D = \\mathbb{R} \\setminus \\{-4,\\ 4\\}",
+      "solution": [
+        {
+          "title": "Set the denominator = 0",
+          "text": "<p>$x^2 - 16 = (x - 4)(x + 4)$. A product is 0 if one factor is 0:</p>",
+          "tex": "(x - 4)(x + 4) = 0"
+        },
+        {
+          "title": "Find both solutions",
+          "text": "<p>$x - 4 = 0 \\Rightarrow x = 4$ &nbsp;or&nbsp; $x + 4 = 0 \\Rightarrow x = -4$.</p>",
+          "tex": "x = 4 \\quad \\text{or} \\quad x = -4"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Neither value is allowed:</p>",
+          "tex": "D = \\mathbb{R} \\setminus \\{-4,\\ 4\\}"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 4}{x^2 - 4x + 4}",
+      "note": "The numerator is a² − b², the denominator is a square (x − 2)². Factorise both.",
+      "ergebnis": "\\frac{x + 2}{x - 2} \\quad (x \\neq 2)",
+      "solution": [
+        {
+          "title": "Factorise numerator and denominator",
+          "text": "<p>Numerator: $x^2 - 4 = (x - 2)(x + 2)$.<br>Denominator: $x^2 - 4x + 4 = (x - 2)^2$.</p>",
+          "tex": "\\frac{x^2 - 4}{x^2 - 4x + 4} = \\frac{(x - 2)(x + 2)}{(x - 2)(x - 2)}"
+        },
+        {
+          "title": "Cancel (x−2) once",
+          "text": "<p>The factor <b>(x − 2)</b> is on top and on the bottom → cancel it once.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq 2$</b>.</p>",
+          "tex": "= \\frac{x + 2}{x - 2} \\quad (x \\neq 2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x^2 + 9}{x + 3}",
+      "note": "Careful: x² + 9 is a sum of squares. Can you factorise it?",
+      "ergebnis": "\\frac{x^2 + 9}{x + 3} \\ \\text{(cannot be simplified)} \\quad (x \\neq -3)",
+      "solution": [
+        {
+          "title": "Check the numerator",
+          "text": "<p>$x^2 + 9$ is a <b>sum</b>. Only $x^2 - 9$ (with a minus) would be a² − b². With a plus, you <span class='hl-b'>cannot</span> factorise it here with a binomial formula.</p>"
+        },
+        {
+          "title": "No common factor",
+          "text": "<p>The numerator stays a sum without the factor (x + 3). There is nothing to cancel.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The expression is already fully simplified:</p>",
+          "tex": "\\frac{x^2 + 9}{x + 3} \\ \\text{(cannot be simplified)} \\quad (x \\neq -3)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 4}{x^2 - 2x}",
+      "note": "Numerator: binomial formula. Denominator: factor out x. Then compare.",
+      "ergebnis": "\\frac{x + 2}{x} \\quad (x \\neq 0,\\ x \\neq 2)",
+      "solution": [
+        {
+          "title": "Factorise numerator and denominator",
+          "text": "<p>Numerator: $x^2 - 4 = (x - 2)(x + 2)$.<br>Denominator: $x^2 - 2x = x \\cdot (x - 2)$.</p>",
+          "tex": "\\frac{x^2 - 4}{x^2 - 2x} = \\frac{(x - 2)(x + 2)}{x \\cdot (x - 2)}"
+        },
+        {
+          "title": "Cancel the bracket (x−2)",
+          "text": "<p>The factor <b>(x − 2)</b> is on top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The original denominator $x(x - 2)$ becomes 0 at $x = 0$ and $x = 2$. Exclude both values:</p>",
+          "tex": "= \\frac{x + 2}{x} \\quad (x \\neq 0,\\ x \\neq 2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 9}{x^2 + 3x}",
+      "note": "Numerator: a² − b². Denominator: factor out x.",
+      "ergebnis": "\\frac{x - 3}{x} \\quad (x \\neq 0,\\ x \\neq -3)",
+      "solution": [
+        {
+          "title": "Factorise numerator and denominator",
+          "text": "<p>Numerator: $x^2 - 9 = (x - 3)(x + 3)$.<br>Denominator: $x^2 + 3x = x \\cdot (x + 3)$.</p>",
+          "tex": "\\frac{x^2 - 9}{x^2 + 3x} = \\frac{(x - 3)(x + 3)}{x \\cdot (x + 3)}"
+        },
+        {
+          "title": "Cancel the bracket (x+3)",
+          "text": "<p>The common factor <b>(x + 3)</b> → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The denominator $x(x + 3)$ becomes 0 at $x = 0$ and $x = -3$:</p>",
+          "tex": "= \\frac{x - 3}{x} \\quad (x \\neq 0,\\ x \\neq -3)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 25}{x^2 - 5x}",
+      "note": "Numerator: binomial formula with 5. Denominator: factor out x.",
+      "ergebnis": "\\frac{x + 5}{x} \\quad (x \\neq 0,\\ x \\neq 5)",
+      "solution": [
+        {
+          "title": "Factorise numerator and denominator",
+          "text": "<p>Numerator: $x^2 - 25 = (x - 5)(x + 5)$.<br>Denominator: $x^2 - 5x = x \\cdot (x - 5)$.</p>",
+          "tex": "\\frac{x^2 - 25}{x^2 - 5x} = \\frac{(x - 5)(x + 5)}{x \\cdot (x - 5)}"
+        },
+        {
+          "title": "Cancel the bracket (x−5)",
+          "text": "<p>The factor <b>(x − 5)</b> → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The denominator $x(x - 5)$ becomes 0 at $x = 0$ and $x = 5$:</p>",
+          "tex": "= \\frac{x + 5}{x} \\quad (x \\neq 0,\\ x \\neq 5)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{2x^2 - 8}{x^2 - 4x + 4}",
+      "note": "Numerator: factor out 2 first. Denominator: (x − 2)².",
+      "ergebnis": "\\frac{2(x + 2)}{x - 2} \\quad (x \\neq 2)",
+      "solution": [
+        {
+          "title": "Factorise both",
+          "text": "<p>Numerator: $2x^2 - 8 = 2(x - 2)(x + 2)$.<br>Denominator: $x^2 - 4x + 4 = (x - 2)^2$.</p>",
+          "tex": "\\frac{2x^2 - 8}{x^2 - 4x + 4} = \\frac{2(x - 2)(x + 2)}{(x - 2)(x - 2)}"
+        },
+        {
+          "title": "Cancel (x−2) once",
+          "text": "<p>The factor <b>(x − 2)</b> appears once on top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq 2$</b>.</p>",
+          "tex": "= \\frac{2(x + 2)}{x - 2} \\quad (x \\neq 2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{x^2 + 4x + 4}{x^2 - 4}",
+      "note": "Numerator: the square (x + 2)². Denominator: a² − b². Which factor do they share?",
+      "ergebnis": "\\frac{x + 2}{x - 2} \\quad (x \\neq 2,\\ x \\neq -2)",
+      "solution": [
+        {
+          "title": "Factorise both",
+          "text": "<p>Numerator: $x^2 + 4x + 4 = (x + 2)^2$.<br>Denominator: $x^2 - 4 = (x - 2)(x + 2)$.</p>",
+          "tex": "\\frac{x^2 + 4x + 4}{x^2 - 4} = \\frac{(x + 2)(x + 2)}{(x - 2)(x + 2)}"
+        },
+        {
+          "title": "Cancel (x+2) once",
+          "text": "<p>The common factor is <b>(x + 2)</b> → cancel it once.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The denominator $(x - 2)(x + 2)$ becomes 0 at $x = 2$ and $x = -2$:</p>",
+          "tex": "= \\frac{x + 2}{x - 2} \\quad (x \\neq 2,\\ x \\neq -2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{x - 3}{3 - x}",
+      "note": "3 − x is the opposite of x − 3. Factor out the minus in the denominator.",
+      "ergebnis": "-1 \\quad (x \\neq 3)",
+      "solution": [
+        {
+          "title": "Flip the sign",
+          "text": "<p>We know <b>$b - a = -(a - b)$</b>. So: $3 - x = -(x - 3)$.</p>",
+          "tex": "\\frac{x - 3}{3 - x} = \\frac{x - 3}{-(x - 3)}"
+        },
+        {
+          "title": "Cancel the bracket (x−3)",
+          "text": "<p>Top and bottom both have <b>(x − 3)</b> → cancel it. The minus on the bottom stays.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $(3 - x) \\neq 0$, so <b>$x \\neq 3$</b>.</p>",
+          "tex": "= \\frac{1}{-1} = -1 \\quad (x \\neq 3)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{2 - x}{x^2 - 4}",
+      "note": "2 − x = −(x − 2). Then it matches the binomial formula in the denominator.",
+      "ergebnis": "\\frac{-1}{x + 2} \\quad (x \\neq 2,\\ x \\neq -2)",
+      "solution": [
+        {
+          "title": "Flip the numerator, factorise the denominator",
+          "text": "<p>Numerator: $2 - x = -(x - 2)$.<br>Denominator: $x^2 - 4 = (x - 2)(x + 2)$.</p>",
+          "tex": "\\frac{2 - x}{x^2 - 4} = \\frac{-(x - 2)}{(x - 2)(x + 2)}"
+        },
+        {
+          "title": "Cancel the bracket (x−2)",
+          "text": "<p>The factor <b>(x − 2)</b> is on top and on the bottom → cancel it. The minus stays.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The denominator becomes 0 at $x = 2$ and $x = -2$:</p>",
+          "tex": "= \\frac{-1}{x + 2} \\quad (x \\neq 2,\\ x \\neq -2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - x - 6}{x^2 - 9}",
+      "note": "Factorise the numerator: look for two numbers with product −6 and sum −1.",
+      "ergebnis": "\\frac{x + 2}{x + 3} \\quad (x \\neq 3,\\ x \\neq -3)",
+      "solution": [
+        {
+          "title": "Factorise the numerator",
+          "text": "<p>We need two numbers with product $-6$ and sum $-1$ → they are $-3$ and $+2$.</p>",
+          "tex": "x^2 - x - 6 = (x - 3)(x + 2)"
+        },
+        {
+          "title": "Factorise the denominator",
+          "text": "<p>$x^2 - 9 = (x - 3)(x + 3)$ (3rd binomial formula). Now compare:</p>",
+          "tex": "\\frac{(x - 3)(x + 2)}{(x - 3)(x + 3)}"
+        },
+        {
+          "title": "Cancel and result",
+          "text": "<p>Cancel the factor <b>(x − 3)</b>. The denominator becomes 0 at $x = 3$ and $x = -3$:</p>",
+          "tex": "= \\frac{x + 2}{x + 3} \\quad (x \\neq 3,\\ x \\neq -3)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{x^3 - x}{x^2 - 1}",
+      "note": "First factor out x on top, then x² − 1 appears again.",
+      "ergebnis": "x \\quad (x \\neq 1,\\ x \\neq -1)",
+      "solution": [
+        {
+          "title": "Factor out in the numerator",
+          "text": "<p>$x^3 - x = x \\cdot (x^2 - 1)$. And $x^2 - 1 = (x - 1)(x + 1)$.</p>",
+          "tex": "x^3 - x = x \\cdot (x - 1)(x + 1)"
+        },
+        {
+          "title": "Factorise the denominator",
+          "text": "<p>Denominator: $x^2 - 1 = (x - 1)(x + 1)$. Substitute:</p>",
+          "tex": "\\frac{x \\cdot (x - 1)(x + 1)}{(x - 1)(x + 1)}"
+        },
+        {
+          "title": "Cancel and result",
+          "text": "<p>Cancel both brackets <b>(x − 1)</b> and <b>(x + 1)</b>. The denominator becomes 0 at $x = 1$ and $x = -1$:</p>",
+          "tex": "= x \\quad (x \\neq 1,\\ x \\neq -1)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "type": "Find the domain",
+      "q": "\\frac{x - 1}{x^2 + x - 6}",
+      "note": "Factorise the denominator: two numbers with product −6 and sum +1.",
+      "ergebnis": "D = \\mathbb{R} \\setminus \\{-3,\\ 2\\}",
+      "solution": [
+        {
+          "title": "Factorise the denominator",
+          "text": "<p>We need two numbers with product $-6$ and sum $+1$ → they are $+3$ and $-2$.</p>",
+          "tex": "x^2 + x - 6 = (x + 3)(x - 2)"
+        },
+        {
+          "title": "Set the denominator = 0",
+          "text": "<p>A product is 0 if one factor is 0:</p>",
+          "tex": "x + 3 = 0 \\ \\text{or} \\ x - 2 = 0"
+        },
+        {
+          "title": "Result",
+          "text": "<p>$x = -3$ and $x = 2$ are not allowed:</p>",
+          "tex": "D = \\mathbb{R} \\setminus \\{-3,\\ 2\\}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{48}",
+      "note": "What is the largest square number in 48? Think of 4, 9, 16, 25...",
+      "ergebnis": "4\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>48</b> into a <b>square number</b> times a remainder: $48 = 16 \\cdot 3$. The <b>16</b> is a square ($4^2$).</p>",
+          "tex": "\\sqrt{48} = \\sqrt{\\mathbf{16} \\cdot 3}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>We know $\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}$. <b>16</b> becomes <b>4</b>, the <b>3</b> stays under the root.</p>",
+          "tex": "= \\sqrt{16} \\cdot \\sqrt{3} = 4\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{72}",
+      "note": "Look for the largest square number in 72. 36 is a square...",
+      "ergebnis": "6\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>72</b>: $72 = 36 \\cdot 2$. The <b>36</b> is a square ($6^2$).</p>",
+          "tex": "\\sqrt{72} = \\sqrt{\\mathbf{36} \\cdot 2}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>Split it with $\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}$. <b>36</b> becomes <b>6</b>.</p>",
+          "tex": "= \\sqrt{36} \\cdot \\sqrt{2} = 6\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{50}",
+      "note": "Which square number is in 50? Try 25.",
+      "ergebnis": "5\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>50</b>: $50 = 25 \\cdot 2$. The <b>25</b> is a square ($5^2$).</p>",
+          "tex": "\\sqrt{50} = \\sqrt{\\mathbf{25} \\cdot 2}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>With $\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}$, <b>25</b> becomes <b>5</b>.</p>",
+          "tex": "= \\sqrt{25} \\cdot \\sqrt{2} = 5\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{18}",
+      "note": "Which square number fits into 18? Think of 9.",
+      "ergebnis": "3\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>18</b>: $18 = 9 \\cdot 2$. The <b>9</b> is a square ($3^2$).</p>",
+          "tex": "\\sqrt{18} = \\sqrt{\\mathbf{9} \\cdot 2}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>The <b>9</b> becomes <b>3</b>, the <b>2</b> stays under the root.</p>",
+          "tex": "= \\sqrt{9} \\cdot \\sqrt{2} = 3\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{12}",
+      "note": "Which square number is in 12? Try 4.",
+      "ergebnis": "2\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>12</b>: $12 = 4 \\cdot 3$. The <b>4</b> is a square ($2^2$).</p>",
+          "tex": "\\sqrt{12} = \\sqrt{\\mathbf{4} \\cdot 3}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>The <b>4</b> becomes <b>2</b>, the <b>3</b> stays.</p>",
+          "tex": "= \\sqrt{4} \\cdot \\sqrt{3} = 2\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{75}",
+      "note": "Which square number fits into 75? Think of 25.",
+      "ergebnis": "5\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>75</b>: $75 = 25 \\cdot 3$. The <b>25</b> is a square ($5^2$).</p>",
+          "tex": "\\sqrt{75} = \\sqrt{\\mathbf{25} \\cdot 3}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>The <b>25</b> becomes <b>5</b>, the <b>3</b> stays under the root.</p>",
+          "tex": "= \\sqrt{25} \\cdot \\sqrt{3} = 5\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{32}",
+      "note": "Look for the largest square number in 32. 16 fits.",
+      "ergebnis": "4\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>32</b>: $32 = 16 \\cdot 2$. The <b>16</b> is a square ($4^2$).</p><p><span class='hl-muted'>Take the largest one: 32 = 4 · 8 would be smaller, 16 · 2 takes more out.</span></p>",
+          "tex": "\\sqrt{32} = \\sqrt{\\mathbf{16} \\cdot 2}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>The <b>16</b> becomes <b>4</b>.</p>",
+          "tex": "= \\sqrt{16} \\cdot \\sqrt{2} = 4\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{200}",
+      "note": "Which square number is in 200? Think of 100.",
+      "ergebnis": "10\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>200</b>: $200 = 100 \\cdot 2$. The <b>100</b> is a square ($10^2$).</p>",
+          "tex": "\\sqrt{200} = \\sqrt{\\mathbf{100} \\cdot 2}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>The <b>100</b> becomes <b>10</b>.</p>",
+          "tex": "= \\sqrt{100} \\cdot \\sqrt{2} = 10\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{98}",
+      "note": "Which square number fits into 98? Try 49.",
+      "ergebnis": "7\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>98</b>: $98 = 49 \\cdot 2$. The <b>49</b> is a square ($7^2$).</p>",
+          "tex": "\\sqrt{98} = \\sqrt{\\mathbf{49} \\cdot 2}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>The <b>49</b> becomes <b>7</b>.</p>",
+          "tex": "= \\sqrt{49} \\cdot \\sqrt{2} = 7\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{27}",
+      "note": "Which square number is in 27? Think of 9.",
+      "ergebnis": "3\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>27</b>: $27 = 9 \\cdot 3$. The <b>9</b> is a square ($3^2$).</p>",
+          "tex": "\\sqrt{27} = \\sqrt{\\mathbf{9} \\cdot 3}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>The <b>9</b> becomes <b>3</b>, the <b>3</b> stays under the root.</p>",
+          "tex": "= \\sqrt{9} \\cdot \\sqrt{3} = 3\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{75p^{12}}",
+      "note": "Split them separately: the number 75 and the power p¹². With even powers, the exponent is halved. For $p \\geq 0$.",
+      "ergebnis": "5p^{6}\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Separate the number and the power",
+          "text": "<p>$\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}$. Take the root of the number and the variable separately: $75 = 25 \\cdot 3$.</p>",
+          "tex": "\\sqrt{75p^{12}} = \\sqrt{\\mathbf{25} \\cdot 3} \\cdot \\sqrt{p^{12}}"
+        },
+        {
+          "title": "Power: halve the exponent",
+          "text": "<p>With an <b>even</b> power, the exponent is halved: $\\sqrt{p^{12}} = p^{6}$.</p>",
+          "tex": "= 5\\sqrt{3} \\cdot p^{6}"
+        },
+        {
+          "title": "Tidy up the result",
+          "text": "<p>Factors go in front of the root, the rest stays under it. For $p \\geq 0$.</p>",
+          "tex": "= 5p^{6}\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{x^{5}}",
+      "note": "Split the odd power into an even part and a remainder. For $x \\geq 0$.",
+      "ergebnis": "x^{2}\\sqrt{x}",
+      "solution": [
+        {
+          "title": "Split the power",
+          "text": "<p>$x^5$ is <b>odd</b>. Split it into an even power times a remainder: $x^5 = x^4 \\cdot x$.</p>",
+          "tex": "\\sqrt{x^{5}} = \\sqrt{x^{4} \\cdot x}"
+        },
+        {
+          "title": "Take out the even power",
+          "text": "<p>$\\sqrt{x^{4}}$ becomes $x^{2}$ (halve the exponent). The single <b>x</b> stays under the root. For $x \\geq 0$.</p>",
+          "tex": "= \\sqrt{x^{4}} \\cdot \\sqrt{x} = x^{2}\\sqrt{x}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{1}{\\sqrt{3}}",
+      "note": "A root should not be in the denominator. Multiply the top and bottom of the fraction by exactly this root.",
+      "ergebnis": "\\frac{\\sqrt{3}}{3}",
+      "solution": [
+        {
+          "title": "Multiply by the root",
+          "text": "<p>Multiply numerator and denominator by <b>$\\sqrt{3}$</b>. The bottom becomes $\\sqrt{3} \\cdot \\sqrt{3} = 3$.</p>",
+          "tex": "\\frac{1}{\\sqrt{3}} = \\frac{1 \\cdot \\sqrt{3}}{\\sqrt{3} \\cdot \\sqrt{3}}"
+        },
+        {
+          "title": "The denominator is now root-free",
+          "text": "<p>The denominator becomes <b>3</b>, the top is $\\sqrt{3}$.</p>",
+          "tex": "= \\frac{\\sqrt{3}}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{12a^{2}}",
+      "note": "Separate the number 12 from the power a². With a², the exponent is halved. For $a \\geq 0$.",
+      "ergebnis": "2a\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Separate the number and the variable",
+          "text": "<p>$12 = 4 \\cdot 3$ and $\\sqrt{a^{2}} = a$. Take the root of each separately.</p>",
+          "tex": "\\sqrt{12a^{2}} = \\sqrt{\\mathbf{4} \\cdot 3} \\cdot \\sqrt{a^{2}}"
+        },
+        {
+          "title": "Take them out",
+          "text": "<p><b>4</b> becomes <b>2</b>, $a^2$ becomes <b>a</b>. For $a \\geq 0$.</p>",
+          "tex": "= 2\\sqrt{3} \\cdot a = 2a\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{x^{4}}",
+      "note": "The exponent is even. What happens to the exponent then?",
+      "ergebnis": "x^{2}",
+      "solution": [
+        {
+          "title": "Halve the exponent",
+          "text": "<p>With an <b>even</b> power, the root comes out cleanly: the exponent is halved.</p>",
+          "tex": "\\sqrt{x^{4}} = x^{4 \\div 2}"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Nothing is left under the root.</p>",
+          "tex": "= x^{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{5}{\\sqrt{5}}",
+      "note": "First make the denominator root-free, then cancel. Multiply top and bottom by the root from the denominator.",
+      "ergebnis": "\\sqrt{5}",
+      "solution": [
+        {
+          "title": "Multiply by the root",
+          "text": "<p>Multiply top and bottom by <b>$\\sqrt{5}$</b>. The bottom becomes $\\sqrt{5} \\cdot \\sqrt{5} = 5$.</p>",
+          "tex": "\\frac{5}{\\sqrt{5}} = \\frac{5\\sqrt{5}}{\\sqrt{5} \\cdot \\sqrt{5}} = \\frac{5\\sqrt{5}}{5}"
+        },
+        {
+          "title": "Cancel",
+          "text": "<p>The <b>5</b> on top and on the bottom cancel out.</p>",
+          "tex": "= \\sqrt{5}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{x^{3}}",
+      "note": "Odd power: split it into an even part and a leftover x. For $x \\geq 0$.",
+      "ergebnis": "x\\sqrt{x}",
+      "solution": [
+        {
+          "title": "Split the power",
+          "text": "<p>$x^3 = x^2 \\cdot x$. You can take the even part $x^2$ out.</p>",
+          "tex": "\\sqrt{x^{3}} = \\sqrt{x^{2} \\cdot x}"
+        },
+        {
+          "title": "Take out the even power",
+          "text": "<p>$\\sqrt{x^{2}}$ becomes <b>x</b>, the leftover <b>x</b> stays under the root. For $x \\geq 0$.</p>",
+          "tex": "= x\\sqrt{x}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{32y^{2}}",
+      "note": "Deal with the number 32 and the power y² separately. 16 goes into 32. For $y \\geq 0$.",
+      "ergebnis": "4y\\sqrt{2}",
+      "solution": [
+        {
+          "title": "Separate the number and the variable",
+          "text": "<p>$32 = 16 \\cdot 2$ and $\\sqrt{y^{2}} = y$.</p>",
+          "tex": "\\sqrt{32y^{2}} = \\sqrt{\\mathbf{16} \\cdot 2} \\cdot \\sqrt{y^{2}}"
+        },
+        {
+          "title": "Take them out",
+          "text": "<p><b>16</b> becomes <b>4</b>, $y^2$ becomes <b>y</b>. For $y \\geq 0$.</p>",
+          "tex": "= 4\\sqrt{2} \\cdot y = 4y\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{a^{5}b^{2}}",
+      "note": "Deal with each power on its own. a⁵ is odd, b² is even. For $a, b \\geq 0$.",
+      "ergebnis": "a^{2}b\\sqrt{a}",
+      "solution": [
+        {
+          "title": "Split the powers",
+          "text": "<p>$a^5 = a^4 \\cdot a$ (even times remainder), $b^2$ is already even.</p>",
+          "tex": "\\sqrt{a^{5}b^{2}} = \\sqrt{a^{4} \\cdot a} \\cdot \\sqrt{b^{2}}"
+        },
+        {
+          "title": "Take out the even powers",
+          "text": "<p>$\\sqrt{a^{4}} = a^{2}$, $\\sqrt{b^{2}} = b$. The leftover <b>a</b> stays under the root. For $a, b \\geq 0$.</p>",
+          "tex": "= a^{2}\\sqrt{a} \\cdot b = a^{2}b\\sqrt{a}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{x^{6}}",
+      "note": "Even power: the exponent is halved.",
+      "ergebnis": "x^{3}",
+      "solution": [
+        {
+          "title": "Halve the exponent",
+          "text": "<p>$x^6$ is <b>even</b>, so the root comes out cleanly.</p>",
+          "tex": "\\sqrt{x^{6}} = x^{6 \\div 2}"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Nothing is left under the root.</p>",
+          "tex": "= x^{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt{\\frac{3}{4}}",
+      "note": "You may split the root of a fraction between numerator and denominator. Which root works out exactly?",
+      "ergebnis": "\\frac{\\sqrt{3}}{2}",
+      "solution": [
+        {
+          "title": "Split the root over the fraction",
+          "text": "<p>$\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$. Take the root of the numerator and the denominator separately.</p>",
+          "tex": "\\sqrt{\\frac{3}{4}} = \\frac{\\sqrt{3}}{\\sqrt{4}}"
+        },
+        {
+          "title": "Take the root of the denominator",
+          "text": "<p>$\\sqrt{4} = 2$. The numerator $\\sqrt{3}$ stays as it is.</p>",
+          "tex": "= \\frac{\\sqrt{3}}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt{\\frac{2}{9}}",
+      "note": "Split the root of the fraction between numerator and denominator. 9 is a square.",
+      "ergebnis": "\\frac{\\sqrt{2}}{3}",
+      "solution": [
+        {
+          "title": "Split the root over the fraction",
+          "text": "<p>$\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}$.</p>",
+          "tex": "\\sqrt{\\frac{2}{9}} = \\frac{\\sqrt{2}}{\\sqrt{9}}"
+        },
+        {
+          "title": "Take the root of the denominator",
+          "text": "<p>$\\sqrt{9} = 3$, the numerator $\\sqrt{2}$ stays.</p>",
+          "tex": "= \\frac{\\sqrt{2}}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt{\\frac{5}{8}}",
+      "note": "First split the root, then simplify the denominator and finally make it root-free.",
+      "ergebnis": "\\frac{\\sqrt{10}}{4}",
+      "solution": [
+        {
+          "title": "Split the root over the fraction",
+          "text": "<p>$\\sqrt{\\frac{5}{8}} = \\frac{\\sqrt{5}}{\\sqrt{8}}$. The denominator contains $\\sqrt{8} = 2\\sqrt{2}$.</p>",
+          "tex": "\\sqrt{\\frac{5}{8}} = \\frac{\\sqrt{5}}{\\sqrt{8}} = \\frac{\\sqrt{5}}{2\\sqrt{2}}"
+        },
+        {
+          "title": "Rationalise the denominator",
+          "text": "<p>Multiply top and bottom by <b>$\\sqrt{2}$</b>: on top $\\sqrt{5}\\cdot\\sqrt{2} = \\sqrt{10}$, on the bottom $2 \\cdot 2 = 4$.</p>",
+          "tex": "= \\frac{\\sqrt{5} \\cdot \\sqrt{2}}{2\\sqrt{2} \\cdot \\sqrt{2}} = \\frac{\\sqrt{10}}{4}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{3}{\\sqrt{12}}",
+      "note": "First simplify the root in the denominator, then rationalise and cancel.",
+      "ergebnis": "\\frac{\\sqrt{3}}{2}",
+      "solution": [
+        {
+          "title": "Simplify the root in the denominator",
+          "text": "<p>$\\sqrt{12} = \\sqrt{4 \\cdot 3} = 2\\sqrt{3}$.</p>",
+          "tex": "\\frac{3}{\\sqrt{12}} = \\frac{3}{2\\sqrt{3}}"
+        },
+        {
+          "title": "Multiply by the root",
+          "text": "<p>Multiply top and bottom by <b>$\\sqrt{3}$</b>: the bottom becomes $2\\sqrt{3}\\cdot\\sqrt{3} = 2 \\cdot 3 = 6$.</p>",
+          "tex": "= \\frac{3\\sqrt{3}}{2\\sqrt{3} \\cdot \\sqrt{3}} = \\frac{3\\sqrt{3}}{6}"
+        },
+        {
+          "title": "Cancel",
+          "text": "<p>Cancel $3$ and $6$ by <b>3</b>.</p>",
+          "tex": "= \\frac{\\sqrt{3}}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt[3]{16}",
+      "note": "Cube root: look for the largest cube number (1, 8, 27...) in 16, not the square number.",
+      "ergebnis": "2\\sqrt[3]{2}",
+      "solution": [
+        {
+          "title": "Find the cube number",
+          "text": "<p>With the <b>cube</b> root, you take out cube numbers. $16 = 8 \\cdot 2$, and <b>8</b> is a cube number ($2^3$).</p>",
+          "tex": "\\sqrt[3]{16} = \\sqrt[3]{\\mathbf{8} \\cdot 2}"
+        },
+        {
+          "title": "Split the root, then take the cube root",
+          "text": "<p>$\\sqrt[3]{8} = 2$, the <b>2</b> stays under the cube root.</p>",
+          "tex": "= \\sqrt[3]{8} \\cdot \\sqrt[3]{2} = 2\\sqrt[3]{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt[3]{54}",
+      "note": "Cube root: which cube number is in 54? Think of 27.",
+      "ergebnis": "3\\sqrt[3]{2}",
+      "solution": [
+        {
+          "title": "Find the cube number",
+          "text": "<p>$54 = 27 \\cdot 2$, and <b>27</b> is a cube number ($3^3$).</p>",
+          "tex": "\\sqrt[3]{54} = \\sqrt[3]{\\mathbf{27} \\cdot 2}"
+        },
+        {
+          "title": "Split the root, then take the cube root",
+          "text": "<p>$\\sqrt[3]{27} = 3$, the <b>2</b> stays under the cube root.</p>",
+          "tex": "= \\sqrt[3]{27} \\cdot \\sqrt[3]{2} = 3\\sqrt[3]{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt{2a} \\cdot \\sqrt{8a}",
+      "note": "When two roots are multiplied, you may put them under one common root. For $a \\geq 0$.",
+      "ergebnis": "4a",
+      "solution": [
+        {
+          "title": "Put them under one root",
+          "text": "<p>$\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}$. Multiply what is inside: $2a \\cdot 8a = 16a^{2}$.</p>",
+          "tex": "\\sqrt{2a} \\cdot \\sqrt{8a} = \\sqrt{2a \\cdot 8a} = \\sqrt{16a^{2}}"
+        },
+        {
+          "title": "Take the root",
+          "text": "<p>$\\sqrt{16} = 4$ and $\\sqrt{a^{2}} = a$. For $a \\geq 0$.</p>",
+          "tex": "= 4a"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{1}{\\sqrt[3]{2}}",
+      "note": "With a cube root, the denominator should also become root-free. You need a whole cube number under the root – how many factors of 2 are missing to make 2³?",
+      "ergebnis": "\\frac{\\sqrt[3]{4}}{2}",
+      "solution": [
+        {
+          "title": "Multiply by the right factor",
+          "text": "<p>The bottom is $\\sqrt[3]{2}$. For a cube number you need $2^3$, so <b>two</b> factors are missing: multiply top and bottom by $\\sqrt[3]{2^{2}} = \\sqrt[3]{4}$.</p>",
+          "tex": "\\frac{1}{\\sqrt[3]{2}} = \\frac{\\sqrt[3]{4}}{\\sqrt[3]{2} \\cdot \\sqrt[3]{4}}"
+        },
+        {
+          "title": "The denominator is now root-free",
+          "text": "<p>Bottom: $\\sqrt[3]{2 \\cdot 4} = \\sqrt[3]{8} = 2$.</p>",
+          "tex": "= \\frac{\\sqrt[3]{4}}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt{9 + 16}",
+      "note": "Careful: can you split the root over the terms of a sum? Work out both ways and compare.",
+      "ergebnis": "5",
+      "solution": [
+        {
+          "title": "Calculate under the root first",
+          "text": "<p>Under the root there is a <b>sum</b>. Work it out first: $9 + 16 = 25$.</p>",
+          "tex": "\\sqrt{9 + 16} = \\sqrt{25} = 5"
+        },
+        {
+          "title": "Check the trap",
+          "text": "<p>Splitting would give $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$ – a <b>different</b> result!</p>",
+          "tex": "\\sqrt{9} + \\sqrt{16} = 7 \\neq 5"
+        },
+        {
+          "title": "Remember",
+          "text": "<p>$\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}$. Splitting only works for <b>products</b>, never for sums. The correct answer is <b>5</b>.</p>",
+          "tex": "\\sqrt{a+b} \\neq \\sqrt{a} + \\sqrt{b}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\frac{\\sqrt{18x^{5}}}{\\sqrt{2x}}",
+      "note": "When one root is divided by another, you may put them under one common root and then cancel. For $x > 0$.",
+      "ergebnis": "3x^{2}",
+      "solution": [
+        {
+          "title": "Put them under one root",
+          "text": "<p>$\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$. Write the quotient under one root.</p>",
+          "tex": "\\frac{\\sqrt{18x^{5}}}{\\sqrt{2x}} = \\sqrt{\\frac{18x^{5}}{2x}}"
+        },
+        {
+          "title": "Simplify the fraction",
+          "text": "<p>$18 \\div 2 = 9$ and $x^{5} \\div x = x^{4}$.</p>",
+          "tex": "= \\sqrt{9x^{4}}"
+        },
+        {
+          "title": "Take the root",
+          "text": "<p>$\\sqrt{9} = 3$ and $\\sqrt{x^{4}} = x^{2}$. For $x > 0$.</p>",
+          "tex": "= 3x^{2}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for x",
+      "q": "5x = 20",
+      "note": "x is a factor. Which operation undoes the multiplication in front of x?",
+      "ergebnis": "x = 4",
+      "solution": [
+        {
+          "title": "What is blocking x?",
+          "text": "<p>In front of <b>x</b> there is a <b>5</b> as a factor (5 · x). The opposite of multiplying is <b>dividing</b>.</p>",
+          "tex": "5x = 20 \\quad | \\div 5"
+        },
+        {
+          "title": "Divide both sides by 5",
+          "text": "<p>Whatever you do on the left, you must also do on the right:</p><p><span class='hl-muted'>left: 5x ÷ 5 = x &nbsp;&nbsp; right: 20 ÷ 5 = 4</span></p>",
+          "tex": "x = \\frac{20}{5} = 4"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for x",
+      "q": "a = 4x",
+      "note": "x is on the right. Divide both sides by the number in front of x.",
+      "ergebnis": "x = \\frac{a}{4}",
+      "solution": [
+        {
+          "title": "Find the divisor",
+          "text": "<p>In front of <b>x</b> there is a <b>4</b>. Divide both sides by <b>4</b>.</p>",
+          "tex": "a = 4x \\quad | \\div 4"
+        },
+        {
+          "title": "Isolate x",
+          "text": "<p>On the right, 4 ÷ 4 = 1 cancels out, so x is on its own:</p>",
+          "tex": "\\frac{a}{4} = x \\;\\Rightarrow\\; x = \\frac{a}{4}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for r",
+      "q": "U = 2\\pi r",
+      "note": "Circumference of a circle. Everything except r is a factor in front – divide by it.",
+      "ergebnis": "r = \\frac{U}{2\\pi}",
+      "solution": [
+        {
+          "title": "All factors except r",
+          "text": "<p>Next to <b>r</b> there are the factors <b>2</b> and <b>π</b>. Divide both sides by <b>2π</b>.</p>",
+          "tex": "U = 2\\pi r \\quad | \\div 2\\pi"
+        },
+        {
+          "title": "Isolate r",
+          "tex": "r = \\frac{U}{2\\pi}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for a",
+      "q": "A = a \\cdot b",
+      "note": "Area of a rectangle. b is a factor next to a – divide by it.",
+      "ergebnis": "a = \\frac{A}{b}",
+      "solution": [
+        {
+          "title": "Find the divisor",
+          "text": "<p>Next to <b>a</b> there is the factor <b>b</b>. Divide both sides by <b>b</b>.</p>",
+          "tex": "A = a \\cdot b \\quad | \\div b"
+        },
+        {
+          "title": "Isolate a",
+          "text": "<p>On the right, <span class='hl-muted'>b ÷ b = 1</span> cancels out, so a is on its own:</p>",
+          "tex": "a = \\frac{A}{b}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for a",
+      "q": "F = m \\cdot a",
+      "note": "Force = mass times acceleration. m is a factor in front of a.",
+      "ergebnis": "a = \\frac{F}{m}",
+      "solution": [
+        {
+          "title": "Find the divisor",
+          "text": "<p>In front of <b>a</b> there is the factor <b>m</b>. Divide both sides by <b>m</b>.</p>",
+          "tex": "F = m \\cdot a \\quad | \\div m"
+        },
+        {
+          "title": "Isolate a",
+          "tex": "a = \\frac{F}{m}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for x",
+      "q": "9x = 72",
+      "note": "x is a factor. Divide by the number in front of x.",
+      "ergebnis": "x = 8",
+      "solution": [
+        {
+          "title": "Divide by 9",
+          "text": "<p>In front of <b>x</b> there is a <b>9</b>. Divide both sides by <b>9</b>.</p>",
+          "tex": "9x = 72 \\quad | \\div 9"
+        },
+        {
+          "title": "Work it out",
+          "text": "<p><span class='hl-muted'>left: 9x ÷ 9 = x &nbsp;&nbsp; right: 72 ÷ 9 = 8</span></p>",
+          "tex": "x = \\frac{72}{9} = 8"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for R",
+      "q": "U = R \\cdot I",
+      "note": "Ohm's law. I is a factor next to R – divide by it.",
+      "ergebnis": "R = \\frac{U}{I}",
+      "solution": [
+        {
+          "title": "Find the divisor",
+          "text": "<p>Next to <b>R</b> there is the factor <b>I</b>. Divide both sides by <b>I</b>.</p>",
+          "tex": "U = R \\cdot I \\quad | \\div I"
+        },
+        {
+          "title": "Isolate R",
+          "tex": "R = \\frac{U}{I}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for s",
+      "q": "W = F \\cdot s",
+      "note": "Work = force times distance. F is a factor in front of s.",
+      "ergebnis": "s = \\frac{W}{F}",
+      "solution": [
+        {
+          "title": "Find the divisor",
+          "text": "<p>In front of <b>s</b> there is the factor <b>F</b>. Divide both sides by <b>F</b>.</p>",
+          "tex": "W = F \\cdot s \\quad | \\div F"
+        },
+        {
+          "title": "Isolate s",
+          "tex": "s = \\frac{W}{F}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for I",
+      "q": "P = U \\cdot I",
+      "note": "Power = voltage times current. U is a factor in front of I.",
+      "ergebnis": "I = \\frac{P}{U}",
+      "solution": [
+        {
+          "title": "Find the divisor",
+          "text": "<p>In front of <b>I</b> there is the factor <b>U</b>. Divide both sides by <b>U</b>.</p>",
+          "tex": "P = U \\cdot I \\quad | \\div U"
+        },
+        {
+          "title": "Isolate I",
+          "tex": "I = \\frac{P}{U}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for x",
+      "q": "y = 6x",
+      "note": "x is on the right. Divide both sides by the number in front of x.",
+      "ergebnis": "x = \\frac{y}{6}",
+      "solution": [
+        {
+          "title": "Find the divisor",
+          "text": "<p>In front of <b>x</b> there is a <b>6</b>. Divide both sides by <b>6</b>.</p>",
+          "tex": "y = 6x \\quad | \\div 6"
+        },
+        {
+          "title": "Isolate x",
+          "tex": "\\frac{y}{6} = x \\;\\Rightarrow\\; x = \\frac{y}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "3p = 3xzk",
+      "note": "x is a factor in a product. Divide by EVERYTHING except x.",
+      "ergebnis": "x = \\frac{p}{zk}",
+      "solution": [
+        {
+          "title": "The divisor is all factors except x",
+          "text": "<p>On the right there is <b>3 · x · z · k</b>. We divide by everything except <b>x</b>: by <b>3zk</b>.</p>",
+          "tex": "3p = 3xzk \\quad | \\div 3zk"
+        },
+        {
+          "title": "Divide and cancel",
+          "text": "<p>On the right, <span class='hl-muted'>3zk ÷ 3zk = 1</span> cancels out, so x is left:</p>",
+          "tex": "\\frac{3p}{3zk} = x \\;\\Rightarrow\\; x = \\frac{p}{zk}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "y = \\frac{a}{x}",
+      "note": "x is in the denominator – get it out first. There are two ways to do it.",
+      "ergebnis": "x = \\frac{a}{y}",
+      "solution": [
+        {
+          "title": "Way 1 – multiply up",
+          "text": "<p>x is at the bottom of the fraction. Bring it up: multiply both sides <b>by x</b>.</p>",
+          "tex": "y = \\frac{a}{x} \\quad | \\cdot x \\;\\Rightarrow\\; y \\cdot x = a"
+        },
+        {
+          "title": "Way 1 – divide by y",
+          "text": "<p>Now x is a factor (case 1). Divide by <b>y</b>:</p>",
+          "tex": "y \\cdot x = a \\quad | \\div y \\;\\Rightarrow\\; x = \\frac{a}{y}"
+        },
+        {
+          "title": "Way 2 – take the reciprocal",
+          "text": "<p>Or flip both sides (swap numerator and denominator). Then multiply by <b>a</b>:</p><p><span class='hl-muted'>Both ways give the same result.</span></p>",
+          "tex": "\\frac{1}{y} = \\frac{x}{a} \\quad | \\cdot a \\;\\Rightarrow\\; x = \\frac{a}{y}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "y = \\frac{a+1}{x}",
+      "note": "x is in the denominator. Treat (a+1) like a single number.",
+      "ergebnis": "x = \\frac{a+1}{y}",
+      "solution": [
+        {
+          "title": "Multiply up by x",
+          "text": "<p>Get x out of the denominator: multiply both sides <b>by x</b>. The bracket <b>(a+1)</b> stays together.</p>",
+          "tex": "y = \\frac{a+1}{x} \\quad | \\cdot x \\;\\Rightarrow\\; y \\cdot x = a+1"
+        },
+        {
+          "title": "Divide by y",
+          "text": "<p>Now divide by <b>y</b>, and x is on its own:</p>",
+          "tex": "x = \\frac{a+1}{y}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "4cx = 2ab",
+      "note": "x is a factor in a product. Divide by all factors except x.",
+      "ergebnis": "x = \\frac{ab}{2c}",
+      "solution": [
+        {
+          "title": "The divisor is all factors except x",
+          "text": "<p>On the left there is <b>4 · c · x</b>. We divide by everything except <b>x</b>: by <b>4c</b>.</p>",
+          "tex": "4cx = 2ab \\quad | \\div 4c"
+        },
+        {
+          "title": "Divide and cancel",
+          "text": "<p>On the left, x is left. On the right, you can simplify <span class='hl-muted'>2 ÷ 4 = 1/2</span>:</p>",
+          "tex": "x = \\frac{2ab}{4c} = \\frac{ab}{2c}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "V = \\frac{m}{x}",
+      "note": "x is in the denominator – get it out first. There are two ways to do it.",
+      "ergebnis": "x = \\frac{m}{V}",
+      "solution": [
+        {
+          "title": "Way 1 – multiply up",
+          "text": "<p>x is at the bottom of the fraction. Bring it up: multiply both sides <b>by x</b>.</p>",
+          "tex": "V = \\frac{m}{x} \\quad | \\cdot x \\;\\Rightarrow\\; V \\cdot x = m"
+        },
+        {
+          "title": "Way 1 – divide by V",
+          "text": "<p>Now x is a factor (case 1). Divide by <b>V</b>:</p>",
+          "tex": "V \\cdot x = m \\quad | \\div V \\;\\Rightarrow\\; x = \\frac{m}{V}"
+        },
+        {
+          "title": "Way 2 – take the reciprocal",
+          "text": "<p>Or flip both sides (swap numerator and denominator). Then multiply by <b>m</b>:</p><p><span class='hl-muted'>Both ways give the same result.</span></p>",
+          "tex": "\\frac{1}{V} = \\frac{x}{m} \\quad | \\cdot m \\;\\Rightarrow\\; x = \\frac{m}{V}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "kmx = p",
+      "note": "x is a factor in a product. Divide by all factors except x.",
+      "ergebnis": "x = \\frac{p}{km}",
+      "solution": [
+        {
+          "title": "The divisor is all factors except x",
+          "text": "<p>On the left there is <b>k · m · x</b>. We divide by everything except <b>x</b>: by <b>km</b>.</p>",
+          "tex": "kmx = p \\quad | \\div km"
+        },
+        {
+          "title": "Isolate x",
+          "text": "<p>On the left, <span class='hl-muted'>km ÷ km = 1</span> cancels out, so x is left:</p>",
+          "tex": "x = \\frac{p}{km}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "r = \\frac{k}{x}",
+      "note": "x is in the denominator – get it out first. There are two ways to do it.",
+      "ergebnis": "x = \\frac{k}{r}",
+      "solution": [
+        {
+          "title": "Way 1 – multiply up",
+          "text": "<p>x is at the bottom of the fraction. Bring it up: multiply both sides <b>by x</b>.</p>",
+          "tex": "r = \\frac{k}{x} \\quad | \\cdot x \\;\\Rightarrow\\; r \\cdot x = k"
+        },
+        {
+          "title": "Way 1 – divide by r",
+          "text": "<p>Now x is a factor (case 1). Divide by <b>r</b>:</p>",
+          "tex": "r \\cdot x = k \\quad | \\div r \\;\\Rightarrow\\; x = \\frac{k}{r}"
+        },
+        {
+          "title": "Way 2 – take the reciprocal",
+          "text": "<p>Or flip both sides (swap numerator and denominator). Then multiply by <b>k</b>:</p><p><span class='hl-muted'>Both ways give the same result.</span></p>",
+          "tex": "\\frac{1}{r} = \\frac{x}{k} \\quad | \\cdot k \\;\\Rightarrow\\; x = \\frac{k}{r}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "abx = cd",
+      "note": "x is a factor in a product. Divide by all factors except x.",
+      "ergebnis": "x = \\frac{cd}{ab}",
+      "solution": [
+        {
+          "title": "The divisor is all factors except x",
+          "text": "<p>On the left there is <b>a · b · x</b>. We divide by everything except <b>x</b>: by <b>ab</b>.</p>",
+          "tex": "abx = cd \\quad | \\div ab"
+        },
+        {
+          "title": "Isolate x",
+          "tex": "x = \\frac{cd}{ab}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "g = \\frac{b-2}{x}",
+      "note": "x is in the denominator. Treat (b−2) like a single number. There are two ways to do it.",
+      "ergebnis": "x = \\frac{b-2}{g}",
+      "solution": [
+        {
+          "title": "Way 1 – multiply up",
+          "text": "<p>Get x out of the denominator: multiply both sides <b>by x</b>. The bracket <b>(b−2)</b> stays together.</p>",
+          "tex": "g = \\frac{b-2}{x} \\quad | \\cdot x \\;\\Rightarrow\\; g \\cdot x = b-2"
+        },
+        {
+          "title": "Way 1 – divide by g",
+          "text": "<p>Now x is a factor (case 1). Divide by <b>g</b>:</p>",
+          "tex": "x = \\frac{b-2}{g}"
+        },
+        {
+          "title": "Way 2 – take the reciprocal",
+          "text": "<p>Or flip both sides and then multiply by <b>(b−2)</b>:</p><p><span class='hl-muted'>Both ways give the same result.</span></p>",
+          "tex": "\\frac{1}{g} = \\frac{x}{b-2} \\quad | \\cdot (b-2) \\;\\Rightarrow\\; x = \\frac{b-2}{g}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "t = \\frac{s}{x}",
+      "note": "x is in the denominator – get it out first. There are two ways to do it.",
+      "ergebnis": "x = \\frac{s}{t}",
+      "solution": [
+        {
+          "title": "Way 1 – multiply up",
+          "text": "<p>x is at the bottom of the fraction. Bring it up: multiply both sides <b>by x</b>.</p>",
+          "tex": "t = \\frac{s}{x} \\quad | \\cdot x \\;\\Rightarrow\\; t \\cdot x = s"
+        },
+        {
+          "title": "Way 1 – divide by t",
+          "text": "<p>Now x is a factor (case 1). Divide by <b>t</b>:</p>",
+          "tex": "t \\cdot x = s \\quad | \\div t \\;\\Rightarrow\\; x = \\frac{s}{t}"
+        },
+        {
+          "title": "Way 2 – take the reciprocal",
+          "text": "<p>Or flip both sides (swap numerator and denominator). Then multiply by <b>s</b>:</p><p><span class='hl-muted'>Both ways give the same result.</span></p>",
+          "tex": "\\frac{1}{t} = \\frac{x}{s} \\quad | \\cdot s \\;\\Rightarrow\\; x = \\frac{s}{t}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "p = 3x - kx",
+      "note": "x appears twice. What do you have to do so that it appears only once?",
+      "ergebnis": "x = \\frac{p}{3-k}",
+      "solution": [
+        {
+          "title": "Factor out x",
+          "text": "<p>x is in <b>both</b> terms (3x and kx). Factor out <b>x</b>, then it appears only once:</p>",
+          "tex": "p = 3x - kx \\;\\Rightarrow\\; p = x(3 - k)"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Now it is case 1: <b>(3−k)</b> is a factor in front of x. Divide both sides by <b>(3−k)</b>:</p>",
+          "tex": "p = x(3-k) \\quad | \\div (3-k) \\;\\Rightarrow\\; x = \\frac{p}{3-k}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "ax = bx + c",
+      "note": "x is on both sides. First bring all x terms to one side.",
+      "ergebnis": "x = \\frac{c}{a - b}",
+      "solution": [
+        {
+          "title": "x terms to one side",
+          "text": "<p>There is an x on the left and on the right. Bring the <b>bx</b> to the left: <b>subtract bx</b> from both sides.</p>",
+          "tex": "ax = bx + c \\quad | - bx \\;\\Rightarrow\\; ax - bx = c"
+        },
+        {
+          "title": "Factor out x",
+          "text": "<p>Now x appears twice on the left – factor out <b>x</b>:</p>",
+          "tex": "x(a - b) = c"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Divide by <b>(a−b)</b>:</p>",
+          "tex": "x = \\frac{c}{a - b}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "\\frac{x}{a} + b = \\frac{x}{c}",
+      "note": "x is in two fractions. First get rid of the denominators, then collect the x terms.",
+      "ergebnis": "x = \\frac{abc}{a - c}",
+      "solution": [
+        {
+          "title": "Get rid of the denominators",
+          "text": "<p>Multiply both sides by <b>a · c</b> so that the fractions disappear:</p><p><span class='hl-muted'>left: (x/a)·ac = cx &nbsp; and &nbsp; b·ac = abc &nbsp;&nbsp; right: (x/c)·ac = ax</span></p>",
+          "tex": "\\frac{x}{a} + b = \\frac{x}{c} \\quad | \\cdot ac \\;\\Rightarrow\\; cx + abc = ax"
+        },
+        {
+          "title": "x terms to one side",
+          "text": "<p>Bring <b>cx</b> to the right (subtract cx):</p>",
+          "tex": "abc = ax - cx"
+        },
+        {
+          "title": "Factor out x and divide",
+          "text": "<p>Factor out <b>x</b> on the right, then divide by the bracket:</p>",
+          "tex": "abc = x(a - c) \\;\\Rightarrow\\; x = \\frac{abc}{a - c}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "ax + c = bx",
+      "note": "x is on both sides. First bring all x terms to one side.",
+      "ergebnis": "x = \\frac{c}{b - a}",
+      "solution": [
+        {
+          "title": "x terms to one side",
+          "text": "<p>Bring the <b>ax</b> to the right: <b>subtract ax</b> from both sides.</p>",
+          "tex": "ax + c = bx \\quad | - ax \\;\\Rightarrow\\; c = bx - ax"
+        },
+        {
+          "title": "Factor out x",
+          "text": "<p>x appears twice on the right – factor out <b>x</b>:</p>",
+          "tex": "c = x(b - a)"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Divide by <b>(b−a)</b>:</p>",
+          "tex": "x = \\frac{c}{b - a}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "a = x + bx",
+      "note": "x appears twice. Remember: x on its own is the same as 1 · x.",
+      "ergebnis": "x = \\frac{a}{1 + b}",
+      "solution": [
+        {
+          "title": "Factor out x",
+          "text": "<p>On the right, x is in <b>both</b> terms (x and bx). Factor out <b>x</b> – the single x becomes <b>1</b>:</p>",
+          "tex": "a = x + bx \\;\\Rightarrow\\; a = x(1 + b)"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Divide both sides by <b>(1+b)</b>:</p>",
+          "tex": "a = x(1+b) \\quad | \\div (1+b) \\;\\Rightarrow\\; x = \\frac{a}{1 + b}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "p = ax + bx",
+      "note": "x appears twice. Factor it out, then it appears only once.",
+      "ergebnis": "x = \\frac{p}{a + b}",
+      "solution": [
+        {
+          "title": "Factor out x",
+          "text": "<p>x is in <b>both</b> terms (ax and bx). Factor out <b>x</b>:</p>",
+          "tex": "p = ax + bx \\;\\Rightarrow\\; p = x(a + b)"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Now it is case 1: <b>(a+b)</b> is a factor in front of x. Divide by <b>(a+b)</b>:</p>",
+          "tex": "p = x(a+b) \\quad | \\div (a+b) \\;\\Rightarrow\\; x = \\frac{p}{a + b}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "mx + a = nx",
+      "note": "x is on both sides. First bring all x terms to one side.",
+      "ergebnis": "x = \\frac{a}{n - m}",
+      "solution": [
+        {
+          "title": "x terms to one side",
+          "text": "<p>Bring the <b>mx</b> to the right: <b>subtract mx</b> from both sides.</p>",
+          "tex": "mx + a = nx \\quad | - mx \\;\\Rightarrow\\; a = nx - mx"
+        },
+        {
+          "title": "Factor out x",
+          "text": "<p>x appears twice on the right – factor out <b>x</b>:</p>",
+          "tex": "a = x(n - m)"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Divide by <b>(n−m)</b>:</p>",
+          "tex": "x = \\frac{a}{n - m}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "\\frac{a}{x} + c = d",
+      "note": "x is in the denominator. First get the x fraction on its own, then get x out.",
+      "ergebnis": "x = \\frac{a}{d - c}",
+      "solution": [
+        {
+          "title": "Get the fraction on its own",
+          "text": "<p>Bring <b>c</b> to the other side: <b>subtract c</b> from both sides.</p>",
+          "tex": "\\frac{a}{x} + c = d \\quad | - c \\;\\Rightarrow\\; \\frac{a}{x} = d - c"
+        },
+        {
+          "title": "Multiply up by x",
+          "text": "<p>Get x out of the denominator: multiply both sides <b>by x</b>. (d−c) stays together as a bracket:</p>",
+          "tex": "\\frac{a}{x} = d-c \\quad | \\cdot x \\;\\Rightarrow\\; a = (d-c)\\,x"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Now it is case 1: divide by <b>(d−c)</b>:</p>",
+          "tex": "x = \\frac{a}{d - c}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "kx = m - nx",
+      "note": "x is on both sides. First bring all x terms to one side.",
+      "ergebnis": "x = \\frac{m}{k + n}",
+      "solution": [
+        {
+          "title": "x terms to one side",
+          "text": "<p>On the right there is <b>−nx</b>. Bring it to the left: <b>add nx</b> to both sides.</p>",
+          "tex": "kx = m - nx \\quad | + nx \\;\\Rightarrow\\; kx + nx = m"
+        },
+        {
+          "title": "Factor out x",
+          "text": "<p>x appears twice on the left – factor out <b>x</b>:</p>",
+          "tex": "x(k + n) = m"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Divide by <b>(k+n)</b>:</p>",
+          "tex": "x = \\frac{m}{k + n}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "\\frac{x}{a} = \\frac{x + b}{c}",
+      "note": "x is in two fractions. First cross-multiply, then collect the x terms.",
+      "ergebnis": "x = \\frac{ab}{c - a}",
+      "solution": [
+        {
+          "title": "Cross-multiply",
+          "text": "<p>Multiply both sides by <b>a · c</b>. On the right, <b>(x+b)</b> stays together as a bracket:</p>",
+          "tex": "\\frac{x}{a} = \\frac{x+b}{c} \\quad | \\cdot ac \\;\\Rightarrow\\; cx = a(x + b)"
+        },
+        {
+          "title": "Expand the bracket, collect x",
+          "text": "<p>Expand the bracket on the right and bring <b>ax</b> to the left (subtract ax):</p>",
+          "tex": "cx = ax + ab \\;\\Rightarrow\\; cx - ax = ab"
+        },
+        {
+          "title": "Factor out x and divide",
+          "text": "<p>Factor out <b>x</b> on the left, then divide by the bracket:</p>",
+          "tex": "x(c - a) = ab \\;\\Rightarrow\\; x = \\frac{ab}{c - a}"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "6x^2 + 4x",
+      "note": "Which number goes into 6 and 4? Which variable is in both terms?",
+      "ergebnis": "2x(3x + 2)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p><b class='hl-b'>6</b> and <b class='hl-b'>4</b> both contain <b>2</b>, and x² and x both contain one <b>x</b>. Factor: <b>2x</b>.</p>",
+          "tex": "6x^2 + 4x = \\mathbf{2x} \\cdot 3x + \\mathbf{2x} \\cdot 2"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>2x</b> in front of the bracket:</p>",
+          "tex": "= 2x(3x + 2)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "12a^2b - 8ab^2",
+      "note": "What goes into 12 and 8? Which variables are in both terms?",
+      "ergebnis": "4ab(3a - 2b)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>12</b> and <b class='hl-b'>8</b>? The <b>4</b> &nbsp;(12 = 4·3, 8 = 4·2).</p>"
+        },
+        {
+          "title": "Check the variables",
+          "text": "<p><b>a</b> is in a² and a, <b>b</b> is in b and b² → together <b>4ab</b>.</p>",
+          "tex": "12a^2b - 8ab^2 = \\mathbf{4ab} \\cdot 3a - \\mathbf{4ab} \\cdot 2b"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>4ab</b> in front of the bracket:</p>",
+          "tex": "= 4ab(3a - 2b)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "type": "Factor out",
+      "q": "-x^2 + 3x",
+      "note": "The first sign is negative. Factor out −x and flip the signs.",
+      "ergebnis": "-x(x - 3)",
+      "solution": [
+        {
+          "title": "Common factor with its sign",
+          "text": "<p><b>x</b> is in both terms. The first sign is negative → factor out <b>−x</b>. Every sign inside the bracket flips. &nbsp;<span class='hl-muted'>(−x)·(−3) = +3x ✓</span></p>",
+          "tex": "-x^2 + 3x = (-x) \\cdot x + (-x) \\cdot (-3)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>With <b>−x</b> in front of the bracket:</p>",
+          "tex": "= -x(x - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "x(a+b) + 3(a+b)",
+      "note": "Which bracket appears in both terms?",
+      "ergebnis": "(a+b)(x + 3)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Both terms contain <b>(a+b)</b>. That is the common factor; in front of it are <b>x</b> and <b>3</b>.</p>",
+          "tex": "x \\cdot (a+b) + 3 \\cdot (a+b)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>(a+b)</b> in front of the bracket:</p>",
+          "tex": "= (a+b)(x + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "15x^3 - 10x^2 + 5x",
+      "note": "What goes into 15, 10 and 5? Which power of x is in all three terms?",
+      "ergebnis": "5x(3x^2 - 2x + 1)",
+      "solution": [
+        {
+          "title": "Check the number",
+          "text": "<p>What goes into <b class='hl-b'>15</b>, <b class='hl-b'>10</b> and <b class='hl-b'>5</b>? The <b>5</b>.</p>"
+        },
+        {
+          "title": "Check the variable",
+          "text": "<p>All three terms contain at least <b>x</b>. Together: <b>5x</b>.</p>",
+          "tex": "15x^3 - 10x^2 + 5x = \\mathbf{5x} \\cdot 3x^2 - \\mathbf{5x} \\cdot 2x + \\mathbf{5x} \\cdot 1"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>5x</b> in front of the bracket — don't forget the <b>1</b>!</p>",
+          "tex": "= 5x(3x^2 - 2x + 1)"
+        }
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "type": "Factor out",
+      "q": "2(x-1) + x(x-1)",
+      "note": "Which bracket appears in both terms of the sum?",
+      "ergebnis": "(x-1)(2 + x)",
+      "solution": [
+        {
+          "title": "Spot the common factor",
+          "text": "<p>Both terms of the sum contain <b>(x−1)</b>. In front of the bracket are <b>2</b> and <b>x</b>.</p>",
+          "tex": "2 \\cdot (x-1) + x \\cdot (x-1)"
+        },
+        {
+          "title": "Factor out",
+          "text": "<p>Write <b>(x−1)</b> in front of the bracket:</p>",
+          "tex": "= (x-1)(2 + x)"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "type": "Expand",
+      "q": "5(2x - 3)",
+      "note": "5 times 2x and 5 times 3. The minus stays.",
+      "ergebnis": "10x - 15",
+      "solution": [
+        {
+          "title": "Multiply each term by 5",
+          "text": "<p>The <b>5</b> multiplies <b class='hl-b'>2x</b> and <b class='hl-b'>3</b>.</p>",
+          "tex": "5(2x-3) = 5 \\cdot 2x - 5 \\cdot 3"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "= 10x - 15"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "-(x^2 - 4x + 1)",
+      "note": "A minus in front of the bracket flips every sign inside.",
+      "ergebnis": "-x^2 + 4x - 1",
+      "solution": [
+        {
+          "title": "Minus in front of the bracket",
+          "text": "<p>The minus is a <b>·(−1)</b>. It flips <em>every</em> sign inside the bracket.</p>",
+          "tex": "-(x^2 - 4x + 1) = (-1) \\cdot x^2 + (-1) \\cdot (-4x) + (-1) \\cdot 1"
+        },
+        {
+          "title": "Result",
+          "text": "<p>All three signs flipped:</p>",
+          "tex": "= -x^2 + 4x - 1"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x + 2)(x + 3)",
+      "note": "Four products, then collect the two x terms.",
+      "ergebnis": "x^2 + 5x + 6",
+      "solution": [
+        {
+          "title": "Form four products",
+          "text": "<p>Each part times each part: <b>x·x</b>, <b>x·3</b>, <b>2·x</b>, <b>2·3</b>.</p>",
+          "tex": "(x+2)(x+3) = x^2 + 3x + 2x + 6"
+        },
+        {
+          "title": "Collect like terms",
+          "text": "<p><b>+3x</b> and <b>+2x</b> make <b>+5x</b>:</p>",
+          "tex": "= x^2 + 5x + 6"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "type": "Expand",
+      "q": "(x - 1)(x + 4)",
+      "note": "Four products, then collect. Watch the sign of −1·x.",
+      "ergebnis": "x^2 + 3x - 4",
+      "solution": [
+        {
+          "title": "Form four products",
+          "text": "<p>Each part times each part: <b>x·x</b>, <b>x·4</b>, <b>−1·x</b>, <b>−1·4</b>.</p>",
+          "tex": "(x-1)(x+4) = x^2 + 4x - x - 4"
+        },
+        {
+          "title": "Collect like terms",
+          "text": "<p><b>+4x</b> and <b>−x</b> make <b>+3x</b>:</p>",
+          "tex": "= x^2 + 3x - 4"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(x + 4)(x - 4)",
+      "note": "Third binomial formula: $(a+b)(a-b) = a^2 - b^2$. Here $a = x$ and $b = 4$.",
+      "ergebnis": "x^2 - 16",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>Sum times difference with the same parts → 3rd binomial formula. <b>a = x</b>, <b>b = 4</b>. The middle term drops out.</p>",
+          "tex": "(x+4)(x-4) = x^2 - 4^2"
+        },
+        {
+          "title": "Result",
+          "text": "<p><b>4² = 16</b>:</p>",
+          "tex": "= x^2 - 16"
+        }
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "type": "Expand",
+      "q": "(3x + 2)^2",
+      "note": "First binomial formula: $(a+b)^2 = a^2 + 2ab + b^2$. Here $a = 3x$ and $b = 2$.",
+      "ergebnis": "9x^2 + 12x + 4",
+      "solution": [
+        {
+          "title": "Apply the formula",
+          "text": "<p>First binomial formula with <b>a = 3x</b> and <b>b = 2</b>:</p>",
+          "tex": "(3x+2)^2 = (3x)^2 + 2 \\cdot 3x \\cdot 2 + 2^2"
+        },
+        {
+          "title": "Work out each part",
+          "text": "<p><b>(3x)² = 9x²</b>, &nbsp; <b>2·3x·2 = 12x</b>, &nbsp; <b>2² = 4</b>.</p>",
+          "tex": "= 9x^2 + 12x + 4"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "type": "Factorise",
+      "q": "x^2 - 16",
+      "note": "Two squares with a minus between them. What is $\\sqrt{16}$?",
+      "ergebnis": "(x + 4)(x - 4)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = x$ and $b = 4$, because $16 = 4^2$.</p>",
+          "tex": "x^2 - 16 = x^2 - 4^2"
+        },
+        {
+          "title": "3rd binomial formula backwards",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= (x + 4)(x - 4)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "type": "Factorise",
+      "q": "9a^2 - 6a + 1",
+      "note": "Three terms; the first and last are squares. Think of $(a-b)^2$.",
+      "ergebnis": "(3a - 1)^2",
+      "solution": [
+        {
+          "title": "Find the squares",
+          "text": "<p>$9a^2 = (3a)^2$ and $1 = 1^2$. So $a = 3a$ and $b = 1$.</p>"
+        },
+        {
+          "title": "Check the middle term",
+          "text": "<p>Does $-2ab$ fit? &nbsp;<span class='hl-muted'>$-2 \\cdot 3a \\cdot 1 = -6a$ ✓</span></p>",
+          "tex": "9a^2 - 6a + 1 = (3a)^2 - 2 \\cdot 3a \\cdot 1 + 1^2"
+        },
+        {
+          "title": "2nd binomial formula backwards",
+          "text": "<p>$a^2 - 2ab + b^2 = (a-b)^2$:</p>",
+          "tex": "= (3a - 1)^2"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "2x^3 - 8x",
+      "note": "First factor out the common factor. What is then left in the bracket?",
+      "ergebnis": "2x(x + 2)(x - 2)",
+      "solution": [
+        {
+          "title": "Factor out the common factor",
+          "text": "<p>Both terms contain <b>2x</b>:</p>",
+          "tex": "2x^3 - 8x = 2x(x^2 - 4)"
+        },
+        {
+          "title": "The rest as the 3rd binomial formula",
+          "text": "<p>Inside the bracket is $x^2 - 4 = x^2 - 2^2$:</p>",
+          "tex": "= 2x(x^2 - 2^2)"
+        },
+        {
+          "title": "Fully factorised",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$:</p>",
+          "tex": "= 2x(x + 2)(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "x^2 + 9",
+      "note": "Careful: there is a <b>plus</b> here. Check whether the 3rd binomial formula $a^2 - b^2$ applies.",
+      "ergebnis": "x^2 + 9 \\ \\text{(cannot be factorised)}",
+      "solution": [
+        {
+          "title": "Check the pattern",
+          "text": "<p>The 3rd binomial formula needs a <b>minus</b>. Here we have $x^2 + 9 = x^2 + 3^2$ with a plus.</p>"
+        },
+        {
+          "title": "Sum of two squares",
+          "text": "<p>A <b>sum</b> of two squares can<b>not</b> be factorised over the real numbers.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The expression stays as it is:</p>",
+          "tex": "x^2 + 9 \\quad \\text{(cannot be factorised)}"
+        }
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "type": "Factorise",
+      "q": "4m^4 - 1",
+      "note": "Two squares with a minus between them: $4m^4 = (2m^2)^2$ and $1 = 1^2$.",
+      "ergebnis": "(2m^2 + 1)(2m^2 - 1)",
+      "solution": [
+        {
+          "title": "Spot the pattern",
+          "text": "<p>$a^2 - b^2$ with $a = 2m^2$ (because $4m^4 = (2m^2)^2$) and $b = 1$.</p>",
+          "tex": "4m^4 - 1 = (2m^2)^2 - 1^2"
+        },
+        {
+          "title": "3rd binomial formula backwards",
+          "text": "<p>$a^2 - b^2 = (a+b)(a-b)$. &nbsp;<span class='hl-muted'>$2m^2 + 1$ is a sum and stays as it is.</span></p>",
+          "tex": "= (2m^2 + 1)(2m^2 - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\frac{x^2 + x}{x}",
+      "note": "Factor out x in the numerator, then the factor x is on top and on the bottom.",
+      "ergebnis": "x + 1 \\quad (x \\neq 0)",
+      "solution": [
+        {
+          "title": "Factor out in the numerator",
+          "text": "<p>Both terms in the numerator contain an <b>x</b>:</p>",
+          "tex": "\\frac{x^2 + x}{x} = \\frac{x \\cdot (x + 1)}{x}"
+        },
+        {
+          "title": "Cancel the factor x",
+          "text": "<p>The factor <b>x</b> is on top and on the bottom → cancel it (only factors, not terms of a sum!).</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $\\neq 0$, so <b>$x \\neq 0$</b>.</p>",
+          "tex": "= x + 1 \\quad (x \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x^2 - 4}{x - 2}",
+      "note": "x² − 4 is a binomial formula: a² − b² = (a + b)(a − b).",
+      "ergebnis": "x + 2 \\quad (x \\neq 2)",
+      "solution": [
+        {
+          "title": "Numerator with the 3rd binomial formula",
+          "text": "<p>$x^2 - 4 = (x - 2)(x + 2)$:</p>",
+          "tex": "\\frac{x^2 - 4}{x - 2} = \\frac{(x - 2)(x + 2)}{x - 2}"
+        },
+        {
+          "title": "Cancel the bracket (x−2)",
+          "text": "<p>The bracket <b>(x − 2)</b> is on top and on the bottom → cancel it.</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Denominator $(x - 2) \\neq 0$, so <b>$x \\neq 2$</b>.</p>",
+          "tex": "= x + 2 \\quad (x \\neq 2)"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Find the domain",
+      "q": "\\frac{x + 1}{x^2 - 4}",
+      "note": "x² − 4 = 0 has two solutions. Think of the binomial formula.",
+      "ergebnis": "D = \\mathbb{R} \\setminus \\{-2,\\ 2\\}",
+      "solution": [
+        {
+          "title": "Set the denominator = 0",
+          "text": "<p>$x^2 - 4 = (x - 2)(x + 2)$. A product is 0 if one factor is 0:</p>",
+          "tex": "(x - 2)(x + 2) = 0"
+        },
+        {
+          "title": "Find both solutions",
+          "text": "<p>$x = 2$ &nbsp;or&nbsp; $x = -2$.</p>",
+          "tex": "x = 2 \\quad \\text{or} \\quad x = -2"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Neither value is allowed:</p>",
+          "tex": "D = \\mathbb{R} \\setminus \\{-2,\\ 2\\}"
+        }
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\frac{x + 2}{x}",
+      "note": "Careful: x + 2 is a sum, not a product. Can you cancel anything?",
+      "ergebnis": "\\frac{x + 2}{x} \\ \\text{(cannot be simplified)} \\quad (x \\neq 0)",
+      "solution": [
+        {
+          "title": "Cancelling means crossing out factors",
+          "text": "<p>You may only cancel <b>common factors</b> — <span class='hl-b'>never single terms of a sum</span>.</p>"
+        },
+        {
+          "title": "Look at the numerator",
+          "text": "<p>On top is the <b>sum</b> $x + 2$. The x there is <em>not</em> a factor of the whole numerator. It would be wrong to cross out the x on the bottom against the x in $x+2$!</p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>No common factor. The expression stays as it is:</p>",
+          "tex": "\\frac{x + 2}{x} \\ \\text{(cannot be simplified)} \\quad (x \\neq 0)"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "type": "Simplify",
+      "q": "\\sqrt{48}",
+      "note": "What is the largest square number in 48? Think of 4, 9, 16, 25...",
+      "ergebnis": "4\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Find the square number",
+          "text": "<p>Split <b>48</b> into a <b>square number</b> times a remainder: $48 = 16 \\cdot 3$.</p>",
+          "tex": "\\sqrt{48} = \\sqrt{\\mathbf{16} \\cdot 3}"
+        },
+        {
+          "title": "Split the root, then take the square root",
+          "text": "<p>$\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}$. <b>16</b> becomes <b>4</b>, the <b>3</b> stays under the root.</p>",
+          "tex": "= \\sqrt{16} \\cdot \\sqrt{3} = 4\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{x^5}",
+      "note": "Odd power: one step stays under the root. $x^5 = x^4 \\cdot x$.",
+      "ergebnis": "x^2\\sqrt{x}",
+      "solution": [
+        {
+          "title": "Split off the even power",
+          "text": "<p>$x^5 = x^4 \\cdot x$. You can take the root of the even power <b>$x^4$</b>.</p>",
+          "tex": "\\sqrt{x^5} = \\sqrt{x^4 \\cdot x}"
+        },
+        {
+          "title": "Take the root",
+          "text": "<p>$\\sqrt{x^4} = x^2$, the <b>x</b> stays under the root:</p>",
+          "tex": "= x^2\\sqrt{x}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "type": "Simplify",
+      "q": "\\sqrt{75p^{12}}",
+      "note": "Simplify the number and the power separately. $75 = 25 \\cdot 3$.",
+      "ergebnis": "5p^6\\sqrt{3}",
+      "solution": [
+        {
+          "title": "Split the number and the power",
+          "text": "<p>$75 = 25 \\cdot 3$ (25 is a square) and $p^{12}$ is an even power.</p>",
+          "tex": "\\sqrt{75p^{12}} = \\sqrt{25 \\cdot 3 \\cdot p^{12}}"
+        },
+        {
+          "title": "Take the roots",
+          "text": "<p>$\\sqrt{25} = 5$ and $\\sqrt{p^{12}} = p^{6}$, the <b>3</b> stays under the root:</p>",
+          "tex": "= 5p^6\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Rationalise",
+      "q": "\\frac{1}{\\sqrt{3}}",
+      "note": "A root in the denominator is not nice. Multiply numerator and denominator by $\\sqrt{3}$.",
+      "ergebnis": "\\frac{\\sqrt{3}}{3}",
+      "solution": [
+        {
+          "title": "Multiply by the root",
+          "text": "<p>Multiply top and bottom by <b>$\\sqrt{3}$</b> — this does not change the value (times 1).</p>",
+          "tex": "\\frac{1}{\\sqrt{3}} = \\frac{1}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}}"
+        },
+        {
+          "title": "The denominator becomes a whole number",
+          "text": "<p>The bottom is $\\sqrt{3} \\cdot \\sqrt{3} = 3$:</p>",
+          "tex": "= \\frac{\\sqrt{3}}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "type": "Simplify",
+      "q": "\\sqrt{a + b}",
+      "note": "Does the product rule $\\sqrt{a \\cdot b} = \\sqrt{a}\\cdot\\sqrt{b}$ also work for sums?",
+      "ergebnis": "\\sqrt{a + b} \\ \\text{(cannot be split)}",
+      "solution": [
+        {
+          "title": "Check the product rule",
+          "text": "<p>$\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}$ only works for <b>products</b> under the root.</p>"
+        },
+        {
+          "title": "A sum cannot be split",
+          "text": "<p>It does <span class='hl-b'>not</span> work for sums: $\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}$. &nbsp;<span class='hl-muted'>(Counterexample: $\\sqrt{9+16}=5$, but $3+4=7$.)</span></p>"
+        },
+        {
+          "title": "Result",
+          "text": "<p>The expression stays as it is:</p>",
+          "tex": "\\sqrt{a + b} \\quad \\text{(cannot be split)}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for x",
+      "q": "5x = 30",
+      "note": "You remove the factor in front of x by dividing.",
+      "ergebnis": "x = 6",
+      "solution": [
+        {
+          "title": "Divide by the factor",
+          "text": "<p>In front of x there is a <b>5</b>. Divide both sides by <b>5</b>:</p>",
+          "tex": "5x = 30 \\quad | \\div 5"
+        },
+        {
+          "title": "Result",
+          "text": "<p>Work it out:</p>",
+          "tex": "x = \\frac{30}{5} = 6"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "type": "Rearrange for x",
+      "q": "a = 4x",
+      "note": "Divide by the number that is the factor in front of x.",
+      "ergebnis": "x = \\frac{a}{4}",
+      "solution": [
+        {
+          "title": "Divide by the factor",
+          "text": "<p>In front of x there is a <b>4</b>. Divide both sides by <b>4</b>:</p>",
+          "tex": "a = 4x \\quad | \\div 4"
+        },
+        {
+          "title": "Result",
+          "text": "<p>x is on its own:</p>",
+          "tex": "x = \\frac{a}{4}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "type": "Rearrange for x",
+      "q": "y = \\frac{a}{x}",
+      "note": "x is in the denominator: first multiply up by x, then divide by y.",
+      "ergebnis": "x = \\frac{a}{y}",
+      "solution": [
+        {
+          "title": "Multiply up by x",
+          "text": "<p>Get x out of the denominator: multiply both sides <b>by x</b>.</p>",
+          "tex": "y = \\frac{a}{x} \\quad | \\cdot x \\;\\Rightarrow\\; yx = a"
+        },
+        {
+          "title": "Divide by y",
+          "text": "<p>Divide both sides by <b>y</b>:</p>",
+          "tex": "x = \\frac{a}{y}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "p = 3x - kx",
+      "note": "x appears twice – factor it out first.",
+      "ergebnis": "x = \\frac{p}{3 - k}",
+      "solution": [
+        {
+          "title": "Factor out x",
+          "text": "<p>On the right, x is in both terms – factor out <b>x</b>:</p>",
+          "tex": "p = x(3 - k)"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Divide by <b>(3−k)</b>:</p>",
+          "tex": "x = \\frac{p}{3 - k}"
+        }
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "type": "Rearrange for x",
+      "q": "ax = bx + c",
+      "note": "First bring all x terms to one side, then factor out.",
+      "ergebnis": "x = \\frac{c}{a - b}",
+      "solution": [
+        {
+          "title": "x terms to one side",
+          "text": "<p>Bring <b>bx</b> to the left: <b>subtract bx</b> from both sides.</p>",
+          "tex": "ax = bx + c \\quad | - bx \\;\\Rightarrow\\; ax - bx = c"
+        },
+        {
+          "title": "Factor out x",
+          "text": "<p>x appears twice on the left – factor out <b>x</b>:</p>",
+          "tex": "x(a - b) = c"
+        },
+        {
+          "title": "Divide by the bracket",
+          "text": "<p>Divide by <b>(a−b)</b>:</p>",
+          "tex": "x = \\frac{c}{a - b}"
+        }
+      ]
+    }
+  ]
+}

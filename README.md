@@ -1,35 +1,32 @@
 # Learning Platform
 
-A static, browser-based tutoring tool for **Mathematics** and **Chemistry** — no build step, no server, no dependencies to install. Open any HTML file directly in a browser and start learning.
+A static, browser-based tutoring site for **Mathematics** and **Chemistry**. No build step and no dependencies to install. Each student gets a personal link that decides which topics they see and in which language.
+
+Live: https://scriptbee2.github.io/learning-platform/?&lt;student-id&gt;
 
 ---
 
 ## What's inside
 
-### Mathematics
-| Page | Content |
-|---|---|
-| `html/mathe.html` | Subject hub — links to all math sections |
-| `html/mathe-grundlagen.html` | Foundations: order of operations, signs, fractions, powers, roots, binomial formulas — rule cards, flashcards, mixed quiz |
-| `html/mathe-termumformung.html` | Term transformation: factoring out, expanding, factorising, rational expressions, simplifying roots — rule cards, flashcards, mixed quiz, **practice exercises with step-by-step solutions** |
-
-### Chemistry
-| Page | Content |
-|---|---|
-| `html/chemie.html` | Subject hub |
-| `html/bindungsarten.html` | Types of chemical bonds (ionic, covalent, metallic) — comparison table, flashcards, drag-and-drop quiz |
-| `html/periodensystem.html` | Periodic table — interactive element details, bond builder, element quiz, octet rule explainer |
+| Subject | Module | Content |
+|---|---|---|
+| Mathematics | `mathe-sek2-grundlagen` | Order of operations, signs, fractions, powers, roots, binomial formulas: rule cards, flashcards, practice exercises |
+| Mathematics | `mathe-sek2-termumformung` | Factoring out, expanding, factorising, rational expressions, simplifying roots: rule cards, flashcards, **practice exercises with step-by-step solutions** |
+| Chemistry | `chemie-sek2-periodensystem` | Periodic table: element details, bond builder, element quiz, step-by-step explainers |
+| Chemistry | `chemie-sek2-bindungsarten` | Types of chemical bonds: comparison table, flashcards, quiz |
 
 ---
 
-## Features
+## How it works
 
-- **Rule cards** — tap to open a full detail view with derivation, word description, and common mistakes
-- **Flashcards** — swipeable card stack in the sidebar
-- **Mixed quiz** — multiple-choice questions with instant feedback and hints
-- **Practice exercises** (math) — topic filter + difficulty toggle (easy / medium / hard); each task has a tip and a full step-by-step explainer with a Hamster tutor, highlighted rules, and color-coded explanations
-- **Step-by-step explainers** — paginated stepper with one idea per screen, used for both chemistry concepts and math solution paths
-- **KaTeX rendering** — all formulas rendered via KaTeX (bundled, offline-capable)
+- `data/catalog.json` lists every subject and module and which content types (rule cards, flashcards, exercises, tips) each module has.
+- `profiles/<id>.json` lists the modules one student sees, their language and their mascot's name. The profile `"*"` is the teacher view and also shows drafts.
+- Content lives as JSON in `data/content/<subject>/<level>/<topic>/<type>.<lang>.json`; interface texts in `data/i18n/<lang>.json` (German and English).
+- `html/page.html` renders hubs and topics from the catalog with small engine modules in `js/engine/`. The two chemistry pages are bespoke and sit behind the same profile check.
+
+Details: [`docs/architektur.md`](docs/architektur.md). Design and writing rules: [`DESIGN.md`](DESIGN.md).
+
+> Profiles are public (public repo on GitHub Pages). The student ID personalises the view, it is not access control. Never put names or grades into a profile.
 
 ---
 
@@ -37,75 +34,34 @@ A static, browser-based tutoring tool for **Mathematics** and **Chemistry** — 
 
 | Layer | Detail |
 |---|---|
-| Structure | Plain HTML5, one file per page |
-| Styling | Custom CSS design system (`css/base.css` + page-specific files), CSS custom properties, container queries |
-| Logic | Vanilla JS, no framework, no bundler |
-| Math | [KaTeX](https://katex.org/) — bundled under `lib/katex/` |
-| Mascot | Custom Hamster animation library — bundled under `lib/hamster/` |
-| Data | JS data files under `data/` — rule cards, quiz questions, practice tasks |
-
----
-
-## Project structure
-
-```
-learning-platform/
-├── html/               # One HTML file per page
-├── css/
-│   ├── base.css        # Design system: tokens, layout, shared components
-│   ├── grundlagen.css  # Math-specific styles
-│   └── explainer.css   # Step-by-step explainer component
-├── js/
-│   ├── ui.js           # Shared UI helpers (Hamster result screen etc.)
-│   ├── math.js         # KaTeX wrapper (MathTex.big / MathTex.html)
-│   ├── termumformung.js
-│   └── uebungen.js     # Practice exercise engine
-├── data/               # Content: rule cards, quizzes, practice tasks
-├── lib/
-│   ├── katex/          # KaTeX — bundled, no CDN needed
-│   └── hamster/        # Hamster mascot animations
-└── README.md
-```
+| Structure | Plain HTML5, one shell page plus bespoke pages |
+| Styling | Custom CSS design system (`css/base.css`, `css/engine/*.css`) |
+| Logic | Vanilla JS ES modules, no framework, no bundler, no npm dependencies |
+| Math | [KaTeX](https://katex.org/), bundled under `lib/katex/` |
+| Mascots | Animated SVG figures: Hamster (`lib/hamster/`) and Nacho the cat (`lib/nacho/`), chosen per profile |
+| Tests | `node --test`: unit tests, data consistency, page tests in headless Chrome |
 
 ---
 
 ## Running locally
 
-No build step required. Open any HTML file directly:
+```
+npm run serve        # python3 -m http.server 8087 --bind 0.0.0.0
+```
+
+Then open http://localhost:8087/?&lt;student-id&gt;. Opening the files directly (`file://`) does not work, because content is loaded with `fetch()`.
 
 ```
-# Option A — file protocol (simplest)
-open html/mathe-termumformung.html
-
-# Option B — local server (avoids any browser file:// restrictions)
-npx serve .
-# then visit http://localhost:3000/html/mathe-termumformung.html
+npm test             # needs Node ≥ 22 and Google Chrome (override with CHROME_PATH)
+npm run new-profile -- --module mathe-sek2-grundlagen,chemie-sek2-bindungsarten --sprache de
 ```
+
+`new-profile` prints the new student ID. Keep the name → ID mapping in `AGENTS.local.md` (gitignored).
 
 ---
 
 ## Adding content
 
-**New rule card or quiz question** → edit the corresponding file in `data/`.
-
-**New practice task** → add an entry to `data/uebungen-termumformung.js` following the schema:
-
-```js
-{
-  topic: "ausklammern",          // filter key
-  level: "easy",                 // "easy" | "medium" | "hard"
-  type: "Klammere aus",          // shown as eyebrow label
-  q: "6x + 9",                   // KaTeX string — the question
-  note: "Hint text (no spoilers)",
-  solution: [
-    {
-      title: "Step title",
-      rule: "a(b+c) = ab + ac",   // optional — rendered as highlighted formula box
-      text: "<p>Explanation with <b>colors</b> and $inline math$</p>",
-      tex: "6x + 9 = 3(2x + 3)"  // optional — large display formula
-    }
-  ]
-}
-```
-
-**New page** → copy an existing HTML page, update the `<title>`, swap the data/JS references, and link it from the relevant hub (`mathe.html` or `chemie.html`).
+- **New rule card, flashcard, exercise or tip** → edit the JSON file of the module in `data/content/`. Schemas: `docs/architektur.md`.
+- **New topic** → add a module to `data/catalog.json` (start with `"draft": true`), add its content files, run `npm test`, check it with the teacher profile, then remove `draft` and add it to student profiles.
+- **New language** → add it to `sprachen` in the catalog, add `data/i18n/<lang>.json` with every key, then add a translation next to every `*.de.json` file (content, `data/explain/`, `data/chemie/`). `npm test` checks that each translation has the same structure as the German file.

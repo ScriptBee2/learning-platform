@@ -1,0 +1,579 @@
+{
+  "sections": [
+    {
+      "id": "ausklammern",
+      "title": "Factoring out",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "Common factor",
+          "card": "3x^2 + 6x = 3x(x + 2)",
+          "title": "Factor out a common factor",
+          "formula": "a \\cdot b + a \\cdot c = a(b + c)",
+          "inWords": "You write the factor that appears in every term in front of the bracket. Inside the bracket you keep what is left after dividing it out.",
+          "steps": [
+            "Find the highest common factor of all terms (numbers: HCF, variables: lowest power).",
+            "Write this factor in front of the bracket.",
+            "Divide each term by the factor – this gives what goes inside the bracket.",
+            "Check: expand the bracket → you must get the original expression."
+          ],
+          "why": "Factoring out undoes the distributive law. You turn a sum into a product – this helps when simplifying fractions and solving equations.",
+          "examples": [
+            {
+              "tex": "6x^3 + 4x^2 = 2x^2(3x + 2)",
+              "note": "HCF of the numbers is 2, lowest power is $x^2$"
+            },
+            {
+              "tex": "12a^2b - 8ab^2 = 4ab(3a - 2b)",
+              "note": "common factor: $4ab$"
+            },
+            {
+              "tex": "x(x+1) + 3(x+1) = (x+1)(x+3)",
+              "note": "the common factor is the bracket $(x+1)$"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "6x^2 + 4x = 2x(3x + 4x)",
+              "right": "6x^2 + 4x = 2x(3x + 2)",
+              "note": "There must be no $x$ left in the bracket – it has already been factored out."
+            }
+          ]
+        },
+        {
+          "label": "Factoring out a negative",
+          "card": "-a^2 + 2a = -a(a - 2)",
+          "title": "Factoring out a negative",
+          "formula": "-a \\cdot b - a \\cdot c = -a(b + c)",
+          "inWords": "Sometimes it makes sense to factor out a minus sign too. When you factor out $-a$, the sign of every term in the bracket flips.",
+          "why": "In many fractions the denominator contains e.g. $(a - b)$, but the numerator contains $(b - a)$. Then you can factor out $(b - a) = -(a - b)$ and cancel.",
+          "examples": [
+            {
+              "tex": "-x^2 + 3x = -x(x - 3)",
+              "note": "the sign of every term flips"
+            },
+            {
+              "tex": "-(2a - 4b) = -2(a - 2b)",
+              "note": "factor out the common negative factor $-2$"
+            },
+            {
+              "tex": "b - a = -(a - b)",
+              "note": "the sign of every term flips"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "-x^2 + 3x = -x(x + 3)",
+              "right": "-x^2 + 3x = -x(x - 3)",
+              "note": "Every sign flips: $+3x \\div (-x) = -3$."
+            }
+          ]
+        },
+        {
+          "label": "Factoring out a bracket",
+          "card": "x(a+b) + y(a+b) = (a+b)(x+y)",
+          "title": "Factor out a common bracket",
+          "formula": "P \\cdot x + P \\cdot y = P(x + y)",
+          "inWords": "A whole bracket can also be a common factor. Then you write it in front of the big bracket, just like a number.",
+          "why": "This method comes up when factorising polynomials (e.g. factorising by grouping). If you see the same expression more than once, you can factor it out.",
+          "examples": [
+            {
+              "tex": "2(x-1) + x(x-1) = (x-1)(2+x)",
+              "note": "common factor: $(x-1)$"
+            },
+            {
+              "tex": "a(b+3) - 5(b+3) = (b+3)(a-5)",
+              "note": "watch the signs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ausmultiplizieren",
+      "title": "Expanding brackets",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "Distributive law",
+          "card": "3(x + 2) = 3x + 6",
+          "title": "Expanding a bracket (distributive law)",
+          "formula": "a(b + c) = ab + ac",
+          "inWords": "Every term in the bracket is multiplied by the factor outside. The sign in front of the bracket belongs to the factor.",
+          "steps": [
+            "Multiply the factor in front of the bracket by the first term.",
+            "Multiply the factor by the second term (watch the signs!).",
+            "Carry on like this for all terms in the bracket."
+          ],
+          "why": "The distributive law works because multiplication means adding several groups: $3 \\cdot (x + 2)$ means three lots of $(x + 2)$, so $3x + 6$.",
+          "examples": [
+            {
+              "tex": "5(2x - 3) = 10x - 15",
+              "note": "include the sign in the product with the factor"
+            },
+            {
+              "tex": "-(x^2 - 4x + 1) = -x^2 + 4x - 1",
+              "note": "factor $-1$: all signs flip"
+            },
+            {
+              "tex": "2x^2(3x - 1) = 6x^3 - 2x^2",
+              "note": "use the law of powers when multiplying"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "3(x + 2) = 3x + 2",
+              "right": "3(x + 2) = 3x + 6",
+              "note": "Every term in the bracket is multiplied by 3, so the 2 is too."
+            },
+            {
+              "wrong": "-(x - 4) = -x - 4",
+              "right": "-(x - 4) = -x + 4",
+              "note": "The minus flips all signs: $-(x - 4) = -x + 4$."
+            }
+          ]
+        },
+        {
+          "label": "Double brackets",
+          "card": "(x+2)(x+3) = x^2 + 5x + 6",
+          "title": "Expanding double brackets",
+          "formula": "(a + b)(c + d) = ac + ad + bc + bd",
+          "inWords": "Multiply every term in the first bracket by every term in the second bracket. With two terms in each bracket you get exactly four products.",
+          "steps": [
+            "Multiply the first term of the left bracket by both terms of the right bracket.",
+            "Multiply the second term of the left bracket by both terms of the right bracket.",
+            "Add all four products (watch the signs!).",
+            "Collect like terms."
+          ],
+          "whyLabel": "Memory aid",
+          "why": "A useful memory aid is the pattern “First × First, First × Last, Last × First, Last × Last” (often called FOIL: First, Outer, Inner, Last). Or draw an area diagram: a rectangle with sides $(a + b)$ and $(c + d)$.",
+          "examples": [
+            {
+              "tex": "(x + 2)(x + 3) = x^2 + 3x + 2x + 6 = x^2 + 5x + 6",
+              "note": "four products, then collect like terms"
+            },
+            {
+              "tex": "(x - 1)(x + 4) = x^2 + 4x - x - 4 = x^2 + 3x - 4",
+              "note": "watch the signs carefully"
+            },
+            {
+              "tex": "(2a - b)(3a + 2b) = 6a^2 + 4ab - 3ab - 2b^2 = 6a^2 + ab - 2b^2",
+              "note": "don't forget the coefficients"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "(x + 2)^2 = x^2 + 4",
+              "right": "(x + 2)^2 = x^2 + 4x + 4",
+              "note": "Squaring a sum gives a middle term. Use the binomial formula!"
+            }
+          ]
+        },
+        {
+          "label": "Using binomial formulas",
+          "card": "(a+b)^2 = a^2+2ab+b^2",
+          "title": "Binomial formulas for expanding",
+          "formula": "(a + b)^2 = a^2 + 2ab + b^2",
+          "inWords": "The three binomial formulas are shortcuts for products that come up often. You spot the pattern and write down the result straight away.",
+          "why": "The formulas save you time. To spot them: 1st formula = sum squared, 2nd formula = difference squared, 3rd formula = sum times difference → no middle term.",
+          "derivation": "\\begin{aligned} (a+b)^2 &= a^2 + 2ab + b^2 \\\\ (a-b)^2 &= a^2 - 2ab + b^2 \\\\ (a+b)(a-b) &= a^2 - b^2 \\end{aligned}",
+          "examples": [
+            {
+              "tex": "(3x + 2)^2 = 9x^2 + 12x + 4",
+              "note": "$a = 3x,\\; b = 2$"
+            },
+            {
+              "tex": "(5a - 1)^2 = 25a^2 - 10a + 1",
+              "note": "$a = 5a,\\; b = 1$"
+            },
+            {
+              "tex": "(x + 4)(x - 4) = x^2 - 16",
+              "note": "3rd formula: no middle term"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faktorisieren",
+      "title": "Factorising",
+      "accent": "amber",
+      "rules": [
+        {
+          "label": "Spot the common factor",
+          "card": "6x^2 + 4x = 2x(3x + 2)",
+          "title": "Step 1: Spot the common factor",
+          "formula": "a \\cdot b + a \\cdot c = a(b + c)",
+          "inWords": "First check whether all terms have a common factor (number and/or variable). If they do, factor it out.",
+          "steps": [
+            "Find the HCF of the number coefficients.",
+            "Find the common variable(s) with the lowest power.",
+            "Factor out the common factor."
+          ],
+          "why": "Factoring out common factors is always the first step when factorising. After that, the remaining expression is simpler.",
+          "examples": [
+            {
+              "tex": "15x^3 - 10x^2 + 5x = 5x(3x^2 - 2x + 1)",
+              "note": "common factor: $5x$"
+            },
+            {
+              "tex": "8a^2b + 12ab^2 = 4ab(2a + 3b)",
+              "note": "common factor: $4ab$"
+            },
+            {
+              "tex": "k(64k^6 - 16k^3 + 1)",
+              "note": "$64k^7 - 16k^4 + k = k(64k^6 - 16k^3 + 1)$"
+            }
+          ]
+        },
+        {
+          "label": "Binomial formula in reverse",
+          "card": "x^2 - 9 = (x+3)(x-3)",
+          "title": "Spotting binomial formulas in reverse",
+          "formula": "a^2 - b^2 = (a+b)(a-b)",
+          "inWords": "If you spot the pattern of a binomial formula in an expression, you can rewrite it as a product straight away.",
+          "steps": [
+            "Check: is it a difference of two squares ($a^2 - b^2$)?",
+            "Check: three terms – does the pattern $a^2 \\pm 2ab + b^2$ fit?",
+            "Read off $a$ and $b$ from the squares (take the square root).",
+            "Substitute into the factorised form."
+          ],
+          "whyLabel": "Spotting patterns",
+          "why": "There are three patterns: $a^2 + 2ab + b^2 = (a+b)^2$, $a^2 - 2ab + b^2 = (a-b)^2$ and $a^2 - b^2 = (a+b)(a-b)$. For the third: always two terms, both squares, minus in between.",
+          "derivation": "\\begin{aligned} a^2 + 2ab + b^2 &= (a+b)^2 \\\\ a^2 - 2ab + b^2 &= (a-b)^2 \\\\ a^2 - b^2 &= (a+b)(a-b) \\end{aligned}",
+          "examples": [
+            {
+              "tex": "x^2 - 16 = (x+4)(x-4)",
+              "note": "$a = x,\\; b = 4$, third binomial formula"
+            },
+            {
+              "tex": "9a^2 - 6a + 1 = (3a - 1)^2",
+              "note": "$a = 3a,\\; b = 1$, second binomial formula"
+            },
+            {
+              "tex": "0.\\overline{4}\\,m^4y^2 - \\tfrac{4}{3}m^2y + 1 = \\left(\\tfrac{2}{\\sqrt{3}}m^2y - 1\\right)^2",
+              "note": "Recognise the decimal as a fraction: $0.\\overline{4} = \\frac{4}{9}$"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "x^2 + 9 = (x+3)(x+3)",
+              "right": "x^2 + 9 \\text{ cannot be factorised}",
+              "note": "A sum of two squares ($a^2 + b^2$) cannot be factorised over the real numbers."
+            }
+          ]
+        },
+        {
+          "label": "Factorising fully",
+          "card": "2x^3 - 8x = 2x(x+2)(x-2)",
+          "title": "Factorising fully",
+          "formula": "\\text{Step by step: factor out, then spot patterns}",
+          "inWords": "An expression is fully factorised when you cannot factor out anything else and cannot spot any more binomial formulas.",
+          "steps": [
+            "Factor out the common factor.",
+            "Look for binomial patterns in the remaining expression.",
+            "If you find one: keep factorising.",
+            "Check: multiplying out all the factors must give the original expression."
+          ],
+          "why": "You need to factorise fully to simplify fractions as far as possible or to solve equations.",
+          "examples": [
+            {
+              "tex": "2x^3 - 8x = 2x(x^2 - 4) = 2x(x+2)(x-2)",
+              "note": "factor out first, then use the 3rd binomial formula"
+            },
+            {
+              "tex": "3x^4 - 48 = 3(x^4 - 16) = 3(x^2+4)(x^2-4) = 3(x^2+4)(x+2)(x-2)",
+              "note": "factorise more than once"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bruchterme",
+      "title": "Algebraic fractions",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "Factorise the numerator and denominator",
+          "card": "\\frac{x^2-4}{x^2-2x} = \\frac{(x+2)(x-2)}{x(x-2)}",
+          "title": "Simplifying algebraic fractions: step 1 – factorise",
+          "formula": "\\frac{N}{D} \\to \\text{factorise N and D}",
+          "inWords": "Before you can simplify, you have to break the numerator and denominator into products. You can only cancel common factors, not terms.",
+          "steps": [
+            "Factorise the numerator fully (factor out, binomial formulas).",
+            "Factorise the denominator fully.",
+            "Spot the common factors.",
+            "Cancel – for each factor you cancel, write down a restriction ($x \\neq \\ldots$)."
+          ],
+          "why": "Simplifying means dividing the numerator and denominator by the same factor. This is only allowed if that factor is a product, not a sum.",
+          "examples": [
+            {
+              "tex": "\\frac{x^2 - 4}{x^2 - 2x} = \\frac{(x+2)(x-2)}{x(x-2)} = \\frac{x+2}{x} \\quad (x \\neq 0,\\; x \\neq 2)",
+              "note": "cancel the factor $(x-2)$"
+            },
+            {
+              "tex": "\\frac{3x^3 - 6x^2 + 3x}{0.\\overline{3}\\,x^2 - \\tfrac{2x}{3} + 0.\\overline{3}} = \\frac{3x(x-1)^2}{\\tfrac{1}{3}(x-1)^2} = 9x",
+              "note": "recognise the decimals as fractions, then simplify"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\frac{x^2 + x}{x} = x^2 + 1",
+              "right": "\\frac{x^2 + x}{x} = x + 1",
+              "note": "Don't forget to factor out: $\\frac{x(x+1)}{x} = x+1$."
+            },
+            {
+              "wrong": "\\frac{x + 2}{x} = \\frac{2}{1} = 2",
+              "right": "\\frac{x + 2}{x} \\text{ cannot be simplified further}",
+              "note": "$x+2$ is a sum, not a product. Only $\\frac{x \\cdot 2}{x \\cdot 1}$ could be simplified."
+            }
+          ]
+        },
+        {
+          "label": "Domain",
+          "card": "\\frac{1}{x-3} \\quad (x \\neq 3)",
+          "title": "Domain of algebraic fractions",
+          "formula": "D(x) \\neq 0",
+          "condition": "the denominator must never be 0",
+          "inWords": "An algebraic fraction is only defined if the denominator is not zero. The values that make the denominator zero must be excluded.",
+          "steps": [
+            "Factorise the denominator fully.",
+            "Set each factor equal to zero and solve.",
+            "These values are the excluded values (gaps in the domain)."
+          ],
+          "why": "You must not divide by zero. When simplifying, you must write down all excluded values – including those of the factors you cancelled.",
+          "examples": [
+            {
+              "tex": "\\frac{3}{x-3}: \\quad x \\neq 3",
+              "note": "$x - 3 = 0 \\Rightarrow x = 3$"
+            },
+            {
+              "tex": "\\frac{x+1}{x^2-4}: \\quad x \\neq \\pm 2",
+              "note": "$x^2 - 4 = (x+2)(x-2) = 0 \\Rightarrow x = \\pm 2$"
+            },
+            {
+              "tex": "\\frac{x^2-9}{x-3} = x+3 \\;(x \\neq 3)",
+              "note": "Even after simplifying, $x \\neq 3$ still applies"
+            }
+          ]
+        },
+        {
+          "label": "Fractions with power terms",
+          "card": "\\frac{x^{2p+4} - 2x^p + x^{-4}}{3x^{p+2} - 3x^{-2}}",
+          "title": "Fractions with variable exponents",
+          "formula": "\\frac{x^{2p+4} - 2x^p \\cdot x^0 + x^{-4}}{3x^{p+2} - 3x^{-2}}",
+          "inWords": "With variable exponents: factor out the common factor with the smallest exponent. Then simplify as usual.",
+          "steps": [
+            "Find the smallest exponent in the numerator – that is the factor to factor out.",
+            "Find the smallest exponent in the denominator.",
+            "Factor out, then simplify."
+          ],
+          "why": "With variable exponents the same principle applies as with numbers: the common factor has the smallest exponent that appears.",
+          "examples": [
+            {
+              "tex": "\\frac{x^{2p+4} - 2x^p + x^{-4}}{3x^{p+2} - 3x^{-2}} = \\frac{x^{-4}(x^{2p+8} - 2x^{p+4} + 1)}{3x^{-2}(x^{p+4} - 1)} = \\frac{(x^{p+4} - 1)^2}{3x^2(x^{p+4}-1)} = \\frac{x^{p+4}-1}{3x^2}",
+              "note": "Numerator: factor out $x^{-4}$ and spot the binomial formula; denominator: factor out $3x^{-2}$"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurzeln-vereinfachen",
+      "title": "Simplifying roots",
+      "accent": "cyan",
+      "rules": [
+        {
+          "label": "Product under the root",
+          "card": "\\sqrt{48} = 4\\sqrt{3}",
+          "title": "Splitting a product under the root",
+          "formula": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}",
+          "condition": "for $a, b \\geq 0$",
+          "inWords": "You can split a root over a product into the roots of the factors. You look for a factor that is a perfect square (or an even power).",
+          "steps": [
+            "Break the number or product into factors – choose one factor so that it is a square number (or an even power).",
+            "Split the root.",
+            "Work out the square root of the first factor.",
+            "Leave the other factor under the root."
+          ],
+          "why": "The product rule works for roots because $(\\sqrt{a} \\cdot \\sqrt{b})^2 = a \\cdot b$. This lets you take even powers out of the root.",
+          "examples": [
+            {
+              "tex": "\\sqrt{48} = \\sqrt{16 \\cdot 3} = 4\\sqrt{3}",
+              "note": "16 is the largest square number that divides 48"
+            },
+            {
+              "tex": "\\sqrt{48p^{18} \\cdot b^9} = \\sqrt{16p^{18} \\cdot b^8 \\cdot 3b} = 4p^9 b^4 \\sqrt{3b}",
+              "note": "take out even powers: $\\sqrt{p^{18}} = p^9$, $\\sqrt{b^8} = b^4$"
+            },
+            {
+              "tex": "\\sqrt{x^5} = \\sqrt{x^4 \\cdot x} = x^2\\sqrt{x}",
+              "note": "odd power: leave one factor under the root"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}",
+              "right": "\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}",
+              "note": "The product rule only works for products, not for sums under the root."
+            }
+          ]
+        },
+        {
+          "label": "Quotient under the root",
+          "card": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}",
+          "title": "Quotient under the root",
+          "formula": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}",
+          "condition": "for $a \\geq 0,\\; b > 0$",
+          "inWords": "You can split a root over a fraction into the root of the numerator divided by the root of the denominator. You simplify the numerator and denominator separately.",
+          "why": "Since $\\left(\\frac{\\sqrt{a}}{\\sqrt{b}}\\right)^2 = \\frac{a}{b}$, it follows that $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$.",
+          "examples": [
+            {
+              "tex": "\\sqrt{\\frac{60p \\cdot x^5}{120b^{24} \\cdot x^9}} = \\sqrt{\\frac{1}{2b^{24}x^4}} = \\frac{1}{b^{12}x^2\\sqrt{2}} = \\frac{\\sqrt{2}}{2b^{12}x^2}",
+              "note": "simplify the fraction first, then take the root, then rationalise"
+            },
+            {
+              "tex": "\\sqrt{\\frac{75p^{12}}{b^9}} = \\frac{\\sqrt{75p^{12}}}{\\sqrt{b^9}} = \\frac{5p^6\\sqrt{3}}{b^4\\sqrt{b}} = \\frac{5p^6\\sqrt{3}}{b^4\\sqrt{b}} \\cdot \\frac{\\sqrt{b}}{\\sqrt{b}} = \\frac{5p^6\\sqrt{3b}}{b^5}",
+              "note": "simplify the numerator and denominator separately, then rationalise"
+            }
+          ]
+        },
+        {
+          "label": "Rationalising",
+          "card": "\\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}",
+          "title": "Rationalising the denominator",
+          "formula": "\\frac{a}{\\sqrt{b}} = \\frac{a \\cdot \\sqrt{b}}{b}",
+          "inWords": "A root in the denominator is not a simplified expression. You multiply the top and bottom of the fraction by the root – then the root disappears from the denominator.",
+          "steps": [
+            "Multiply the numerator and denominator by the root in the denominator.",
+            "In the denominator: $\\sqrt{b} \\cdot \\sqrt{b} = b$.",
+            "Simplify the numerator."
+          ],
+          "why": "At school and in many applications, a fraction with no root in the denominator counts as simpler / standard form.",
+          "examples": [
+            {
+              "tex": "\\frac{3}{\\sqrt{5}} = \\frac{3\\sqrt{5}}{5}",
+              "note": "multiply top and bottom by $\\sqrt{5}$"
+            },
+            {
+              "tex": "\\frac{2}{\\sqrt{12}} = \\frac{2}{2\\sqrt{3}} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}",
+              "note": "Simplify the denominator first, then rationalise"
+            },
+            {
+              "tex": "\\frac{6}{\\sqrt[3]{4}} = \\frac{6\\sqrt[3]{2}}{2} = 3\\sqrt[3]{2}",
+              "note": "for $n$th roots: multiply top and bottom by the right factor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formel-umstellen",
+      "title": "Rearranging formulas",
+      "accent": "indigo",
+      "rules": [
+        {
+          "label": "Variable as a factor",
+          "card": "3p = 3x \\;\\Rightarrow\\; x = p",
+          "title": "Case 1: The variable is a factor in a product",
+          "formula": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}",
+          "condition": "for $a \\neq 0$",
+          "inWords": "If the variable you want is a factor in a product, divide both sides by everything else that is multiplied with it. Then the variable is left on its own.",
+          "steps": [
+            "Find all factors except the variable you want – this is what you divide by.",
+            "Divide both sides by it.",
+            "On the variable's side, everything cancels except the variable.",
+            "Check: substitute the result back in."
+          ],
+          "why": "An equation stays true if you do the same thing to both sides (an equivalence transformation). If you divide both sides by the same factor, the equation stays correct – and the variable ends up on its own.",
+          "examples": [
+            {
+              "tex": "3p = 3x \\quad | : 3 \\;\\Rightarrow\\; p = x",
+              "note": "divide both sides by 3"
+            },
+            {
+              "tex": "3p = 3 \\cdot x \\cdot p \\cdot z \\cdot k \\quad | : 3pzk \\;\\Rightarrow\\; x = \\frac{3p}{3pzk} = \\frac{1}{zk}",
+              "note": "divide by everything except $x$, then simplify"
+            },
+            {
+              "tex": "a = b \\cdot x \\quad | : b \\;\\Rightarrow\\; x = \\frac{a}{b}",
+              "note": "general case, $b \\neq 0$"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "3x = 12 \\;\\Rightarrow\\; x = 12 - 3",
+              "right": "3x = 12 \\;\\Rightarrow\\; x = \\frac{12}{3} = 4",
+              "note": "You remove a factor by dividing, not by subtracting."
+            }
+          ]
+        },
+        {
+          "label": "Variable in the denominator",
+          "card": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}",
+          "title": "Case 2: The variable is in the denominator",
+          "formula": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}",
+          "condition": "for $x \\neq 0,\\; y \\neq 0$",
+          "inWords": "If the variable is in the denominator, you first have to get it out of the denominator. There are two ways to do this, and both lead to the same result.",
+          "steps": [
+            "Method 1 – multiply up: multiply both sides by $x$, then divide by $y$.",
+            "Method 2 – take the reciprocal: flip both sides, then get the variable on its own.",
+            "Both methods give the same result – use the one you find easier."
+          ],
+          "whyLabel": "Two methods",
+          "why": "You cannot get a variable in the denominator on its own directly. Either you bring it up by multiplying (method 1), or you flip the whole fraction (method 2) – when you take the reciprocal, the numerator and denominator swap places.",
+          "examples": [
+            {
+              "tex": "\\text{Method 1: } y = \\frac{a+1}{x} \\quad | \\cdot x \\;\\Rightarrow\\; y \\cdot x = a+1 \\quad | : y \\;\\Rightarrow\\; x = \\frac{a+1}{y}",
+              "note": "first multiply by $x$, then divide by $y$"
+            },
+            {
+              "tex": "\\text{Method 2: } y = \\frac{a+1}{x} \\;\\Rightarrow\\; \\frac{1}{y} = \\frac{x}{a+1} \\quad | \\cdot (a+1) \\;\\Rightarrow\\; x = \\frac{a+1}{y}",
+              "note": "take the reciprocal (flip both fractions), then multiply by $(a+1)$"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = a \\cdot y",
+              "right": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}",
+              "note": "When you multiply up, you divide by $y$, you don't multiply by $y$."
+            }
+          ]
+        },
+        {
+          "label": "Two or more terms",
+          "card": "p = 3x - kx \\;\\Rightarrow\\; x = \\frac{p}{3-k}",
+          "title": "Case 3: The variable is in two or more terms",
+          "formula": "p = ax - bx \\;\\Rightarrow\\; p = x(a-b) \\;\\Rightarrow\\; x = \\frac{p}{a-b}",
+          "condition": "for $a - b \\neq 0$",
+          "inWords": "If the variable you want appears in several terms, you first have to factor it out. Then it only appears once, and you can divide by the bracket as in case 1.",
+          "steps": [
+            "Bring all terms with the variable you want to one side (using $+$ or $-$ if needed).",
+            "Factor out the variable.",
+            "Divide both sides by the bracket.",
+            "Check: substitute the result back in."
+          ],
+          "why": "As long as the variable appears more than once, you cannot get it on its own. Factoring out gathers all its appearances into a single factor – after that it is case 1 again.",
+          "examples": [
+            {
+              "tex": "p = 3x - kx \\;\\Rightarrow\\; p = x(3 - k) \\quad | : (3-k) \\;\\Rightarrow\\; x = \\frac{p}{3-k}",
+              "note": "first factor out $x$, then divide by the bracket"
+            },
+            {
+              "tex": "ax + c = bx \\;\\Rightarrow\\; c = bx - ax = x(b-a) \\;\\Rightarrow\\; x = \\frac{c}{b-a}",
+              "note": "first bring all $x$ terms to one side"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "p = 3x - kx \\;\\Rightarrow\\; x = \\frac{p}{3} - \\frac{p}{k}",
+              "right": "p = 3x - kx \\;\\Rightarrow\\; x = \\frac{p}{3-k}",
+              "note": "Factor out first, then divide – don't divide term by term."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

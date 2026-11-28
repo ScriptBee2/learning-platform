@@ -1,0 +1,5 @@
+{
+  "module": ["mathe-sek2-grundlagen"],
+  "sprache": "en",
+  "maskottchen": { "typ": "hamster", "name": "Testi" }
+}

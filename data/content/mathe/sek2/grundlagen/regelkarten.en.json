@@ -1,0 +1,672 @@
+{
+  "sections": [
+    {
+      "id": "rechenregeln",
+      "title": "Rules of arithmetic",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "Multiplication and division before addition and subtraction",
+          "card": "3 + 4 \\cdot 2 = 11",
+          "formula": "\\cdot \\;\\text{and}\\; \\div \\quad\\text{before}\\quad + \\;\\text{and}\\; -",
+          "inWords": "You do times and divide before plus and minus.",
+          "why": "Times and divide (the signs $\\cdot$ and $\\div$) are called multiplication and division. Plus and minus are called addition and subtraction. Multiplication and division bind more strongly. Imagine an invisible bracket around $4 \\cdot 2$: $3 + (4 \\cdot 2)$.",
+          "examples": [
+            "3 + 4 \\cdot 2 = 3 + 8 = 11",
+            "10 - 6 \\div 2 = 10 - 3 = 7"
+          ],
+          "mistakes": [
+            {
+              "wrong": "3 + 4 \\cdot 2 = 7 \\cdot 2 = 14",
+              "right": "3 + 4 \\cdot 2 = 3 + 8 = 11",
+              "note": "Don't just work from left to right."
+            }
+          ]
+        },
+        {
+          "label": "Brackets first",
+          "card": "(3 + 4) \\cdot 2 = 14",
+          "title": "Order of operations",
+          "formula": "\\text{Brackets} \\;\\to\\; \\text{Powers} \\;\\to\\; \\cdot,\\ \\div \\;\\to\\; +,\\ -",
+          "inWords": "First brackets, then powers, then multiplication and division before addition and subtraction. Operations of equal rank go from left to right.",
+          "why": "Brackets show what belongs together. That's why they always come first. A power is shorthand for multiplying ($2^2 = 2 \\cdot 2$). So you work it out before the rest of the times and divide.",
+          "examples": [
+            "(3 + 4) \\cdot 2 = 7 \\cdot 2 = 14",
+            "2 \\cdot (5 - 3)^2 = 2 \\cdot 2^2 = 2 \\cdot 4 = 8",
+            {
+              "tex": "12 \\div 4 \\cdot 3 = 3 \\cdot 3 = 9",
+              "note": "from left to right"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "12 \\div 4 \\cdot 3 = 12 \\div 12 = 1",
+              "right": "12 \\div 4 \\cdot 3 = 3 \\cdot 3 = 9",
+              "note": "Times and divide have equal rank: go from left to right."
+            }
+          ]
+        },
+        {
+          "label": "Signs",
+          "card": "(-3) \\cdot (-4) = +12",
+          "formula": "(-) \\cdot (-) = (+) \\qquad (-) \\cdot (+) = (-)",
+          "inWords": "Equal signs give plus, different signs give minus. This works for multiplying and for dividing.",
+          "why": "A minus in front of a number means “the opposite of it”. The opposite of the opposite is the original again. That's why two minuses make a plus: $-(-8) = +8$. Multiplying works the same way: $(-3) \\cdot (-4)$ is the opposite of $3 \\cdot (-4) = -12$, so it is $+12$.",
+          "examples": [
+            "(-3) \\cdot (-4) = +12",
+            "(-5) \\cdot 3 = -15",
+            "(-12) \\div (-3) = +4",
+            "-(-8) = +8"
+          ],
+          "mistakes": [
+            {
+              "wrong": "-3^2 = 9",
+              "right": "-3^2 = -(3 \\cdot 3) = -9",
+              "note": "Without a bracket, the minus is not part of the power. Only $(-3)^2 = 9$."
+            }
+          ]
+        },
+        {
+          "label": "Division by 0",
+          "card": "5 \\div 0 \\;\\text{is impossible}",
+          "formula": "a \\div 0 \\;\\;\\text{is undefined}",
+          "inWords": "You cannot divide by 0.",
+          "why": "Dividing is the reverse of multiplying: $12 \\div 3 = 4$, because $4 \\cdot 3 = 12$. For $5 \\div 0$ you would need a number that gives exactly 5 when multiplied by 0. There is no such number, because anything times 0 is 0.",
+          "examples": [
+            {
+              "tex": "5 \\div 0",
+              "note": "✗ undefined: no number works",
+              "ok": false
+            },
+            {
+              "tex": "0 \\div 5 = 0",
+              "note": "✓ allowed, because $0 \\cdot 5 = 0$",
+              "ok": true
+            },
+            {
+              "tex": "0 \\div 0",
+              "note": "✗ undefined: here every number would work, so there is no single result",
+              "ok": false
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "5 \\div 0 = 0",
+              "right": "5 \\div 0 \\;\\text{is undefined}",
+              "note": "0 is not the result. There is no result at all."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brueche",
+      "title": "Fractions",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "Expanding and simplifying",
+          "card": "\\frac{1}{2} = \\frac{2}{4} = \\frac{3}{6}",
+          "title": "Expanding and simplifying fractions",
+          "formula": "\\frac{a}{b} = \\frac{a \\cdot k}{b \\cdot k}",
+          "condition": "for $b \\neq 0$ and $k \\neq 0$",
+          "inWords": "Multiplying the numerator and denominator by the same number is called expanding. Dividing both by the same number is called simplifying. The value of the fraction stays the same.",
+          "why": "Cut a cake into 2 pieces and take 1, or into 4 pieces and take 2: you have the same amount. $\\frac{1}{2} = \\frac{2}{4}$. There are twice as many pieces, but each one is half as big. The fastest way to simplify is with the highest common factor (HCF). But you can also simplify in several small steps.",
+          "examples": [
+            {
+              "tex": "\\frac{3}{4} = \\frac{3 \\cdot 5}{4 \\cdot 5} = \\frac{15}{20}",
+              "note": "expanded by 5"
+            },
+            {
+              "tex": "\\frac{12}{18} = \\frac{12 \\div 6}{18 \\div 6} = \\frac{2}{3}",
+              "note": "simplified by the HCF 6"
+            },
+            {
+              "tex": "\\frac{12}{18} = \\frac{6}{9} = \\frac{2}{3}",
+              "note": "in two steps: first by 2, then by 3"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\frac{2 + 3}{2} = 3",
+              "right": "\\frac{2 + 3}{2} = \\frac{5}{2}",
+              "note": "You may only cancel common factors, so only when the numerator and denominator are products. You must not cancel single terms of a sum."
+            }
+          ]
+        },
+        {
+          "label": "Adding / subtracting",
+          "card": "\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}",
+          "title": "Adding and subtracting fractions",
+          "formula": "\\frac{a}{c} + \\frac{b}{c} = \\frac{a + b}{c}",
+          "condition": "only with the same denominator, $c \\neq 0$",
+          "inWords": "With the same denominator, you only add the numerators. The denominator stays. If the denominators are different, first give the fractions a common denominator.",
+          "steps": [
+            "Find a common denominator. The best one is the lowest common multiple (LCM) of the denominators.",
+            "Expand both fractions to this denominator.",
+            "Add or subtract the numerators. The denominator stays.",
+            "Simplify the result if you can."
+          ],
+          "whyLabel": "Why a common denominator?",
+          "why": "The denominator tells you how big the pieces are. Thirds and sixths are different sizes, so you can't just add them up. Only when both fractions have pieces of the same size can you count the pieces together: $\\frac{1}{3} = \\frac{2}{6}$, so $\\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6}$.",
+          "examples": [
+            {
+              "tex": "\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}",
+              "note": "$\\kgV(3, 6) = 6$"
+            },
+            {
+              "tex": "\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}",
+              "note": "$\\kgV(2, 3) = 6$"
+            },
+            "\\frac{3}{4} - \\frac{1}{4} = \\frac{2}{4} = \\frac{1}{2}"
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\frac{1}{2} + \\frac{1}{3} = \\frac{2}{5}",
+              "right": "\\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}",
+              "note": "You never add the denominators."
+            }
+          ]
+        },
+        {
+          "label": "Multiplying",
+          "card": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{1}{2}",
+          "title": "Multiplying fractions",
+          "formula": "\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{a \\cdot c}{b \\cdot d}",
+          "condition": "for $b, d \\neq 0$",
+          "inWords": "Numerator times numerator, denominator times denominator. You don't need a common denominator here.",
+          "why": "Times a fraction means “of”: $\\frac{1}{2} \\cdot \\frac{1}{3}$ is half of a third, so one sixth. Tip: simplify before you multiply out. Then the numbers stay small.",
+          "examples": [
+            "\\frac{1}{2} \\cdot \\frac{1}{3} = \\frac{1}{6}",
+            "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}",
+            {
+              "tex": "3 \\cdot \\frac{2}{5} = \\frac{3}{1} \\cdot \\frac{2}{5} = \\frac{6}{5}",
+              "note": "a whole number is a fraction with denominator 1"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "3 \\cdot \\frac{2}{5} = \\frac{6}{15}",
+              "right": "3 \\cdot \\frac{2}{5} = \\frac{6}{5}",
+              "note": "Multiply only the numerator by the whole number."
+            }
+          ]
+        },
+        {
+          "label": "Dividing",
+          "card": "\\frac{3}{4} \\div \\frac{3}{8} = 2",
+          "title": "Dividing fractions",
+          "formula": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}",
+          "condition": "for $b, c, d \\neq 0$",
+          "inWords": "To divide by a fraction, you multiply by its reciprocal. For the reciprocal, you swap the numerator and denominator.",
+          "why": "Dividing asks: how many times does it fit in? $\\frac{3}{4} \\div \\frac{3}{8}$ asks how many times three eighths fit into three quarters. Three quarters are six eighths, so it fits 2 times. With the reciprocal you get the same result without having to think.",
+          "examples": [
+            "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3} = \\frac{24}{12} = 2",
+            "\\frac{1}{4} \\div \\frac{1}{2} = \\frac{1}{4} \\cdot \\frac{2}{1} = \\frac{2}{4} = \\frac{1}{2}",
+            {
+              "tex": "\\frac{2}{3} \\div 4 = \\frac{2}{3} \\cdot \\frac{1}{4} = \\frac{2}{12} = \\frac{1}{6}",
+              "note": "the reciprocal of 4 is $\\frac{1}{4}$"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{4}{3} \\cdot \\frac{3}{8}",
+              "right": "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3}",
+              "note": "Only flip the second fraction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "potenzen",
+      "title": "Powers",
+      "accent": "amber",
+      "rules": [
+        {
+          "label": "What is a power?",
+          "card": "2^3 = 2 \\cdot 2 \\cdot 2 = 8",
+          "title": "Powers – the basic idea",
+          "formula": "a^n = \\underbrace{a \\cdot a \\cdot \\ldots \\cdot a}_{n\\ \\text{factors}}",
+          "condition": "for $n = 1, 2, 3, \\ldots$",
+          "inWords": "The base $a$ appears $n$ times as a factor. The exponent $n$ (the small raised number) tells you how many factors there are.",
+          "whyLabel": "What for?",
+          "why": "Powers are shorthand for multiplying the same number again and again, just as multiplying is shorthand for adding: $2 + 2 + 2 = 3 \\cdot 2$, but $2 \\cdot 2 \\cdot 2 = 2^3$. You read it as “2 to the power of 3”.",
+          "examples": [
+            "2^3 = 2 \\cdot 2 \\cdot 2 = 8",
+            {
+              "tex": "5^2 = 5 \\cdot 5 = 25",
+              "note": "“5 to the power of 2” or “5 squared”"
+            },
+            {
+              "tex": "10^4 = 10\\,000",
+              "note": "exponent = number of zeros"
+            },
+            "(-2)^3 = (-2) \\cdot (-2) \\cdot (-2) = -8"
+          ],
+          "mistakes": [
+            {
+              "wrong": "2^3 = 2 \\cdot 3 = 6",
+              "right": "2^3 = 2 \\cdot 2 \\cdot 2 = 8",
+              "note": "The exponent is not a factor. It counts the factors."
+            }
+          ]
+        },
+        {
+          "label": "Same base – multiplying",
+          "card": "a^m \\cdot a^n = a^{m+n}",
+          "formula": "a^m \\cdot a^n = a^{m+n}",
+          "inWords": "With the same base, you add the exponents. The base stays.",
+          "why": "You count the factors together: $m$ of them and $n$ of them make $m + n$.",
+          "derivation": "2^3 \\cdot 2^2 = \\underbrace{(2 \\cdot 2 \\cdot 2)}_{3} \\cdot \\underbrace{(2 \\cdot 2)}_{2} = 2^5",
+          "examples": [
+            "2^3 \\cdot 2^2 = 2^{3+2} = 2^5 = 32",
+            "x^4 \\cdot x^3 = x^7",
+            {
+              "tex": "a \\cdot a^2 = a^1 \\cdot a^2 = a^3",
+              "note": "$a$ on its own is $a^1$"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "2^3 \\cdot 2^2 = 4^5",
+              "right": "2^3 \\cdot 2^2 = 2^5",
+              "note": "The base stays the same. Only the exponents are added."
+            },
+            {
+              "wrong": "2^3 + 2^2 = 2^5",
+              "right": "2^3 + 2^2 = 8 + 4 = 12",
+              "note": "The laws of indices only work for times and divide, not for plus and minus."
+            }
+          ]
+        },
+        {
+          "label": "Same base – dividing",
+          "card": "a^m \\div a^n = a^{m-n}",
+          "formula": "a^m \\div a^n = a^{m-n}",
+          "condition": "for $a \\neq 0$",
+          "inWords": "With the same base, you subtract the exponents. The base stays.",
+          "why": "Write it as a fraction: $n$ factors cancel out top and bottom, and $m - n$ are left.",
+          "derivation": "3^5 \\div 3^2 = \\frac{3 \\cdot 3 \\cdot 3 \\cdot \\cancel{3} \\cdot \\cancel{3}}{\\cancel{3} \\cdot \\cancel{3}} = 3^3",
+          "examples": [
+            "3^5 \\div 3^2 = 3^{5-2} = 3^3 = 27",
+            "x^7 \\div x^3 = x^4",
+            {
+              "tex": "2^2 \\div 2^5 = 2^{2-5} = 2^{-3}",
+              "note": "If the second exponent is bigger, the exponent becomes negative (see “Negative exponent”)."
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "3^6 \\div 3^2 = 3^3",
+              "right": "3^6 \\div 3^2 = 3^{6-2} = 3^4",
+              "note": "The exponents are subtracted, not divided."
+            }
+          ]
+        },
+        {
+          "label": "Power of a power",
+          "card": "(a^m)^n = a^{m \\cdot n}",
+          "formula": "(a^m)^n = a^{m \\cdot n}",
+          "inWords": "If you raise a power to another power, you multiply the exponents.",
+          "why": "$(2^3)^2 = 2^3 \\cdot 2^3$, so $2^3$ appears twice as a factor. That's 2 groups of 3 factors each, $2 \\cdot 3 = 6$ factors in total.",
+          "derivation": "(2^3)^2 = 2^3 \\cdot 2^3 = 2^{3+3} = 2^6",
+          "examples": [
+            "(2^3)^2 = 2^{3 \\cdot 2} = 2^6 = 64",
+            "(x^2)^5 = x^{10}"
+          ],
+          "mistakes": [
+            {
+              "wrong": "(2^3)^2 = 2^5",
+              "right": "(2^3)^2 = 2^{3 \\cdot 2} = 2^6",
+              "note": "Here you multiply. You only add with $a^m \\cdot a^n$."
+            }
+          ]
+        },
+        {
+          "label": "Negative exponent",
+          "card": "a^{-n} = \\frac{1}{a^n}",
+          "formula": "a^{-n} = \\frac{1}{a^n}",
+          "condition": "for $a \\neq 0$",
+          "inWords": "A minus in the exponent means: reciprocal. The power moves into the denominator.",
+          "why": "Look at the pattern: with each step to the right, the exponent gets 1 smaller and the result is divided by 2. It carries on in the same way below 0.",
+          "derivation": "\\begin{array}{c|c|c|c|c|c} 2^3 & 2^2 & 2^1 & 2^0 & 2^{-1} & 2^{-2} \\\\ \\hline 8 & 4 & 2 & 1 & \\dfrac{1}{2} & \\dfrac{1}{4} \\end{array}",
+          "examples": [
+            "2^{-3} = \\frac{1}{2^3} = \\frac{1}{8} = 0.125",
+            "10^{-2} = \\frac{1}{10^2} = 0.01",
+            {
+              "tex": "\\left(\\frac{2}{3}\\right)^{-1} = \\frac{3}{2}",
+              "note": "with a fraction: flip it"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "2^{-3} = -8",
+              "right": "2^{-3} = \\frac{1}{8}",
+              "note": "A negative exponent does not make the result negative."
+            }
+          ]
+        },
+        {
+          "label": "Exponent 0",
+          "card": "a^0 = 1",
+          "formula": "a^0 = 1",
+          "condition": "for $a \\neq 0$",
+          "inWords": "Any number except 0 to the power of 0 is 1.",
+          "why": "In the pattern under “Negative exponent”, $2^1 = 2$ is followed by exactly $2^0 = 1$. Or like this: $a^3 \\div a^3 = 1$, because a number divided by itself is 1. By the law, $a^3 \\div a^3 = a^{3-3} = a^0$. At school, $0^0$ counts as undefined.",
+          "examples": [
+            "7^0 = 1",
+            "(-3)^0 = 1",
+            "100^0 = 1"
+          ],
+          "mistakes": [
+            {
+              "wrong": "5^0 = 0",
+              "right": "5^0 = 1",
+              "note": "To the power of 0 gives 1, not 0."
+            }
+          ]
+        },
+        {
+          "label": "Same exponent",
+          "card": "a^n \\cdot b^n = (a \\cdot b)^n",
+          "formula": "a^n \\cdot b^n = (a \\cdot b)^n",
+          "inWords": "With the same exponent, you multiply the bases. Dividing works the same way: $a^n \\div b^n = (a \\div b)^n$ (for $b \\neq 0$).",
+          "why": "When multiplying, you can rearrange the factors and pair up each 2 with a 3.",
+          "derivation": "\\begin{aligned} 2^3 \\cdot 3^3 &= 2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 3 \\\\ &= (2 \\cdot 3) \\cdot (2 \\cdot 3) \\cdot (2 \\cdot 3) \\\\ &= 6^3 \\end{aligned}",
+          "examples": [
+            "2^3 \\cdot 3^3 = (2 \\cdot 3)^3 = 6^3 = 216",
+            "4^2 \\cdot 5^2 = (4 \\cdot 5)^2 = 20^2 = 400",
+            "10^3 \\div 5^3 = (10 \\div 5)^3 = 2^3 = 8"
+          ],
+          "mistakes": [
+            {
+              "wrong": "2^3 \\cdot 3^2 = 6^5",
+              "right": "2^3 \\cdot 3^2 = 8 \\cdot 9 = 72",
+              "note": "Neither the base nor the exponent is the same. No law helps here, you just have to work it out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wurzeln",
+      "title": "Roots",
+      "accent": "purple",
+      "rules": [
+        {
+          "label": "What is a root?",
+          "card": "\\sqrt{9} = 3, \\;\\text{because}\\; 3^2 = 9",
+          "title": "Roots – the basic idea",
+          "formula": "\\sqrt{a} = b \\quad\\text{means}\\quad b^2 = a \\;\\text{and}\\; b \\geq 0",
+          "condition": "for $a \\geq 0$",
+          "inWords": "The root of $a$ is the non-negative number that gives $a$ when multiplied by itself. Taking a root is the reverse of squaring.",
+          "whyLabel": "Good to know",
+          "why": "You can't take the square root of a negative number, because any number times itself is positive or 0. The root itself is never negative, even though $(-3)^2 = 9$. Other roots work the same way: the cube root $\\sqrt[3]{8} = 2$, because $2^3 = 8$. The small number is called the root index. At school you only take roots of numbers $\\geq 0$.",
+          "examples": [
+            {
+              "tex": "\\sqrt{9} = 3",
+              "note": "because $3^2 = 9$"
+            },
+            {
+              "tex": "\\sqrt{144} = 12",
+              "note": "because $12^2 = 144$"
+            },
+            {
+              "tex": "\\sqrt{0} = 0",
+              "note": "because $0^2 = 0$"
+            },
+            {
+              "tex": "\\sqrt[3]{8} = 2",
+              "note": "because $2^3 = 8$"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\sqrt{9} = \\pm 3",
+              "right": "\\sqrt{9} = 3",
+              "note": "The root is never negative. The $\\pm$ only comes in when you solve $x^2 = 9$: $x = 3$ or $x = -3$."
+            },
+            {
+              "wrong": "\\sqrt{-4} = -2",
+              "right": "\\sqrt{-4} \\;\\text{does not exist}",
+              "note": "$(-2)^2 = 4$, not $-4$."
+            }
+          ]
+        },
+        {
+          "label": "Multiplying",
+          "card": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}",
+          "title": "Multiplying roots",
+          "formula": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}",
+          "condition": "for $a, b \\geq 0$",
+          "inWords": "Multiplying two roots means taking the root of the product once. This works in both directions.",
+          "whyLabel": "What for?",
+          "why": "From left to right, you combine roots. From right to left, you simplify a root: find the biggest square number that the number can be divided by, and take it out. The same works for other roots if the root index is the same: $\\sqrt[n]{a} \\cdot \\sqrt[n]{b} = \\sqrt[n]{a \\cdot b}$.",
+          "examples": [
+            "\\sqrt{2} \\cdot \\sqrt{8} = \\sqrt{16} = 4",
+            {
+              "tex": "\\sqrt{12} = \\sqrt{4 \\cdot 3} = \\sqrt{4} \\cdot \\sqrt{3} = 2\\sqrt{3}",
+              "note": "simplified"
+            },
+            {
+              "tex": "\\sqrt{50} = \\sqrt{25 \\cdot 2} = 5\\sqrt{2}",
+              "note": "simplified"
+            },
+            "\\sqrt[3]{4} \\cdot \\sqrt[3]{2} = \\sqrt[3]{8} = 2"
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\sqrt{9 + 16} = \\sqrt{9} + \\sqrt{16} = 7",
+              "right": "\\sqrt{9 + 16} = \\sqrt{25} = 5",
+              "note": "You may only split the root with times, never with plus or minus."
+            }
+          ]
+        },
+        {
+          "label": "Dividing",
+          "card": "\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}",
+          "title": "Dividing roots",
+          "formula": "\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}",
+          "condition": "for $a \\geq 0$ and $b > 0$",
+          "inWords": "Dividing two roots means taking the root of the quotient once. This also works in both directions.",
+          "whyLabel": "What for?",
+          "why": "It's the same rule as for multiplying, just with divide. Handy for fractions: root of the numerator divided by root of the denominator. Here too it works for any root with the same root index.",
+          "examples": [
+            "\\sqrt{\\frac{9}{4}} = \\frac{\\sqrt{9}}{\\sqrt{4}} = \\frac{3}{2}",
+            "\\sqrt{\\frac{16}{25}} = \\frac{4}{5} = 0.8",
+            "\\frac{\\sqrt{50}}{\\sqrt{2}} = \\sqrt{\\frac{50}{2}} = \\sqrt{25} = 5",
+            "\\frac{\\sqrt[3]{54}}{\\sqrt[3]{2}} = \\sqrt[3]{27} = 3"
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\sqrt{\\frac{9}{4}} = \\frac{9}{2}",
+              "right": "\\sqrt{\\frac{9}{4}} = \\frac{3}{2}",
+              "note": "The root applies to the numerator and the denominator."
+            }
+          ]
+        },
+        {
+          "label": "Raising a root to a power",
+          "card": "\\left(\\sqrt[n]{a}\\right)^m = \\sqrt[n]{a^m}",
+          "formula": "\\left(\\sqrt[n]{a}\\right)^m = \\sqrt[n]{a^m}",
+          "condition": "for $a \\geq 0$",
+          "inWords": "It doesn't matter whether you take the root first or raise to the power first. The result is the same.",
+          "why": "This follows from multiplying: $\\left(\\sqrt{5}\\right)^2 = \\sqrt{5} \\cdot \\sqrt{5} = \\sqrt{5 \\cdot 5} = \\sqrt{5^2}$. Choose the order that keeps the numbers smaller.",
+          "examples": [
+            "\\left(\\sqrt{5}\\right)^2 = 5",
+            {
+              "tex": "\\sqrt[3]{8^2} = \\left(\\sqrt[3]{8}\\right)^2 = 2^2 = 4",
+              "note": "root first: smaller numbers"
+            },
+            "\\left(\\sqrt[3]{2}\\right)^6 = \\sqrt[3]{2^6} = \\sqrt[3]{64} = 4"
+          ]
+        },
+        {
+          "label": "Root of a root",
+          "card": "\\sqrt[m]{\\sqrt[n]{a}} = \\sqrt[m \\cdot n]{a}",
+          "formula": "\\sqrt[m]{\\sqrt[n]{a}} = \\sqrt[m \\cdot n]{a}",
+          "condition": "for $a \\geq 0$",
+          "inWords": "If you take the root of a root, you multiply the root indices.",
+          "why": "The square root has the invisible root index 2: $\\sqrt{a} = \\sqrt[2]{a}$. So taking the square root twice in a row is the 4th root.",
+          "examples": [
+            {
+              "tex": "\\sqrt{\\sqrt{81}} = \\sqrt[4]{81} = 3",
+              "note": "Check: $\\sqrt{81} = 9$ and $\\sqrt{9} = 3$"
+            },
+            {
+              "tex": "\\sqrt[3]{\\sqrt{64}} = \\sqrt[6]{64} = 2",
+              "note": "Check: $\\sqrt{64} = 8$ and $\\sqrt[3]{8} = 2$"
+            }
+          ]
+        },
+        {
+          "label": "Root as a power",
+          "card": "\\sqrt[n]{a^m} = a^{\\frac{m}{n}}",
+          "formula": "\\sqrt[n]{a^m} = a^{\\frac{m}{n}}",
+          "condition": "for $a \\geq 0$",
+          "inWords": "The root index goes into the denominator, the exponent under the root goes into the numerator.",
+          "why": "With this notation, the laws of indices simply work for roots too. Why is $\\sqrt{a} = a^{\\frac{1}{2}}$? By the law for the same base, $a^{\\frac{1}{2}} \\cdot a^{\\frac{1}{2}} = a^{\\frac{1}{2} + \\frac{1}{2}} = a^1 = a$. That's exactly what the root does: multiplied by itself, it gives $a$.",
+          "examples": [
+            "\\sqrt{a} = a^{\\frac{1}{2}}",
+            "\\sqrt[3]{a} = a^{\\frac{1}{3}}",
+            "\\sqrt[3]{8^2} = 8^{\\frac{2}{3}} = \\left(8^{\\frac{1}{3}}\\right)^2 = 2^2 = 4",
+            "\\sqrt[4]{16^3} = 16^{\\frac{3}{4}} = \\left(16^{\\frac{1}{4}}\\right)^3 = 2^3 = 8"
+          ],
+          "mistakes": [
+            {
+              "wrong": "\\sqrt[3]{a^2} = a^{\\frac{3}{2}}",
+              "right": "\\sqrt[3]{a^2} = a^{\\frac{2}{3}}",
+              "note": "The root index belongs in the denominator."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "binom",
+      "title": "Binomial formulas",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "1st formula – plus",
+          "card": "(a + b)^2 = a^2 + 2ab + b^2",
+          "title": "1st binomial formula",
+          "formula": "(a + b)^2 = a^2 + 2ab + b^2",
+          "inWords": "Square of the first term, plus twice the product, plus square of the second term.",
+          "why": "$(a + b)^2$ means $(a + b) \\cdot (a + b)$. If you multiply each term by each term, $ab$ appears twice.",
+          "derivation": "\\begin{aligned} (a + b)^2 &= (a + b)(a + b) \\\\ &= a^2 + ab + ab + b^2 \\\\ &= a^2 + 2ab + b^2 \\end{aligned}",
+          "examples": [
+            "(x + 3)^2 = x^2 + 2 \\cdot x \\cdot 3 + 3^2 = x^2 + 6x + 9",
+            {
+              "tex": "(2x + 1)^2 = 4x^2 + 4x + 1",
+              "note": "with $a = 2x$: $(2x)^2 = 4x^2$"
+            },
+            {
+              "tex": "(2 + 5)^2 = 4 + 20 + 25 = 49",
+              "note": "Check: $7^2 = 49$ ✓"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "(x + 3)^2 = x^2 + 9",
+              "right": "(x + 3)^2 = x^2 + 6x + 9",
+              "note": "The middle term $2ab$ is often forgotten."
+            }
+          ]
+        },
+        {
+          "label": "2nd formula – minus",
+          "card": "(a - b)^2 = a^2 - 2ab + b^2",
+          "title": "2nd binomial formula",
+          "formula": "(a - b)^2 = a^2 - 2ab + b^2",
+          "inWords": "Like the 1st formula, but the middle term is negative. The last term stays positive.",
+          "why": "Work it out like the 1st formula, but with $-b$ instead of $+b$. Then $ab$ is subtracted twice. $b^2$ stays positive, because minus times minus gives plus.",
+          "derivation": "\\begin{aligned} (a - b)^2 &= (a - b)(a - b) \\\\ &= a^2 - ab - ab + b^2 \\\\ &= a^2 - 2ab + b^2 \\end{aligned}",
+          "examples": [
+            "(x - 4)^2 = x^2 - 8x + 16",
+            {
+              "tex": "(5 - 2)^2 = 25 - 20 + 4 = 9",
+              "note": "Check: $3^2 = 9$ ✓"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "(a - b)^2 = a^2 - b^2",
+              "right": "(a - b)^2 = a^2 - 2ab + b^2",
+              "note": "The middle term is missing."
+            },
+            {
+              "wrong": "(x - 4)^2 = x^2 - 8x - 16",
+              "right": "(x - 4)^2 = x^2 - 8x + 16",
+              "note": "The last term is always positive."
+            }
+          ]
+        },
+        {
+          "label": "3rd formula – sum · difference",
+          "card": "(a + b)(a - b) = a^2 - b^2",
+          "title": "3rd binomial formula",
+          "formula": "(a + b)(a - b) = a^2 - b^2",
+          "inWords": "The sum times the difference of the same two numbers gives the difference of their squares.",
+          "why": "When you expand the brackets, you get $-ab$ once and $+ab$ once. They cancel each other out.",
+          "derivation": "\\begin{aligned} (a + b)(a - b) &= a^2 - ab + ab - b^2 \\\\ &= a^2 - b^2 \\end{aligned}",
+          "examples": [
+            "(x + 5)(x - 5) = x^2 - 25",
+            {
+              "tex": "(3 + 2)(3 - 2) = 9 - 4 = 5",
+              "note": "Check: $5 \\cdot 1 = 5$ ✓"
+            },
+            {
+              "tex": "21 \\cdot 19 = (20 + 1)(20 - 1) = 400 - 1 = 399",
+              "note": "Mental maths trick"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "(x + 5)(x - 5) = x^2 + 25",
+              "right": "(x + 5)(x - 5) = x^2 - 25",
+              "note": "A minus is left over: $5 \\cdot (-5) = -25$."
+            }
+          ]
+        },
+        {
+          "label": "Backwards: factorising",
+          "card": "x^2 - 25 = (x + 5)(x - 5)",
+          "title": "Binomial formulas backwards",
+          "formula": "\\begin{aligned} a^2 + 2ab + b^2 &= (a + b)^2 \\\\ a^2 - 2ab + b^2 &= (a - b)^2 \\\\ a^2 - b^2 &= (a + b)(a - b) \\end{aligned}",
+          "inWords": "You turn a sum into a product. This is called factorising.",
+          "steps": [
+            "Are the first and last terms squares? Then find $a$ and $b$ (their roots).",
+            "Are there only these two terms with a minus between them? Then it's the 3rd formula.",
+            "Otherwise check the middle term: is it $2 \\cdot a \\cdot b$? With plus it's the 1st formula, with minus the 2nd formula.",
+            "If the middle term doesn't fit, the binomial formulas won't work."
+          ],
+          "whyLabel": "What for?",
+          "why": "Products are often easier to work with than sums. For example, you can use them to simplify fractions and solve equations.",
+          "examples": [
+            {
+              "tex": "x^2 + 6x + 9 = (x + 3)^2",
+              "note": "$a = x$, $b = 3$, $2 \\cdot x \\cdot 3 = 6x$ ✓"
+            },
+            {
+              "tex": "4x^2 - 12x + 9 = (2x - 3)^2",
+              "note": "$a = 2x$, $b = 3$, $2 \\cdot 2x \\cdot 3 = 12x$ ✓"
+            },
+            {
+              "tex": "x^2 - 16 = (x + 4)(x - 4)",
+              "note": "$a = x$, $b = 4$"
+            }
+          ],
+          "mistakes": [
+            {
+              "wrong": "x^2 + 16 = (x + 4)(x - 4)",
+              "right": "x^2 + 16 \\;\\text{cannot be factorised like this}",
+              "note": "The 3rd formula needs a minus between the squares."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

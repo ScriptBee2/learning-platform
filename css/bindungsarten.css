@@ -1,8 +1,3 @@
-/* =====================================================================
-   Bindungsarten – nur seitenspezifische Styles.
-   Gemeinsame Bausteine (Knöpfe, Dialoge, Quiz, Seitenleiste …): base.css
-   ===================================================================== */
-
 :root {
   --ion:    var(--blue);
   --anion:  var(--purple);
@@ -10,7 +5,6 @@
   --metall: var(--yellow);
 }
 
-/* ---------- Vergleichstabelle ---------- */
 .btable-wrap {
   flex: 1 1 auto;
   min-height: 0;
@@ -60,7 +54,6 @@
 .bt-cell--model { display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); }
 .bt-cap { color: var(--text-muted); font-size: var(--fs-sm); text-align: center; }
 
-/* ---------- Teilchen-Modelle (SVG) ---------- */
 .model { width: 150px; height: 76px; }
 .model text {
   fill: var(--on-accent);

@@ -1,0 +1,35 @@
+{
+  "title": "Binomische Formeln",
+  "short": "Binomische Formeln",
+  "subtitle": "Geometrisch erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Deine drei Werkzeuge",
+      "text": "<p>Es gibt <b>drei binomische Formeln</b>. Stell sie dir wie <b>drei Werkzeuge</b> vor, die du immer wieder brauchst.</p><p>Mit ihnen rechnest du Klammern blitzschnell aus – und erkennst umgekehrt, wie du einen Term wieder <b>in Klammern zerlegst</b>.</p><p class=\"hint\">Die nächsten Schritte zeigen, <b>warum</b> jede Formel stimmt – mit Flächen statt nur Buchstaben.</p>"
+    },
+    {
+      "title": "1. Formel: (a + b)²",
+      "text": "<p>Stell dir ein Quadrat mit Seitenlänge <b>(a + b)</b> vor. Wenn du es durch eine waagerechte und eine senkrechte Linie teilst, entstehen <b>4 Felder</b>.</p><p>① oben links: <b>a²</b><br>② oben rechts: <b>ab</b><br>③ unten links: <b>ab</b><br>④ unten rechts: <b>b²</b></p><p>Die Gesamtfläche ist also <b>a² + 2ab + b²</b>.</p>"
+    },
+    {
+      "title": "2. Formel: (a − b)²",
+      "text": "<p>Jetzt nehmen wir ein a×a-Quadrat und <b>schneiden aus der Ecke ein b×b-Stück heraus</b>.</p><p>Was bleibt? Ein unregelmäßiges Stück, das wir in <b>drei Teile</b> zerlegen:</p><p>① das <b>(a−b)²</b>-Stück (blau)<br>② zwei Streifen à <b>ab</b> (rot, werden abgezogen)<br>③ die b²-Ecke zählt doppelt abgezogen → einmal zurück (+b²)</p><p>Ergebnis: <b>a² − 2ab + b²</b>.</p><p class=\"hint\">Das <b>+b²</b> am Ende überrascht viele. Es kommt daher, dass die b²-Ecke sonst doppelt wegfällt.</p>"
+    },
+    {
+      "title": "3. Formel: (a + b)(a − b)",
+      "text": "<p>Wieder ein a×a-Quadrat. Diesmal schneiden wir die <b>b×b-Ecke</b> unten rechts weg.</p><p>Das verbleibende Stück hat Fläche <b>a² − b²</b>.</p><p>Es lässt sich als Rechteck umformen: <b>(a − b) × a</b> plus ein Streifen <b>b × (a − b)</b> = <b>(a − b)(a + b)</b>.</p><p class=\"hint\">Deswegen hebt sich immer der mittlere Term auf: das <b>+ab</b> und das <b>−ab</b> beim Ausmultiplizieren verschwinden.</p>"
+    },
+    {
+      "title": "Mit Zahlen prüfen",
+      "text": "<p>Glaubst du den Formeln nicht? Dann rechne nach! Wir setzen <b>a = 3</b> und <b>b = 4</b> ein.</p><p><b>Direkt:</b> 3 + 4 = 7, und 7² = 49.<br><b>Mit der Formel:</b> 3² + 2·3·4 + 4² = 9 + 24 + 16 = 49.</p><p>Beide Wege liefern <b>49</b>. Die Formel stimmt also wirklich.</p><p class=\"hint\">Merke: Bei (a − b)² ist nur der <b>mittlere Term negativ</b> (−2ab) – das <b>+b²</b> am Ende bleibt plus.</p>"
+    }
+  ],
+  "labels": {
+    "tagExpand": "zum Ausmultiplizieren",
+    "tagMinus": "mit Minus in der Klammer",
+    "tagFactorise": "zum Faktorisieren",
+    "directly": "Direkt ausrechnen",
+    "withFormula": "Mit der Formel",
+    "bothWays": "Beide Wege führen zu {n} ✓"
+  }
+}

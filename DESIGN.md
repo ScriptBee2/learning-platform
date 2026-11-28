@@ -5,28 +5,38 @@ Die Umsetzung steht in `css/base.css`. Wenn dieses Dokument und der Code sich wi
 
 ## 1. Grundsätze
 
-1. **Läuft ohne Server.** Jede Seite funktioniert per Doppelklick (`file://`). Deshalb gibt es keine ES-Module, kein `fetch()` und keinen Build-Schritt. Daten liegen als klassische Scripts mit globalen Variablen in `data/`.
+1. **Statisch, ohne Build-Schritt.** Die Seite läuft auf GitHub Pages, lokal mit `npm run serve` (Python-Server auf Port 8087). `file://` wird nicht unterstützt: Inhalte kommen per `fetch()`, Code ist in ES-Modulen. Keine npm-Abhängigkeiten.
 2. **Eine Quelle für Design.** Farben, Abstände, Schriftgrößen und Bausteine kommen aus `css/base.css`. Seiten-CSS enthält nur, was es nur auf dieser Seite gibt.
-3. **Inhalt getrennt von Logik.** Texte, Formeln und Quizfragen stehen in `data/*.js`, das Verhalten in `js/*.js`.
+3. **Inhalt getrennt von Logik.** Texte, Formeln und Quizfragen stehen als JSON in `data/content/`, Oberflächentexte in `data/i18n/`, das Verhalten in `js/`. Was es gibt und wer es sieht, regeln `data/catalog.json` und `profiles/` (siehe `docs/architektur.md`).
 4. **Formeln immer mit KaTeX.** Keine selbstgebauten Brüche, keine Unicode-Hochzahlen in Mathe-Formeln (siehe Abschnitt 7).
 5. **Dunkles Design, ruhige Flächen, eine Akzentfarbe pro Baustein.**
 
 ## 2. Dateistruktur
 
 ```
-home.html                Startseite (Fächer)
-html/                    alle weiteren Seiten
+index.html               Startseite (Fächer aus Katalog + Profil)
+html/page.html           eine Hülle für Fach-Übersichten und Themen mit Engines
+html/<thema>.html        eigene Seiten (Typ custom), z. B. periodensystem.html
 css/base.css             Tokens + alle gemeinsamen Bausteine   ← zuerst lesen
-css/<seite>.css          nur seitenspezifische Styles
-js/ui.js                 Seitenleiste, Tipp-Hamster, Ergebnis-Hamster (global UI)
-js/math.js               KaTeX-Helfer (global MathTex)
-js/<seite>.js            Logik einer Seite
-data/                    Inhalte und Quizfragen (globale Variablen)
+css/engine/<engine>.css  Styles einer Engine (regelkarten, lernkarten, uebungen, explainer)
+css/<thema>.css          nur Styles einer eigenen Seite
+js/core/                 gemeinsame Module (Katalog, Profil, Sprache, Navigation, Hamster, KaTeX …)
+js/engine/               Engines: mount(slot, data, ctx)
+js/page/                 Seitenaufbau: Start, Übersicht, Thema, Meldungen, Zugang eigener Seiten
+js/explain/<id>.js       Schritt-für-Schritt-Erklärungen
+js/chemie/               eigene Chemie-Seiten und Elementdaten
+data/catalog.json        alle Fächer und Module
+data/content/            Inhalte: <fach>/<stufe>/<thema>/<typ>.<sprache>.json
+data/i18n/<sprache>.json Oberflächentexte
+profiles/<id>.json       ein Profil pro Schüler
 lib/katex/               KaTeX (Fremdbibliothek, nicht ändern)
 lib/hamster/             Hamster-Maskottchen (eigenes Modul, nicht hier ändern, siehe lib/hamster/README.md)
+tests/                   node --test: unit/, integration/, harness/
 ```
 
 ## 3. Seitenvorlage
+
+Themen mit Engines brauchen keine eigene HTML-Datei: `html/page.html?view=thema&modul=<id>` baut die Seite aus dem Katalog. Nur eigene Seiten (Typ `custom`) haben eine HTML-Datei:
 
 ```html
 <!DOCTYPE html>
@@ -35,28 +45,24 @@ lib/hamster/             Hamster-Maskottchen (eigenes Modul, nicht hier ändern,
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fach – Thema</title>
-  <link rel="stylesheet" href="../lib/katex/katex.min.css">   <!-- nur wenn Formeln -->
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../lib/hamster/hamster.css">
   <link rel="stylesheet" href="../css/thema.css">             <!-- optional -->
 </head>
-<body class="page page--scroll page--with-sidebar">
-  <a class="back" href="fach.html">&#8592; Zurück</a>
+<body class="page page--fit page--with-sidebar" hidden>    <!-- sichtbar erst nach Profilprüfung -->
+  <a class="back" href="#">&#8592; Zurück</a>                <!-- Ziel setzt js/page/custom.js -->
   <header class="topbar"><h1 class="topbar__title">Thema</h1></header>
   <main class="container">…</main>
-  <aside class="sidebar" id="sidebar">…</aside>              <!-- optional -->
+  <aside class="sidebar" id="sidebar">…</aside>
 
-  <script src="../lib/katex/katex.min.js"></script>          <!-- nur wenn Formeln -->
   <script src="../lib/hamster/hamster.js"></script>
-  <script src="../js/ui.js"></script>
-  <script src="../js/math.js"></script>                      <!-- nur wenn Formeln -->
-  <script src="../data/thema.js"></script>
-  <script src="../js/thema.js"></script>
+  <script type="module" src="../js/<fach>/thema.js"></script> <!-- ruft runCustomPage("<modul-id>", start) -->
 </body>
 </html>
 ```
 
-Reihenfolge der Stylesheets: KaTeX → `base.css` → `hamster.css` → Seiten-CSS. Scripts kommen ans Ende von `<body>`.
+Reihenfolge der Stylesheets: KaTeX → `base.css` → `hamster.css` → Engine- bzw. Seiten-CSS. Klassische Bibliotheken (`lib/`) vor den Modulen ans Ende von `<body>`.
 
 ### Seitenrahmen (`body`-Klassen)
 
@@ -139,7 +145,7 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Auswahl-Karte | `<a class="choice accent-…">` > `.choice__icon`, `.choice__title`, `.choice__text`, `.badge` | noch nicht fertig: `<div class="choice choice--soon">` + `.badge` „Bald verfügbar“ |
 | Knopf | `.btn` (Kontur), `.btn--primary` (gefüllt mit `--accent`), `.btn--block`, `.btn--sm` | gilt auch für `<a>`. Pro Bereich höchstens **ein** `.btn--primary` |
 | Knopfgruppen | `.btn-row` (nebeneinander), `.btn-stack` (untereinander) | |
-| Seitenleiste | `aside.sidebar#sidebar` > `button.sidebar__toggle#sidebarToggle` + `.sidebar__content` > `.panel` | Auf-/Zuklappen übernimmt `js/ui.js`. Unter 900 px startet sie zugeklappt |
+| Seitenleiste | `aside.sidebar#sidebar` > `button.sidebar__toggle#sidebarToggle` + `.sidebar__content` > `.panel` | Auf-/Zuklappen übernimmt `js/core/sidebar.js`. Unter 900 px startet sie zugeklappt |
 | Panel | `.panel` > `.panel__title`, `.panel__hint`, Knöpfe | |
 | Lernkarten-Stapel | `.card-stack` > `button.card-chip` | Farbe über `--accent` je Chip |
 | Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px) | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
@@ -155,9 +161,9 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 
 ### Schritt-für-Schritt-Erklärungen (Erklär-Player)
 
-- **Player:** `js/explainer.js` + `css/explainer.css` (Dialog, Navigation, Erzähler-Hamster, Deep-Links). Das Markup `#explOverlay` steht einmal pro Seite im HTML.
-- **Eine Erklärung = eine Datei** in `js/explain/<id>.js`, die sich mit `Explainer.register(id, { title, short, subtitle, next, scenes })` anmeldet. `next` verweist auf die nächste Erklärung im Lernweg (am Ende erscheint „Weiter mit …“).
-- **Szene:** `{ title, text, run: async function (D) { … } }`. `text` ist kurzes HTML (2–4 Absätze, Wichtiges in `<b>`, Merkhilfe als `<p class="hint">`). `run` zeichnet in das SVG (`viewBox 0 0 600 340`) mit dem Werkzeugkasten `D`: `el`, `txt`, `tween`, `wait`, `fadeIn`, `makeAtom`/`buildAtom`/`showAll`/`markOuter` (Schalenmodell), `miniTable` (Mini-Periodensystem mit `mark(fn, "row"|"col"|"on"|"hot"|"dim")`), `sparkle`, `cheer`/`calm` (Hamster).
+- **Player:** `js/engine/explainer.js` + `css/engine/explainer.css` (Dialog, Navigation, Erzähler-Hamster, Deep-Links). Der Player legt `#explOverlay` selbst an. Welche Erklärungen eine Seite lädt, steht im Katalog (`explain: [...]`).
+- **Eine Erklärung = eine Datei** in `js/explain/<id>.js`, die sich mit `register(id, { accent, next, werkzeug, prepare, scenes: [{ run }] })` anmeldet. Alle Texte (Titel, Szenen, Beschriftungen) stehen in `data/explain/<id>.<sprache>.json`, im Code nur `D.t("key")`. `accent` färbt den Dialog. `werkzeug` erweitert den Werkzeugkasten, z. B. `chemieWerkzeug` aus `js/chemie/zeichnen.js` (Schalenmodell, Lewis, Mini-Periodensystem). `next` verweist auf die nächste Erklärung im Lernweg (am Ende erscheint „Weiter mit …“).
+- **Szene:** im Code `{ run: async function (D) { … } }`, in der Textdatei `{ title, text }`. `text` ist kurzes HTML (2–4 Absätze, Wichtiges in `<b>`, Merkhilfe als `<p class="hint">`). `run` zeichnet in das SVG (`viewBox 0 0 600 340`) mit dem Werkzeugkasten `D`: `el`, `txt`, `tween`, `wait`, `fadeIn`, `makeAtom`/`buildAtom`/`showAll`/`markOuter` (Schalenmodell), `miniTable` (Mini-Periodensystem, beides aus `chemieWerkzeug` mit `mark(fn, "row"|"col"|"on"|"hot"|"dim")`), `sparkle`, `cheer`/`calm` (Hamster), `t` (Beschriftungen aus `labels`).
 - Alle Animationen über `D.tween`/`D.wait`, damit der Player sie beim Blättern abbrechen kann.
 - Die Klassen `.note`/`.count`/`.sym` setzen `text-anchor` per CSS. Andere Ausrichtung per `style="text-anchor: …"`, nicht per Attribut.
 - Lernweg auf der Periodensystem-Seite: Stoffgruppen → Periodensystem lesen → Lewis-Schreibweise → Oktettregel.
@@ -166,7 +172,7 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 
 ## 7. Mathe-Formeln (KaTeX)
 
-Alle mathematischen Ausdrücke werden mit KaTeX gesetzt, über die Helfer in `js/math.js`:
+Alle mathematischen Ausdrücke werden mit KaTeX gesetzt, über die Helfer in `js/core/math.js`:
 
 | Helfer | Ergebnis | Wofür |
 |---|---|---|
@@ -200,7 +206,7 @@ Alle mathematischen Ausdrücke werden mit KaTeX gesetzt, über die Helfer in `js
 
 ### Aufbau einer Regel-Erklärung
 
-Jede Regel im Detail-Dialog hat dieselbe Reihenfolge (Felder siehe Kopf von `data/mathe-grundlagen.js`):
+Jede Regel im Detail-Dialog hat dieselbe Reihenfolge (Felder siehe `docs/architektur.md`, Typ `regelkarten`):
 
 1. **Formel** als großer Block, darunter die **Bedingung**
 2. **In Worten**: die Regel in einem einfachen Satz (Pflicht)
@@ -220,14 +226,14 @@ Ausnahme: Die Sprechblase des Tipp-Hamsters zeigt reinen Text. Dort sind Unicode
 - Bindungsstriche in Text: Cl–Cl (Halbgeviertstrich), O=O, N≡N.
 - Farben der Stoffgruppen nur über `data-cat` und die Variablen `--c-alkali` … in `periodensystem.css`.
 
-## 9. Hamster-Maskottchen
+## 9. Maskottchen
 
-Das Modul liegt unverändert in `lib/hamster/`. Änderungen am Hamster selbst passieren im Modul-Projekt und werden dann komplett hierher kopiert.
+Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hamster/` (unverändert, Änderungen passieren im Modul-Projekt) und die Katze Nacho in `lib/nacho/` (gleiche Engine, eigene Figur mit Schwanz; Vorschau: `lib/nacho/dev/animationen.html`). Welche Figur erscheint, bestimmt `maskottchen.typ` im Profil; `js/core/mascot.js` lädt sie bei Bedarf. Generierte Bilder dienen nur als Vorlage, nie als Grafik.
 
-- **Tipp-Hamster** auf jeder Lernseite: `UI.hamsterTips([…])` am Ende des Seiten-Scripts. 4–7 kurze Tipps zum Thema, in Du-Form, je höchstens zwei Sätze. Die Begrüßung kommt automatisch einmal pro Sitzung.
-- **Ergebnis-Hamster** nach jedem Quiz: `UI.showResult(container, punkte, gesamt)`. Die Stimmung richtet sich nach dem Prozentwert (ab 80 % „Super“, ab 50 % „Schon gut“).
+- **Tipp-Hamster** auf jeder Lernseite: Typ `tipps` im Katalog (`tipps.<sprache>.json`), eigene Seiten rufen `session.mascot.showTips(…)`. Name aus dem Profil. 4–7 kurze Tipps zum Thema, in Du-Form, je höchstens zwei Sätze. Die Begrüßung kommt automatisch einmal pro Sitzung.
+- **Ergebnis** nach jedem Quiz: `session.mascot.showResult(container, punkte, gesamt)`. Die Stimmung richtet sich nach dem Prozentwert (ab 80 % „Super“, ab 50 % „Schon gut“).
 - **Erzähler** in Schritt-für-Schritt-Erklärungen: übernimmt der Erklär-Player automatisch (`D.cheer()` für einen Freudensprung).
-- Größen und Ebene kommen aus `base.css` (`--hamster-size`, `--hamster-tip-size`, `--hamster-z`).
+- Größen und Ebene kommen aus `base.css` (`--hamster-…` bzw. `--nacho-size`, `--nacho-tip-size`, `--nacho-z`).
 - Scroll-Seiten haben unten genug Abstand (`page--scroll`), damit der Hamster keinen Inhalt dauerhaft verdeckt.
 
 ## 10. Texte
@@ -247,12 +253,12 @@ Das Modul liegt unverändert in `lib/hamster/`. Änderungen am Hamster selbst pa
 - Farbe nie als einzige Information: Richtig und falsch haben zusätzlich Text („Richtig!“, ✓/✗).
 - `prefers-reduced-motion` schaltet Animationen ab (global in `base.css`, der Hamster zeigt dann Standbilder).
 
-## 12. Checkliste für eine neue Seite
+## 12. Checkliste für ein neues Thema
 
-1. Vorlage aus Abschnitt 3 kopieren, passende `page--…`-Klassen wählen.
-2. Inhalte nach `data/<thema>.js`, Logik nach `js/<thema>.js`.
-3. Nur Bausteine aus `base.css` verwenden. Neues Seiten-CSS nur für wirklich Seitenspezifisches, mit Tokens.
-4. Formeln nach Abschnitt 7, Chemie nach Abschnitt 8.
+1. Modul in `data/catalog.json` eintragen: `id` = `<fach>-<stufe>-<thema>`, `typen` mit Slot, `sprachen`, neu angelegt mit `"draft": true`.
+2. Inhalte nach `data/content/<fach>/<stufe>/<thema>/<typ>.<sprache>.json` (Schemas in `docs/architektur.md`). Neue Oberflächentexte in **jede** Datei unter `data/i18n/`.
+3. Passt keine Engine: neue Engine in `js/engine/` mit `mount(slot, data, ctx)` und eigener CSS-Datei, oder eine eigene Seite (Typ `custom`, Vorlage Abschnitt 3).
+4. Nur Bausteine aus `base.css` verwenden. Formeln nach Abschnitt 7, Chemie nach Abschnitt 8.
 5. Tipp-Hamster mit Tipps zum Thema, Ergebnis-Hamster am Quiz-Ende.
-6. Auf der Übersichtsseite verlinken (`.choice`).
-7. Prüfen: direkt per `file://` öffnen, Konsole ohne Fehler, Breite 390 px und 1366 px, alle Dialoge mit Escape schließbar.
+6. Prüfen: `npm test`, dann per `npm run serve` mit dem Lehrer-Profil öffnen, Konsole ohne Fehler, Breite 390 px und 1366 px, alle Dialoge mit Escape schließbar.
+7. Fertig: `draft` entfernen und das Modul in die Profile der Schüler eintragen.

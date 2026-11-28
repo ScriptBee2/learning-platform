@@ -1,9 +1,3 @@
-/* =====================================================================
-   Periodensystem – nur seitenspezifische Styles.
-   Gemeinsame Bausteine (Knöpfe, Dialoge, Quiz, Seitenleiste …): base.css
-   ===================================================================== */
-
-/* ---------- Stoffgruppen-Farben ---------- */
 :root {
   --c-alkali:      #f87171;
   --c-erdalkali:   #fb923c;
@@ -16,12 +10,10 @@
   --c-lanthan:     #f472b6;
   --c-actinoid:    #e879f9;
 
-  /* Achsen-Beschriftung */
   --axis-main: #7dd3fc;
   --axis-sub:  #fcd34d;
 }
 
-/* data-cat="…" setzt --accent; Kacheln, Karten, Legende usw. lesen nur --accent. */
 [data-cat="alkali"]      { --accent: var(--c-alkali); }
 [data-cat="erdalkali"]   { --accent: var(--c-erdalkali); }
 [data-cat="uebergang"]   { --accent: var(--c-uebergang); }
@@ -33,11 +25,9 @@
 [data-cat="lanthan"]     { --accent: var(--c-lanthan); }
 [data-cat="actinoid"]    { --accent: var(--c-actinoid); }
 
-/* Die Tabelle braucht jeden Pixel Höhe */
 .page { padding-top: var(--sp-3); padding-bottom: var(--sp-3); }
 .topbar { margin-bottom: var(--sp-3); }
 
-/* ---------- Tabelle ---------- */
 .ptable-wrap {
   flex: 1 1 auto;
   min-height: 0;
@@ -56,7 +46,6 @@
   margin: 0 auto;
 }
 
-/* Achsen-Beschriftung */
 .axis {
   display: flex;
   align-items: center;
@@ -70,7 +59,6 @@
 .axis--main   { color: var(--axis-main); background: color-mix(in srgb, var(--axis-main) 10%, transparent); }
 .axis--sub    { color: var(--axis-sub); background: color-mix(in srgb, var(--axis-sub) 10%, transparent); }
 
-/* Element-Kachel */
 .element {
   position: relative;
   display: flex;
@@ -95,10 +83,8 @@
 .element__sym  { font-size: 1.15rem; font-weight: 700; line-height: 1; }
 .element__name { margin-top: 1px; font-size: 0.5rem; line-height: 1.05; text-align: center; }
 
-/* ---------- Element-Details ---------- */
 .detail { padding: var(--sp-8); border-top: 6px solid var(--accent, var(--text-muted)); }
 
-/* Tafelwerk-Zelle */
 .tcell {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -112,8 +98,7 @@
   color: var(--on-accent);
 }
 .tcell .tip { text-decoration: none; }
-.tcell .tip::after { top: calc(100% + 6px); bottom: auto; }   /* oben im Dialog: Tooltip nach unten */
-.tcell__z    { grid-column: 1; grid-row: 1; font-size: 1.1rem; font-weight: 700; }
+.tcell .tip::after { top: calc(100% + 6px); bottom: auto; }.tcell__z    { grid-column: 1; grid-row: 1; font-size: 1.1rem; font-weight: 700; }
 .tcell__mass { grid-column: 2; grid-row: 1; font-size: var(--fs-md); font-weight: 600; text-align: right; }
 .tcell__en   { grid-column: 1; grid-row: 1; margin-top: var(--sp-6); font-size: 0.8rem; font-weight: 600; opacity: 0.85; }
 .tcell__sym  { grid-column: 1 / 3; grid-row: 2; align-self: center; justify-self: center; font-size: 3.4rem; font-weight: 800; line-height: 1; }
@@ -124,7 +109,6 @@
 .facts dt { font-size: var(--fs-sm); color: var(--text-muted); }
 .facts dd { margin-top: 2px; font-size: 1.1rem; font-weight: 600; }
 
-/* ---------- Lewis- & Valenzstrichformel ---------- */
 .lewis {
   display: flex;
   gap: var(--sp-4);
@@ -155,7 +139,6 @@
   text-anchor: middle;
 }
 
-/* ---------- Inhalte der Lernkarten ---------- */
 .legend { display: flex; flex-direction: column; gap: var(--sp-2); }
 .legend__item { display: flex; align-items: center; gap: var(--sp-2); }
 .legend__swatch { flex-shrink: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); }
@@ -186,7 +169,6 @@
 }
 .psefact__ex { display: block; margin-top: var(--sp-1); font-size: var(--fs-sm); color: var(--text-muted); }
 
-/* Merksatz mit Link zur Schritt-für-Schritt-Erklärung */
 .merksatz {
   padding: var(--sp-4);
   border-left: 4px solid var(--accent);
@@ -196,7 +178,6 @@
   font-weight: 600;
 }
 
-/* ---------- Bindung bauen ---------- */
 .bondbar {
   position: fixed;
   top: var(--sp-4);
@@ -231,7 +212,6 @@
 .bond-explain { margin-top: var(--sp-4); padding-top: var(--sp-4); border-top: 1px solid var(--border); font-size: 0.95rem; }
 .bonddetail .btn-stack { margin-top: var(--sp-6); }
 
-/* ---------- Schmale Bildschirme: Tabelle seitlich scrollen statt quetschen ---------- */
 @media (max-width: 900px) {
   .ptable-wrap { overflow: auto; align-items: flex-start; justify-content: flex-start; }
   .ptable { min-width: 820px; min-height: 560px; height: auto; }

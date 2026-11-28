@@ -1,0 +1,45 @@
+{
+  "title": "Die Oktettregel",
+  "short": "Oktettregel",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Elektronen wohnen auf Schalen",
+      "text": "<p>Ein Atom hat in der Mitte einen <b>Kern</b>. Drumherum sitzen die <b>Elektronen</b> (gelb) auf Schalen, wie die Schichten einer Zwiebel.</p><p>Wichtig ist nur die <b>äußerste Schale</b> (leuchtet blau). Stell sie dir wie einen <b>Eierkarton mit 8 Mulden</b> vor.</p><p>Chlor hat außen <b>7 Elektronen</b>. Ein Platz ist noch frei, deshalb guckt Chlor unzufrieden.</p>"
+    },
+    {
+      "title": "Neon ist rundum zufrieden",
+      "text": "<p><b>Neon</b> ist ein Edelgas. Seine Außenschale ist mit <b>8 Elektronen</b> komplett voll. Der Eierkarton ist fertig.</p><p>Deshalb braucht Neon nichts von anderen Atomen und reagiert so gut wie nie.</p><p><b>Die Oktettregel:</b> Alle Atome wollen außen 8 Elektronen haben, so wie ein Edelgas. „Oktett“ heißt einfach „Achtergruppe“.</p>"
+    },
+    {
+      "title": "Weg 1: abgeben und aufnehmen",
+      "text": "<p><b>Natrium</b> hat außen nur <b>1 Elektron</b>. Das eine abzugeben ist viel leichter, als 7 neue zu sammeln.</p><p><b>Chlor</b> fehlt genau <b>eins</b>. Also wandert das Elektron von Natrium zu Chlor.</p><p>Jetzt sind beide voll: Bei Natrium ist die volle Schale darunter jetzt die äußere. Natrium hat ein (negatives) Elektron verloren und ist jetzt <b>positiv: Na⁺</b>. Chlor ist <b>negativ: Cl⁻</b>.</p><p class=\"hint\">Plus und Minus ziehen sich an: Das ist eine <b>Ionenbindung</b>. So entsteht Kochsalz (NaCl).</p>"
+    },
+    {
+      "title": "Weg 2: teilen",
+      "text": "<p>Zwei <b>Chloratome</b> haben je 7 Elektronen. Keins will eins hergeben, beide wollen eins dazu.</p><p>Die Lösung: Sie rücken zusammen und <b>teilen sich ein Elektronenpaar</b>. Die zwei Elektronen in der Mitte gehören beiden gleichzeitig.</p><p>Jedes Atom zählt: <b>6 eigene + 2 geteilte = 8</b>.</p><p class=\"hint\">Das ist eine <b>Atombindung</b> (kovalent). So entsteht das Chlormolekül Cl₂.</p>"
+    },
+    {
+      "title": "Ausnahme: Wasserstoff",
+      "text": "<p><b>Wasserstoff</b> hat nur eine einzige, ganz kleine Schale. Da passen nur <b>2 Elektronen</b> hinein, nicht 8.</p><p>Für ihn heißt „voll“ also: 2. Man nennt das auch <b>Duett</b>.</p><p>Zwei Wasserstoffatome teilen sich ein Paar, dann hat jedes 2. So entsteht H₂.</p><p class=\"hint\">Helium ist mit seinen 2 Elektronen schon von Natur aus voll, ein Edelgas wie Neon.</p>"
+    },
+    {
+      "title": "Merksatz",
+      "text": "<p><b>Atome wollen außen 8 Elektronen haben, so wie ein Edelgas.</b> (Wasserstoff: 2)</p><p>Dafür gibt es drei Wege:</p><p>① <b>abgeben</b>: wer außen nur wenige hat, meist Metalle wie Natrium<br>② <b>aufnehmen</b>: wem nur wenige fehlen, meist Nichtmetalle wie Chlor<br>③ <b>teilen</b>: wenn sich zwei Nichtmetalle treffen</p><p class=\"hint\">Tipp: Die Zahl der Außenelektronen steht im Periodensystem. Hauptgruppe I hat 1, Hauptgruppe VII hat 7, Hauptgruppe VIII hat 8.</p>"
+    }
+  ],
+  "labels": {
+    "outerShellSeven": "Außenschale: 7 von 8 Plätzen besetzt",
+    "outerShellFull": "Außenschale: 8 von 8 ✓",
+    "outer": "außen: {n} von {cap}",
+    "outerFull": "außen: {cap} von {cap} ✓",
+    "attract": "Plus und Minus ziehen sich an → Kochsalz (NaCl)",
+    "satisfied": "Außenelektronen = zufrieden",
+    "give": "① abgeben",
+    "take": "② aufnehmen",
+    "share": "③ teilen",
+    "sharedPair": "geteiltes Elektronenpaar",
+    "eachAtomOwnShared": "jedes Atom: {own} eigene + 2 geteilte = {cap} ✓",
+    "eachAtomShared": "jedes Atom: 2 geteilte = {cap} ✓"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Formel umstellen",
+  "short": "Formel umstellen",
+  "subtitle": "Nach x auflösen, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Die Idee: drei Magnet-Stärken",
+      "text": "<p>Stell dir die Teile einer Formel wie <b>Metallplättchen</b> vor, die von unterschiedlich starken <b>Magneten</b> gehalten werden. Ziel ist, das gesuchte <b>x</b> freizulegen.</p><p>① <b>+ und −</b> sind <b>schwache Magnete</b> – einfach abziehen.<br>② <b>· und :</b> sind <b>starke Magnete</b> – lösen sich erst, wenn sonst nichts mehr dranhängt.<br>③ <b>Klammer, Bruch, Wurzel</b> sind ein <b>Panzer-Gehäuse</b> – erst knacken, wenn es freiliegt.</p><p class=\"hint\">Die Reihenfolge ergibt sich von selbst: erst die schwachen Magnete, dann die starken, das Gehäuse zuletzt.</p>"
+    },
+    {
+      "title": "Faktor wegteilen",
+      "text": "<p>Vor dem x steht ein <b>Faktor</b> (hier die 5) – ein <b>starker Magnet</b>. Den löst du, indem du <b>durch 5 teilst</b> – auf beiden Seiten.</p><p>Links bleibt nur noch <b>x</b> stehen, rechts rechnest du <b>30 : 5 = 6</b> aus.</p>"
+    },
+    {
+      "title": "Variable im Nenner",
+      "text": "<p>Steht das x <b>unter dem Bruchstrich</b>, steckt es im <b>Gehäuse</b>. Erst herausholen: <b>mal x</b> auf beiden Seiten.</p><p>Jetzt ist es ein normaler Faktor – <b>durch y teilen</b>, und x steht allein.</p><p class=\"hint\">Zwei Schritte: erst aus dem Nenner holen, dann freistellen.</p>"
+    },
+    {
+      "title": "x kommt zweimal vor",
+      "text": "<p>Steht x in <b>mehreren Termen</b>, bringst du sie erst auf <b>eine Seite</b> (hier: − b·x).</p><p>Der Trick: <b>x ausklammern</b>. Dann steht x nur noch <b>einmal</b> da und du kannst durch die Klammer teilen.</p><p class=\"hint\">Ausklammern ist hier der entscheidende Schritt – ohne ihn bekommst du x nicht frei.</p>"
+    },
+    {
+      "title": "Komplexbeispiel: alles zusammen",
+      "text": "<p>Hier steckt x gleich <b>doppelt</b> drin – einmal oben, einmal im Nenner. Wir brauchen alle Tricks nacheinander:</p><p>① <b>mal (x + n)</b> – Bruch (Gehäuse) auflösen<br>② <b>ausmultiplizieren</b><br>③ <b>− m·x</b> – alle x auf eine Seite<br>④ <b>x ausklammern</b><br>⑤ <b>durch (1 − m) teilen</b></p><p class=\"hint\">Genau diese Reihenfolge: erst Gehäuse knacken, dann x sammeln, ausklammern, teilen.</p>"
+    }
+  ],
+  "labels": {
+    "weak": "schwach",
+    "weakHint": "einfach abziehen",
+    "strong": "stark",
+    "strongHint": "erst lösen, wenn x frei steht",
+    "strongOps": "·  :",
+    "case": "Gehäuse",
+    "caseHint": "erst knacken",
+    "divideBy": ": {d}"
+  }
+}

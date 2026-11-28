@@ -3,28 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chemie – Bindungsarten</title>
+  <title data-t="documentTitle"></title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../css/base.css">
-  <link rel="stylesheet" href="../lib/hamster/hamster.css">
   <link rel="stylesheet" href="../css/bindungsarten.css">
 </head>
-<body class="page page--fit page--with-sidebar">
-  <a class="back" href="chemie.html">&#8592; Zurück</a>
+<body class="page page--fit page--with-sidebar" hidden>
+  <a class="back" href="#" data-t="common.backLink"></a>
 
   <header class="topbar">
-    <h1 class="topbar__title">Bindungsarten im Vergleich</h1>
+    <h1 class="topbar__title" data-t="title"></h1>
   </header>
 
   <main class="btable-wrap">
     <div class="btable">
-      <!-- Kopfzeile -->
       <div class="bt-corner"></div>
-      <div class="bt-head bt-head--ion">Ionenbindung</div>
-      <div class="bt-head bt-head--atom">Atombindung</div>
-      <div class="bt-head bt-head--metall">Metallbindung</div>
+      <div class="bt-head bt-head--ion" data-t="kind.ion"></div>
+      <div class="bt-head bt-head--atom" data-t="kind.atom"></div>
+      <div class="bt-head bt-head--metall" data-t="kind.metall"></div>
 
-      <!-- Modell -->
-      <div class="bt-label">Modell</div>
+      <div class="bt-label" data-t="row.model"></div>
       <div class="bt-cell bt-cell--model">
         <svg viewBox="0 0 150 76" class="model">
           <g class="model__ion">
@@ -36,7 +34,7 @@
             <circle cx="105" cy="52" r="13" class="neg"/><text x="105" y="52">−</text>
           </g>
         </svg>
-        <p class="bt-cap">Kationen (+) und Anionen (−) im Ionengitter</p>
+        <p class="bt-cap" data-t="model.ion"></p>
       </div>
       <div class="bt-cell bt-cell--model">
         <svg viewBox="0 0 150 76" class="model">
@@ -45,7 +43,7 @@
           <circle cx="68" cy="31" r="3.5" class="e"/>
           <circle cx="68" cy="45" r="3.5" class="e"/>
         </svg>
-        <p class="bt-cap">Gemeinsames (bindendes) Elektronenpaar</p>
+        <p class="bt-cap" data-t="model.atom"></p>
       </div>
       <div class="bt-cell bt-cell--model">
         <svg viewBox="0 0 150 76" class="model">
@@ -63,90 +61,67 @@
             <circle cx="64" cy="52" r="2.6"/><circle cx="99" cy="52" r="2.6"/>
           </g>
         </svg>
-        <p class="bt-cap">Atomrümpfe (Me⁺) + frei bewegliches Elektronengas</p>
+        <p class="bt-cap" data-t="model.metall"></p>
       </div>
 
-      <!-- Entstehung -->
-      <div class="bt-label">Entstehung</div>
-      <div class="bt-cell">
-        Durch <strong>Elektronenabgabe</strong> der Metall-Atome und <strong>Elektronenaufnahme</strong>
-        der Nichtmetall-Atome entstehen geladene Teilchen (Ionen). Aufgrund der gegensätzlichen
-        Ladungen ziehen sich die Ionen an.
-      </div>
-      <div class="bt-cell">
-        <strong>Nichtmetall-Atome</strong> nähern sich aneinander, sodass sie Elektronen
-        <strong>gemeinsam nutzen</strong>. Dadurch entstehen bindende Elektronenpaare.
-      </div>
-      <div class="bt-cell">
-        <strong>Metall-Atome</strong> geben Elektronen ab. Diese bewegen sich als
-        <strong>Elektronengas</strong> frei zwischen den positiv geladenen Atomrümpfen;
-        Rümpfe und Elektronengas ziehen sich an.
-      </div>
+      <div class="bt-label" data-t="row.formation"></div>
+      <div class="bt-cell" data-t-html="formation.ion"></div>
+      <div class="bt-cell" data-t-html="formation.atom"></div>
+      <div class="bt-cell" data-t-html="formation.metall"></div>
 
-      <!-- kleinste Teilchen -->
-      <div class="bt-label">Kleinste Teilchen</div>
-      <div class="bt-cell">
-        Positiv und negativ geladene <strong>Ionen</strong>, die sich regelmäßig anordnen —
-        es entsteht ein <strong>Ionengitter</strong>.
-      </div>
-      <div class="bt-cell">
-        <strong>Moleküle</strong> aus zwei oder mehr Atomen.
-      </div>
-      <div class="bt-cell">
-        Positiv geladene <strong>Atomrümpfe</strong> und frei bewegliche Elektronen (Elektronengas).
-      </div>
+      <div class="bt-label" data-t="row.particles"></div>
+      <div class="bt-cell" data-t-html="particles.ion"></div>
+      <div class="bt-cell" data-t-html="particles.atom"></div>
+      <div class="bt-cell" data-t-html="particles.metall"></div>
 
-      <!-- Stoffeigenschaften -->
-      <div class="bt-label">Stoffeigenschaften</div>
+      <div class="bt-label" data-t="row.properties"></div>
       <div class="bt-cell">
         <ul>
-          <li>hohe Schmelz- und Siedetemperaturen</li>
-          <li>hart und spröde</li>
-          <li>Schmelze und Lösung leiten den Strom</li>
+          <li data-t="properties.ion.1"></li>
+          <li data-t="properties.ion.2"></li>
+          <li data-t="properties.ion.3"></li>
         </ul>
       </div>
       <div class="bt-cell">
         <ul>
-          <li>meist niedrige Schmelz- und Siedetemperaturen</li>
-          <li>leiten den Strom nicht</li>
+          <li data-t="properties.atom.1"></li>
+          <li data-t="properties.atom.2"></li>
         </ul>
       </div>
       <div class="bt-cell">
         <ul>
-          <li>gut verformbar</li>
-          <li>metallischer Glanz</li>
-          <li>leiten den Strom</li>
+          <li data-t="properties.metall.1"></li>
+          <li data-t="properties.metall.2"></li>
+          <li data-t="properties.metall.3"></li>
         </ul>
       </div>
     </div>
   </main>
 
-  <!-- Info-Panel rechts, auf-/zuklappbar -->
   <aside class="sidebar" id="sidebar">
-    <button type="button" class="sidebar__toggle" id="sidebarToggle" aria-label="Panel auf-/zuklappen" aria-controls="sidebar">&rsaquo;</button>
+    <button type="button" class="sidebar__toggle" id="sidebarToggle" data-t-attr="aria-label:sidebar.toggle" aria-controls="sidebar">&rsaquo;</button>
     <div class="sidebar__content">
       <section class="panel">
-        <h2 class="panel__title">Lernkarten</h2>
+        <h2 class="panel__title" data-t="panel.cards"></h2>
         <div class="card-stack" id="cards"></div>
-        <button type="button" class="btn btn--block" id="practiceBtn">Üben</button>
+        <button type="button" class="btn btn--block" id="practiceBtn" data-t="practice"></button>
       </section>
 
       <section class="panel accent-cyan">
-        <h2 class="panel__title">Welche Bindung?</h2>
-        <button type="button" class="btn btn--primary btn--block" id="quizBtn">Quiz starten</button>
+        <h2 class="panel__title" data-t="panel.quiz"></h2>
+        <button type="button" class="btn btn--primary btn--block" id="quizBtn" data-t="quiz.start"></button>
       </section>
 
-      <section class="panel">
-        <h2 class="panel__title">Oktettregel</h2>
-        <a class="btn btn--block" href="periodensystem.html#oktettregel">Schritt für Schritt erklärt</a>
+      <section class="panel" id="oktettPanel">
+        <h2 class="panel__title" data-t="panel.octet"></h2>
+        <a class="btn btn--block" id="oktettLink" href="#" data-t="octet.link"></a>
       </section>
     </div>
   </aside>
 
-  <!-- Lernkarten-Overlay -->
   <div class="overlay" id="cardOverlay" hidden>
     <div class="dialog dialog--sm bigcard" id="bigcard" role="dialog" aria-modal="true" aria-labelledby="cardTitle">
-      <button type="button" class="close close--on-accent" id="cardClose" aria-label="Schließen">&times;</button>
+      <button type="button" class="close close--on-accent" id="cardClose" data-t-attr="aria-label:common.close">&times;</button>
       <p class="bigcard__counter" id="cardCounter" hidden></p>
       <div class="bigcard__title" id="cardTitle"></div>
       <div class="bigcard__body prose" id="cardBody"></div>
@@ -154,29 +129,25 @@
     </div>
   </div>
 
-  <!-- Quiz-Overlay -->
   <div class="overlay" id="quizOverlay" hidden>
-    <div class="dialog dialog--sm quiz accent-cyan" role="dialog" aria-modal="true" aria-label="Quiz: Welche Bindung?">
-      <button type="button" class="close" id="quizClose" aria-label="Schließen">&times;</button>
+    <div class="dialog dialog--sm quiz accent-cyan" role="dialog" aria-modal="true" aria-label="Quiz: Welche Bindung?" data-t-attr="aria-label:quiz.dialog">
+      <button type="button" class="close" id="quizClose" data-t-attr="aria-label:common.close">&times;</button>
       <p class="quiz__counter" id="quizCounter"></p>
       <div id="quizStage">
-        <p class="quiz__lead">Welche Bindungsart?</p>
+        <p class="quiz__lead" data-t="quiz.lead"></p>
         <p class="quiz__prompt" id="quizPrompt"></p>
         <div class="quiz__options" id="quizOptions"></div>
         <p class="quiz__feedback" id="quizFeedback" aria-live="polite"></p>
         <button type="button" class="btn btn--primary btn--block quiz__next" id="quizNext" hidden></button>
       </div>
       <div class="quiz__result" id="quizResult" hidden>
-        <div id="hamsterContainer"></div>
+        <div id="mascotResult"></div>
         <p class="quiz__score" id="quizScore"></p>
-        <button type="button" class="btn btn--primary btn--block" id="quizRestart">Nochmal</button>
+        <button type="button" class="btn btn--primary btn--block" id="quizRestart" data-t="common.again"></button>
       </div>
     </div>
   </div>
 
-  <script src="../lib/hamster/hamster.js"></script>
-  <script src="../js/ui.js"></script>
-  <script src="../data/quiz-bindungsarten.js"></script>
-  <script src="../js/bindungsarten.js"></script>
+  <script type="module" src="../js/chemie/bindungsarten.js"></script>
 </body>
 </html>
