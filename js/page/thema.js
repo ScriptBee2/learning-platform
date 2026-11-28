@@ -52,7 +52,7 @@ export async function renderThema(session, modulId) {
   const sections = content.regelkarten?.sections ?? [];
   const math = createMath(lang);
   for (const entry of modul.typen) {
-    const ctx = { t, profile, modul, typ: entry, sections, math, mascot: session.mascot };
+    const ctx = { t, modul, typ: entry, sections, math, mascot: session.mascot };
     mounted.push(ENGINES[entry.typ].mount(slots[entry.slot] ?? null, content[entry.typ], ctx));
   }
   openFromHash();

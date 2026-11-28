@@ -248,3 +248,20 @@ test("the exercise solution and the explainer use the profile's mascot as narrat
   await visit(`html/periodensystem.html?id=${TEACHER}#lewis`, "document.querySelector('#explNarrator .nacho-stage svg')");
   assertNoErrors();
 });
+
+test("finishing an exercise set shows the result with the profile's mascot", async () => {
+  await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${TEACHER}`, THEMA_READY);
+  await page.click("#uebBtn");
+  for (let i = 0; i < 8; i++) await page.click("#uebNext");
+  await page.waitFor("document.querySelector('#uebMascotResult .nacho-stage svg')");
+  assert.deepEqual(await texts("#uebMascotResult .nacho-label"), ["Perfekt!!!"]);
+  assertNoErrors();
+});
+
+test("a custom page in another language than the interface loads the mascot library once", async () => {
+  await visit(`html/bindungsarten.html?id=${TEACHER}&lang=en`, PAGE_SHOWN);
+  await page.click("#quizBtn");
+  assert.equal(await page.evaluate("document.querySelectorAll('script[src*=\"nacho.js\"]').length"), 1);
+  assert.equal(await page.evaluate("document.querySelectorAll('link[href*=\"nacho.css\"]').length"), 1);
+  assertNoErrors();
+});

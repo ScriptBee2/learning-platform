@@ -98,15 +98,14 @@
   --sidebar-w: 260px;
   --content-max: 1100px;
 
-  /* Maskottchen (lib/hamster, lib/nacho) an das Design anbinden */
-  --hamster-label-color: var(--text);
-  --hamster-size: 150px;
-  --hamster-tip-size: 120px;
-  --hamster-z: var(--z-float);
-  --nacho-label-color: var(--text);
-  --nacho-size: 150px;
-  --nacho-tip-size: 120px;
-  --nacho-z: var(--z-float);
+  --mascot-label-color: var(--text);
+  --mascot-size: 150px;
+  --mascot-tip-size: 120px;
+  --mascot-z: var(--z-float);
+  --hamster-label-color: var(--mascot-label-color);
+  --hamster-size: var(--mascot-size);
+  --hamster-tip-size: var(--mascot-tip-size);
+  --hamster-z: var(--mascot-z);
 
   color-scheme: dark;
 }
@@ -567,8 +566,6 @@ a.choice:hover {
 }
 @keyframes hint-in { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
 .hint-panel__head { display: flex; align-items: center; gap: var(--sp-3); margin: 0 var(--sp-8) var(--sp-3) 0; }
-.hint-panel__hamster { flex: none; width: 56px; height: 56px; }
-.hint-panel__hamster .hamster-stage { width: 56px; height: 56px; }
 .hint-panel__eyebrow { color: var(--yellow); }
 .hint-panel__title { margin-top: 2px; font-size: var(--fs-lg); }
 .hint-panel__show {

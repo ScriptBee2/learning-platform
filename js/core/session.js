@@ -1,16 +1,16 @@
 import { loadCatalog } from "./catalog.js";
 import { parseProfileId, loadProfile } from "./profile.js";
 import { resolveLanguage, loadTranslator, localized } from "./i18n.js";
-import { loadMascot } from "./mascot.js";
+import { loadFigure, createMascot } from "./mascot.js";
 
-async function applyLanguage(catalog, profile, lang) {
+async function applyLanguage(catalog, profile, figureLoad, lang) {
   document.documentElement.lang = lang;
-  const t = await loadTranslator(lang, catalog.standardSprache);
+  const [t, figure] = await Promise.all([loadTranslator(lang, catalog.standardSprache), figureLoad]);
   return {
     lang,
     t,
     text: value => localized(value, lang, catalog.standardSprache),
-    mascot: profile ? await loadMascot(profile.maskottchen, t) : null
+    mascot: figure ? createMascot(figure, profile.maskottchen, t) : null
   };
 }
 
@@ -18,6 +18,7 @@ export async function startSession(search) {
   const catalog = await loadCatalog();
   const profileId = parseProfileId(search);
   const profile = profileId ? await loadProfile(profileId) : null;
+  const figureLoad = profile ? loadFigure(profile.maskottchen.typ) : Promise.resolve(null);
   const requestedLang = new URLSearchParams(search).get("lang");
   const lang = resolveLanguage({
     requested: requestedLang,
@@ -30,11 +31,12 @@ export async function startSession(search) {
     profile,
     profileId: profile ? profileId : null,
     langParam: catalog.sprachen.includes(requestedLang) ? requestedLang : null,
-    ...await applyLanguage(catalog, profile, lang)
+    figureLoad,
+    ...await applyLanguage(catalog, profile, figureLoad, lang)
   };
 }
 
 export async function withLanguage(session, lang) {
   if (lang === session.lang) return session;
-  return { ...session, ...await applyLanguage(session.catalog, session.profile, lang) };
+  return { ...session, ...await applyLanguage(session.catalog, session.profile, session.figureLoad, lang) };
 }

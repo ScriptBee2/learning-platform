@@ -12,24 +12,29 @@ export const MASCOT_TYPES = Object.keys(FIGURES);
 
 const loading = {};
 
-function loadFigure(typ) {
-  const { script, stylesheet, global } = FIGURES[typ];
-  loading[typ] ??= new Promise((resolve, reject) => {
-    const link = document.createElement("link");
-    link.rel = "stylesheet";
-    link.href = siteUrl(stylesheet).href;
-    document.head.appendChild(link);
-    const element = document.createElement("script");
-    element.src = siteUrl(script).href;
-    element.onload = () => resolve(window[global]);
-    element.onerror = () => reject(new Error(`Mascot not loaded: ${script}`));
+function loadInto(element, path) {
+  return new Promise((resolve, reject) => {
+    element.onload = resolve;
+    element.onerror = () => reject(new Error(`Mascot not loaded: ${path}`));
     document.head.appendChild(element);
   });
+}
+
+export function loadFigure(typ) {
+  if (!(typ in FIGURES)) return Promise.reject(new Error(`Unknown mascot: ${typ}`));
+  const { script, stylesheet, global } = FIGURES[typ];
+  loading[typ] ??= (async () => {
+    const link = Object.assign(document.createElement("link"), { rel: "stylesheet", href: siteUrl(stylesheet).href });
+    const code = Object.assign(document.createElement("script"), { src: siteUrl(script).href });
+    await Promise.all([loadInto(link, stylesheet), loadInto(code, script)]);
+    return window[global];
+  })();
   return loading[typ];
 }
 
 function narrator(figure, container) {
   const stage = document.createElement("div");
+  stage.className = "mascot-narrator";
   container.appendChild(stage);
   const character = figure.create(stage, { clip: "idleCalm" });
   let calmTimer = null;
@@ -55,8 +60,7 @@ function narrator(figure, container) {
   };
 }
 
-export async function loadMascot(maskottchen, t) {
-  const figure = await loadFigure(maskottchen.typ);
+export function createMascot(figure, maskottchen, t) {
   const name = maskottchen.name;
   return {
     showTips(tips) {
