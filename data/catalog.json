@@ -1,0 +1,87 @@
+{
+  "sprachen": ["de", "en"],
+  "standardSprache": "de",
+  "start": { "sprachen": ["de", "en"] },
+  "faecher": [
+    {
+      "id": "mathe",
+      "titel": { "de": "Mathe", "en": "Maths" },
+      "text": { "de": "Rechenregeln, Brüche, Potenzen & Wurzeln", "en": "Arithmetic rules, fractions, powers & roots" },
+      "accent": "mathe",
+      "icon": "assets/icons/mathe.svg"
+    },
+    {
+      "id": "chemie",
+      "titel": { "de": "Chemie", "en": "Chemistry" },
+      "text": { "de": "Periodensystem, Oktettregel & Bindungen", "en": "Periodic table, octet rule & bonds" },
+      "accent": "chemie",
+      "icon": "assets/icons/chemie.svg"
+    }
+  ],
+  "module": [
+    {
+      "id": "mathe-sek2-grundlagen",
+      "fach": "mathe", "stufe": "sek2", "thema": "grundlagen",
+      "titel": { "de": "Grundlagen", "en": "Basics" },
+      "seitentitel": { "de": "Mathematik Grundlagen", "en": "Mathematics Basics" },
+      "text": { "de": "Rechenregeln, Brüche, Potenzen, Wurzeln & binomische Formeln", "en": "Arithmetic rules, fractions, powers, roots & binomial formulas" },
+      "accent": "green",
+      "icon": "assets/icons/mathe-grundlagen.svg",
+      "draft": false,
+      "sprachen": ["de"],
+      "typen": [
+        { "typ": "regelkarten", "slot": "main" },
+        { "typ": "lernkarten", "slot": "aside" },
+        { "typ": "uebungen", "slot": "aside", "accent": "green" },
+        { "typ": "tipps" }
+      ],
+      "explain": ["binomische-formeln"]
+    },
+    {
+      "id": "mathe-sek2-termumformung",
+      "fach": "mathe", "stufe": "sek2", "thema": "termumformung",
+      "titel": { "de": "Termumformung", "en": "Algebraic manipulation" },
+      "seitentitel": { "de": "Mathematik Termumformung", "en": "Mathematics Algebraic manipulation" },
+      "text": { "de": "Ausklammern, Ausmultiplizieren, Faktorisieren, Bruchterme & Wurzeln", "en": "Factoring out, expanding, factorising, rational expressions & roots" },
+      "accent": "amber",
+      "icon": "assets/icons/mathe-termumformung.svg",
+      "draft": false,
+      "sprachen": ["de"],
+      "typen": [
+        { "typ": "regelkarten", "slot": "main" },
+        { "typ": "lernkarten", "slot": "aside" },
+        { "typ": "uebungen", "slot": "aside", "accent": "blue" },
+        { "typ": "tipps" }
+      ],
+      "explain": ["formel-umstellen"]
+    },
+    {
+      "id": "chemie-sek2-periodensystem",
+      "fach": "chemie", "stufe": "sek2", "thema": "periodensystem",
+      "titel": { "de": "Periodensystem", "en": "Periodic table" },
+      "text": { "de": "Elemente, Lewis-Formeln & Oktettregel", "en": "Elements, Lewis structures & octet rule" },
+      "accent": "green",
+      "icon": "assets/icons/chemie-periodensystem.svg",
+      "draft": false,
+      "sprachen": ["de"],
+      "typen": [
+        { "typ": "custom", "href": "html/periodensystem.html", "inhalte": ["quiz", "tipps"] }
+      ],
+      "explain": ["perioden", "lewis", "oktettregel"]
+    },
+    {
+      "id": "chemie-sek2-bindungsarten",
+      "fach": "chemie", "stufe": "sek2", "thema": "bindungsarten",
+      "titel": { "de": "Bindungsarten", "en": "Types of bonds" },
+      "text": { "de": "Ionen-, Atom- & Metallbindung im Vergleich", "en": "Ionic, covalent & metallic bonds compared" },
+      "accent": "indigo",
+      "icon": "assets/icons/chemie-bindungsarten.svg",
+      "draft": false,
+      "sprachen": ["de"],
+      "typen": [
+        { "typ": "custom", "href": "html/bindungsarten.html", "inhalte": ["karten", "quiz", "tipps"] }
+      ],
+      "explain": []
+    }
+  ]
+}

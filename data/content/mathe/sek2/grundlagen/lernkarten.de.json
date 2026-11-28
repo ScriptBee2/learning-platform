@@ -1,0 +1,160 @@
+{
+  "cards": [
+    {
+      "front": "Rechenreihenfolge",
+      "section": "rechenregeln",
+      "ordered": true,
+      "intro": "In dieser Reihenfolge rechnest du:",
+      "items": [
+        {
+          "label": "Klammern zuerst",
+          "tex": "(3 + 4) \\cdot 2 = 14"
+        },
+        {
+          "label": "Potenzen",
+          "tex": "2 + 3^2 = 2 + 9 = 11"
+        },
+        {
+          "label": "Punkt vor Strich",
+          "tex": "3 + 4 \\cdot 2 = 11"
+        },
+        {
+          "label": "Gleichrangiges von links nach rechts",
+          "tex": "12 \\div 4 \\cdot 3 = 9"
+        }
+      ]
+    },
+    {
+      "front": "Vorzeichen",
+      "section": "rechenregeln",
+      "accent": "cyan",
+      "items": [
+        {
+          "label": "Minus mal Minus ergibt Plus",
+          "tex": "(-3) \\cdot (-4) = +12"
+        },
+        {
+          "label": "Minus mal Plus ergibt Minus",
+          "tex": "(-5) \\cdot 3 = -15"
+        },
+        {
+          "label": "Beim Teilen genauso",
+          "tex": "(-12) \\div (-3) = +4"
+        },
+        {
+          "label": "Doppeltes Minus",
+          "tex": "-(-a) = +a"
+        },
+        {
+          "label": "Vorsicht bei Potenzen",
+          "tex": "-3^2 = -9 \\qquad (-3)^2 = 9"
+        },
+        {
+          "label": "Durch 0 teilen",
+          "text": "geht nicht"
+        }
+      ]
+    },
+    {
+      "front": "Brüche",
+      "section": "brueche",
+      "items": [
+        {
+          "label": "Erweitern und Kürzen: oben und unten gleich",
+          "tex": "\\frac{12}{18} = \\frac{2}{3}"
+        },
+        {
+          "label": "Addieren: erst gemeinsamer Nenner",
+          "tex": "\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{1}{2}"
+        },
+        {
+          "label": "Multiplizieren: Zähler mal Zähler, Nenner mal Nenner",
+          "tex": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}"
+        },
+        {
+          "label": "Dividieren: mal Kehrwert",
+          "tex": "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3} = 2"
+        }
+      ]
+    },
+    {
+      "front": "Potenzgesetze",
+      "section": "potenzen",
+      "items": [
+        {
+          "label": "Gleiche Basis malnehmen",
+          "tex": "a^m \\cdot a^n = a^{m+n}"
+        },
+        {
+          "label": "Gleiche Basis teilen",
+          "tex": "a^m \\div a^n = a^{m-n}"
+        },
+        {
+          "label": "Potenz einer Potenz",
+          "tex": "(a^m)^n = a^{m \\cdot n}"
+        },
+        {
+          "label": "Gleicher Exponent",
+          "tex": "a^n \\cdot b^n = (a \\cdot b)^n"
+        },
+        {
+          "label": "Exponent 0 und negativer Exponent",
+          "tex": "a^0 = 1 \\qquad a^{-n} = \\frac{1}{a^n}"
+        },
+        {
+          "label": "Achtung",
+          "text": "Für Plus und Minus gibt es keine Potenzgesetze."
+        }
+      ]
+    },
+    {
+      "front": "Wurzeln",
+      "section": "wurzeln",
+      "items": [
+        {
+          "label": "Grundidee",
+          "tex": "\\sqrt{9} = 3, \\;\\text{denn}\\; 3^2 = 9"
+        },
+        {
+          "label": "Multiplizieren",
+          "tex": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}"
+        },
+        {
+          "label": "Dividieren",
+          "tex": "\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}"
+        },
+        {
+          "label": "Wurzel als Potenz",
+          "tex": "\\sqrt[n]{a^m} = a^{\\frac{m}{n}}"
+        },
+        {
+          "label": "Achtung: bei Plus nicht aufteilen",
+          "tex": "\\sqrt{9 + 16} = 5, \\;\\text{nicht}\\; \\sqrt{9} + \\sqrt{16} = 7"
+        }
+      ]
+    },
+    {
+      "front": "Binomische Formeln",
+      "section": "binom",
+      "explainBtn": "binomische-formeln",
+      "items": [
+        {
+          "label": "1. Formel",
+          "tex": "(a + b)^2 = a^2 + 2ab + b^2"
+        },
+        {
+          "label": "2. Formel",
+          "tex": "(a - b)^2 = a^2 - 2ab + b^2"
+        },
+        {
+          "label": "3. Formel",
+          "tex": "(a + b)(a - b) = a^2 - b^2"
+        },
+        {
+          "label": "Rückwärts (faktorisieren)",
+          "tex": "x^2 + 6x + 9 = (x + 3)^2"
+        }
+      ]
+    }
+  ]
+}

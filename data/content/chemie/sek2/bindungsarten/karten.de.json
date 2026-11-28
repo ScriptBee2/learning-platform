@@ -1,0 +1,29 @@
+{
+  "cards": [
+    {
+      "front": "Ionenbindung",
+      "color": "var(--blue)",
+      "body": "<p>Zwischen <strong>Metall</strong> und <strong>Nichtmetall</strong>. Das Metall gibt Elektronen ab (→ <strong>Kation</strong>), das Nichtmetall nimmt sie auf (→ <strong>Anion</strong>). Die entgegengesetzt geladenen Ionen ziehen sich an und bilden ein <strong>Ionengitter</strong>.</p><p class=\"muted\">Beispiele: NaCl, MgO, KBr</p>"
+    },
+    {
+      "front": "Atombindung",
+      "color": "var(--cyan)",
+      "body": "<p>Zwischen <strong>Nichtmetallen</strong>. Die Atome <strong>teilen sich Elektronenpaare</strong> (kovalent) und erreichen so das Oktett. Es entstehen <strong>Moleküle</strong>.</p><p class=\"muted\">Beispiele: H₂O, O₂, CO₂</p>"
+    },
+    {
+      "front": "Metallbindung",
+      "color": "var(--yellow)",
+      "body": "<p>Zwischen <strong>Metall-Atomen</strong>. Sie geben Außenelektronen ab; diese bewegen sich als <strong>Elektronengas</strong> frei zwischen den positiven <strong>Atomrümpfen</strong> (Me⁺).</p><p class=\"muted\">Beispiele: Kupfer, Eisen, Aluminium</p>"
+    },
+    {
+      "front": "Fachbegriffe",
+      "color": "var(--purple)",
+      "body": "<ul class=\"card-list\"><li><strong>Kation</strong> – positiv geladenes Ion (Elektron abgegeben)</li><li><strong>Anion</strong> – negativ geladenes Ion (Elektron aufgenommen)</li><li><strong>Ionengitter</strong> – regelmäßige Anordnung von Ionen</li><li><strong>Elektronenpaar</strong> – zwei gemeinsam genutzte Elektronen</li><li><strong>Elektronengas</strong> – frei bewegliche Elektronen im Metall</li><li><strong>Atomrumpf</strong> – Metall-Ion ohne Außenelektronen</li></ul>"
+    },
+    {
+      "front": "Welche Bindung?",
+      "color": "var(--orange)",
+      "body": "<ul class=\"card-list\"><li><strong>Metall + Nichtmetall</strong> → Ionenbindung</li><li><strong>Nichtmetall + Nichtmetall</strong> → Atombindung (kovalent)</li><li><strong>Metall + Metall</strong> → Metallbindung</li></ul>"
+    }
+  ]
+}

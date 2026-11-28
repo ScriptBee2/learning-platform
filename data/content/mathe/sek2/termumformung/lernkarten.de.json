@@ -1,0 +1,141 @@
+{
+  "cards": [
+    {
+      "front": "Ausklammern",
+      "section": "ausklammern",
+      "items": [
+        {
+          "label": "Gemeinsamen Faktor ausklammern",
+          "tex": "ab + ac = a(b + c)"
+        },
+        {
+          "label": "Variablen: niedrigste Potenz",
+          "tex": "6x^3 + 4x^2 = 2x^2(3x + 2)"
+        },
+        {
+          "label": "Negativen Faktor ausklammern",
+          "tex": "-a^2 + 2a = -a(a - 2)"
+        },
+        {
+          "label": "Klammerausdruck als Faktor",
+          "tex": "x(a+b) + y(a+b) = (a+b)(x+y)"
+        }
+      ]
+    },
+    {
+      "front": "Ausmultiplizieren",
+      "section": "ausmultiplizieren",
+      "items": [
+        {
+          "label": "Distributivgesetz",
+          "tex": "a(b + c) = ab + ac"
+        },
+        {
+          "label": "Doppelte Klammer (4 Produkte)",
+          "tex": "(a+b)(c+d) = ac+ad+bc+bd"
+        },
+        {
+          "label": "1. Binomische Formel",
+          "tex": "(a+b)^2 = a^2+2ab+b^2"
+        },
+        {
+          "label": "2. Binomische Formel",
+          "tex": "(a-b)^2 = a^2-2ab+b^2"
+        },
+        {
+          "label": "3. Binomische Formel",
+          "tex": "(a+b)(a-b) = a^2-b^2"
+        }
+      ]
+    },
+    {
+      "front": "Faktorisieren",
+      "section": "faktorisieren",
+      "items": [
+        {
+          "label": "Schritt 1: Gemeinsamen Faktor ausklammern",
+          "tex": "15x^3 - 5x = 5x(3x^2-1)"
+        },
+        {
+          "label": "Differenz zweier Quadrate",
+          "tex": "a^2 - b^2 = (a+b)(a-b)"
+        },
+        {
+          "label": "Vollständiges Quadrat (1. Formel)",
+          "tex": "a^2+2ab+b^2 = (a+b)^2"
+        },
+        {
+          "label": "Vollständiges Quadrat (2. Formel)",
+          "tex": "a^2-2ab+b^2 = (a-b)^2"
+        },
+        {
+          "label": "Mehrfach faktorisieren",
+          "tex": "2x^3-8x = 2x(x+2)(x-2)"
+        }
+      ]
+    },
+    {
+      "front": "Bruchterme",
+      "section": "bruchterme",
+      "items": [
+        {
+          "label": "Kürzen: nur Faktoren, keine Summanden!",
+          "tex": "\\frac{x(x+2)}{x(x-1)} = \\frac{x+2}{x-1}"
+        },
+        {
+          "label": "Erst faktorisieren, dann kürzen",
+          "tex": "\\frac{x^2-4}{x^2-2x} = \\frac{(x+2)(x-2)}{x(x-2)} = \\frac{x+2}{x}"
+        },
+        {
+          "label": "Definitionsmenge: Nenner \\neq 0",
+          "text": "Ausgeschlossene Werte notieren"
+        }
+      ]
+    },
+    {
+      "front": "Wurzeln vereinfachen",
+      "section": "wurzeln-vereinfachen",
+      "items": [
+        {
+          "label": "Produkt aufteilen",
+          "tex": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}"
+        },
+        {
+          "label": "Gerade Potenz herausziehen",
+          "tex": "\\sqrt{48p^{18}} = 4p^9\\sqrt{3}"
+        },
+        {
+          "label": "Quotient aufteilen",
+          "tex": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}"
+        },
+        {
+          "label": "Rationalisieren",
+          "tex": "\\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}"
+        }
+      ]
+    },
+    {
+      "front": "Formel umstellen",
+      "section": "formel-umstellen",
+      "explainBtn": "formel-umstellen",
+      "items": [
+        {
+          "label": "Fall 1: Variable als Faktor → teilen",
+          "tex": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}"
+        },
+        {
+          "label": "Fall 2: Variable im Nenner → hochmultiplizieren",
+          "tex": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}"
+        },
+        {
+          "label": "Fall 2: Variable im Nenner → Kehrwert bilden",
+          "tex": "y = \\frac{a}{x} \\;\\Rightarrow\\; \\frac{1}{y} = \\frac{x}{a}"
+        },
+        {
+          "label": "Fall 3: Mehrere Terme → ausklammern, dann teilen",
+          "tex": "p = ax - bx = x(a-b) \\;\\Rightarrow\\; x = \\frac{p}{a-b}"
+        }
+      ]
+    }
+  ]
+}
