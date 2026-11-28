@@ -135,7 +135,7 @@ body {
   font-size: var(--fs-md);
   line-height: var(--lh-normal);
   color: var(--text);
-  background: radial-gradient(circle at 20% 0%, var(--surface), var(--bg) 60%) fixed;
+  background: radial-gradient(circle at 0% 100%, color-mix(in srgb, var(--surface) 95%, #fff), var(--bg) 45%) fixed;
   background-color: var(--bg);
 }
 
