@@ -1,0 +1,13 @@
+{
+  "module": [
+    "mathe-sek2-grundlagen",
+    "mathe-sek2-termumformung",
+    "chemie-sek2-periodensystem",
+    "chemie-sek2-bindungsarten"
+  ],
+  "sprache": "de",
+  "maskottchen": {
+    "typ": "hamster",
+    "name": "Dr. Hermann"
+  }
+}
