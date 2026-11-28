@@ -57,7 +57,7 @@ Themen mit Engines brauchen keine eigene HTML-Datei: `html/page.html?view=thema&
   <aside class="sidebar" id="sidebar">…</aside>
 
   <script src="../lib/hamster/hamster.js"></script>
-  <script type="module" src="../js/<fach>/thema.js"></script> <!-- ruft enterCustomPage("<modul-id>") -->
+  <script type="module" src="../js/<fach>/thema.js"></script> <!-- ruft runCustomPage("<modul-id>", start) -->
 </body>
 </html>
 ```
@@ -162,7 +162,7 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 ### Schritt-für-Schritt-Erklärungen (Erklär-Player)
 
 - **Player:** `js/engine/explainer.js` + `css/engine/explainer.css` (Dialog, Navigation, Erzähler-Hamster, Deep-Links). Der Player legt `#explOverlay` selbst an. Welche Erklärungen eine Seite lädt, steht im Katalog (`explain: [...]`).
-- **Eine Erklärung = eine Datei** in `js/explain/<id>.js`, die sich mit `register(id, { accent, title, short, subtitle, next, werkzeug, scenes })` anmeldet. `accent` färbt den Dialog. `werkzeug` erweitert den Werkzeugkasten, z. B. `chemieWerkzeug` aus `js/explain/chemie-werkzeug.js` (Schalenmodell, Lewis, Mini-Periodensystem). `next` verweist auf die nächste Erklärung im Lernweg (am Ende erscheint „Weiter mit …“).
+- **Eine Erklärung = eine Datei** in `js/explain/<id>.js`, die sich mit `register(id, { accent, title, short, subtitle, next, werkzeug, scenes })` anmeldet. `accent` färbt den Dialog. `werkzeug` erweitert den Werkzeugkasten, z. B. `chemieWerkzeug` aus `js/chemie/zeichnen.js` (Schalenmodell, Lewis, Mini-Periodensystem). `next` verweist auf die nächste Erklärung im Lernweg (am Ende erscheint „Weiter mit …“).
 - **Szene:** `{ title, text, run: async function (D) { … } }`. `text` ist kurzes HTML (2–4 Absätze, Wichtiges in `<b>`, Merkhilfe als `<p class="hint">`). `run` zeichnet in das SVG (`viewBox 0 0 600 340`) mit dem Werkzeugkasten `D`: `el`, `txt`, `tween`, `wait`, `fadeIn`, `makeAtom`/`buildAtom`/`showAll`/`markOuter` (Schalenmodell), `miniTable` (Mini-Periodensystem, beides aus `chemieWerkzeug` mit `mark(fn, "row"|"col"|"on"|"hot"|"dim")`), `sparkle`, `cheer`/`calm` (Hamster).
 - Alle Animationen über `D.tween`/`D.wait`, damit der Player sie beim Blättern abbrechen kann.
 - Die Klassen `.note`/`.count`/`.sym` setzen `text-anchor` per CSS. Andere Ausrichtung per `style="text-anchor: …"`, nicht per Attribut.

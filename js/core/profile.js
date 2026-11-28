@@ -5,7 +5,7 @@ const ALL_MODULES = "*";
 
 export function parseProfileId(search) {
   const params = new URLSearchParams(search);
-  const bareKey = [...params.keys()].find(key => params.get(key) === "");
+  const bareKey = [...params.keys()].find(key => params.get(key) === "" && PROFILE_ID_PATTERN.test(key));
   const id = params.get("id") ?? bareKey ?? "";
   return PROFILE_ID_PATTERN.test(id) ? id : null;
 }

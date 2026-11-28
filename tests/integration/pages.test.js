@@ -10,7 +10,7 @@ const TEACHER = "aaaaaa";
 const STUDENT = "bbbbbb";
 const ENGLISH_STUDENT = "cccccc";
 const DRAFT_MODUL = "mathe-sek2-termumformung";
-const START_READY = "document.querySelector('.hero__subtitle')";
+const HERO_READY = "document.querySelector('.hero__subtitle')";
 const THEMA_READY = "document.querySelector('.card-chip')";
 const CARDS_READY = "document.querySelector('.choice')";
 const PAGE_SHOWN = "document.body.hidden === false";
@@ -61,14 +61,14 @@ function assertNoErrors() {
 }
 
 test("without a profile ID the start page asks for the personal link and shows no subjects", async () => {
-  await visit("index.html", START_READY);
+  await visit("index.html", HERO_READY);
   assert.deepEqual(await texts(".hero__subtitle"), ["Bitte verwende deinen persönlichen Link."]);
   assert.deepEqual(await cardTitles(), []);
   assertNoErrors();
 });
 
 test("an unknown profile ID gets the same welcome page, and its 404 is the only console error", async () => {
-  await visit("?zzzzzz", START_READY);
+  await visit("?zzzzzz", HERO_READY);
   assert.deepEqual(await texts(".hero__subtitle"), ["Bitte verwende deinen persönlichen Link."]);
   assert.equal(page.errors.length, 1);
   assert.match(page.errors[0], /404.*profiles\/zzzzzz\.json/);
@@ -93,18 +93,24 @@ test("a student sees only the profile's modules, and a listed draft stays hidden
   assertNoErrors();
 });
 
-test("every link on the start and hub pages keeps the profile ID", async () => {
-  for (const pathAndQuery of [`?${STUDENT}`, `html/page.html?view=hub&fach=mathe&id=${STUDENT}`]) {
-    await visit(pathAndQuery, CARDS_READY);
+test("every link on start, hub, topic and custom pages keeps the profile ID", async () => {
+  const pages = [
+    [`?${TEACHER}`, CARDS_READY],
+    [`html/page.html?view=hub&fach=chemie&id=${TEACHER}`, CARDS_READY],
+    [`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${TEACHER}`, THEMA_READY],
+    [`html/bindungsarten.html?id=${TEACHER}`, PAGE_SHOWN]
+  ];
+  for (const [pathAndQuery, ready] of pages) {
+    await visit(pathAndQuery, ready);
     const hrefs = await page.evaluate("[...document.querySelectorAll('a')].map(a => a.href)");
     assert.ok(hrefs.length > 0);
-    for (const href of hrefs) assert.equal(new URL(href).searchParams.get("id"), STUDENT, href);
+    for (const href of hrefs) assert.equal(new URL(href).searchParams.get("id"), TEACHER, href);
   }
 });
 
 test("modules outside the profile show the not-unlocked message, also for custom pages", async () => {
   for (const pathAndQuery of [`html/page.html?view=thema&modul=${DRAFT_MODUL}&id=${STUDENT}`, `html/periodensystem.html?id=${STUDENT}`]) {
-    await visit(pathAndQuery, START_READY);
+    await visit(pathAndQuery, HERO_READY);
     assert.deepEqual(await texts(".hero__subtitle"), ["Dieses Thema ist für dich nicht freigeschaltet."], pathAndQuery);
   }
   assertNoErrors();
@@ -138,7 +144,7 @@ test("an exercise set starts, shows its solution steps, and Escape steps back to
 
 test("a flashcard's step-by-step button opens the explainer in the explanation's accent", async () => {
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${STUDENT}`, THEMA_READY);
-  await page.evaluate(`[...document.querySelectorAll(".card-chip")].some(chip => { chip.click(); return document.querySelector("#cardBody [data-explain]"); })`);
+  await page.evaluate(`[...document.querySelectorAll(".card-chip")].find(chip => chip.textContent === "Binomische Formeln").click()`);
   await page.click("#cardBody [data-explain]");
   assert.equal(await isShown("#cardOverlay"), false);
   assert.equal(await isShown("#explOverlay"), true);
@@ -151,6 +157,15 @@ test("an explainer deep link opens the explanation on the periodic table page", 
   await visit(`html/periodensystem.html?id=${TEACHER}#lewis`, "document.getElementById('explOverlay')?.hidden === false");
   assert.deepEqual(await texts("#explTitle"), ["Die Lewis-Schreibweise"]);
   assert.equal(await page.evaluate("document.body.hidden"), false);
+  assertNoErrors();
+});
+
+test("a custom page hides its link to a module the profile cannot see", async () => {
+  await visit(`html/bindungsarten.html?id=${STUDENT}`, PAGE_SHOWN);
+  assert.equal(await isShown("#oktettPanel"), false);
+  await visit(`html/bindungsarten.html?id=${TEACHER}`, PAGE_SHOWN);
+  assert.equal(await isShown("#oktettPanel"), true);
+  assert.equal(new URL(await page.evaluate("document.getElementById('oktettLink').href")).hash, "#oktettregel");
   assertNoErrors();
 });
 

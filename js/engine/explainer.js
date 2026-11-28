@@ -1,23 +1,19 @@
 import { appendHtml } from "../core/dom.js";
 import { siteUrl } from "../core/site.js";
+import { createNarrator } from "../core/mascot.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
-const SCENE_ABORTED = "abbruch";
 const explanations = {};
 
-let ui = null;
+let ui = null, closeOthers = null;
 let currentId = null, current = null, sceneIndex = 0, token = 0, narrator = null, accentClass = null;
 
 export function register(id, definition) {
   explanations[id] = definition;
 }
 
-export function has(id) {
+function has(id) {
   return id in explanations;
-}
-
-export async function loadExplanations(names) {
-  await Promise.all(names.map(name => import(siteUrl(`js/explain/${name}.js`).href)));
 }
 
 function el(tag, attrs, parent) {
@@ -35,10 +31,10 @@ const easeInOut = t => 0.5 - Math.cos(Math.PI * t) / 2;
 const easeBack = t => { const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
 function tween(ms, step, ease) {
   const myToken = token;
-  return new Promise((resolve, reject) => {
+  return new Promise(resolve => {
     const t0 = performance.now();
     (function frame(now) {
-      if (myToken !== token) return reject(SCENE_ABORTED);
+      if (myToken !== token) return;
       const progress = Math.min(1, (now - t0) / ms);
       step((ease || easeInOut)(progress));
       if (progress < 1) requestAnimationFrame(frame); else resolve();
@@ -59,11 +55,11 @@ function sparkle(x, y, rad) {
       transform: "translate(" + (x + p[0]) + " " + (y + p[1]) + ") scale(0)" });
     tween(900, t => {
       star.setAttribute("transform", "translate(" + (x + p[0]) + " " + (y + p[1]) + ") scale(" + Math.sin(Math.PI * t) + ")");
-    }).catch(() => {});
+    });
   }
 }
-function cheer() { if (narrator) narrator.play("tipHop"); }
-function calm() { if (narrator) narrator.setLoop(["idleCalm", "idleLook"]); }
+function cheer() { if (narrator) narrator.cheer(); }
+function calm() { if (narrator) narrator.calm(); }
 
 function toolbox() {
   const tools = {
@@ -142,37 +138,33 @@ function show(i) {
     : last ? t("common.done") : t("common.next");
   ui.next.classList.toggle("is-chain", !!chain);
   ui.next.classList.toggle("is-done", last && !chain);
-  if (narrator) {
-    narrator.setLoop("tipTalk");
-    setTimeout(() => { if (narrator) narrator.setLoop(["idleCalm", "idleLook", "idleCalm"]); }, 2600);
-  }
-  scene.run(toolbox()).catch(() => {});
+  if (narrator) narrator.talk();
+  scene.run(toolbox());
 }
 
-export function open(id) {
+function open(id) {
   if (!has(id)) return;
   currentId = id;
   current = explanations[id];
   build();
   ui.overlay.hidden = false;
-  if (!narrator) narrator = window.Hamster.create(appendHtml(ui.narrator, "<div></div>"), { clip: "idleCalm" });
+  if (!narrator) narrator = createNarrator(ui.narrator, { talking: false });
   show(0);
   ui.dialog.scrollTop = 0;
   ui.next.focus({ preventScroll: true });
 }
 
-export function close() {
+function close() {
   clearStage();
-  if (narrator) {
-    narrator.destroy();
-    narrator = null;
-  }
-  ui.narrator.innerHTML = "";
+  if (narrator) narrator.destroy();
+  narrator = null;
   ui.overlay.hidden = true;
   if (currentId && location.hash === "#" + currentId) history.replaceState(null, "", location.pathname + location.search);
 }
 
-export function initExplainer(t) {
+export function initExplainer(t, closeOtherDialogs) {
+  if (Object.keys(explanations).length === 0) return;
+  closeOthers = closeOtherDialogs;
   const overlay = appendHtml(document.body, dialogHtml(t));
   const $ = id => overlay.querySelector("#" + id);
   ui = {
@@ -182,10 +174,6 @@ export function initExplainer(t) {
     title: $("explTitle"), subtitle: $("explSubtitle"), stepNo: $("explStepNo"), stepTitle: $("explStepTitle"),
     narrator: $("explHamster"), prev: $("explPrev"), next: $("explNext")
   };
-  window.addEventListener("unhandledrejection", event => {
-    if (event.reason === SCENE_ABORTED) event.preventDefault();
-  });
-
   ui.prev.addEventListener("click", () => show(sceneIndex - 1));
   ui.next.addEventListener("click", () => {
     const chain = chainTarget();
@@ -206,9 +194,13 @@ export function initExplainer(t) {
     const button = event.target.closest("[data-explain]");
     if (!button || !has(button.dataset.explain)) return;
     event.stopPropagation();
-    document.querySelectorAll(".overlay:not(#explOverlay)").forEach(other => { other.hidden = true; });
+    closeOthers();
     open(button.dataset.explain);
   }, true);
+}
+
+export async function loadExplanations(names) {
+  await Promise.all(names.map(name => import(siteUrl(`js/explain/${name}.js`).href)));
 }
 
 export function openFromHash() {

@@ -3,10 +3,10 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { REPO_ROOT } from "../harness/static-server.js";
-import { modulId, contentPath, CUSTOM_TYP } from "../../js/core/catalog.js";
+import { modulId, contentPath, contentNames, CUSTOM_TYP } from "../../js/core/catalog.js";
+import { ENGINES } from "../../js/engine/registry.js";
 import { PROFILE_ID_PATTERN } from "../../js/core/profile.js";
 
-const ENGINE_TYPEN = ["regelkarten", "lernkarten", "uebungen", "tipps"];
 const SLOTS = ["main", "aside"];
 const SUPPORTED_MASKOTTCHEN = ["hamster"];
 
@@ -14,11 +14,6 @@ const repoFile = relative => path.join(REPO_ROOT, relative);
 const readJson = relative => JSON.parse(fs.readFileSync(repoFile(relative), "utf8"));
 const exists = relative => fs.existsSync(repoFile(relative));
 const catalog = readJson("data/catalog.json");
-
-function filesOf(modul) {
-  const custom = modul.typen.find(entry => entry.typ === CUSTOM_TYP);
-  return custom ? custom.inhalte : modul.typen.map(entry => entry.typ);
-}
 
 test("every module ID is derived from fach, stufe and thema and is unique", () => {
   const ids = catalog.module.map(modul => modul.id);
@@ -31,7 +26,7 @@ test("every module belongs to a known fach and uses only known typen and slots",
     assert.ok(catalog.faecher.some(fach => fach.id === modul.fach), modul.id);
     for (const entry of modul.typen) {
       if (entry.typ === CUSTOM_TYP) assert.ok(exists(entry.href), entry.href);
-      else assert.ok(ENGINE_TYPEN.includes(entry.typ), `${modul.id}: ${entry.typ}`);
+      else assert.ok(entry.typ in ENGINES, `${modul.id}: ${entry.typ}`);
       if (entry.slot) assert.ok(SLOTS.includes(entry.slot), `${modul.id}: ${entry.slot}`);
     }
   }
@@ -40,7 +35,7 @@ test("every module belongs to a known fach and uses only known typen and slots",
 test("every content file exists and parses in each of the module's languages", () => {
   for (const modul of catalog.module) {
     assert.ok(modul.sprachen.every(lang => catalog.sprachen.includes(lang)), modul.id);
-    for (const name of filesOf(modul)) {
+    for (const name of contentNames(modul)) {
       for (const lang of modul.sprachen) readJson(contentPath(modul, name, lang));
     }
   }

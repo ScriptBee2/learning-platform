@@ -17,9 +17,7 @@ export function big(source) {
   return tex("\\displaystyle " + source, false);
 }
 
-export function html(text, bigInline) {
-  return String(text).replace(/\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g, (_, display, inline) => {
-    if (display != null) return tex(display, true);
-    return bigInline ? big(inline) : tex(inline, false);
-  });
+export function html(text) {
+  return String(text).replace(/\$\$([\s\S]+?)\$\$|\$([^$]+?)\$/g, (_, display, inline) =>
+    display != null ? tex(display, true) : tex(inline, false));
 }

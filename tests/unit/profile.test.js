@@ -11,6 +11,10 @@ test("a bare query is read as the profile ID", () => {
   assert.equal(parseProfileId("?abisve"), "abisve");
 });
 
+test("a bare query finds the profile ID among other bare flags", () => {
+  assert.equal(parseProfileId("?debug&abisve"), "abisve");
+});
+
 test("the id parameter is read as the profile ID", () => {
   assert.equal(parseProfileId("?view=hub&fach=mathe&id=abisve"), "abisve");
 });

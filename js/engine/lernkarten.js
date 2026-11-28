@@ -1,6 +1,5 @@
 import * as MathTex from "../core/math.js";
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
-import { sectionAccent } from "./regelkarten.js";
 
 function cardDialogHtml(t) {
   return '<div class="overlay" id="cardOverlay" hidden>' +
@@ -29,7 +28,7 @@ function cardBodyHtml(card, t) {
 }
 
 export function mount(slot, data, ctx) {
-  const { t, content } = ctx;
+  const { t, sections } = ctx;
   const panel = appendHtml(slot,
     '<section class="panel"><h2 class="panel__title">' + t("lernkarten.title") + '</h2><div class="card-stack"></div></section>');
   const overlay = appendHtml(document.body, cardDialogHtml(t));
@@ -38,7 +37,7 @@ export function mount(slot, data, ctx) {
   const body = overlay.querySelector("#cardBody");
   const closeButton = overlay.querySelector("#cardClose");
 
-  const accentOf = card => "var(--" + (card.accent || sectionAccent(content, card.section)) + ")";
+  const accentOf = card => "var(--" + (card.accent || sections.find(section => section.id === card.section).accent) + ")";
 
   function open(card) {
     dialog.style.setProperty("--accent", accentOf(card));
@@ -62,4 +61,5 @@ export function mount(slot, data, ctx) {
   closeButton.addEventListener("click", close);
   closeOnBackdrop(overlay, close);
   closeOnEscape(overlay, close);
+  return { close };
 }

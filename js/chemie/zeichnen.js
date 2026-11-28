@@ -1,4 +1,4 @@
-import { ELEMENTS } from "../chemie/elements.js";
+import { ELEMENTS } from "./elements.js";
 
 const SHELL_RADII = [0, 22, 40, 58, 76];
 const ROMAN = { 1: "I", 2: "II", 13: "III", 14: "IV", 15: "V", 16: "VI", 17: "VII", 18: "VIII" };

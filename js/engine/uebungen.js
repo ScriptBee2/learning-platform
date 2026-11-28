@@ -1,8 +1,7 @@
 import * as MathTex from "../core/math.js";
 import { appendHtml, escapeHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
 import { shuffle } from "../core/random.js";
-import { showResult } from "../core/mascot.js";
-import { sectionsOf } from "./regelkarten.js";
+import { showResult, createNarrator } from "../core/mascot.js";
 
 const LEVELS = ["easy", "medium", "hard"];
 const LEVEL_ACCENT = { easy: "var(--blue)", medium: "var(--amber)", hard: "var(--red)" };
@@ -82,8 +81,7 @@ function stepSectionHtml(step) {
 }
 
 export function mount(slot, data, ctx) {
-  const { t, content } = ctx;
-  const sections = sectionsOf(content);
+  const { t, sections } = ctx;
   const panel = appendHtml(slot, panelHtml(sections, ctx.typ.accent, t));
   const overlay = appendHtml(document.body, dialogHtml(t));
   const $ = id => overlay.querySelector("#" + id);
@@ -165,10 +163,6 @@ export function mount(slot, data, ctx) {
     prompt.focus();
   }
 
-  function calmNarrator() {
-    if (narrator) narrator.setLoop(["idleCalm", "idleLook"]);
-  }
-
   function showStep(i) {
     const stepCount = task.solution.length;
     stepIndex = Math.max(0, Math.min(stepCount - 1, i));
@@ -182,30 +176,21 @@ export function mount(slot, data, ctx) {
     stepNextBtn.textContent = isLast ? t("common.done") : "→";
     stepNextBtn.classList.toggle("is-done", isLast);
 
-    if (narrator) {
-      narrator.setLoop("tipTalk");
-      setTimeout(calmNarrator, 2600);
-    }
+    if (narrator) narrator.talk();
   }
 
   function openSolution() {
     stage.hidden = true;
     solutionStage.hidden = false;
     stepPromptEl.innerHTML = MathTex.big(task.q);
-    if (!narrator) {
-      narrator = window.Hamster.create(appendHtml(hamsterEl, "<div></div>"), { clip: "tipTalk" });
-      setTimeout(calmNarrator, 2400);
-    }
+    if (!narrator) narrator = createNarrator(hamsterEl, { talking: true });
     showStep(0);
     stepPrevBtn.focus();
   }
 
   function removeNarrator() {
-    if (narrator) {
-      narrator.destroy();
-      narrator = null;
-    }
-    hamsterEl.innerHTML = "";
+    if (narrator) narrator.destroy();
+    narrator = null;
   }
 
   function closeSolution() {
@@ -258,4 +243,5 @@ export function mount(slot, data, ctx) {
     if (!solutionStage.hidden) closeSolution();
     else close();
   });
+  return { close };
 }

@@ -5,6 +5,7 @@ import { fetchJson } from "../core/site.js";
 import { showTips } from "../core/mascot.js";
 import { choiceCardHtml } from "./cards.js";
 import { showWelcome } from "./messages.js";
+import { runPage } from "./startup.js";
 
 function renderStart(session) {
   const { catalog, profile, t, text } = session;
@@ -33,10 +34,12 @@ async function showStartTips(session) {
   showTips(tips, profile.maskottchen, t);
 }
 
-const session = await startSession(location.search);
-if (session.profile) {
-  renderStart(session);
-  await showStartTips(session);
-} else {
-  showWelcome(session);
-}
+await runPage(async () => {
+  const session = await startSession(location.search);
+  if (session.profile) {
+    renderStart(session);
+    await showStartTips(session);
+  } else {
+    showWelcome(session);
+  }
+});

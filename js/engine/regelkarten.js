@@ -1,14 +1,6 @@
 import * as MathTex from "../core/math.js";
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
 
-export function sectionsOf(content) {
-  return content.regelkarten?.sections ?? [];
-}
-
-export function sectionAccent(content, sectionId) {
-  return sectionsOf(content).find(section => section.id === sectionId)?.accent ?? null;
-}
-
 function accentVar(name) {
   return "var(--" + name + ")";
 }
@@ -85,7 +77,7 @@ function detailDialogHtml(t) {
 
 export function mount(slot, data, ctx) {
   const { t } = ctx;
-  slot.innerHTML = data.sections.map(sectionHtml).join("");
+  slot.insertAdjacentHTML("beforeend", data.sections.map(sectionHtml).join(""));
 
   const overlay = appendHtml(document.body, detailDialogHtml(t));
   const card = overlay.querySelector("#detailCard");
@@ -114,4 +106,5 @@ export function mount(slot, data, ctx) {
   closeButton.addEventListener("click", close);
   closeOnBackdrop(overlay, close);
   closeOnEscape(overlay, close);
+  return { close };
 }

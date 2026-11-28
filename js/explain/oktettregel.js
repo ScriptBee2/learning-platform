@@ -1,5 +1,5 @@
 import { register } from "../engine/explainer.js";
-import { chemieWerkzeug } from "./chemie-werkzeug.js";
+import { chemieWerkzeug } from "../chemie/zeichnen.js";
 
 const SCENES = [
   {

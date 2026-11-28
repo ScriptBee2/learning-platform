@@ -42,7 +42,7 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 - Texte für die Oberfläche (`titel`, `text`, `seitentitel`) sind Objekte je Sprache. Fehlt eine Sprache, gilt `standardSprache`.
 - `sprachen` eines Moduls: in welchen Sprachen Inhaltsdateien existieren. Die erste ist der Ersatz, wenn die gewünschte fehlt.
 - `typen`: Reihenfolge = Reihenfolge auf der Seite. `slot` ist `main` (Hauptfläche) oder `aside` (Seitenleiste). `tipps` hat keinen Slot.
-- Typ `custom`: `{ "typ": "custom", "href": "html/<thema>.html", "inhalte": ["quiz", "tipps"] }`. Die Seite lädt die genannten Inhaltsdateien über `enterCustomPage("<modul-id>")` und zeigt sich ganz in der Inhaltssprache.
+- Typ `custom`: `{ "typ": "custom", "href": "html/<thema>.html", "inhalte": ["quiz", "tipps"] }`. Die Seite startet mit `runCustomPage("<modul-id>", start)`: Profil prüfen, die genannten Inhaltsdateien laden, dann `start({ session, modul, content })`. Sie zeigt sich ganz in der Inhaltssprache.
 
 ## Profile: `profiles/<id>.json`
 
@@ -64,11 +64,11 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 | `uebungen` | `{ tasks: [{ topic, level: easy\|medium\|hard, type, q, note, ergebnis?, solution: [{ title, rule?, text?, tex? }] }] }`. `topic` = `id` eines Regelkarten-Abschnitts |
 | `tipps` | `{ tips: ["…"] }` |
 
-Texte dürfen HTML und Formeln in `$…$` enthalten (nur eigene, vertrauenswürdige Inhalte). Die Startseiten-Tipps liegen in `data/content/start/tipps.<sprache>.json`.
+Texte in Inhaltsdateien und in `data/i18n/` dürfen HTML und Formeln in `$…$` enthalten (nur eigene, vertrauenswürdige Inhalte). Texte aus dem Katalog sind reiner Text und werden beim Einsetzen escaped. Die Startseiten-Tipps liegen in `data/content/start/tipps.<sprache>.json`.
 
 ## Engines: `js/engine/<typ>.js`
 
-Jede Engine exportiert `mount(slot, data, ctx)`. `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, profile, modul, typ, content }`: Übersetzer, Profil, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`) und alle geladenen Inhalte des Moduls (so holen sich Lernkarten und Übungen die Abschnitte der Regelkarten). Dialoge legt die Engine selbst an. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
+Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (schließt ihre Dialoge, z. B. wenn eine Erklärung aufgeht). `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, profile, modul, typ, sections }`: Übersetzer, Profil, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`) und die Themen-Abschnitte des Moduls (aus den Regelkarten; Lernkarten und Übungen nehmen daraus Titel und Farben). Dialoge legt die Engine selbst an, einmal pro Seite. Neue Engines in `js/engine/registry.js` eintragen. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
 
 ## Sprachen
 

@@ -1,21 +1,20 @@
 import { startSession, withLanguage } from "../core/session.js";
-import { contentLanguage, contentPath, customTyp } from "../core/catalog.js";
+import { contentLanguage, loadModulContent } from "../core/catalog.js";
 import { isVisible } from "../core/profile.js";
 import { hubLink } from "../core/navigation.js";
-import { fetchJson } from "../core/site.js";
 import { initSidebar } from "../core/sidebar.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { showWelcome, showUnavailable } from "./messages.js";
+import { runPage } from "./startup.js";
 
-async function loadInhalte(modul, lang) {
-  const entries = await Promise.all(customTyp(modul).inhalte.map(async name =>
-    [name, await fetchJson(contentPath(modul, name, lang))]));
-  return Object.fromEntries(entries);
+function closePageDialogs() {
+  document.querySelectorAll(".overlay:not(#explOverlay)").forEach(overlay => { overlay.hidden = true; });
 }
 
-export async function enterCustomPage(modulId) {
+async function enter(modulId) {
   const session = await startSession(location.search);
   const modul = session.catalog.findModul(modulId);
+  if (!modul) throw new Error(`Unknown module: ${modulId}`);
   if (!session.profile) {
     showWelcome(session);
     return null;
@@ -26,14 +25,19 @@ export async function enterCustomPage(modulId) {
   }
 
   const pageSession = await withLanguage(session, contentLanguage(modul, session.lang));
-  const content = await loadInhalte(modul, pageSession.lang);
+  const [content] = await Promise.all([loadModulContent(modul, pageSession.lang), loadExplanations(modul.explain)]);
   document.querySelector(".back").href = hubLink(session.catalog.findFach(modul.fach), pageSession);
   initSidebar(document.getElementById("sidebar"), document.getElementById("sidebarToggle"));
-  if (modul.explain.length > 0) {
-    await loadExplanations(modul.explain);
-    initExplainer(pageSession.t);
-  }
-  document.body.hidden = false;
-  openFromHash();
+  initExplainer(pageSession.t, closePageDialogs);
   return { session: pageSession, modul, content };
+}
+
+export function runCustomPage(modulId, start) {
+  return runPage(async () => {
+    const page = await enter(modulId);
+    if (!page) return;
+    start(page);
+    document.body.hidden = false;
+    openFromHash();
+  });
 }

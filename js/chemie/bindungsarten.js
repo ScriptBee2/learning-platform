@@ -1,6 +1,8 @@
-import { enterCustomPage } from "../page/custom.js";
+import { runCustomPage } from "../page/custom.js";
 import { showTips, showResult } from "../core/mascot.js";
 import { shuffle } from "../core/random.js";
+import { isVisible } from "../core/profile.js";
+import { modulLink } from "../core/navigation.js";
 
 function startBindungsarten({ session, content }) {
   // ---------- Lernkarten ----------
@@ -175,8 +177,14 @@ function startBindungsarten({ session, content }) {
     else if (!quizOverlay.hidden) closeQuiz();
   });
 
+  const periodensystem = session.catalog.findModul("chemie-sek2-periodensystem");
+  if (isVisible(periodensystem, session.profile)) {
+    document.getElementById("oktettLink").href = modulLink(periodensystem, session) + "#oktettregel";
+  } else {
+    document.getElementById("oktettPanel").hidden = true;
+  }
+
   showTips(content.tipps.tips, session.profile.maskottchen, session.t);
 }
 
-const page = await enterCustomPage("chemie-sek2-bindungsarten");
-if (page) startBindungsarten(page);
+await runCustomPage("chemie-sek2-bindungsarten", startBindungsarten);

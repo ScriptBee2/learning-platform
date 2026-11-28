@@ -1,4 +1,4 @@
-import { enterCustomPage } from "../page/custom.js";
+import { runCustomPage } from "../page/custom.js";
 import { showTips, showResult } from "../core/mascot.js";
 import { shuffle } from "../core/random.js";
 import { ELEMENTS, CATEGORIES } from "./elements.js";
@@ -315,7 +315,7 @@ function startPeriodensystem({ session, content }) {
 
   // Lernkarten in der Reihenfolge eines Lernwegs: Überblick → Tabelle lesen → Lewis → Oktettregel.
   // cat = Akzentfarbe (teilt sich die Stoffgruppen-Farben). Knöpfe mit data-explain öffnen die
-  // Schritt-für-Schritt-Erklärung (js/explainer.js, Inhalte in js/explain/).
+  // Schritt-für-Schritt-Erklärung (js/engine/explainer.js, Inhalte in js/explain/).
   const FLASHCARDS = [
     { front: "Stoffgruppen", cat: "nichtmetall", back: legendHTML() },
     {
@@ -654,5 +654,4 @@ function startPeriodensystem({ session, content }) {
   showTips(content.tipps.tips, session.profile.maskottchen, session.t);
 }
 
-const page = await enterCustomPage("chemie-sek2-periodensystem");
-if (page) startPeriodensystem(page);
+await runCustomPage("chemie-sek2-periodensystem", startPeriodensystem);

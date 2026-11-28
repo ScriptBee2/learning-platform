@@ -1,22 +1,11 @@
-import { contentLanguage, contentPath, customTyp } from "../core/catalog.js";
+import { contentLanguage, customTyp, loadModulContent } from "../core/catalog.js";
 import { isVisible } from "../core/profile.js";
 import { hubLink, modulLink } from "../core/navigation.js";
-import { fetchJson } from "../core/site.js";
+import { escapeHtml } from "../core/dom.js";
 import { initSidebar } from "../core/sidebar.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
-import * as regelkarten from "../engine/regelkarten.js";
-import * as lernkarten from "../engine/lernkarten.js";
-import * as uebungen from "../engine/uebungen.js";
-import * as tipps from "../engine/tipps.js";
+import { ENGINES } from "../engine/registry.js";
 import { showUnavailable } from "./messages.js";
-
-const ENGINES = { regelkarten, lernkarten, uebungen, tipps };
-
-async function loadContent(modul, lang) {
-  const entries = await Promise.all(modul.typen.map(async entry =>
-    [entry.typ, await fetchJson(contentPath(modul, entry.typ, lang))]));
-  return Object.fromEntries(entries);
-}
 
 function renderShell(session, modul, fach, withSidebar) {
   const { t, text } = session;
@@ -24,7 +13,7 @@ function renderShell(session, modul, fach, withSidebar) {
   document.body.className = "page page--scroll" + (withSidebar ? " page--with-sidebar" : "");
   document.body.innerHTML =
     '<a class="back" href="' + hubLink(fach, session) + '">&#8592; ' + t("common.back") + "</a>" +
-    '<header class="topbar"><h1 class="topbar__title">' + text(modul.seitentitel) + "</h1></header>" +
+    '<header class="topbar"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1></header>" +
     '<main class="container"></main>' +
     (withSidebar
       ? '<aside class="sidebar" id="sidebar">' +
@@ -50,17 +39,21 @@ export async function renderThema(session, modulId) {
     return;
   }
 
+  const mounted = [];
+  const closeDialogs = () => mounted.forEach(engine => engine.close());
   const [content] = await Promise.all([
-    loadContent(modul, contentLanguage(modul, session.lang)),
+    loadModulContent(modul, contentLanguage(modul, session.lang)),
     loadExplanations(modul.explain)
   ]);
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
   const slots = renderShell(session, modul, catalog.findFach(modul.fach), withSidebar);
   if (withSidebar) initSidebar(document.getElementById("sidebar"), document.querySelector(".sidebar__toggle"));
-  if (modul.explain.length > 0) initExplainer(t);
+  initExplainer(t, closeDialogs);
 
+  const sections = content.regelkarten?.sections ?? [];
   for (const entry of modul.typen) {
-    ENGINES[entry.typ].mount(slots[entry.slot] ?? null, content[entry.typ], { t, profile, modul, typ: entry, content });
+    const ctx = { t, profile, modul, typ: entry, sections };
+    mounted.push(ENGINES[entry.typ].mount(slots[entry.slot] ?? null, content[entry.typ], ctx));
   }
   openFromHash();
 }

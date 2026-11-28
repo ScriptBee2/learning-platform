@@ -18,6 +18,16 @@ export function customTyp(modul) {
   return modul.typen.find(entry => entry.typ === CUSTOM_TYP) ?? null;
 }
 
+export function contentNames(modul) {
+  return customTyp(modul)?.inhalte ?? modul.typen.map(entry => entry.typ);
+}
+
+export async function loadModulContent(modul, lang) {
+  const names = contentNames(modul);
+  const files = await Promise.all(names.map(name => fetchJson(contentPath(modul, name, lang))));
+  return Object.fromEntries(names.map((name, i) => [name, files[i]]));
+}
+
 export function createCatalog(data) {
   return {
     ...data,

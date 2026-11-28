@@ -40,6 +40,10 @@ function connect(webSocketUrl) {
       listeners.forEach(listener => listener(message));
     }
   });
+  socket.addEventListener("close", () => {
+    for (const { reject } of pending.values()) reject(new Error("DevTools connection closed"));
+    pending.clear();
+  });
   return new Promise((resolve, reject) => {
     socket.addEventListener("error", reject);
     socket.addEventListener("open", () => resolve({
@@ -89,7 +93,8 @@ function createPage(client) {
     async goto(url) {
       errors.length = 0;
       const load = new Promise(resolve => { loaded = resolve; });
-      await client.send("Page.navigate", { url });
+      const { errorText } = await client.send("Page.navigate", { url });
+      if (errorText) throw new Error(`Navigation to ${url} failed: ${errorText}`);
       await load;
     },
     waitFor(expression, timeoutMs = DEFAULT_TIMEOUT_MS) {
@@ -101,13 +106,6 @@ function createPage(client) {
     },
     pressKey(key) {
       return evaluate(`document.dispatchEvent(new KeyboardEvent("keydown", { key: ${JSON.stringify(key)}, bubbles: true }))`);
-    },
-    async setViewport(width, height) {
-      await client.send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile: false });
-    },
-    async screenshot(file) {
-      const { data } = await client.send("Page.captureScreenshot", { format: "png" });
-      await fs.writeFile(file, Buffer.from(data, "base64"));
     }
   };
 }
@@ -127,8 +125,11 @@ export async function launchBrowser() {
     page: createPage(client),
     async close() {
       client.close();
-      chrome.kill();
-      await new Promise(resolve => chrome.once("exit", resolve));
+      if (chrome.exitCode === null) {
+        const exited = new Promise(resolve => chrome.once("exit", resolve));
+        chrome.kill();
+        await exited;
+      }
       await fs.rm(userDataDir, { recursive: true, force: true });
     }
   };
