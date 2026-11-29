@@ -5,7 +5,7 @@
   gap: var(--sp-4);
   margin-bottom: var(--sp-4);
 }
-.rule-section__title { font-size: var(--fs-xl); }
+.rule-section__title { font-size: var(--fs-xl); color: #2c3440; }
 .rule-section__title::before {  content: "";
   display: inline-block;
   width: 10px;
@@ -26,19 +26,39 @@
   flex-direction: column;
   gap: var(--sp-2);
   min-height: 108px;
-  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+  padding: 12px 28px 16px 32px;
   border: 0;
-  border-left: 4px solid var(--accent);
-  border-radius: var(--r-md);
-  background: var(--surface);
+  border-radius: 10px 0 10px 10px;
+  background: linear-gradient(225deg, #e8e3d8 18px, #fdfaf4 18px);
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
   color: var(--text);
   text-align: left;
-  transition: transform var(--t-fast), box-shadow var(--t-fast), background var(--t-fast);
+  position: relative;
+  transition: transform var(--t-fast), filter var(--t-fast);
 }
 .rule-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
-  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.18));
+}
+.rule-card::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0; bottom: 0; width: 22px;
+  background:
+    radial-gradient(circle at 11px 25%, var(--page-bg, #f5f0e8) 5px, transparent 5px),
+    radial-gradient(circle at 11px 50%, var(--page-bg, #f5f0e8) 5px, transparent 5px),
+    radial-gradient(circle at 11px 75%, var(--page-bg, #f5f0e8) 5px, transparent 5px),
+    color-mix(in srgb, var(--accent) 18%, #fdfaf4);
+  border-radius: 10px 0 0 10px;
+}
+.rule-card::after {
+  content: "";
+  position: absolute;
+  top: -1px; right: -1px;
+  width: 24px; height: 24px;
+  background: linear-gradient(225deg, #f5f0e8 50%, #e6dfd3 50%, #f5f0e891 62%);
+  border-radius: 0 0 0 4px;
+  box-shadow: -2px 2px 4px rgba(0,0,0,.08);
 }
 .rule-card__label {
   font-size: var(--fs-xs);

@@ -26,7 +26,7 @@
   transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast);
 }
 .ueb-level__btn:hover { background: var(--surface-hover); color: var(--text); }
-.ueb-level__btn.is-active { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.ueb-level__btn.is-active { background: color-mix(in srgb, var(--accent) 20%, #fdfaf4); border-color: color-mix(in srgb, var(--accent) 40%, #fdfaf4); color: color-mix(in srgb, var(--accent) 70%, #1e293b); }
 
 .ueb-level-chip {
   padding: 2px var(--sp-3);

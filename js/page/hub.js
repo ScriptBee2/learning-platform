@@ -3,6 +3,7 @@ import { startLink, modulLink } from "../core/navigation.js";
 import { escapeHtml } from "../core/dom.js";
 import { choiceCardHtml } from "./cards.js";
 import { showUnavailable } from "./messages.js";
+import { backArrowSvg } from "./back-arrow.js";
 
 export function renderHub(session, fachId) {
   const { catalog, profile, t, text } = session;
@@ -16,8 +17,8 @@ export function renderHub(session, fachId) {
   document.title = text(fach.titel);
   document.body.className = "page page--hub";
   document.body.innerHTML =
-    '<a class="back" href="' + startLink(session) + '">' + t("common.backLink") + "</a>" +
-    '<header class="hero"><h1 class="hero__title">' + escapeHtml(text(fach.titel)) + '</h1><p class="hero__subtitle">' + t("hub.subtitle") + "</p></header>" +
+    '<a class="back" href="' + startLink(session) + '">' + backArrowSvg() + "</a>" +
+    '<header class="hero"><h1 class="hero__title">' + escapeHtml(text(fach.titel)) + "</h1></header>" +
     '<main class="choices">' +
       module.map(modul => choiceCardHtml({
         href: modulLink(modul, session),

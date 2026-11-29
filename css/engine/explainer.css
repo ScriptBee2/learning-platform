@@ -1,6 +1,6 @@
 .expl-dialog {
   --e:        var(--yellow);  --e-stroke: #92400e;
-  --ring:     #475569;  --mark:     #fde68a;  --pt-row:   var(--cyan);  --pt-col:   var(--amber);}
+  --ring:     #475569;  --mark:     #b45309;  --pt-row:   var(--cyan);  --pt-col:   var(--amber);}
 
 .expl-dialog {
   display: flex;

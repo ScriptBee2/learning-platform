@@ -1,3 +1,4 @@
+import "../core/device.js";
 import { startSession } from "../core/session.js";
 import { isVisible } from "../core/profile.js";
 import { hubLink } from "../core/navigation.js";
@@ -13,17 +14,15 @@ function renderStart(session) {
 
   document.title = t("start.documentTitle");
   document.body.innerHTML =
-    '<header class="hero"><h1 class="hero__title">' + t("start.title") + '</h1><p class="hero__subtitle">' + t("start.subtitle") + "</p></header>" +
+    '<header class="hero"><h1 class="hero__title">' + t("start.title") + "</h1></header>" +
     '<main class="choices">' +
       visibleFaecher.map(fach => choiceCardHtml({
         href: hubLink(fach, session),
         accent: fach.accent,
         icon: fach.icon,
-        title: text(fach.titel),
-        text: text(fach.text)
+        title: text(fach.titel)
       }, t)).join("") +
-    "</main>" +
-    '<footer class="page-foot"><p>' + t("start.footer") + "</p></footer>";
+    "</main>";
 }
 
 async function showStartTips(session) {

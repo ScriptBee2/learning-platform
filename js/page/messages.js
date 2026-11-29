@@ -1,11 +1,12 @@
 import { startLink } from "../core/navigation.js";
+import { backArrowSvg } from "./back-arrow.js";
 
 function showMessage(session, text, backHref) {
   const { t } = session;
   document.title = t("start.documentTitle");
   document.body.className = "page page--hub";
   document.body.innerHTML =
-    (backHref ? '<a class="back" href="' + backHref + '">' + t("common.backLink") + "</a>" : "") +
+    (backHref ? '<a class="back" href="' + backHref + '">' + backArrowSvg() + "</a>" : "") +
     '<header class="hero"><h1 class="hero__title">' + t("start.title") + '</h1><p class="hero__subtitle">' + text + "</p></header>";
   document.body.hidden = false;
 }

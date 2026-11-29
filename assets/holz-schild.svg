@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 760 980" width="760" height="980">
+  <g stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- ================= HOLZSTAMM ================= -->
+    <g id="stamm">
+      <path d="M 332 55 Q 380 38 428 55 L 434 935 Q 380 948 326 935 Z" fill="#ffffff" stroke-width="12" />
+      <path d="M 332 55 Q 380 74 428 55" fill="none" stroke-width="10" />
+      <path d="M 352 54 Q 380 63 408 54" fill="none" stroke-width="4" />
+      <path d="M 352 68 L 352 102 M 380 72 L 380 108 M 404 68 L 404 100" fill="none" stroke-width="5" />
+      <path d="M 348 225 L 348 275 M 392 220 L 392 280 M 412 230 L 412 268" fill="none" stroke-width="5" />
+      <ellipse cx="364" cy="405" rx="9" ry="16" fill="none" stroke-width="5" />
+      <path d="M 364 380 Q 348 405 364 430 M 364 380 Q 380 405 364 430" fill="none" stroke-width="3" />
+      <path d="M 405 385 L 405 435" fill="none" stroke-width="5" />
+      <path d="M 348 545 L 348 595 M 380 540 L 380 600 M 408 550 L 408 590" fill="none" stroke-width="5" />
+      <ellipse cx="395" cy="715" rx="8" ry="15" fill="none" stroke-width="5" />
+      <path d="M 395 692 Q 380 715 395 738 M 395 692 Q 410 715 395 738" fill="none" stroke-width="3" />
+      <path d="M 350 695 L 350 745" fill="none" stroke-width="5" />
+      <path d="M 348 845 L 348 932 M 375 855 L 375 936 M 405 848 L 405 932 M 362 885 L 362 935" fill="none" stroke-width="6" />
+    </g>
+
+    <!-- ================= BRETT 1 ================= -->
+    <g transform="translate(380, 160) rotate(-3.2)">
+      <path d="M -255 -48 L 245 -52 L 235 -24 L 265 -6 L 230 14 L 258 34 L 248 64 L -242 68 L -255 54 L -245 24 L -272 6 L -242 -16 L -258 -36 Z" fill="#ffffff" stroke-width="11" />
+      <path d="M -255 -58 L 245 -62 L 235 -34 L 265 -16 L 230 4 L 258 24 L 248 52 L -248 56 L -238 26 L -268 8 L -238 -14 L -255 -38 Z" fill="#ffffff" stroke-width="11" />
+      <line x1="-248" y1="56" x2="-242" y2="68" stroke-width="9" />
+      <line x1="248" y1="52" x2="248" y2="64" stroke-width="9" />
+      <circle cx="0" cy="-34" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="-6" y1="-28" x2="6" y2="-40" stroke-width="4" />
+      <circle cx="0" cy="30" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="-6" y1="36" x2="6" y2="24" stroke-width="4" />
+      <path d="M -165 -59 L -152 -42 L -130 -46 M 110 -61 L 98 -46 M -95 55 L -82 38 M 135 53 L 148 37 L 165 40" fill="none" stroke-width="6" />
+      <path d="M -205 -25 Q -120 -32 -45 -24 M 55 -28 Q 140 -34 205 -24 M -195 24 Q -110 29 -45 22 M 60 22 Q 145 16 210 25" fill="none" stroke-width="4" />
+    </g>
+
+    <!-- ================= BRETT 2 ================= -->
+    <g transform="translate(398, 320) rotate(2.8)">
+      <path d="M -242 -48 L 258 -52 L 246 -20 L 274 -2 L 242 18 L 262 40 L 252 64 L -232 68 L -245 54 L -235 22 L -260 2 L -232 -20 Z" fill="#ffffff" stroke-width="11" />
+      <path d="M -245 -58 L 255 -62 L 243 -30 L 271 -12 L 239 8 L 259 30 L 249 52 L -238 56 L -228 24 L -255 4 L -228 -18 Z" fill="#ffffff" stroke-width="11" />
+      <line x1="-238" y1="56" x2="-232" y2="68" stroke-width="9" />
+      <line x1="249" y1="52" x2="252" y2="64" stroke-width="9" />
+      <circle cx="-18" cy="-34" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="-24" y1="-40" x2="-12" y2="-28" stroke-width="4" />
+      <circle cx="-18" cy="30" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="-24" y1="24" x2="-12" y2="36" stroke-width="4" />
+      <path d="M 85 -61 L 98 -44 L 122 -48 M -135 -59 L -124 -44 M -110 55 L -96 38 L -75 42 M 120 53 L 110 38" fill="none" stroke-width="6" />
+      <path d="M -195 -24 Q -115 -18 -55 -26 M 40 -26 Q 130 -20 215 -28 M -185 26 Q -105 20 -50 28 M 45 24 Q 135 30 210 22" fill="none" stroke-width="4" />
+    </g>
+
+    <!-- ================= BRETT 3 ================= -->
+    <g transform="translate(362, 480) rotate(-2.5)">
+      <path d="M -258 -48 L 242 -52 L 230 -22 L 256 -4 L 228 16 L 246 38 L 236 64 L -246 68 L -258 54 L -246 24 L -274 4 L -244 -18 Z" fill="#ffffff" stroke-width="11" />
+      <path d="M -260 -58 L 240 -62 L 228 -32 L 254 -14 L 226 6 L 244 28 L 234 52 L -252 56 L -240 26 L -268 6 L -238 -16 Z" fill="#ffffff" stroke-width="11" />
+      <line x1="-252" y1="56" x2="-246" y2="68" stroke-width="9" />
+      <line x1="234" y1="52" x2="236" y2="64" stroke-width="9" />
+      <circle cx="18" cy="-34" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="12" y1="-28" x2="24" y2="-40" stroke-width="4" />
+      <circle cx="18" cy="30" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="12" y1="36" x2="24" y2="24" stroke-width="4" />
+      <path d="M -115 -59 L -102 -42 M 130 -61 L 118 -45 L 98 -48 M -150 55 L -136 39 M 90 53 L 102 37" fill="none" stroke-width="6" />
+      <path d="M -210 -26 Q -125 -32 -30 -24 M 65 -24 Q 140 -30 195 -22 M -200 22 Q -120 28 -25 20 M 70 25 Q 145 19 198 26" fill="none" stroke-width="4" />
+    </g>
+
+    <!-- ================= BRETT 4 ================= -->
+    <g transform="translate(390, 640) rotate(3.3)">
+      <path d="M -248 -48 L 252 -52 L 238 -18 L 268 2 L 236 22 L 254 42 L 244 64 L -238 68 L -250 54 L -238 20 L -266 0 L -236 -22 Z" fill="#ffffff" stroke-width="11" />
+      <path d="M -250 -58 L 250 -62 L 236 -28 L 266 -8 L 234 12 L 252 32 L 242 52 L -244 56 L -232 22 L -260 2 L -230 -20 Z" fill="#ffffff" stroke-width="11" />
+      <line x1="-244" y1="56" x2="-238" y2="68" stroke-width="9" />
+      <line x1="242" y1="52" x2="244" y2="64" stroke-width="9" />
+      <circle cx="-10" cy="-34" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="-16" y1="-40" x2="-4" y2="-28" stroke-width="4" />
+      <circle cx="-10" cy="30" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="-16" y1="24" x2="-4" y2="36" stroke-width="4" />
+      <path d="M -175 -59 L -162 -43 L -142 -47 M 145 -61 L 134 -45 M -70 55 L -58 39 M 115 53 L 128 36 L 148 40" fill="none" stroke-width="6" />
+      <path d="M -195 -24 Q -115 -30 -45 -22 M 45 -24 Q 130 -18 205 -26 M -188 24 Q -110 18 -42 26 M 50 22 Q 135 28 202 20" fill="none" stroke-width="4" />
+    </g>
+
+    <!-- ================= BRETT 5 ================= -->
+    <g transform="translate(368, 800) rotate(-2.4)">
+      <path d="M -254 -48 L 246 -52 L 234 -20 L 262 0 L 232 20 L 250 40 L 240 64 L -242 68 L -254 54 L -242 22 L -270 2 L -240 -20 Z" fill="#ffffff" stroke-width="11" />
+      <path d="M -256 -58 L 244 -62 L 232 -30 L 260 -10 L 230 10 L 248 30 L 238 52 L -248 56 L -236 24 L -264 4 L -234 -18 Z" fill="#ffffff" stroke-width="11" />
+      <line x1="-248" y1="56" x2="-242" y2="68" stroke-width="9" />
+      <line x1="238" y1="52" x2="240" y2="64" stroke-width="9" />
+      <circle cx="12" cy="-34" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="6" y1="-28" x2="18" y2="-40" stroke-width="4" />
+      <circle cx="12" cy="30" r="10" fill="#ffffff" stroke-width="5" />
+      <line x1="6" y1="36" x2="18" y2="24" stroke-width="4" />
+      <path d="M -90 -59 L -78 -43 M 105 -61 L 118 -44 L 138 -48 M -135 55 L -122 38 L -102 42 M 135 53 L 124 38" fill="none" stroke-width="6" />
+      <path d="M -202 -22 Q -120 -28 -35 -20 M 55 -26 Q 135 -20 202 -28 M -195 22 Q -115 28 -32 20 M 60 24 Q 140 18 198 25" fill="none" stroke-width="4" />
+    </g>
+
+  </g>
+</svg>

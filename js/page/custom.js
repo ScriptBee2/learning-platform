@@ -8,6 +8,7 @@ import { createTranslator } from "../core/i18n.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { showWelcome, showUnavailable } from "./messages.js";
 import { runPage } from "./startup.js";
+import { backArrowSvg } from "./back-arrow.js";
 
 async function enter(modulId) {
   const session = await startSession(location.search);
@@ -27,6 +28,7 @@ async function enter(modulId) {
   document.querySelector(".back").href = hubLink(session.catalog.findFach(modul.fach), pageSession);
   const texts = createTranslator(content.texte, pageSession.t);
   translateDom(document.documentElement, texts);
+  document.querySelector(".back").innerHTML = backArrowSvg();
   initSidebar(document.getElementById("sidebar"), document.getElementById("sidebarToggle"));
   return { session: pageSession, modul, content, texts };
 }

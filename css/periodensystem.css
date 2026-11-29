@@ -44,6 +44,9 @@
   max-width: 1200px;
   height: 100%;
   margin: 0 auto;
+  --text-muted: #4b5563;
+  --axis-main:  #0369a1;
+  --axis-sub:   #b45309;
 }
 
 .axis {

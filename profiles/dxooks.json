@@ -1,0 +1,11 @@
+{
+  "module": [
+    "deutsch-os-kl5-grundlagen",
+    "englisch-os-kl5-grundlagen"
+  ],
+  "sprache": "de",
+  "maskottchen": {
+    "typ": "nacho",
+    "name": "Prof. Pi"
+  }
+}

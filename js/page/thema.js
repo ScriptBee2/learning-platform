@@ -3,6 +3,7 @@ import { isVisible } from "../core/profile.js";
 import { hubLink, modulLink } from "../core/navigation.js";
 import { escapeHtml } from "../core/dom.js";
 import { initSidebar } from "../core/sidebar.js";
+import { backArrowSvg } from "./back-arrow.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { ENGINES } from "../engine/registry.js";
 import { createMath } from "../core/math.js";
@@ -13,7 +14,7 @@ function renderShell(session, modul, fach, withSidebar) {
   document.title = text(fach.titel) + " – " + text(modul.titel);
   document.body.className = "page page--scroll" + (withSidebar ? " page--with-sidebar" : "");
   document.body.innerHTML =
-    '<a class="back" href="' + hubLink(fach, session) + '">' + t("common.backLink") + "</a>" +
+    '<a class="back" href="' + hubLink(fach, session) + '">' + backArrowSvg() + "</a>" +
     '<header class="topbar"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1></header>" +
     '<main class="container"></main>' +
     (withSidebar

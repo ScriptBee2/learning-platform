@@ -6,16 +6,30 @@
     {
       "id": "mathe",
       "titel": { "de": "Mathe", "en": "Maths" },
-      "text": { "de": "Rechenregeln, Brüche, Potenzen & Wurzeln", "en": "Arithmetic rules, fractions, powers & roots" },
+      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
       "accent": "mathe",
       "icon": "assets/icons/mathe.svg"
     },
     {
       "id": "chemie",
       "titel": { "de": "Chemie", "en": "Chemistry" },
-      "text": { "de": "Periodensystem, Oktettregel & Bindungen", "en": "Periodic table, octet rule & bonds" },
+      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
       "accent": "chemie",
       "icon": "assets/icons/chemie.svg"
+    },
+    {
+      "id": "deutsch",
+      "titel": { "de": "Deutsch", "en": "German" },
+      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
+      "accent": "deutsch",
+      "icon": "assets/icons/deutsch.svg"
+    },
+    {
+      "id": "englisch",
+      "titel": { "de": "Englisch", "en": "English" },
+      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
+      "accent": "englisch",
+      "icon": "assets/icons/englisch.svg"
     }
   ],
   "module": [
@@ -80,6 +94,40 @@
       "sprachen": ["de", "en"],
       "typen": [
         { "typ": "custom", "href": "html/bindungsarten.html", "inhalte": ["texte", "karten", "quiz", "tipps"] }
+      ],
+      "explain": []
+    },
+    {
+      "id": "deutsch-os-kl5-grundlagen",
+      "fach": "deutsch", "stufe": "os-kl5", "thema": "grundlagen",
+      "titel": { "de": "Grundlagen", "en": "Basics" },
+      "text": { "de": "Grundlagen Deutsch für die Oberschule, Klasse 5", "en": "German basics for secondary school, year 5" },
+      "accent": "red",
+      "icon": "assets/icons/deutsch.svg",
+      "draft": false,
+      "sprachen": ["de"],
+      "typen": [
+        { "typ": "regelkarten", "slot": "main" },
+        { "typ": "lernkarten", "slot": "aside" },
+        { "typ": "uebungen", "slot": "aside" },
+        { "typ": "tipps" }
+      ],
+      "explain": []
+    },
+    {
+      "id": "englisch-os-kl5-grundlagen",
+      "fach": "englisch", "stufe": "os-kl5", "thema": "grundlagen",
+      "titel": { "de": "Grundlagen", "en": "Basics" },
+      "text": { "de": "Grundlagen Englisch für die Oberschule, Klasse 5", "en": "English basics for secondary school, year 5" },
+      "accent": "blue",
+      "icon": "assets/icons/englisch.svg",
+      "draft": false,
+      "sprachen": ["de"],
+      "typen": [
+        { "typ": "regelkarten", "slot": "main" },
+        { "typ": "lernkarten", "slot": "aside" },
+        { "typ": "uebungen", "slot": "aside" },
+        { "typ": "tipps" }
       ],
       "explain": []
     }
