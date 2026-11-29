@@ -299,9 +299,9 @@ strong { color: var(--text-strong); font-weight: 700; }
   aspect-ratio: 1 / 1;
 }
 .choice:nth-child(1) { transform: rotate(-1.5deg); }
-.choice:nth-child(2) { transform: rotate(0.8deg);  background: #fffef5; }
-.choice:nth-child(3) { transform: rotate(-0.5deg); background: #f7fff7; }
-.choice:nth-child(4) { transform: rotate(1.2deg);  background: #f5f8ff; }
+.choice:nth-child(2) { transform: rotate(0.8deg);  }
+.choice:nth-child(3) { transform: rotate(-0.5deg); }
+.choice:nth-child(4) { transform: rotate(1.2deg);  }
 
 a.choice:hover {
   transform: translateY(-5px);
@@ -737,6 +737,7 @@ a.choice:hover {
   .page--with-sidebar:has(.sidebar--collapsed) { padding-right: var(--page-pad); }
 }
 @media (max-width: 600px) {
+  body { filter: brightness(0.92); }
   .page--hub { padding: var(--sp-6) var(--sp-4); justify-content: flex-start; }
   .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .back svg { width: 80px; }
