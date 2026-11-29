@@ -14,8 +14,8 @@ function renderShell(session, modul, fach, withSidebar) {
   document.title = text(fach.titel) + " – " + text(modul.titel);
   document.body.className = "page page--scroll" + (withSidebar ? " page--with-sidebar" : "");
   document.body.innerHTML =
-    '<a class="back" href="' + hubLink(fach, session) + '">' + backArrowSvg() + "</a>" +
-    '<a class="home" href="' + startLink(session) + '">' + homeButtonSvg() + "</a>" +
+    '<div class="nav-buttons"><a class="back" href="' + hubLink(fach, session) + '">' + backArrowSvg() + '</a>' +
+    '<a class="home" href="' + startLink(session) + '">' + homeButtonSvg() + '</a></div>' +
     '<header class="topbar"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1></header>" +
     '<main class="container"></main>' +
     (withSidebar

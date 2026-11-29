@@ -17,7 +17,7 @@ export function renderHub(session, fachId) {
   document.title = text(fach.titel);
   document.body.className = "page page--hub";
   document.body.innerHTML =
-    '<a class="back" href="' + startLink(session) + '">' + backArrowSvg() + "</a>" +
+    '<div class="nav-buttons"><a class="back" href="' + startLink(session) + '">' + backArrowSvg() + '</a></div>' +
     '<header class="hero"><h1 class="hero__title">' + escapeHtml(text(fach.titel)) + "</h1></header>" +
     '<main class="choices">' +
       module.map(modul => choiceCardHtml({
