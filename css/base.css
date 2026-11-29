@@ -7,6 +7,7 @@
 
 /* ---------- 1. Tokens ---------- */
 :root {
+  color-scheme: light only;
   /* Flächen */
   --bg:            #0f172a;
   --surface:       #fdfaf4;
@@ -235,6 +236,19 @@ strong { color: var(--text-strong); font-weight: 700; }
 }
 .back svg { width: 100px; height: auto; display: block; }
 .back:hover { transform: translateX(-3px); }
+
+.home {
+  position: fixed;
+  top: var(--sp-4);
+  left: calc(var(--sp-4) + 110px);
+  z-index: var(--z-back);
+  display: block;
+  text-decoration: none;
+  transition: transform var(--t-fast);
+  line-height: 0;
+}
+.home svg { width: 44px; height: 44px; display: block; }
+.home:hover { transform: scale(1.08); }
 
 .topbar {
   flex: 0 0 auto;
@@ -729,6 +743,7 @@ a.choice:hover {
   .page--hub { padding: var(--sp-6) var(--sp-4); justify-content: flex-start; }
   .back { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .back svg { width: 80px; }
+  .home { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .choices { gap: var(--sp-4); }
   .choice { padding: var(--sp-6) var(--sp-4); }
   .quiz { padding: var(--sp-10) var(--sp-4) var(--sp-4); }

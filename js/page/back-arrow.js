@@ -1,3 +1,32 @@
+export function homeButtonSvg() {
+  return `<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="#1a1310" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 63 17 L 107 53 L 94 53 L 94 103 L 76 103 L 76 76 L 52 76 L 52 103 L 34 103 L 34 53 L 21 53 Z"
+          fill="#b8b0a2" stroke-width="3.5"/>
+    <path d="M 58 13 L 102 49 L 89 49 L 89 99 L 71 99 L 71 72 L 47 72 L 47 99 L 29 99 L 29 49 L 16 49 Z"
+          fill="#e5ddd1" stroke-width="3.5"/>
+    <line x1="16" y1="49" x2="21" y2="53" stroke-width="3"/>
+    <line x1="102" y1="49" x2="107" y2="53" stroke-width="3"/>
+    <line x1="29" y1="99" x2="34" y2="103" stroke-width="3"/>
+    <line x1="71" y1="99" x2="76" y2="103" stroke-width="3"/>
+    <line x1="89" y1="99" x2="94" y2="103" stroke-width="3"/>
+    <path d="M 38 30 L 42 36" fill="none" stroke-width="2.2"/>
+    <path d="M 89 72 L 83 75" fill="none" stroke-width="2.2"/>
+    <path d="M 29 82 L 35 80" fill="none" stroke-width="2.2"/>
+    <path d="M 42 46 Q 58 43 74 46" fill="none" stroke="#c7beb0" stroke-width="1.8"/>
+    <path d="M 37 61 Q 58 58 81 61" fill="none" stroke="#c7beb0" stroke-width="1.8"/>
+    <path d="M 35 88 Q 40 86 43 88" fill="none" stroke="#c7beb0" stroke-width="1.8"/>
+    <path d="M 76 89 Q 81 87 85 89" fill="none" stroke="#c7beb0" stroke-width="1.8"/>
+    <circle cx="58" cy="31" r="3.5" fill="#d5cdc0" stroke-width="1.8"/>
+    <line x1="56" y1="33" x2="60" y2="29" stroke-width="1.5"/>
+    <circle cx="38" cy="69" r="3" fill="#d5cdc0" stroke-width="1.8"/>
+    <line x1="36.5" y1="67.5" x2="39.5" y2="70.5" stroke-width="1.4"/>
+    <circle cx="80" cy="69" r="3" fill="#d5cdc0" stroke-width="1.8"/>
+    <line x1="78.5" y1="70.5" x2="81.5" y2="67.5" stroke-width="1.4"/>
+  </g>
+</svg>`;
+}
+
 export function backArrowSvg() {
   return `<svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
   <defs>

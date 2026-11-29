@@ -1,9 +1,9 @@
 import { contentLanguage, customTyp, loadModulContent } from "../core/catalog.js";
 import { isVisible } from "../core/profile.js";
-import { hubLink, modulLink } from "../core/navigation.js";
+import { hubLink, modulLink, startLink } from "../core/navigation.js";
 import { escapeHtml } from "../core/dom.js";
 import { initSidebar } from "../core/sidebar.js";
-import { backArrowSvg } from "./back-arrow.js";
+import { backArrowSvg, homeButtonSvg } from "./back-arrow.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { ENGINES } from "../engine/registry.js";
 import { createMath } from "../core/math.js";
@@ -15,6 +15,7 @@ function renderShell(session, modul, fach, withSidebar) {
   document.body.className = "page page--scroll" + (withSidebar ? " page--with-sidebar" : "");
   document.body.innerHTML =
     '<a class="back" href="' + hubLink(fach, session) + '">' + backArrowSvg() + "</a>" +
+    '<a class="home" href="' + startLink(session) + '">' + homeButtonSvg() + "</a>" +
     '<header class="topbar"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1></header>" +
     '<main class="container"></main>' +
     (withSidebar

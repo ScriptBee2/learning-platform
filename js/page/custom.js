@@ -1,14 +1,14 @@
 import { startSession, withLanguage } from "../core/session.js";
 import { contentLanguage, loadModulContent } from "../core/catalog.js";
 import { isVisible } from "../core/profile.js";
-import { hubLink } from "../core/navigation.js";
+import { hubLink, startLink } from "../core/navigation.js";
 import { initSidebar } from "../core/sidebar.js";
 import { translateDom } from "../core/dom.js";
 import { createTranslator } from "../core/i18n.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { showWelcome, showUnavailable } from "./messages.js";
 import { runPage } from "./startup.js";
-import { backArrowSvg } from "./back-arrow.js";
+import { backArrowSvg, homeButtonSvg } from "./back-arrow.js";
 
 async function enter(modulId) {
   const session = await startSession(location.search);
@@ -29,6 +29,8 @@ async function enter(modulId) {
   const texts = createTranslator(content.texte, pageSession.t);
   translateDom(document.documentElement, texts);
   document.querySelector(".back").innerHTML = backArrowSvg();
+  document.querySelector(".home").href = startLink(pageSession);
+  document.querySelector(".home").innerHTML = homeButtonSvg();
   initSidebar(document.getElementById("sidebar"), document.getElementById("sidebarToggle"));
   return { session: pageSession, modul, content, texts };
 }
