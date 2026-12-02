@@ -6,18 +6,20 @@
   <title>Hamster – Animationen</title>
   <link rel="stylesheet" href="../hamster.css">
   <style>
+    /* Heller Papier-Hintergrund wie css/base.css; "Dunkler Hintergrund" schaltet um */
     :root {
-      --bg: #0f172a; --bg-soft: #1e293b; --line: #334155;
-      --text: #e2e8f0; --text-dim: #94a3b8; --accent: #22d3ee;
+      --bg: #f2ede4; --bg-soft: #fdfaf4; --line: rgba(148, 163, 184, 0.4);
+      --text: #2c3440; --text-dim: #64748b; --accent: #22d3ee;
+      --paper: linear-gradient(rgba(180,160,120,0.15) 1px, transparent 1px);
     }
-    body.light {
-      --bg: #f1f5f9; --bg-soft: #ffffff; --line: #cbd5e1;
-      --text: #0f172a; --text-dim: #64748b;
+    body.dark {
+      --bg: #0f172a; --bg-soft: #1e293b; --line: #334155;
+      --text: #e2e8f0; --text-dim: #94a3b8; --paper: none;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0; padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem;
-      background: var(--bg); color: var(--text);
+      background: var(--bg) var(--paper) 0 0 / 100% 28px fixed; color: var(--text);
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
       transition: background .2s, color .2s;
     }
@@ -27,7 +29,7 @@
     h2 { font-size: 1rem; color: var(--text-dim); font-weight: 600; margin: 2.4rem 0 .8rem; }
 
     .toolbar, .actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
-    .toolbar { position: sticky; top: 0; z-index: 20; padding: .6rem 0; background: var(--bg); }
+    .toolbar { position: sticky; top: 0; z-index: 20; padding: .6rem 0; background: var(--bg) var(--paper) 0 0 / 100% 28px fixed; }
     button.btn {
       font: inherit; font-size: .9rem; font-weight: 600;
       padding: .45rem .9rem; border-radius: 10px; cursor: pointer;
@@ -82,7 +84,7 @@
       <button type="button" class="btn" data-rate="0.5" aria-pressed="false">½×</button>
       <button type="button" class="btn" data-rate="0.25" aria-pressed="false">¼×</button>
     </span>
-    <button type="button" class="btn" id="theme" aria-pressed="false">Heller Hintergrund</button>
+    <button type="button" class="btn" id="theme" aria-pressed="false">Dunkler Hintergrund</button>
   </div>
 
   <h2>Quiz-Ergebnis – mit Auftritt, danach Endlosschleife</h2>
@@ -195,7 +197,7 @@
       });
       const themeBtn = document.getElementById("theme");
       themeBtn.addEventListener("click", function () {
-        themeBtn.setAttribute("aria-pressed", String(document.body.classList.toggle("light")));
+        themeBtn.setAttribute("aria-pressed", String(document.body.classList.toggle("dark")));
       });
     })();
   </script>
