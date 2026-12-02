@@ -3,7 +3,7 @@ import { parseArgs } from "node:util";
 import { generateProfileId } from "./profile-id.js";
 import { MASCOT_TYPES } from "../js/core/mascot.js";
 
-const USAGE = `node tools/new-profile.js --module <id,id,…|*> [--sprache de] [--typ hamster|nacho] [--maskottchen "Dr. Hermann"]`;
+const USAGE = `node tools/new-profile.js --module <id,id,…|*> [--sprache de] [--typ hamster|nacho|fisch] [--maskottchen "Dr. Hermann"]`;
 
 const { values } = parseArgs({
   options: {
