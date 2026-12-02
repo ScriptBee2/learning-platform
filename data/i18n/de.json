@@ -45,6 +45,7 @@
   "explainer.continueWith": "Weiter mit: {title} →",
   "mascot.greeting.hamster": "Hallo! Ich bin {name}, dein Lern-Hamster. Klick mich an, wenn du einen Tipp brauchst!",
   "mascot.greeting.nacho": "Hallo! Ich bin {name}, deine Lern-Katze. Klick mich an, wenn du einen Tipp brauchst!",
+  "mascot.greeting.fisch": "Hallo! Ich bin {name}, dein Lern-Fisch. Klick mich an, wenn du einen Tipp brauchst!",
   "mascot.tipTitle": "{name}:",
   "mascot.open": "Tipp von {name}",
   "mascot.more": "Noch ein Tipp",

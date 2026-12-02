@@ -5,7 +5,8 @@ const TALK_MS = 2600;
 const CALM_LOOP = ["idleCalm", "idleLook"];
 const FIGURES = {
   hamster: { script: "lib/hamster/hamster.js", stylesheet: "lib/hamster/hamster.css", global: "Hamster" },
-  nacho: { script: "lib/nacho/nacho.js", stylesheet: "lib/nacho/nacho.css", global: "Nacho" }
+  nacho: { script: "lib/nacho/nacho.js", stylesheet: "lib/nacho/nacho.css", global: "Nacho" },
+  fisch: { script: "lib/fisch/fisch.js", stylesheet: "lib/fisch/fisch.css", global: "Fisch" }
 };
 
 export const MASCOT_TYPES = Object.keys(FIGURES);

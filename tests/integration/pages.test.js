@@ -8,6 +8,7 @@ import { launchBrowser } from "../harness/browser.js";
 const TEACHER = "aaaaaa";
 const STUDENT = "bbbbbb";
 const ENGLISH_STUDENT = "cccccc";
+const FISH_STUDENT = "dddddd";
 const DRAFT_MODUL = "mathe-sek2-termumformung";
 const HERO_READY = "document.querySelector('.hero__subtitle')";
 const THEMA_READY = "document.querySelector('.card-chip')";
@@ -239,11 +240,13 @@ test("when the catalog cannot be loaded, the page says so in both languages inst
   }
 });
 
-test("each profile gets its own mascot: Nacho for the teacher, the hamster for the student", async () => {
+test("each profile gets its own mascot: Nacho for the teacher, the hamster or the fish for students", async () => {
   await visit(`?${TEACHER}`, "document.querySelector('.nacho-tip svg')");
   assert.equal(await page.evaluate("!!document.querySelector('.hamster-tip')"), false);
   await visit(`?${STUDENT}`, "document.querySelector('.hamster-tip svg')");
   assert.equal(await page.evaluate("!!document.querySelector('.nacho-tip')"), false);
+  await visit(`?${FISH_STUDENT}`, "document.querySelector('.fisch-tip svg')");
+  assert.equal(await page.evaluate("!!document.querySelector('.nacho-tip, .hamster-tip')"), false);
   assertNoErrors();
 });
 
@@ -256,8 +259,8 @@ test("the exercise solution and the explainer use the profile's mascot as narrat
   assertNoErrors();
 });
 
-test("the narrator fills its 64 px slot for both mascots", async () => {
-  for (const [id, stage] of [[TEACHER, "nacho-stage"], [STUDENT, "hamster-stage"]]) {
+test("the narrator fills its 64 px slot for every mascot", async () => {
+  for (const [id, stage] of [[TEACHER, "nacho-stage"], [STUDENT, "hamster-stage"], [FISH_STUDENT, "fisch-stage"]]) {
     await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${id}#binomische-formeln`, `document.querySelector('#explNarrator .${stage} svg')`);
     assert.deepEqual(await boxSizes("#explNarrator", stage), [[64, 64], [64, 64]]);
     assertNoErrors();

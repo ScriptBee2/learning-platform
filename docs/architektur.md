@@ -50,8 +50,8 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 { "module": ["mathe-sek2-grundlagen"], "sprache": "de", "maskottchen": { "typ": "hamster", "name": "Dr. Hermann" } }
 ```
 
-- Dateiname = ID: sechs Kleinbuchstaben, zufällig. Neues Profil: `npm run new-profile -- --module <id,id|*> [--sprache en] [--typ hamster|nacho] [--maskottchen "Name"]` gibt die ID aus.
-- `maskottchen.typ`: `hamster` oder `nacho` (Registry in `js/core/mascot.js`); jeder Typ braucht `mascot.greeting.<typ>` in `data/i18n/`.
+- Dateiname = ID: sechs Kleinbuchstaben, zufällig. Neues Profil: `npm run new-profile -- --module <id,id|*> [--sprache en] [--typ hamster|nacho|fisch] [--maskottchen "Name"]` gibt die ID aus.
+- `maskottchen.typ`: `hamster`, `nacho` oder `fisch` (Registry in `js/core/mascot.js`); jeder Typ braucht `mascot.greeting.<typ>` in `data/i18n/`.
 - `"*"` = Lehrer: sieht alle Module, auch Entwürfe (mit Badge „Entwurf“). Schüler sehen nur eingetragene Module, Entwürfe nie.
 - Zuordnung Name → ID nur lokal in `AGENTS.local.md` (gitignored).
 - **Profile sind öffentlich** (öffentliches Repo, GitHub Pages). Die ID personalisiert die Ansicht, sie schützt nichts. In Profile gehören keine Namen, Noten oder sonstige personenbezogene Daten.
