@@ -1,0 +1,211 @@
+{
+  "sections": [
+    {
+      "id": "wortarten",
+      "title": "Wortarten",
+      "accent": "blue",
+      "text": true,
+      "rules": [
+        {
+          "art": "nomen",
+          "label": "Nomen",
+          "word": "der <b>Hund</b>",
+          "rule": "Namenwort",
+          "merksatz": "Ein Nomen ist ein <b>Namenwort</b>. Es benennt Menschen, Tiere, Dinge und Gefühle. Nomen schreibst du <b>immer groß</b>.",
+          "examples": [
+            { "word": "der <b>Hund</b>", "note": "ein Tier" },
+            { "word": "die <b>Schule</b>", "note": "ein Ort" },
+            { "word": "das <b>Glück</b>", "note": "ein Gefühl" },
+            { "word": "die <b>Kinder</b>", "note": "Mehrzahl von „das Kind“" }
+          ],
+          "mistake": { "wrong": "der hund", "right": "der Hund", "note": "Nomen schreibt man immer groß." }
+        },
+        {
+          "art": "verb",
+          "label": "Verb",
+          "word": "<b>spielen</b>",
+          "rule": "Tunwort",
+          "merksatz": "Ein Verb ist ein <b>Tunwort</b>. Es sagt, was jemand tut oder was passiert. In der Grundform endet es meist auf <b>-en</b>.",
+          "examples": [
+            { "word": "<b>spielen</b>", "note": "etwas tun" },
+            { "word": "<b>regnen</b>", "note": "etwas passiert" },
+            { "word": "<b>lachen</b>", "note": "" },
+            { "word": "<b>schlafen</b>", "note": "" }
+          ],
+          "mistake": { "wrong": "ich spielen", "right": "ich spiele", "note": "Das Verb passt sich der Person an." }
+        },
+        {
+          "art": "adj",
+          "label": "Adjektiv",
+          "word": "<b>bunt</b>",
+          "rule": "Wiewort",
+          "merksatz": "Ein Adjektiv ist ein <b>Wiewort</b>. Es sagt, <b>wie</b> jemand oder etwas ist. Du kannst es steigern: groß – größer – am größten.",
+          "examples": [
+            { "word": "<b>groß</b>", "note": "größer, am größten" },
+            { "word": "<b>schnell</b>", "note": "" },
+            { "word": "<b>bunt</b>", "note": "" },
+            { "word": "<b>müde</b>", "note": "" }
+          ],
+          "mistake": { "wrong": "gut – guter – am gutesten", "right": "gut – besser – am besten", "note": "Manche Adjektive steigert man unregelmäßig." }
+        },
+        {
+          "art": "artikel",
+          "label": "Artikel",
+          "word": "<b>der</b>, <b>die</b>, <b>das</b>",
+          "rule": "Begleiter",
+          "merksatz": "Ein Artikel ist ein <b>Begleiter</b>. Er steht direkt vor dem Nomen. <b>der/die/das</b> sind bestimmt, <b>ein/eine</b> sind unbestimmt.",
+          "examples": [
+            { "word": "<b>der</b> Ball", "note": "bestimmt" },
+            { "word": "<b>eine</b> Katze", "note": "unbestimmt" },
+            { "word": "<b>das</b> Haus", "note": "" },
+            { "word": "<b>die</b> Blume", "note": "" }
+          ],
+          "mistake": { "wrong": "Hund bellt laut", "right": "Der Hund bellt laut", "note": "Vor dem Nomen steht meist ein Artikel." }
+        },
+        {
+          "art": "pron",
+          "label": "Pronomen",
+          "word": "<b>ich</b>, <b>du</b>, <b>er</b>",
+          "rule": "Fürwort",
+          "merksatz": "Ein Pronomen ist ein <b>Fürwort</b>. Es steht <b>für</b> ein Nomen, damit du es nicht ständig wiederholen musst.",
+          "examples": [
+            { "word": "<b>ich</b>, <b>du</b>, <b>er</b>", "note": "" },
+            { "word": "<b>wir</b>, <b>ihr</b>, <b>sie</b>", "note": "" },
+            { "word": "Anna lacht. → <b>Sie</b> lacht.", "note": "statt den Namen zu wiederholen" }
+          ]
+        },
+        {
+          "art": "prep",
+          "label": "Präposition",
+          "word": "<b>auf</b>, <b>in</b>, <b>unter</b>",
+          "rule": "Verhältniswort",
+          "merksatz": "Eine Präposition ist ein <b>Verhältniswort</b>. Sie zeigt, <b>wo</b> oder <b>wann</b> etwas ist.",
+          "examples": [
+            { "word": "<b>auf</b> dem Tisch", "note": "wo?" },
+            { "word": "<b>in</b> der Schule", "note": "wo?" },
+            { "word": "<b>vor</b> dem Essen", "note": "wann?" },
+            { "word": "<b>unter</b> dem Bett", "note": "wo?" }
+          ]
+        },
+        {
+          "art": "adverb",
+          "label": "Adverb",
+          "word": "<b>heute</b>, <b>hier</b>, <b>oft</b>",
+          "rule": "Umstandswort",
+          "merksatz": "Ein Adverb ist ein <b>Umstandswort</b>. Es sagt, <b>wann</b>, <b>wo</b>, <b>wie</b> oder <b>wie oft</b> etwas passiert. Seine Form verändert sich nie.",
+          "examples": [
+            { "word": "<b>heute</b>", "note": "wann?" },
+            { "word": "<b>hier</b>", "note": "wo?" },
+            { "word": "<b>gern</b>", "note": "wie?" },
+            { "word": "<b>oft</b>", "note": "wie oft?" }
+          ],
+          "mistake": { "wrong": "Das Auto ist schnell.", "right": "Das Auto fährt schnell.", "note": "Beim Nomen ist „schnell“ ein Adjektiv – beim Verb (wie fährt es?) ein Adverb." }
+        },
+        {
+          "art": "satz",
+          "label": "Satzbeispiel",
+          "rule": "Jedes Wort in der Farbe seiner Wortart.",
+          "words": [
+            { "w": "Der", "color": "amber" },
+            { "w": "kleine", "color": "green" },
+            { "w": "Hund", "color": "blue" },
+            { "w": "läuft", "color": "red" },
+            { "w": "schnell", "color": "green" },
+            { "w": "über", "color": "cyan" },
+            { "w": "die", "color": "amber" },
+            { "w": "Wiese", "color": "blue" }
+          ],
+          "legend": [
+            { "label": "Nomen", "color": "blue" },
+            { "label": "Verb", "color": "red" },
+            { "label": "Adjektiv", "color": "green" },
+            { "label": "Artikel", "color": "amber" },
+            { "label": "Präposition", "color": "cyan" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wortfamilie",
+      "title": "Wortstamm & Wortfamilie",
+      "accent": "green",
+      "text": true,
+      "rules": [
+        {
+          "art": "stamm",
+          "label": "Wortstamm",
+          "word": "<b>fahr</b>, <b>spiel</b>",
+          "rule": "Der Kern des Wortes",
+          "merksatz": "Der <b>Wortstamm</b> ist der <b>Kern</b> eines Wortes. Er trägt die Grundbedeutung und steckt in allen verwandten Wörtern.",
+          "examples": [
+            { "word": "<b>fahr</b>en", "note": "Stamm: fahr" },
+            { "word": "der <b>Fahr</b>er", "note": "Stamm: fahr" },
+            { "word": "<b>spiel</b>en", "note": "Stamm: spiel" },
+            { "word": "das <b>Spiel</b>", "note": "Stamm: spiel" }
+          ]
+        },
+        {
+          "art": "familie",
+          "label": "Wortfamilie",
+          "word": "<b>fahren</b>, <b>Fahrer</b>, <b>fahrbar</b>",
+          "rule": "Alle mit gleichem Stamm",
+          "merksatz": "Eine <b>Wortfamilie</b> sind alle Wörter mit <b>demselben Wortstamm</b> – egal ob Nomen, Verb oder Adjektiv.",
+          "examples": [
+            { "word": "<b>fahren</b>, <b>abfahren</b>", "note": "Verben" },
+            { "word": "der <b>Fahrer</b>, die <b>Fahrkarte</b>", "note": "Nomen" },
+            { "word": "<b>fahrbar</b>", "note": "Adjektiv" }
+          ]
+        },
+        {
+          "art": "bausteine",
+          "label": "Wortbausteine",
+          "word": "ver-<b>spiel</b>-t",
+          "rule": "Vorsilbe + Stamm + Nachsilbe",
+          "merksatz": "Ein Wort kann aus <b>Bausteinen</b> bestehen: <b>Vorsilbe</b> + <b>Wortstamm</b> + <b>Nachsilbe</b>. So entstehen aus einem Stamm viele neue Wörter.",
+          "examples": [
+            { "word": "ver-<b>spiel</b>-t", "note": "ver + spiel + t" },
+            { "word": "ab-<b>fahr</b>-t", "note": "ab + fahr + t" },
+            { "word": "<b>fahr</b>-bar", "note": "Stamm + Nachsilbe" }
+          ]
+        },
+        {
+          "art": "vokal",
+          "label": "Stammvokal",
+          "word": "fahren – fährst – fuhr",
+          "rule": "Der Selbstlaut kann wechseln",
+          "merksatz": "Manchmal wechselt der <b>Selbstlaut</b> im Stamm (a → ä oder u). Die Wörter gehören trotzdem zur <b>selben Familie</b>.",
+          "examples": [
+            { "word": "<b>fahr</b>en → du <b>fähr</b>st", "note": "a → ä" },
+            { "word": "die <b>Fähr</b>e", "note": "" },
+            { "word": "er <b>fuhr</b>", "note": "a → u" }
+          ]
+        },
+        {
+          "art": "ableiten",
+          "label": "Ableiten",
+          "word": "Bäume ← Baum",
+          "rule": "ä/e und äu/eu sicher schreiben",
+          "merksatz": "Unsicher bei <b>ä/e</b> oder <b>äu/eu</b>? Suche ein verwandtes Wort mit <b>a</b> oder <b>au</b>. Findest du eins, schreibst du ä bzw. äu.",
+          "examples": [
+            { "word": "B<b>äu</b>me ← B<b>au</b>m", "note": "au → äu" },
+            { "word": "Verk<b>äu</b>fer ← verk<b>au</b>fen", "note": "au → äu" },
+            { "word": "H<b>ä</b>nde ← H<b>a</b>nd", "note": "a → ä" }
+          ],
+          "mistake": { "wrong": "Beume", "right": "Bäume", "note": "Verwandt mit Baum (au) – also mit äu." }
+        },
+        {
+          "art": "freunde",
+          "label": "Falsche Freunde",
+          "word": "Wald ≠ Gewalt",
+          "rule": "Klingt ähnlich, ist nicht verwandt",
+          "merksatz": "Manche Wörter <b>klingen ähnlich</b>, haben aber <b>nichts miteinander zu tun</b>. Sie gehören <b>nicht</b> zur selben Wortfamilie.",
+          "examples": [
+            { "word": "<b>Wald</b> – <b>Gewalt</b>", "note": "keine Familie" },
+            { "word": "<b>Tier</b> – <b>Tür</b>", "note": "keine Familie" }
+          ],
+          "mistake": { "wrong": "Tür gehört zu Tier", "right": "Tür und Tier sind nicht verwandt", "note": "Gleicher Klang heißt nicht gleiche Wortfamilie." }
+        }
+      ]
+    }
+  ]
+}

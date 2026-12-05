@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" preserveAspectRatio="none">
+  <!-- ferne, blasse Hügelkette -->
+  <path d="M 0 240 L 0 128
+           C 90 128, 160 98, 250 98
+           C 340 98, 410 128, 500 128
+           C 590 128, 660 98, 750 98
+           C 840 98, 910 128, 1000 128
+           L 1000 240 Z"
+        fill="#a7f3d0" opacity="0.6"/>
+
+  <!-- Wiesen NUR als Farbflächen, keine Konturlinie (gegenläufige Staffelung wie zuvor) -->
+  <path d="M 0 240 L 0 158
+           C 55 158, 112 120, 167 120 C 222 120, 278 158, 333 158
+           C 388 158, 445 120, 500 120 C 555 120, 612 158, 667 158
+           C 722 158, 778 120, 833 120 C 888 120, 945 158, 1000 158 L 1000 240 Z"
+        fill="#6ee7b7"/>
+  <path d="M 0 240 L 0 150
+           C 55 150, 112 185, 167 185 C 222 185, 278 150, 333 150
+           C 388 150, 445 185, 500 185 C 555 185, 612 150, 667 150
+           C 722 150, 778 185, 833 185 C 888 185, 945 150, 1000 150 L 1000 240 Z"
+        fill="#34d399"/>
+  <path d="M 0 240 L 0 208
+           C 55 208, 112 200, 167 200 C 222 200, 278 208, 333 208
+           C 388 208, 445 200, 500 200 C 555 200, 612 208, 667 208
+           C 722 208, 778 200, 833 200 C 888 200, 945 208, 1000 208 L 1000 240 Z"
+        fill="#10b981"/>
+
+  <!-- Deko behält die Cartoon-Kontur -->
+  <g stroke="#102a38" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(150, 66)">
+      <path d="M 18 32 L 18 52 M 24 32 L 24 52" fill="none" stroke-width="2.5"/>
+      <path d="M 10 34 C -2 34, -2 16, 10 14 C 12 2, 30 2, 32 14 C 44 16, 44 34, 32 34 Z" fill="#059669"/>
+      <path d="M 10 14 C 13 16, 15 18, 16 21" fill="none"/>
+    </g>
+    <path d="M 300 176 C 298 164, 314 162, 318 170 C 324 163, 338 166, 336 178 Z" fill="#059669"/>
+    <g transform="translate(815, 66)">
+      <path d="M 21 38 L 21 56 M 27 38 L 27 56" fill="none" stroke-width="2.5"/>
+      <path d="M 12 40 C -2 40, -2 18, 12 16 C 14 2, 34 2, 36 16 C 50 18, 50 40, 36 40 Z" fill="#059669"/>
+      <path d="M 36 16 C 32 18, 30 20, 29 23" fill="none"/>
+    </g>
+    <g transform="translate(482, 160)">
+      <line x1="0" y1="6" x2="36" y2="8" stroke-width="2.5"/>
+      <line x1="0" y1="14" x2="36" y2="16" stroke-width="2.5"/>
+      <rect x="4" y="0" width="5" height="22" rx="1" fill="#d97706"/>
+      <rect x="26" y="2" width="5" height="22" rx="1" fill="#d97706"/>
+    </g>
+  </g>
+</svg>

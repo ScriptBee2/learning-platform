@@ -1,0 +1,27 @@
+{
+  "spiele": [
+    {
+      "id": "wortfangen",
+      "titel": "Wörter-Fangen",
+      "untertitel": "Jede Runde eine andere Wortart",
+      "icon": "🫧",
+      "accent": "blue"
+    },
+    {
+      "id": "wortrennen",
+      "titel": "Wörter-Rennen",
+      "untertitel": "Ordne jedes Wort der richtigen Wortart zu",
+      "icon": "🏁",
+      "accent": "amber"
+    }
+  ],
+  "arten": {
+    "nomen":   { "label": "Nomen",         "hint": "Namenwort",      "accent": "blue",   "words": ["Hund", "Schule", "Glück", "Kinder", "Ball", "Katze", "Haus", "Blume", "Wiese", "Bruder", "Auto", "Garten", "Dach", "Tisch"] },
+    "verb":    { "label": "Verben",        "hint": "Tunwort",        "accent": "red",    "words": ["spielen", "regnen", "lachen", "schlafen", "laufen", "fahren", "bellt", "blüht", "sitzt", "kommt"] },
+    "adj":     { "label": "Adjektive",     "hint": "Wiewort",        "accent": "green",  "words": ["groß", "klein", "schnell", "langsam", "laut", "leise", "bunt", "hell", "dunkel", "alt", "neu", "jung", "warm", "kalt", "heiß", "nass", "trocken", "hart", "weich", "stark", "müde", "fröhlich", "traurig", "lustig", "lieb", "schön", "dick", "dünn", "lang", "kurz", "hoch", "tief", "schwer", "leicht", "sauber", "hungrig", "mutig", "fleißig", "freundlich", "klug", "voll", "leer", "rund", "süß", "wild", "gesund"] },
+    "artikel": { "label": "Artikel",       "hint": "Begleiter",      "accent": "amber",  "words": ["der", "die", "das", "des", "dem", "den", "ein", "eine", "eines", "einer", "einem", "einen"] },
+    "pron":    { "label": "Pronomen",      "hint": "Fürwort",        "accent": "purple", "words": ["ich", "du", "er", "wir", "ihr", "sie", "mein"] },
+    "prep":    { "label": "Präpositionen", "hint": "Verhältniswort", "accent": "cyan",   "words": ["ab", "an", "auf", "aus", "außer", "bei", "bis", "durch", "für", "gegen", "gegenüber", "hinter", "in", "mit", "nach", "neben", "ohne", "seit", "über", "um", "unter", "von", "vor", "während", "wegen", "zu", "zwischen"] },
+    "adverb":  { "label": "Adverbien",     "hint": "Umstandswort",   "accent": "indigo", "words": ["heute", "morgen", "gestern", "bald", "oft", "immer", "nie", "manchmal", "sofort", "hier", "dort", "oben", "unten", "draußen", "drinnen", "überall", "gern", "sehr", "kaum", "besonders", "vielleicht", "deshalb", "trotzdem", "jetzt", "dann"] }
+  }
+}

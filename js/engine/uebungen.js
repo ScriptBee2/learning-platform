@@ -143,14 +143,14 @@ export function mount(slot, data, ctx) {
     typeEl.hidden = !task.type;
     if (task.type) typeEl.textContent = task.type.toUpperCase();
 
-    prompt.innerHTML = math.big(task.q);
+    prompt.innerHTML = task.qHtml ?? math.big(task.q);
     tippBody.innerHTML = math.html(task.note);
     tippBody.hidden = true;
     tippBtn.setAttribute("aria-expanded", "false");
 
-    resultBody.innerHTML = task.ergebnis ? math.big(task.ergebnis) : "";
+    resultBody.innerHTML = task.ergebnisHtml ?? (task.ergebnis ? math.big(task.ergebnis) : "");
     resultBody.hidden = true;
-    resultBtn.hidden = !task.ergebnis;
+    resultBtn.hidden = task.ergebnisHtml == null && task.ergebnis == null;
     resultBtn.setAttribute("aria-expanded", "false");
 
     stepContent.innerHTML = task.solution.map(step => stepSectionHtml(step, math)).join("");
@@ -180,7 +180,7 @@ export function mount(slot, data, ctx) {
   function openSolution() {
     stage.hidden = true;
     solutionStage.hidden = false;
-    stepPromptEl.innerHTML = math.big(task.q);
+    stepPromptEl.innerHTML = task.qHtml ?? math.big(task.q);
     if (!narrator) narrator = mascot.createNarrator(narratorEl);
     showStep(0);
     stepPrevBtn.focus();

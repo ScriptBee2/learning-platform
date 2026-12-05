@@ -170,6 +170,29 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 
 **Nicht erlaubt:** Inline-`style` außer `--accent` und Grid-Positionen aus JS · neue Knopf-Varianten im Seiten-CSS · `!important` (außer `[hidden]` und reduzierte Bewegung) · eigene `@keyframes` für Dialoge.
 
+### Sprach-Themen: Text-Modus der `regelkarten`-Engine
+
+Deutsch/Englisch-Grammatikthemen sind **Regelkarten ohne Formeln** — dieselbe `regelkarten`-Engine wie Mathe, **keine eigene Engine**. Eine Section schaltet mit `"text": true` auf den Text-Modus:
+
+- **Formel-Modus** (Default, Mathe): `rule.card`/`formula`/`examples`/`mistakes` über KaTeX, Detail-Dialog `bigcard`.
+- **Text-Modus** (`section.text: true`, Sprachen): reiner Text/HTML (`<b>`), kein KaTeX. Vorderseite `label` + Beispielwort (`word`) + Kurzbegriff (`rule`); Detail-Dialog (`rk-dialog`, farbiger Kopf) mit Merksatz (`merksatz`), Beispielen (`examples: [{word,note}]`) und typischem Fehler (`mistake`).
+- **Satzbeispiel-Karte** (`art: "satz"`): vorne nur Kurztext, im Dialog der Satz groß (mehrfarbige Chips — einzige Stelle mit Farbe pro Wort) + Legende.
+- **Eine Akzentfarbe pro Section** (`accent-<color>` am `rule-section`), wie Mathe. „Wortarten" ist eine Section; weitere (Satzglieder, Fälle …) sind **weitere Sektionen im selben Content**, keine neue Engine.
+
+Content: `data/content/<fach>/<stufe>/<thema>/regelkarten.<sprache>.json`:
+
+```
+{ "sections": [ { "id", "title", "accent", "text"?,
+    "rules": [
+      { "art", "label", "word", "rule", "merksatz",
+        "examples": [ { "word", "note" } ], "mistake"?: { "wrong", "right", "note" } },
+      { "art": "satz", "label", "rule",
+        "words": [ { "w", "color" } ], "legend": [ { "label", "color" } ] }
+    ] } ] }
+```
+
+`thema.js` zieht die Topic-Sektionen generisch aus dem `main`-Slot-Content (kein Engine-Hardcoding). Text-Klassen (`rk-*`) stehen in `regelkarten.css`. Neuer i18n-Key nur `regelkarten.colors` (Satz-Legende); `examples`/`mistake` sind dieselben wie Mathe.
+
 ## 7. Mathe-Formeln (KaTeX)
 
 Alle mathematischen Ausdrücke werden mit KaTeX gesetzt, über die Helfer in `js/core/math.js`:

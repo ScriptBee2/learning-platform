@@ -101,16 +101,16 @@
       "id": "deutsch-os-kl5-grundlagen",
       "fach": "deutsch", "stufe": "os-kl5", "thema": "grundlagen",
       "titel": { "de": "Grundlagen", "en": "Basics" },
-      "text": { "de": "Grundlagen Deutsch für die Oberschule, Klasse 5", "en": "German basics for secondary school, year 5" },
+      "seitentitel": { "de": "Deutsch Grundlagen", "en": "German Basics" },
+      "text": { "de": "Wortarten – und mehr Grundlagen für die Oberschule, Klasse 5", "en": "Parts of speech and more basics for secondary school, year 5" },
       "accent": "red",
       "icon": "assets/icons/deutsch.svg",
       "draft": false,
       "sprachen": ["de"],
       "typen": [
         { "typ": "regelkarten", "slot": "main" },
-        { "typ": "lernkarten", "slot": "aside" },
-        { "typ": "uebungen", "slot": "aside" },
-        { "typ": "tipps" }
+        { "typ": "uebungen", "slot": "aside", "accent": "blue" },
+        { "typ": "spiele", "slot": "aside", "accent": "green" }
       ],
       "explain": []
     },

@@ -1,6 +1,7 @@
 import * as regelkarten from "./regelkarten.js";
 import * as lernkarten from "./lernkarten.js";
 import * as uebungen from "./uebungen.js";
+import * as spiele from "./spiele.js";
 import * as tipps from "./tipps.js";
 
-export const ENGINES = { regelkarten, lernkarten, uebungen, tipps };
+export const ENGINES = { regelkarten, lernkarten, uebungen, spiele, tipps };

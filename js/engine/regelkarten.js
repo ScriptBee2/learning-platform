@@ -4,18 +4,12 @@ function accentVar(name) {
   return "var(--" + name + ")";
 }
 
-function sectionHtml(section, sectionIndex, math) {
-  return '<section class="rule-section accent-' + section.accent + '" id="' + section.id + '">' +
-    '<header class="rule-section__head"><h2 class="rule-section__title">' + section.title + "</h2></header>" +
-    '<div class="rule-grid">' +
-      section.rules.map((rule, ruleIndex) =>
-        '<button type="button" class="rule-card" data-section="' + sectionIndex + '" data-rule="' + ruleIndex + '">' +
-          '<span class="rule-card__label">' + rule.label + "</span>" +
-          '<span class="rule-card__formula">' + math.big(rule.card) + "</span>" +
-        "</button>"
-      ).join("") +
-    "</div>" +
-  "</section>";
+/* ============================================================
+   FORMEL-MODUS (Mathe, KaTeX) — Default
+============================================================ */
+function mathCardFront(rule, math) {
+  return '<span class="rule-card__label">' + rule.label + "</span>" +
+    '<span class="rule-card__formula">' + math.big(rule.card) + "</span>";
 }
 
 function exampleHtml(example, math) {
@@ -36,7 +30,7 @@ function mistakeHtml(mistake, t, math) {
   "</li>";
 }
 
-function detailHtml(rule, t, math) {
+function mathDetailHtml(rule, t, math) {
   let html = '<div class="math-block">' + math.tex(rule.formula, true) +
     (rule.condition ? '<p class="rule-detail__condition">' + math.html(rule.condition) + "</p>" : "") +
   "</div>";
@@ -64,32 +58,109 @@ function detailHtml(rule, t, math) {
   return html;
 }
 
-function detailDialogHtml(t) {
-  return '<div class="overlay" id="detailOverlay" hidden>' +
-    '<div class="dialog dialog--lg bigcard" id="detailCard" role="dialog" aria-modal="true" aria-labelledby="detailTitle">' +
-      '<button type="button" class="close close--on-accent" id="detailClose" aria-label="' + t("common.close") + '">&times;</button>' +
-      '<div class="bigcard__title" id="detailTitle"></div>' +
-      '<div class="bigcard__body rule-detail" id="detailBody"></div>' +
+function mathDialogHtml(t) {
+  return '<div class="overlay" id="rkOverlay" hidden>' +
+    '<div class="dialog dialog--lg bigcard" id="rkCard" role="dialog" aria-modal="true" aria-labelledby="rkTitle">' +
+      '<button type="button" class="close close--on-accent" id="rkClose" aria-label="' + t("common.close") + '">&times;</button>' +
+      '<div class="bigcard__title" id="rkTitle"></div>' +
+      '<div class="bigcard__body rule-detail" id="rkBody"></div>' +
     "</div>" +
   "</div>";
 }
 
+/* ============================================================
+   TEXT-MODUS (Sprachen, kein KaTeX) — section.text = true
+============================================================ */
+function chip(word) {
+  return '<span class="rk-chip" style="--accent: ' + accentVar(word.color) + '">' + word.w + "</span>";
+}
+
+function legendHtml(legend) {
+  return '<div class="rk-legend">' +
+    legend.map(l => '<span class="rk-leg" style="--accent: ' + accentVar(l.color) + '"><span class="rk-leg__dot"></span>' + l.label + "</span>").join("") +
+  "</div>";
+}
+
+function textCardFront(rule) {
+  const label = '<span class="rule-card__label">' + rule.label + "</span>";
+  if (rule.art === "satz") {
+    return label + '<span class="rk-rule">' + rule.rule + "</span>";
+  }
+  return label +
+    '<span class="rk-word">' + rule.word + "</span>" +
+    '<span class="rk-rule">' + rule.rule + "</span>";
+}
+
+function textDetailHtml(rule, t) {
+  if (rule.art === "satz") {
+    return '<div class="rk-satz-big">' + rule.words.map(chip).join(" ") + ".</div>" +
+      '<section class="rk-box"><h3 class="rk-box__eyebrow">' + t("regelkarten.colors") + "</h3>" + legendHtml(rule.legend) + "</section>";
+  }
+  let html = '<p class="rk-words">' + rule.merksatz + "</p>" +
+    '<section class="rk-box">' +
+      '<h3 class="rk-box__eyebrow">' + t(rule.examples.length > 1 ? "regelkarten.examples" : "regelkarten.example") + "</h3>" +
+      '<ul class="rk-ex">' +
+        rule.examples.map(e => "<li>" + e.word + (e.note ? ' <span>— ' + e.note + "</span>" : "") + "</li>").join("") +
+      "</ul>" +
+    "</section>";
+  if (rule.mistake) {
+    html +=
+      '<section class="rk-box rk-box--mistake">' +
+        '<h3 class="rk-box__eyebrow">' + t("regelkarten.mistake") + "</h3>" +
+        '<div class="rk-mistake rk-mistake--wrong"><span class="rk-mk">✗</span> ' + rule.mistake.wrong + "</div>" +
+        '<div class="rk-mistake rk-mistake--right"><span class="rk-mk">✓</span> ' + rule.mistake.right + "</div>" +
+        '<p class="rk-mistake__note">' + rule.mistake.note + "</p>" +
+      "</section>";
+  }
+  return html;
+}
+
+function textDialogHtml(t) {
+  return '<div class="overlay" id="rkOverlay" hidden>' +
+    '<div class="rk-dialog" id="rkCard" role="dialog" aria-modal="true" aria-labelledby="rkTitle">' +
+      '<div class="rk-dialog__head">' +
+        '<span class="rk-dialog__title" id="rkTitle"></span>' +
+        '<button type="button" class="close close--on-accent" id="rkClose" aria-label="' + t("common.close") + '">&times;</button>' +
+      "</div>" +
+      '<div class="rk-dialog__body" id="rkBody"></div>' +
+    "</div>" +
+  "</div>";
+}
+
+/* ============================================================
+   Gemeinsam
+============================================================ */
+function sectionHtml(section, sectionIndex, isText, math) {
+  return '<section class="rule-section accent-' + section.accent + '" id="' + section.id + '">' +
+    '<header class="rule-section__head"><h2 class="rule-section__title">' + section.title + "</h2></header>" +
+    '<div class="rule-grid">' +
+      section.rules.map((rule, ruleIndex) =>
+        '<button type="button" class="rule-card" data-section="' + sectionIndex + '" data-rule="' + ruleIndex + '">' +
+          (isText ? textCardFront(rule) : mathCardFront(rule, math)) +
+        "</button>"
+      ).join("") +
+    "</div>" +
+  "</section>";
+}
+
 export function mount(slot, data, ctx) {
   const { t, math } = ctx;
-  slot.insertAdjacentHTML("beforeend", data.sections.map((section, i) => sectionHtml(section, i, math)).join(""));
+  const isText = data.sections.some(section => section.text);
 
-  const overlay = appendHtml(document.body, detailDialogHtml(t));
-  const card = overlay.querySelector("#detailCard");
-  const title = overlay.querySelector("#detailTitle");
-  const body = overlay.querySelector("#detailBody");
-  const closeButton = overlay.querySelector("#detailClose");
+  slot.insertAdjacentHTML("beforeend", data.sections.map((section, i) => sectionHtml(section, i, isText, math)).join(""));
+
+  const overlay = appendHtml(document.body, isText ? textDialogHtml(t) : mathDialogHtml(t));
+  const card = overlay.querySelector("#rkCard");
+  const title = overlay.querySelector("#rkTitle");
+  const body = overlay.querySelector("#rkBody");
+  const closeButton = overlay.querySelector("#rkClose");
 
   function open(sectionIndex, ruleIndex) {
     const section = data.sections[sectionIndex];
     const rule = section.rules[ruleIndex];
     card.style.setProperty("--accent", accentVar(section.accent));
     title.textContent = rule.title || rule.label;
-    body.innerHTML = detailHtml(rule, t, math);
+    body.innerHTML = isText ? textDetailHtml(rule, t) : mathDetailHtml(rule, t, math);
     body.scrollTop = 0;
     overlay.hidden = false;
     closeButton.focus();

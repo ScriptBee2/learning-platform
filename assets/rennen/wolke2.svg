@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200">
+  <g>
+    <path d="M 168 106
+             C 146 106, 138 80, 158 70
+             C 156 48, 182 38, 200 50
+             C 212 24, 258 22, 272 48
+             C 292 36, 322 48, 320 72
+             C 348 68, 364 100, 340 116
+             C 328 126, 304 126, 294 116
+             C 280 130, 250 130, 236 118
+             C 220 128, 192 124, 184 110
+             C 176 110, 172 108, 168 106
+             Z"
+          fill="#ffffff" stroke="#102a38" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="none" stroke="#102a38" stroke-width="2.5" stroke-linecap="round">
+      <path d="M 272 48 C 275 54, 276 60, 275 66"/>
+      <path d="M 320 72 C 313 72, 307 75, 302 79"/>
+    </g>
+  </g>
+  <g>
+    <path d="M 52 146
+             C 26 146, 18 114, 42 102
+             C 39 76, 70 64, 90 78
+             C 102 48, 156 46, 172 76
+             C 196 62, 230 76, 228 104
+             C 260 100, 278 136, 250 154
+             C 238 166, 210 166, 198 154
+             C 182 170, 148 170, 132 156
+             C 114 168, 82 164, 72 148
+             C 62 150, 56 148, 52 146
+             Z"
+          fill="#ffffff" stroke="#102a38" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="none" stroke="#102a38" stroke-width="2.5" stroke-linecap="round">
+      <path d="M 90 78 C 87 84, 86 90, 87 96"/>
+      <path d="M 172 76 C 176 83, 177 90, 176 97"/>
+      <path d="M 228 104 C 220 104, 213 107, 207 111"/>
+      <path d="M 132 156 C 136 151, 140 147, 145 144"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,235 @@
+<!-- TODO Mobile: Farben wirken heller als Desktop, zu viel Leuchtkraft, Farben schwer lesbar — Kontrast/Sättigung prüfen -->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light">
+  <meta name="supported-color-schemes" content="light">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lernzentrum – Design-Entwürfe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Nunito:wght@400;600;700;800;900&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Nunito', system-ui, sans-serif; background: #e2e8f0; color: #0f172a; }
+    .wrap { padding: 32px; }
+    h1 { font-size: 22px; margin-bottom: 4px; }
+    p.sub { font-size: 13px; color: #475569; margin-bottom: 32px; }
+
+    .compare {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .col-label {
+      font-size: 13px; font-weight: 700; color: #334155;
+      margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .col-desc {
+      font-size: 12px; color: #64748b; margin-bottom: 14px; line-height: 1.5;
+    }
+    .preview {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12), 0 0 0 1px rgba(0,0,0,0.06);
+      height: 340px;
+      overflow-y: auto;
+    }
+    .preview--tall {
+      height: 480px;
+    }
+    .preview > * { min-height: 340px; }
+    .preview--tall > * { min-height: 480px; }
+
+    /* ============================================================
+       KONZEPT 2 — NOTIZBUCH
+    ============================================================ */
+    .c2 {
+      background: #f2ede4;
+      background-image: linear-gradient(rgba(180,160,120,0.15) 1px, transparent 1px);
+      background-size: 100% 28px;
+      padding: 28px 20px 24px;
+      position: relative;
+      font-family: 'Nunito', sans-serif;
+    }
+    .c2::before {
+      content: '';
+      position: absolute; left: 44px; top: 0; bottom: 0;
+      width: 2px; background: rgba(220,100,80,0.2);
+      z-index: 0;
+    }
+    .c2__header {
+      display: flex; align-items: center; gap: 8px;
+      margin-bottom: 20px; padding-bottom: 12px;
+      border-bottom: 1.5px solid #d4c5a0;
+      position: relative; z-index: 1;
+    }
+    .c2__dot { width: 8px; height: 8px; border-radius: 50%; }
+    .c2__title {
+      font-family: 'Kalam', cursive;
+      font-size: 20px; font-weight: 700; color: #2c1e0e;
+    }
+    .c2__cards { display: flex; flex-direction: column; gap: 10px; position: relative; z-index: 1; }
+    .c2__card {
+      background: #fff;
+      border-radius: 3px;
+      border-left: 5px solid var(--c);
+      padding: 10px 12px;
+      display: flex; align-items: center; gap: 12px;
+      box-shadow: 1px 2px 5px rgba(0,0,0,0.07);
+    }
+    .c2__card--mathe    { --c: #6366f1; }
+    .c2__card--chemie   { --c: #10b981; }
+    .c2__card--deutsch  { --c: #ef4444; }
+    .c2__card--englisch { --c: #fbbf24; }
+    .c3__card--englisch { --c: #fbbf24; }
+    .c2__icon  { display:flex; align-items:center; color: var(--c); }
+    .c3__card--mathe    { --c: #6366f1; }
+    .c3__card--chemie   { --c: #10b981; }
+    .c3__card--deutsch  { --c: #ef4444; }
+    .c3__card--englisch { --c: #fbbf24; }
+    .c3__icon  { display:flex; align-items:center; justify-content:center; color: var(--c); }
+    .c2__name  { font-size: 15px; font-weight: 700; color: #1a1310; font-family: 'Kalam', cursive; }
+    .c2__sub   { font-size: 11px; color: #7a6e5f; }
+    .c2__arrow { margin-left: auto; font-size: 14px; color: var(--c); }
+
+    /* ============================================================
+       KONZEPT 3 — PAPIERMOSAIK
+    ============================================================ */
+    .c3 {
+      background: #f2ede4;
+      background-image: linear-gradient(rgba(180,160,120,0.15) 1px, transparent 1px);
+      background-size: 100% 28px;
+      padding: 28px 20px 32px 60px;
+      position: relative;
+      font-family: 'Nunito', sans-serif;
+    }
+    .c3::before {
+      content: '';
+      position: absolute; left: 44px; top: 0; bottom: 0;
+      width: 2px; background: rgba(220,100,80,0.2);
+    }
+    .c3__title {
+      font-family: 'Kalam', cursive;
+      font-size: 22px; font-weight: 700; color: #1a1310;
+      margin-bottom: 20px;
+    }
+    .c3__board { display: flex; flex-wrap: wrap; gap: 16px; }
+    .c3__card {
+      width: 130px; height: 130px;
+      background: white;
+      border-radius: 2px;
+      padding: 18px 10px 14px;
+      box-shadow: 1px 3px 7px rgba(0,0,0,0.11);
+      position: relative;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px;
+    }
+    .c3__card:nth-child(1) { transform: rotate(-1.5deg); }
+    .c3__card:nth-child(2) { transform: rotate(0.8deg);  background: #fffef5; }
+    .c3__card:nth-child(3) { transform: rotate(-0.5deg); background: #f7fff7; }
+    .c3__card:nth-child(4) { transform: rotate(1.2deg);  background: #f5f8ff; }
+    /* Klebeband */
+    .c3__card::before {
+      content: '';
+      position: absolute; top: -9px; left: 50%; transform: translateX(-50%);
+      width: 44px; height: 16px; border-radius: 2px; opacity: 0.72;
+      z-index: 2;
+    }
+    .c3__card:nth-child(1)::before { background: rgba(239,68,68,0.35);   transform: translateX(-50%) rotate(-2deg); }
+    .c3__card:nth-child(2)::before { background: rgba(251,191,36,0.4);   transform: translateX(-50%) rotate(1deg); }
+    .c3__card:nth-child(3)::before { background: rgba(99,102,241,0.35);  transform: translateX(-50%) rotate(-0.5deg); }
+    .c3__card:nth-child(4)::before { background: rgba(16,185,129,0.35);  transform: translateX(-50%) rotate(2deg); }
+    .c3__stripe {
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 4px; border-radius: 2px 2px 0 0;
+    }
+    .c3__card--mathe    .c3__stripe { background: #6366f1; }
+    .c3__card--chemie   .c3__stripe { background: #10b981; }
+    .c3__card--deutsch  .c3__stripe { background: #ef4444; }
+    .c3__card--englisch .c3__stripe { background: #f59e0b; }
+    .c3__name  { font-family: 'Kalam', cursive; font-size: 17px; font-weight: 700; color: #1a1310; }
+    .c3__chips { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; }
+    .c3__chip  { font-size: 9px; padding: 1px 5px; border-radius: 999px; background: rgba(0,0,0,0.07); color: #666; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Lernzentrum – Design-Entwürfe</h1>
+    <p class="sub">B (Desktop) und C (Mobil) — gleicher Papierton, zwei Layouts.</p>
+
+    <div class="compare">
+
+      <!-- ---- B: Notizbuch ---- -->
+      <div>
+        <div class="col-label">B · Notizbuch — Mobil</div>
+        <div class="col-desc">Linierter Hintergrund, rote Marginallinie, weiße Karteikarten mit farbigem linkem Rand. Ruhig, klar, schulheft-nah.</div>
+        <div class="preview preview--tall">
+          <div class="c2">
+            <div class="c2__header">
+              <svg viewBox="0 0 64 64" width="26" height="26" style="flex-shrink:0"><defs><linearGradient id="fb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs><path d="M7.25 29 L1.25 24" fill="none" stroke="url(#fb)" stroke-width="3.5" stroke-linecap="round"/><path d="M56.75 29 L62.75 24" fill="none" stroke="url(#fb)" stroke-width="3.5" stroke-linecap="round"/><path d="M29 31 Q32 27 35 31" fill="none" stroke="url(#fb)" stroke-width="3.5" stroke-linecap="round"/><circle cx="18.25" cy="33" r="11.5" fill="#fff"/><circle cx="45.75" cy="33" r="11.5" fill="#fff"/><circle cx="20.25" cy="34" r="5.8" fill="#1e293b"/><circle cx="43.75" cy="34" r="5.8" fill="#1e293b"/><circle cx="22.45" cy="31.5" r="2.2" fill="#fff"/><circle cx="45.95" cy="31.5" r="2.2" fill="#fff"/><circle cx="18.75" cy="36" r="1.1" fill="#fff"/><circle cx="42.25" cy="36" r="1.1" fill="#fff"/><circle cx="18.25" cy="33" r="12" fill="none" stroke="url(#fb)" stroke-width="3.5"/><circle cx="45.75" cy="33" r="12" fill="none" stroke="url(#fb)" stroke-width="3.5"/></svg>
+              <span class="c2__title">Fach</span>
+            </div>
+            <div class="c2__cards">
+              <div class="c2__card c2__card--mathe">
+                <span class="c2__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="22" height="22" fill="currentColor" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"><line x1="6" y1="13" x2="20" y2="13" fill="none"/><line x1="13" y1="6" x2="13" y2="20" fill="none"/><line x1="28" y1="13" x2="42" y2="13" fill="none"/><line x1="8" y1="30" x2="18" y2="40" fill="none"/><line x1="18" y1="30" x2="8" y2="40" fill="none"/><line x1="28" y1="35" x2="42" y2="35" fill="none"/><circle cx="35" cy="29" r="2.4" stroke="none"/><circle cx="35" cy="41" r="2.4" stroke="none"/></svg></span>
+                <div><div class="c2__name">Mathe</div></div>
+                <span class="c2__arrow">→</span>
+              </div>
+              <div class="c2__card c2__card--chemie">
+                <span class="c2__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5"/><path d="M10 3v5.5L4.7 18.6A1.6 1.6 0 0 0 6.1 21h11.8a1.6 1.6 0 0 0 1.4-2.4L14 8.5V3"/><circle cx="11.3" cy="11" r="0.9" fill="currentColor" stroke="none"/><circle cx="12.6" cy="14" r="1" fill="currentColor" stroke="none"/><circle cx="11" cy="4.6" r="0.8" fill="currentColor" stroke="none"/><circle cx="13" cy="2" r="0.8" fill="currentColor" stroke="none"/></svg></span>
+                <div><div class="c2__name">Chemie</div></div>
+                <span class="c2__arrow">→</span>
+              </div>
+              <div class="c2__card c2__card--deutsch">
+                <span class="c2__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C10.4 4.8 8.2 4 6 4H3v13h3c2.2 0 4.4.8 6 2"/><path d="M12 6c1.6-1.2 3.8-2 6-2h3v13h-3c-2.2 0-4.4.8-6 2"/><path d="M12 6v13"/></svg></span>
+                <div><div class="c2__name">Deutsch</div></div>
+                <span class="c2__arrow">→</span>
+              </div>
+              <div class="c2__card c2__card--englisch">
+                <span class="c2__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H9l-4 3v-3H4a1.5 1.5 0 0 1-1.5-1.5V6A1.5 1.5 0 0 1 4 4.5z"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="12.5" x2="13" y2="12.5"/></svg></span>
+                <div><div class="c2__name">Englisch</div></div>
+                <span class="c2__arrow">→</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---- C: Papiermosaik ---- -->
+      <div>
+        <div class="col-label">C · Papiermosaik — Desktop</div>
+        <div class="col-desc">Cremefarbener Hintergrund, Karten als aufgeklebte Papierzettel mit Klebeband-Streifen und farbigem Kopfbalken. Verbindet beides.</div>
+        <div class="preview">
+          <div class="c3">
+            <div class="c3__title" style="display:flex;align-items:center;gap:8px"><svg viewBox="0 0 64 64" width="28" height="28" style="flex-shrink:0"><defs><linearGradient id="fc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs><path d="M7.25 29 L1.25 24" fill="none" stroke="url(#fc)" stroke-width="3.5" stroke-linecap="round"/><path d="M56.75 29 L62.75 24" fill="none" stroke="url(#fc)" stroke-width="3.5" stroke-linecap="round"/><path d="M29 31 Q32 27 35 31" fill="none" stroke="url(#fc)" stroke-width="3.5" stroke-linecap="round"/><circle cx="18.25" cy="33" r="11.5" fill="#fff"/><circle cx="45.75" cy="33" r="11.5" fill="#fff"/><circle cx="20.25" cy="34" r="5.8" fill="#1e293b"/><circle cx="43.75" cy="34" r="5.8" fill="#1e293b"/><circle cx="22.45" cy="31.5" r="2.2" fill="#fff"/><circle cx="45.95" cy="31.5" r="2.2" fill="#fff"/><circle cx="18.75" cy="36" r="1.1" fill="#fff"/><circle cx="42.25" cy="36" r="1.1" fill="#fff"/><circle cx="18.25" cy="33" r="12" fill="none" stroke="url(#fc)" stroke-width="3.5"/><circle cx="45.75" cy="33" r="12" fill="none" stroke="url(#fc)" stroke-width="3.5"/></svg>Fach</div>
+
+            <div class="c3__board">
+              <div class="c3__card c3__card--mathe">
+                <div class="c3__stripe"></div>
+                <div class="c3__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="28" height="28" fill="currentColor" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"><line x1="6" y1="13" x2="20" y2="13" fill="none"/><line x1="13" y1="6" x2="13" y2="20" fill="none"/><line x1="28" y1="13" x2="42" y2="13" fill="none"/><line x1="8" y1="30" x2="18" y2="40" fill="none"/><line x1="18" y1="30" x2="8" y2="40" fill="none"/><line x1="28" y1="35" x2="42" y2="35" fill="none"/><circle cx="35" cy="29" r="2.4" stroke="none"/><circle cx="35" cy="41" r="2.4" stroke="none"/></svg></div>
+                <div class="c3__name">Mathe</div>
+              </div>
+              <div class="c3__card c3__card--chemie">
+                <div class="c3__stripe"></div>
+                <div class="c3__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5"/><path d="M10 3v5.5L4.7 18.6A1.6 1.6 0 0 0 6.1 21h11.8a1.6 1.6 0 0 0 1.4-2.4L14 8.5V3"/><circle cx="11.3" cy="11" r="0.9" fill="currentColor" stroke="none"/><circle cx="12.6" cy="14" r="1" fill="currentColor" stroke="none"/><circle cx="11" cy="4.6" r="0.8" fill="currentColor" stroke="none"/><circle cx="13" cy="2" r="0.8" fill="currentColor" stroke="none"/></svg></div>
+                <div class="c3__name">Chemie</div>
+              </div>
+              <div class="c3__card c3__card--deutsch">
+                <div class="c3__stripe"></div>
+                <div class="c3__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C10.4 4.8 8.2 4 6 4H3v13h3c2.2 0 4.4.8 6 2"/><path d="M12 6c1.6-1.2 3.8-2 6-2h3v13h-3c-2.2 0-4.4.8-6 2"/><path d="M12 6v13"/></svg></div>
+                <div class="c3__name">Deutsch</div>
+              </div>
+              <div class="c3__card c3__card--englisch">
+                <div class="c3__stripe"></div>
+                <div class="c3__icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H9l-4 3v-3H4a1.5 1.5 0 0 1-1.5-1.5V6A1.5 1.5 0 0 1 4 4.5z"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="12.5" x2="13" y2="12.5"/></svg></div>
+                <div class="c3__name">Englisch</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

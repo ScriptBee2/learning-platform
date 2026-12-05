@@ -92,3 +92,8 @@
   overflow-x: auto;
 }
 .quiz__prompt .katex { font-size: 1em; }
+
+/* Text-Aufgaben (Sprachen): dünner Grundtext, fette Markierung — statt dick-auf-dick.
+   Greift nur bei Prompts mit <b>; Mathe-Prompts (KaTeX, kein <b>) bleiben unberührt. */
+.quiz__prompt:has(b) { font-weight: 400; }
+.quiz__prompt b { font-weight: 700; }

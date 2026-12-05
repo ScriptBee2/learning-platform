@@ -51,7 +51,8 @@ export async function renderThema(session, modulId) {
   if (withSidebar) initSidebar(document.getElementById("sidebar"), document.querySelector(".sidebar__toggle"));
   initExplainer(t, session.mascot, closeDialogs);
 
-  const sections = content.regelkarten?.sections ?? [];
+  const mainTyp = modul.typen.find(entry => entry.slot === "main")?.typ;
+  const sections = content[mainTyp]?.sections ?? [];
   const math = createMath(lang);
   for (const entry of modul.typen) {
     const ctx = { t, modul, typ: entry, sections, math, mascot: session.mascot };

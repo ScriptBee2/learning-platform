@@ -1,0 +1,166 @@
+{
+  "tasks": [
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "Der <b>Hund</b> bellt laut.<br>Welche Wortart ist <b>Hund</b>?",
+      "note": "Steht ein Artikel (der/die/das) davor? Dann ist es ein Nomen.",
+      "ergebnisHtml": "Nomen",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p>Vor <b>Hund</b> steht <b>der</b> – ein Artikel. Nur vor einem Nomen steht ein Artikel.</p><p>Also ist <b>Hund</b> ein <b>Nomen</b> (Namenwort).</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "Die Kinder <b>spielen</b> im Garten.<br>Welche Wortart ist <b>spielen</b>?",
+      "note": "Was tun die Kinder? Ein Tunwort ist ein Verb.",
+      "ergebnisHtml": "Verb",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>spielen</b> sagt, was die Kinder <b>tun</b>. Ein Tunwort ist ein <b>Verb</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "Das Auto ist <b>schnell</b>.<br>Welche Wortart ist <b>schnell</b>?",
+      "note": "Wie ist das Auto? Ein Wiewort ist ein Adjektiv.",
+      "ergebnisHtml": "Adjektiv",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>schnell</b> sagt, <b>wie</b> das Auto ist. Du kannst es steigern: schnell – schneller. Ein Wiewort ist ein <b>Adjektiv</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "<b>Die</b> Blume blüht.<br>Welche Wortart ist <b>Die</b>?",
+      "note": "Was steht direkt vor dem Nomen? Der Begleiter ist der Artikel.",
+      "ergebnisHtml": "Artikel",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>Die</b> steht direkt vor dem Nomen <b>Blume</b> und begleitet es. Ein Begleiter ist ein <b>Artikel</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "Der Ball liegt <b>unter</b> dem Tisch.<br>Welche Wortart ist <b>unter</b>?",
+      "note": "Wo liegt der Ball? Das Verhältniswort ist die Präposition.",
+      "ergebnisHtml": "Präposition",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>unter</b> sagt, <b>wo</b> der Ball liegt. Ein Verhältniswort ist eine <b>Präposition</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "<b>Er</b> lacht laut.<br>Welche Wortart ist <b>Er</b>?",
+      "note": "Welches Wort steht für einen Namen? Ein Fürwort ist ein Pronomen.",
+      "ergebnisHtml": "Pronomen",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>Er</b> steht für einen Namen (z. B. Tom). Ein Fürwort ist ein <b>Pronomen</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "Die <b>schnellen</b> Autos fahren vorbei.<br>Welche Wortart ist <b>schnellen</b>?",
+      "note": "Es ist angepasst, bleibt aber ein Wiewort.",
+      "ergebnisHtml": "Adjektiv",
+      "solution": [
+        { "title": "Lass dich nicht täuschen", "text": "<p><b>schnellen</b> hat eine andere Endung, weil es zum Nomen passt. Es sagt aber weiter, <b>wie</b> die Autos sind – ein <b>Adjektiv</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "Wir <b>fahren</b> morgen nach Hause.<br>Welche Wortart ist <b>fahren</b>?",
+      "note": "Was tun wir? Egal in welcher Form – ein Tunwort.",
+      "ergebnisHtml": "Verb",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>fahren</b> sagt, was wir <b>tun</b>. Ein Tunwort ist ein <b>Verb</b>, auch in der Personalform.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "<b>Mein</b> Bruder kommt später.<br>Welche Wortart ist <b>Mein</b>?",
+      "note": "Es zeigt, wem etwas gehört, und steht für einen Namen.",
+      "ergebnisHtml": "Pronomen",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>Mein</b> ist ein besitzanzeigendes Fürwort (wem gehört der Bruder?). Fürwörter sind <b>Pronomen</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "Die Katze sitzt <b>auf</b> dem Dach.<br>Welche Wortart ist <b>auf</b>?",
+      "note": "Wo sitzt die Katze?",
+      "ergebnisHtml": "Präposition",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>auf</b> zeigt das Verhältnis zwischen Katze und Dach (wo?). Ein Verhältniswort ist eine <b>Präposition</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "qHtml": "Das <b>Laufen</b> macht mir Spaß.<br>Welche Wortart ist <b>Laufen</b>?",
+      "note": "Achtung: Vor dem Wort steht <b>das</b>.",
+      "ergebnisHtml": "Nomen",
+      "solution": [
+        { "title": "Vorsicht, Falle", "text": "<p>„laufen\" ist normalerweise ein Verb. Hier steht aber <b>das</b> davor und es wird großgeschrieben.</p>" },
+        { "title": "Die Regel", "text": "<p>Mit einem Artikel davor wird ein Verb zum <b>Nomen</b> (Namenwort): <b>das Laufen</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "qHtml": "Sie <b>laufen</b> jeden Morgen.<br>Welche Wortart ist <b>laufen</b>?",
+      "note": "Kein Artikel davor, es beschreibt eine Tätigkeit.",
+      "ergebnisHtml": "Verb",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p>Hier steht <b>kein</b> Artikel davor und <b>laufen</b> sagt, was sie <b>tun</b>. Also ist es ein <b>Verb</b>.</p><p>Vergleich: <i>das Laufen</i> (Nomen) – <i>sie laufen</i> (Verb).</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "qHtml": "Heute ist es <b>kalt</b>.<br>Welche Wortart ist <b>kalt</b>?",
+      "note": "Wie ist es heute?",
+      "ergebnisHtml": "Adjektiv",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>kalt</b> sagt, <b>wie</b> es ist, und lässt sich steigern: kalt – kälter. Ein Wiewort ist ein <b>Adjektiv</b> – auch ohne Nomen direkt daneben.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "Wir gehen <b>heute</b> ins Kino.<br>Welche Wortart ist <b>heute</b>?",
+      "note": "Wann gehen wir? Ein Umstandswort ist ein Adverb.",
+      "ergebnisHtml": "Adverb",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>heute</b> sagt, <b>wann</b> wir ins Kino gehen. Ein Umstandswort ist ein <b>Adverb</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "Der Hund wartet <b>draußen</b>.<br>Welche Wortart ist <b>draußen</b>?",
+      "note": "Wo wartet der Hund? Ein Umstandswort verändert sich nie.",
+      "ergebnisHtml": "Adverb",
+      "solution": [
+        { "title": "So erkennst du es", "text": "<p><b>draußen</b> sagt, <b>wo</b> der Hund wartet. Du kannst es nicht steigern und nicht anpassen – ein <b>Adverb</b>.</p>" }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "qHtml": "<b>Gestern</b> regnete es stark.<br>Welche Wortart ist <b>Gestern</b>?",
+      "note": "Lass dich vom großen Anfangsbuchstaben nicht täuschen.",
+      "ergebnisHtml": "Adverb",
+      "solution": [
+        { "title": "Vorsicht, Falle", "text": "<p><b>Gestern</b> wird nur großgeschrieben, weil es am <b>Satzanfang</b> steht – es ist kein Nomen.</p>" },
+        { "title": "Die Regel", "text": "<p>Es sagt, <b>wann</b> es geregnet hat. Ein Umstandswort ist ein <b>Adverb</b> (mitten im Satz klein: „Es regnete gestern stark.“).</p>" }
+      ]
+    }
+  ]
+}
