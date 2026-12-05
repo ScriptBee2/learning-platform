@@ -54,7 +54,7 @@ npm run serve        # python3 -m http.server 8087 --bind 0.0.0.0
 Then open http://localhost:8087/?&lt;student-id&gt;. Opening the files directly (`file://`) does not work, because content is loaded with `fetch()`.
 
 ```
-npm test             # needs Node ≥ 22 and Google Chrome (override with CHROME_PATH)
+npm test             # needs Node ≥ 22 and Chrome or Chromium, found automatically (see docs/architektur.md)
 npm run new-profile -- --module mathe-sek2-grundlagen,chemie-sek2-bindungsarten --sprache de
 ```
 

@@ -2,8 +2,8 @@ import { spawn } from "node:child_process";
 import fs from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
+import { findChrome } from "./find-chrome.js";
 
-const CHROME_PATH = process.env.CHROME_PATH ?? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const POLL_MS = 50;
 const DEFAULT_TIMEOUT_MS = 10000;
 
@@ -17,11 +17,19 @@ async function poll(check, timeoutMs, failure) {
   throw new Error(failure());
 }
 
-async function readDebuggingPort(userDataDir) {
+// Resolves with the DevTools port, or rejects as soon as Chrome fails to start or exits.
+function readDebuggingPort(userDataDir, chrome, chromePath) {
+  let stderr = "";
+  chrome.stderr.on("data", chunk => { stderr = (stderr + chunk).slice(-2000); });
+  const failure = reason => new Error(`Chrome did not start (${reason}): ${chromePath}\n${stderr.trim()}`.trim());
+  let died = null;
+  chrome.once("error", error => { died = failure(error.message); });
+  chrome.once("exit", (code, signal) => { died = failure(`exit ${code ?? signal}`); });
   return poll(async () => {
+    if (died) throw died;
     const text = await fs.readFile(path.join(userDataDir, "DevToolsActivePort"), "utf8").catch(() => "");
     return text.split("\n")[0] || null;
-  }, DEFAULT_TIMEOUT_MS, () => `Chrome did not start: ${CHROME_PATH}`);
+  }, DEFAULT_TIMEOUT_MS, () => failure("timeout").message);
 }
 
 function connect(webSocketUrl) {
@@ -115,12 +123,20 @@ function createPage(client) {
 }
 
 export async function launchBrowser() {
+  const chromePath = findChrome();
   const userDataDir = await fs.mkdtemp(path.join(os.tmpdir(), "learning-platform-chrome-"));
-  const chrome = spawn(CHROME_PATH, [
+  const chrome = spawn(chromePath, [
     "--headless=new", "--remote-debugging-port=0", `--user-data-dir=${userDataDir}`,
-    "--no-first-run", "--no-default-browser-check", "--disable-extensions", "--window-size=1366,900", "about:blank"
-  ], { stdio: "ignore" });
-  const port = await readDebuggingPort(userDataDir);
+    "--no-first-run", "--no-default-browser-check", "--disable-extensions", "--window-size=1366,900",
+    // Containers and CI on Linux usually lack the namespaces Chrome's sandbox needs; the tests only load this repo.
+    ...(process.platform === "linux" ? ["--no-sandbox"] : []),
+    "about:blank"
+  ], { stdio: ["ignore", "ignore", "pipe"] });
+  const port = await readDebuggingPort(userDataDir, chrome, chromePath).catch(async error => {
+    chrome.kill();
+    await fs.rm(userDataDir, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 });
+    throw error;
+  });
   const targets = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json();
   const client = await connect(targets.find(target => target.type === "page").webSocketDebuggerUrl);
   await Promise.all(["Page.enable", "Runtime.enable", "Log.enable"].map(method => client.send(method)));

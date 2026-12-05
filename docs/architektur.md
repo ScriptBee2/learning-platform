@@ -97,8 +97,8 @@ Engines: `regelkarten`, `lernkarten`, `uebungen`, `spiele`, `tipps`; dazu der Er
 
 ## Tests
 
-`npm test` (Node ≥ 22, Chrome; anderer Pfad über `CHROME_PATH`):
+`npm test` (Node ≥ 22 und Chrome oder Chromium). Läuft von überall: Pfade hängen nie davon ab, wo das Repo liegt. Den Browser sucht `tests/harness/find-chrome.js` in dieser Reihenfolge: `CHROME_PATH`, übliche Installationsorte (macOS, Linux, Windows; auch Edge), Programme im `PATH`, der Browser-Cache von Playwright (`npx playwright install chromium`, auch mit `PLAYWRIGHT_BROWSERS_PATH`). Unter Linux startet Chrome mit `--no-sandbox`, damit es auch in Containern und CI läuft. Ohne Browser schlagen nur die Seiten-Tests fehl, sofort und mit Hinweis, was zu tun ist.
 
-- `tests/unit/`: reine Logik aus `js/core/` und `tools/`.
+- `tests/unit/`: reine Logik aus `js/core/`, `tools/` und der Browser-Suche des Test-Harness.
 - `tests/integration/data.test.js`: Katalog, Inhalte, Profile und Oberflächentexte passen zusammen (bei Entwürfen nur vorhandene Inhaltsdateien).
 - `tests/integration/pages.test.js`: echte Seiten in Headless-Chrome über einen eigenen Testserver mit Profilen aus `tests/fixtures/profiles/`. Die Fächer kommen aus dem Katalog, eine feste Liste gibt es nicht; die Spiele werden auch beim Abbrechen geprüft.
