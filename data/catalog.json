@@ -121,7 +121,7 @@
       "text": { "de": "Grundlagen Englisch für die Oberschule, Klasse 5", "en": "English basics for secondary school, year 5" },
       "accent": "blue",
       "icon": "assets/icons/englisch.svg",
-      "draft": false,
+      "draft": true,
       "sprachen": ["de"],
       "typen": [
         { "typ": "regelkarten", "slot": "main" },

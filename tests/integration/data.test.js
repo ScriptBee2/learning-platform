@@ -17,6 +17,8 @@ const repoFile = relative => path.join(REPO_ROOT, relative);
 const readJson = relative => JSON.parse(fs.readFileSync(repoFile(relative), "utf8"));
 const exists = relative => fs.existsSync(repoFile(relative));
 const catalog = readJson("data/catalog.json");
+// A draft may still lack content files; a published module needs all of them.
+const hasContent = (modul, name, lang) => !modul.draft || exists(contentPath(modul, name, lang));
 
 test("every module ID is derived from fach, stufe and thema and is unique", () => {
   const ids = catalog.module.map(modul => modul.id);
@@ -35,11 +37,13 @@ test("every module belongs to a known fach and uses only known typen and slots",
   }
 });
 
-test("every content file exists and parses in each of the module's languages", () => {
+test("every content file of a published module exists, and every existing one parses, in each of the module's languages", () => {
   for (const modul of catalog.module) {
     assert.ok(modul.sprachen.every(lang => catalog.sprachen.includes(lang)), modul.id);
     for (const name of contentNames(modul)) {
-      for (const lang of modul.sprachen) readJson(contentPath(modul, name, lang));
+      for (const lang of modul.sprachen) {
+        if (hasContent(modul, name, lang)) readJson(contentPath(modul, name, lang));
+      }
     }
   }
   for (const lang of catalog.start.sprachen) readJson(`data/content/start/tipps.${lang}.json`);
@@ -47,7 +51,7 @@ test("every content file exists and parses in each of the module's languages", (
 
 test("every flashcard without its own accent names a rule card section of its module", () => {
   for (const modul of catalog.module.filter(candidate => contentNames(candidate).includes("lernkarten"))) {
-    for (const lang of modul.sprachen) {
+    for (const lang of modul.sprachen.filter(lang => hasContent(modul, "regelkarten", lang) && hasContent(modul, "lernkarten", lang))) {
       const sectionIds = readJson(contentPath(modul, "regelkarten", lang)).sections.map(section => section.id);
       for (const card of readJson(contentPath(modul, "lernkarten", lang)).cards) {
         assert.ok(card.accent || sectionIds.includes(card.section), `${modul.id}: ${card.front}`);
@@ -58,7 +62,7 @@ test("every flashcard without its own accent names a rule card section of its mo
 
 test("every game file names playable or announced games and at least two word classes with words", () => {
   for (const modul of catalog.module.filter(candidate => contentNames(candidate).includes("spiele"))) {
-    for (const lang of modul.sprachen) {
+    for (const lang of modul.sprachen.filter(lang => hasContent(modul, "spiele", lang))) {
       const { spiele, arten } = readJson(contentPath(modul, "spiele", lang));
       const ids = spiele.map(spiel => spiel.id);
       assert.equal(new Set(ids).size, ids.length, `${modul.id}: game IDs are unique`);

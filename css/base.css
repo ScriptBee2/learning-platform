@@ -258,6 +258,8 @@ strong { color: var(--text-strong); font-weight: 700; }
 .back:hover { transform: translateX(-3px); }
 .home { transition: transform var(--t-fast); }
 .home svg { width: 44px; height: 44px; display: block; }
+/* optisch zentrieren: Das Haus hat sein Gewicht unten (schwerer Körper, leichtes Dach) und wirkt neben dem Pfeil sonst zu tief */
+.home svg { translate: 0 -1.5px; }
 .home:hover { transform: scale(1.08); }
 /* Zeichnung der Holzschilder (js/page/back-arrow.js) */
 .wood { stroke: var(--ink); }
