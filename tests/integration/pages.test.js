@@ -32,8 +32,11 @@ before(async () => {
 });
 
 after(async () => {
-  await browser.close();
-  await server.close();
+  try {
+    await browser.close();
+  } finally {
+    await server.close();
+  }
 });
 
 async function visit(pathAndQuery, readyExpression) {
@@ -297,5 +300,51 @@ test("a custom page in another language than the interface loads the mascot libr
   await page.click("#quizBtn");
   assert.equal(await page.evaluate("document.querySelectorAll('script[src*=\"nacho.js\"]').length"), 1);
   assert.equal(await page.evaluate("document.querySelectorAll('link[href*=\"nacho.css\"]').length"), 1);
+  assertNoErrors();
+});
+
+const GAMES_PAGE = "html/page.html?view=thema&modul=deutsch-os-kl5-grundlagen&id=" + TEACHER;
+const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+const count = selector => page.evaluate(`document.querySelectorAll(${JSON.stringify(selector)}).length`);
+
+async function openGame(id) {
+  await page.click("#spielOpen");
+  assert.equal(await isShown("#spielChoose"), true);
+  await page.click(`.spiel-postit[data-spiel="${id}"]`);
+  assert.equal(await isShown("#spielChoose"), false);
+}
+
+test("word catching stops for good when it is closed during the intro or cancelled mid-round", async () => {
+  await visit(GAMES_PAGE, "document.getElementById('spielOpen')");
+  await openGame("wortfangen");
+  assert.equal(await isShown("#spielGame"), true);
+  await page.click("#spielStart");
+  assert.equal(await count(".spiel-intro__art"), 1);
+  await page.click("#spielClose");
+  await pause(3200);
+  assert.equal(await count(".spiel-word"), 0, "no round starts after closing during the intro");
+
+  await openGame("wortfangen");
+  await page.click("#spielStart");
+  await page.waitFor("document.querySelector('.spiel-word')");
+  await page.click("#spielAbbr");
+  assert.equal(await count("#spielAgain"), 1);
+  await pause(1500);
+  assert.equal(await count(".spiel-word"), 0, "no words rise after cancelling");
+  assertNoErrors();
+});
+
+test("the word race stays on the cancel screen when cancelled right after an answer", async () => {
+  await visit(GAMES_PAGE, "document.getElementById('spielOpen')");
+  await openGame("wortrennen");
+  assert.equal(await isShown("#spielRennen"), true);
+  await page.click("#rStartBtn");
+  assert.deepEqual(await texts("#rennenNo"), ["1 / 10"]);
+  await page.click(".spiel-race-opt");
+  await page.click("#rennenAbbr");
+  await pause(1500);
+  assert.equal(await count("#rAgain"), 1, "the cancel screen is still shown");
+  assert.equal(await isShown("#rennenHurdle"), false);
+  assert.deepEqual(await texts("#rennenNo"), ["1 / 10"], "no further hurdle came");
   assertNoErrors();
 });

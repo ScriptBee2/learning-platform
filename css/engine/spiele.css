@@ -1,5 +1,17 @@
 /* Engine „spiele" – Wortarten-Spiele. Tokens aus base.css, nur Spiel-Eigenes hier. */
 
+/* Szenenfarben des Wörter-Rennens (Himmel, Hürde) */
+:root {
+  --race-sky-top:     #bfe3f5;
+  --race-sky-mid:     #dff1f8;
+  --race-sky-ground:  #eaf6ee;
+  --hurdle-ink:        #102a38;
+  --hurdle-paper:      #ffffff;
+  --hurdle-shade:      #e2e8f0;
+  --hurdle-band:       #84cc16;
+  --hurdle-band-light: #a3e635;
+}
+
 /* ===== Panel-Knopf im Sidemenü ===== */
 .spiel-panel__btn::before { content: "🎮 "; }
 
@@ -155,7 +167,7 @@
   position: relative; overflow: hidden;
   height: 260px; border: 1px solid var(--border-strong); border-radius: var(--r-lg);
   box-shadow: inset 0 2px 14px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(180deg, #bfe3f5 0%, #dff1f8 55%, #eaf6ee 100%);
+  background: linear-gradient(180deg, var(--race-sky-top) 0%, var(--race-sky-mid) 55%, var(--race-sky-ground) 100%);
 }
 .spiel-scene-layer { position: absolute; left: 0; right: 0; }
 
@@ -196,6 +208,15 @@
 /* Hürde = ein Wort */
 .spiel-hurdle { position: absolute; bottom: 6px; left: 106%; z-index: 1; transform-origin: bottom center; }
 .spiel-hurdle__svg { width: 128px; height: auto; display: block; }
+.spiel-hurdle__bubble { fill: var(--hurdle-paper); stroke: var(--hurdle-ink); }
+.spiel-hurdle__word { fill: var(--hurdle-ink); font-family: var(--font); }
+.spiel-hurdle__shadow { fill: var(--hurdle-ink); opacity: .14; }
+.spiel-hurdle__frame { stroke: var(--hurdle-ink); }
+.spiel-hurdle__paper { fill: var(--hurdle-paper); }
+.spiel-hurdle__shade { fill: var(--hurdle-shade); }
+.spiel-hurdle__band { fill: var(--hurdle-band); }
+.spiel-hurdle__band-light { fill: var(--hurdle-band-light); }
+.spiel-hurdle__line { fill: none; }
 .spiel-hurdle--down { transition: transform .35s ease; transform: rotate(72deg); }
 
 /* Zuordnen */

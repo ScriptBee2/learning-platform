@@ -134,7 +134,8 @@ export async function launchBrowser() {
         chrome.kill();
         await exited;
       }
-      await fs.rm(userDataDir, { recursive: true, force: true });
+      // Chrome's helper processes may still write to the profile for a moment after exit.
+      await fs.rm(userDataDir, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 });
     }
   };
 }

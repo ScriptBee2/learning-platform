@@ -5,6 +5,7 @@ import path from "node:path";
 import { REPO_ROOT } from "../harness/static-server.js";
 import { modulId, contentPath, contentNames, CUSTOM_TYP } from "../../js/core/catalog.js";
 import { ENGINES } from "../../js/engine/registry.js";
+import { GAMES } from "../../js/engine/spiele.js";
 import { PROFILE_ID_PATTERN } from "../../js/core/profile.js";
 import { ELEMENTS, CATEGORY_KEYS } from "../../js/chemie/elements.js";
 import { LANGUAGE_MACROS } from "../../js/core/math.js";
@@ -50,6 +51,25 @@ test("every flashcard without its own accent names a rule card section of its mo
       const sectionIds = readJson(contentPath(modul, "regelkarten", lang)).sections.map(section => section.id);
       for (const card of readJson(contentPath(modul, "lernkarten", lang)).cards) {
         assert.ok(card.accent || sectionIds.includes(card.section), `${modul.id}: ${card.front}`);
+      }
+    }
+  }
+});
+
+test("every game file names playable or announced games and at least two word classes with words", () => {
+  for (const modul of catalog.module.filter(candidate => contentNames(candidate).includes("spiele"))) {
+    for (const lang of modul.sprachen) {
+      const { spiele, arten } = readJson(contentPath(modul, "spiele", lang));
+      const ids = spiele.map(spiel => spiel.id);
+      assert.equal(new Set(ids).size, ids.length, `${modul.id}: game IDs are unique`);
+      for (const spiel of spiele) {
+        assert.ok(spiel.soon || Object.hasOwn(GAMES, spiel.id), `${modul.id}: no game ${spiel.id}, mark it "soon"`);
+        for (const key of ["titel", "icon", "accent"]) assert.ok(spiel[key], `${modul.id}: ${spiel.id}.${key}`);
+      }
+      assert.ok(Object.keys(arten).length >= 2, `${modul.id}: games need at least two word classes`);
+      for (const [key, art] of Object.entries(arten)) {
+        for (const field of ["label", "hint", "accent"]) assert.ok(art[field], `${modul.id}: ${key}.${field}`);
+        assert.ok(art.words.length > 0, `${modul.id}: ${key} has words`);
       }
     }
   }
