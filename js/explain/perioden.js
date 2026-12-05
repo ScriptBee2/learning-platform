@@ -2,9 +2,6 @@ import { register } from "../engine/explainer.js";
 import { chemieWerkzeug, prepareChemie } from "../chemie/zeichnen.js";
 import { ELEMENTS } from "../chemie/elements.js";
 
-function catColor(cat) {
-  return getComputedStyle(document.documentElement).getPropertyValue("--c-" + cat).trim() || "#94a3b8";
-}
 const SLOTS = [-90, 0, 90, 180, -45, 45, 135, 225];
 
 const ALKALI = [
@@ -14,7 +11,7 @@ const ALKALI = [
 ];
 const ALKALI_Y = 140;
 function makeAlkali(D, a) {
-  return D.makeAtom(a.x, ALKALI_Y, { sym: D.atomLabel(a.sym), color: catColor("alkali"), shells: a.shells, labelR: 76 });
+  return D.makeAtom(a.x, ALKALI_Y, { sym: D.atomLabel(a.sym), tone: "alkali", shells: a.shells, labelR: 76 });
 }
 
 const SCENES = [
@@ -69,7 +66,7 @@ const SCENES = [
       const cells = row.map(function (e, i) {
         const g = D.el("g", { class: "pt", "data-cat": e.cat, transform: "translate(" + (x0 + i * (w + gap)) + " " + y0 + ")" });
         D.el("rect", { width: w, height: w, rx: 7 }, g);
-        D.txt(e.sym, { x: w / 2, y: w / 2 + 1, class: "pt-sym", style: "font-size: 16px" }, g);
+        D.txt(e.sym, { x: w / 2, y: w / 2 + 1, class: "pt-sym pt-sym--lg" }, g);
         D.txt(ROM[i], { x: w / 2, y: w + 14, class: "pt-label" }, g);
         return g;
       });
@@ -78,7 +75,7 @@ const SCENES = [
         const e = row[k - 1];
         cells.forEach(function (g, i) { g.classList.toggle("on", i < k - 1); g.classList.toggle("hot", i === k - 1); });
         if (A) A.g.remove();
-        A = D.makeAtom(300, 172, { sym: D.atomLabel(e.sym), color: catColor(e.cat),
+        A = D.makeAtom(300, 172, { sym: D.atomLabel(e.sym), tone: e.cat,
           shells: [{ n: 2 }, { n: k, angles: SLOTS.slice(0, k) }] });
         if (k === 1) await D.buildAtom(A, true);
         else {
@@ -122,16 +119,16 @@ const SCENES = [
       const rowY = T.y0 + 2 * T.pitch + T.cell / 2 + 1;
       const colX = cl.x + T.cell / 2;
       T.mark(function (c) { return c.period === 3; }, "row");
-      await D.fadeIn(D.txt(D.t("period", { n: 3 }), { class: "note small", x: T.x0 - 10, y: rowY, style: "fill: var(--pt-row); text-anchor: end; dominant-baseline: central", opacity: 0 }));
+      await D.fadeIn(D.txt(D.t("period", { n: 3 }), { class: "note small text-row text-end", x: T.x0 - 10, y: rowY, "dominant-baseline": "central", opacity: 0 }));
       await D.wait(500);
       T.mark(function (c) { return c.group === 17; }, "col");
-      await D.fadeIn(D.txt(D.t("mainGroup", { group: "VII" }), { class: "note small", x: colX, y: 14, style: "fill: var(--pt-col)", opacity: 0 }));
+      await D.fadeIn(D.txt(D.t("mainGroup", { group: "VII" }), { class: "note small text-col", x: colX, y: 14, opacity: 0 }));
       await D.wait(600);
-      const A = D.makeAtom(170, 232, { sym: D.atomLabel("Cl"), color: catColor("halogen"), shells: [{ n: 2 }, { n: 8 }, { n: 7 }] });
+      const A = D.makeAtom(170, 232, { sym: D.atomLabel("Cl"), tone: "halogen", shells: [{ n: 2 }, { n: 8 }, { n: 7 }] });
       await D.buildAtom(A, true);
       D.markOuter(A, 2);
-      const l1 = D.txt(D.t("periodShells", { n: 3 }), { class: "note", x: 268, y: 218, style: "fill: var(--pt-row); font-weight: 700; text-anchor: start", opacity: 0 });
-      const l2 = D.txt(D.t("mainGroupOuter", { group: "VII", n: 7 }), { class: "note", x: 268, y: 252, style: "fill: var(--pt-col); font-weight: 700; text-anchor: start", opacity: 0 });
+      const l1 = D.txt(D.t("periodShells", { n: 3 }), { class: "note text-row text-bold text-start", x: 268, y: 218, opacity: 0 });
+      const l2 = D.txt(D.t("mainGroupOuter", { group: "VII", n: 7 }), { class: "note text-col text-bold text-start", x: 268, y: 252, opacity: 0 });
       await D.fadeIn(l1);
       await D.fadeIn(l2);
       D.cheer();

@@ -11,7 +11,7 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
   const back = ease.back;
 
   function makeAtom(x, y, o) {
-    const g = el("g", { transform: "translate(" + x + " " + y + ")" });
+    const g = el("g", { class: "tone-" + o.tone, transform: "translate(" + x + " " + y + ")" });
     const A = { g, x, y, rings: [], es: [], seats: [] };
     o.shells.forEach((s, i) => {
       const r = s.r || SHELL_RADII[i + 1];
@@ -36,10 +36,10 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
       A.seats.push(el("circle", { cx: p[0], cy: p[1], r: 5.5, class: "seat", opacity: 0 }, g));
     });
     const core = el("g", { transform: "scale(0)" }, g);
-    el("circle", { r: 14, fill: o.color }, core);
-    el("circle", { cx: -4.5, cy: -3, r: 1.8, fill: "#1e293b" }, core);
-    el("circle", { cx: 4.5, cy: -3, r: 1.8, fill: "#1e293b" }, core);
-    A.mouth = el("path", { d: "M-4 5 L4 5", fill: "none", stroke: "#1e293b", "stroke-width": 1.8, "stroke-linecap": "round" }, core);
+    el("circle", { r: 14, class: "atom-core" }, core);
+    el("circle", { cx: -4.5, cy: -3, r: 1.8, class: "atom-eye" }, core);
+    el("circle", { cx: 4.5, cy: -3, r: 1.8, class: "atom-eye" }, core);
+    A.mouth = el("path", { d: "M-4 5 L4 5", class: "atom-mouth" }, core);
     A.core = core;
     const labelRadius = o.labelR || A.rings[A.rings.length - 1].r;
     A.sym = txt(o.sym, { class: "sym", y: labelRadius + 28, opacity: 0 }, g);
@@ -133,7 +133,7 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
   function lewis(x, y, sym, n, o = {}) {
     const R = o.R || 34, d = o.d || 8, dotR = o.dot || 5;
     const g = el("g", { transform: "translate(" + x + " " + y + ")" });
-    const symbol = txt(sym, { class: "lsym", style: "font-size: " + (o.size || 44) + "px" }, g);
+    const symbol = txt(sym, { class: "lsym", "font-size": o.size || 44 }, g);
     const L = { g, x, y, R, d, sym: symbol, dots: [] };
     for (let i = 0; i < n; i++) {
       const p = lewisPos(i, n, R, d);

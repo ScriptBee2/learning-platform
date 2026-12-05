@@ -1,0 +1,75 @@
+/* Spiel „Wörter-Fangen": Wörter steigen im Feld auf. Gemeinsames in ../spiele.css. */
+
+/* helles Feld mit Akzent-Verlauf */
+.spiel-field {
+  position: relative; overflow: hidden; isolation: isolate;
+  height: min(58vh, 460px); border: 1px solid var(--border-strong); border-radius: var(--r-lg);
+  background:
+    radial-gradient(120% 70% at 50% 108%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%),
+    radial-gradient(90% 60% at 15% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
+    var(--surface);
+  box-shadow: var(--shadow-inset);
+  transition: background .4s ease;
+}
+
+/* aufsteigende Deko-Blasen (hinter den Wörtern) */
+.spiel-bubbles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.spiel-bubble {
+  position: absolute; bottom: -60px; border-radius: 50%;
+  background:
+    radial-gradient(circle at 32% 26%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.18) 15%, transparent 32%),
+    radial-gradient(circle at 70% 74%, color-mix(in srgb, var(--accent) 22%, #fff), transparent 42%),
+    radial-gradient(circle at 50% 50%, transparent 56%,
+        color-mix(in srgb, var(--accent) 30%, rgba(255, 255, 255, 0.5)) 78%,
+        color-mix(in srgb, var(--accent) 45%, transparent) 92%, transparent 100%);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, rgba(255, 255, 255, 0.7));
+  box-shadow: inset 0 0 12px color-mix(in srgb, var(--accent) 18%, transparent), var(--shadow-sm);
+  opacity: 0; animation: spiel-rise linear infinite;
+}
+@keyframes spiel-rise {
+  0%   { transform: translate(0, 0) scale(.9);         opacity: 0; }
+  12%  { opacity: .75; }
+  50%  { transform: translate(14px, -250px) scale(1.05); }
+  88%  { opacity: .5; }
+  100% { transform: translate(0, -520px) scale(1.2);   opacity: 0; }
+}
+
+/* Rundentimer oben am Feld */
+.spiel-timebar {
+  position: absolute; top: 0; left: 0; height: 6px; width: 100%;
+  background: var(--accent); z-index: 3;
+  box-shadow: 0 0 10px color-mix(in srgb, var(--accent) 60%, transparent);
+}
+
+/* fliegendes Wort = Button (barrierefrei), hinter dem Timebalken (z-index 1) */
+.spiel-word {
+  position: absolute; transform: translate(-50%, -50%); z-index: 1;
+  padding: var(--sp-2) var(--sp-4);
+  border: 1px solid var(--border-strong); border-radius: var(--r-pill);
+  background: var(--surface); color: var(--text-strong);
+  font-family: var(--font); font-size: var(--fs-lg); font-weight: 600;
+  cursor: pointer; white-space: nowrap;
+  box-shadow: var(--shadow-sm);
+  transition: background .12s, border-color .12s, transform .12s, box-shadow .12s;
+}
+.spiel-word:hover { border-color: var(--accent); box-shadow: 0 4px 16px color-mix(in srgb, var(--accent) 40%, transparent); }
+.spiel-word:disabled { pointer-events: none; }
+.spiel-word.spiel-right { transform: translate(-50%, -50%) scale(1.25); }
+.spiel-word.spiel-wrong { transform: translate(-50%, -50%) scale(.85); }
+
+/* Schirm über dem Feld: Start / Intro / Auswertung */
+.spiel-overlay {
+  position: absolute; inset: 0; z-index: 5; padding: var(--sp-6);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  backdrop-filter: blur(2px);
+}
+
+/* Runden-Intro: kurze Erinnerung an die Wortart */
+/* .spiel-screen davor, damit die allgemeinen h2/p-Regeln des Schirms nicht gewinnen */
+.spiel-screen .spiel-intro__art { color: var(--accent); font-size: var(--fs-hero); line-height: 1.1; }
+.spiel-screen .spiel-intro__hint { font-size: var(--fs-xl); color: var(--text); }
+
+@media (prefers-reduced-motion: reduce) {
+  .spiel-bubble { animation: none; display: none; }
+  .spiel-field { transition: none; }
+}

@@ -2,11 +2,18 @@ import { register } from "../engine/explainer.js";
 import { chemieWerkzeug, prepareChemie } from "../chemie/zeichnen.js";
 import { ELEMENTS } from "../chemie/elements.js";
 
-function catColor(cat) {
-  return getComputedStyle(document.documentElement).getPropertyValue("--c-" + cat).trim() || "#94a3b8";
-}
 const SLOTS = [-90, 0, 90, 180, -45, 45, 135, 225];
 const ROM = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
+
+// Beschriftung „n Punkte: … Paare, … einzeln“ – erst ein Punkt pro Seite, dann Paare.
+function dotCount(D, n) {
+  if (n === 1) return D.t("oneDot");
+  if (n === 8) return D.t("dotsFull");
+  const pairs = Math.max(0, n - 4), singles = n - 2 * pairs;
+  if (pairs === 0) return D.t("dotsSingles", { n: n, singles: singles });
+  if (pairs === 1) return D.t("dotsOnePair", { n: n, singles: singles });
+  return D.t("dotsPairs", { n: n, pairs: pairs, singles: singles });
+}
 
 const SIDE = { top: [0, -1], right: [1, 0], bottom: [0, 1], left: [-1, 0] };
 function sideOffsets(side, k, R, d) {
@@ -18,7 +25,7 @@ function latom(D, x, y, sym, spec, o) {
   o = o || {};
   const R = o.R || 30, d = o.d || 8;
   const A = { x: x, y: y, R: R, dots: [], singles: [], pairs: [],
-    sym: D.txt(sym, { class: "lsym", x: x, y: y, style: "font-size: " + (o.size || 38) + "px" }) };
+    sym: D.txt(sym, { class: "lsym", x: x, y: y, "font-size": o.size || 38 }) };
   spec.forEach(function (s) {
     const dots = sideOffsets(s.side, s.kind === "pair" ? 2 : 1, R, d).map(function (off) {
       const c = D.el("circle", { cx: x + off[0], cy: y + off[1], r: 5, class: "e" });
@@ -80,7 +87,7 @@ function cl2(D, y) {
 const SCENES = [
   {
     run: async function (D) {
-      const A = D.makeAtom(300, 150, { sym: D.atomLabel("N"), color: catColor("nichtmetall"),
+      const A = D.makeAtom(300, 150, { sym: D.atomLabel("N"), tone: "nichtmetall",
         shells: [{ n: 2 }, { n: 5, angles: SLOTS.slice(0, 5) }] });
       await D.buildAtom(A);
       D.markOuter(A, 1);
@@ -97,14 +104,14 @@ const SCENES = [
   },
   {
     run: async function (D) {
-      const A = D.makeAtom(300, 160, { sym: "N", color: catColor("nichtmetall"), shells: [{ n: 2 }, { n: 5, angles: SLOTS.slice(0, 5) }] });
+      const A = D.makeAtom(300, 160, { sym: "N", tone: "nichtmetall", shells: [{ n: 2 }, { n: 5, angles: SLOTS.slice(0, 5) }] });
       D.showAll(A);
       D.markOuter(A, 1);
       A.sym.setAttribute("opacity", 0);
       A.rings[0].el.setAttribute("opacity", 0.2);
       A.es[0].forEach(function (e) { e.setAttribute("opacity", 0.2); });
       await D.wait(800);
-      const S = D.txt("N", { class: "lsym", x: 300, y: 160, style: "font-size: 56px", opacity: 0 });
+      const S = D.txt("N", { class: "lsym", x: 300, y: 160, "font-size": 56, opacity: 0 });
       const outer = A.es[1];
       const R = 42, d = 10;
       const from = outer.map(function (e) { return [+e.getAttribute("cx"), +e.getAttribute("cy")]; });

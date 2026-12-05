@@ -10,18 +10,15 @@ function line(D, y, str, o) {
   if (o.anchor) attrs["text-anchor"] = o.anchor;
   if (o.role === "result") {
     attrs.class = "num-result";
-    if (o.size) attrs.style = "font-size:" + o.size + "px";
+    if (o.size) attrs.style = "--fs: " + o.size + "px";
   } else {
-    attrs.class = "num-step";
-    var st = "font-size:" + (o.size || 28) + "px;";
-    if (o.role === "accent") st += "fill:var(--accent);font-weight:800;";
-    attrs.style = st;
+    attrs.class = "num-step" + (o.role === "accent" ? " num-step--accent" : "");
+    attrs.style = "--fs: " + (o.size || 28) + "px";
   }
   return D.txt(str, attrs);
 }
 function op(D, y, str) {
-  return D.txt("|  " + str, { x: 520, y: y, "text-anchor": "start", class: "note small",
-    style: "font-size:18px", opacity: 0 });
+  return D.txt("|  " + str, { x: 520, y: y, "text-anchor": "start", class: "note small op-note", opacity: 0 });
 }
 function arrow(D, yc, len) {
   len = len || 28;
@@ -37,11 +34,10 @@ function frac(D, cx, y, num, den, size, accent) {
   size = size || 28;
   var g = D.el("g", { opacity: 0 });
   var w = Math.max(String(num).length, String(den).length) * size * 0.6 + 10;
-  var st = "font-size:" + size + "px;font-weight:700" + (accent ? ";fill:var(--success)" : "");
-  D.txt(String(num), { x: cx, y: y - size * 0.72, class: "num-step", style: st }, g);
-  D.el("line", { x1: cx - w / 2, y1: y, x2: cx + w / 2, y2: y,
-    style: "stroke:var(--" + (accent ? "success" : "text") + ");stroke-width:2" }, g);
-  D.txt(String(den), { x: cx, y: y + size * 0.72, class: "num-step", style: st }, g);
+  var cls = "num-step num-step--bold" + (accent ? " num-step--done" : "");
+  D.txt(String(num), { x: cx, y: y - size * 0.72, class: cls, style: "--fs: " + size + "px" }, g);
+  D.el("line", { x1: cx - w / 2, y1: y, x2: cx + w / 2, y2: y, class: "frac-bar" + (accent ? " frac-bar--done" : "") }, g);
+  D.txt(String(den), { x: cx, y: y + size * 0.72, class: cls, style: "--fs: " + size + "px" }, g);
   return g;
 }
 
@@ -52,26 +48,26 @@ function horseshoe(D, mx, my, s) {
           " L " + (mx - arm * 0.15) + " " + (my - gap) +
           " A " + rad + " " + rad + " 0 0 0 " + (mx - arm * 0.15) + " " + (my + gap) +
           " L " + tipX + " " + (my + gap);
-  D.el("path", { d: d, style: "fill:none;stroke:#9ca3af;stroke-width:" + sw }, g);
+  D.el("path", { d: d, class: "magnet", "stroke-width": sw }, g);
   var pw = sw * 1.2;
-  function pole(cy, color, letter) {
-    D.el("rect", { x: tipX - pw / 2, y: cy - pw / 2, width: pw, height: pw, rx: 2, style: "fill:" + color }, g);
+  function pole(cy, cls, letter) {
+    D.el("rect", { x: tipX - pw / 2, y: cy - pw / 2, width: pw, height: pw, rx: 2, class: cls }, g);
     D.txt(letter, { x: tipX, y: cy + 1, "text-anchor": "middle", "dominant-baseline": "central",
-      style: "font-size:" + (pw * 0.6) + "px;font-weight:800;fill:#fff" }, g);
+      class: "magnet-pole", "font-size": pw * 0.6 }, g);
   }
-  pole(my - gap, "#ef4444", "N");
-  pole(my + gap, "#3b82f6", "S");
+  pole(my - gap, "magnet-n", "N");
+  pole(my + gap, "magnet-s", "S");
   return { g: g, tipX: tipX };
 }
 function plate(D, cx, cy, label) {
   var g = D.el("g", { opacity: 0 });
   var w = 50, h = 50;
   D.el("rect", { x: cx - w / 2, y: cy - h / 2, width: w, height: h, rx: 8,
-    style: "fill:#d4dae3;stroke:#64748b;stroke-width:1.6" }, g);
+    class: "plate" }, g);
   D.el("rect", { x: cx - w / 2 + 5, y: cy - h / 2 + 5, width: w - 10, height: 7, rx: 3,
-    style: "fill:#eef2f7;opacity:0.8" }, g);
+    class: "plate-shine" }, g);
   D.txt(label, { x: cx, y: cy + 3, "text-anchor": "middle", "dominant-baseline": "central",
-    style: "font-size:22px;font-weight:800;fill:#1e293b" }, g);
+    class: "plate-text" }, g);
   var P = { g: g, x0: cx, y0: cy, cx: cx, cy: cy };
   P.moveTo = function (nx) { g.setAttribute("transform", "translate(" + (nx - cx) + " 0)"); P.cx = nx; };
   return P;
@@ -90,14 +86,14 @@ async function scene1(D) {
       var bx = 92, by = r.y, bw = 92, bh = 62;
       var box = D.el("g", { opacity: 0 });
       D.el("rect", { x: bx, y: by - bh / 2, width: bw, height: bh, rx: 9,
-        style: "fill:none;stroke:var(--green);stroke-width:4" }, box);
+        class: "lock" }, box);
       D.txt("( ) √", { x: bx + bw / 2, y: by + 4, "text-anchor": "middle", "dominant-baseline": "central",
-        style: "font-size:22px;font-weight:800;fill:var(--green)" }, box);
+        class: "lock-text" }, box);
       var lx = bx + bw / 2, ly = by - bh / 2;
       var shackle = D.el("path", { d: "M " + (lx - 6) + " " + ly + " V " + (ly - 10) +
         " A 6 6 0 0 1 " + (lx + 6) + " " + (ly - 10) + " V " + ly,
-        style: "fill:none;stroke:var(--green);stroke-width:3", opacity: 0 }, box);
-      D.el("rect", { x: lx - 10, y: ly - 2, width: 20, height: 15, rx: 2, style: "fill:var(--green)" }, box);
+        class: "lock-shackle", opacity: 0 }, box);
+      D.el("rect", { x: lx - 10, y: ly - 2, width: 20, height: 15, rx: 2, class: "lock-body" }, box);
       await D.fadeIn(box, 380);
       await D.fadeIn(shackle, 320);
     } else {
@@ -122,10 +118,8 @@ async function scene1(D) {
       }
     }
 
-    var mainT = D.txt(D.t(r.main), { x: 360, y: r.y - 11, class: "formula",
-      style: "font-size:24px;font-weight:800", opacity: 0 });
-    var subT = D.txt(D.t(r.sub), { x: 360, y: r.y + 15, class: "formula-tag",
-      style: "font-size:15px", opacity: 0 });
+    var mainT = D.txt(D.t(r.main), { x: 360, y: r.y - 11, class: "formula formula--big", opacity: 0 });
+    var subT = D.txt(D.t(r.sub), { x: 360, y: r.y + 15, class: "formula-tag formula-tag--big", opacity: 0 });
     D.fadeIn(mainT, 340);
     await D.fadeIn(subT, 340);
     await D.wait(140);

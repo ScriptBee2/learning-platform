@@ -9,7 +9,7 @@ Die Umsetzung steht in `css/base.css`. Wenn dieses Dokument und der Code sich wi
 2. **Eine Quelle für Design.** Farben, Abstände, Schriftgrößen und Bausteine kommen aus `css/base.css`. Seiten-CSS enthält nur, was es nur auf dieser Seite gibt.
 3. **Inhalt getrennt von Logik.** Texte, Formeln und Quizfragen stehen als JSON in `data/content/`, Oberflächentexte in `data/i18n/`, das Verhalten in `js/`. Was es gibt und wer es sieht, regeln `data/catalog.json` und `profiles/` (siehe `docs/architektur.md`).
 4. **Formeln immer mit KaTeX.** Keine selbstgebauten Brüche, keine Unicode-Hochzahlen in Mathe-Formeln (siehe Abschnitt 7).
-5. **Dunkles Design, ruhige Flächen, eine Akzentfarbe pro Baustein.**
+5. **Helles Papier-Design, ruhige Flächen, eine Akzentfarbe pro Baustein.**
 
 ## 2. Dateistruktur
 
@@ -18,7 +18,8 @@ index.html               Startseite (Fächer aus Katalog + Profil)
 html/page.html           eine Hülle für Fach-Übersichten und Themen mit Engines
 html/<thema>.html        eigene Seiten (Typ custom), z. B. periodensystem.html
 css/base.css             Tokens + alle gemeinsamen Bausteine   ← zuerst lesen
-css/engine/<engine>.css  Styles einer Engine (regelkarten, lernkarten, uebungen, explainer)
+css/engine/<engine>.css  Styles einer Engine (regelkarten, lernkarten, uebungen, spiele, explainer)
+css/engine/spiele/<id>.css  Styles eines einzelnen Spiels (Gemeinsames in spiele.css)
 css/<thema>.css          nur Styles einer eigenen Seite
 js/core/                 gemeinsame Module (Katalog, Profil, Sprache, Navigation, Hamster, KaTeX …)
 js/engine/               Engines: mount(slot, data, ctx)
@@ -82,18 +83,20 @@ Alle Werte sind CSS-Variablen auf `:root` in `base.css`. **Im Seiten-CSS keine e
 
 | Token | Wert | Verwendung |
 |---|---|---|
-| `--bg` | `#0f172a` | Seitenhintergrund |
-| `--surface` | `#1e293b` | Karten, Dialoge, Seitenleiste |
-| `--surface-sunken` | weiß 4 % | Kästen innerhalb von Karten |
+| `--bg` | `#f2ede4` | Seitenhintergrund (Papier) |
+| `--surface` | `#fdfaf4` | Karten, Dialoge, Seitenleiste |
+| `--surface-sunken` | braun 6 % | Kästen innerhalb von Karten |
 | `--border` / `--border-strong` | grau 20 % / 40 % | Trennlinien / Konturen |
-| `--text` | `#e2e8f0` | Fließtext |
-| `--text-muted` | `#94a3b8` | Hinweise, Beschriftungen |
-| `--text-strong` | `#fff` | Hervorhebungen, Formeln |
+| `--text` | `#2c3440` | Fließtext |
+| `--text-muted` | `#64748b` | Hinweise, Beschriftungen |
+| `--text-strong` | `#1e293b` | Hervorhebungen, Formeln |
 | `--on-accent` | `#0f172a` | Text auf farbigen Flächen |
 | `--success` / `--danger-text` | grün / rot | richtig / falsch im Quiz |
 
 Palette: `--blue`, `--cyan`, `--green`, `--amber`, `--yellow`, `--orange`, `--red`, `--purple`, `--indigo`.
-Fächer: `--c-mathe` (indigo), `--c-chemie` (grün).
+Fächer: `--c-mathe` (indigo), `--c-chemie` (grün), `--c-deutsch` (rot), `--c-englisch` (gelb).
+
+Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix()`: `color-mix(in srgb, var(--accent) 20%, var(--surface))`.
 
 ### Abstände (4-px-Raster)
 
@@ -121,7 +124,7 @@ Zeilenhöhe: `--lh-normal` (1.5) für UI, `--lh-relaxed` (1.65) für Erklärtext
 ### Formen, Schatten, Ebenen
 
 Radien: `--r-sm` 8 · `--r-md` 12 (Knöpfe, Karten) · `--r-lg` 16 · `--r-xl` 20 (Dialoge) · `--r-2xl` 24 (große Auswahl-Karten) · `--r-pill`.
-Schatten: `--shadow-sm` (Zurück-Knopf), `--shadow-md` (Karten), `--shadow-lg` (Dialoge).
+Schatten: `--shadow-sm` (aufliegendes Papier: Karten, Postits), `--shadow-md` (angehoben: Hover, Tooltip, schwebende Leisten), `--shadow-lg` (Dialoge), `--shadow-inset` (vertiefte Spielflächen). Farbige Leuchteffekte mit `color-mix()` aus `--accent` sind erlaubt.
 Ebenen (`z-index`): `--z-back` 5 · `--z-sidebar` 8 · `--z-float` 9 (Tipp-Hamster, Banner) · `--z-overlay` 10 · `--z-tooltip` 20. Keine anderen Zahlen verwenden.
 
 ## 5. Akzentfarbe
@@ -142,17 +145,16 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 |---|---|---|
 | Zurück | `<a class="back" href="…">&#8592; Zurück</a>` | immer erstes Element im `body` |
 | Kopf | `.topbar` > `.topbar__title`, optional `.topbar__hint` | Übersichtsseiten: `.hero` > `.hero__title` + `.hero__subtitle` |
-| Auswahl-Karte | `<a class="choice accent-…">` > `.choice__icon`, `.choice__title`, `.choice__text`, `.badge` | noch nicht fertig: `<div class="choice choice--soon">` + `.badge` „Bald verfügbar“ |
+| Auswahl-Karte | `<a class="choice accent-…">` > `.choice__icon`, `.choice__title`, `.choice__text`, `.badge` | Entwurf: `.badge` „Entwurf“ (nur Lehrer-Profil) |
 | Knopf | `.btn` (Kontur), `.btn--primary` (gefüllt mit `--accent`), `.btn--block`, `.btn--sm` | gilt auch für `<a>`. Pro Bereich höchstens **ein** `.btn--primary` |
 | Knopfgruppen | `.btn-row` (nebeneinander), `.btn-stack` (untereinander) | |
 | Seitenleiste | `aside.sidebar#sidebar` > `button.sidebar__toggle#sidebarToggle` + `.sidebar__content` > `.panel` | Auf-/Zuklappen übernimmt `js/core/sidebar.js`. Unter 900 px startet sie zugeklappt |
-| Panel | `.panel` > `.panel__title`, `.panel__hint`, Knöpfe | |
+| Panel | `.panel` > `.panel__title`, Knöpfe | |
 | Lernkarten-Stapel | `.card-stack` > `button.card-chip` | Farbe über `--accent` je Chip |
 | Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px) | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
 | Schließen | `button.close` oben rechts, auf farbigem Titel `.close--on-accent` | |
 | Lernkarte | `.dialog.bigcard` > `.bigcard__counter`, `.bigcard__title`, `.bigcard__body.prose`, `.btn.btn--primary.bigcard__action` | |
 | Quiz | `.dialog.quiz` > `.quiz__counter`, `.quiz__lead`, `.quiz__prompt`, `.quiz__options` > `.quiz__opt`, `.quiz__feedback`, `.quiz__next`, `.quiz__result` > `#hamsterContainer` + `.quiz__score` | Rückmeldung mit `aria-live="polite"` |
-| Hinweis zum Quiz | `.quiz-layout` > Quiz-Dialog + `aside.dialog.hint-panel`; Knopf `.quiz__hint-btn` in `.quiz__bar` | Panel rechts neben dem Quiz, auf schmalen Bildschirmen als Zettel von unten. Schließt sich bei jeder neuen Frage. Escape schließt erst den Hinweis |
 | Tooltip | `<span class="tip" data-tip="Erklärung">Begriff</span>` | rechts am Rand: `tip--end` |
 | Fließtext | `.prose` | Absätze und Listen mit einheitlichen Abständen |
 | Eyebrow | `<h3 class="eyebrow">Warum?</h3>` | kleine Großbuchstaben-Überschrift in Kästen |
@@ -165,17 +167,18 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 - **Eine Erklärung = eine Datei** in `js/explain/<id>.js`, die sich mit `register(id, { accent, next, werkzeug, prepare, scenes: [{ run }] })` anmeldet. Alle Texte (Titel, Szenen, Beschriftungen) stehen in `data/explain/<id>.<sprache>.json`, im Code nur `D.t("key")`. `accent` färbt den Dialog. `werkzeug` erweitert den Werkzeugkasten, z. B. `chemieWerkzeug` aus `js/chemie/zeichnen.js` (Schalenmodell, Lewis, Mini-Periodensystem). `next` verweist auf die nächste Erklärung im Lernweg (am Ende erscheint „Weiter mit …“).
 - **Szene:** im Code `{ run: async function (D) { … } }`, in der Textdatei `{ title, text }`. `text` ist kurzes HTML (2–4 Absätze, Wichtiges in `<b>`, Merkhilfe als `<p class="hint">`). `run` zeichnet in das SVG (`viewBox 0 0 600 340`) mit dem Werkzeugkasten `D`: `el`, `txt`, `tween`, `wait`, `fadeIn`, `makeAtom`/`buildAtom`/`showAll`/`markOuter` (Schalenmodell), `miniTable` (Mini-Periodensystem, beides aus `chemieWerkzeug` mit `mark(fn, "row"|"col"|"on"|"hot"|"dim")`), `sparkle`, `cheer`/`calm` (Hamster), `t` (Beschriftungen aus `labels`).
 - Alle Animationen über `D.tween`/`D.wait`, damit der Player sie beim Blättern abbrechen kann.
-- Die Klassen `.note`/`.count`/`.sym` setzen `text-anchor` per CSS. Andere Ausrichtung per `style="text-anchor: …"`, nicht per Attribut.
+- Die Klassen `.note`/`.count`/`.sym` setzen `text-anchor` per CSS. Andere Ausrichtung über `.text-start`/`.text-end`, nicht per Attribut.
+- **Keine Farben im Zeichencode.** Füllungen und Linien kommen aus Klassen in `explainer.css` (`.frame`, `.guide`, `.area-a2`, `.magnet`, `.plate`, …), Farben als Variablen oben im `.expl-dialog`-Block. Atome färbt `makeAtom(x, y, { tone })`: `tone` ist eine Stoffgruppe (`alkali`, `halogen`, …) oder `green`/`rose`/`purple`/`blue` und wird zur Klasse `tone-…`. Zur Laufzeit berechnete Schriftgrößen: `--fs` bei `.num-step`/`.num-result`, sonst das Attribut `font-size` (nur bei Klassen ohne eigene CSS-Größe, z. B. `.lsym`).
 - Lernweg auf der Periodensystem-Seite: Stoffgruppen → Periodensystem lesen → Lewis-Schreibweise → Oktettregel.
 
-**Nicht erlaubt:** Inline-`style` außer `--accent` und Grid-Positionen aus JS · neue Knopf-Varianten im Seiten-CSS · `!important` (außer `[hidden]` und reduzierte Bewegung) · eigene `@keyframes` für Dialoge.
+**Nicht erlaubt:** Inline-`style` außer `--accent` und Werten, die JS zur Laufzeit berechnet (Grid-Positionen, Spiel-Positionen, Animationsdauer); für Palettenfarben lieber die Klasse `accent-…` · neue Knopf-Varianten im Seiten-CSS · `!important` (außer `[hidden]` und reduzierte Bewegung) · eigene `@keyframes` für Dialoge.
 
 ### Sprach-Themen: Text-Modus der `regelkarten`-Engine
 
 Deutsch/Englisch-Grammatikthemen sind **Regelkarten ohne Formeln** — dieselbe `regelkarten`-Engine wie Mathe, **keine eigene Engine**. Eine Section schaltet mit `"text": true` auf den Text-Modus:
 
 - **Formel-Modus** (Default, Mathe): `rule.card`/`formula`/`examples`/`mistakes` über KaTeX, Detail-Dialog `bigcard`.
-- **Text-Modus** (`section.text: true`, Sprachen): reiner Text/HTML (`<b>`), kein KaTeX. Vorderseite `label` + Beispielwort (`word`) + Kurzbegriff (`rule`); Detail-Dialog (`rk-dialog`, farbiger Kopf) mit Merksatz (`merksatz`), Beispielen (`examples: [{word,note}]`) und typischem Fehler (`mistake`).
+- **Text-Modus** (`section.text: true`, Sprachen): reiner Text/HTML (`<b>`), kein KaTeX. Vorderseite `label` + Beispielwort (`word`) + Kurzbegriff (`rule`); derselbe Detail-Dialog wie im Formel-Modus (`.bigcard`, Kästen `.rule-detail__box`, Merksatz `.rule-detail__words`, Fehler `.mistake__line`) mit Merksatz (`merksatz`), Beispielen (`examples: [{word,note}]`) und typischem Fehler (`mistake`). Eigene Klassen (`rk-…`) nur für das, was es im Formel-Modus nicht gibt (Wort-Chips, Legende, Beispielliste).
 - **Satzbeispiel-Karte** (`art: "satz"`): vorne nur Kurztext, im Dialog der Satz groß (mehrfarbige Chips — einzige Stelle mit Farbe pro Wort) + Legende.
 - **Eine Akzentfarbe pro Section** (`accent-<color>` am `rule-section`), wie Mathe. „Wortarten" ist eine Section; weitere (Satzglieder, Fälle …) sind **weitere Sektionen im selben Content**, keine neue Engine.
 
@@ -223,7 +226,7 @@ Alle mathematischen Ausdrücke werden mit KaTeX gesetzt, über die Helfer in `js
 ### Lesbarkeit von Formeln
 
 - Hochzahlen und Indizes setzt `base.css` auf 80 % statt KaTeX-üblicher 70 %. Brüche im Exponenten und der Wurzelexponent stehen auf rund 70 % statt 50 %. Diese Regeln nicht entfernen, die KaTeX-Standardgrößen sind auf dunklem Grund zu klein.
-- Formeln, die man lesen und vergleichen muss (Beispiele, Lernkarten, Quiz-Antworten, Hinweise), stehen eine Stufe größer (`.math-lines`, `.math-size-lg`). Ziel: Hochzahlen mindestens 14 px.
+- Formeln, die man lesen und vergleichen muss (Beispiele, Lernkarten, Quiz-Antworten, Hinweise), stehen eine Stufe größer (`.math-lines`). Ziel: Hochzahlen mindestens 14 px.
 - In Tabellen (`array`) Brüche mit `\dfrac` schreiben, sonst werden Zähler und Nenner winzig.
 - Achtung: KaTeX ab 0.19 benennt seine Klassen mit Präfix (`katex-sizing`, `katex-root`, `katex-base`). CSS, das KaTeX-Interna anspricht, muss diese Namen verwenden.
 
@@ -256,7 +259,7 @@ Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hams
 - **Tipp-Hamster** auf jeder Lernseite: Typ `tipps` im Katalog (`tipps.<sprache>.json`), eigene Seiten rufen `session.mascot.showTips(…)`. Name aus dem Profil. 4–7 kurze Tipps zum Thema, in Du-Form, je höchstens zwei Sätze. Die Begrüßung kommt automatisch einmal pro Sitzung.
 - **Ergebnis** nach jedem Quiz: `session.mascot.showResult(container, punkte, gesamt)`. Die Stimmung richtet sich nach dem Prozentwert (ab 80 % „Super“, ab 50 % „Schon gut“).
 - **Erzähler** in Schritt-für-Schritt-Erklärungen: übernimmt der Erklär-Player automatisch (`D.cheer()` für einen Freudensprung).
-- Größen und Ebene kommen aus `base.css` (`--hamster-…` bzw. `--nacho-size`, `--nacho-tip-size`, `--nacho-z`).
+- Größen und Ebene kommen aus `base.css`: `--mascot-size`, `--mascot-tip-size`, `--mascot-z`, `--mascot-label-color`. Sie gelten für jedes Maskottchen; wer eine Größe ändern will, setzt nur `--mascot-size` am Container (der Hamster bekommt sie in `base.css` auf seine eigenen `--hamster-…`-Variablen übertragen).
 - Scroll-Seiten haben unten genug Abstand (`page--scroll`), damit der Hamster keinen Inhalt dauerhaft verdeckt.
 
 ## 10. Texte

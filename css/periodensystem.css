@@ -77,7 +77,7 @@
   color: var(--on-accent);
   transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
-.element:hover { z-index: 3; transform: scale(1.12); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45); }
+.element:hover { z-index: 3; transform: scale(1.12); box-shadow: var(--shadow-md); }
 .element:focus-visible { outline: 3px solid var(--text-strong); outline-offset: 2px; }
 .element--disabled { opacity: 0.18; pointer-events: none; filter: grayscale(0.7); }
 .element--selected { z-index: 3; outline: 3px solid var(--text-strong); outline-offset: 1px; transform: scale(1.08); }
@@ -192,7 +192,7 @@
   padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-5);
   border-radius: var(--r-pill);
   background: var(--c-nichtmetall);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  box-shadow: var(--shadow-md);
   color: var(--on-accent);
   transform: translateX(-50%);
 }
@@ -201,12 +201,12 @@
   padding: var(--sp-2) var(--sp-4);
   border: 0;
   border-radius: var(--r-pill);
-  background: rgba(15, 23, 42, 0.85);
-  color: var(--text);
+  background: var(--text-strong);
+  color: var(--surface);
   font-size: var(--fs-sm);
   font-weight: 600;
 }
-.bondbar__cancel:hover { background: var(--bg); }
+.bondbar__cancel:hover { background: var(--on-accent); }
 
 .bonddetail { padding: var(--sp-8) var(--sp-6) var(--sp-6); }
 .bonddetail__title { margin-bottom: var(--sp-2); font-size: 1.8rem; letter-spacing: 0.04em; text-align: center; }

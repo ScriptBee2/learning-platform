@@ -16,7 +16,7 @@ const rnd = (min, max) => min + Math.random() * (max - min);
 
 function gameHtml(t) {
   return '<div class="overlay" id="spielGame" hidden>' +
-    '<div class="dialog spiel-game" id="spielDialog" role="dialog" aria-modal="true" aria-labelledby="spielTarget">' +
+    '<div class="dialog spiel-dialog" id="spielDialog" role="dialog" aria-modal="true" aria-labelledby="spielTarget">' +
       '<button type="button" class="close" id="spielClose" aria-label="' + t("common.close") + '" hidden>&times;</button>' +
       '<div class="spiel-hud">' +
         '<div class="spiel-hud__target" id="spielTarget"></div>' +
@@ -28,7 +28,7 @@ function gameHtml(t) {
       '<div class="spiel-field" id="spielField">' +
         '<div class="spiel-bubbles" id="spielBubbles"></div>' +
         '<div class="spiel-timebar" id="spielTimebar"></div>' +
-        '<div class="spiel-overlay" id="spielOv"></div>' +
+        '<div class="spiel-overlay spiel-screen" id="spielOv"></div>' +
       "</div>" +
     "</div>" +
   "</div>";
@@ -56,7 +56,7 @@ export function create(spiel, data, ctx) {
   let runde = null;     // aktueller Rundenzustand
   let narr = null;      // Maskottchen auf dem Startschirm
 
-  const setAccent = accent => { dialog.className = "dialog spiel-game accent-" + accent; };
+  const setAccent = accent => { dialog.className = "dialog spiel-dialog accent-" + accent; };
 
   function dropNarr() {
     if (narr) { narr.destroy(); narr = null; }
@@ -117,7 +117,7 @@ export function create(spiel, data, ctx) {
     setAccent(arten[key].accent);
     ov.hidden = false;
     ov.innerHTML =
-      '<p class="spiel-intro__eyebrow">' + t("spiele.roundEyebrow") + "</p>" +
+      '<p class="eyebrow">' + t("spiele.roundEyebrow") + "</p>" +
       '<h2 class="spiel-intro__art">' + arten[key].label + "</h2>" +
       '<p class="spiel-intro__hint">' + arten[key].hint + "</p>";
     baueBubbles();
@@ -161,16 +161,15 @@ export function create(spiel, data, ctx) {
     if (rec.done || !runde || runde.fertig) return;
     rec.done = true;
     rec.el.disabled = true;
-    rec.el.style.pointerEvents = "none";
     if (rec.treffer) {
       total += PUNKTE_TREFFER;
       runde.richtig++;
       if (!runde.gefangen.includes(rec.wort)) runde.gefangen.push(rec.wort);
-      rec.el.classList.add("spiel-word--hit");
+      rec.el.classList.add("spiel-right");
     } else {
       total = Math.max(0, total - PUNKTE_FEHLER);
       runde.fehler++;
-      rec.el.classList.add("spiel-word--miss");
+      rec.el.classList.add("spiel-wrong");
     }
     scoreEl.textContent = total;
     timers.later(() => rec.el.remove(), 160);
@@ -215,9 +214,9 @@ export function create(spiel, data, ctx) {
 
     let missedHtml = "";
     if (uebersehen.length) {
-      const chips = uebersehen.map(wort => '<span class="spiel-missed__chip">' + wort + "</span>").join("");
-      missedHtml = '<p class="spiel-missed__title">' + t("spiele.missed", { art: arten[runde.key].label }) + "</p>" +
-                   '<div class="spiel-missed">' + chips + "</div>";
+      const chips = uebersehen.map(wort => '<span class="spiel-chip">' + wort + "</span>").join("");
+      missedHtml = '<p class="spiel-chips__title">' + t("spiele.missed", { art: arten[runde.key].label }) + "</p>" +
+                   '<div class="spiel-chips">' + chips + "</div>";
     }
 
     ov.hidden = false;

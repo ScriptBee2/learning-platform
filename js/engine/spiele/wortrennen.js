@@ -41,7 +41,7 @@ const HURDLE_SVG =
 
 function rennenHtml(t, titel) {
   return '<div class="overlay" id="spielRennen" hidden>' +
-    '<div class="dialog spiel-race accent-amber" id="rennenDialog" role="dialog" aria-modal="true" aria-labelledby="rennenTitel">' +
+    '<div class="dialog spiel-dialog accent-amber" id="rennenDialog" role="dialog" aria-modal="true" aria-labelledby="rennenTitel">' +
       '<button type="button" class="close" id="rennenClose" aria-label="' + t("common.close") + '" hidden>&times;</button>' +
       '<div class="spiel-hud">' +
         '<div class="spiel-hud__target" id="rennenTitel">' + titel + "</div>" +
@@ -55,17 +55,17 @@ function rennenHtml(t, titel) {
         '<div class="spiel-scene-layer spiel-scene-kulisse"></div>' +
         '<div class="spiel-scene-layer spiel-scene-bahn" id="rennenBahn"></div>' +
         '<div class="spiel-race-hud" id="rennenHud" hidden>' +
-          '<span class="spiel-race-hud__item"><span class="spiel-race-hud__label">' + t("spiele.rennen.hurdleLabel") + '</span><span class="spiel-race-hud__val" id="rennenNo">1 / ' + HUERDEN + "</span></span>" +
-          '<span class="spiel-race-hud__item"><span class="spiel-race-hud__label">' + t("spiele.rennen.timeLabel") + '</span><span class="spiel-race-hud__val" id="rennenClock">0:00</span></span>' +
+          '<span class="spiel-race-hud__item"><span class="eyebrow">' + t("spiele.rennen.hurdleLabel") + '</span><span class="spiel-race-hud__val" id="rennenNo">1 / ' + HUERDEN + "</span></span>" +
+          '<span class="spiel-race-hud__item"><span class="eyebrow">' + t("spiele.rennen.timeLabel") + '</span><span class="spiel-race-hud__val" id="rennenClock">0:00</span></span>' +
         "</div>" +
         '<div class="spiel-runner" id="rennenRunner"><div class="spiel-runner__fig" id="rennenFig"></div></div>' +
         '<div class="spiel-hurdle" id="rennenHurdle" hidden>' + HURDLE_SVG + "</div>" +
       "</div>" +
       '<div class="spiel-race-ask" id="rennenAsk" hidden>' +
-        '<p class="spiel-race-ask__lead" id="rennenAskLead">' + t("spiele.rennen.ask") + "</p>" +
+        '<p class="eyebrow spiel-race-ask__lead" id="rennenAskLead">' + t("spiele.rennen.ask") + "</p>" +
         '<div class="spiel-race-opts" id="rennenOpts"></div>' +
       "</div>" +
-      '<div class="spiel-race-overlay" id="rennenOv"></div>' +
+      '<div class="spiel-screen spiel-race-screen" id="rennenOv" hidden></div>' +
     "</div>" +
   "</div>";
 }
@@ -121,13 +121,13 @@ export function create(spiel, data, ctx) {
     ask.hidden = true;
     hud.hidden = true;
     hurdle.hidden = true;
-    ov.classList.add("spiel-race-overlay--on");
+    ov.hidden = false;
     ov.innerHTML = html;
   }
 
   function versteckeOverlay() {
     scene.hidden = false;
-    ov.classList.remove("spiel-race-overlay--on");
+    ov.hidden = true;
     ov.innerHTML = "";
   }
 
@@ -147,7 +147,7 @@ export function create(spiel, data, ctx) {
     hudRight.hidden = true;
     btnClose.hidden = false;
     zeigeOverlay(
-      '<div class="spiel-race-mascot" id="rStartMascot"></div>' +
+      '<div class="spiel-mascot" id="rStartMascot"></div>' +
       "<h2>" + spiel.titel + "</h2>" +
       "<p>" + t("spiele.rennen.startHint") +
       (best != null ? " " + t("spiele.rennen.best", { time: formatZeit(best) }) : "") + "</p>" +
@@ -194,7 +194,7 @@ export function create(spiel, data, ctx) {
     nrEl.textContent = nr + " / " + HUERDEN;
     locked = false;
     runner.classList.remove("spiel-runner--jump", "spiel-runner--trip");
-    [...opts.children].forEach(button => button.classList.remove("spiel-race-opt--right", "spiel-race-opt--wrong"));
+    [...opts.children].forEach(button => button.classList.remove("spiel-right", "spiel-wrong"));
 
     const key = pick(keys);
     current = { key, wort: pick(arten[key].words) };
@@ -217,7 +217,7 @@ export function create(spiel, data, ctx) {
   }
 
   function markiereRichtige() {
-    opts.querySelector('[data-art="' + current.key + '"]')?.classList.add("spiel-race-opt--right");
+    opts.querySelector('[data-art="' + current.key + '"]')?.classList.add("spiel-right");
   }
 
   function stolpern() {
@@ -240,7 +240,7 @@ export function create(spiel, data, ctx) {
     timers.cancel(missTimer);
     if (key === current.key) {
       sauber++;
-      button.classList.add("spiel-race-opt--right");
+      button.classList.add("spiel-right");
       runner.classList.remove("spiel-runner--trip");
       neuAnimieren(runner, "spiel-runner--jump");
       hurdleAnhalten();                                // Hürde gleitet unter dem Sprung durch
@@ -248,7 +248,7 @@ export function create(spiel, data, ctx) {
       hurdle.style.left = "-24%";
       timers.later(naechste, SPRUNG_MS);
     } else {
-      button.classList.add("spiel-race-opt--wrong");
+      button.classList.add("spiel-wrong");
       stolpern();
     }
   }
@@ -288,13 +288,13 @@ export function create(spiel, data, ctx) {
 
     let chipsHtml = "";
     if (fehler.length) {
-      const chips = fehler.map(f => '<span class="spiel-race-chip">' + f.wort + " <b>· " + f.art + "</b></span>").join("");
-      chipsHtml = '<p class="spiel-race-tricky">' + t("spiele.rennen.tricky") + "</p>" +
-                  '<div class="spiel-race-chips">' + chips + "</div>";
+      const chips = fehler.map(f => '<span class="spiel-chip">' + f.wort + " <b>· " + f.art + "</b></span>").join("");
+      chipsHtml = '<p class="spiel-chips__title">' + t("spiele.rennen.tricky") + "</p>" +
+                  '<div class="spiel-chips">' + chips + "</div>";
     }
 
     zeigeOverlay(
-      '<div class="spiel-race-mascot" id="rEndMascot"></div>' +
+      '<div class="spiel-mascot" id="rEndMascot"></div>' +
       "<h2>" + titel + "</h2>" +
       zeitHtml +
       "<p>" + zeile + "</p>" +
@@ -309,7 +309,7 @@ export function create(spiel, data, ctx) {
     stopAll();
     hudRight.hidden = true;
     btnClose.hidden = true;
-    zeigeOverlay('<div class="spiel-race-mascot spiel-race-mascot--bare" id="rAbbrMascot"></div>' + nochmalAufhoerenHtml());
+    zeigeOverlay('<div class="spiel-mascot spiel-mascot--bare" id="rAbbrMascot"></div>' + nochmalAufhoerenHtml());
     mascot.showResult(ov.querySelector("#rAbbrMascot"), 0, 1);
     bindNochmalAufhoeren();
   }

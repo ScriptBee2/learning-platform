@@ -51,7 +51,7 @@ function pol(r, deg) {
 function sparkle(x, y, rad) {
   for (let i = 0; i < 6; i++) {
     const p = pol(rad + 8, i * 60 + 15);
-    const star = el("path", { d: "M0 -7 Q1 -1 7 0 Q1 1 0 7 Q-1 1 -7 0 Q-1 -1 0 -7Z", fill: "#fde047",
+    const star = el("path", { d: "M0 -7 Q1 -1 7 0 Q1 1 0 7 Q-1 1 -7 0 Q-1 -1 0 -7Z", class: "spark",
       transform: "translate(" + (x + p[0]) + " " + (y + p[1]) + ") scale(0)" });
     tween(900, t => {
       star.setAttribute("transform", "translate(" + (x + p[0]) + " " + (y + p[1]) + ") scale(" + Math.sin(Math.PI * t) + ")");

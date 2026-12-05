@@ -1,21 +1,10 @@
-/* Engine „spiele" – Wortarten-Spiele. Tokens aus base.css, nur Spiel-Eigenes hier. */
+/* Engine „spiele" – Panel, Spielauswahl und was alle Spiele teilen.
+   Was nur ein Spiel braucht, steht in spiele/<id>.css. Tokens aus base.css. */
 
-/* Szenenfarben des Wörter-Rennens (Himmel, Hürde) */
-:root {
-  --race-sky-top:     #bfe3f5;
-  --race-sky-mid:     #dff1f8;
-  --race-sky-ground:  #eaf6ee;
-  --hurdle-ink:        #102a38;
-  --hurdle-paper:      #ffffff;
-  --hurdle-shade:      #e2e8f0;
-  --hurdle-band:       #84cc16;
-  --hurdle-band-light: #a3e635;
-}
-
-/* ===== Panel-Knopf im Sidemenü ===== */
+/* ===== Panel-Knopf in der Seitenleiste ===== */
 .spiel-panel__btn::before { content: "🎮 "; }
 
-/* ===== Spielauswahl: zwei kleine Postits, viel Luft ===== */
+/* ===== Spielauswahl: kleine Postits, viel Luft ===== */
 .spiel-choose { max-width: 560px; }
 .spiel-choose__head { text-align: center; margin: var(--sp-2) 0 var(--sp-8); }
 .spiel-choose__head h2 { margin: 0; }
@@ -29,13 +18,13 @@
   display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--sp-2);
   width: 190px; padding: var(--sp-8) var(--sp-4) var(--sp-5);
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md);
-  box-shadow: 1px 3px 7px rgba(0, 0, 0, 0.11); color: var(--text); text-decoration: none;
+  box-shadow: var(--shadow-sm); color: var(--text); text-decoration: none;
   transform: rotate(-1.6deg);
   transition: transform var(--t-fast), box-shadow var(--t-fast);
 }
-.spiel-postit:nth-child(2) { transform: rotate(1.6deg); }
+.spiel-postit:nth-child(even) { transform: rotate(1.6deg); }
 .spiel-postit:not(.spiel-postit--soon):hover {
-  transform: rotate(0) translateY(-5px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+  transform: rotate(0) translateY(-5px); box-shadow: var(--shadow-md);
 }
 .spiel-postit::before {
   content: ""; position: absolute; top: 0; left: 0; right: 0; height: 14px; background: var(--accent);
@@ -49,8 +38,8 @@
   background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--text-strong);
 }
 
-/* ===== Spielfeld-Dialog ===== */
-.spiel-game { max-width: 920px; width: min(92vw, 920px); padding: var(--sp-6); }
+/* ===== Spielfenster ===== */
+.spiel-dialog { max-width: 920px; width: min(92vw, 920px); padding: var(--sp-6); }
 .spiel-hud {
   display: flex; flex-wrap: wrap; gap: var(--sp-3);
   align-items: center; justify-content: space-between; margin-bottom: var(--sp-4);
@@ -61,217 +50,30 @@
 .spiel-hud__score { color: var(--text-muted); }
 .spiel-hud__score b { color: var(--text-strong); }
 
-/* helles Feld mit Akzent-Verlauf */
-.spiel-field {
-  position: relative; overflow: hidden; isolation: isolate;
-  height: min(58vh, 460px); border: 1px solid var(--border-strong); border-radius: var(--r-lg);
-  background:
-    radial-gradient(120% 70% at 50% 108%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%),
-    radial-gradient(90% 60% at 15% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
-    var(--surface);
-  box-shadow: inset 0 2px 14px rgba(0, 0, 0, 0.08);
-  transition: background .4s ease;
-}
-
-/* aufsteigende Deko-Blasen (hinter den Wörtern) */
-.spiel-bubbles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.spiel-bubble {
-  position: absolute; bottom: -60px; border-radius: 50%;
-  background:
-    radial-gradient(circle at 32% 26%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.18) 15%, transparent 32%),
-    radial-gradient(circle at 70% 74%, color-mix(in srgb, var(--accent) 22%, #fff), transparent 42%),
-    radial-gradient(circle at 50% 50%, transparent 56%,
-        color-mix(in srgb, var(--accent) 30%, rgba(255, 255, 255, 0.5)) 78%,
-        color-mix(in srgb, var(--accent) 45%, transparent) 92%, transparent 100%);
-  border: 1px solid color-mix(in srgb, var(--accent) 30%, rgba(255, 255, 255, 0.7));
-  box-shadow: inset 0 0 12px color-mix(in srgb, var(--accent) 18%, transparent),
-              0 2px 8px rgba(0, 0, 0, 0.12);
-  opacity: 0; animation: spiel-rise linear infinite;
-}
-@keyframes spiel-rise {
-  0%   { transform: translate(0, 0) scale(.9);         opacity: 0; }
-  12%  { opacity: .75; }
-  50%  { transform: translate(14px, -250px) scale(1.05); }
-  88%  { opacity: .5; }
-  100% { transform: translate(0, -520px) scale(1.2);   opacity: 0; }
-}
-
-/* Rundentimer oben am Feld */
-.spiel-timebar {
-  position: absolute; top: 0; left: 0; height: 6px; width: 100%;
-  background: var(--accent); z-index: 3;
-  box-shadow: 0 0 10px color-mix(in srgb, var(--accent) 60%, transparent);
-}
-
-/* fliegendes Wort = Button (barrierefrei), hinter dem Timebalken (z-index 1) */
-.spiel-word {
-  position: absolute; transform: translate(-50%, -50%); z-index: 1;
-  padding: var(--sp-2) var(--sp-4);
-  border: 1px solid var(--border-strong); border-radius: var(--r-pill);
-  background: var(--surface); color: var(--text-strong);
-  font-family: var(--font); font-size: var(--fs-lg); font-weight: 600;
-  cursor: pointer; white-space: nowrap;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
-  transition: background .12s, border-color .12s, transform .12s, box-shadow .12s;
-}
-.spiel-word:hover { border-color: var(--accent); box-shadow: 0 4px 16px color-mix(in srgb, var(--accent) 40%, transparent); }
-.spiel-word--hit {
-  background: var(--success); color: var(--on-accent); border-color: var(--success);
-  transform: translate(-50%, -50%) scale(1.25);
-}
-.spiel-word--miss {
-  background: var(--danger-text); color: var(--on-accent); border-color: var(--danger-text);
-  transform: translate(-50%, -50%) scale(.85);
-}
-
-/* Overlay über dem Feld: Start / Intro / Auswertung */
-.spiel-overlay {
-  position: absolute; inset: 0; z-index: 5;
+/* Start-, Intro-, Abbruch- und Auswertungsschirm */
+.spiel-screen {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--sp-3);
-  text-align: center; padding: var(--sp-6);
-  background: color-mix(in srgb, var(--surface) 82%, transparent);
-  backdrop-filter: blur(2px);
+  text-align: center;
 }
-.spiel-overlay h2 { margin: 0; font-size: var(--fs-2xl); color: var(--text-strong); }
-.spiel-overlay p { margin: 0; color: var(--text-muted); max-width: 460px; }
-.spiel-mascot { --hamster-size: 120px; --nacho-size: 120px; min-height: 120px; display: grid; place-items: center; }
-/* Abbruch-Fenster: nur das traurige Maskottchen, keine Stimmungs-Unterschrift */
+.spiel-screen h2 { margin: 0; font-size: var(--fs-2xl); color: var(--text-strong); }
+.spiel-screen p { margin: 0; color: var(--text-muted); max-width: 460px; }
+
+/* Maskottchen auf diesen Schirmen; --mascot-size gilt für jedes Maskottchen */
+.spiel-mascot { --mascot-size: 120px; min-height: 120px; display: grid; place-items: center; }
+/* Abbruch: nur das traurige Maskottchen, keine Stimmungs-Unterschrift */
 .spiel-mascot--bare :is(p, .hamster-label) { display: none; }
 
-/* Runden-Intro: kurze Erinnerung an die Wortart */
-.spiel-intro__eyebrow { margin: 0; text-transform: uppercase; letter-spacing: .08em; font-size: var(--fs-xs); color: var(--text-muted); }
-.spiel-intro__art { margin: 0; color: var(--accent); font-size: var(--fs-hero); line-height: 1.1; }
-.spiel-intro__hint { margin: 0; font-size: var(--fs-xl); color: var(--text); }
-
-/* Auswertung: übersehene Wörter */
-.spiel-missed__title { margin: var(--sp-2) 0 0; color: var(--text-muted); font-size: var(--fs-sm); }
-.spiel-missed { margin: 0; display: flex; flex-wrap: wrap; gap: var(--sp-2); justify-content: center; max-width: 520px; }
-.spiel-missed__chip {
-  padding: 4px 12px; border-radius: var(--r-pill); font-weight: 600; font-size: var(--fs-sm); color: var(--text-strong);
+/* Wörter in der Auswertung (übersehen / knifflig) */
+.spiel-screen .spiel-chips__title { margin: var(--sp-1) 0 0; color: var(--text-muted); font-size: var(--fs-sm); }
+.spiel-chips { margin: 0; display: flex; flex-wrap: wrap; gap: var(--sp-2); justify-content: center; max-width: 520px; }
+.spiel-chip {
+  padding: var(--sp-1) var(--sp-3); border-radius: var(--r-pill);
+  font-size: var(--fs-sm); font-weight: 600; color: var(--text-strong);
   background: color-mix(in srgb, var(--accent) 18%, var(--surface));
   border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
 }
+.spiel-chip b { font-weight: 800; color: var(--accent); }
 
-@media (prefers-reduced-motion: reduce) {
-  .spiel-bubble { animation: none; display: none; }
-  .spiel-field { transition: none; }
-}
-
-/* ===================================================================== */
-/* ===== Wörter-Rennen (Seitscroller, Wörter = Hürden) =============== */
-/* ===================================================================== */
-.spiel-race { max-width: 920px; width: min(92vw, 920px); padding: var(--sp-6); }
-
-/* Seitenansicht-Szene */
-.spiel-scene {
-  position: relative; overflow: hidden;
-  height: 260px; border: 1px solid var(--border-strong); border-radius: var(--r-lg);
-  box-shadow: inset 0 2px 14px rgba(0, 0, 0, 0.08);
-  background: linear-gradient(180deg, var(--race-sky-top) 0%, var(--race-sky-mid) 55%, var(--race-sky-ground) 100%);
-}
-.spiel-scene-layer { position: absolute; left: 0; right: 0; }
-
-/* driftende Wolken */
-.spiel-cloud { position: absolute; z-index: 0; pointer-events: none; height: auto; }
-.spiel-cloud--1 { top: 14px; width: 118px; animation: spiel-drift 46s linear infinite; }
-.spiel-cloud--2 { top: 36px; width: 150px; animation: spiel-drift 66s linear infinite; animation-delay: -24s; }
-@keyframes spiel-drift { from { left: 106%; } to { left: -46%; } }
-
-/* Kulisse + Laufbahn (gekachelt; Bahn-Dauer setzt die Engine passend zur Breite) */
-.spiel-scene-kulisse {
-  bottom: 92px; height: 172px; z-index: 0;
-  background: url("../../assets/rennen/kulisse.svg") repeat-x bottom left;
-  background-size: 716px 172px;
-  animation: spiel-scroll-kulisse 22s linear infinite;
-}
-.spiel-scene-bahn {
-  bottom: 0; height: 110px; z-index: 0;
-  background: url("../../assets/rennen/bahn.svg") repeat-x bottom left;
-  background-size: 900px 110px;
-  animation: spiel-scroll-bahn 8.6s linear infinite;
-}
-@keyframes spiel-scroll-kulisse { to { background-position-x: -716px; } }
-@keyframes spiel-scroll-bahn    { to { background-position-x: -900px; } }
-
-/* Läufer (Profil-Maskottchen, läuft auf der Stelle) */
-.spiel-runner { position: absolute; left: 16%; bottom: 20px; width: 86px; z-index: 2; }
-.spiel-runner__fig {
-  display: grid; place-items: center; --hamster-size: 86px; --mascot-size: 86px;
-  animation: spiel-run-bob .5s ease-in-out infinite;
-}
-@keyframes spiel-run-bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-6px) rotate(2deg); } }
-.spiel-runner--jump .spiel-runner__fig { animation: spiel-jump-up .62s ease; }
-@keyframes spiel-jump-up { 0%,100% { transform: translateY(0); } 42% { transform: translateY(-78px); } }
-.spiel-runner--trip .spiel-runner__fig { animation: spiel-trip .5s ease; }
-@keyframes spiel-trip { 0%,100% { transform: translateY(0) rotate(0); } 30% { transform: translateY(2px) rotate(-12deg); } 60% { transform: rotate(8deg); } }
-
-/* Hürde = ein Wort */
-.spiel-hurdle { position: absolute; bottom: 6px; left: 106%; z-index: 1; transform-origin: bottom center; }
-.spiel-hurdle__svg { width: 128px; height: auto; display: block; }
-.spiel-hurdle__bubble { fill: var(--hurdle-paper); stroke: var(--hurdle-ink); }
-.spiel-hurdle__word { fill: var(--hurdle-ink); font-family: var(--font); }
-.spiel-hurdle__shadow { fill: var(--hurdle-ink); opacity: .14; }
-.spiel-hurdle__frame { stroke: var(--hurdle-ink); }
-.spiel-hurdle__paper { fill: var(--hurdle-paper); }
-.spiel-hurdle__shade { fill: var(--hurdle-shade); }
-.spiel-hurdle__band { fill: var(--hurdle-band); }
-.spiel-hurdle__band-light { fill: var(--hurdle-band-light); }
-.spiel-hurdle__line { fill: none; }
-.spiel-hurdle--down { transition: transform .35s ease; transform: rotate(72deg); }
-
-/* Zuordnen */
-.spiel-race-ask { margin-top: var(--sp-5); text-align: center; }
-.spiel-race-ask__lead { margin: 0 0 var(--sp-3); color: var(--text-muted); font-size: var(--fs-sm);
-  text-transform: uppercase; letter-spacing: .08em; }
-.spiel-race-opts { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-2); }
-.spiel-race-opt {
-  padding: var(--sp-2) var(--sp-4); border-radius: var(--r-pill);
-  border: 2px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface));
-  color: var(--text-strong); font-family: var(--font); font-size: var(--fs-md); font-weight: 700;
-  cursor: pointer; transition: transform .12s, box-shadow .12s, background .12s;
-}
-.spiel-race-opt:hover { transform: translateY(-2px); box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 35%, transparent); }
-.spiel-race-opt--right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
-.spiel-race-opt--wrong { background: var(--danger-text); border-color: var(--danger-text); color: var(--on-accent); }
-.spiel-race-cancel { margin-top: var(--sp-3); }
-
-/* HUD: Hürden-Zähler + Stoppuhr */
-.spiel-race-hud {
-  position: absolute; top: var(--sp-3); left: var(--sp-4); right: var(--sp-4); z-index: 3;
-  display: flex; justify-content: space-between; align-items: baseline;
-  font-weight: 800; color: var(--text-strong);
-}
-.spiel-race-hud__item { display: flex; align-items: baseline; gap: var(--sp-2); }
-.spiel-race-hud__label { font-size: var(--fs-xs); font-weight: 700; letter-spacing: .08em;
-  text-transform: uppercase; color: var(--text-muted); }
-.spiel-race-hud__val { font-size: var(--fs-xl); font-variant-numeric: tabular-nums; }
-
-/* Auswertungs-/Start-Overlay: ersetzt die Szene im Fluss, Dialog wächst mit */
-.spiel-race-overlay {
-  min-height: 260px;
-  display: none; flex-direction: column; align-items: center; justify-content: center; gap: var(--sp-3);
-  text-align: center; padding: var(--sp-4) var(--sp-2);
-}
-.spiel-race-overlay--on { display: flex; }
-.spiel-race-overlay h2 { margin: 0; font-size: var(--fs-2xl); color: var(--text-strong); }
-.spiel-race-overlay p { margin: 0; color: var(--text-muted); max-width: 440px; }
-.spiel-race-time-big { font-size: var(--fs-hero); font-weight: 800; color: var(--accent);
-  font-variant-numeric: tabular-nums; line-height: 1; }
-.spiel-race-time-small { font-size: var(--fs-md); font-weight: 700; color: var(--text-muted); font-variant-numeric: tabular-nums; }
-.spiel-race-tricky { margin: var(--sp-1) 0 0; font-size: var(--fs-sm); color: var(--text-muted); }
-.spiel-race-chips { margin: 0; display: flex; flex-wrap: wrap; gap: var(--sp-2); justify-content: center; max-width: 480px; }
-.spiel-race-chip {
-  padding: 4px 12px; border-radius: var(--r-pill); font-size: var(--fs-sm); font-weight: 600; color: var(--text-strong);
-  background: color-mix(in srgb, var(--accent) 16%, var(--surface));
-  border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent);
-}
-.spiel-race-chip b { font-weight: 800; color: var(--accent); }
-.spiel-race-mascot { --hamster-size: 110px; --mascot-size: 110px; min-height: 110px; display: grid; place-items: center; }
-/* Abbruch-Fenster: nur das traurige Maskottchen, keine Stimmungs-Unterschrift */
-.spiel-race-mascot--bare :is(p, .hamster-label) { display: none; }
-
-@media (prefers-reduced-motion: reduce) {
-  .spiel-cloud, .spiel-scene-kulisse, .spiel-scene-bahn, .spiel-runner__fig,
-  .spiel-runner--jump .spiel-runner__fig, .spiel-runner--trip .spiel-runner__fig { animation: none; }
-  .spiel-hurdle { transition: none; }
-}
+/* richtig / falsch getippt */
+.spiel-right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
+.spiel-wrong { background: var(--danger-text); border-color: var(--danger-text); color: var(--on-accent); }

@@ -1,14 +1,15 @@
 import { register } from "../engine/explainer.js";
 
-function rect(D, x, y, w, h, fill, label, labelX, labelY) {
+// area: Klasse der Fläche (Farbe in explainer.css)
+function rect(D, x, y, w, h, area, label, labelX, labelY) {
   const g = D.el("g", { opacity: 0 });
   D.el("rect", { x: x, y: y, width: w, height: h, rx: 4,
-    fill: fill, stroke: "none" }, g);
+    class: "area " + area }, g);
   if (label) {
     D.txt(label, { x: labelX != null ? labelX : x + w / 2,
                    y: labelY != null ? labelY : y + h / 2,
                    "text-anchor": "middle", "dominant-baseline": "central",
-                   class: "note", fill: "#1e293b", style: "font-weight:700;font-size:17px" }, g);
+                   class: "note area-text" }, g);
   }
   return g;
 }
@@ -22,7 +23,7 @@ function dim(D, x1, y1, x2, y2, label, offset) {
   const g = D.el("g", { opacity: 0 });
   const mx = (x1 + x2) / 2 + ox, my = (y1 + y2) / 2 + oy;
   D.el("line", { x1: x1 + ox, y1: y1 + oy, x2: x2 + ox, y2: y2 + oy,
-    stroke: "#94a3b8", "stroke-width": 1.5 }, g);
+    class: "measure", "stroke-width": 1.5 }, g);
   D.txt(label, { x: mx + (horiz ? 0 : 7), y: my,
     "text-anchor": horiz ? "middle" : "start", "dominant-baseline": "central",
     class: "note small" }, g);
@@ -30,25 +31,24 @@ function dim(D, x1, y1, x2, y2, label, offset) {
 }
 
 var C = {
-  a2:   "rgba(96,165,250,0.82)",
-  ab:   "rgba(251,191,36,0.75)",
-  b2:   "rgba(74,222,128,0.70)",
-  abN:  "rgba(248,113,113,0.72)",
-  b2N:  "rgba(249,115,22,0.68)"
+  a2:  "area-a2",
+  ab:  "area-ab",
+  b2:  "area-b2",
+  abN: "area-ab-neg",
+  b2N: "area-b2-neg"
 };
 
 async function scene1(D) {
   var rows = [
-    { y: 85,  accent: "var(--blue)",  nr: "1", tex: "(a + b)²  =  a² + 2ab + b²", tag: "tagExpand" },
-    { y: 165, accent: "var(--red)",   nr: "2", tex: "(a − b)²  =  a² − 2ab + b²", tag: "tagMinus" },
-    { y: 245, accent: "var(--green)", nr: "3", tex: "(a + b)(a − b)  =  a² − b²", tag: "tagFactorise" }
+    { y: 85,  accent: "blue",  nr: "1", tex: "(a + b)²  =  a² + 2ab + b²", tag: "tagExpand" },
+    { y: 165, accent: "red",   nr: "2", tex: "(a − b)²  =  a² − 2ab + b²", tag: "tagMinus" },
+    { y: 245, accent: "green", nr: "3", tex: "(a + b)(a − b)  =  a² − b²", tag: "tagFactorise" }
   ];
   var circles = [];
   for (var i = 0; i < rows.length; i++) {
     var r = rows[i];
-    var g = D.el("g", {});
-    g.style.setProperty("--accent", r.accent);
-    var disc = D.el("circle", { cx: 70, cy: r.y, r: 26, fill: r.accent });
+    var g = D.el("g", { class: "accent-" + r.accent });
+    var disc = D.el("circle", { cx: 70, cy: r.y, r: 26, class: "area-disc" });
     disc.setAttribute("transform", "translate(70 " + r.y + ") scale(0) translate(-70 " + (-r.y) + ")");
     g.appendChild(disc);
     var nr = D.txt(r.nr, { x: 70, y: r.y + 1, class: "area-label area-label--nr" }, g);
@@ -74,13 +74,13 @@ async function scene2(D) {
   const W = a + b, H = a + b;
 
   const frame = D.el("rect", { x: x0, y: y0, width: W, height: H, rx: 6,
-    fill: "none", stroke: "#475569", "stroke-width": 2, opacity: 0 });
+    class: "frame", "stroke-width": 2, opacity: 0 });
   await D.fadeIn(frame, 400);
 
   const lv = D.el("line", { x1: x0 + a, y1: y0, x2: x0 + a, y2: y0 + H,
-    stroke: "#64748b", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0 });
+    class: "guide", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0 });
   const lh = D.el("line", { x1: x0, y1: y0 + a, x2: x0 + W, y2: y0 + a,
-    stroke: "#64748b", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0 });
+    class: "guide", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0 });
   await Promise.all([D.fadeIn(lv, 350), D.fadeIn(lh, 350)]);
 
   const da = dim(D, x0, y0, x0 + a, y0, "a", -22);
@@ -104,8 +104,7 @@ async function scene2(D) {
   await D.wait(600);
 
   const sum = D.txt("a² + ab + ab + b²  =  a² + 2ab + b²",
-    { x: 300, y: 295, "text-anchor": "middle", class: "note",
-      style: "font-weight:700;font-size:17px", opacity: 0 });
+    { x: 300, y: 295, "text-anchor": "middle", class: "note note--sum", opacity: 0 });
   await D.fadeIn(sum, 500);
   D.cheer();
 }
@@ -115,13 +114,13 @@ async function scene3(D) {
   const W = a, H = a;
 
   const frame = D.el("rect", { x: x0, y: y0, width: W, height: H, rx: 6,
-    fill: "none", stroke: "#475569", "stroke-width": 2, opacity: 0 });
+    class: "frame", "stroke-width": 2, opacity: 0 });
   await D.fadeIn(frame, 400);
 
   const lv = D.el("line", { x1: x0 + a - b, y1: y0, x2: x0 + a - b, y2: y0 + H,
-    stroke: "#64748b", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0 });
+    class: "guide", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0 });
   const lh = D.el("line", { x1: x0, y1: y0 + a - b, x2: x0 + W, y2: y0 + a - b,
-    stroke: "#64748b", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0 });
+    class: "guide", "stroke-width": 1.6, "stroke-dasharray": "5 4", opacity: 0 });
   await Promise.all([D.fadeIn(lv, 350), D.fadeIn(lh, 350)]);
 
   var d1 = dim(D, x0, y0, x0 + a - b, y0, "a−b", -22);
@@ -142,8 +141,7 @@ async function scene3(D) {
   await D.wait(600);
 
   const sum = D.txt("a² − 2ab + b²  =  (a − b)²",
-    { x: 300, y: 295, "text-anchor": "middle", class: "note",
-      style: "font-weight:700;font-size:17px", opacity: 0 });
+    { x: 300, y: 295, "text-anchor": "middle", class: "note note--sum", opacity: 0 });
   await D.fadeIn(sum, 500);
   D.cheer();
 }
@@ -152,10 +150,9 @@ async function scene4(D) {
   const x0 = 90, y0 = 20, a = 160, b = 60;
 
   const bigSq = D.el("rect", { x: x0, y: y0, width: a, height: a, rx: 6,
-    fill: "none", stroke: "#475569", "stroke-width": 2, opacity: 0 });
+    class: "frame", "stroke-width": 2, opacity: 0 });
   const lA2 = D.txt("a²", { x: x0 + a / 2, y: y0 + a / 2 - 10,
-    "text-anchor": "middle", "dominant-baseline": "central", class: "note",
-    style: "font-size:20px;font-weight:800", opacity: 0 });
+    "text-anchor": "middle", "dominant-baseline": "central", class: "note note--big", opacity: 0 });
   await D.fadeIn(bigSq, 400);
   await D.fadeIn(lA2, 300);
   await D.wait(500);
@@ -165,9 +162,9 @@ async function scene4(D) {
   await D.wait(400);
 
   const lv = D.el("line", { x1: x0 + a - b, y1: y0, x2: x0 + a - b, y2: y0 + a,
-    stroke: "#64748b", "stroke-width": 1.5, "stroke-dasharray": "5 4", opacity: 0 });
+    class: "guide", "stroke-width": 1.5, "stroke-dasharray": "5 4", opacity: 0 });
   const lh = D.el("line", { x1: x0, y1: y0 + a - b, x2: x0 + a, y2: y0 + a - b,
-    stroke: "#64748b", "stroke-width": 1.5, "stroke-dasharray": "5 4", opacity: 0 });
+    class: "guide", "stroke-width": 1.5, "stroke-dasharray": "5 4", opacity: 0 });
   await Promise.all([D.fadeIn(lv, 350), D.fadeIn(lh, 350)]);
 
   await D.tween(600, function (t) { rB2.setAttribute("opacity", 1 - t); });
@@ -188,8 +185,7 @@ async function scene4(D) {
   await D.wait(500);
 
   const sumLine = D.txt("(a + b)(a − b)  =  a² − b²",
-    { x: 300, y: 300, "text-anchor": "middle", class: "note",
-      style: "font-weight:700;font-size:17px", opacity: 0 });
+    { x: 300, y: 300, "text-anchor": "middle", class: "note note--sum", opacity: 0 });
   await D.fadeIn(sumLine, 500);
   D.cheer();
 }

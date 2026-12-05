@@ -1,3 +1,9 @@
+/* Eselsohr der Regelkarten (Papierfalz) */
+:root {
+  --rule-card-fold:       #e8e3d8;
+  --rule-card-fold-shade: #e6dfd3;
+}
+
 .rule-section + .rule-section { margin-top: var(--sp-10); }
 .rule-section__head {
   display: flex;
@@ -5,7 +11,7 @@
   gap: var(--sp-4);
   margin-bottom: var(--sp-4);
 }
-.rule-section__title { font-size: var(--fs-xl); color: #2c3440; }
+.rule-section__title { font-size: var(--fs-xl); color: var(--text); }
 .rule-section__title::before {  content: "";
   display: inline-block;
   width: 10px;
@@ -29,7 +35,7 @@
   padding: 12px 28px 16px 32px;
   border: 0;
   border-radius: 10px 0 10px 10px;
-  background: linear-gradient(225deg, #e8e3d8 18px, #fdfaf4 18px);
+  background: linear-gradient(225deg, var(--rule-card-fold) 18px, var(--surface) 18px);
   clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
   color: var(--text);
   text-align: left;
@@ -38,17 +44,17 @@
 }
 .rule-card:hover {
   transform: translateY(-3px);
-  filter: drop-shadow(0 8px 16px rgba(0,0,0,.18));
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.18));
 }
 .rule-card::before {
   content: "";
   position: absolute;
   left: 0; top: 0; bottom: 0; width: 22px;
   background:
-    radial-gradient(circle at 11px 25%, var(--page-bg, #f5f0e8) 5px, transparent 5px),
-    radial-gradient(circle at 11px 50%, var(--page-bg, #f5f0e8) 5px, transparent 5px),
-    radial-gradient(circle at 11px 75%, var(--page-bg, #f5f0e8) 5px, transparent 5px),
-    color-mix(in srgb, var(--accent) 18%, #fdfaf4);
+    radial-gradient(circle at 11px 25%, var(--bg) 5px, transparent 5px),
+    radial-gradient(circle at 11px 50%, var(--bg) 5px, transparent 5px),
+    radial-gradient(circle at 11px 75%, var(--bg) 5px, transparent 5px),
+    color-mix(in srgb, var(--accent) 18%, var(--surface));
   border-radius: 10px 0 0 10px;
 }
 .rule-card::after {
@@ -56,7 +62,7 @@
   position: absolute;
   top: -1px; right: -1px;
   width: 24px; height: 24px;
-  background: linear-gradient(225deg, #f5f0e8 50%, #e6dfd3 50%, #f5f0e891 62%);
+  background: linear-gradient(225deg, var(--bg) 50%, var(--rule-card-fold-shade) 50%, color-mix(in srgb, var(--bg) 57%, transparent) 62%);
   border-radius: 0 0 0 4px;
   box-shadow: -2px 2px 4px rgba(0,0,0,.08);
 }
@@ -133,74 +139,19 @@
 }
 
 /* ============================================================
-   TEXT-MODUS (Sprachen): Karten-Inhalt, Satz-Chips, Text-Dialog.
-   Lochkarten-Optik (rule-section/grid/card/label) oben wird geteilt.
+   TEXT-MODUS (Sprachen, section.text = true): nur was es im Formel-Modus nicht gibt.
+   Dialog, Kästen, Merksatz und typischer Fehler nutzen dieselben Klassen wie oben.
 ============================================================ */
 .rk-word { font-size: 1.1rem; font-weight: 400; color: var(--text-strong); }
 .rk-word b { color: inherit; font-weight: inherit; }
 .rk-rule { font-size: var(--fs-sm); color: var(--text-muted); line-height: var(--lh-normal); margin-top: auto; }
 .rk-chip { display: inline-block; padding: 2px 9px; border-radius: 7px; margin: 0 1px; color: var(--text-strong); background: var(--accent); }
 
-.rk-dialog {
-  width: min(640px, 92vw);
-  max-height: 86vh;
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  background: var(--surface);
-  border-radius: var(--r-xl);
-  box-shadow: var(--shadow-lg);
-  overflow: hidden;
-}
-.rk-dialog__head {
-  flex: 0 0 auto;
-  background: var(--accent);
-  color: var(--text-strong);
-  padding: var(--sp-4) var(--sp-5);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.rk-dialog__title { font-size: var(--fs-2xl); font-weight: 800; }
-.rk-dialog__body {
-  overflow-y: auto;
-  padding: var(--sp-5);
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-4);
-}
-.rk-words {
-  padding-left: var(--sp-4);
-  border-left: 3px solid var(--accent);
-  font-size: var(--fs-lg);
-  line-height: var(--lh-relaxed);
-  color: var(--text-strong);
-}
-.rk-box { padding: var(--sp-4); border-radius: var(--r-md); background: var(--surface-sunken); }
-.rk-box__eyebrow {
-  font-size: var(--fs-xs);
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--text-muted);
-  margin-bottom: var(--sp-2);
-}
 .rk-ex { list-style: none; display: flex; flex-direction: column; gap: var(--sp-2); }
-.rk-ex li { font-size: var(--fs-md); }
 .rk-ex b { color: var(--accent); }
 .rk-ex span { color: var(--text-muted); font-size: var(--fs-sm); }
-.rk-box--mistake {
-  border: 1px solid color-mix(in srgb, var(--danger) 35%, transparent);
-  background: color-mix(in srgb, var(--danger) 7%, transparent);
-}
-.rk-mistake { display: flex; align-items: baseline; gap: var(--sp-3); font-size: var(--fs-md); }
-.rk-mistake + .rk-mistake { margin-top: var(--sp-1); }
-.rk-mistake--wrong { color: var(--danger-text); }
-.rk-mistake--right .rk-mk { color: var(--success); }
-.rk-mk { flex: 0 0 1em; font-weight: 800; }
-.rk-mistake__note { margin-top: var(--sp-2); padding-left: calc(1em + var(--sp-3)); color: var(--text-muted); font-size: var(--fs-sm); }
 
 .rk-satz-big { font-size: var(--fs-xl); font-weight: 700; line-height: 1.9; text-align: center; color: var(--text); }
 .rk-legend { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); }
-.rk-leg { display: flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-md); color: var(--text); }
+.rk-leg { display: flex; align-items: center; gap: var(--sp-2); color: var(--text); }
 .rk-leg__dot { width: 14px; height: 14px; border-radius: 4px; background: var(--accent); }

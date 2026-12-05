@@ -4,7 +4,7 @@ import { chemieWerkzeug, prepareChemie } from "../chemie/zeichnen.js";
 const SCENES = [
   {
     run: async function (D) {
-      const cl = D.makeAtom(300, 150, { sym: D.atomLabel("Cl"), color: "#4ade80",
+      const cl = D.makeAtom(300, 150, { sym: D.atomLabel("Cl"), tone: "green",
         shells: [{ n: 2 }, { n: 8 }, { n: 7, angles: [-90, -45, 0, 45, 90, 135, 225] }], seats: [180] });
       cl.face("neutral");
       await D.buildAtom(cl);
@@ -17,7 +17,7 @@ const SCENES = [
   },
   {
     run: async function (D) {
-      const ne = D.makeAtom(300, 150, { sym: D.atomLabel("Ne"), color: "#c084fc", shells: [{ n: 2 }, { n: 8 }] });
+      const ne = D.makeAtom(300, 150, { sym: D.atomLabel("Ne"), tone: "purple", shells: [{ n: 2 }, { n: 8 }] });
       await D.buildAtom(ne);
       D.markOuter(ne, 1);
       ne.face("happy");
@@ -28,8 +28,8 @@ const SCENES = [
   },
   {
     run: async function (D) {
-      const na = D.makeAtom(160, 150, { sym: "Na", color: "#fb7185", shells: [{ n: 2 }, { n: 8 }, { n: 1, angles: [0] }] });
-      const cl = D.makeAtom(440, 150, { sym: "Cl", color: "#4ade80",
+      const na = D.makeAtom(160, 150, { sym: "Na", tone: "rose", shells: [{ n: 2 }, { n: 8 }, { n: 1, angles: [0] }] });
+      const cl = D.makeAtom(440, 150, { sym: "Cl", tone: "green",
         shells: [{ n: 2 }, { n: 8 }, { n: 7, angles: [-90, -45, 0, 45, 90, 135, 225] }], seats: [180] });
       await Promise.all([D.buildAtom(na, true), D.buildAtom(cl, true)]);
       D.markOuter(na, 2); D.markOuter(cl, 2);
@@ -55,8 +55,8 @@ const SCENES = [
       na.face("happy"); na.setCount(D.t("outerFull", { cap: 8 }), true);
       D.cheer();
       await D.wait(600);
-      const plus = D.txt("+", { class: "charge", x: na.x + 38, y: na.y - 38, fill: "#fb7185", opacity: 0 });
-      const minus = D.txt("−", { class: "charge", x: cl.x + 46, y: cl.y - 52, fill: "#4ade80", opacity: 0 });
+      const plus = D.txt("+", { class: "charge tone-rose", x: na.x + 38, y: na.y - 38, opacity: 0 });
+      const minus = D.txt("−", { class: "charge tone-green", x: cl.x + 46, y: cl.y - 52, opacity: 0 });
       na.sym.textContent = "Na⁺"; cl.sym.textContent = "Cl⁻";
       D.fadeIn(plus); await D.fadeIn(minus);
       await D.wait(500);
@@ -71,17 +71,17 @@ const SCENES = [
   },
   {
     run: async function (D) {
-      await shareScene(D, { sym: "Cl", color: "#4ade80", inner: [{ n: 2 }, { n: 8 }], r: D.R[3], own: 6, cap: 8, gap: 200 });
+      await shareScene(D, { sym: "Cl", tone: "green", inner: [{ n: 2 }, { n: 8 }], r: D.R[3], own: 6, cap: 8, gap: 200 });
     }
   },
   {
     run: async function (D) {
-      await shareScene(D, { sym: "H", color: "#60a5fa", inner: [], r: 44, own: 0, cap: 2, gap: 150 });
+      await shareScene(D, { sym: "H", tone: "blue", inner: [], r: 44, own: 0, cap: 2, gap: 150 });
     }
   },
   {
     run: async function (D) {
-      D.txt("8", { x: 300, y: 150, "text-anchor": "middle", "font-size": 120, "font-weight": 900, fill: "#22d3ee", opacity: .9 });
+      D.txt("8", { class: "octet-eight", x: 300, y: 150 });
       D.txt(D.t("satisfied"), { class: "note", x: 300, y: 190 });
       const ways = [[D.t("give"), "Na → Na⁺"], [D.t("take"), "Cl → Cl⁻"], [D.t("share"), "Cl–Cl"]];
       for (let i = 0; i < ways.length; i++) {
@@ -101,8 +101,8 @@ async function shareScene(D, o) {
   for (let k = 0; k < o.own; k++) own.push(70 + k * (220 / Math.max(1, o.own - 1)));
   const shellsL = o.inner.concat([{ r: r, n: o.own + 1, angles: own.concat([0]) }]);
   const shellsR = o.inner.concat([{ r: r, n: o.own + 1, angles: own.map(function (a) { return 180 - a; }).concat([180]) }]);
-  const L = D.makeAtom(300 - o.gap, cy, { sym: o.sym, color: o.color, shells: shellsL, dimInner: true });
-  const Rt = D.makeAtom(300 + o.gap, cy, { sym: o.sym, color: o.color, shells: shellsR, dimInner: true });
+  const L = D.makeAtom(300 - o.gap, cy, { sym: o.sym, tone: o.tone, shells: shellsL, dimInner: true });
+  const Rt = D.makeAtom(300 + o.gap, cy, { sym: o.sym, tone: o.tone, shells: shellsR, dimInner: true });
   await Promise.all([D.buildAtom(L, true), D.buildAtom(Rt, true)]);
   const top = o.inner.length;
   D.markOuter(L, top); D.markOuter(Rt, top);
