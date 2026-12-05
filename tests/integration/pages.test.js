@@ -15,10 +15,11 @@ const THEMA_READY = "document.querySelector('.card-chip')";
 const CARDS_READY = "document.querySelector('.choice')";
 const PAGE_SHOWN = "document.body.hidden === false";
 
-let server, browser, page;
+let server, browser, page, catalog, uiTexts;
 
 before(async () => {
-  const catalog = JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/catalog.json"), "utf8"));
+  catalog = JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/catalog.json"), "utf8"));
+  uiTexts = { en: JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/i18n/en.json"), "utf8")) };
   const draftModul = catalog.module.find(modul => modul.id === DRAFT_MODUL);
   draftModul.draft = true;
   draftModul.sprachen = ["de"];
@@ -77,12 +78,21 @@ test("an unknown profile ID gets the same welcome page, and its 404 is the only 
   assert.match(page.errors[0], /404.*profiles\/zzzzzz\.json/);
 });
 
-test("the teacher sees every subject and module, the draft module marked as draft", async () => {
+test("the teacher sees every subject and module of the catalog, drafts marked as draft", async () => {
+  const german = value => value[catalog.standardSprache];
+  const faecher = catalog.faecher.filter(fach => catalog.module.some(modul => modul.fach === fach.id));
+  assert.ok(catalog.module.some(modul => modul.draft), "the catalog under test has a draft module");
+
   await visit(`?${TEACHER}`, CARDS_READY);
-  assert.deepEqual(await cardTitles(), ["Mathe", "Chemie"]);
-  await visit(`html/page.html?view=hub&fach=mathe&id=${TEACHER}`, CARDS_READY);
-  assert.deepEqual(await cardTitles(), ["Grundlagen", "Termumformung"]);
-  assert.deepEqual(await texts(".choice .badge"), ["Jetzt starten", "Entwurf"]);
+  assert.deepEqual(await cardTitles(), faecher.map(fach => german(fach.titel)));
+  for (const fach of faecher) {
+    await visit(`html/page.html?view=hub&fach=${fach.id}&id=${TEACHER}`, CARDS_READY);
+    const cards = await page.evaluate("[...document.querySelectorAll('.choice')].map(card => " +
+      "[card.querySelector('.choice__title').textContent.trim(), card.querySelector('.badge')?.textContent.trim() ?? null])");
+    const expected = catalog.module.filter(modul => modul.fach === fach.id)
+      .map(modul => [german(modul.titel), modul.draft ? "Entwurf" : null]);
+    assert.deepEqual(cards, expected, fach.id);
+  }
   assertNoErrors();
 });
 
@@ -123,10 +133,10 @@ test("rule cards open their detail dialog, and Escape closes it", async () => {
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${STUDENT}`, THEMA_READY);
   assert.deepEqual(await texts(".rule-section__title"), ["Rechenregeln", "Brüche", "Potenzen", "Wurzeln", "Binomische Formeln"]);
   await page.click(".rule-card");
-  assert.equal(await isShown("#detailOverlay"), true);
-  assert.deepEqual(await texts("#detailTitle"), ["Punkt vor Strich"]);
+  assert.equal(await isShown("#rkOverlay"), true);
+  assert.deepEqual(await texts("#rkTitle"), ["Punkt vor Strich"]);
   await page.pressKey("Escape");
-  assert.equal(await isShown("#detailOverlay"), false);
+  assert.equal(await isShown("#rkOverlay"), false);
   assertNoErrors();
 });
 
@@ -185,7 +195,7 @@ test("a custom page links back to its hub with the profile ID and runs its quiz"
 test("an English profile gets English interface, content and explanations", async () => {
   await visit(`?${ENGLISH_STUDENT}`, CARDS_READY);
   assert.equal(await page.evaluate("document.documentElement.lang"), "en");
-  assert.deepEqual(await texts(".hero__title"), ["My Learning Centre"]);
+  assert.deepEqual(await texts(".hero__title"), [uiTexts.en["start.title"]]);
   assert.deepEqual(await cardTitles(), ["Maths"]);
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${ENGLISH_STUDENT}#binomische-formeln`, "document.getElementById('explOverlay')?.hidden === false");
   assert.deepEqual(await texts(".panel__title"), ["Flashcards", "Exercises"]);
@@ -204,7 +214,7 @@ test("content missing in the requested language falls back to German under an En
 test("custom pages and their explanations render completely in English", async () => {
   await visit(`html/bindungsarten.html?id=${TEACHER}&lang=en`, PAGE_SHOWN);
   assert.deepEqual(await texts(".topbar__title"), ["Types of bonds compared"]);
-  assert.deepEqual(await texts(".back"), ["← Back"]);
+  assert.equal(await page.evaluate("!!document.querySelector('.back svg')"), true);
   await page.click("#quizBtn");
   assert.match((await texts("#quizCounter"))[0], /^Question 1 of 10/);
   await visit(`html/periodensystem.html?id=${TEACHER}&lang=en#lewis`, "document.getElementById('explOverlay')?.hidden === false");
