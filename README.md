@@ -1,6 +1,6 @@
 # Learning Platform
 
-A static, browser-based tutoring site for **Mathematics** and **Chemistry**. No build step and no dependencies to install. Each student gets a personal link that decides which topics they see and in which language.
+A static, browser-based tutoring site for **Mathematics**, **Chemistry**, **German** and (in preparation) **English**. No build step and no dependencies to install. Each student gets a personal link that decides which topics they see and in which language.
 
 Live: https://scriptbee2.github.io/learning-platform/?&lt;student-id&gt;
 
@@ -14,12 +14,14 @@ Live: https://scriptbee2.github.io/learning-platform/?&lt;student-id&gt;
 | Mathematics | `mathe-sek2-termumformung` | Factoring out, expanding, factorising, rational expressions, simplifying roots: rule cards, flashcards, **practice exercises with step-by-step solutions** |
 | Chemistry | `chemie-sek2-periodensystem` | Periodic table: element details, bond builder, element quiz, step-by-step explainers |
 | Chemistry | `chemie-sek2-bindungsarten` | Types of chemical bonds: comparison table, flashcards, quiz |
+| German | `deutsch-os-kl5-grundlagen` | Parts of speech and word building, year 5: rule cards, exercises, **word games** (word catching, word race) |
+| English | `englisch-os-kl5-grundlagen` | Draft, no content yet (only visible in the teacher view) |
 
 ---
 
 ## How it works
 
-- `data/catalog.json` lists every subject and module and which content types (rule cards, flashcards, exercises, tips) each module has.
+- `data/catalog.json` lists every subject and module and which content types (rule cards, flashcards, exercises, games, tips) each module has.
 - `profiles/<id>.json` lists the modules one student sees, their language and their mascot's name. The profile `"*"` is the teacher view and also shows drafts.
 - Content lives as JSON in `data/content/<subject>/<level>/<topic>/<type>.<lang>.json`; interface texts in `data/i18n/<lang>.json` (German and English).
 - `html/page.html` renders hubs and topics from the catalog with small engine modules in `js/engine/`. The two chemistry pages are bespoke and sit behind the same profile check.
@@ -38,7 +40,7 @@ Details: [`docs/architektur.md`](docs/architektur.md). Design and writing rules:
 | Styling | Custom CSS design system (`css/base.css`, `css/engine/*.css`) |
 | Logic | Vanilla JS ES modules, no framework, no bundler, no npm dependencies |
 | Math | [KaTeX](https://katex.org/), bundled under `lib/katex/` |
-| Mascots | Animated SVG figures: Hamster (`lib/hamster/`) and Nacho the cat (`lib/nacho/`), chosen per profile |
+| Mascots | Animated SVG figures: Hamster (`lib/hamster/`), Nacho the cat (`lib/nacho/`) and a fish (`lib/fisch/`), chosen per profile |
 | Tests | `node --test`: unit tests, data consistency, page tests in headless Chrome |
 
 ---
@@ -63,5 +65,6 @@ npm run new-profile -- --module mathe-sek2-grundlagen,chemie-sek2-bindungsarten 
 ## Adding content
 
 - **New rule card, flashcard, exercise or tip** → edit the JSON file of the module in `data/content/`. Schemas: `docs/architektur.md`.
-- **New topic** → add a module to `data/catalog.json` (start with `"draft": true`), add its content files, run `npm test`, check it with the teacher profile, then remove `draft` and add it to student profiles.
+- **New game** → one module in `js/engine/spiele/<id>.js` plus `css/engine/spiele/<id>.css`, registered in `GAMES` in `js/engine/spiele.js`. Details: `docs/architektur.md`.
+- **New topic** → add a module to `data/catalog.json` (start with `"draft": true`), add its content files, run `npm test`, check it with the teacher profile, then remove `draft` and add it to student profiles. A draft may still lack content files, and it may already be in a student profile: students only see it once `draft` is gone.
 - **New language** → add it to `sprachen` in the catalog, add `data/i18n/<lang>.json` with every key, then add a translation next to every `*.de.json` file (content, `data/explain/`, `data/chemie/`). `npm test` checks that each translation has the same structure as the German file.

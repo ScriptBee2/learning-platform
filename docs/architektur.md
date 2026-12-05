@@ -39,6 +39,7 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 ```
 
 - `id` ist immer `<fach>-<stufe>-<thema>` (der Test prüft das).
+- `draft: true` = Entwurf: nur das Lehrer-Profil sieht das Modul (mit Badge „Entwurf“), Schüler nie, auch wenn es in ihrem Profil steht. Ein Entwurf darf noch Inhaltsdateien fehlen lassen; die Tests prüfen bei Entwürfen nur die Dateien, die es schon gibt. Ein freigegebenes Modul braucht jede Datei aus `typen` in jeder Sprache aus `sprachen`.
 - Texte für die Oberfläche (`titel`, `text`, `seitentitel`) sind Objekte je Sprache. Fehlt eine Sprache, gilt `standardSprache`.
 - `sprachen` eines Moduls: in welchen Sprachen Inhaltsdateien existieren. Die erste ist der Ersatz, wenn die gewünschte fehlt.
 - `typen`: Reihenfolge = Reihenfolge auf der Seite. `slot` ist `main` (Hauptfläche) oder `aside` (Seitenleiste). `tipps` hat keinen Slot.
@@ -60,16 +61,27 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 
 | Typ | Schema |
 |---|---|
-| `regelkarten` | `{ sections: [{ id, title, accent, rules: [Regel] }] }`. Regel: `label`, `card` (TeX), `title?`, `formula`, `condition?`, `inWords`, `steps?`, `whyLabel?`, `why`, `derivation?`, `examples: [TeX \| { tex, note?, ok? }]`, `mistakes?: [{ wrong, right, note? }]` |
+| `regelkarten` | `{ sections: [{ id, title, accent, text?, rules: [Regel] }] }`. **Formel-Modus** (Mathe, Chemie), Regel: `label`, `card` (TeX), `title?`, `formula`, `condition?`, `inWords`, `steps?`, `whyLabel?`, `why`, `derivation?`, `examples: [TeX \| { tex, note?, ok? }]`, `mistakes?: [{ wrong, right, note? }]`. **Text-Modus** (Sprachen, ohne KaTeX), sobald ein Abschnitt `text: true` hat. Regel: `art`, `label`, `word` (Beispielwort, HTML), `rule` (Kurzbegriff), `merksatz`, `examples: [{ word, note? }]`, `mistake?: { wrong, right, note }`. Sonderfall `art: "satz"`: `label`, `rule`, `words: [{ w, color }]`, `legend: [{ label, color }]`, jedes Wort als Chip in seiner Palettenfarbe |
 | `lernkarten` | `{ cards: [{ front, section \| accent, intro?, ordered?, items: [{ label, tex \| text }], explainBtn? }] }`. `section` übernimmt die Farbe des Regelkarten-Abschnitts |
-| `uebungen` | `{ tasks: [{ topic, level: easy\|medium\|hard, type, q, note, ergebnis?, solution: [{ title, rule?, text?, tex? }] }] }`. `topic` = `id` eines Regelkarten-Abschnitts |
+| `uebungen` | `{ tasks: [{ topic, level: easy\|medium\|hard, type, q \| qHtml, note, ergebnis? \| ergebnisHtml?, solution: [{ title, rule?, text?, tex? }] }] }`. `topic` = `id` eines Regelkarten-Abschnitts. `q`/`ergebnis` sind TeX (groß gesetzt), `qHtml`/`ergebnisHtml` reines HTML für Aufgaben ohne Formeln (Sprachen); HTML gewinnt, wenn beides da ist |
+| `spiele` | `{ spiele: [{ id, titel, untertitel, icon, accent, soon? }], arten: { <key>: { label, hint, accent, words: ["…"] } } }`. `id` wählt das Spiel aus `GAMES` (siehe Engines); unbekannte IDs oder `soon: true` erscheinen als „Bald“. `arten` = Wortarten mit Wortlisten, mindestens zwei (Spiele brauchen Störwörter) |
 | `tipps` | `{ tips: ["…"] }` |
 
 Texte in Inhaltsdateien und in `data/i18n/` dürfen HTML und Formeln in `$…$` enthalten (nur eigene, vertrauenswürdige Inhalte). Texte aus dem Katalog sind reiner Text und werden beim Einsetzen escaped. Die Startseiten-Tipps liegen in `data/content/start/tipps.<sprache>.json`.
 
 ## Engines: `js/engine/<typ>.js`
 
-Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (schließt ihre Dialoge, z. B. wenn eine Erklärung aufgeht). `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, profile, modul, typ, sections, math }`: Übersetzer, Profil, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`), KaTeX-Helfer in der Inhaltssprache (`createMath(lang)`) und die Themen-Abschnitte des Moduls (aus den Regelkarten; Lernkarten und Übungen nehmen daraus Titel und Farben). Dialoge legt die Engine selbst an, einmal pro Seite. Neue Engines in `js/engine/registry.js` eintragen. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
+Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (schließt ihre Dialoge, z. B. wenn eine Erklärung aufgeht). `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, modul, typ, sections, math, mascot }`: Übersetzer, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`), die Themen-Abschnitte des Moduls (aus den Regelkarten; Lernkarten und Übungen nehmen daraus Titel und Farben), KaTeX-Helfer in der Inhaltssprache (`createMath(lang)`) und das Maskottchen des Profils (`createNarrator(el)`, `showResult(el, erreicht, moeglich)`). Dialoge legt die Engine selbst an, einmal pro Seite. Neue Engines in `js/engine/registry.js` eintragen. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
+
+Engines: `regelkarten`, `lernkarten`, `uebungen`, `spiele`, `tipps`; dazu der Erklär-Player `explainer.js` (kein Katalog-Typ, sondern über `explain` im Modul).
+
+### Spiele: `js/engine/spiele.js` und `js/engine/spiele/<id>.js`
+
+- `spiele.js` baut nur das Panel in der Seitenleiste und die Spielauswahl. Welche Spiele es gibt, steht im Verzeichnis `export const GAMES = { wortfangen, wortrennen }`.
+- **Ein Spiel = ein Modul** in `js/engine/spiele/<id>.js` mit `create(spiel, data, ctx)` → `{ open, close }`. `spiel` ist der Eintrag aus `spiele`, `data` die ganze Spieldatei (also auch `arten`), `ctx` wie bei den Engines. Das Spiel legt seinen Dialog einmal an; `open()` zeigt den Startschirm, `close()` stoppt alles und blendet aus.
+- **Zeitsteuerung nur über `createTimers()`** aus `js/core/timers.js` (`later`, `every`, `frame`, `clear`). Beim Abbrechen, Schließen und vor jedem neuen Schirm ruft das Spiel `timers.clear()`, damit nichts unsichtbar weiterläuft. Zufall über `pick`/`pickOther` aus `js/core/random.js` (`pickOther` gibt `null` zurück statt endlos zu suchen, wenn es keine andere Wahl gibt).
+- **Styles:** Gemeinsames (Panel, Auswahl, HUD, Schirme, Maskottchen, Chips) in `css/engine/spiele.css`, alles Spieleigene in `css/engine/spiele/<id>.css`.
+- **Neues Spiel:** Modul anlegen und in `GAMES` eintragen, CSS-Datei anlegen und in `html/page.html` verlinken, neue Texte unter `spiele.…` in jede Datei in `data/i18n/`, Eintrag in `spiele` der Spieldatei. Bis das Modul fertig ist, steht der Eintrag mit `soon: true` als „Bald“ in der Auswahl.
 
 ## Sprachen
 
@@ -88,5 +100,5 @@ Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (sc
 `npm test` (Node ≥ 22, Chrome; anderer Pfad über `CHROME_PATH`):
 
 - `tests/unit/`: reine Logik aus `js/core/` und `tools/`.
-- `tests/integration/data.test.js`: Katalog, Inhalte, Profile und Oberflächentexte passen zusammen.
-- `tests/integration/pages.test.js`: echte Seiten in Headless-Chrome über einen eigenen Testserver mit Profilen aus `tests/fixtures/profiles/`.
+- `tests/integration/data.test.js`: Katalog, Inhalte, Profile und Oberflächentexte passen zusammen (bei Entwürfen nur vorhandene Inhaltsdateien).
+- `tests/integration/pages.test.js`: echte Seiten in Headless-Chrome über einen eigenen Testserver mit Profilen aus `tests/fixtures/profiles/`. Die Fächer kommen aus dem Katalog, eine feste Liste gibt es nicht; die Spiele werden auch beim Abbrechen geprüft.
