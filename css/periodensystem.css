@@ -1,12 +1,12 @@
 :root {
-  --c-alkali:      #f87171;
-  --c-erdalkali:   #fb923c;
-  --c-uebergang:   #fbbf24;
+  --c-alkali:      var(--red);
+  --c-erdalkali:   var(--orange);
+  --c-uebergang:   var(--yellow);
   --c-metall:      #a3e635;
   --c-halbmetall:  #34d399;
-  --c-nichtmetall: #22d3ee;
-  --c-halogen:     #60a5fa;
-  --c-edelgas:     #c084fc;
+  --c-nichtmetall: var(--cyan);
+  --c-halogen:     var(--blue);
+  --c-edelgas:     var(--purple);
   --c-lanthan:     #f472b6;
   --c-actinoid:    #e879f9;
 

@@ -12,9 +12,16 @@
   --bg:            #f2ede4;   /* Seitenhintergrund (Papier) */
   --surface:       #fdfaf4;
   --surface-sunken: rgba(120, 100, 70, 0.06);
-  --surface-hover:  rgba(148, 163, 184, 0.12);
-  --border:        rgba(148, 163, 184, 0.2);
-  --border-strong: rgba(148, 163, 184, 0.4);
+  --neutral:       #94a3b8;   /* Grau für Linien, Ränder und neutrale Flächen */
+  --surface-hover:  color-mix(in srgb, var(--neutral) 12%, transparent);
+  --border:        color-mix(in srgb, var(--neutral) 20%, transparent);
+  --border-strong: color-mix(in srgb, var(--neutral) 40%, transparent);
+  --backdrop:      rgba(15, 23, 42, 0.72);   /* abgedunkelter Hintergrund hinter Dialogen */
+  --shine:         #ffffff;   /* Glanzlichter */
+
+  /* Heftpapier */
+  --paper-line:   rgba(180, 160, 120, 0.15);
+  --paper-margin: rgba(220, 100, 80, 0.2);
 
   /* Text */
   --text:        #2c3440;
@@ -49,7 +56,7 @@
 
   /* Rückmeldung */
   --success:      #6ee7b7;
-  --danger:       #f87171;
+  --danger:       var(--red);
   --danger-text:  #fca5a5;
 
   /* Akzent der aktuellen Komponente – wird lokal überschrieben */
@@ -153,7 +160,7 @@ body {
   line-height: var(--lh-normal);
   color: var(--text);
   background-color: var(--bg);
-  background-image: linear-gradient(rgba(180,160,120,0.15) 1px, transparent 1px);
+  background-image: linear-gradient(var(--paper-line) 1px, transparent 1px);
   background-size: 100% 28px;
   background-attachment: fixed;
   position: relative;
@@ -163,7 +170,7 @@ body::before {
   position: fixed;
   left: 44px; top: 0; bottom: 0;
   width: 2px;
-  background: rgba(220,100,80,0.2);
+  background: var(--paper-margin);
   pointer-events: none;
   z-index: 0;
 }
@@ -332,10 +339,10 @@ a.choice:hover {
   opacity: 0.72;
   z-index: 2;
 }
-.choice:nth-child(1)::before { background: rgba(239,68,68,0.35);  transform: translateX(-50%) rotate(-2deg); }
-.choice:nth-child(2)::before { background: rgba(251,191,36,0.4);  transform: translateX(-50%) rotate(1deg); }
-.choice:nth-child(3)::before { background: rgba(99,102,241,0.35); transform: translateX(-50%) rotate(-0.5deg); }
-.choice:nth-child(4)::before { background: rgba(16,185,129,0.35); transform: translateX(-50%) rotate(2deg); }
+.choice:nth-child(1)::before { background: color-mix(in srgb, var(--red) 40%, transparent);  transform: translateX(-50%) rotate(-2deg); }
+.choice:nth-child(2)::before { background: color-mix(in srgb, var(--yellow) 40%, transparent);  transform: translateX(-50%) rotate(1deg); }
+.choice:nth-child(3)::before { background: color-mix(in srgb, var(--indigo) 35%, transparent); transform: translateX(-50%) rotate(-0.5deg); }
+.choice:nth-child(4)::before { background: color-mix(in srgb, var(--green) 35%, transparent); transform: translateX(-50%) rotate(2deg); }
 
 /* Farbstreifen oben */
 .choice::after {
@@ -371,7 +378,7 @@ a.choice:hover {
   margin-top: var(--sp-2);
   padding: var(--sp-1) var(--sp-3);
   border-radius: var(--r-pill);
-  background: rgba(148, 163, 184, 0.15);
+  background: color-mix(in srgb, var(--neutral) 15%, transparent);
   color: var(--text-muted);
   font-size: var(--fs-sm);
   font-weight: 600;
@@ -396,7 +403,7 @@ a.choice:hover {
   text-decoration: none;
   transition: background var(--t-fast), border-color var(--t-fast), filter var(--t-fast), transform var(--t-fast);
 }
-.btn:hover { background: var(--surface-hover); border-color: rgba(148, 163, 184, 0.65); }
+.btn:hover { background: var(--surface-hover); border-color: color-mix(in srgb, var(--neutral) 65%, transparent); }
 .btn:disabled { opacity: 0.35; cursor: default; background: transparent; }
 
 .btn--primary {
@@ -433,7 +440,7 @@ a.choice:hover {
 }
 .close:hover { color: var(--text); background: var(--surface-hover); }
 .close--on-accent { color: var(--on-accent); }
-.close--on-accent:hover { color: #000; background: rgba(255, 255, 255, 0.25); }
+.close--on-accent:hover { color: var(--on-accent); background: color-mix(in srgb, var(--shine) 25%, transparent); }
 
 /* ---------- 7. Seitenleiste ---------- */
 .sidebar {
@@ -509,7 +516,7 @@ a.choice:hover {
   align-items: center;
   justify-content: center;
   padding: var(--sp-6);
-  background: rgba(15, 23, 42, 0.72);
+  background: var(--backdrop);
   backdrop-filter: blur(3px);
 }
 

@@ -1,12 +1,12 @@
 .expl-dialog {
   --e:        var(--yellow);  --e-stroke: #92400e;
   --ring:     #475569;  --mark:     #b45309;  --pt-row:   var(--cyan);  --pt-col:   var(--amber);
-  --pt-cell:  #334155;  --pt-sym:   #94a3b8;  --pt-hot:   #ffffff;
+  --pt-cell:  #334155;  --pt-sym:   var(--neutral);  --pt-hot:   var(--shine);
   /* Atome (Oktettregel), Funkeln, Hufeisenmagnet und Plättchen (Formel umstellen), Hilfslinien */
   --atom-green: #4ade80;  --atom-rose: #fb7185;  --spark: #fde047;
   --magnet:   #9ca3af;  --magnet-n: #ef4444;  --magnet-s: #3b82f6;
   --plate:    #d4dae3;  --plate-shine: #eef2f7;
-  --line-soft: #94a3b8;  --area-orange: #f97316;  --label-light: #ffffff;
+  --line-soft: var(--neutral);  --area-orange: #f97316;  --label-light: var(--shine);
 }
 
 .expl-dialog {

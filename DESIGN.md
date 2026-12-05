@@ -87,6 +87,12 @@ Alle Werte sind CSS-Variablen auf `:root` in `base.css`. **Im Seiten-CSS keine e
 | `--surface` | `#fdfaf4` | Karten, Dialoge, Seitenleiste |
 | `--surface-sunken` | braun 6 % | Kästen innerhalb von Karten |
 | `--border` / `--border-strong` | grau 20 % / 40 % | Trennlinien / Konturen |
+| `--neutral` | `#94a3b8` | neutrales Grau, Basis für Ränder, Hover und graue Flächen (`color-mix`) |
+| `--backdrop` | dunkel 72 % | abgedunkelter Hintergrund hinter Dialogen |
+| `--shine` | `#ffffff` | Glanzlichter, Weiß auf Farbe |
+| `--paper-line` / `--paper-margin` | braun / rot, transparent | Heftlinien und Randlinie des Seitenhintergrunds |
+| `--ink` | `#1a1310` | Tinte: Handschrift-Titel, Konturen der Holzschilder |
+| `--wood-…` | beige | Holzschilder Zurück-Pfeil und Home (`face`, `edge`, `grain`, `grain-light`, `line`) |
 | `--text` | `#2c3440` | Fließtext |
 | `--text-muted` | `#64748b` | Hinweise, Beschriftungen |
 | `--text-strong` | `#1e293b` | Hervorhebungen, Formeln |
@@ -96,7 +102,7 @@ Alle Werte sind CSS-Variablen auf `:root` in `base.css`. **Im Seiten-CSS keine e
 Palette: `--blue`, `--cyan`, `--green`, `--amber`, `--yellow`, `--orange`, `--red`, `--purple`, `--indigo`.
 Fächer: `--c-mathe` (indigo), `--c-chemie` (grün), `--c-deutsch` (rot), `--c-englisch` (gelb).
 
-Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix()`: `color-mix(in srgb, var(--accent) 20%, var(--surface))`.
+Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix()`: `color-mix(in srgb, var(--accent) 20%, var(--surface))`. Auch Variablen im Seiten-CSS verweisen auf Tokens, wenn der Wert gleich ist (z. B. `--c-halogen: var(--blue)`).
 
 ### Abstände (4-px-Raster)
 

@@ -6,7 +6,7 @@
   --race-sky-mid:      #dff1f8;
   --race-sky-ground:   #eaf6ee;
   --hurdle-ink:        #102a38;
-  --hurdle-paper:      #ffffff;
+  --hurdle-paper:      var(--shine);
   --hurdle-shade:      #e2e8f0;
   --hurdle-band:       #84cc16;
   --hurdle-band-light: #a3e635;
