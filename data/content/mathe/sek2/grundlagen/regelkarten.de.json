@@ -7,7 +7,7 @@
       "rules": [
         {
           "label": "Punkt vor Strich",
-          "card": "3 + 4 \\cdot 2 = 11",
+          "card": "a + b \\cdot c = a + (b \\cdot c)",
           "formula": "\\cdot \\;\\text{und}\\; \\div \\quad\\text{vor}\\quad + \\;\\text{und}\\; -",
           "inWords": "Mal und Geteilt rechnest du vor Plus und Minus.",
           "why": "Mal und Geteilt heißen Punktrechnung (wegen der Zeichen $\\cdot$ und $\\div$), Plus und Minus heißen Strichrechnung. Die Punktrechnung bindet stärker. Stell dir eine unsichtbare Klammer um $4 \\cdot 2$ vor: $3 + (4 \\cdot 2)$.",
@@ -25,7 +25,7 @@
         },
         {
           "label": "Klammern zuerst",
-          "card": "(3 + 4) \\cdot 2 = 14",
+          "card": "(a + b) \\cdot c \\neq a + b \\cdot c",
           "title": "Rechenreihenfolge",
           "formula": "\\text{Klammern} \\;\\to\\; \\text{Potenzen} \\;\\to\\; \\cdot,\\ \\div \\;\\to\\; +,\\ -",
           "inWords": "Erst Klammern, dann Potenzen, dann Punkt vor Strich. Was gleichrangig ist, rechnest du von links nach rechts.",
@@ -48,7 +48,7 @@
         },
         {
           "label": "Vorzeichen",
-          "card": "(-3) \\cdot (-4) = +12",
+          "card": "(-a) \\cdot (-b) = a \\cdot b",
           "formula": "(-) \\cdot (-) = (+) \\qquad (-) \\cdot (+) = (-)",
           "inWords": "Gleiche Vorzeichen ergeben Plus, verschiedene Vorzeichen ergeben Minus. Das gilt beim Malnehmen und beim Teilen.",
           "why": "Ein Minus vor einer Zahl bedeutet „das Gegenteil davon“. Das Gegenteil vom Gegenteil ist wieder das Original. Darum wird aus zwei Minus ein Plus: $-(-8) = +8$. Genauso beim Malnehmen: $(-3) \\cdot (-4)$ ist das Gegenteil von $3 \\cdot (-4) = -12$, also $+12$.",
@@ -68,7 +68,7 @@
         },
         {
           "label": "Division durch 0",
-          "card": "5 \\div 0 \\;\\text{geht nicht}",
+          "card": "a \\div 0 \\;\\;\\text{geht nicht}",
           "formula": "a \\div 0 \\;\\;\\text{ist nicht definiert}",
           "inWords": "Durch 0 kann man nicht teilen.",
           "why": "Teilen ist die Umkehrung von Malnehmen: $12 \\div 3 = 4$, weil $4 \\cdot 3 = 12$. Für $5 \\div 0$ bräuchtest du eine Zahl, die mal 0 genau 5 ergibt. Die gibt es nicht, denn alles mal 0 ergibt 0.",
@@ -106,7 +106,7 @@
       "rules": [
         {
           "label": "Erweitern und Kürzen",
-          "card": "\\frac{1}{2} = \\frac{2}{4} = \\frac{3}{6}",
+          "card": "\\frac{a}{b} = \\frac{a \\cdot k}{b \\cdot k}",
           "title": "Brüche erweitern und kürzen",
           "formula": "\\frac{a}{b} = \\frac{a \\cdot k}{b \\cdot k}",
           "condition": "für $b \\neq 0$ und $k \\neq 0$",
@@ -136,7 +136,7 @@
         },
         {
           "label": "Addieren / Subtrahieren",
-          "card": "\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}",
+          "card": "\\frac{a}{c} + \\frac{b}{c} = \\frac{a + b}{c}",
           "title": "Brüche addieren und subtrahieren",
           "formula": "\\frac{a}{c} + \\frac{b}{c} = \\frac{a + b}{c}",
           "condition": "nur bei gleichem Nenner, $c \\neq 0$",
@@ -170,7 +170,7 @@
         },
         {
           "label": "Multiplizieren",
-          "card": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{1}{2}",
+          "card": "\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{a \\cdot c}{b \\cdot d}",
           "title": "Brüche multiplizieren",
           "formula": "\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{a \\cdot c}{b \\cdot d}",
           "condition": "für $b, d \\neq 0$",
@@ -194,7 +194,7 @@
         },
         {
           "label": "Dividieren",
-          "card": "\\frac{3}{4} \\div \\frac{3}{8} = 2",
+          "card": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}",
           "title": "Brüche dividieren",
           "formula": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}",
           "condition": "für $b, c, d \\neq 0$",
@@ -225,7 +225,7 @@
       "rules": [
         {
           "label": "Was ist eine Potenz?",
-          "card": "2^3 = 2 \\cdot 2 \\cdot 2 = 8",
+          "card": "a^n = \\underbrace{a \\cdot a \\cdot \\ldots \\cdot a}_{n\\ \\text{Faktoren}}",
           "title": "Potenzen – die Grundidee",
           "formula": "a^n = \\underbrace{a \\cdot a \\cdot \\ldots \\cdot a}_{n\\ \\text{Faktoren}}",
           "condition": "für $n = 1, 2, 3, \\ldots$",
@@ -253,7 +253,7 @@
           ]
         },
         {
-          "label": "Gleiche Basis – multiplizieren",
+          "label": "Gleiche Basis – Produkt",
           "card": "a^m \\cdot a^n = a^{m+n}",
           "formula": "a^m \\cdot a^n = a^{m+n}",
           "inWords": "Bei gleicher Basis werden die Exponenten addiert. Die Basis bleibt.",
@@ -281,7 +281,7 @@
           ]
         },
         {
-          "label": "Gleiche Basis – dividieren",
+          "label": "Gleiche Basis – Quotient",
           "card": "a^m \\div a^n = a^{m-n}",
           "formula": "a^m \\div a^n = a^{m-n}",
           "condition": "für $a \\neq 0$",
@@ -396,7 +396,7 @@
       "rules": [
         {
           "label": "Was ist eine Wurzel?",
-          "card": "\\sqrt{9} = 3, \\;\\text{denn}\\; 3^2 = 9",
+          "card": "\\sqrt{a} = b \\;\\Leftrightarrow\\; b^2 = a",
           "title": "Wurzeln – die Grundidee",
           "formula": "\\sqrt{a} = b \\quad\\text{bedeutet}\\quad b^2 = a \\;\\text{und}\\; b \\geq 0",
           "condition": "für $a \\geq 0$",
@@ -549,8 +549,8 @@
       "accent": "red",
       "rules": [
         {
-          "label": "1. Formel – Plus",
-          "card": "(a + b)^2 = a^2 + 2ab + b^2",
+          "label": "1. Formel",
+          "card": "\\begin{aligned} &(a + b)^2 \\\\ &= a^2 + 2ab + b^2 \\end{aligned}",
           "title": "1. binomische Formel",
           "formula": "(a + b)^2 = a^2 + 2ab + b^2",
           "inWords": "Quadrat des ersten Glieds, plus doppeltes Produkt, plus Quadrat des zweiten Glieds.",
@@ -576,8 +576,8 @@
           ]
         },
         {
-          "label": "2. Formel – Minus",
-          "card": "(a - b)^2 = a^2 - 2ab + b^2",
+          "label": "2. Formel",
+          "card": "\\begin{aligned} &(a - b)^2 \\\\ &= a^2 - 2ab + b^2 \\end{aligned}",
           "title": "2. binomische Formel",
           "formula": "(a - b)^2 = a^2 - 2ab + b^2",
           "inWords": "Wie die 1. Formel, nur ist der mittlere Term negativ. Das letzte Glied bleibt positiv.",
@@ -604,8 +604,8 @@
           ]
         },
         {
-          "label": "3. Formel – Summe · Differenz",
-          "card": "(a + b)(a - b) = a^2 - b^2",
+          "label": "3. Formel",
+          "card": "\\begin{aligned} &(a + b)(a - b) \\\\ &= a^2 - b^2 \\end{aligned}",
           "title": "3. binomische Formel",
           "formula": "(a + b)(a - b) = a^2 - b^2",
           "inWords": "Summe mal Differenz derselben zwei Zahlen ergibt die Differenz ihrer Quadrate.",
@@ -631,8 +631,8 @@
           ]
         },
         {
-          "label": "Rückwärts: faktorisieren",
-          "card": "x^2 - 25 = (x + 5)(x - 5)",
+          "label": "Umkehrung",
+          "card": "\\begin{aligned} &a^2 \\pm 2ab + b^2 \\\\ &= (a \\pm b)^2 \\end{aligned}",
           "title": "Binomische Formeln rückwärts",
           "formula": "\\begin{aligned} a^2 + 2ab + b^2 &= (a + b)^2 \\\\ a^2 - 2ab + b^2 &= (a - b)^2 \\\\ a^2 - b^2 &= (a + b)(a - b) \\end{aligned}",
           "inWords": "Du verwandelst eine Summe in ein Produkt. Das nennt man faktorisieren.",

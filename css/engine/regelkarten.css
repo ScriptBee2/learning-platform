@@ -26,9 +26,10 @@
 
 .rule-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fill, min(260px, 100%));
   gap: var(--sp-3);
 }
+@media (max-width: 600px) { .rule-grid { grid-template-columns: 1fr; } }   /* Handy: volle Breite */
 
 /* Karte in drei Ebenen: ::before ist das Papier (Form mit Eselsohr-Zuschnitt, Lochstreifen und
    ausgestanzten Löchern), ::after die umgeknickte Ecke, darüber der Inhalt.
@@ -99,7 +100,8 @@
   color: var(--accent-text);
 }
 .rule-card__formula {
-  flex: 1;
+  flex: 1 0 auto;            /* nicht schrumpfen: sonst schneidet overflow Exponenten oben/unten ab */
+  padding-block: 4px;
   display: flex;
   align-items: center;
   overflow-x: auto;
@@ -107,6 +109,8 @@
   color: var(--text-strong);
   font-size: 1.1rem;
 }
+/* nie mitten in der Formel umbrechen: Zeilen setzt der Inhalt selbst (aligned, 2. Zeile beginnt mit =) */
+.rule-card__formula .katex { white-space: nowrap; }
 
 .rule-detail { display: flex; flex-direction: column; gap: var(--sp-4); }
 .rule-detail__box {

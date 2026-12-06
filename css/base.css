@@ -491,7 +491,7 @@ a.choice:hover {
   transition: transform var(--t-base), color var(--t-fast);
 }
 .sidebar__toggle::before {
-  content: "›";
+  content: "\203A";   /* › als Escape: unabhängig vom Zeichensatz der Auslieferung */
   display: inline-block;
   font-size: 1.4rem;
   transition: transform var(--t-base);

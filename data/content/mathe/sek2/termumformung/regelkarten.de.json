@@ -7,7 +7,7 @@
       "rules": [
         {
           "label": "Gemeinsamer Faktor",
-          "card": "3x^2 + 6x = 3x(x + 2)",
+          "card": "ab + ac = a(b + c)",
           "title": "Gemeinsamen Faktor ausklammern",
           "formula": "a \\cdot b + a \\cdot c = a(b + c)",
           "inWords": "Den Faktor, der in allen Summanden vorkommt, schreibst du vor die Klammer. In der Klammer bleibt, was nach dem Kürzen übrig ist.",
@@ -42,7 +42,7 @@
         },
         {
           "label": "Negatives Ausklammern",
-          "card": "-a^2 + 2a = -a(a - 2)",
+          "card": "\\begin{aligned} &-ab - ac \\\\ &= -a(b + c) \\end{aligned}",
           "title": "Negatives Ausklammern",
           "formula": "-a \\cdot b - a \\cdot c = -a(b + c)",
           "inWords": "Manchmal ist es sinnvoll, ein negatives Vorzeichen mit auszuklammern. Beim Ausklammern von $-a$ dreht sich das Vorzeichen aller Summanden im Klammer um.",
@@ -70,8 +70,8 @@
           ]
         },
         {
-          "label": "Klammerausdruck ausklammern",
-          "card": "x(a+b) + y(a+b) = (a+b)(x+y)",
+          "label": "Gemeinsame Klammer",
+          "card": "\\begin{aligned} &x(a + b) + y(a + b) \\\\ &= (a + b)(x + y) \\end{aligned}",
           "title": "Gemeinsamen Klammerausdruck ausklammern",
           "formula": "P \\cdot x + P \\cdot y = P(x + y)",
           "inWords": "Auch ein ganzer Klammerausdruck kann gemeinsamer Faktor sein. Dann wird er wie eine Zahl vor die große Klammer geschrieben.",
@@ -96,7 +96,7 @@
       "rules": [
         {
           "label": "Distributivgesetz",
-          "card": "3(x + 2) = 3x + 6",
+          "card": "a(b + c) = ab + ac",
           "title": "Klammer ausmultiplizieren (Distributivgesetz)",
           "formula": "a(b + c) = ab + ac",
           "inWords": "Jeder Term in der Klammer wird mit dem Faktor außen malgenommen. Das Vorzeichen vor der Klammer gehört zum Faktor.",
@@ -135,7 +135,7 @@
         },
         {
           "label": "Doppelte Klammer",
-          "card": "(x+2)(x+3) = x^2 + 5x + 6",
+          "card": "\\begin{aligned} &(a + b)(c + d) \\\\ &= ac + ad + bc + bd \\end{aligned}",
           "title": "Doppelte Klammer ausmultiplizieren",
           "formula": "(a + b)(c + d) = ac + ad + bc + bd",
           "inWords": "Jeden Term der ersten Klammer mit jedem Term der zweiten Klammer malnehmen. Bei zwei Termen pro Klammer entstehen genau vier Produkte.",
@@ -170,8 +170,8 @@
           ]
         },
         {
-          "label": "Binomische Formeln anwenden",
-          "card": "(a+b)^2 = a^2+2ab+b^2",
+          "label": "Binomische Formel(n)",
+          "card": "\\begin{aligned} &(a \\pm b)^2 \\\\ &= a^2 \\pm 2ab + b^2 \\end{aligned}",
           "title": "Binomische Formeln zum Ausmultiplizieren",
           "formula": "(a + b)^2 = a^2 + 2ab + b^2",
           "inWords": "Die drei binomischen Formeln sind Abkürzungen für häufig auftretende Produkte. Du erkennst das Muster und schreibst sofort das Ergebnis hin.",
@@ -200,8 +200,8 @@
       "accent": "amber",
       "rules": [
         {
-          "label": "Gemeinsamen Faktor erkennen",
-          "card": "6x^2 + 4x = 2x(3x + 2)",
+          "label": "Gemeinsamer Faktor",
+          "card": "ab + ac = a(b + c)",
           "title": "Schritt 1: Gemeinsamen Faktor erkennen",
           "formula": "a \\cdot b + a \\cdot c = a(b + c)",
           "inWords": "Prüfe zuerst, ob alle Summanden einen gemeinsamen Faktor (Zahl und/oder Variable) haben. Wenn ja, klammere ihn aus.",
@@ -227,8 +227,8 @@
           ]
         },
         {
-          "label": "Binomische Formel rückwärts",
-          "card": "x^2 - 9 = (x+3)(x-3)",
+          "label": "Binomische Formel(n)",
+          "card": "\\begin{aligned} &a^2 \\pm 2ab + b^2 \\\\ &= (a \\pm b)^2 \\end{aligned}",
           "title": "Binomische Formeln rückwärts erkennen",
           "formula": "a^2 - b^2 = (a+b)(a-b)",
           "inWords": "Erkenne in einem Term das Muster einer binomischen Formel – dann lässt er sich sofort in ein Produkt umschreiben.",
@@ -265,7 +265,7 @@
         },
         {
           "label": "Vollständig faktorisieren",
-          "card": "2x^3 - 8x = 2x(x+2)(x-2)",
+          "card": "\\begin{aligned} &ax^2 - ab^2 \\\\ &= a(x + b)(x - b) \\end{aligned}",
           "title": "Vollständig faktorisieren",
           "formula": "\\text{Schritt für Schritt: ausklammern, dann Muster erkennen}",
           "inWords": "Ein Term ist vollständig faktorisiert, wenn kein weiteres Ausklammern und kein weiteres Erkennen einer binomischen Formel mehr möglich ist.",
@@ -296,7 +296,7 @@
       "rules": [
         {
           "label": "Zähler und Nenner faktorisieren",
-          "card": "\\frac{x^2-4}{x^2-2x} = \\frac{(x+2)(x-2)}{x(x-2)}",
+          "card": "\\frac{a \\cdot c}{b \\cdot c} = \\frac{a}{b}",
           "title": "Bruchterme kürzen: Schritt 1 – Faktorisieren",
           "formula": "\\frac{Z}{N} \\to \\text{Z und N faktorisieren}",
           "inWords": "Bevor du kürzen kannst, musst du Zähler und Nenner in Produkte zerlegen. Kürzen geht nur mit gemeinsamen Faktoren, nicht mit Summanden.",
@@ -332,7 +332,7 @@
         },
         {
           "label": "Definitionsmenge",
-          "card": "\\frac{1}{x-3} \\quad (x \\neq 3)",
+          "card": "\\frac{Z(x)}{N(x)}: \\quad N(x) \\neq 0",
           "title": "Definitionsmenge von Bruchtermen",
           "formula": "N(x) \\neq 0",
           "condition": "der Nenner darf nie 0 sein",
@@ -360,7 +360,7 @@
         },
         {
           "label": "Brüche mit Potenztermen",
-          "card": "\\frac{x^{2p+4} - 2x^p + x^{-4}}{3x^{p+2} - 3x^{-2}}",
+          "card": "\\begin{aligned} &x^{p+k} + x^p \\\\ &= x^p\\,(x^k + 1) \\end{aligned}",
           "title": "Brüche mit variablen Exponenten",
           "formula": "\\frac{x^{2p+4} - 2x^p \\cdot x^0 + x^{-4}}{3x^{p+2} - 3x^{-2}}",
           "inWords": "Bei variablen Exponenten: gemeinsamen Faktor mit dem kleinsten Exponenten ausklammern. Dann kürzen wie üblich.",
@@ -386,7 +386,7 @@
       "rules": [
         {
           "label": "Produkt unter der Wurzel",
-          "card": "\\sqrt{48} = 4\\sqrt{3}",
+          "card": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}",
           "title": "Produkt unter der Wurzel aufteilen",
           "formula": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}",
           "condition": "für $a, b \\geq 0$",
@@ -441,7 +441,7 @@
         },
         {
           "label": "Rationalisieren",
-          "card": "\\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}",
+          "card": "\\frac{a}{\\sqrt{b}} = \\frac{a \\cdot \\sqrt{b}}{b}",
           "title": "Nenner rationalisieren",
           "formula": "\\frac{a}{\\sqrt{b}} = \\frac{a \\cdot \\sqrt{b}}{b}",
           "inWords": "Eine Wurzel im Nenner ist kein vereinfachter Ausdruck. Du erweiterst den Bruch mit der Wurzel – so verschwindet die Wurzel aus dem Nenner.",
@@ -475,7 +475,7 @@
       "rules": [
         {
           "label": "Variable als Faktor",
-          "card": "3p = 3x \\;\\Rightarrow\\; x = p",
+          "card": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}",
           "title": "Fall 1: Die Variable steht als Faktor in einem Produkt",
           "formula": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}",
           "condition": "für $a \\neq 0$",
@@ -543,7 +543,7 @@
         },
         {
           "label": "Zwei oder mehr Terme",
-          "card": "p = 3x - kx \\;\\Rightarrow\\; x = \\frac{p}{3-k}",
+          "card": "\\begin{aligned} &p = ax - bx \\\\ &\\Rightarrow\\; x = \\frac{p}{a - b} \\end{aligned}",
           "title": "Fall 3: Die Variable steht in zwei oder mehr Termen",
           "formula": "p = ax - bx \\;\\Rightarrow\\; p = x(a-b) \\;\\Rightarrow\\; x = \\frac{p}{a-b}",
           "condition": "für $a - b \\neq 0$",
