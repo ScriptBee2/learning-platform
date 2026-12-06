@@ -693,7 +693,6 @@ a.choice:hover {
   .page--with-sidebar:has(.sidebar--collapsed) { padding-right: var(--page-pad); }
 }
 @media (max-width: 600px) {
-  body { filter: brightness(0.92); }
   .page--hub { padding: var(--sp-6) var(--sp-4); justify-content: flex-start; }
   .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .back svg { width: 68px; }
