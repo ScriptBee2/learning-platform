@@ -4,7 +4,7 @@
   padding: var(--sp-2) var(--sp-3);
   background: var(--surface);
   color: var(--text);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--text-muted);
   border-radius: var(--r-sm);
   font-size: var(--fs-sm);
   font-family: var(--font);
@@ -15,7 +15,7 @@
 .ueb-level__btn {
   flex: 1;
   padding: var(--sp-1) 0;
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--neutral);
   border-radius: var(--r-pill);
   background: transparent;
   color: var(--text-muted);
@@ -25,7 +25,7 @@
   transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast);
 }
 .ueb-level__btn:hover { background: var(--surface-hover); color: var(--text); }
-.ueb-level__btn.is-active { background: color-mix(in srgb, var(--accent) 20%, var(--surface)); border-color: color-mix(in srgb, var(--accent) 40%, var(--surface)); color: color-mix(in srgb, var(--accent) 70%, var(--text-strong)); }
+.ueb-level__btn.is-active { background: color-mix(in srgb, var(--accent) 20%, var(--surface)); border-color: var(--accent-text); color: var(--accent-text); }
 
 .ueb-tipp { margin-top: var(--sp-4); }
 .ueb-tipp__btns { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
@@ -64,10 +64,10 @@
 #uebSolutionStage .expl-card__title { font-weight: 400; font-size: var(--fs-lg); }
 .ueb-step-formula { display: flex; justify-content: center; padding: var(--sp-4) 0; }
 .ueb-step-explain { font-size: var(--fs-sm); line-height: var(--lh-relaxed); margin-bottom: var(--sp-2); }
-.ueb-step-explain b { color: var(--accent); }
+.ueb-step-explain b { color: var(--accent-text); }
 .ueb-step-explain .hl-b { color: var(--blue); font-weight: 700; }
 .ueb-step-explain .hl-muted { color: var(--text-muted); }
-.ueb-type { margin-bottom: var(--sp-1); color: var(--accent); }
+.ueb-type { margin-bottom: var(--sp-1); color: var(--accent-text); }
 .ueb-step-prompt {
   padding: var(--sp-2) var(--sp-3);
   margin-bottom: var(--sp-3);

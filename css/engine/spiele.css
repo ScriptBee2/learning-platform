@@ -45,7 +45,7 @@
   align-items: center; justify-content: space-between; margin-bottom: var(--sp-4);
 }
 .spiel-hud__target { font-size: var(--fs-xl); font-weight: 700; color: var(--text-strong); }
-.spiel-hud__target b { color: var(--accent); }
+.spiel-hud__target b { color: var(--accent-text); }
 .spiel-hud__right { display: flex; align-items: center; gap: var(--sp-5); font-size: var(--fs-lg); }
 .spiel-hud__score { color: var(--text-muted); }
 .spiel-hud__score b { color: var(--text-strong); }
@@ -72,8 +72,8 @@
   background: color-mix(in srgb, var(--accent) 18%, var(--surface));
   border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
 }
-.spiel-chip b { font-weight: 800; color: var(--accent); }
+.spiel-chip b { font-weight: 800; color: var(--accent-text); }
 
 /* richtig / falsch getippt */
 .spiel-right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
-.spiel-wrong { background: var(--danger-text); border-color: var(--danger-text); color: var(--on-accent); }
+.spiel-wrong { background: var(--danger); border-color: var(--danger); color: var(--on-accent); }

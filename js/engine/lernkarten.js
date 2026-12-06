@@ -1,4 +1,4 @@
-import { appendHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
+import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
 
 function cardDialogHtml(t) {
   return '<div class="overlay" id="cardOverlay" hidden>' +
@@ -36,10 +36,10 @@ export function mount(slot, data, ctx) {
   const body = overlay.querySelector("#cardBody");
   const closeButton = overlay.querySelector("#cardClose");
 
-  const accentOf = card => "var(--" + (card.accent || sections.find(section => section.id === card.section).accent) + ")";
+  const accentOf = card => card.accent || sections.find(section => section.id === card.section).accent;
 
   function open(card) {
-    dialog.style.setProperty("--accent", accentOf(card));
+    setAccent(dialog, accentOf(card));
     title.textContent = card.front;
     body.innerHTML = cardBodyHtml(card, t, math);
     overlay.hidden = false;
@@ -52,7 +52,7 @@ export function mount(slot, data, ctx) {
   const stack = panel.querySelector(".card-stack");
   for (const card of data.cards) {
     const chip = appendHtml(stack, '<button type="button" class="card-chip"></button>');
-    chip.style.setProperty("--accent", accentOf(card));
+    setAccent(chip, accentOf(card));
     chip.textContent = card.front;
     chip.addEventListener("click", () => open(card));
   }

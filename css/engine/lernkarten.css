@@ -3,7 +3,7 @@ ol.formula-list { counter-reset: fl; }
 .formula-list li { display: flex; flex-direction: column; gap: var(--sp-1); }
 .formula-list__label { font-size: var(--fs-sm); font-weight: 600; color: var(--text-muted); }
 ol.formula-list li { counter-increment: fl; }
-ol.formula-list .formula-list__label::before { content: counter(fl) ". "; color: var(--accent); }
+ol.formula-list .formula-list__label::before { content: counter(fl) ". "; color: var(--accent-text); }
 .formula-list__math { color: var(--text-strong); font-size: 1.1rem; overflow-x: auto; overflow-y: hidden; }
 .lernkarte__explain { margin-top: var(--sp-4); }
 .prose .formula-list li + li { margin-top: 0; }

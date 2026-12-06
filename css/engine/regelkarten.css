@@ -38,6 +38,7 @@
   border-radius: 10px 0 10px 10px;
   background: linear-gradient(225deg, var(--rule-card-fold) 18px, var(--surface) 18px);
   clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
+  box-shadow: inset 0 0 0 1px var(--border-strong);   /* feiner Rand, hebt die Karte vom Papier ab */
   color: var(--text);
   text-align: left;
   position: relative;
@@ -72,7 +73,7 @@
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 .rule-card__formula {
   flex: 1;
@@ -113,7 +114,7 @@
 .mistake__line + .mistake__line { margin-top: var(--sp-2); }
 .mistake__mark { flex: 0 0 1em; font-weight: 800; }
 .mistake__line--wrong { color: var(--danger-text); }
-.mistake__line--right .mistake__mark { color: var(--success); }
+.mistake__line--right .mistake__mark { color: var(--success-text); }
 .mistake__note { margin-top: var(--sp-2); padding-left: calc(1em + var(--sp-3)); color: var(--text-muted); font-size: var(--fs-sm); }
 
 .steps { list-style: none; counter-reset: step; display: flex; flex-direction: column; }
@@ -149,7 +150,7 @@
 .rk-chip { display: inline-block; padding: 2px 9px; border-radius: 7px; margin: 0 1px; color: var(--text-strong); background: var(--accent); }
 
 .rk-ex { list-style: none; display: flex; flex-direction: column; gap: var(--sp-2); }
-.rk-ex b { color: var(--accent); }
+.rk-ex b { color: var(--accent-text); }
 .rk-ex span { color: var(--text-muted); font-size: var(--fs-sm); }
 
 .rk-satz-big { font-size: var(--fs-xl); font-weight: 700; line-height: 1.9; text-align: center; color: var(--text); }

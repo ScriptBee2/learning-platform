@@ -2,6 +2,7 @@ import { runCustomPage } from "../page/custom.js";
 import { shuffle } from "../core/random.js";
 import { isVisible } from "../core/profile.js";
 import { modulLink } from "../core/navigation.js";
+import { setAccent } from "../core/dom.js";
 
 function startBindungsarten({ session, content, texts }) {
   const CARDS = content.karten.cards;
@@ -18,7 +19,7 @@ function startBindungsarten({ session, content, texts }) {
 
   function renderCard() {
     const c = CARDS[cardIdx];
-    bigcard.style.setProperty("--accent", c.color);
+    setAccent(bigcard, c.color);
     cardTitle.textContent = c.front;
 
     if (!practice || revealed) {
@@ -58,7 +59,7 @@ function startBindungsarten({ session, content, texts }) {
     const chip = document.createElement("button");
     chip.type = "button";
     chip.className = "card-chip";
-    chip.style.setProperty("--accent", c.color);
+    setAccent(chip, c.color);
     chip.textContent = c.front;
     chip.addEventListener("click", function () { openSingle(i); });
     cardsBox.appendChild(chip);
@@ -121,7 +122,7 @@ function startBindungsarten({ session, content, texts }) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "quiz__opt";
-      btn.style.setProperty("--accent", KINDS[key].color);
+      setAccent(btn, KINDS[key].color);
       btn.textContent = KINDS[key].label;
       btn.addEventListener("click", function () { answer(key, btn); });
       quizOptions.appendChild(btn);

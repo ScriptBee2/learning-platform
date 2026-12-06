@@ -1,7 +1,7 @@
 .expl-dialog {
   --e:        var(--yellow);  --e-stroke: #92400e;
-  --ring:     #475569;  --mark:     #b45309;  --pt-row:   var(--cyan);  --pt-col:   var(--amber);
-  --pt-cell:  #334155;  --pt-sym:   var(--neutral);  --pt-hot:   var(--shine);
+  --ring:     #475569;  --mark:     #a14a07;  --pt-row:   var(--cyan);  --pt-col:   var(--amber);
+  --pt-cell:  #334155;  --pt-sym:   #cbd5e1;  --pt-hot:   var(--shine);
   /* Atome (Oktettregel), Funkeln, Hufeisenmagnet und Plättchen (Formel umstellen), Hilfslinien */
   --atom-green: #4ade80;  --atom-rose: #fb7185;  --spark: #fde047;
   --magnet:   #9ca3af;  --magnet-n: #ef4444;  --magnet-s: #3b82f6;
@@ -55,9 +55,10 @@
 @keyframes expl-blink { 50% { opacity: 0.25; } }
 .expl-stage .sym        { fill: var(--text); font-family: var(--font); font-size: 20px; font-weight: 800; text-anchor: middle; }
 .expl-stage .count      { fill: var(--text-muted); font-family: var(--font); font-size: 14px; text-anchor: middle; }
-.expl-stage .count.full { fill: var(--success); font-weight: 700; }
+.expl-stage .count.full { fill: var(--success-text); font-weight: 700; }
 .expl-stage .note       { fill: var(--text); font-family: var(--font); font-size: 15px; text-anchor: middle; }
 .expl-stage .note.small { fill: var(--text-muted); font-size: 13px; }
+.expl-stage .note.measure-note { fill: var(--text-strong); font-size: 13px; }   /* Seitenlängen, liegen teils auf farbigen Flächen */
 /* Beschriftungen anders ausrichten/einfärben (text-anchor per Attribut verliert gegen .note) */
 .expl-stage .note.text-start { text-anchor: start; }
 .expl-stage .note.text-end   { text-anchor: end; }
@@ -117,7 +118,7 @@
 .expl-card__head { flex: none; display: flex; align-items: center; gap: var(--sp-3); margin-bottom: var(--sp-3); }
 .expl-narrator { flex: none; width: 64px; height: 64px; }
 .expl-narrator .mascot-narrator { width: 64px; height: 64px; }
-.expl-card__step { color: var(--accent); }
+.expl-card__step { color: var(--accent-text); }
 .expl-card__title { margin-top: 2px; font-size: var(--fs-xl); }
 
 .expl-steps {
@@ -148,7 +149,7 @@
 .expl-nav { flex-wrap: wrap; }
 .expl-nav .btn { white-space: nowrap; }
 .expl-nav .btn.is-chain { order: 10; flex: 1 1 100%; }
-.expl-nav .btn.is-done { --accent: var(--success); }
+.expl-nav .btn.is-done { --accent: var(--success); --accent-text: var(--success-text); }
 .expl-dots { display: flex; gap: 6px; }
 .expl-dots span { width: 9px; height: 9px; border-radius: 50%; background: var(--border-strong); }
 .expl-dots span.on { background: var(--accent); }
@@ -200,10 +201,10 @@
 
 .expl-stage .col-head    { fill: var(--text-muted); font-family: var(--font); font-size: 14px; font-weight: 700; text-anchor: middle; }
 .expl-stage .num-step    { fill: var(--text); font-family: var(--font); font-size: var(--fs, 22px); text-anchor: middle; dominant-baseline: central; }   /* --fs: zur Laufzeit berechnete Größe */
-.expl-stage .num-step--accent { fill: var(--accent); font-weight: 800; }
+.expl-stage .num-step--accent { fill: var(--accent-text); font-weight: 800; }
 .expl-stage .num-step--bold   { font-weight: 700; }
-.expl-stage .num-step--done   { fill: var(--success); }
-.expl-stage .num-result  { fill: var(--success); font-family: var(--font); font-size: var(--fs, 30px); font-weight: 900; text-anchor: middle; dominant-baseline: central; }
+.expl-stage .num-step--done   { fill: var(--success-text); }
+.expl-stage .num-result  { fill: var(--success-text); font-family: var(--font); font-size: var(--fs, 30px); font-weight: 900; text-anchor: middle; dominant-baseline: central; }
 .expl-stage .frac-bar    { stroke: var(--text); stroke-width: 2; }
 .expl-stage .frac-bar--done { stroke: var(--success); }
 .expl-stage .note.op-note { font-size: 18px; }
@@ -221,9 +222,9 @@
 .expl-stage .lock        { fill: none; stroke: var(--green); stroke-width: 4; }
 .expl-stage .lock-shackle { fill: none; stroke: var(--green); stroke-width: 3; }
 .expl-stage .lock-body   { fill: var(--green); }
-.expl-stage .lock-text   { fill: var(--green); font-family: var(--font); font-size: 22px; font-weight: 800; }
-.expl-stage .num-eq      { fill: var(--success); font-family: var(--font); font-size: 30px; font-weight: 900; text-anchor: middle; dominant-baseline: central; }
-.expl-stage .num-done    { fill: var(--success); font-family: var(--font); font-size: 16px; font-weight: 700; text-anchor: middle; }
+.expl-stage .lock-text   { fill: var(--green-text); font-family: var(--font); font-size: 22px; font-weight: 800; }
+.expl-stage .num-eq      { fill: var(--success-text); font-family: var(--font); font-size: 30px; font-weight: 900; text-anchor: middle; dominant-baseline: central; }
+.expl-stage .num-done    { fill: var(--success-text); font-family: var(--font); font-size: 16px; font-weight: 700; text-anchor: middle; }
 .expl-stage .sep         { stroke: var(--border-strong); stroke-width: 1.5; }
 
 .step-arrow { color: var(--text-muted); }

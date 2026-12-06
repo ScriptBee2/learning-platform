@@ -207,7 +207,7 @@ const SCENES = [
       const m = cl2(D, 256);
       await D.wait(900);
       lbl.textContent = D.t("valenceFormula");
-      lbl.setAttribute("style", "fill: var(--accent); font-weight: 700");
+      lbl.setAttribute("style", "fill: var(--accent-text); font-weight: 700");
       function morph(dots, x1, y1, x2, y2) {
         const cx = (x1 + x2) / 2, cy = (y1 + y2) / 2;
         const line = D.el("line", { x1: cx, y1: cy, x2: cx, y2: cy, class: "vline" });

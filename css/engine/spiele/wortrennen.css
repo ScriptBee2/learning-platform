@@ -88,13 +88,14 @@
   font-weight: 800; color: var(--text-strong);
 }
 .spiel-race-hud__item { display: flex; align-items: baseline; gap: var(--sp-2); }
+.spiel-race-hud .eyebrow { color: var(--text); }   /* liegt auf dem hellblauen Himmel */
 .spiel-race-hud__val { font-size: var(--fs-xl); font-variant-numeric: tabular-nums; }
 
 /* Start-/Auswertungsschirm: ersetzt die Szene im Fluss, der Dialog wächst mit */
 .spiel-race-screen { min-height: 260px; padding: var(--sp-4) var(--sp-2); }
 .spiel-race-screen p { max-width: 440px; }
 .spiel-screen .spiel-race-time-big {
-  font-size: var(--fs-hero); font-weight: 800; color: var(--accent);
+  font-size: var(--fs-hero); font-weight: 800; color: var(--accent-text);
   font-variant-numeric: tabular-nums; line-height: 1;
 }
 .spiel-screen .spiel-race-time-small { font-size: var(--fs-md); font-weight: 700; font-variant-numeric: tabular-nums; }

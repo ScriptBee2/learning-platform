@@ -9,9 +9,9 @@
 :root {
   color-scheme: light;
   /* Flächen */
-  --bg:            #f2ede4;   /* Seitenhintergrund (Papier) */
+  --bg:            #e8e1d3;   /* Seitenhintergrund (Papier) */
   --surface:       #fdfaf4;
-  --surface-sunken: rgba(120, 100, 70, 0.06);
+  --surface-sunken: rgba(120, 100, 70, 0.10);
   --neutral:       #94a3b8;   /* Grau für Linien, Ränder und neutrale Flächen */
   --surface-hover:  color-mix(in srgb, var(--neutral) 12%, transparent);
   --border:        color-mix(in srgb, var(--neutral) 20%, transparent);
@@ -25,7 +25,7 @@
 
   /* Text */
   --text:        #2c3440;
-  --text-muted:  #64748b;
+  --text-muted:  #56637a;
   --text-strong: #1e293b;
   --on-accent:   #0f172a;   /* Text auf farbigen Flächen */
   --ink:         #1a1310;   /* Tinte: Handschrift-Titel, Konturen der Holzschilder */
@@ -48,19 +48,37 @@
   --purple: #c084fc;
   --indigo: #6366f1;
 
+  /* Text in Akzentfarbe: dunkle Stufe jeder Palettenfarbe, auf Papier und Karten über 4,5:1.
+     Die hellen Farben oben bleiben für Flächen, Streifen, Punkte und Icons. */
+  --blue-text:   #1d4ed8;
+  --cyan-text:   #155e75;
+  --green-text:  #065f46;
+  --amber-text:  #92400e;
+  --yellow-text: #854d0e;
+  --orange-text: #9a3412;
+  --red-text:    #991b1b;
+  --purple-text: #7e22ce;
+  --indigo-text: #4338ca;
+
   /* Fächer */
   --c-mathe:  var(--indigo);
   --c-chemie: var(--green);
   --c-deutsch:  var(--red);
   --c-englisch: var(--yellow);
+  --c-mathe-text:    var(--indigo-text);
+  --c-chemie-text:   var(--green-text);
+  --c-deutsch-text:  var(--red-text);
+  --c-englisch-text: var(--yellow-text);
 
   /* Rückmeldung */
-  --success:      #6ee7b7;
+  --success:      #6ee7b7;   /* Flächen, Linien */
+  --success-text: #065f46;   /* Schrift */
   --danger:       var(--red);
-  --danger-text:  #fca5a5;
+  --danger-text:  #b91c1c;
 
   /* Akzent der aktuellen Komponente – wird lokal überschrieben */
   --accent: var(--cyan);
+  --accent-text: var(--cyan-text);   /* Schrift in Akzentfarbe; immer zusammen mit --accent setzen */
 
   /* Abstände (4-px-Raster) */
   --sp-1: 4px;
@@ -132,20 +150,20 @@
   --hamster-z: var(--mascot-z);
 }
 
-/* Akzent-Hilfsklassen: setzen --accent für ein Element und alle Kinder */
-.accent-blue   { --accent: var(--blue); }
-.accent-cyan   { --accent: var(--cyan); }
-.accent-green  { --accent: var(--green); }
-.accent-amber  { --accent: var(--amber); }
-.accent-yellow { --accent: var(--yellow); }
-.accent-orange { --accent: var(--orange); }
-.accent-red    { --accent: var(--red); }
-.accent-purple { --accent: var(--purple); }
-.accent-indigo { --accent: var(--indigo); }
-.accent-mathe  { --accent: var(--c-mathe); }
-.accent-chemie { --accent: var(--c-chemie); }
-.accent-deutsch  { --accent: var(--c-deutsch); }
-.accent-englisch { --accent: var(--c-englisch); }
+/* Akzent-Hilfsklassen: setzen --accent und --accent-text für ein Element und alle Kinder */
+.accent-blue   { --accent: var(--blue);   --accent-text: var(--blue-text); }
+.accent-cyan   { --accent: var(--cyan);   --accent-text: var(--cyan-text); }
+.accent-green  { --accent: var(--green);  --accent-text: var(--green-text); }
+.accent-amber  { --accent: var(--amber);  --accent-text: var(--amber-text); }
+.accent-yellow { --accent: var(--yellow); --accent-text: var(--yellow-text); }
+.accent-orange { --accent: var(--orange); --accent-text: var(--orange-text); }
+.accent-red    { --accent: var(--red);    --accent-text: var(--red-text); }
+.accent-purple { --accent: var(--purple); --accent-text: var(--purple-text); }
+.accent-indigo { --accent: var(--indigo); --accent-text: var(--indigo-text); }
+.accent-mathe  { --accent: var(--c-mathe);  --accent-text: var(--c-mathe-text); }
+.accent-chemie { --accent: var(--c-chemie); --accent-text: var(--c-chemie-text); }
+.accent-deutsch  { --accent: var(--c-deutsch);  --accent-text: var(--c-deutsch-text); }
+.accent-englisch { --accent: var(--c-englisch); --accent-text: var(--c-englisch-text); }
 
 /* ---------- 2. Reset & Grundlagen ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -394,7 +412,7 @@ a.choice:hover {
   justify-content: center;
   gap: var(--sp-2);
   padding: var(--sp-3) var(--sp-4);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--neutral);
   border-radius: var(--r-md);
   background: transparent;
   color: var(--text);
@@ -405,16 +423,16 @@ a.choice:hover {
   text-decoration: none;
   transition: background var(--t-fast), border-color var(--t-fast), filter var(--t-fast), transform var(--t-fast);
 }
-.btn:hover { background: var(--surface-hover); border-color: color-mix(in srgb, var(--neutral) 65%, transparent); }
+.btn:hover { background: var(--surface-hover); border-color: var(--text-muted); }
 .btn:disabled { opacity: 0.35; cursor: default; background: transparent; }
 
 .btn--primary {
-  border-color: transparent;
-  background: color-mix(in srgb, var(--accent) 20%, var(--surface));
-  color: color-mix(in srgb, var(--accent) 70%, var(--text-strong));
+  border-color: color-mix(in srgb, var(--accent-text) 40%, transparent);
+  background: color-mix(in srgb, var(--accent) 30%, var(--surface));
+  color: var(--accent-text);
   font-weight: 700;
 }
-.btn--primary:hover { background: color-mix(in srgb, var(--accent) 28%, var(--surface)); border-color: transparent; }
+.btn--primary:hover { background: color-mix(in srgb, var(--accent) 36%, var(--surface)); border-color: color-mix(in srgb, var(--accent-text) 60%, transparent); }
 
 .btn--block { display: flex; width: 100%; }
 .btn--sm { padding: var(--sp-1) var(--sp-3); border-radius: var(--r-pill); font-size: var(--fs-sm); color: var(--text-muted); }
@@ -453,6 +471,7 @@ a.choice:hover {
   width: var(--sidebar-w);
   height: 100vh;
   height: 100dvh;
+  border-left: 1px solid var(--border-strong);
   background: var(--surface);
   transition: transform var(--t-base);
 }
@@ -501,7 +520,7 @@ a.choice:hover {
   border: 0;
   border-radius: var(--r-md);
   background: color-mix(in srgb, var(--accent) 18%, var(--surface));
-  color: color-mix(in srgb, var(--accent) 70%, var(--text-strong));
+  color: var(--accent-text);
   font-weight: 700;
   text-align: left;
   transition: transform var(--t-fast);
@@ -603,7 +622,7 @@ a.choice:hover {
 .quiz__opt--correct:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .quiz__opt--wrong { border-color: var(--danger); color: var(--danger-text); }
 .quiz__feedback { min-height: 1.4em; margin-top: var(--sp-4); font-size: var(--fs-sm); line-height: var(--lh-normal); }
-.quiz__feedback--ok { color: var(--success); }
+.quiz__feedback--ok { color: var(--success-text); }
 .quiz__feedback--no { color: var(--danger-text); }
 .quiz__next { margin-top: var(--sp-4); }
 .quiz__result { text-align: center; }
@@ -611,9 +630,9 @@ a.choice:hover {
 /* Zähler links, Hinweis-Knopf rechts (Platz für das Schließen-Kreuz bleibt frei) */
 .quiz__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); min-height: 36px; margin: calc(var(--sp-3) - var(--sp-10)) 44px var(--sp-4) 0; }   /* gleiche Höhe wie das ✕ (top: --sp-3, 36 px) */
 .quiz__bar .quiz__counter { margin-bottom: 0; }
-.quiz__hint-btn { border-color: color-mix(in srgb, var(--yellow) 45%, transparent); color: var(--yellow); }
+.quiz__hint-btn { border-color: color-mix(in srgb, var(--yellow-text) 45%, transparent); color: var(--yellow-text); }
 .quiz__hint-btn:hover,
-.quiz__hint-btn[aria-expanded="true"] { background: color-mix(in srgb, var(--yellow) 16%, transparent); border-color: var(--yellow); color: var(--yellow); }
+.quiz__hint-btn[aria-expanded="true"] { background: color-mix(in srgb, var(--yellow) 16%, transparent); border-color: var(--yellow-text); color: var(--yellow-text); }
 
 .quiz__score { margin: var(--sp-2) 0 var(--sp-6); font-size: var(--fs-2xl); font-weight: 800; }
 
@@ -683,7 +702,7 @@ a.choice:hover {
 .math-lines { display: flex; flex-direction: column; gap: var(--sp-5); list-style: none; padding: 0; }
 .math-lines > li { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-1) var(--sp-3); }
 .math-lines__note { font-size: var(--fs-sm); color: var(--text-muted); }
-.math-lines__note--ok { color: var(--success); }
+.math-lines__note--ok { color: var(--success-text); }
 .math-lines__note--no { color: var(--danger-text); }
 
 /* ---------- 13. Responsiv ---------- */

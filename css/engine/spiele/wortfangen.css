@@ -66,7 +66,7 @@
 
 /* Runden-Intro: kurze Erinnerung an die Wortart */
 /* .spiel-screen davor, damit die allgemeinen h2/p-Regeln des Schirms nicht gewinnen */
-.spiel-screen .spiel-intro__art { color: var(--accent); font-size: var(--fs-hero); line-height: 1.1; }
+.spiel-screen .spiel-intro__art { color: var(--accent-text); font-size: var(--fs-hero); line-height: 1.1; }
 .spiel-screen .spiel-intro__hint { font-size: var(--fs-xl); color: var(--text); }
 
 @media (prefers-reduced-motion: reduce) {

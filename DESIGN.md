@@ -83,10 +83,10 @@ Alle Werte sind CSS-Variablen auf `:root` in `base.css`. **Im Seiten-CSS keine e
 
 | Token | Wert | Verwendung |
 |---|---|---|
-| `--bg` | `#f2ede4` | Seitenhintergrund (Papier) |
+| `--bg` | `#e8e1d3` | Seitenhintergrund (Papier), bewusst dunkler als `--surface`, damit Karten sich abheben |
 | `--surface` | `#fdfaf4` | Karten, Dialoge, Seitenleiste |
-| `--surface-sunken` | braun 6 % | Kästen innerhalb von Karten |
-| `--border` / `--border-strong` | grau 20 % / 40 % | Trennlinien / Konturen |
+| `--surface-sunken` | braun 10 % | Kästen innerhalb von Karten |
+| `--border` / `--border-strong` | grau 20 % / 40 % | Trennlinien / Rand von Karten und Seitenleiste. Kontur-Knöpfe nehmen `--neutral` voll, Eingabefelder `--text-muted` |
 | `--neutral` | `#94a3b8` | neutrales Grau, Basis für Ränder, Hover und graue Flächen (`color-mix`) |
 | `--backdrop` | dunkel 72 % | abgedunkelter Hintergrund hinter Dialogen |
 | `--shine` | `#ffffff` | Glanzlichter, Weiß auf Farbe |
@@ -94,13 +94,17 @@ Alle Werte sind CSS-Variablen auf `:root` in `base.css`. **Im Seiten-CSS keine e
 | `--ink` | `#1a1310` | Tinte: Handschrift-Titel, Konturen der Holzschilder |
 | `--wood-…` | beige | Holzschilder Zurück-Pfeil und Home (`face`, `edge`, `grain`, `grain-light`, `line`) |
 | `--text` | `#2c3440` | Fließtext |
-| `--text-muted` | `#64748b` | Hinweise, Beschriftungen |
+| `--text-muted` | `#56637a` | Hinweise, Beschriftungen |
 | `--text-strong` | `#1e293b` | Hervorhebungen, Formeln |
 | `--on-accent` | `#0f172a` | Text auf farbigen Flächen |
-| `--success` / `--danger-text` | grün / rot | richtig / falsch im Quiz |
+| `--success` / `--danger` | hellgrün / hellrot | richtig / falsch als Fläche oder Linie |
+| `--success-text` / `--danger-text` | `#065f46` / `#b91c1c` | richtig / falsch als Schrift |
 
-Palette: `--blue`, `--cyan`, `--green`, `--amber`, `--yellow`, `--orange`, `--red`, `--purple`, `--indigo`.
-Fächer: `--c-mathe` (indigo), `--c-chemie` (grün), `--c-deutsch` (rot), `--c-englisch` (gelb).
+Palette: `--blue`, `--cyan`, `--green`, `--amber`, `--yellow`, `--orange`, `--red`, `--purple`, `--indigo`. Die Palette ist hell: für Flächen, Streifen, Punkte und Icons.
+Zu jeder Palettenfarbe gibt es eine dunkle Stufe für Schrift: `--blue-text`, `--cyan-text` … `--indigo-text` (auf Papier und Karten über 4,5:1). Schrift nie in der hellen Palettenfarbe.
+Fächer: `--c-mathe` (indigo), `--c-chemie` (grün), `--c-deutsch` (rot), `--c-englisch` (gelb), jeweils mit `--c-…-text`.
+
+Kontrast: Schrift mindestens 4,5:1 (ab 24 px oder 18,66 px fett 3:1), Ränder von Eingabefeldern 3:1.
 
 Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix()`: `color-mix(in srgb, var(--accent) 20%, var(--surface))`. Auch Variablen im Seiten-CSS verweisen auf Tokens, wenn der Wert gleich ist (z. B. `--c-halogen: var(--blue)`).
 
@@ -135,11 +139,11 @@ Ebenen (`z-index`): `--z-back` 5 · `--z-sidebar` 8 · `--z-float` 9 (Tipp-Hamst
 
 ## 5. Akzentfarbe
 
-Jeder farbige Baustein liest **nur `--accent`**. Gesetzt wird die Farbe am Baustein oder an einem Eltern-Element:
+Jeder farbige Baustein liest **nur `--accent`** (Flächen, Streifen, Ränder) und **`--accent-text`** (Schrift). Beide werden immer zusammen gesetzt, am Baustein oder an einem Eltern-Element:
 
-- Klasse: `accent-blue`, `accent-cyan`, `accent-green`, `accent-amber`, `accent-yellow`, `accent-orange`, `accent-red`, `accent-purple`, `accent-indigo`, `accent-mathe`, `accent-chemie`
-- aus JS: `el.style.setProperty("--accent", "var(--blue)")`, immer mit einem Token, nie mit einem Hex-Wert
-- im Periodensystem: `data-cat="halogen"` setzt `--accent` auf die Stoffgruppen-Farbe
+- Klasse: `accent-blue`, `accent-cyan`, `accent-green`, `accent-amber`, `accent-yellow`, `accent-orange`, `accent-red`, `accent-purple`, `accent-indigo`, `accent-mathe`, `accent-chemie`, `accent-deutsch`, `accent-englisch`
+- aus JS: `setAccent(el, "blue")` aus `js/core/dom.js` (nimmt auch `"var(--blue)"`), nie `--accent` allein setzen und nie einen Hex-Wert
+- im Periodensystem: `data-cat="halogen"` setzt `--accent` und `--accent-text` auf die Stoffgruppen-Farbe
 
 Mathe-Abschnitte haben feste Farben: Rechenregeln blau, Brüche grün, Potenzen amber, Wurzeln lila, binomische Formeln rot.
 
@@ -152,7 +156,7 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Zurück | `<a class="back" href="…">&#8592; Zurück</a>` | immer erstes Element im `body` |
 | Kopf | `.topbar` > `.topbar__title`, optional `.topbar__hint` | Übersichtsseiten: `.hero` > `.hero__title` + `.hero__subtitle` |
 | Auswahl-Karte | `<a class="choice accent-…">` > `.choice__icon`, `.choice__title`, `.choice__text`, `.badge` | Entwurf: `.badge` „Entwurf“ (nur Lehrer-Profil) |
-| Knopf | `.btn` (Kontur), `.btn--primary` (gefüllt mit `--accent`), `.btn--block`, `.btn--sm` | gilt auch für `<a>`. Pro Bereich höchstens **ein** `.btn--primary` |
+| Knopf | `.btn` (Kontur), `.btn--primary` (30 % `--accent`, Schrift `--accent-text`), `.btn--block`, `.btn--sm` | gilt auch für `<a>`. Pro Bereich höchstens **ein** `.btn--primary` |
 | Knopfgruppen | `.btn-row` (nebeneinander), `.btn-stack` (untereinander) | |
 | Seitenleiste | `aside.sidebar#sidebar` > `button.sidebar__toggle#sidebarToggle` + `.sidebar__content` > `.panel` | Auf-/Zuklappen übernimmt `js/core/sidebar.js`. Unter 900 px startet sie zugeklappt |
 | Panel | `.panel` > `.panel__title`, Knöpfe | |
@@ -177,7 +181,7 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 - **Keine Farben im Zeichencode.** Füllungen und Linien kommen aus Klassen in `explainer.css` (`.frame`, `.guide`, `.area-a2`, `.magnet`, `.plate`, …), Farben als Variablen oben im `.expl-dialog`-Block. Atome färbt `makeAtom(x, y, { tone })`: `tone` ist eine Stoffgruppe (`alkali`, `halogen`, …) oder `green`/`rose`/`purple`/`blue` und wird zur Klasse `tone-…`. Zur Laufzeit berechnete Schriftgrößen: `--fs` bei `.num-step`/`.num-result`, sonst das Attribut `font-size` (nur bei Klassen ohne eigene CSS-Größe, z. B. `.lsym`).
 - Lernweg auf der Periodensystem-Seite: Stoffgruppen → Periodensystem lesen → Lewis-Schreibweise → Oktettregel.
 
-**Nicht erlaubt:** Inline-`style` außer `--accent` und Werten, die JS zur Laufzeit berechnet (Grid-Positionen, Spiel-Positionen, Animationsdauer); für Palettenfarben lieber die Klasse `accent-…` · neue Knopf-Varianten im Seiten-CSS · `!important` (außer `[hidden]` und reduzierte Bewegung) · eigene `@keyframes` für Dialoge.
+**Nicht erlaubt:** Inline-`style` außer `--accent`/`--accent-text` (über `setAccent`) und Werten, die JS zur Laufzeit berechnet (Grid-Positionen, Spiel-Positionen, Animationsdauer); für Palettenfarben lieber die Klasse `accent-…` · neue Knopf-Varianten im Seiten-CSS · `!important` (außer `[hidden]` und reduzierte Bewegung) · eigene `@keyframes` für Dialoge.
 
 ### Sprach-Themen: Text-Modus der `regelkarten`-Engine
 

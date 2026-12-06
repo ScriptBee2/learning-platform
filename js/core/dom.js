@@ -12,6 +12,14 @@ export function appendHtml(parent, html) {
   return element;
 }
 
+// Setzt die Akzentfarbe eines Elements: Palettenname ("blue") oder "var(--blue)".
+// --accent-text bekommt die dunkle Stufe derselben Farbe (Schrift), siehe base.css.
+export function setAccent(element, color) {
+  const name = String(color).replace(/^var\(--(.+)\)$/, "$1");
+  element.style.setProperty("--accent", "var(--" + name + ")");
+  element.style.setProperty("--accent-text", "var(--" + name + "-text)");
+}
+
 export function closeOnBackdrop(overlay, close) {
   overlay.addEventListener("click", event => {
     if (event.target === overlay) close();

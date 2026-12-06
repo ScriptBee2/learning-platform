@@ -9,21 +9,32 @@
   --c-edelgas:     var(--purple);
   --c-lanthan:     #f472b6;
   --c-actinoid:    #e879f9;
+  /* Schrift in Gruppenfarbe (Lernkarten-Chips): dunkle Stufe, siehe --blue-text usw. in base.css */
+  --c-alkali-text:      var(--red-text);
+  --c-erdalkali-text:   var(--orange-text);
+  --c-uebergang-text:   var(--yellow-text);
+  --c-metall-text:      #3f6212;
+  --c-halbmetall-text:  var(--green-text);
+  --c-nichtmetall-text: var(--cyan-text);
+  --c-halogen-text:     var(--blue-text);
+  --c-edelgas-text:     var(--purple-text);
+  --c-lanthan-text:     #9d174d;
+  --c-actinoid-text:    #86198f;
 
   --axis-main: #7dd3fc;
   --axis-sub:  #fcd34d;
 }
 
-[data-cat="alkali"]      { --accent: var(--c-alkali); }
-[data-cat="erdalkali"]   { --accent: var(--c-erdalkali); }
-[data-cat="uebergang"]   { --accent: var(--c-uebergang); }
-[data-cat="metall"]      { --accent: var(--c-metall); }
-[data-cat="halbmetall"]  { --accent: var(--c-halbmetall); }
-[data-cat="nichtmetall"] { --accent: var(--c-nichtmetall); }
-[data-cat="halogen"]     { --accent: var(--c-halogen); }
-[data-cat="edelgas"]     { --accent: var(--c-edelgas); }
-[data-cat="lanthan"]     { --accent: var(--c-lanthan); }
-[data-cat="actinoid"]    { --accent: var(--c-actinoid); }
+[data-cat="alkali"]      { --accent: var(--c-alkali); --accent-text: var(--c-alkali-text); }
+[data-cat="erdalkali"]   { --accent: var(--c-erdalkali); --accent-text: var(--c-erdalkali-text); }
+[data-cat="uebergang"]   { --accent: var(--c-uebergang); --accent-text: var(--c-uebergang-text); }
+[data-cat="metall"]      { --accent: var(--c-metall); --accent-text: var(--c-metall-text); }
+[data-cat="halbmetall"]  { --accent: var(--c-halbmetall); --accent-text: var(--c-halbmetall-text); }
+[data-cat="nichtmetall"] { --accent: var(--c-nichtmetall); --accent-text: var(--c-nichtmetall-text); }
+[data-cat="halogen"]     { --accent: var(--c-halogen); --accent-text: var(--c-halogen-text); }
+[data-cat="edelgas"]     { --accent: var(--c-edelgas); --accent-text: var(--c-edelgas-text); }
+[data-cat="lanthan"]     { --accent: var(--c-lanthan); --accent-text: var(--c-lanthan-text); }
+[data-cat="actinoid"]    { --accent: var(--c-actinoid); --accent-text: var(--c-actinoid-text); }
 
 .page { padding-top: var(--sp-3); padding-bottom: var(--sp-3); }
 .topbar { margin-bottom: var(--sp-3); }
@@ -45,8 +56,8 @@
   height: 100%;
   margin: 0 auto;
   --text-muted: #4b5563;
-  --axis-main:  #0369a1;
-  --axis-sub:   #b45309;
+  --axis-main:  #075985;
+  --axis-sub:   var(--amber-text);
 }
 
 .axis {
@@ -82,7 +93,7 @@
 .element--disabled { opacity: 0.18; pointer-events: none; filter: grayscale(0.7); }
 .element--selected { z-index: 3; outline: 3px solid var(--text-strong); outline-offset: 1px; transform: scale(1.08); }
 
-.element__z    { align-self: flex-start; margin-left: 4px; font-size: 0.6rem; opacity: 0.75; line-height: 1.1; }
+.element__z    { align-self: flex-start; margin-left: 4px; font-size: 0.6rem; line-height: 1.1; }
 .element__sym  { font-size: 1.15rem; font-weight: 700; line-height: 1; }
 .element__name { margin-top: 1px; font-size: 0.5rem; line-height: 1.05; text-align: center; }
 

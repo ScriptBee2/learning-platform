@@ -26,7 +26,7 @@ function dim(D, x1, y1, x2, y2, label, offset) {
     class: "measure", "stroke-width": 1.5 }, g);
   D.txt(label, { x: mx + (horiz ? 0 : 7), y: my,
     "text-anchor": horiz ? "middle" : "start", "dominant-baseline": "central",
-    class: "note small" }, g);
+    class: "note measure-note" }, g);
   return g;
 }
 

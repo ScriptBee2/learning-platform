@@ -43,6 +43,7 @@
 
 .bt-cell {
   padding: var(--sp-4);
+  border: 1px solid var(--border-strong);
   border-radius: var(--r-md);
   background: var(--surface);
   font-size: 0.95rem;

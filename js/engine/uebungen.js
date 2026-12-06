@@ -1,8 +1,8 @@
-import { appendHtml, escapeHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
+import { appendHtml, escapeHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
 import { shuffle } from "../core/random.js";
 
 const LEVELS = ["easy", "medium", "hard"];
-const LEVEL_ACCENT = { easy: "var(--blue)", medium: "var(--amber)", hard: "var(--red)" };
+const LEVEL_ACCENT = { easy: "blue", medium: "amber", hard: "red" };
 const SET_SIZE = 8;
 
 function panelHtml(sections, accent, t) {
@@ -125,7 +125,7 @@ export function mount(slot, data, ctx) {
     taskIndex = 0;
 
     const topic = currentTopic ? sectionById(currentTopic) : null;
-    box.style.setProperty("--accent", topic ? "var(--" + topic.accent + ")" : LEVEL_ACCENT[currentLevel]);
+    setAccent(box, topic ? topic.accent : LEVEL_ACCENT[currentLevel]);
     lead.textContent = (topic ? topic.title : t("uebungen.allTopics")) + " · " + t("uebungen.level." + currentLevel);
 
     resultEl.hidden = true;
