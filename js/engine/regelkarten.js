@@ -1,11 +1,15 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
+import { siteUrl } from "../core/site.js";
 
 /* ============================================================
    FORMEL-MODUS (Mathe, KaTeX) — Default
 ============================================================ */
+// Vorderseite: `card` ist eine Formel (KaTeX), `cardText` reiner Text (Zeilen mit \n) – nie Wörter in Formeln.
 function mathCardFront(rule, math) {
-  return '<span class="rule-card__label">' + rule.label + "</span>" +
-    '<span class="rule-card__formula">' + math.big(rule.card) + "</span>";
+  const face = rule.cardText !== undefined
+    ? '<span class="rule-card__formula rule-card__formula--text">' + rule.cardText.split("\n").join("<br>") + "</span>"
+    : '<span class="rule-card__formula">' + math.big(rule.card) + "</span>";
+  return '<span class="rule-card__label">' + rule.label + "</span>" + face;
 }
 
 function exampleHtml(example, math) {
@@ -26,7 +30,14 @@ function mistakeHtml(mistake, t, math) {
   "</li>";
 }
 
+// Kurze Rückseite (z. B. Physik): optional `bild` (SVG-Pfad), dann `merksatz`, `examples: [{ word, note? }]`, `mistake?` wie im Text-Modus.
+function shortDetailHtml(rule, t) {
+  const bild = rule.bild ? '<figure class="rule-detail__bild"><img src="' + siteUrl(rule.bild).href + '" alt=""></figure>' : "";
+  return bild + textDetailHtml(rule, t);
+}
+
 function mathDetailHtml(rule, t, math) {
+  if (!rule.formula && rule.merksatz) return shortDetailHtml(rule, t);
   let html = '<div class="math-block">' + math.tex(rule.formula, true) +
     (rule.condition ? '<p class="rule-detail__condition">' + math.html(rule.condition) + "</p>" : "") +
   "</div>";

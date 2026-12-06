@@ -116,7 +116,7 @@ Faustregeln: innerhalb eines Bausteins `--sp-2` bis `--sp-4`, zwischen Bausteine
 
 ### Schrift
 
-Schriftart `--font` (Segoe UI / Systemschrift). Größen:
+Schriftart `--font`: „Lern Sans“ = CMU Sans Serif aus `assets/fonts/cmu-sans-serif` (Computer Modern wie KaTeX, mit Umlauten; OFL). Formeln zeichnet KaTeX unverändert in seiner eigenen Schrift; auf Lochkarten nie Wörter in Formeln (dafür `cardText`), Rückfall Segoe UI / Systemschrift. Handschrift (Fachzettel, Hero, Schilder, Karteikasten) bleibt Kalam. Größen:
 
 | Token | Größe | Verwendung |
 |---|---|---|

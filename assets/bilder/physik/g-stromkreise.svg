@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" viewBox="0 0 470 185">
+  <!-- unverzweigt: zwei Lampen hintereinander -->
+  <rect x="35" y="30" width="170" height="100" fill="none" stroke="#1e293b" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="85" cy="30" r="14" fill="#fde68a" stroke="#1e293b" stroke-width="3"/><line x1="75" y1="20" x2="95" y2="40" stroke="#1e293b" stroke-width="2.5"/><line x1="95" y1="20" x2="75" y2="40" stroke="#1e293b" stroke-width="2.5"/> <circle cx="155" cy="30" r="14" fill="#fde68a" stroke="#1e293b" stroke-width="3"/><line x1="145" y1="20" x2="165" y2="40" stroke="#1e293b" stroke-width="2.5"/><line x1="165" y1="20" x2="145" y2="40" stroke="#1e293b" stroke-width="2.5"/>
+  <rect x="112" y="126" width="16" height="8" fill="#fff"/><line x1="114" y1="112" x2="114" y2="148" stroke="#1e293b" stroke-width="3"/><line x1="126" y1="120" x2="126" y2="140" stroke="#1e293b" stroke-width="7"/>
+  <!-- verzweigt: jede Lampe in eigenem Zweig -->
+  <rect x="265" y="30" width="170" height="100" fill="none" stroke="#1e293b" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="265" y1="78" x2="435" y2="78" stroke="#1e293b" stroke-width="3"/>
+  <circle cx="265" cy="78" r="5" fill="#1e293b"/><circle cx="435" cy="78" r="5" fill="#1e293b"/>
+  <circle cx="350" cy="30" r="14" fill="#fde68a" stroke="#1e293b" stroke-width="3"/><line x1="340" y1="20" x2="360" y2="40" stroke="#1e293b" stroke-width="2.5"/><line x1="360" y1="20" x2="340" y2="40" stroke="#1e293b" stroke-width="2.5"/> <circle cx="350" cy="78" r="14" fill="#fde68a" stroke="#1e293b" stroke-width="3"/><line x1="340" y1="68" x2="360" y2="88" stroke="#1e293b" stroke-width="2.5"/><line x1="360" y1="68" x2="340" y2="88" stroke="#1e293b" stroke-width="2.5"/>
+  <rect x="342" y="126" width="16" height="8" fill="#fff"/><line x1="344" y1="112" x2="344" y2="148" stroke="#1e293b" stroke-width="3"/><line x1="356" y1="120" x2="356" y2="140" stroke="#1e293b" stroke-width="7"/>
+  <text x="120" y="174" fill="#1e293b" font-weight="bold">unverzweigt</text>
+  <text x="350" y="174" fill="#1e293b" font-weight="bold">verzweigt</text>
+</svg>

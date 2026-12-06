@@ -109,6 +109,11 @@
   color: var(--text-strong);
   font-size: 1.1rem;
 }
+/* Text statt Formel (cardText): Seitenschrift, Zeilen setzt der Inhalt mit \n; zu lange Zeilen brechen um statt zu scrollen */
+.rule-card__formula--text { flex-direction: column; align-items: flex-start; justify-content: center; font-size: 1.15rem; line-height: 1.35; overflow: visible; }
+/* nie ein Scrollbalken auf der Karte */
+.rule-card__formula { scrollbar-width: none; }
+.rule-card__formula::-webkit-scrollbar { display: none; }
 /* nie mitten in der Formel umbrechen: Zeilen setzt der Inhalt selbst (aligned, 2. Zeile beginnt mit =) */
 .rule-card__formula .katex { white-space: nowrap; }
 
@@ -123,6 +128,9 @@
 .rule-detail__derivation { margin-top: var(--sp-3); }
 .rule-detail__derivation .katex-display { text-align: left; }
 .rule-detail__derivation .katex-display > .katex { text-align: left; }
+
+.rule-detail__bild { display: flex; justify-content: center; }
+.rule-detail__bild img { width: auto; max-width: 100%; height: 110px; }
 
 .rule-detail__condition { margin-top: var(--sp-2); color: var(--text-muted); font-size: var(--fs-sm); font-weight: 400; }
 .rule-detail__words {

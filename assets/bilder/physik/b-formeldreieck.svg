@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<path d="M150 12 L36 176 L264 176 Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round"/>
+<line x1="81" y1="112" x2="219" y2="112" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="150" y1="112" x2="150" y2="176" stroke="#1d4ed8" stroke-width="3"/>
+<g fill="#1e293b" font-size="34" font-style="italic"><text x="150" y="96">s</text><text x="112" y="158">v</text><text x="188" y="158">t</text></g>
+<g fill="#1e293b" font-size="26"><text x="370" y="58">s = v · t</text><text x="370" y="108">v = s : t</text><text x="370" y="158">t = s : v</text></g>
+</svg>

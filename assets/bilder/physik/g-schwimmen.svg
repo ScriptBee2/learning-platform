@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" viewBox="0 0 470 200">
+  <!-- Becken -->
+  <rect x="62" y="80" width="346" height="85" fill="#bfdbfe"/>
+  <line x1="62" y1="80" x2="408" y2="80" stroke="#3b82f6" stroke-width="2.5"/>
+  <path d="M60 42 L60 167 L410 167 L410 42" fill="none" stroke="#475569" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Holz schwimmt (etwa zur Hälfte im Wasser) -->
+  <rect x="120" y="62" width="70" height="38" fill="#e7b77a" stroke="#92400e" stroke-width="2.5"/>
+  <!-- Eisen sinkt -->
+  <rect x="285" y="131" width="50" height="34" fill="#94a3b8" stroke="#334155" stroke-width="2.5"/>
+  <line x1="310" y1="92" x2="310" y2="118" stroke="#1e293b" stroke-width="3"/>
+  <path d="M302 116 L310 128 L318 116 Z" fill="#1e293b"/>
+  <text x="155" y="32" fill="#92400e">Holz schwimmt</text>
+  <text x="310" y="32" fill="#334155">Eisen sinkt</text>
+  <text x="235" y="192" fill="#1d4ed8">Wasser: 1 cm³ hat 1 g</text>
+</svg>

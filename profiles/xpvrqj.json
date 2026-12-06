@@ -1,6 +1,7 @@
 {
   "module": [
-    "physik-os-kl6-grundlagen"
+    "physik-os-kl6-grundlagen",
+    "physik-os-kl6-bewegung"
   ],
   "sprache": "de",
   "maskottchen": {

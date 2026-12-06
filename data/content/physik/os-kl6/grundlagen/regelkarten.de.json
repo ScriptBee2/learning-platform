@@ -1,0 +1,651 @@
+{
+  "sections": [
+    {
+      "id": "licht",
+      "title": "Licht",
+      "accent": "yellow",
+      "rules": [
+        {
+          "label": "Lichtquelle oder beleuchtet",
+          "cardText": "Sonne leuchtet\nMond wird beleuchtet",
+          "bild": "assets/bilder/physik/lichtquelle.svg",
+          "merksatz": "<b>Lichtquellen</b> leuchten selbst. <b>Beleuchtete Körper</b> leuchten nicht selbst. Sie werfen nur das Licht zurück, das auf sie fällt.",
+          "examples": [
+            {
+              "word": "Sonne, Kerze, Lampe, Handy",
+              "note": "leuchten selbst"
+            },
+            {
+              "word": "Mond, Buch, Baum, du selbst",
+              "note": "werden beleuchtet"
+            }
+          ],
+          "mistake": {
+            "wrong": "Der Mond leuchtet.",
+            "right": "Der Mond wird von der Sonne beleuchtet.",
+            "note": "Ohne Sonnenlicht wäre der Mond dunkel."
+          }
+        },
+        {
+          "label": "Licht geht geradeaus",
+          "cardText": "alle Richtungen → Lampe\neinzelner Strahl → Laser",
+          "bild": "assets/bilder/physik/licht-geradeaus.svg",
+          "merksatz": "Licht breitet sich <b>nach allen Seiten</b> aus. Jeder einzelne Lichtstrahl läuft dabei <b>geradeaus</b>. Licht geht nicht um die Ecke.",
+          "examples": [
+            {
+              "word": "Taschenlampe im Nebel",
+              "note": "gerader Lichtkegel"
+            },
+            {
+              "word": "Sonne hinter Wolken",
+              "note": "gerade Lichtstreifen"
+            },
+            {
+              "word": "Laserpointer",
+              "note": "ein einziger gerader Strahl"
+            }
+          ],
+          "mistake": {
+            "wrong": "Licht geht um die Ecke.",
+            "right": "Licht geht geradeaus.",
+            "note": "Darum ist es hinter einem Hindernis dunkel: Schatten."
+          }
+        },
+        {
+          "label": "Schatten",
+          "cardText": "Körper vor Licht\n→ Schatten dahinter",
+          "bild": "assets/bilder/physik/schatten.svg",
+          "merksatz": "Licht geht geradeaus. Steht ein <b>Körper</b> im Weg, kommt dahinter kein Licht hin. Dort ist der <b>Schatten</b>. Je <b>näher</b> der Körper am Licht ist, desto <b>größer</b> wird der Schatten.",
+          "examples": [
+            {
+              "word": "Hand dicht vor der Taschenlampe",
+              "note": "riesiger Schatten an der Wand"
+            },
+            {
+              "word": "Hand weit weg von der Taschenlampe",
+              "note": "kleiner Schatten"
+            },
+            {
+              "word": "du in der Sonne",
+              "note": "dein Schatten zeigt von der Sonne weg"
+            }
+          ],
+          "mistake": {
+            "wrong": "Der Schatten ist vor dem Körper.",
+            "right": "Der Schatten ist hinter dem Körper.",
+            "note": "Immer auf der Seite, die vom Licht weg zeigt."
+          }
+        },
+        {
+          "label": "Reflexion am Spiegel",
+          "cardText": "Einfallswinkel\n= Reflexionswinkel",
+          "bild": "assets/bilder/physik/reflexion.svg",
+          "merksatz": "Ein Spiegel wirft Licht zurück. Der Strahl prallt im <b>gleichen Winkel</b> ab, in dem er ankommt: <b>Einfallswinkel = Reflexionswinkel</b>.",
+          "examples": [
+            {
+              "word": "Ball an der Bande",
+              "note": "prallt genauso schräg ab"
+            },
+            {
+              "word": "Licht genau senkrecht auf den Spiegel",
+              "note": "kommt genau zurück"
+            },
+            {
+              "word": "glatter See",
+              "note": "spiegelt wie ein Spiegel"
+            }
+          ],
+          "mistake": {
+            "wrong": "Winkel zum Spiegel messen",
+            "right": "Winkel zum Lot messen",
+            "note": "Das Lot ist die Linie, die senkrecht auf dem Spiegel steht."
+          }
+        },
+        {
+          "label": "Brechung",
+          "cardText": "Strohhalm im Glas\nsieht geknickt aus",
+          "bild": "assets/bilder/physik/brechung.svg",
+          "merksatz": "Geht Licht von Luft in Wasser oder Glas, <b>knickt</b> es an der Grenze ab. Das heißt <b>Brechung</b>. Darum sehen Dinge im Wasser verschoben aus.",
+          "examples": [
+            {
+              "word": "Strohhalm im Glas",
+              "note": "sieht geknickt aus"
+            },
+            {
+              "word": "Beine im Schwimmbad",
+              "note": "sehen kürzer aus"
+            },
+            {
+              "word": "Fisch im Teich",
+              "note": "ist woanders, als er aussieht"
+            }
+          ],
+          "mistake": {
+            "wrong": "Der Strohhalm ist geknickt.",
+            "right": "Nur das Licht knickt ab.",
+            "note": "Der Strohhalm selbst bleibt gerade."
+          }
+        },
+        {
+          "label": "Sammellinse",
+          "cardText": "bündelt Licht → Lupe",
+          "bild": "assets/bilder/physik/sammellinse.svg",
+          "merksatz": "Eine Sammellinse ist in der Mitte <b>dicker</b> als am Rand. Sie <b>bündelt</b> das Licht in einem Punkt, dem <b>Brennpunkt</b>.",
+          "examples": [
+            {
+              "word": "Lupe",
+              "note": "Schrift sieht größer aus"
+            },
+            {
+              "word": "Brennglas in der Sonne",
+              "note": "Brennpunkt wird heiß – Vorsicht!"
+            },
+            {
+              "word": "dein Auge",
+              "note": "hat selbst eine Sammellinse"
+            }
+          ],
+          "mistake": {
+            "wrong": "Sammellinse: am Rand dicker",
+            "right": "Sammellinse: in der Mitte dicker",
+            "note": "Am Rand dicker ist eine Zerstreuungslinse. Sie bündelt nicht."
+          }
+        },
+        {
+          "label": "Sonne, Erde, Mond",
+          "cardText": "Erde um Sonne: 1 Jahr\nMond um Erde: 1 Monat",
+          "bild": "assets/bilder/physik/sonne-erde-mond.svg",
+          "merksatz": "Die <b>Erde</b> kreist in einem Jahr um die <b>Sonne</b>. Der <b>Mond</b> kreist in etwa einem Monat um die Erde. Dabei dreht sich die Erde jeden Tag einmal um sich selbst.",
+          "examples": [
+            {
+              "word": "Tag und Nacht",
+              "note": "Erde dreht sich in 24 Stunden einmal"
+            },
+            {
+              "word": "ein Jahr",
+              "note": "Erde ist einmal um die Sonne"
+            },
+            {
+              "word": "Mondphasen",
+              "note": "wir sehen mal mehr, mal weniger vom beleuchteten Mond"
+            }
+          ],
+          "mistake": {
+            "wrong": "Die Sonne kreist um die Erde.",
+            "right": "Die Erde kreist um die Sonne.",
+            "note": "Die Sonne geht nur scheinbar auf und unter, weil sich die Erde dreht."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bewegung",
+      "title": "Bewegung",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "Bewegungsarten",
+          "cardText": "geradeaus (Auto)\nim Kreis (Karussell)\nhin und her (Schaukel)",
+          "bild": "assets/bilder/physik/g-bewegungsarten.svg",
+          "merksatz": "Körper bewegen sich <b>geradeaus</b>, <b>im Kreis</b> oder <b>hin und her</b>. Oft ist es auch eine Mischung.",
+          "examples": [
+            {
+              "word": "Auto auf der Autobahn",
+              "note": "fährt geradeaus"
+            },
+            {
+              "word": "Karussell, Riesenrad",
+              "note": "drehen sich im Kreis"
+            },
+            {
+              "word": "Schaukel, Pendel einer Uhr",
+              "note": "gehen hin und her"
+            }
+          ],
+          "mistake": {
+            "wrong": "Die Schaukel bewegt sich im Kreis.",
+            "right": "Die Schaukel bewegt sich hin und her.",
+            "note": "Sie dreht keinen ganzen Kreis, sondern kommt immer wieder zurück."
+          }
+        },
+        {
+          "label": "Geschwindigkeit",
+          "card": "v = s \\,:\\, t",
+          "bild": "assets/bilder/physik/g-geschwindigkeit.svg",
+          "merksatz": "Die <b>Geschwindigkeit</b> sagt, wie weit ein Körper in einer bestimmten Zeit kommt. Man rechnet <b>Strecke : Zeit</b> (v = s : t).",
+          "examples": [
+            {
+              "word": "Bus: 30 km in 1 h",
+              "note": "30 km/h"
+            },
+            {
+              "word": "Auto: 160 km in 2 h",
+              "note": "160 km : 2 h = 80 km/h"
+            },
+            {
+              "word": "zu Fuß zur Schule",
+              "note": "etwa 5 km/h"
+            }
+          ],
+          "mistake": {
+            "wrong": "30 Stundenkilometer",
+            "right": "30 Kilometer pro Stunde",
+            "note": "km/h heißt: so viele Kilometer in einer Stunde."
+          }
+        },
+        {
+          "label": "Strecke per Dreisatz",
+          "card": "1\\,\\text{h} \\to 15\\,\\text{km}",
+          "bild": "assets/bilder/physik/g-dreisatz.svg",
+          "merksatz": "Erst schauen, wie weit man in <b>1 Stunde</b> kommt. Dann auf die gesuchte Zeit rechnen: <b>doppelte Zeit → doppelte Strecke</b>.",
+          "examples": [
+            {
+              "word": "Fahrrad, 15 km/h, 3 h",
+              "note": "3 · 15 km = 45 km"
+            },
+            {
+              "word": "Fahrrad, 15 km/h, 20 min",
+              "note": "20 min = ⅓ h → 5 km"
+            },
+            {
+              "word": "zu Fuß, 5 km/h, 30 min",
+              "note": "30 min = ½ h → 2,5 km"
+            }
+          ],
+          "mistake": {
+            "wrong": "20 min = 0,2 h",
+            "right": "20 min = ⅓ h",
+            "note": "Eine Stunde hat 60 Minuten, nicht 100."
+          }
+        },
+        {
+          "label": "km/h und m/s",
+          "card": "1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}",
+          "bild": "assets/bilder/physik/g-kmh-ms.svg",
+          "merksatz": "Eine Stunde hat <b>3600 Sekunden</b>. Wer jede Sekunde 1 m schafft, kommt in einer Stunde 3600 m weit, also <b>3,6 km</b>. Darum rechnest du <b>mal 3,6</b> oder <b>geteilt durch 3,6</b>.",
+          "examples": [
+            {
+              "word": "10 m/s",
+              "note": "10 · 3,6 = 36 km/h"
+            },
+            {
+              "word": "36 km/h",
+              "note": "36 : 3,6 = 10 m/s"
+            }
+          ],
+          "mistake": {
+            "wrong": "10 m/s sind 10 : 3,6 km/h",
+            "right": "10 m/s sind 10 · 3,6 = 36 km/h",
+            "note": "Die Zahl in km/h ist immer die größere."
+          }
+        },
+        {
+          "label": "Durchschnitt",
+          "cardText": "Gesamtweg : Gesamtzeit\n(Pausen zählen mit)",
+          "bild": "assets/bilder/physik/g-durchschnitt.svg",
+          "merksatz": "Der Durchschnitt sagt, wie schnell du <b>insgesamt</b> warst. Teile den <b>ganzen Weg</b> durch die <b>ganze Zeit</b>. Pausen zählen mit.",
+          "examples": [
+            {
+              "word": "Wanderung: 10 km in 2 h",
+              "note": "im Schnitt 5 km/h"
+            },
+            {
+              "word": "Bus: 20 km in 1 h, mit Haltestellen",
+              "note": "im Schnitt 20 km/h, auch wenn er mal 50 fährt"
+            }
+          ],
+          "mistake": {
+            "wrong": "Pause weglassen: 10 km in 1 h = 10 km/h",
+            "right": "Pause mitzählen: 10 km in 2 h = 5 km/h",
+            "note": "Die Uhr läuft in der Pause weiter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dichte",
+      "title": "Dichte",
+      "accent": "purple",
+      "rules": [
+        {
+          "label": "Volumen eines Quaders",
+          "card": "V = a \\cdot b \\cdot c",
+          "bild": "assets/bilder/physik/g-quader.svg",
+          "merksatz": "Das <b>Volumen</b> sagt, wie viel Platz ein Körper braucht. Stell dir vor, du baust ihn aus <b>Würfelzucker</b>: Jedes Stück ist 1 cm lang, breit und hoch, also <b>1 cm³</b>. <b>Länge · Breite · Höhe</b> sagt dir, wie viele Stücke hineinpassen.",
+          "examples": [
+            {
+              "word": "1 Stück Würfelzucker",
+              "note": "1 · 1 · 1 = 1 cm³"
+            },
+            {
+              "word": "eine Reihe aus 4 Stück",
+              "note": "4 · 1 · 1 = 4 cm³"
+            },
+            {
+              "word": "3 Reihen nebeneinander, 2 Lagen hoch",
+              "note": "4 · 3 · 2 = 24 Stück, also 24 cm³"
+            }
+          ],
+          "mistake": {
+            "wrong": "4 cm · 3 cm · 2 cm = 24 cm",
+            "right": "4 cm · 3 cm · 2 cm = 24 cm³",
+            "note": "Es sind 24 kleine Würfel, also Kubikzentimeter."
+          }
+        },
+        {
+          "label": "Masse",
+          "cardText": "Messgerät: Waage\nEinheit: g und kg",
+          "merksatz": "Die <b>Masse</b> sagt, wie schwer ein Körper ist. Man misst sie mit der <b>Waage</b> in <b>g</b> und <b>kg</b>. 1 kg = 1000 g.",
+          "examples": [
+            {
+              "word": "Tafel Schokolade",
+              "note": "100 g"
+            },
+            {
+              "word": "1 Liter Milch",
+              "note": "etwa 1 kg"
+            },
+            {
+              "word": "Schulranzen",
+              "note": "etwa 5 kg"
+            }
+          ],
+          "mistake": {
+            "wrong": "Was groß ist, ist auch schwer.",
+            "right": "Groß heißt nur: viel Volumen.",
+            "note": "Ein Luftballon ist groß, aber sehr leicht."
+          }
+        },
+        {
+          "label": "Dichte",
+          "card": "\\rho = m \\,:\\, V",
+          "bild": "assets/bilder/physik/g-dichte.svg",
+          "merksatz": "Die <b>Dichte</b> sagt, wie schwer 1 cm³ von einem Stoff ist. Man rechnet <b>Masse : Volumen</b> (ρ = m : V). Einheit: g/cm³.",
+          "examples": [
+            {
+              "word": "Eisen",
+              "note": "7,9 g/cm³ – 1 cm³ wiegt fast 8 g"
+            },
+            {
+              "word": "Holz",
+              "note": "etwa 0,6 g/cm³"
+            },
+            {
+              "word": "Styropor",
+              "note": "sehr kleine Dichte, ganz leicht"
+            }
+          ],
+          "mistake": {
+            "wrong": "1 kg Eisen ist schwerer als 1 kg Federn.",
+            "right": "Beide sind gleich schwer: 1 kg.",
+            "note": "Eisen hat nur die größere Dichte und braucht weniger Platz."
+          }
+        },
+        {
+          "label": "Dichte von Wasser",
+          "card": "\\rho = 1\\,\\text{g/cm}^3",
+          "bild": "assets/bilder/physik/g-schwimmen.svg",
+          "merksatz": "1 cm³ Wasser hat die Masse <b>1 g</b>. Ist die Dichte eines Stoffes <b>kleiner</b> als die von Wasser, <b>schwimmt</b> er. Ist sie <b>größer</b>, <b>sinkt</b> er.",
+          "examples": [
+            {
+              "word": "1 Liter Wasser",
+              "note": "1000 cm³ → 1 kg"
+            },
+            {
+              "word": "Holz, Eis",
+              "note": "Dichte kleiner als 1 g/cm³ → schwimmen"
+            },
+            {
+              "word": "Eisen, Stein",
+              "note": "Dichte größer als 1 g/cm³ → sinken"
+            }
+          ],
+          "mistake": {
+            "wrong": "Schwere Dinge gehen unter.",
+            "right": "Dinge mit größerer Dichte als Wasser gehen unter.",
+            "note": "Ein dicker Baumstamm ist schwer und schwimmt trotzdem."
+          }
+        }
+      ]
+    },
+    {
+      "id": "temperatur",
+      "title": "Temperatur",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "Thermometer: Celsius",
+          "cardText": "0 °C: Wasser gefriert\n100 °C: Wasser kocht",
+          "bild": "assets/bilder/physik/g-thermometer.svg",
+          "merksatz": "Die <b>Temperatur</b> misst man mit dem <b>Thermometer</b> in <b>Grad Celsius</b> (°C). Bei 0 °C gefriert Wasser, bei 100 °C kocht es.",
+          "examples": [
+            {
+              "word": "dein Körper",
+              "note": "etwa 37 °C"
+            },
+            {
+              "word": "Klassenzimmer",
+              "note": "etwa 20 °C"
+            },
+            {
+              "word": "Frost im Winter",
+              "note": "unter 0 °C, z. B. −5 °C"
+            }
+          ],
+          "mistake": {
+            "wrong": "−10 °C ist wärmer als −2 °C.",
+            "right": "−2 °C ist wärmer als −10 °C.",
+            "note": "Je weiter unter null, desto kälter."
+          }
+        },
+        {
+          "label": "Teilchenmodell",
+          "cardText": "kalt: Teilchen langsam\nwarm: Teilchen schnell",
+          "bild": "assets/bilder/physik/g-teilchen.svg",
+          "merksatz": "Alle Stoffe bestehen aus winzigen <b>Teilchen</b>. Sie sind immer in Bewegung. Je <b>wärmer</b> der Stoff, desto <b>schneller</b> bewegen sich die Teilchen.",
+          "examples": [
+            {
+              "word": "Zucker in heißem Tee",
+              "note": "löst sich schneller auf als in kaltem"
+            },
+            {
+              "word": "Tinte in warmem Wasser",
+              "note": "verteilt sich schneller"
+            },
+            {
+              "word": "Duft von Kuchen",
+              "note": "verteilt sich in der ganzen Wohnung"
+            }
+          ],
+          "mistake": {
+            "wrong": "In einem kalten Stein stehen die Teilchen still.",
+            "right": "Sie bewegen sich immer, nur langsamer.",
+            "note": "Auch im Eis zittern die Teilchen hin und her."
+          }
+        },
+        {
+          "label": "Aggregatzustände",
+          "cardText": "fest (Eis)\nflüssig (Wasser)\ngasförmig (Dampf)",
+          "bild": "assets/bilder/physik/g-aggregat.svg",
+          "merksatz": "Ein Stoff kann <b>fest</b>, <b>flüssig</b> oder <b>gasförmig</b> sein. Beim Erwärmen <b>schmilzt</b> Eis zu Wasser, Wasser <b>verdampft</b> zu Dampf. Beim Abkühlen geht es umgekehrt.",
+          "examples": [
+            {
+              "word": "Eis in der Hand",
+              "note": "schmilzt"
+            },
+            {
+              "word": "Pfütze in der Sonne",
+              "note": "verdunstet"
+            },
+            {
+              "word": "Spiegel nach dem Duschen",
+              "note": "beschlägt: Dampf wird wieder flüssig"
+            }
+          ],
+          "mistake": {
+            "wrong": "Der weiße Nebel über dem Topf ist Wasserdampf.",
+            "right": "Der Nebel sind winzige Wassertröpfchen.",
+            "note": "Echter Wasserdampf ist unsichtbar."
+          }
+        },
+        {
+          "label": "Wärmeausdehnung",
+          "cardText": "warm → wird größer\nBrücken: Dehnungsfugen",
+          "bild": "assets/bilder/physik/g-ausdehnung.svg",
+          "merksatz": "Die meisten Stoffe <b>dehnen sich aus</b>, wenn sie warm werden. Beim Abkühlen <b>ziehen</b> sie sich wieder <b>zusammen</b>.",
+          "examples": [
+            {
+              "word": "Brücke im Sommer",
+              "note": "wird länger, darum Dehnungsfugen"
+            },
+            {
+              "word": "Stromleitungen",
+              "note": "hängen im Sommer tiefer durch"
+            },
+            {
+              "word": "Glas mit festem Metalldeckel",
+              "note": "Deckel unter warmes Wasser halten – geht leichter auf"
+            }
+          ],
+          "mistake": {
+            "wrong": "Beim Erwärmen werden die Teilchen größer.",
+            "right": "Die Teilchen bewegen sich schneller und brauchen mehr Platz.",
+            "note": "Die Teilchen selbst bleiben gleich groß."
+          }
+        },
+        {
+          "label": "Wasser ist besonders",
+          "cardText": "Eis schwimmt oben\nSeen frieren von oben zu",
+          "bild": "assets/bilder/physik/g-see.svg",
+          "merksatz": "Wasser hat bei <b>4 °C</b> die größte Dichte. Beim Gefrieren <b>dehnt</b> es sich <b>aus</b>. Darum ist Eis leichter als Wasser und <b>schwimmt oben</b>.",
+          "examples": [
+            {
+              "word": "Eiswürfel im Glas",
+              "note": "schwimmen oben"
+            },
+            {
+              "word": "volle Flasche im Gefrierfach",
+              "note": "kann platzen"
+            },
+            {
+              "word": "Fische im Winter",
+              "note": "überleben am Grund bei 4 °C"
+            }
+          ],
+          "mistake": {
+            "wrong": "Ein See friert von unten zu.",
+            "right": "Ein See friert von oben zu.",
+            "note": "Das Eis schwimmt oben, darunter bleibt flüssiges Wasser."
+          }
+        }
+      ]
+    },
+    {
+      "id": "strom",
+      "title": "Stromkreise",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "Vorsicht, Strom!",
+          "cardText": "Steckdose: Lebensgefahr!\nnie an Oberleitungen",
+          "bild": "assets/bilder/physik/g-gefahr.svg",
+          "merksatz": "Strom aus der <b>Steckdose</b> (230 V) ist <b>lebensgefährlich</b>. Experimentiere nur mit <b>Batterien</b>.",
+          "examples": [
+            {
+              "word": "Föhn neben der Badewanne",
+              "note": "Wasser leitet Strom – Lebensgefahr"
+            },
+            {
+              "word": "Bahn-Oberleitung",
+              "note": "15 000 V – nie auf Waggons klettern"
+            },
+            {
+              "word": "kaputtes Kabel",
+              "note": "nicht anfassen, Erwachsenen Bescheid sagen"
+            }
+          ],
+          "mistake": {
+            "wrong": "Oberleitung nur nicht anfassen, dann passiert nichts.",
+            "right": "Abstand halten!",
+            "note": "Der Strom kann schon aus der Nähe überspringen."
+          }
+        },
+        {
+          "label": "Leiter und Isolatoren",
+          "cardText": "Metall leitet\nHolz isoliert",
+          "bild": "assets/bilder/physik/g-kabel.svg",
+          "merksatz": "<b>Leiter</b> lassen Strom durch, zum Beispiel alle <b>Metalle</b>. <b>Isolatoren</b> lassen keinen Strom durch, zum Beispiel Kunststoff, Holz, Glas und Gummi.",
+          "examples": [
+            {
+              "word": "Kabel",
+              "note": "innen Kupfer, außen Kunststoff"
+            },
+            {
+              "word": "Schraubendreher",
+              "note": "Metallspitze, Griff aus Kunststoff"
+            },
+            {
+              "word": "Nagel, Alufolie, Büroklammer",
+              "note": "Lampe leuchtet: Leiter"
+            }
+          ],
+          "mistake": {
+            "wrong": "Wasser leitet keinen Strom.",
+            "right": "Leitungswasser leitet Strom.",
+            "note": "Darum nie mit nassen Händen an Stecker oder Schalter."
+          }
+        },
+        {
+          "label": "Schaltzeichen",
+          "cardText": "Lampe: ⊗\nSchaltplan statt Foto",
+          "bild": "assets/bilder/physik/g-schaltzeichen.svg",
+          "merksatz": "Ein <b>Schaltplan</b> zeigt einen Stromkreis mit einfachen <b>Schaltzeichen</b>. Leitungen zeichnet man mit dem Lineal: gerade Linien mit Ecken.",
+          "examples": [
+            {
+              "word": "Lampe",
+              "note": "Kreis mit Kreuz"
+            },
+            {
+              "word": "Batterie",
+              "note": "langer dünner und kurzer dicker Strich"
+            },
+            {
+              "word": "Schalter",
+              "note": "offen: ein Strich steht schräg ab"
+            }
+          ],
+          "mistake": {
+            "wrong": "Schalter offen: Lampe leuchtet.",
+            "right": "Schalter geschlossen: Lampe leuchtet.",
+            "note": "Nur in einem geschlossenen Stromkreis fließt Strom."
+          }
+        },
+        {
+          "label": "Einfach oder verzweigt",
+          "cardText": "unverzweigt: Lichterkette\nverzweigt: Wohnung",
+          "bild": "assets/bilder/physik/g-stromkreise.svg",
+          "merksatz": "<b>Unverzweigt</b>: Alles liegt hintereinander in einem Kreis. Ist eine Lampe kaputt, gehen alle aus. <b>Verzweigt</b>: Jede Lampe hat ihren eigenen Zweig und leuchtet weiter.",
+          "examples": [
+            {
+              "word": "alte Lichterkette",
+              "note": "eine Birne kaputt – alle dunkel"
+            },
+            {
+              "word": "Lampen in der Wohnung",
+              "note": "jede einzeln an- und ausschaltbar"
+            },
+            {
+              "word": "Mehrfachsteckdose",
+              "note": "jedes Gerät hat seinen Zweig"
+            }
+          ],
+          "mistake": {
+            "wrong": "Mehr Lampen hintereinander leuchten heller.",
+            "right": "Mehr Lampen hintereinander leuchten dunkler.",
+            "note": "Im verzweigten Kreis leuchtet jede Lampe gleich hell."
+          }
+        }
+      ]
+    }
+  ]
+}

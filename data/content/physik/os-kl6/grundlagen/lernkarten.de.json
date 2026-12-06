@@ -1,0 +1,29 @@
+{
+  "cards": [
+    {
+      "front": "Licht",
+      "section": "licht",
+      "items": []
+    },
+    {
+      "front": "Bewegung",
+      "section": "bewegung",
+      "items": []
+    },
+    {
+      "front": "Dichte",
+      "section": "dichte",
+      "items": []
+    },
+    {
+      "front": "Temperatur",
+      "section": "temperatur",
+      "items": []
+    },
+    {
+      "front": "Stromkreise",
+      "section": "strom",
+      "items": []
+    }
+  ]
+}

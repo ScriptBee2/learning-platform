@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" viewBox="0 0 480 180">
+  <!-- Leitung -->
+  <line x1="20" y1="70" x2="100" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Batterie: langer dünner + kurzer dicker Strich -->
+  <line x1="130" y1="70" x2="170" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/><line x1="190" y1="70" x2="230" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <line x1="172" y1="40" x2="172" y2="100" stroke="#1e293b" stroke-width="3.5"/>
+  <line x1="188" y1="55" x2="188" y2="85" stroke="#1e293b" stroke-width="8"/>
+  <!-- Lampe -->
+  <line x1="255" y1="70" x2="275" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/><line x1="325" y1="70" x2="345" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <circle cx="300" cy="70" r="25" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <line x1="282.3" y1="52.3" x2="317.7" y2="87.7" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/><line x1="317.7" y1="52.3" x2="282.3" y2="87.7" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- Schalter (offen) -->
+  <line x1="372" y1="70" x2="395" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/><line x1="395" y1="70" x2="436" y2="44" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/><line x1="440" y1="70" x2="462" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <circle cx="395" cy="70" r="4" fill="#1e293b"/><circle cx="440" cy="70" r="4" fill="#1e293b"/>
+  <text x="60" y="145" fill="#1e293b">Leitung</text>
+  <text x="180" y="145" fill="#1e293b">Batterie</text>
+  <text x="300" y="145" fill="#1e293b">Lampe</text>
+  <text x="417" y="145" fill="#1e293b">Schalter</text>
+</svg>

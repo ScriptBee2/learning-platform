@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 185" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1e293b"/></marker></defs><line x1="85" y1="145" x2="448" y2="145" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/><line x1="85" y1="145" x2="85" y2="14" stroke="#1e293b" stroke-width="2.5" marker-end="url(#k)"/><text x="405" y="176" fill="#1e293b">Zeit t</text><text x="100" y="28" text-anchor="start" fill="#1e293b">Weg s</text>
+<line x1="200" y1="102" x2="200" y2="145" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="85" y1="102" x2="200" y2="102" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5"/>
+<line x1="85" y1="145" x2="380" y2="35" stroke="#3b82f6" stroke-width="4" stroke-linecap="round"/>
+<circle cx="200" cy="102" r="7" fill="#1d4ed8"/>
+<text x="200" y="176" fill="#1e293b">1 h</text><text x="75" y="109" text-anchor="end" fill="#1e293b">20 km</text>
+</svg>

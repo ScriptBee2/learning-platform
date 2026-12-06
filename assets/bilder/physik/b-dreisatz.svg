@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 185" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<defs><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1d4ed8"/></marker></defs>
+<rect x="170" y="12" width="160" height="162" rx="6" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<line x1="240" y1="12" x2="240" y2="174" stroke="#94a3b8" stroke-width="2"/>
+<line x1="170" y1="66" x2="330" y2="66" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="170" y1="120" x2="330" y2="120" stroke="#94a3b8" stroke-width="1.5"/>
+<g fill="#1e293b"><text x="205" y="47">2 h</text><text x="285" y="47">40 km</text>
+<text x="205" y="101" font-weight="bold">1 h</text><text x="285" y="101" font-weight="bold">20 km</text>
+<text x="205" y="155">3 h</text><text x="285" y="155">60 km</text></g>
+<g fill="none" stroke="#1d4ed8" stroke-width="2.5">
+<path d="M164 38 Q128 66 160 92" marker-end="url(#g)"/><path d="M164 92 Q128 120 160 146" marker-end="url(#g)"/>
+<path d="M336 38 Q372 66 340 92" marker-end="url(#g)"/><path d="M336 92 Q372 120 340 146" marker-end="url(#g)"/></g>
+<g fill="#1d4ed8"><text x="105" y="73">: 2</text><text x="105" y="127">· 3</text><text x="395" y="73">: 2</text><text x="395" y="127">· 3</text></g>
+</svg>

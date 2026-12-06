@@ -120,7 +120,8 @@
         { "typ": "regelkarten", "slot": "main" },
         { "typ": "uebungen", "slot": "aside" },
         { "typ": "quiz", "slot": "aside" },
-        { "typ": "spiele", "slot": "aside" }
+        { "typ": "spiele", "slot": "aside" },
+        { "typ": "tipps" }
       ],
       "explain": []
     },
@@ -145,16 +146,30 @@
       "id": "physik-os-kl6-grundlagen",
       "fach": "physik", "stufe": "os-kl6", "thema": "grundlagen",
       "titel": { "de": "Grundlagen", "en": "Basics" },
-      "text": { "de": "Grundlagen Physik für die Oberschule, Klasse 6", "en": "Physics basics for secondary school, year 6" },
+      "seitentitel": { "de": "Physik Grundlagen", "en": "Physics Basics" },
+      "text": { "de": "Alles auf einen Blick: Licht, Bewegung, Dichte, Temperatur & Strom", "en": "Everything at a glance: light, motion, density, temperature & electricity" },
       "accent": "purple",
       "icon": "assets/icons/physik.svg",
-      "draft": true,
       "sprachen": ["de"],
       "typen": [
         { "typ": "regelkarten", "slot": "main" },
         { "typ": "lernkarten", "slot": "aside" },
-        { "typ": "uebungen", "slot": "aside" },
-        { "typ": "quiz", "slot": "aside" },
+        { "typ": "tipps" }
+      ],
+      "explain": []
+    },
+    {
+      "id": "physik-os-kl6-bewegung",
+      "fach": "physik", "stufe": "os-kl6", "thema": "bewegung",
+      "titel": { "de": "Bewegung", "en": "Motion" },
+      "seitentitel": { "de": "Physik Bewegung", "en": "Physics Motion" },
+      "text": { "de": "Geschwindigkeit, Strecke & Zeit berechnen, Diagramme", "en": "Speed, calculating distance & time, graphs" },
+      "accent": "blue",
+      "icon": "assets/icons/physik-bewegung.svg",
+      "sprachen": ["de"],
+      "typen": [
+        { "typ": "regelkarten", "slot": "main" },
+        { "typ": "lernkarten", "slot": "aside" },
         { "typ": "tipps" }
       ],
       "explain": []

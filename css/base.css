@@ -5,6 +5,12 @@
    Seiten-CSS (z. B. periodensystem.css) enthält NUR seitenspezifische Teile.
    ===================================================================== */
 
+/* Seitenschrift: CMU Sans Serif (= KaTeX_SansSerif mit Umlauten, OFL, assets/fonts/cmu-sans-serif). Formeln zeichnet KaTeX in seiner eigenen Schrift. Handschrift bleibt Kalam. */
+@font-face { font-family: "Lern Sans"; src: url("../assets/fonts/cmu-sans-serif/cmu-sans-serif-500-roman.woff2") format("woff2"); font-weight: 100 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lern Sans"; src: url("../assets/fonts/cmu-sans-serif/cmu-sans-serif-500-italic.woff2") format("woff2"); font-weight: 100 500; font-style: italic; font-display: swap; }
+@font-face { font-family: "Lern Sans"; src: url("../assets/fonts/cmu-sans-serif/cmu-sans-serif-700-roman.woff2") format("woff2"); font-weight: 600 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Lern Sans"; src: url("../assets/fonts/cmu-sans-serif/cmu-sans-serif-700-italic.woff2") format("woff2"); font-weight: 600 900; font-style: italic; font-display: swap; }
+
 /* ---------- 1. Tokens ---------- */
 :root {
   color-scheme: light;
@@ -97,7 +103,7 @@
   --sp-12: 48px;
 
   /* Schrift */
-  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font: "Lern Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
   --fs-xs:  0.75rem;   /* 12 px: Eyebrow, Zähler */
   --fs-sm:  0.875rem;  /* 14 px: Hinweise, Bildunterschriften */
   --fs-md:  1rem;      /* 16 px: Fließtext */
@@ -319,13 +325,17 @@ strong { color: var(--text-strong); font-weight: 700; }
    Fachseite: karierte Karteikarten in der Farbe des obersten Post-its (die Fachfarbe bleibt).
    Aufbau in js/page/cards.js; --r ist die leichte Schräglage je Zettel. */
 .choices {
-  display: grid;
-  grid-template-columns: repeat(4, 220px);   /* alle Fächer in einer Reihe; ab dem fünften bricht es um */
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;   /* egal wie viele: immer mittig unter dem Logo */
   gap: var(--sp-12) 72px;    /* breit: der aufgefächerte Stapel braucht Platz zum Nachbarn */
+  max-width: calc(4 * 220px + 3 * 72px);   /* höchstens vier in einer Reihe */
   padding-top: 16px;
 }
-.choices--cards { grid-template-columns: repeat(2, 250px); gap: var(--sp-10) var(--sp-10); }
-@media (min-width: 601px) and (max-width: 1180px) { .choices:not(.choices--cards) { grid-template-columns: repeat(2, 220px); } }   /* zu schmal für vier: 2 × 2 statt 3 + 1 */
+.choices > * { width: 220px; }
+.choices--cards { gap: var(--sp-10); max-width: calc(2 * 250px + var(--sp-10)); }
+.choices--cards > * { width: 250px; }
+@media (min-width: 601px) and (max-width: 1180px) { .choices:not(.choices--cards) { max-width: calc(2 * 220px + 72px); } }   /* zu schmal für vier: 2 × 2 statt 3 + 1 */
 
 .choice {
   --paper: #fffdf5;
@@ -836,7 +846,8 @@ strong { color: var(--text-strong); font-weight: 700; }
   .page--hub { padding: var(--sp-6) var(--sp-4); justify-content: flex-start; }
   .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .back svg, .home svg { height: 36px; }
-  .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-8) var(--sp-8); width: 100%; max-width: 360px; }
+  .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-8) var(--sp-8); width: 100%; max-width: 360px; }
+  .choices > *, .choices--cards > * { width: auto; }
   .choices--cards { grid-template-columns: minmax(0, 1fr); max-width: 300px; }
   .choice { padding: var(--sp-4) var(--sp-3); }
   .choice--card { padding: 0 var(--sp-4) var(--sp-4); min-height: 0; }
@@ -853,3 +864,4 @@ strong { color: var(--text-strong); font-weight: 700; }
     transition-duration: 0.01ms !important;
   }
 }
+

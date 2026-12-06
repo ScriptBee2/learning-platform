@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <polyline points="20,35 200,35 400,104.2" fill="none" stroke="#f59e0b" stroke-width="3"/><polyline points="20,58 200,58 400,91.8" fill="none" stroke="#f59e0b" stroke-width="3"/><polyline points="20,80 200,80 400,80.0" fill="none" stroke="#f59e0b" stroke-width="3"/><polyline points="20,102 200,102 400,68.2" fill="none" stroke="#f59e0b" stroke-width="3"/><polyline points="20,125 200,125 400,55.8" fill="none" stroke="#f59e0b" stroke-width="3"/>
+  <g fill="#f59e0b"><path d="M95 35 L83 29 L83 41 Z"/><path d="M95 58 L83 52 L83 64 Z"/><path d="M95 80 L83 74 L83 86 Z"/><path d="M95 102 L83 96 L83 108 Z"/><path d="M95 125 L83 119 L83 131 Z"/></g>
+  <!-- Sammellinse: in der Mitte dick, am Rand dünn -->
+  <path d="M200 12 Q230 80 200 148 Q170 80 200 12 Z" fill="#bfdbfe" fill-opacity="0.8" stroke="#1d4ed8" stroke-width="2.5"/>
+  <circle cx="330" cy="80" r="7" fill="#ef4444"/>
+  <text x="200" y="180" fill="#1d4ed8">Sammellinse</text>
+  <text x="340" y="180" fill="#b91c1c">Brennpunkt</text>
+</svg>

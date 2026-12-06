@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 195" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<defs><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1d4ed8"/></marker></defs>
+<line x1="200" y1="20" x2="300" y2="20" stroke="#1e293b" stroke-width="4"/>
+<line x1="250" y1="20" x2="195" y2="138" stroke="#cbd5e1" stroke-width="2.5"/>
+<line x1="250" y1="20" x2="305" y2="138" stroke="#cbd5e1" stroke-width="2.5"/>
+<circle cx="195" cy="138" r="14" fill="#bfdbfe"/>
+<circle cx="305" cy="138" r="14" fill="#bfdbfe"/>
+<line x1="250" y1="20" x2="250" y2="150" stroke="#1e293b" stroke-width="2.5"/>
+<circle cx="250" cy="150" r="15" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/>
+<path d="M180 160 A155 155 0 0 0 320 160" fill="none" stroke="#1d4ed8" stroke-width="3.5" marker-start="url(#g)" marker-end="url(#g)"/>
+<text x="400" y="110" fill="#1e293b">hin und her</text>
+<text x="400" y="138" fill="#64748b" font-size="20">um die Mitte</text>
+</svg>

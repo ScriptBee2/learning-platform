@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 200" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <!-- Erdbahn -->
+  <ellipse cx="200" cy="100" rx="150" ry="72" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M200 28 L214 21 L214 35 Z" fill="#64748b"/>
+  <!-- Sonne -->
+  <g stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round">
+    <line x1="200" y1="58" x2="200" y2="66"/><line x1="200" y1="134" x2="200" y2="142"/>
+    <line x1="158" y1="100" x2="166" y2="100"/><line x1="234" y1="100" x2="242" y2="100"/>
+    <line x1="170" y1="70" x2="176" y2="76"/><line x1="224" y1="124" x2="230" y2="130"/>
+    <line x1="170" y1="130" x2="176" y2="124"/><line x1="224" y1="76" x2="230" y2="70"/>
+  </g>
+  <circle cx="200" cy="100" r="27" fill="#fbbf24"/>
+  <!-- Mondbahn und Erde -->
+  <circle cx="350" cy="100" r="40" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="350" cy="100" r="15" fill="#3b82f6"/>
+  <path d="M342 92 Q350 88 356 95 Q352 102 344 100 Z" fill="#22c55e"/>
+  <circle cx="378" cy="72" r="8" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Beschriftung -->
+  <text x="200" y="196" fill="#1e293b">Erde um Sonne: 1 Jahr</text>
+  <text x="415" y="165" fill="#1e293b">Mond: 1 Monat</text>
+</svg>

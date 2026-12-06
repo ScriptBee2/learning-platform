@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 0 500 170" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" text-anchor="middle">
+  <!-- Sonne -->
+  <g stroke="#f59e0b" stroke-width="4" stroke-linecap="round">
+    <line x1="60" y1="18" x2="60" y2="30"/><line x1="60" y1="110" x2="60" y2="122"/>
+    <line x1="8" y1="70" x2="20" y2="70"/><line x1="100" y1="70" x2="112" y2="70"/>
+    <line x1="23" y1="33" x2="32" y2="42"/><line x1="88" y1="98" x2="97" y2="107"/>
+    <line x1="23" y1="107" x2="32" y2="98"/><line x1="88" y1="42" x2="97" y2="33"/>
+  </g>
+  <circle cx="60" cy="70" r="30" fill="#fbbf24"/>
+  <!-- Licht zum Mond -->
+  <line x1="118" y1="70" x2="178" y2="70" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M178 62 L192 70 L178 78 Z" fill="#f59e0b"/>
+  <!-- Mond: links hell (zur Sonne), rechts dunkel -->
+  <circle cx="230" cy="70" r="28" fill="#64748b"/>
+  <path d="M230 42 A28 28 0 0 0 230 98 Z" fill="#fde68a"/>
+  <circle cx="230" cy="70" r="28" fill="none" stroke="#475569" stroke-width="2"/>
+  <!-- zurückgeworfenes Licht zum Auge -->
+  <path d="M220 104 Q260 150 330 92" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 6"/>
+  <path d="M322 86 L338 86 L332 101 Z" fill="#f59e0b"/>
+  <!-- Auge -->
+  <path d="M340 70 Q375 40 410 70 Q375 100 340 70 Z" fill="#fff" stroke="#1e293b" stroke-width="2.5"/>
+  <circle cx="375" cy="70" r="11" fill="#3b82f6"/><circle cx="375" cy="70" r="5" fill="#1e293b"/>
+  <!-- Beschriftung -->
+  <text x="60" y="152" fill="#1e293b">leuchtet selbst</text>
+  <text x="230" y="30" fill="#1e293b">wird beleuchtet</text>
+  <text x="375" y="125" fill="#1e293b">du siehst ihn</text>
+</svg>

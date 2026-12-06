@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<g font-size="22" text-anchor="start" fill="#1e293b">
+<text x="20" y="26">hin: 20 km mit 10 km/h</text><text x="20" y="98">zurück: 20 km mit 20 km/h</text></g>
+<rect x="20" y="34" width="300" height="30" rx="4" fill="#fbbf24"/><text x="170" y="57" fill="#1e293b">2 h</text>
+<rect x="20" y="106" width="150" height="30" rx="4" fill="#fbbf24"/><text x="95" y="129" fill="#1e293b">1 h</text>
+<text x="235" y="172" fill="#1d4ed8">40 km in 3 h ≈ 13,3 km/h</text>
+</svg>

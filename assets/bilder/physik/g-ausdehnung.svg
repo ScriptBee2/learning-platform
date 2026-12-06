@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" viewBox="0 0 470 180">
+  <defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="2"/></pattern></defs>
+  <rect x="100" y="15" width="16" height="125" fill="url(#h)" stroke="#64748b" stroke-width="2"/>
+  <rect x="116" y="30" width="240" height="30" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <rect x="116" y="88" width="290" height="30" fill="#fecaca" stroke="#b91c1c" stroke-width="2.5"/>
+  <line x1="356" y1="20" x2="356" y2="128" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="50" y="53" fill="#1d4ed8" font-weight="bold">kalt</text>
+  <text x="50" y="111" fill="#b91c1c" font-weight="bold">warm</text>
+  <path d="M356 138 L406 138" stroke="#b91c1c" stroke-width="2.5"/>
+  <path d="M406 138 L396 132 L396 144 Z" fill="#b91c1c"/>
+  <text x="381" y="168" fill="#b91c1c">länger</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "cards": [
+    { "front": "Bewegungen", "section": "bewegungen", "items": [] },
+    { "front": "Geschwindigkeit", "section": "geschwindigkeit", "items": [] },
+    { "front": "Strecke berechnen", "section": "strecke", "items": [] },
+    { "front": "Zeit & Tempo", "section": "zeit-geschwindigkeit", "items": [] },
+    { "front": "Diagramme", "section": "diagramme", "items": [] },
+    { "front": "Typische Fehler", "section": "fehler", "items": [] }
+  ]
+}

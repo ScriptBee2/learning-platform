@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<rect x="10" y="150" width="110" height="30" rx="4" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2"/><text x="65" y="140" fill="#1e293b">zu Fuß</text><text x="65" y="172" fill="#1d4ed8" font-size="20">5 km/h</text>
+<rect x="126" y="115" width="110" height="65" rx="4" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2"/><text x="181" y="105" fill="#1e293b">Fahrrad</text><text x="181" y="137" fill="#1d4ed8" font-size="20">15 km/h</text>
+<rect x="242" y="80" width="110" height="100" rx="4" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2"/><text x="297" y="70" fill="#1e293b">Auto</text><text x="297" y="102" fill="#1d4ed8" font-size="20">50 km/h</text>
+<rect x="358" y="45" width="110" height="135" rx="4" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2"/><text x="413" y="35" fill="#1e293b">ICE</text><text x="413" y="67" fill="#1d4ed8" font-size="20">300 km/h</text>
+</svg>

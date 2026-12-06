@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<defs><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1d4ed8"/></marker></defs>
+<circle cx="200" cy="95" r="72" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="8 6"/>
+<path d="M150 43 A72 72 0 0 1 250 43" fill="none" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#g)"/>
+<path d="M250 147 A72 72 0 0 1 150 147" fill="none" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#g)"/>
+<line x1="200" y1="95" x2="128" y2="95" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="200" cy="95" r="6" fill="#1e293b"/>
+<circle cx="128" cy="95" r="13" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+<text x="200" y="126" fill="#1e293b">Mitte</text>
+<text x="375" y="90" fill="#1e293b">Kreisbahn</text>
+<text x="375" y="118" fill="#64748b" font-size="20">immer rundherum</text>
+</svg>

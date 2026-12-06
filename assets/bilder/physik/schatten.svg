@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle">
+  <!-- Licht fällt auf die ganze Wand -->
+  <path d="M45 66 L400 0 L400 132 Z" fill="#fde68a" opacity="0.6"/>
+  <!-- Schattenraum hinter dem Körper -->
+  <path d="M170 48 L400 15 L400 117 L170 84 Z" fill="#475569" opacity="0.55"/>
+  <!-- Randstrahlen am Körper vorbei -->
+  <g stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round">
+    <line x1="45" y1="66" x2="400" y2="15"/><line x1="45" y1="66" x2="400" y2="117"/>
+  </g>
+  <!-- Wand: hell beleuchtet, dunkel im Schatten -->
+  <line x1="404" y1="0" x2="404" y2="132" stroke="#fbbf24" stroke-width="8"/>
+  <line x1="404" y1="15" x2="404" y2="117" stroke="#1e293b" stroke-width="8"/>
+  <!-- Lichtquelle -->
+  <g stroke="#f59e0b" stroke-width="3" stroke-linecap="round">
+    <line x1="45" y1="42" x2="45" y2="48"/><line x1="45" y1="84" x2="45" y2="90"/>
+    <line x1="21" y1="66" x2="27" y2="66"/>
+    <line x1="28" y1="49" x2="32" y2="53"/><line x1="28" y1="83" x2="32" y2="79"/>
+  </g>
+  <circle cx="45" cy="66" r="13" fill="#fbbf24"/>
+  <!-- Körper -->
+  <circle cx="170" cy="66" r="18" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
+  <!-- Beschriftung -->
+  <text x="45" y="116" fill="#1e293b">Licht</text>
+  <text x="170" y="116" fill="#1e293b">Körper</text>
+  <text x="420" y="148" fill="#1e293b">Schatten</text>
+</svg>

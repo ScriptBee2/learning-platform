@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle" viewBox="0 0 470 190">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1d4ed8"/></marker></defs>
+  <!-- Straße -->
+  <line x1="20" y1="88" x2="450" y2="88" stroke="#64748b" stroke-width="4"/>
+  <!-- Bus -->
+  <rect x="28" y="38" width="86" height="40" rx="7" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>
+  <g fill="#bfdbfe" stroke="#1e3a8a" stroke-width="1.5"><rect x="36" y="45" width="16" height="14" rx="2"/><rect x="57" y="45" width="16" height="14" rx="2"/><rect x="78" y="45" width="16" height="14" rx="2"/><rect x="99" y="45" width="10" height="14" rx="2"/></g>
+  <circle cx="48" cy="80" r="8" fill="#1e293b"/><circle cx="96" cy="80" r="8" fill="#1e293b"/>
+  <!-- Ziel -->
+  <line x1="420" y1="88" x2="420" y2="34" stroke="#1e293b" stroke-width="3"/>
+  <path d="M420 34 L448 42 L420 50 Z" fill="#22c55e"/>
+  <!-- Strecke -->
+  <line x1="74" y1="110" x2="416" y2="110" stroke="#1d4ed8" stroke-width="2.5" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="245" y="140" fill="#1d4ed8">30 km in 1 h</text>
+  <text x="245" y="176" fill="#1e293b" font-weight="bold">→ 30 km/h</text>
+</svg>

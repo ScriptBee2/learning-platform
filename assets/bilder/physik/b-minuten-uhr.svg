@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<circle cx="80" cy="62" r="48" fill="#fff" stroke="#1e293b" stroke-width="2.5"/><path d="M80 62 L80 14 A48 48 0 0 1 80 110 Z" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2"/><circle cx="80" cy="62" r="3.5" fill="#1e293b"/><text x="80" y="142" fill="#1e293b">30 min</text><text x="80" y="170" fill="#1d4ed8">= 0,5 h</text>
+<circle cx="235" cy="62" r="48" fill="#fff" stroke="#1e293b" stroke-width="2.5"/><path d="M235 62 L235 14 A48 48 0 0 1 283 62 Z" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2"/><circle cx="235" cy="62" r="3.5" fill="#1e293b"/><text x="235" y="142" fill="#1e293b">15 min</text><text x="235" y="170" fill="#1d4ed8">= 0,25 h</text>
+<circle cx="390" cy="62" r="48" fill="#fff" stroke="#1e293b" stroke-width="2.5"/><path d="M390 62 L390 14 A48 48 0 0 1 431.57 86 Z" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2"/><circle cx="390" cy="62" r="3.5" fill="#1e293b"/><text x="390" y="142" fill="#1e293b">20 min</text><text x="390" y="170" fill="#1d4ed8">= ⅓ h</text>
+</svg>
