@@ -1,0 +1,10 @@
+{
+  "module": [
+    "physik-os-kl6-grundlagen"
+  ],
+  "sprache": "de",
+  "maskottchen": {
+    "typ": "nacho",
+    "name": "King Loui"
+  }
+}

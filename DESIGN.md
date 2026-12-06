@@ -1,4 +1,4 @@
-# Design-Richtlinien – Lernzentrum
+# Design-Richtlinien – NUBNUB
 
 Verbindliche Regeln für Aussehen, CSS, Formeln und Texte. Wer eine Seite baut oder ändert, hält sich daran.
 Die Umsetzung steht in `css/base.css`. Wenn dieses Dokument und der Code sich widersprechen, wird einer von beiden korrigiert.
@@ -102,7 +102,7 @@ Alle Werte sind CSS-Variablen auf `:root` in `base.css`. **Im Seiten-CSS keine e
 
 Palette: `--blue`, `--cyan`, `--green`, `--amber`, `--yellow`, `--orange`, `--red`, `--purple`, `--indigo`. Die Palette ist hell: für Flächen, Streifen, Punkte und Icons.
 Zu jeder Palettenfarbe gibt es eine dunkle Stufe für Schrift: `--blue-text`, `--cyan-text` … `--indigo-text` (auf Papier und Karten über 4,5:1). Schrift nie in der hellen Palettenfarbe.
-Fächer: `--c-mathe` (indigo), `--c-chemie` (grün), `--c-deutsch` (rot), `--c-englisch` (gelb), jeweils mit `--c-…-text`.
+Fächer: `--c-mathe` (blau), `--c-chemie` (gelb), `--c-deutsch` (rot), `--c-englisch` (grün), `--c-physik` (lila), jeweils mit `--c-…-text`.
 
 Kontrast: Schrift mindestens 4,5:1 (ab 24 px oder 18,66 px fett 3:1), Ränder von Eingabefeldern 3:1.
 
@@ -141,7 +141,7 @@ Ebenen (`z-index`): `--z-back` 5 · `--z-sidebar` 8 · `--z-float` 9 (Tipp-Hamst
 
 Jeder farbige Baustein liest **nur `--accent`** (Flächen, Streifen, Ränder) und **`--accent-text`** (Schrift). Beide werden immer zusammen gesetzt, am Baustein oder an einem Eltern-Element:
 
-- Klasse: `accent-blue`, `accent-cyan`, `accent-green`, `accent-amber`, `accent-yellow`, `accent-orange`, `accent-red`, `accent-purple`, `accent-indigo`, `accent-mathe`, `accent-chemie`, `accent-deutsch`, `accent-englisch`
+- Klasse: `accent-blue`, `accent-cyan`, `accent-green`, `accent-amber`, `accent-yellow`, `accent-orange`, `accent-red`, `accent-purple`, `accent-indigo`, `accent-mathe`, `accent-chemie`, `accent-deutsch`, `accent-englisch`, `accent-physik`
 - aus JS: `setAccent(el, "blue")` aus `js/core/dom.js` (nimmt auch `"var(--blue)"`), nie `--accent` allein setzen und nie einen Hex-Wert
 - im Periodensystem: `data-cat="halogen"` setzt `--accent` und `--accent-text` auf die Stoffgruppen-Farbe
 

@@ -2,7 +2,7 @@ import "../core/device.js";
 import { startSession } from "../core/session.js";
 import { isVisible } from "../core/profile.js";
 import { hubLink } from "../core/navigation.js";
-import { fetchJson } from "../core/site.js";
+import { fetchJson, siteUrl } from "../core/site.js";
 import { choiceCardHtml } from "./cards.js";
 import { showWelcome } from "./messages.js";
 import { runPage } from "./startup.js";
@@ -14,7 +14,8 @@ function renderStart(session) {
 
   document.title = t("start.documentTitle");
   document.body.innerHTML =
-    '<header class="hero"><h1 class="hero__title">' + t("start.title") + "</h1></header>" +
+    '<header class="hero"><h1 class="hero__title"><img class="hero__logo" src="' + siteUrl("assets/logo/nubnub.svg").href + '" alt="">' +
+      '<span class="sr-only">' + t("start.title") + "</span></h1></header>" +
     '<main class="choices">' +
       visibleFaecher.map((fach, index) => choiceCardHtml({
         index,

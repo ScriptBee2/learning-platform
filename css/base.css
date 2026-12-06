@@ -64,14 +64,16 @@
   --indigo-text: #4338ca;
 
   /* Fächer */
-  --c-mathe:  var(--indigo);
-  --c-chemie: var(--green);
+  --c-mathe:  var(--blue);
+  --c-chemie: var(--yellow);
   --c-deutsch:  var(--red);
-  --c-englisch: var(--yellow);
-  --c-mathe-text:    var(--indigo-text);
-  --c-chemie-text:   var(--green-text);
+  --c-englisch: var(--green);
+  --c-physik:   var(--purple);
+  --c-mathe-text:    var(--blue-text);
+  --c-chemie-text:   var(--yellow-text);
   --c-deutsch-text:  var(--red-text);
-  --c-englisch-text: var(--yellow-text);
+  --c-englisch-text: var(--green-text);
+  --c-physik-text:   var(--purple-text);
 
   /* Rückmeldung */
   --success:      #6ee7b7;   /* Flächen, Linien */
@@ -168,6 +170,7 @@
 .accent-chemie { --accent: var(--c-chemie); --accent-text: var(--c-chemie-text); }
 .accent-deutsch  { --accent: var(--c-deutsch);  --accent-text: var(--c-deutsch-text); }
 .accent-englisch { --accent: var(--c-englisch); --accent-text: var(--c-englisch-text); }
+.accent-physik   { --accent: var(--c-physik);   --accent-text: var(--c-physik-text); }
 
 /* ---------- 2. Reset & Grundlagen ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -305,6 +308,8 @@ strong { color: var(--text-strong); font-weight: 700; }
 .topbar__hint { color: var(--text-muted); font-size: var(--fs-sm); }
 
 .hero { text-align: center; }
+.hero__logo { display: block; width: auto; height: clamp(120px, 20vw, 190px); margin: 0 auto; }   /* NUBNUB-Zeichen statt Titelschrift */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }   /* nur für Screenreader */
 .hero__title { font-family: 'Kalam', cursive; font-size: var(--fs-hero); font-weight: 700; line-height: 1.1; color: var(--ink); }   /* Handschrift wie die Zettel */
 
 .hero__subtitle { margin-top: var(--sp-2); font-size: var(--fs-lg); color: var(--text-muted); }
@@ -315,11 +320,12 @@ strong { color: var(--text-strong); font-weight: 700; }
    Aufbau in js/page/cards.js; --r ist die leichte Schräglage je Zettel. */
 .choices {
   display: grid;
-  grid-template-columns: repeat(2, 220px);
+  grid-template-columns: repeat(4, 220px);   /* alle Fächer in einer Reihe; ab dem fünften bricht es um */
   gap: var(--sp-12) 72px;    /* breit: der aufgefächerte Stapel braucht Platz zum Nachbarn */
   padding-top: 16px;
 }
 .choices--cards { grid-template-columns: repeat(2, 250px); gap: var(--sp-10) var(--sp-10); }
+@media (min-width: 601px) and (max-width: 1180px) { .choices:not(.choices--cards) { grid-template-columns: repeat(2, 220px); } }   /* zu schmal für vier: 2 × 2 statt 3 + 1 */
 
 .choice {
   --paper: #fffdf5;
