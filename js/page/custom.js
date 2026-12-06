@@ -28,9 +28,12 @@ async function enter(modulId) {
   document.querySelector(".back").href = hubLink(session.catalog.findFach(modul.fach), pageSession);
   const texts = createTranslator(content.texte, pageSession.t);
   translateDom(document.documentElement, texts);
-  document.querySelector(".back").innerHTML = backArrowSvg();
+  const back = document.querySelector(".back");
+  back.innerHTML = backArrowSvg(pageSession.t("common.backSign"));
+  back.setAttribute("aria-label", pageSession.t("common.back"));
   document.querySelector(".home").href = startLink(pageSession);
   document.querySelector(".home").innerHTML = homeButtonSvg();
+  document.querySelector(".home").setAttribute("aria-label", pageSession.t("common.home"));
   initSidebar(document.getElementById("sidebar"), document.getElementById("sidebarToggle"));
   return { session: pageSession, modul, content, texts };
 }

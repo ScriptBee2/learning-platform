@@ -34,7 +34,6 @@
   --wood-face:        #e5ddd1;
   --wood-edge:        #b8b0a2;
   --wood-grain:       #d7cfc2;
-  --wood-grain-light: #ebe4da;
   --wood-line:        #c7beb0;
 
   /* Palette (Akzentfarben) */
@@ -272,22 +271,19 @@ strong { color: var(--text-strong); font-weight: 700; }
   text-decoration: none;
   line-height: 0;
 }
-.back { transition: transform var(--t-fast); }
-.back svg { width: 84px; height: auto; display: block; }
-.back:hover { transform: translateX(-3px); }
-.home { transition: transform var(--t-fast); }
-.home svg { width: 44px; height: 44px; display: block; }
-/* optisch zentrieren: Das Haus hat sein Gewicht unten (schwerer Körper, leichtes Dach) und wirkt neben dem Pfeil sonst zu tief */
-.home svg { translate: 0 -1.5px; }
-.home:hover { transform: scale(1.08); }
-/* Zeichnung der Holzschilder (js/page/back-arrow.js) */
-.wood { stroke: var(--ink); }
-.wood-face { fill: var(--wood-face); }
-.wood-edge { fill: var(--wood-edge); }
-.wood-grain { fill: var(--wood-grain); }
-.wood-grain-light { fill: var(--wood-grain-light); }
-.wood-line { stroke: var(--wood-line); }
-.wood-nail { fill: var(--wood-grain); }
+.back, .home { transition: transform var(--t-fast); }
+.back svg, .home svg { height: 40px; width: auto; display: block; overflow: visible; }
+.back:hover, .back:focus-visible { transform: translateX(-3px); }
+.home:hover, .home:focus-visible { transform: translateY(-2px); }
+/* Zeichnung der Holzschilder (js/page/back-arrow.js): Tinte als Kontur, ruhige Holzfläche; Hover dunkelt das Holz etwas ab */
+.sign-edge { fill: var(--wood-edge); stroke: var(--ink); stroke-width: 5; }
+.sign-face { fill: var(--wood-face); stroke: var(--ink); stroke-width: 5; transition: fill var(--t-fast); }
+.sign-grain { fill: none; stroke: var(--wood-line); stroke-width: 3.5; }
+.sign-door { fill: var(--wood-edge); stroke: var(--ink); stroke-width: 4.5; }
+.sign-nail { fill: var(--wood-grain); stroke: var(--ink); stroke-width: 3; }
+.sign-text { font-family: 'Kalam', cursive; font-weight: 700; font-size: 46px; fill: var(--ink); }
+.back:hover .sign-face, .back:focus-visible .sign-face,
+.home:hover .sign-face, .home:focus-visible .sign-face { fill: color-mix(in srgb, var(--ink) 12%, var(--wood-face)); }
 
 .topbar {
   flex: 0 0 auto;
@@ -756,7 +752,7 @@ a.choice:hover {
 @media (max-width: 600px) {
   .page--hub { padding: var(--sp-6) var(--sp-4); justify-content: flex-start; }
   .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
-  .back svg { width: 68px; }
+  .back svg, .home svg { height: 36px; }
   .choices { gap: var(--sp-4); }
   .choice { padding: var(--sp-6) var(--sp-4); }
   .quiz { padding: var(--sp-10) var(--sp-4) var(--sp-4); }
