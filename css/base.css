@@ -865,3 +865,15 @@ strong { color: var(--text-strong); font-weight: 700; }
   }
 }
 
+
+/* Willkommensseite ohne ID (js/page/messages.js): Post-its erklären NUBNUB, keine Links. */
+.welcome__lead { font-family: 'Kalam', cursive; font-size: 1.7rem; color: var(--ink); margin-top: var(--sp-6); }
+.welcome__note { cursor: default; }
+.welcome__note .choice__text { font-size: 15px; color: var(--text); }
+.welcome__mascots { display: flex; gap: var(--sp-6); align-items: flex-end; justify-content: center; margin-top: var(--sp-10); --mascot-size: 110px; }
+.welcome__mascots > div { min-width: 110px; min-height: 110px; }
+@media (max-width: 600px) {
+  .welcome__lead { font-size: 1.3rem; }
+  .welcome__mascots { --mascot-size: 80px; gap: var(--sp-3); }
+  .welcome__mascots > div { min-width: 80px; min-height: 80px; }
+}

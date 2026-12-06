@@ -67,16 +67,16 @@ function boxSizes(slot, stage) {
   })`);
 }
 
-test("without a profile ID the start page asks for the personal link and shows no subjects", async () => {
+test("without a profile ID the start page explains NUBNUB and shows no subjects", async () => {
   await visit("index.html", HERO_READY);
-  assert.deepEqual(await texts(".hero__subtitle"), ["Bitte verwende deinen persönlichen Link."]);
-  assert.deepEqual(await cardTitles(), []);
+  assert.deepEqual(await texts(".hero__subtitle"), ["Individuell lernen – mit deinem eigenen Link."]);
+  assert.equal(await page.evaluate("document.querySelectorAll('.choices a').length"), 0);
   assertNoErrors();
 });
 
 test("an unknown profile ID gets the same welcome page, and its 404 is the only console error", async () => {
   await visit("?zzzzzz", HERO_READY);
-  assert.deepEqual(await texts(".hero__subtitle"), ["Bitte verwende deinen persönlichen Link."]);
+  assert.deepEqual(await texts(".hero__subtitle"), ["Individuell lernen – mit deinem eigenen Link."]);
   assert.equal(page.errors.length, 1);
   assert.match(page.errors[0], /404.*profiles\/zzzzzz\.json/);
 });
