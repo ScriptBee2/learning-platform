@@ -133,6 +133,7 @@
   /* Layout */
   --page-pad:  var(--sp-4);
   --sidebar-w: 260px;
+  --sidebar-edge: color-mix(in srgb, var(--neutral) 55%, var(--bg));   /* Rand von Leiste und Griff, wie Regelkarten */
   --content-max: 1100px;
 
   --mascot-label-color: var(--text);
@@ -471,29 +472,36 @@ a.choice:hover {
   width: var(--sidebar-w);
   height: 100vh;
   height: 100dvh;
-  border-left: 1px solid var(--border-strong);
+  border-left: 1px solid var(--sidebar-edge);
   background: var(--surface);
+  box-shadow: -5px 0 16px rgba(0, 0, 0, 0.10);   /* Leiste liegt wie ein Blatt auf der Seite */
   transition: transform var(--t-base);
 }
-.sidebar--collapsed { transform: translateX(100%); }
+.sidebar--collapsed { transform: translateX(100%); box-shadow: none; }
 .sidebar__toggle {
   position: absolute;
   top: 50%;
-  left: -34px;
-  width: 34px;
+  left: -35px;                     /* deckt die Randlinie der Leiste ab: Griff und Leiste sind ein Stück */
+  width: 35px;
   height: 64px;
-  border: 0;
+  border: 1px solid var(--sidebar-edge);
+  border-right: 0;
   border-radius: var(--r-md) 0 0 var(--r-md);
   background: var(--surface);
+  box-shadow: -5px 0 10px rgba(0, 0, 0, 0.08);
   color: var(--text);
   font-size: 0;
   transform: translateY(-50%);
   transition: transform var(--t-base), color var(--t-fast);
 }
+/* Pfeil an Kante (→|): schiebt die Leiste in den Rand; eingeklappt umgedreht (|←) */
 .sidebar__toggle::before {
-  content: "\203A";   /* › als Escape: unabhängig vom Zeichensatz der Auslieferung */
+  content: "";
   display: inline-block;
-  font-size: 1.4rem;
+  width: 18px;
+  height: 18px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h10M10 7l5 5-5 5M19 5v14'/%3E%3C/svg%3E") center / contain no-repeat;
   transition: transform var(--t-base);
 }
 .sidebar__toggle:hover { color: var(--text-strong); }
@@ -503,11 +511,15 @@ a.choice:hover {
 
 .panel + .panel { margin-top: var(--sp-8); }
 .panel__title {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
   margin-bottom: var(--sp-2);
   padding-bottom: var(--sp-2);
   border-bottom: 1px solid var(--border);
   font-size: var(--fs-lg);
 }
+.panel__icon { width: 20px; height: 20px; flex: none; color: var(--text-muted); }
 .panel .card-stack + .btn { margin-top: var(--sp-4); }
 
 /* Karteikasten: gestapelte Lernkarten-Reiter */
@@ -555,14 +567,56 @@ a.choice:hover {
 }
 .dialog--sm { max-width: 420px; }
 .dialog--lg { max-width: 680px; }
+/* Startschirm in Dialogen (Quiz, Übungen) – js/core/start.js. Farbe = Akzent des Dialogs */
+.start { text-align: center; animation: start-in 0.3s ease; }
+@keyframes start-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.start__title { display: flex; align-items: center; justify-content: center; gap: var(--sp-2); margin: 4px 0; font-size: var(--fs-2xl); }
+.start__title .panel__icon { width: 26px; height: 26px; color: var(--accent-text); }
+.start__sub { margin: 0 0 var(--sp-5); color: var(--text-muted); }
+.start__label { margin: 0 0 var(--sp-2); text-align: left; font-size: var(--fs-xs); font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); }
+.start__topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: var(--sp-5); }
+.topic-chip {
+  padding: 6px 14px;
+  border: 2px solid color-mix(in srgb, var(--neutral) 35%, var(--surface));
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--fs-sm); font-weight: 600;
+  transition: border-color var(--t-fast), background var(--t-fast), color var(--t-fast);
+}
+.topic-chip:hover { border-color: var(--accent); }
+.topic-chip[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, var(--surface)); color: var(--accent-text); }
+.start__levels { display: flex; flex-direction: column; gap: 10px; }
+.level-card {
+  position: relative;
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px 18px;
+  border: 2px solid color-mix(in srgb, var(--neutral) 35%, var(--surface));
+  border-radius: var(--r-md);
+  background: var(--surface);
+  text-align: left;
+  transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
+}
+/* Beim Anheben bleibt die Trefferfläche unter der Maus – sonst flackert es am unteren Rand */
+.level-card::after { content: ""; position: absolute; inset: 0 -2px -6px; }
+.level-card:hover:not(:disabled) { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 30%, transparent); }
+.level-card:disabled { opacity: 0.45; cursor: default; }
+.level-card__bars { display: flex; gap: 3px; align-items: flex-end; flex: none; }
+.level-card__bars i { width: 6px; border-radius: 2px; background: color-mix(in srgb, var(--neutral) 30%, var(--surface)); }
+.level-card__bars i:nth-child(1) { height: 10px; }
+.level-card__bars i:nth-child(2) { height: 15px; }
+.level-card__bars i:nth-child(3) { height: 20px; }
+.level-card__bars i.on { background: var(--accent); }
+.level-card__name { display: block; font-weight: 700; font-size: 1.05rem; color: var(--text-strong); }
+.level-card__desc { display: block; font-size: var(--fs-sm); color: var(--text-muted); }
+
 @keyframes pop {
   from { transform: scale(0.94); opacity: 0; }
   to   { transform: none; opacity: 1; }
 }
 
-/* Lernkarte: farbiger Titel, Inhalt, optional Weiter-Knopf */
+/* Lernkarte: farbiger Titel und Inhalt */
 .bigcard { display: flex; flex-direction: column; overflow: hidden; }
-.bigcard__counter { padding: var(--sp-5) var(--sp-6) var(--sp-2); font-size: var(--fs-xs); color: var(--text-muted); }
 .bigcard__title {
   padding: var(--sp-5) calc(var(--sp-6) + 36px) var(--sp-5) var(--sp-6);
   background: var(--accent);
@@ -572,18 +626,6 @@ a.choice:hover {
   line-height: var(--lh-tight);
 }
 .bigcard__body { flex: 1 1 auto; overflow-y: auto; padding: var(--sp-6); }
-.bigcard__body--covered { display: flex; align-items: center; justify-content: center; min-height: 170px; cursor: pointer; }
-.bigcard__cover {
-  width: 100%;
-  padding: var(--sp-10) var(--sp-6);
-  border: 2px dashed var(--border-strong);
-  border-radius: var(--r-md);
-  color: var(--text-muted);
-  text-align: center;
-  transition: border-color var(--t-fast), color var(--t-fast), background var(--t-fast);
-}
-.bigcard__body--covered:hover .bigcard__cover { border-color: var(--accent); color: var(--text); background: var(--surface-sunken); }
-.bigcard__action { margin: 0 var(--sp-6) var(--sp-6); }
 
 /* ---------- 9. Fließtext in Karten ---------- */
 .prose { line-height: var(--lh-relaxed); }

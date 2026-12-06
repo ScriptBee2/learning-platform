@@ -58,11 +58,6 @@
   "bond.covalent": "Elektronenpaarbindung (kovalent)",
   "bond.covalent.nonpolar": "Gleiche Atome teilen sich die Bindungselektronen gleichmäßig (unpolare Bindung).",
   "bond.covalent.polar": "Beide teilen sich ein Elektronenpaar. <strong>{element}</strong> ist elektronegativer und zieht die Bindungselektronen etwas stärker an (polare Bindung).",
-  "quiz.title": "Element-Quiz",
-  "quiz.start": "Quiz starten",
-  "quiz.counter": "Frage {n} von {total}  ·  {points} richtig",
-  "quiz.correct": "Richtig! {note}",
-  "quiz.wrong": "Richtig wäre: {answer}. {note}",
-  "quiz.next": "Weiter",
-  "quiz.score": "{points} von {total} richtig"
+  "panel.quiz": "Quiz",
+  "quiz.start": "Quiz starten"
 }

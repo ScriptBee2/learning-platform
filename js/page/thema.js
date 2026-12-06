@@ -54,8 +54,11 @@ export async function renderThema(session, modulId) {
   const mainTyp = modul.typen.find(entry => entry.slot === "main")?.typ;
   const sections = content[mainTyp]?.sections ?? [];
   const math = createMath(lang);
-  for (const entry of modul.typen) {
-    const ctx = { t, modul, typ: entry, sections, math, mascot: session.mascot };
+  // Seitenleiste in fester Reihenfolge des Lernwegs (PANEL.rank), Hauptfläche wie im Katalog
+  const rank = entry => (entry.slot === "aside" ? ENGINES[entry.typ].PANEL?.rank ?? 99 : 0);
+  const ordered = [...modul.typen].sort((a, b) => rank(a) - rank(b));
+  for (const entry of ordered) {
+    const ctx = { t, text: session.text, modul, typ: entry, sections, math, mascot: session.mascot };
     mounted.push(ENGINES[entry.typ].mount(slots[entry.slot] ?? null, content[entry.typ], ctx));
   }
   openFromHash();

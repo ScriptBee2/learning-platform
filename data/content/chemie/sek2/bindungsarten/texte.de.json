@@ -26,19 +26,7 @@
   "properties.metall.2": "metallischer Glanz",
   "properties.metall.3": "leiten den Strom",
   "panel.cards": "Lernkarten",
-  "practice": "Üben",
-  "panel.quiz": "Welche Bindung?",
+  "panel.quiz": "Quiz",
   "quiz.start": "Quiz starten",
-  "panel.octet": "Oktettregel",
-  "octet.link": "Schritt für Schritt erklärt",
-  "quiz.lead": "Welche Bindungsart?",
-  "quiz.dialog": "Quiz: Welche Bindung?",
-  "card.cover": "Tippen zum Aufdecken",
-  "card.counter": "Karte {n} von {total}",
-  "next": "Weiter",
-  "quiz.counter": "Frage {n} von {total}  ·  {score} richtig",
-  "quiz.correct": "Richtig! {note}",
-  "quiz.wrong": "Richtig wäre: {label}. {note}",
-  "quiz.result": "Ergebnis",
-  "quiz.score": "{score} von {total} richtig"
+  "next": "Weiter"
 }

@@ -1,4 +1,7 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
+import { panelHtml } from "../core/panel.js";
+
+export const PANEL = { title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
 
 function cardDialogHtml(t) {
   return '<div class="overlay" id="cardOverlay" hidden>' +
@@ -28,8 +31,7 @@ function cardBodyHtml(card, t, math) {
 
 export function mount(slot, data, ctx) {
   const { t, sections, math } = ctx;
-  const panel = appendHtml(slot,
-    '<section class="panel"><h2 class="panel__title">' + t("lernkarten.title") + '</h2><div class="card-stack"></div></section>');
+  const panel = appendHtml(slot, panelHtml(t, PANEL, '<div class="card-stack"></div>'));
   const overlay = appendHtml(document.body, cardDialogHtml(t));
   const dialog = overlay.querySelector("#bigcard");
   const title = overlay.querySelector("#cardTitle");

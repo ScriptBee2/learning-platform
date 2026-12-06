@@ -1,8 +1,8 @@
 import { runCustomPage } from "../page/custom.js";
-import { shuffle } from "../core/random.js";
+import { createQuiz } from "../engine/quiz.js";
 import { ELEMENTS, loadElementNames } from "./elements.js";
 
-async function startPeriodensystem({ session, content, texts }) {
+async function startPeriodensystem({ session, modul, content, texts }) {
   const names = await loadElementNames(session.lang);
   const table = document.getElementById("ptable");
   const overlay = document.getElementById("overlay");
@@ -517,94 +517,12 @@ async function startPeriodensystem({ session, content, texts }) {
   bondOverlay.addEventListener("click", function (e) {
     if (e.target === bondOverlay) bondOverlay.hidden = true;
   });
-  const QUIZ_LEN = 10;
-  let ALL_QUESTIONS = [];
-
-  const quizOverlay = document.getElementById("quizOverlay");
-  const quizCounter = document.getElementById("quizCounter");
-  const quizStage = document.getElementById("quizStage");
-  const quizPrompt = document.getElementById("quizPrompt");
-  const quizOptions = document.getElementById("quizOptions");
-  const quizFeedback = document.getElementById("quizFeedback");
-  const quizNext = document.getElementById("quizNext");
-  const quizResult = document.getElementById("quizResult");
-  const quizScore = document.getElementById("quizScore");
-
-  let quizSet = [], qIdx = 0, quizPts = 0, quizAnswered = false;
-
-
-  function startQuiz() {
-    quizSet = shuffle(ALL_QUESTIONS).slice(0, QUIZ_LEN);
-    qIdx = 0; quizPts = 0;
-    quizResult.hidden = true;
-    quizStage.hidden = false;
-    quizOverlay.hidden = false;
-    renderQuestion();
-  }
-
-  function renderQuestion() {
-    quizAnswered = false;
-    const item = quizSet[qIdx];
-    quizCounter.textContent = texts("quiz.counter", { n: qIdx + 1, total: quizSet.length, points: quizPts });
-    quizPrompt.innerHTML = item.prompt;
-    quizFeedback.textContent = "";
-    quizFeedback.className = "quiz__feedback";
-    quizNext.hidden = true;
-    quizOptions.innerHTML = "";
-    const opts = shuffle([item.answer].concat(item.wrongs));
-    opts.forEach(function (opt) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "quiz__opt";
-      btn.textContent = opt;
-      btn.addEventListener("click", function () { answerQuiz(opt, btn); });
-      quizOptions.appendChild(btn);
-    });
-  }
-
-  function answerQuiz(opt, btn) {
-    if (quizAnswered) return;
-    quizAnswered = true;
-    const item = quizSet[qIdx];
-    const correct = String(item.answer);
-    quizOptions.querySelectorAll(".quiz__opt").forEach(function (o) {
-      o.classList.add("quiz__opt--locked");
-      if (o.textContent === correct) o.classList.add("quiz__opt--correct");
-    });
-    if (opt === correct) {
-      quizPts++;
-      quizFeedback.textContent = texts("quiz.correct", { note: item.note });
-      quizFeedback.classList.add("quiz__feedback--ok");
-    } else {
-      btn.classList.add("quiz__opt--wrong");
-      quizFeedback.textContent = texts("quiz.wrong", { answer: correct, note: item.note });
-      quizFeedback.classList.add("quiz__feedback--no");
-    }
-    quizCounter.textContent = texts("quiz.counter", { n: qIdx + 1, total: quizSet.length, points: quizPts });
-    quizNext.hidden = false;
-    quizNext.textContent = (qIdx + 1 < quizSet.length) ? texts("quiz.next") : session.t("uebungen.result");
-  }
-
-  function nextQuiz() {
-    if (qIdx + 1 < quizSet.length) { qIdx++; renderQuestion(); }
-    else {
-      quizStage.hidden = true;
-      quizResult.hidden = false;
-      quizScore.textContent = texts("quiz.score", { points: quizPts, total: quizSet.length });
-      session.mascot.showResult(document.getElementById("mascotResult"), quizPts, quizSet.length);
-    }
-  }
-  function closeQuiz() { quizOverlay.hidden = true; }
-
-  ALL_QUESTIONS = content.quiz.questions;
-
-  document.getElementById("quizBtn").addEventListener("click", startQuiz);
-  document.getElementById("quizRestart").addEventListener("click", startQuiz);
-  quizNext.addEventListener("click", nextQuiz);
-  document.getElementById("quizClose").addEventListener("click", closeQuiz);
-  quizOverlay.addEventListener("click", function (e) { if (e.target === quizOverlay) closeQuiz(); });
+  // Quiz: gemeinsame Engine wie in allen Modulen
+  const quiz = createQuiz(content.quiz, {
+    t: session.t, mascot: session.mascot, title: modul.titel ? session.text(modul.titel) : "", storeKey: modul.id
+  });
+  document.getElementById("quizBtn").addEventListener("click", quiz.open);
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !quizOverlay.hidden) closeQuiz();
     if (e.key === "Escape" && !bondOverlay.hidden) resetBondPick();
   });
 
@@ -613,7 +531,7 @@ async function startPeriodensystem({ session, content, texts }) {
     close() {
       closeDetail();
       closeCard();
-      closeQuiz();
+      quiz.close();
       bondOverlay.hidden = true;
     }
   };

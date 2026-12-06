@@ -1,0 +1,977 @@
+{
+  "fragen": [
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "3 + 4 \\cdot 5",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$4 \\cdot 5$",
+        "$3 + 4$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "(3 + 4) \\cdot 5",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$3 + 4$",
+        "$4 \\cdot 5$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "12 - 2 \\cdot 3",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$2 \\cdot 3$",
+        "$12 - 2$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "2 \\cdot 3^2",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$3^2$",
+        "$2 \\cdot 3$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "5 \\cdot (2 + 3)",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$2 + 3$",
+        "$5 \\cdot 2$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "(-3) \\cdot (-4)",
+      "q": "Welches Vorzeichen bekommt das Ergebnis?",
+      "opts": [
+        "Plus – zwei Minus heben sich auf",
+        "Minus – Minus bleibt Minus"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "5x^2 + 3x - 2x^2 + 7x",
+      "q": "Was ist hier zu tun?",
+      "opts": [
+        "Gleichartige Glieder zusammenfassen",
+        "Alles zu einem Glied addieren",
+        "Ausmultiplizieren"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{6}{8}",
+      "q": "Wie vereinfachst du den Bruch?",
+      "opts": [
+        "Zähler und Nenner durch 2 teilen",
+        "Von Zähler und Nenner 2 abziehen",
+        "Zähler und Nenner mal 2 nehmen"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{3}{4} : \\frac{5}{7}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Mit dem Kehrwert von $\\frac{5}{7}$ multiplizieren",
+        "Erst auf einen gemeinsamen Nenner bringen",
+        "Über Kreuz addieren"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{3x}{7} + \\frac{2x}{7}",
+      "q": "Wie addierst du die Brüche?",
+      "opts": [
+        "Zähler addieren, Nenner beibehalten",
+        "Zähler und Nenner addieren",
+        "Die 7 wegkürzen",
+        "Auf den Nenner 49 erweitern"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{1}{3} + \\frac{1}{4}",
+      "q": "Wie addierst du die Brüche?",
+      "opts": [
+        "Erst auf einen gemeinsamen Nenner bringen",
+        "Zähler plus Zähler, Nenner plus Nenner",
+        "Zähler mal Zähler, Nenner mal Nenner"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{2}{3} \\cdot \\frac{4}{5}",
+      "q": "Wie multiplizierst du die Brüche?",
+      "opts": [
+        "Zähler mal Zähler, Nenner mal Nenner",
+        "Erst auf einen gemeinsamen Nenner bringen",
+        "Mit dem Kehrwert multiplizieren"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{4a}{9} \\cdot \\frac{3}{2a}",
+      "q": "Was ist der geschickteste erste Schritt?",
+      "opts": [
+        "Über Kreuz kürzen",
+        "Auf den Hauptnenner bringen",
+        "Den zweiten Bruch umdrehen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "x^5 \\cdot x^3",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Exponenten addieren",
+        "Exponenten multiplizieren",
+        "Basen und Exponenten addieren"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "\\frac{y^9}{y^4}",
+      "q": "Wie vereinfachst du den Bruch?",
+      "opts": [
+        "Exponenten subtrahieren",
+        "Exponenten dividieren",
+        "Die $y$ wegkürzen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "(x^2)^3",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "Exponenten multiplizieren",
+        "Exponenten addieren",
+        "Exponent hoch Exponent rechnen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "2^4 \\cdot 2^3",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Exponenten addieren",
+        "Basen multiplizieren",
+        "Exponenten multiplizieren"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "(5a^3b^2)^0",
+      "q": "Was weißt du sofort über den Wert?",
+      "opts": [
+        "Er ist 1",
+        "Er ist 0",
+        "Er ist 5"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "term": "\\sqrt{2} \\cdot \\sqrt{8}",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Unter eine Wurzel schreiben",
+        "Die Zahlen unter der Wurzel addieren",
+        "Gar nicht – verschiedene Wurzeln"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "term": "4\\sqrt{5} + 3\\sqrt{5}",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Wie gleichartige Glieder: Vorzahlen addieren",
+        "Die Zahlen unter der Wurzel addieren",
+        "Unter eine Wurzel schreiben"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "term": "\\sqrt{9x^2}",
+      "q": "Wie vereinfachst du das? ($x \\ge 0$)",
+      "opts": [
+        "Wurzel aus jedem Faktor einzeln ziehen",
+        "Gar nicht – unter der Wurzel steht ein Produkt",
+        "Durch 2 teilen"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "term": "\\frac{\\sqrt{50}}{\\sqrt{2}}",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Unter eine Wurzel schreiben und teilen",
+        "Zähler und Nenner quadrieren",
+        "Gar nicht – verschiedene Wurzeln"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "term": "(x + 3)^2",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "1. binomische Formel",
+        "Jedes Glied einzeln quadrieren",
+        "3. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "term": "(x - 4)^2",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "2. binomische Formel",
+        "Jedes Glied einzeln quadrieren",
+        "1. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "term": "(x + 2)(x - 2)",
+      "q": "Welche Abkürzung spart das Ausmultiplizieren?",
+      "opts": [
+        "3. binomische Formel",
+        "1. binomische Formel",
+        "2. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "term": "(3a + 4b)^2",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "1. binomische Formel",
+        "Jedes Glied einzeln quadrieren",
+        "2. binomische Formel"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "q": "Bei welchem Term gilt <b>Punkt vor Strich</b>?",
+      "opts": [
+        "$2 + 3 \\cdot 4$",
+        "$(2 + 3) \\cdot 4$",
+        "$2 \\cdot 3 \\cdot 4$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "q": "Welche Brüche kannst du <b>direkt</b> addieren?",
+      "opts": [
+        "$\\frac{1}{5} + \\frac{3}{5}$",
+        "$\\frac{1}{5} + \\frac{3}{4}$",
+        "$\\frac{1}{2} + \\frac{1}{3}$"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "q": "Bei welchem Term hilft die <b>3. binomische Formel</b>?",
+      "opts": [
+        "$(x + 4)(x - 4)$",
+        "$(x + 4)^2$",
+        "$(x - 4)^2$",
+        "$(x + 4)(y - 4)$"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "q": "Wo darfst du die Exponenten <b>addieren</b>?",
+      "opts": [
+        "$x^2 \\cdot x^5$",
+        "$x^2 + x^5$",
+        "$x^2 \\cdot y^5$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "term": "20 - 8 : 4",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$8 : 4$",
+        "$20 - 8$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "term": "18 : 3 \\cdot 2",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$18 : 3$",
+        "$3 \\cdot 2$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "term": "5 + (6 - 2)^2",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$6 - 2$",
+        "$2^2$",
+        "$5 + 6$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "term": "7x - (3x - 8)",
+      "q": "Worauf achtest du beim Weglassen der Klammer?",
+      "opts": [
+        "Alle Vorzeichen in der Klammer drehen sich",
+        "Nur das erste Vorzeichen dreht sich",
+        "Nichts – Klammer einfach weglassen"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "q": "Welcher Term ist <b>nicht definiert</b>?",
+      "opts": [
+        "$\\frac{5}{0}$",
+        "$\\frac{0}{5}$",
+        "$0 \\cdot 5$",
+        "$5 - 5$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{12x}{18x}",
+      "q": "Wodurch kürzt du?",
+      "opts": [
+        "$6x$",
+        "$12$",
+        "$18x$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{2}{x} + \\frac{5}{x + 1}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Auf den Nenner $x(x + 1)$ bringen",
+        "Zähler plus Zähler, Nenner plus Nenner",
+        "Die $x$ wegkürzen"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{\\;\\frac{a}{b}\\;}{\\frac{c}{d}}",
+      "q": "Wie machst du daraus eine Multiplikation?",
+      "opts": [
+        "Mit dem Kehrwert von $\\frac{c}{d}$ multiplizieren",
+        "Zähler mal Zähler, Nenner mal Nenner",
+        "$b$ und $c$ wegkürzen"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "3 : \\frac{1}{2}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Mit dem Kehrwert $2$ multiplizieren",
+        "Die 3 durch 2 teilen",
+        "Mit $\\frac{1}{2}$ multiplizieren"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{x}{4} \\cdot \\frac{3}{y}",
+      "q": "Wie multiplizierst du die Brüche?",
+      "opts": [
+        "Zähler mal Zähler, Nenner mal Nenner",
+        "Erst auf einen gemeinsamen Nenner bringen",
+        "Mit dem Kehrwert multiplizieren"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{4x + 6}{2}",
+      "q": "Wie teilst du durch 2?",
+      "opts": [
+        "Jeden Summanden durch 2 teilen",
+        "Nur $4x$ durch 2 teilen",
+        "Nur die 6 durch 2 teilen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "4^6 \\cdot 25^6",
+      "q": "Wie fasst du das geschickt zusammen?",
+      "opts": [
+        "Basen multiplizieren, Exponent bleibt",
+        "Basen addieren, Exponent bleibt",
+        "Exponenten addieren"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "\\frac{18^4}{6^4}",
+      "q": "Wie fasst du das geschickt zusammen?",
+      "opts": [
+        "Als einen Bruch hoch 4 schreiben",
+        "Exponenten subtrahieren",
+        "Basen subtrahieren"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "(a^3)^4 \\cdot a^2",
+      "q": "Was machst du zuerst mit der Klammer?",
+      "opts": [
+        "Exponenten multiplizieren",
+        "Exponenten addieren",
+        "$a^2$ in die Klammer ziehen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "2^x \\cdot 8",
+      "q": "Wie wird daraus eine einzige Potenz?",
+      "opts": [
+        "Die 8 als $2^3$ schreiben",
+        "Basen multiplizieren",
+        "Die 8 zum Exponenten addieren"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "a^2 \\cdot a^{-5}",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Exponenten addieren – samt Minus",
+        "Den negativen Exponenten weglassen",
+        "Exponenten multiplizieren"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "\\frac{1}{x^{-3}}",
+      "q": "Wie wirst du den negativen Exponenten los?",
+      "opts": [
+        "Potenz nach oben holen, Exponent wird positiv",
+        "Das Minus vor den Bruch ziehen",
+        "Den Exponenten einfach weglassen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "x^4 \\cdot y^4",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Basen multiplizieren, Exponent bleibt",
+        "Exponenten addieren",
+        "Gar nicht – verschiedene Basen"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt{50}",
+      "q": "Wie vereinfachst du die Wurzel?",
+      "opts": [
+        "In Quadratzahl mal Rest zerlegen",
+        "In eine Summe zerlegen",
+        "Durch 2 teilen"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt{\\frac{16}{81}}",
+      "q": "Wie vereinfachst du das?",
+      "opts": [
+        "Wurzel aus Zähler und Nenner einzeln",
+        "Erst den Bruch kürzen",
+        "Den Kehrwert bilden"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt{3} \\cdot \\sqrt{12}",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Unter eine Wurzel schreiben",
+        "Die Zahlen unter der Wurzel addieren",
+        "Gar nicht – verschiedene Wurzeln"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt{\\sqrt{16}}",
+      "q": "Wie wird daraus eine einzige Wurzel?",
+      "opts": [
+        "Wurzelexponenten multiplizieren",
+        "Wurzelexponenten addieren",
+        "Gar nicht"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt[3]{x^2}",
+      "q": "Welcher Exponent steht in der Potenzschreibweise?",
+      "opts": [
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{2}$",
+        "$2 - 3$"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "(2x + y)^2",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "1. binomische Formel",
+        "Jedes Glied einzeln quadrieren",
+        "3. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "(3a - 2b)^2",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "2. binomische Formel",
+        "Jedes Glied einzeln quadrieren",
+        "3. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "(5 - a)(5 + a)",
+      "q": "Welche Abkürzung spart das Ausmultiplizieren?",
+      "opts": [
+        "3. binomische Formel",
+        "2. binomische Formel",
+        "1. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "x^2 - 12x + 36",
+      "q": "Wie schreibst du das als Quadrat?",
+      "opts": [
+        "2. binomische Formel rückwärts",
+        "3. binomische Formel rückwärts",
+        "$x$ ausklammern"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "x^2 + 6x + 9",
+      "q": "Wie schreibst du das als Quadrat?",
+      "opts": [
+        "1. binomische Formel rückwärts",
+        "3. binomische Formel rückwärts",
+        "$x$ ausklammern"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "q": "Welchen Term kannst du mit <b>keinem</b> Potenzgesetz zusammenfassen?",
+      "opts": [
+        "$x^2 + x^3$",
+        "$x^2 \\cdot x^3$",
+        "$(x^2)^3$",
+        "$x^3 : x^2$"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "q": "Welche Wurzeln kannst du zu <b>einer</b> zusammenfassen?",
+      "opts": [
+        "$\\sqrt{3} \\cdot \\sqrt{5}$",
+        "$\\sqrt{3} + \\sqrt{5}$",
+        "$\\sqrt{3} - \\sqrt{5}$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "term": "-3^2",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$3^2$ – das Minus kommt danach",
+        "$(-3)$ zum Quadrat"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "term": "2 + 3 \\cdot (8 - 6)^2",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$8 - 6$",
+        "$3 \\cdot 8$",
+        "$2 + 3$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "term": "10 - 4 - 3",
+      "q": "Was rechnest du zuerst?",
+      "opts": [
+        "$10 - 4$",
+        "$4 - 3$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "term": "\\frac{3 + x}{3}",
+      "q": "Darfst du die 3 kürzen?",
+      "opts": [
+        "Nein – oben steht eine Summe",
+        "Ja – die 3 steht oben und unten"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "term": "\\frac{1}{x} + \\frac{1}{y}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Auf den Nenner $xy$ bringen",
+        "Zähler plus Zähler, Nenner plus Nenner",
+        "Die $x$ und $y$ kürzen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\frac{x^3 \\cdot x^4}{x^2}",
+      "q": "Wie vereinfachst du den Bruch?",
+      "opts": [
+        "Oben addieren, dann subtrahieren",
+        "Alle Exponenten multiplizieren",
+        "Die $x$ wegstreichen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\frac{a^5 \\cdot b^3}{a^2}",
+      "q": "Wie vereinfachst du den Bruch?",
+      "opts": [
+        "Nur bei $a$ die Exponenten subtrahieren",
+        "Alle Exponenten subtrahieren",
+        "$b^3$ durch $a^2$ teilen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\frac{a^{-2} \\cdot b^3}{a^4}",
+      "q": "Wie vereinfachst du den Bruch?",
+      "opts": [
+        "Bei $a$ rechnen: $-2 - 4$",
+        "$a^{-2}$ gegen $a^4$ kürzen",
+        "Das Minus vor den Bruch ziehen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "3^n + 3^n + 3^n",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "$3^n$ ausklammern",
+        "Exponenten addieren",
+        "Basen addieren"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "x^n \\cdot x^{n+1}",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Exponenten addieren",
+        "Exponenten multiplizieren",
+        "Gar nicht – $n$ ist unbekannt"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "2^3 \\cdot 3^2",
+      "q": "Welches Potenzgesetz hilft?",
+      "opts": [
+        "Keins – Basis und Exponent verschieden",
+        "Exponenten addieren",
+        "Basen multiplizieren, Exponent bleibt"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\left(\\frac{2}{3}\\right)^{-1}",
+      "q": "Wie wirst du den negativen Exponenten los?",
+      "opts": [
+        "Den Kehrwert bilden",
+        "Ein Minus vor den Bruch setzen",
+        "Zähler und Nenner mal $-1$"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "x^2 + x^3",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Gar nicht – das ist eine Summe",
+        "Exponenten addieren",
+        "Exponenten multiplizieren"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "4^5 \\cdot 25^5",
+      "q": "Wie fasst du das geschickt zusammen?",
+      "opts": [
+        "Basen multiplizieren, Exponent bleibt",
+        "Exponenten addieren",
+        "Erst beide Potenzen ausrechnen"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\left(x^{\\frac{1}{2}}\\right)^4",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "Exponenten multiplizieren",
+        "Exponenten addieren",
+        "Den Bruch im Exponenten weglassen"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{x^2 + 16}",
+      "q": "Darfst du die Wurzel einzeln ziehen?",
+      "opts": [
+        "Nein – aus Summen nicht",
+        "Ja – aus $x^2$ und $16$ einzeln"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{9 + 16}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Erst $9 + 16$ rechnen",
+        "$\\sqrt{9}$ und $\\sqrt{16}$ einzeln ziehen"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "x^{\\frac{3}{4}} \\cdot \\sqrt[4]{x}",
+      "q": "Wie bringst du beides auf eine Form?",
+      "opts": [
+        "Die Wurzel als Potenz schreiben",
+        "Die 4 wegkürzen",
+        "Beides mit 4 multiplizieren"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{\\sqrt[3]{x}}",
+      "q": "Wie wird daraus eine einzige Wurzel?",
+      "opts": [
+        "Wurzelexponenten multiplizieren",
+        "Wurzelexponenten addieren",
+        "Gar nicht"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{2a} \\cdot \\sqrt{8a}",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Unter eine Wurzel schreiben",
+        "Nur die Zahlen zusammenfassen",
+        "Gar nicht – Variablen unter der Wurzel"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{x} \\cdot x^2",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Die Wurzel als Potenz schreiben",
+        "Die Wurzel weglassen",
+        "Exponenten multiplizieren"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\frac{\\sqrt{12x^3}}{\\sqrt{3x}}",
+      "q": "Wie fasst du das zusammen?",
+      "opts": [
+        "Unter eine Wurzel schreiben und kürzen",
+        "Nur die Zahlen teilen",
+        "Gar nicht – Variablen unter der Wurzel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "(-a - b)^2",
+      "q": "Welche Formel passt?",
+      "opts": [
+        "1. binomische Formel",
+        "2. binomische Formel",
+        "3. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "(-x + 6)^2",
+      "q": "Welche Formel passt?",
+      "opts": [
+        "2. binomische Formel",
+        "1. binomische Formel",
+        "3. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "(x + 3)(x + 3)",
+      "q": "Welche Formel passt?",
+      "opts": [
+        "1. binomische Formel",
+        "3. binomische Formel",
+        "2. binomische Formel"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "x^2 - 49",
+      "q": "Wie schreibst du das als Produkt?",
+      "opts": [
+        "3. binomische Formel rückwärts",
+        "2. binomische Formel rückwärts",
+        "Gar nicht"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "4x^2 + 4x + 1",
+      "q": "Wie schreibst du das als Quadrat?",
+      "opts": [
+        "1. binomische Formel rückwärts",
+        "3. binomische Formel rückwärts",
+        "$x$ ausklammern"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "(x + 3)^2 = x^2 + 9",
+      "q": "Was ist hier falsch?",
+      "opts": [
+        "Das Mittelglied fehlt",
+        "Es müsste $x^2 - 9$ heißen",
+        "Nichts, es stimmt"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "q": "Welcher Term lässt sich mit <b>keiner</b> binomischen Formel umformen?",
+      "opts": [
+        "$x^2 + 4$",
+        "$x^2 - 4$",
+        "$x^2 + 4x + 4$",
+        "$x^2 - 4x + 4$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "q": "Bei welchem Term darfst du <b>nicht</b> kürzen?",
+      "opts": [
+        "$\\frac{x + 4}{4}$",
+        "$\\frac{4x}{4}$",
+        "$\\frac{4(x + 1)}{4}$"
+      ]
+    }
+  ]
+}

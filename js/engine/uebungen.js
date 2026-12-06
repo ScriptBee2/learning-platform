@@ -1,33 +1,23 @@
-import { appendHtml, escapeHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
+import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
 import { shuffle } from "../core/random.js";
+import { panelHtml } from "../core/panel.js";
+import { startHtml, bindStart, LEVELS } from "../core/start.js";
 
-const LEVELS = ["easy", "medium", "hard"];
+export const PANEL = { title: "uebungen.title", icon: "stift", accent: "blue", rank: 2 };
+
 const LEVEL_ACCENT = { easy: "blue", medium: "amber", hard: "red" };
 const SET_SIZE = 8;
 
-function panelHtml(sections, accent, t) {
-  return '<section class="panel' + (accent ? " accent-" + accent : "") + '">' +
-    '<h2 class="panel__title">' + t("uebungen.title") + "</h2>" +
-    '<div class="ueb-filter">' +
-      '<select class="ueb-filter__select" id="uebTopic">' +
-        '<option value="">' + t("uebungen.allTopics") + "</option>" +
-        sections.map(section => '<option value="' + section.id + '">' + escapeHtml(section.title) + "</option>").join("") +
-      "</select>" +
-      '<div class="ueb-level" role="group" aria-label="' + t("uebungen.levelGroup") + '">' +
-        LEVELS.map((level, i) =>
-          '<button type="button" class="ueb-level__btn' + (i === 0 ? " is-active" : "") + '" data-level="' + level + '">' + t("uebungen.level." + level) + "</button>"
-        ).join("") +
-      "</div>" +
-    "</div>" +
-    '<button type="button" class="btn btn--primary btn--block" id="uebBtn">' + t("uebungen.start") + "</button>" +
-  "</section>";
+function panelBody(t) {
+  return '<button type="button" class="btn btn--primary btn--block" id="uebBtn">' + t("uebungen.start") + "</button>";
 }
 
 function dialogHtml(t) {
   return '<div class="overlay" id="uebOverlay" hidden>' +
     '<div class="dialog quiz" id="uebBox" role="dialog" aria-modal="true" aria-labelledby="uebLead">' +
       '<button type="button" class="close" id="uebClose" aria-label="' + t("common.close") + '">&times;</button>' +
-      '<div class="quiz__bar"><p class="quiz__counter" id="uebCounter"></p></div>' +
+      '<div id="uebIntro"></div>' +
+      '<div class="quiz__bar" id="uebBar"><p class="quiz__counter" id="uebCounter"></p></div>' +
       '<div id="uebStage">' +
         '<p class="quiz__lead" id="uebLead"></p>' +
         '<p class="eyebrow ueb-type" id="uebType" hidden></p>' +
@@ -64,7 +54,10 @@ function dialogHtml(t) {
       '<div class="quiz__result" id="uebResult" hidden>' +
         '<div id="uebMascotResult"></div>' +
         '<p class="quiz__score" id="uebScore"></p>' +
-        '<button type="button" class="btn btn--primary btn--block" id="uebRestart">' + t("common.again") + "</button>" +
+        '<div class="ueb-result-btns">' +
+          '<button type="button" class="btn" id="uebAgain">' + t("common.again") + "</button>" +
+          '<button type="button" class="btn btn--primary" id="uebFinish">' + t("common.finish") + "</button>" +
+        "</div>" +
       "</div>" +
     "</div>" +
   "</div>";
@@ -80,7 +73,7 @@ function stepSectionHtml(step, math) {
 
 export function mount(slot, data, ctx) {
   const { t, sections, math, mascot } = ctx;
-  const panel = appendHtml(slot, panelHtml(sections, ctx.typ.accent, t));
+  const panel = appendHtml(slot, panelHtml(t, PANEL, panelBody(t)));
   const overlay = appendHtml(document.body, dialogHtml(t));
   const $ = id => overlay.querySelector("#" + id);
 
@@ -98,30 +91,37 @@ export function mount(slot, data, ctx) {
   let currentLevel = LEVELS[0], currentTopic = "";
   let narrator = null, task = null;
 
-  const levelButtons = panel.querySelectorAll(".ueb-level__btn");
-  levelButtons.forEach(button => {
-    button.addEventListener("click", () => {
-      levelButtons.forEach(other => other.classList.remove("is-active"));
-      button.classList.add("is-active");
-      currentLevel = button.dataset.level;
-    });
-  });
-
-  panel.querySelector("#uebBtn").addEventListener("click", () => {
-    currentTopic = panel.querySelector("#uebTopic").value;
-    start();
-  });
-
+  const intro = $("uebIntro"), bar = $("uebBar");
   const sectionById = id => sections.find(section => section.id === id);
+  const poolFor = (topic, level) => data.tasks.filter(candidate => (!topic || candidate.topic === topic) && candidate.level === level);
+
+  // Startfenster: Thema und Stufe wählen, Klick auf eine Stufe startet
+  function showIntro() {
+    removeNarrator();
+    setAccent(box, PANEL.accent);
+    for (const el of [bar, stage, solutionStage, resultEl]) el.hidden = true;
+    intro.hidden = false;
+    intro.innerHTML = startHtml(t, {
+      icon: PANEL.icon, title: t("uebungen.title"), sub: ctx.text(ctx.modul.titel),
+      topics: [{ id: "", title: t("uebungen.allTopics") }, ...sections.map(section => ({ id: section.id, title: section.title }))],
+      levels: LEVELS.map(id => ({ id, desc: t("uebungen.levelDesc." + id) }))
+    });
+    bindStart(intro, {
+      isEmpty: (topic, level) => poolFor(topic, level).length === 0,
+      onStart: (topic, level) => { currentTopic = topic; currentLevel = level; start(); }
+    });
+  }
+
+  function open() {
+    overlay.hidden = false;
+    showIntro();
+  }
+  panel.querySelector("#uebBtn").addEventListener("click", open);
 
   function start() {
-    const pool = data.tasks.filter(candidate =>
-      (!currentTopic || candidate.topic === currentTopic) && candidate.level === currentLevel);
-    if (pool.length === 0) {
-      alert(t("uebungen.noTasks"));
-      return;
-    }
-    taskSet = shuffle(pool).slice(0, SET_SIZE);
+    taskSet = shuffle(poolFor(currentTopic, currentLevel)).slice(0, SET_SIZE);
+    intro.hidden = true;
+    bar.hidden = false;
     taskIndex = 0;
 
     const topic = currentTopic ? sectionById(currentTopic) : null;
@@ -131,7 +131,6 @@ export function mount(slot, data, ctx) {
     resultEl.hidden = true;
     stage.hidden = false;
     solutionStage.hidden = true;
-    overlay.hidden = false;
     renderTask();
   }
 
@@ -234,7 +233,8 @@ export function mount(slot, data, ctx) {
   tippBtn.addEventListener("click", () => toggle(tippBtn, tippBody));
   resultBtn.addEventListener("click", () => toggle(resultBtn, resultBody));
   nextBtn.addEventListener("click", next);
-  $("uebRestart").addEventListener("click", start);
+  $("uebAgain").addEventListener("click", showIntro);
+  $("uebFinish").addEventListener("click", () => close());
   $("uebClose").addEventListener("click", close);
   closeOnBackdrop(overlay, close);
   closeOnEscape(overlay, () => {

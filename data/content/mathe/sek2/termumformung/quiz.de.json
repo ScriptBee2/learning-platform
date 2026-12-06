@@ -1,0 +1,994 @@
+{
+  "fragen": [
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "3x + 3y",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$3$",
+        "$x$",
+        "$3x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "5a + 10",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$5$",
+        "$a$",
+        "$10$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "ab + ac",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$a$",
+        "$b$",
+        "$c$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "-x - y",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$-1$",
+        "$x$",
+        "$y$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "x(a + b) + y(a + b)",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$(a + b)$",
+        "$x$",
+        "$y$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "6x^2 + 9x",
+      "q": "Wie wird aus der Summe ein Produkt?",
+      "opts": [
+        "$3x$ ausklammern",
+        "Zu einem Glied zusammenfassen",
+        "1. binomische Formel rückwärts"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "4(2x - 5)",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "Jedes Glied mit 4 multiplizieren",
+        "Nur $2x$ mit 4 multiplizieren",
+        "2. binomische Formel"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "3(x + 4)",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "Jedes Glied mit 3 multiplizieren",
+        "Nur $x$ mit 3 multiplizieren",
+        "3 ausklammern"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "(a + 3)(b - 4)",
+      "q": "Wie löst du die Klammern auf?",
+      "opts": [
+        "Jeden mit jedem multiplizieren",
+        "Nur $a \\cdot b$ und $3 \\cdot (-4)$",
+        "3. binomische Formel"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "(x + 2)(y + 3)",
+      "q": "Wie löst du die Klammern auf?",
+      "opts": [
+        "Jeden mit jedem multiplizieren",
+        "Nur $x \\cdot y$ und $2 \\cdot 3$",
+        "1. binomische Formel"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "(x + 5)^2",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "1. binomische Formel",
+        "Jedes Glied einzeln quadrieren",
+        "Mit 2 multiplizieren"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "(x - 7)(x + 7)",
+      "q": "Welche Abkürzung spart das Ausmultiplizieren?",
+      "opts": [
+        "3. binomische Formel",
+        "1. binomische Formel",
+        "2. binomische Formel"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "7x - (3x - 8)",
+      "q": "Worauf achtest du beim Weglassen der Klammer?",
+      "opts": [
+        "Alle Vorzeichen in der Klammer drehen sich",
+        "Nur das erste Vorzeichen dreht sich",
+        "Nichts – Klammer einfach weglassen"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "x^2 + 2x + 1",
+      "q": "Wie faktorisierst du?",
+      "opts": [
+        "1. binomische Formel rückwärts",
+        "3. binomische Formel rückwärts",
+        "Gemeinsamen Faktor ausklammern"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "x^2 - 9",
+      "q": "Wie faktorisierst du?",
+      "opts": [
+        "3. binomische Formel rückwärts",
+        "2. binomische Formel rückwärts",
+        "Gemeinsamen Faktor ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{5}{x}",
+      "q": "Welche Zahl darfst du für $x$ nicht einsetzen?",
+      "opts": [
+        "$0$",
+        "$5$",
+        "$1$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{1}{x - 3}",
+      "q": "Welche Zahl darfst du für $x$ nicht einsetzen?",
+      "opts": [
+        "$3$",
+        "$0$",
+        "$-3$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{2x + 4}{2}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Im Zähler 2 ausklammern",
+        "Nur bei $2x$ die 2 kürzen",
+        "Mit 2 erweitern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{5x}{10}",
+      "q": "Wodurch kürzt du?",
+      "opts": [
+        "$5$",
+        "$5x$",
+        "$10$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{12}",
+      "q": "Wie zerlegst du die Zahl unter der Wurzel?",
+      "opts": [
+        "$4 \\cdot 3$",
+        "$6 \\cdot 2$",
+        "$10 + 2$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{50}",
+      "q": "Wie zerlegst du die Zahl unter der Wurzel?",
+      "opts": [
+        "$25 \\cdot 2$",
+        "$5 \\cdot 10$",
+        "$49 + 1$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{25x^2}",
+      "q": "Was kannst du aus der Wurzel ziehen?",
+      "opts": [
+        "$5x$",
+        "$25x$",
+        "$5x^2$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{\\frac{4}{9}}",
+      "q": "Wie vereinfachst du das?",
+      "opts": [
+        "Wurzel aus Zähler und Nenner einzeln",
+        "Erst den Bruch kürzen",
+        "Den Kehrwert bilden"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\frac{1}{\\sqrt{2}}",
+      "q": "Womit erweiterst du, um die Wurzel im Nenner loszuwerden?",
+      "opts": [
+        "$\\sqrt{2}$",
+        "$2$",
+        "$\\frac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "A = g \\cdot h",
+      "q": "Nach $h$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "Durch $g$ teilen",
+        "Mit $g$ multiplizieren",
+        "$g$ abziehen"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "U = 2\\pi r",
+      "q": "Nach $r$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "Durch $2\\pi$ teilen",
+        "$2\\pi$ abziehen",
+        "Mit $2\\pi$ multiplizieren"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "v = \\frac{s}{t}",
+      "q": "Nach $t$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "Mit $t$ multiplizieren",
+        "Durch $s$ teilen",
+        "$s$ abziehen"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "y = x + 5",
+      "q": "Nach $x$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "$5$ abziehen",
+        "Durch $5$ teilen",
+        "Mit $5$ multiplizieren"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "q": "Bei welchem Term kannst du einen <b>gemeinsamen Faktor</b> ausklammern?",
+      "opts": [
+        "$6x + 9$",
+        "$x + y$",
+        "$2x + 3y$",
+        "$x^2 + 1$"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "q": "Wo musst du <b>jeden mit jedem</b> multiplizieren?",
+      "opts": [
+        "$(a + b)(c + d)$",
+        "$a(c + d)$",
+        "$(a + b) + (c + d)$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "4x^2 + 6x",
+      "q": "Was ist der größte gemeinsame Faktor?",
+      "opts": [
+        "$2x$",
+        "$2$",
+        "$x$",
+        "$4x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "-2x - 8",
+      "q": "Was klammerst du aus, damit in der Klammer vorne kein Minus steht?",
+      "opts": [
+        "$-2$",
+        "$2$",
+        "$x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "3(x - y) + z(x - y)",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$(x - y)$",
+        "$3$",
+        "$z$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "x(a - 2) - 3(a - 2)",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$(a - 2)$",
+        "$x$",
+        "$3$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "5x^2 - 2x + 3x^2",
+      "q": "Was ist hier zu tun?",
+      "opts": [
+        "Gleichartige Glieder zusammenfassen",
+        "Alles zu einem Glied addieren",
+        "Ausmultiplizieren"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "-2(x - 5)",
+      "q": "Was passiert mit den Vorzeichen in der Klammer?",
+      "opts": [
+        "Beide drehen sich um",
+        "Nur das erste dreht sich um",
+        "Sie bleiben gleich"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(a + 1)(a + 4)",
+      "q": "Wie löst du die Klammern auf?",
+      "opts": [
+        "Jeden mit jedem multiplizieren",
+        "1. binomische Formel",
+        "Nur $a \\cdot a$ und $1 \\cdot 4$"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(2a - 3)^2",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "2. binomische Formel",
+        "Jedes Glied einzeln quadrieren",
+        "3. binomische Formel"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(3a + 4b)^2",
+      "q": "Wie löst du die Klammer auf?",
+      "opts": [
+        "1. binomische Formel",
+        "Jedes Glied einzeln quadrieren",
+        "2. binomische Formel"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "a^2 - 8a + 16",
+      "q": "Wie faktorisierst du?",
+      "opts": [
+        "2. binomische Formel rückwärts",
+        "1. binomische Formel rückwärts",
+        "3. binomische Formel rückwärts"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "4a^2 - 25",
+      "q": "Wie faktorisierst du?",
+      "opts": [
+        "3. binomische Formel rückwärts",
+        "2. binomische Formel rückwärts",
+        "Gemeinsamen Faktor ausklammern"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "x^2 - 12x + 36",
+      "q": "Wie schreibst du das als Quadrat?",
+      "opts": [
+        "2. binomische Formel rückwärts",
+        "3. binomische Formel rückwärts",
+        "$x$ ausklammern"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "2x^2 - 8",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "$2$ ausklammern",
+        "3. binomische Formel rückwärts",
+        "Durch $x$ teilen"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x^2 - 25}{x - 5}",
+      "q": "Wie wird der Bruch kürzbar?",
+      "opts": [
+        "Zähler mit der 3. binomischen Formel zerlegen",
+        "Direkt $x$ und $5$ kürzen",
+        "Mit $(x + 5)$ erweitern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{3x + 6}{x + 2}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Im Zähler $3$ ausklammern",
+        "Das $x$ kürzen",
+        "Durch $2$ kürzen"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{4x + 12}{x^2 + 3x}",
+      "q": "Wie findest du den gemeinsamen Faktor?",
+      "opts": [
+        "Oben $4$, unten $x$ ausklammern",
+        "$x$ gegen $x^2$ kürzen",
+        "Mit $(x + 3)$ erweitern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x}{x^2 - 4}",
+      "q": "Welche Zahlen darfst du für $x$ nicht einsetzen?",
+      "opts": [
+        "$2$ und $-2$",
+        "Nur $0$",
+        "$4$ und $-4$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{1}{x} + \\frac{2}{x + 1}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Auf den Nenner $x(x + 1)$ bringen",
+        "Zähler plus Zähler, Nenner plus Nenner",
+        "Die $x$ kürzen"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "x^5 + x^3",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$x^3$",
+        "$x^5$",
+        "$x^8$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "y^4 - y^2",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$y^2$",
+        "$y^4$",
+        "$y^6$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{18x^2}",
+      "q": "Was kannst du aus der Wurzel ziehen?",
+      "opts": [
+        "$3x$",
+        "$9x$",
+        "$18x$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{\\frac{x^2}{25}}",
+      "q": "Wie vereinfachst du das?",
+      "opts": [
+        "Wurzel aus Zähler und Nenner einzeln",
+        "Erst den Bruch kürzen",
+        "Den Kehrwert bilden"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\frac{6}{\\sqrt{3}}",
+      "q": "Womit erweiterst du, um die Wurzel im Nenner loszuwerden?",
+      "opts": [
+        "$\\sqrt{3}$",
+        "$3$",
+        "$6$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\frac{5}{2\\sqrt{5}}",
+      "q": "Womit erweiterst du, um die Wurzel im Nenner loszuwerden?",
+      "opts": [
+        "$\\sqrt{5}$",
+        "$2$",
+        "$5$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "F = m \\cdot a",
+      "q": "Nach $m$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "Durch $a$ teilen",
+        "Durch $F$ teilen",
+        "Mit $a$ multiplizieren"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "R = \\frac{U}{I}",
+      "q": "Nach $I$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "Mit $I$ multiplizieren",
+        "Durch $U$ teilen",
+        "Mit $R$ multiplizieren"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "p = ax - bx",
+      "q": "Nach $x$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "$x$ ausklammern",
+        "Durch $a$ teilen",
+        "$a$ abziehen"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "y = kx + 2x",
+      "q": "Nach $x$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "$x$ ausklammern",
+        "Durch $k$ teilen",
+        "Durch $2$ teilen"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "q": "Welcher Term lässt sich <b>nicht</b> faktorisieren?",
+      "opts": [
+        "$x^2 + 1$",
+        "$x^2 - 1$",
+        "$x^2 + x$",
+        "$x^2 + 2x + 1$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "q": "Welche Wurzel kannst du <b>teilweise</b> ziehen?",
+      "opts": [
+        "$\\sqrt{20}$",
+        "$\\sqrt{15}$",
+        "$\\sqrt{21}$",
+        "$\\sqrt{7}$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "6a^2b - 9ab^2",
+      "q": "Was ist der größte gemeinsame Faktor?",
+      "opts": [
+        "$3ab$",
+        "$3a^2b^2$",
+        "$ab$",
+        "$9ab$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "3(x + 2)^2 - 5(x + 2)",
+      "q": "Was ist der geschickteste erste Schritt?",
+      "opts": [
+        "$(x + 2)$ ausklammern",
+        "Die Klammer hoch 2 ausmultiplizieren",
+        "Durch $(x + 2)$ teilen"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "(x + 1)^2 + 3(x + 1)",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$(x + 1)$",
+        "$3$",
+        "$x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "-3a^2 - 6a",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$-3a$",
+        "$3a^2$",
+        "$-6a$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "ax + ay + bx + by",
+      "q": "Wie wird daraus ein Produkt?",
+      "opts": [
+        "Paarweise ausklammern, dann die Klammer",
+        "1. binomische Formel rückwärts",
+        "Alles miteinander multiplizieren"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "(x + y)(x^2 - 1)",
+      "q": "Wie löst du die Klammern auf?",
+      "opts": [
+        "Jeden mit jedem multiplizieren",
+        "3. binomische Formel",
+        "Nur die ersten Glieder multiplizieren"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "-(a - b + c)",
+      "q": "Worauf achtest du beim Weglassen der Klammer?",
+      "opts": [
+        "Alle Vorzeichen in der Klammer drehen sich",
+        "Nur das erste Vorzeichen dreht sich",
+        "Nichts – Klammer einfach weglassen"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "x(x + 1)(x - 1)",
+      "q": "Was ist der geschickteste erste Schritt?",
+      "opts": [
+        "$(x + 1)(x - 1)$ mit der 3. binomischen Formel",
+        "Alles jeden mit jedem multiplizieren",
+        "$x$ ausklammern"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "3x^2 - 3y^2",
+      "q": "In welcher Reihenfolge faktorisierst du?",
+      "opts": [
+        "Erst 3 ausklammern, dann 3. binomische Formel",
+        "Direkt die 3. binomische Formel",
+        "Erst die Wurzel ziehen"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "3a^2 - 12a + 12",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "$3$ ausklammern",
+        "2. binomische Formel rückwärts",
+        "Durch $a$ teilen"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "x^4 - 16",
+      "q": "Wie faktorisierst du <b>vollständig</b>?",
+      "opts": [
+        "3. binomische Formel zweimal",
+        "3. binomische Formel einmal",
+        "2. binomische Formel rückwärts"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "5x^3 - 5x",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "$5x$ ausklammern",
+        "3. binomische Formel rückwärts",
+        "Durch $x^3$ teilen"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "x^2 + 9",
+      "q": "Wie faktorisierst du?",
+      "opts": [
+        "Gar nicht – nicht zerlegbar",
+        "3. binomische Formel rückwärts",
+        "1. binomische Formel rückwärts"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "x^2 - 2xy + y^2",
+      "q": "Wie faktorisierst du?",
+      "opts": [
+        "2. binomische Formel rückwärts",
+        "1. binomische Formel rückwärts",
+        "3. binomische Formel rückwärts"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x^2 - 9}{x + 3}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Zähler mit der 3. binomischen Formel zerlegen",
+        "Das $x$ kürzen",
+        "Die $3$ kürzen"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x + 2}{x}",
+      "q": "Darfst du das $x$ kürzen?",
+      "opts": [
+        "Nein – oben steht eine Summe",
+        "Ja – $x$ steht oben und unten"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{a - b}{b - a}",
+      "q": "Wie machst du den Bruch kürzbar?",
+      "opts": [
+        "Im Nenner $-1$ ausklammern",
+        "$a$ und $b$ direkt wegkürzen",
+        "Zähler und Nenner quadrieren"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{a^2 + 2a + 1}{a^2 - 1}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Zähler und Nenner faktorisieren",
+        "$a^2$ kürzen",
+        "Erst auf einen gemeinsamen Nenner bringen"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x^2 - 3x}{x}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Im Zähler $x$ ausklammern",
+        "Nur $x^2$ durch $x$ teilen",
+        "Die $3$ kürzen"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{2}{x^2 + x}",
+      "q": "Welche Zahlen darfst du für $x$ nicht einsetzen?",
+      "opts": [
+        "$0$ und $-1$",
+        "Nur $0$",
+        "$1$ und $-1$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "2^{n+1} + 2^n",
+      "q": "Was klammerst du aus?",
+      "opts": [
+        "$2^n$",
+        "$2^{n+1}$",
+        "$n$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{a^{n+2} - a^n}{a^n}",
+      "q": "Was ist der erste Schritt?",
+      "opts": [
+        "Im Zähler $a^n$ ausklammern",
+        "$a^n$ oben direkt wegstreichen",
+        "Exponenten multiplizieren"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\sqrt{72a^3}",
+      "q": "Was kannst du aus der Wurzel ziehen?",
+      "opts": [
+        "$6a$",
+        "$36a$",
+        "$8a^2$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\frac{a}{\\sqrt{a}}",
+      "q": "Womit erweiterst du, um die Wurzel im Nenner loszuwerden?",
+      "opts": [
+        "$\\sqrt{a}$",
+        "$a$",
+        "$\\frac{1}{a}$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\frac{4}{3 + \\sqrt{2}}",
+      "q": "Womit erweiterst du, um die Wurzel im Nenner loszuwerden?",
+      "opts": [
+        "$3 - \\sqrt{2}$",
+        "$\\sqrt{2}$",
+        "$3 + \\sqrt{2}$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "E = \\frac{1}{2} m v^2",
+      "q": "Nach $m$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "Durch $\\frac{1}{2} v^2$ teilen",
+        "Durch $v$ teilen",
+        "Die Wurzel ziehen"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "y = \\frac{3}{x - 1}",
+      "q": "Nach $x$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "Mit $(x - 1)$ multiplizieren",
+        "$1$ addieren",
+        "Durch $3$ teilen"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "s = vt + at",
+      "q": "Nach $t$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "$t$ ausklammern",
+        "Durch $v$ teilen",
+        "$v$ abziehen"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "ax + b = cx",
+      "q": "Nach $x$ umstellen: Was tust du zuerst?",
+      "opts": [
+        "$cx$ abziehen, damit alle $x$ links stehen",
+        "Durch $a$ teilen",
+        "$b$ durch $c$ teilen"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "q": "Bei welchem Term musst du <b>erst ausklammern</b>, bevor eine binomische Formel passt?",
+      "opts": [
+        "$2x^2 - 18$",
+        "$x^2 + 18$",
+        "$x^2 - 9$",
+        "$x^2 + 6x + 9$"
+      ]
+    }
+  ]
+}

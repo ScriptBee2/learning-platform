@@ -4,14 +4,13 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
 import * as wortfangen from "./spiele/wortfangen.js";
 import * as wortrennen from "./spiele/wortrennen.js";
+import { panelHtml } from "../core/panel.js";
 
 export const GAMES = { wortfangen, wortrennen };
+export const PANEL = { title: "spiele.panelTitle", icon: "wuerfel", accent: "green", rank: 4 };
 
-function panelHtml(t, accent) {
-  return '<section class="panel' + (accent ? " accent-" + accent : "") + '">' +
-    '<h2 class="panel__title">' + t("spiele.panelTitle") + "</h2>" +
-    '<button type="button" class="btn btn--primary btn--block spiel-panel__btn" id="spielOpen">' + t("spiele.open") + "</button>" +
-  "</section>";
+function panelBody(t) {
+  return '<button type="button" class="btn btn--primary btn--block" id="spielOpen">' + t("spiele.open") + "</button>";
 }
 
 function postitHtml(spiel, playable, t) {
@@ -41,7 +40,7 @@ export function mount(slot, data, ctx) {
   const games = new Map(data.spiele.filter(isPlayable)
     .map(spiel => [spiel.id, GAMES[spiel.id].create(spiel, data, ctx)]));
 
-  const panel = appendHtml(slot, panelHtml(t, ctx.typ.accent));
+  const panel = appendHtml(slot, panelHtml(t, PANEL, panelBody(t)));
   const chooseOverlay = appendHtml(document.body, chooseHtml(t, data.spiele, isPlayable));
 
   function openChoose() {

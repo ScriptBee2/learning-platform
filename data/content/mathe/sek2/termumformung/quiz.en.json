@@ -1,0 +1,994 @@
+{
+  "fragen": [
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "3x + 3y",
+      "q": "What do you factor out?",
+      "opts": [
+        "$3$",
+        "$x$",
+        "$3x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "5a + 10",
+      "q": "What do you factor out?",
+      "opts": [
+        "$5$",
+        "$a$",
+        "$10$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "ab + ac",
+      "q": "What do you factor out?",
+      "opts": [
+        "$a$",
+        "$b$",
+        "$c$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "-x - y",
+      "q": "What do you factor out?",
+      "opts": [
+        "$-1$",
+        "$x$",
+        "$y$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "x(a + b) + y(a + b)",
+      "q": "What do you factor out?",
+      "opts": [
+        "$(a + b)$",
+        "$x$",
+        "$y$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "6x^2 + 9x",
+      "q": "How does the sum become a product?",
+      "opts": [
+        "Factor out $3x$",
+        "Combine into one term",
+        "1st binomial formula in reverse"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "4(2x - 5)",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "Multiply each term by 4",
+        "Multiply only $2x$ by 4",
+        "2nd binomial formula"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "3(x + 4)",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "Multiply each term by 3",
+        "Multiply only $x$ by 3",
+        "Factor out 3"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "(a + 3)(b - 4)",
+      "q": "How do you remove the brackets?",
+      "opts": [
+        "Multiply every term by every term",
+        "Only $a \\cdot b$ and $3 \\cdot (-4)$",
+        "3rd binomial formula"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "(x + 2)(y + 3)",
+      "q": "How do you remove the brackets?",
+      "opts": [
+        "Multiply every term by every term",
+        "Only $x \\cdot y$ and $2 \\cdot 3$",
+        "1st binomial formula"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "(x + 5)^2",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "1st binomial formula",
+        "Square each term separately",
+        "Multiply by 2"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "(x - 7)(x + 7)",
+      "q": "Which shortcut saves you expanding?",
+      "opts": [
+        "3rd binomial formula",
+        "1st binomial formula",
+        "2nd binomial formula"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "7x - (3x - 8)",
+      "q": "What do you watch out for when dropping the bracket?",
+      "opts": [
+        "Every sign in the bracket flips",
+        "Only the first sign flips",
+        "Nothing – just drop the bracket"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "x^2 + 2x + 1",
+      "q": "How do you factorise this?",
+      "opts": [
+        "1st binomial formula in reverse",
+        "3rd binomial formula in reverse",
+        "Factor out a common factor"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "x^2 - 9",
+      "q": "How do you factorise this?",
+      "opts": [
+        "3rd binomial formula in reverse",
+        "2nd binomial formula in reverse",
+        "Factor out a common factor"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{5}{x}",
+      "q": "Which number must you not use for $x$?",
+      "opts": [
+        "$0$",
+        "$5$",
+        "$1$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{1}{x - 3}",
+      "q": "Which number must you not use for $x$?",
+      "opts": [
+        "$3$",
+        "$0$",
+        "$-3$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{2x + 4}{2}",
+      "q": "What is the first step?",
+      "opts": [
+        "Factor 2 out of the top",
+        "Cancel the 2 in $2x$ only",
+        "Expand by 2"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{5x}{10}",
+      "q": "What do you cancel by?",
+      "opts": [
+        "$5$",
+        "$5x$",
+        "$10$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{12}",
+      "q": "How do you split the number under the root?",
+      "opts": [
+        "$4 \\cdot 3$",
+        "$6 \\cdot 2$",
+        "$10 + 2$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{50}",
+      "q": "How do you split the number under the root?",
+      "opts": [
+        "$25 \\cdot 2$",
+        "$5 \\cdot 10$",
+        "$49 + 1$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{25x^2}",
+      "q": "What can you take out of the root?",
+      "opts": [
+        "$5x$",
+        "$25x$",
+        "$5x^2$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{\\frac{4}{9}}",
+      "q": "How do you simplify this?",
+      "opts": [
+        "Root of top and bottom separately",
+        "Cancel the fraction first",
+        "Take the reciprocal"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\frac{1}{\\sqrt{2}}",
+      "q": "What do you multiply top and bottom by to remove the root below?",
+      "opts": [
+        "$\\sqrt{2}$",
+        "$2$",
+        "$\\frac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "A = g \\cdot h",
+      "q": "Solve for $h$: what do you do first?",
+      "opts": [
+        "Divide by $g$",
+        "Multiply by $g$",
+        "Subtract $g$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "U = 2\\pi r",
+      "q": "Solve for $r$: what do you do first?",
+      "opts": [
+        "Divide by $2\\pi$",
+        "Subtract $2\\pi$",
+        "Multiply by $2\\pi$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "v = \\frac{s}{t}",
+      "q": "Solve for $t$: what do you do first?",
+      "opts": [
+        "Multiply by $t$",
+        "Divide by $s$",
+        "Subtract $s$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "y = x + 5",
+      "q": "Solve for $x$: what do you do first?",
+      "opts": [
+        "Subtract $5$",
+        "Divide by $5$",
+        "Multiply by $5$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "q": "Which term has a <b>common factor</b> to take out?",
+      "opts": [
+        "$6x + 9$",
+        "$x + y$",
+        "$2x + 3y$",
+        "$x^2 + 1$"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "q": "Where do you multiply <b>every term by every term</b>?",
+      "opts": [
+        "$(a + b)(c + d)$",
+        "$a(c + d)$",
+        "$(a + b) + (c + d)$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "4x^2 + 6x",
+      "q": "What is the greatest common factor?",
+      "opts": [
+        "$2x$",
+        "$2$",
+        "$x$",
+        "$4x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "-2x - 8",
+      "q": "What do you factor out so the bracket does not start with a minus?",
+      "opts": [
+        "$-2$",
+        "$2$",
+        "$x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "3(x - y) + z(x - y)",
+      "q": "What do you factor out?",
+      "opts": [
+        "$(x - y)$",
+        "$3$",
+        "$z$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "x(a - 2) - 3(a - 2)",
+      "q": "What do you factor out?",
+      "opts": [
+        "$(a - 2)$",
+        "$x$",
+        "$3$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "5x^2 - 2x + 3x^2",
+      "q": "What do you do here?",
+      "opts": [
+        "Combine like terms",
+        "Add everything into one term",
+        "Expand"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "-2(x - 5)",
+      "q": "What happens to the signs in the bracket?",
+      "opts": [
+        "Both flip",
+        "Only the first flips",
+        "They stay the same"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(a + 1)(a + 4)",
+      "q": "How do you remove the brackets?",
+      "opts": [
+        "Multiply every term by every term",
+        "1st binomial formula",
+        "Only $a \\cdot a$ and $1 \\cdot 4$"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(2a - 3)^2",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "2nd binomial formula",
+        "Square each term separately",
+        "3rd binomial formula"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(3a + 4b)^2",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "1st binomial formula",
+        "Square each term separately",
+        "2nd binomial formula"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "a^2 - 8a + 16",
+      "q": "How do you factorise this?",
+      "opts": [
+        "2nd binomial formula in reverse",
+        "1st binomial formula in reverse",
+        "3rd binomial formula in reverse"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "4a^2 - 25",
+      "q": "How do you factorise this?",
+      "opts": [
+        "3rd binomial formula in reverse",
+        "2nd binomial formula in reverse",
+        "Factor out a common factor"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "x^2 - 12x + 36",
+      "q": "How do you write this as a square?",
+      "opts": [
+        "2nd binomial formula in reverse",
+        "3rd binomial formula in reverse",
+        "Factor out $x$"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "2x^2 - 8",
+      "q": "What is the first step?",
+      "opts": [
+        "Factor out $2$",
+        "3rd binomial formula in reverse",
+        "Divide by $x$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x^2 - 25}{x - 5}",
+      "q": "How does the fraction become cancellable?",
+      "opts": [
+        "Split the top with the 3rd binomial formula",
+        "Cancel $x$ and $5$ directly",
+        "Expand by $(x + 5)$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{3x + 6}{x + 2}",
+      "q": "What is the first step?",
+      "opts": [
+        "Factor $3$ out of the top",
+        "Cancel the $x$",
+        "Cancel by $2$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{4x + 12}{x^2 + 3x}",
+      "q": "How do you find the common factor?",
+      "opts": [
+        "Factor $4$ out on top, $x$ below",
+        "Cancel $x$ against $x^2$",
+        "Expand by $(x + 3)$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x}{x^2 - 4}",
+      "q": "Which numbers must you not use for $x$?",
+      "opts": [
+        "$2$ and $-2$",
+        "Only $0$",
+        "$4$ and $-4$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{1}{x} + \\frac{2}{x + 1}",
+      "q": "What is the first step?",
+      "opts": [
+        "Rewrite over $x(x + 1)$",
+        "Add tops and add bottoms",
+        "Cancel the $x$s"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "x^5 + x^3",
+      "q": "What do you factor out?",
+      "opts": [
+        "$x^3$",
+        "$x^5$",
+        "$x^8$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "y^4 - y^2",
+      "q": "What do you factor out?",
+      "opts": [
+        "$y^2$",
+        "$y^4$",
+        "$y^6$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{18x^2}",
+      "q": "What can you take out of the root?",
+      "opts": [
+        "$3x$",
+        "$9x$",
+        "$18x$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{\\frac{x^2}{25}}",
+      "q": "How do you simplify this?",
+      "opts": [
+        "Root of top and bottom separately",
+        "Cancel the fraction first",
+        "Take the reciprocal"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\frac{6}{\\sqrt{3}}",
+      "q": "What do you multiply top and bottom by to remove the root below?",
+      "opts": [
+        "$\\sqrt{3}$",
+        "$3$",
+        "$6$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\frac{5}{2\\sqrt{5}}",
+      "q": "What do you multiply top and bottom by to remove the root below?",
+      "opts": [
+        "$\\sqrt{5}$",
+        "$2$",
+        "$5$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "F = m \\cdot a",
+      "q": "Solve for $m$: what do you do first?",
+      "opts": [
+        "Divide by $a$",
+        "Divide by $F$",
+        "Multiply by $a$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "R = \\frac{U}{I}",
+      "q": "Solve for $I$: what do you do first?",
+      "opts": [
+        "Multiply by $I$",
+        "Divide by $U$",
+        "Multiply by $R$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "p = ax - bx",
+      "q": "Solve for $x$: what do you do first?",
+      "opts": [
+        "Factor out $x$",
+        "Divide by $a$",
+        "Subtract $a$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "y = kx + 2x",
+      "q": "Solve for $x$: what do you do first?",
+      "opts": [
+        "Factor out $x$",
+        "Divide by $k$",
+        "Divide by $2$"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "q": "Which term can <b>not</b> be factorised?",
+      "opts": [
+        "$x^2 + 1$",
+        "$x^2 - 1$",
+        "$x^2 + x$",
+        "$x^2 + 2x + 1$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "q": "Which root can you <b>partly</b> take?",
+      "opts": [
+        "$\\sqrt{20}$",
+        "$\\sqrt{15}$",
+        "$\\sqrt{21}$",
+        "$\\sqrt{7}$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "6a^2b - 9ab^2",
+      "q": "What is the greatest common factor?",
+      "opts": [
+        "$3ab$",
+        "$3a^2b^2$",
+        "$ab$",
+        "$9ab$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "3(x + 2)^2 - 5(x + 2)",
+      "q": "What is the smartest first step?",
+      "opts": [
+        "Factor out $(x + 2)$",
+        "Expand the squared bracket",
+        "Divide by $(x + 2)$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "(x + 1)^2 + 3(x + 1)",
+      "q": "What do you factor out?",
+      "opts": [
+        "$(x + 1)$",
+        "$3$",
+        "$x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "-3a^2 - 6a",
+      "q": "What do you factor out?",
+      "opts": [
+        "$-3a$",
+        "$3a^2$",
+        "$-6a$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "ax + ay + bx + by",
+      "q": "How does this become a product?",
+      "opts": [
+        "Factor in pairs, then the bracket",
+        "1st binomial formula in reverse",
+        "Multiply everything together"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "(x + y)(x^2 - 1)",
+      "q": "How do you remove the brackets?",
+      "opts": [
+        "Multiply every term by every term",
+        "3rd binomial formula",
+        "Multiply only the first terms"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "-(a - b + c)",
+      "q": "What do you watch out for when dropping the bracket?",
+      "opts": [
+        "Every sign in the bracket flips",
+        "Only the first sign flips",
+        "Nothing – just drop the bracket"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "x(x + 1)(x - 1)",
+      "q": "What is the smartest first step?",
+      "opts": [
+        "$(x + 1)(x - 1)$ with the 3rd binomial formula",
+        "Multiply everything by everything",
+        "Factor out $x$"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "3x^2 - 3y^2",
+      "q": "In which order do you factorise?",
+      "opts": [
+        "First factor out 3, then 3rd binomial formula",
+        "Straight to the 3rd binomial formula",
+        "Take the root first"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "3a^2 - 12a + 12",
+      "q": "What is the first step?",
+      "opts": [
+        "Factor out $3$",
+        "2nd binomial formula in reverse",
+        "Divide by $a$"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "x^4 - 16",
+      "q": "How do you factorise <b>fully</b>?",
+      "opts": [
+        "3rd binomial formula twice",
+        "3rd binomial formula once",
+        "2nd binomial formula in reverse"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "5x^3 - 5x",
+      "q": "What is the first step?",
+      "opts": [
+        "Factor out $5x$",
+        "3rd binomial formula in reverse",
+        "Divide by $x^3$"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "x^2 + 9",
+      "q": "How do you factorise this?",
+      "opts": [
+        "Not at all – it cannot be split",
+        "3rd binomial formula in reverse",
+        "1st binomial formula in reverse"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "x^2 - 2xy + y^2",
+      "q": "How do you factorise this?",
+      "opts": [
+        "2nd binomial formula in reverse",
+        "1st binomial formula in reverse",
+        "3rd binomial formula in reverse"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x^2 - 9}{x + 3}",
+      "q": "What is the first step?",
+      "opts": [
+        "Split the top with the 3rd binomial formula",
+        "Cancel the $x$",
+        "Cancel the $3$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x + 2}{x}",
+      "q": "Can you cancel the $x$?",
+      "opts": [
+        "No – the top is a sum",
+        "Yes – $x$ is on top and bottom"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{a - b}{b - a}",
+      "q": "How do you make the fraction cancellable?",
+      "opts": [
+        "Factor $-1$ out of the bottom",
+        "Cancel $a$ and $b$ directly",
+        "Square top and bottom"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{a^2 + 2a + 1}{a^2 - 1}",
+      "q": "What is the first step?",
+      "opts": [
+        "Factorise top and bottom",
+        "Cancel $a^2$",
+        "First find a common denominator"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x^2 - 3x}{x}",
+      "q": "What is the first step?",
+      "opts": [
+        "Factor $x$ out of the top",
+        "Divide only $x^2$ by $x$",
+        "Cancel the $3$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{2}{x^2 + x}",
+      "q": "Which numbers must you not use for $x$?",
+      "opts": [
+        "$0$ and $-1$",
+        "Only $0$",
+        "$1$ and $-1$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "2^{n+1} + 2^n",
+      "q": "What do you factor out?",
+      "opts": [
+        "$2^n$",
+        "$2^{n+1}$",
+        "$n$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{a^{n+2} - a^n}{a^n}",
+      "q": "What is the first step?",
+      "opts": [
+        "Factor $a^n$ out of the top",
+        "Just cross out $a^n$ on top",
+        "Multiply the exponents"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\sqrt{72a^3}",
+      "q": "What can you take out of the root?",
+      "opts": [
+        "$6a$",
+        "$36a$",
+        "$8a^2$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\frac{a}{\\sqrt{a}}",
+      "q": "What do you multiply top and bottom by to remove the root below?",
+      "opts": [
+        "$\\sqrt{a}$",
+        "$a$",
+        "$\\frac{1}{a}$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\frac{4}{3 + \\sqrt{2}}",
+      "q": "What do you multiply top and bottom by to remove the root below?",
+      "opts": [
+        "$3 - \\sqrt{2}$",
+        "$\\sqrt{2}$",
+        "$3 + \\sqrt{2}$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "E = \\frac{1}{2} m v^2",
+      "q": "Solve for $m$: what do you do first?",
+      "opts": [
+        "Divide by $\\frac{1}{2} v^2$",
+        "Divide by $v$",
+        "Take the square root"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "y = \\frac{3}{x - 1}",
+      "q": "Solve for $x$: what do you do first?",
+      "opts": [
+        "Multiply by $(x - 1)$",
+        "Add $1$",
+        "Divide by $3$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "s = vt + at",
+      "q": "Solve for $t$: what do you do first?",
+      "opts": [
+        "Factor out $t$",
+        "Divide by $v$",
+        "Subtract $v$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "ax + b = cx",
+      "q": "Solve for $x$: what do you do first?",
+      "opts": [
+        "Subtract $cx$ so all $x$ are on the left",
+        "Divide by $a$",
+        "Divide $b$ by $c$"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "q": "Which term needs <b>factoring out first</b> before a binomial formula fits?",
+      "opts": [
+        "$2x^2 - 18$",
+        "$x^2 + 18$",
+        "$x^2 - 9$",
+        "$x^2 + 6x + 9$"
+      ]
+    }
+  ]
+}

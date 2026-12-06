@@ -58,11 +58,6 @@
   "bond.covalent": "Electron pair bond (covalent)",
   "bond.covalent.nonpolar": "Identical atoms share the bonding electrons equally (non-polar bond).",
   "bond.covalent.polar": "Both share an electron pair. <strong>{element}</strong> is more electronegative and pulls the bonding electrons a bit more strongly (polar bond).",
-  "quiz.title": "Element quiz",
-  "quiz.start": "Start quiz",
-  "quiz.counter": "Question {n} of {total}  ·  {points} correct",
-  "quiz.correct": "Correct! {note}",
-  "quiz.wrong": "The right answer is: {answer}. {note}",
-  "quiz.next": "Next",
-  "quiz.score": "{points} of {total} correct"
+  "panel.quiz": "Quiz",
+  "quiz.start": "Start quiz"
 }

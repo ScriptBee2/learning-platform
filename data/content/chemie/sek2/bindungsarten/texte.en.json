@@ -26,19 +26,7 @@
   "properties.metall.2": "metallic shine",
   "properties.metall.3": "conduct electricity",
   "panel.cards": "Flashcards",
-  "practice": "Practise",
-  "panel.quiz": "Which bond?",
+  "panel.quiz": "Quiz",
   "quiz.start": "Start quiz",
-  "panel.octet": "Octet rule",
-  "octet.link": "Explained step by step",
-  "quiz.lead": "Which type of bond?",
-  "quiz.dialog": "Quiz: Which bond?",
-  "card.cover": "Tap to reveal",
-  "card.counter": "Card {n} of {total}",
-  "next": "Next",
-  "quiz.counter": "Question {n} of {total}  ·  {score} correct",
-  "quiz.correct": "Correct! {note}",
-  "quiz.wrong": "The right answer is: {label}. {note}",
-  "quiz.result": "Result",
-  "quiz.score": "{score} out of {total} correct"
+  "next": "Next"
 }

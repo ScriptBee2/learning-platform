@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../css/periodensystem.css">
   <link rel="stylesheet" href="../css/engine/explainer.css">
+  <link rel="stylesheet" href="../css/engine/quiz.css">
 </head>
 <body class="page page--fit page--with-sidebar" hidden>
   <div class="nav-buttons">
@@ -40,18 +41,18 @@
     <button type="button" class="sidebar__toggle" id="sidebarToggle" data-t-attr="aria-label:sidebar.toggle" aria-controls="sidebar">&rsaquo;</button>
     <div class="sidebar__content">
       <section class="panel">
-        <h2 class="panel__title" data-t="cards.title"></h2>
+        <h2 class="panel__title" data-t="cards.title" data-icon="karten"></h2>
         <div class="card-stack" id="cards"></div>
+      </section>
+
+      <section class="panel accent-purple">
+        <h2 class="panel__title" data-t="panel.quiz" data-icon="quiz"></h2>
+        <button type="button" class="btn btn--primary btn--block" id="quizBtn" data-t="quiz.start"></button>
       </section>
 
       <section class="panel">
         <h2 class="panel__title" data-t="bond.title"></h2>
         <button type="button" class="btn btn--block" id="bondBtn" data-t="bond.title"></button>
-      </section>
-
-      <section class="panel accent-green">
-        <h2 class="panel__title" data-t="quiz.title"></h2>
-        <button type="button" class="btn btn--primary btn--block" id="quizBtn" data-t="quiz.start"></button>
       </section>
     </div>
   </aside>
@@ -108,24 +109,6 @@
       <button type="button" class="close close--on-accent" id="cardClose" data-t-attr="aria-label:common.close">&times;</button>
       <div class="bigcard__title" id="cardTitle"></div>
       <div class="bigcard__body prose" id="cardBody"></div>
-    </div>
-  </div>
-
-  <div class="overlay" id="quizOverlay" hidden>
-    <div class="dialog dialog--sm quiz accent-cyan" role="dialog" aria-modal="true" data-t-attr="aria-label:quiz.title">
-      <button type="button" class="close" id="quizClose" data-t-attr="aria-label:common.close">&times;</button>
-      <p class="quiz__counter" id="quizCounter"></p>
-      <div id="quizStage">
-        <p class="quiz__prompt" id="quizPrompt"></p>
-        <div class="quiz__options" id="quizOptions"></div>
-        <p class="quiz__feedback" id="quizFeedback" aria-live="polite"></p>
-        <button type="button" class="btn btn--primary btn--block quiz__next" id="quizNext" hidden></button>
-      </div>
-      <div class="quiz__result" id="quizResult" hidden>
-        <div id="mascotResult"></div>
-        <p class="quiz__score" id="quizScore"></p>
-        <button type="button" class="btn btn--primary btn--block" id="quizRestart" data-t="common.again"></button>
-      </div>
     </div>
   </div>
 

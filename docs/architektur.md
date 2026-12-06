@@ -30,7 +30,7 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
     "typen": [
       { "typ": "regelkarten", "slot": "main" },
       { "typ": "lernkarten", "slot": "aside" },
-      { "typ": "uebungen", "slot": "aside", "accent": "green" },
+      { "typ": "uebungen", "slot": "aside" },
       { "typ": "tipps" }
     ],
     "explain": ["binomische-formeln"]
@@ -42,7 +42,8 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 - `draft: true` = Entwurf: nur das Lehrer-Profil sieht das Modul (mit Badge „Entwurf“), Schüler nie, auch wenn es in ihrem Profil steht. Ein Entwurf darf noch Inhaltsdateien fehlen lassen; die Tests prüfen bei Entwürfen nur die Dateien, die es schon gibt. Ein freigegebenes Modul braucht jede Datei aus `typen` in jeder Sprache aus `sprachen`.
 - Texte für die Oberfläche (`titel`, `text`, `seitentitel`) sind Objekte je Sprache. Fehlt eine Sprache, gilt `standardSprache`.
 - `sprachen` eines Moduls: in welchen Sprachen Inhaltsdateien existieren. Die erste ist der Ersatz, wenn die gewünschte fehlt.
-- `typen`: Reihenfolge = Reihenfolge auf der Seite. `slot` ist `main` (Hauptfläche) oder `aside` (Seitenleiste). `tipps` hat keinen Slot.
+- `typen`: welche Bausteine das Modul hat. `slot` ist `main` (Hauptfläche) oder `aside` (Seitenleiste). `tipps` hat keinen Slot.
+- Seitenleiste: Reihenfolge, Titel, Icon und Farbe legt jede Engine selbst fest (`export const PANEL = { title, icon, accent, rank }`), den Rahmen baut `panelHtml()` aus `js/core/panel.js`. Reihenfolge des Lernwegs: Lernkarten (1) → Übungen (2) → Quiz (3) → Spiele (4).
 - Typ `custom`: `{ "typ": "custom", "href": "html/<thema>.html", "inhalte": ["texte", "quiz", "tipps"] }`. Die Seite startet mit `runCustomPage("<modul-id>", start)`: Profil prüfen, die genannten Inhaltsdateien laden, die Texte der Seite einsetzen, dann `start({ session, modul, content, texts })`, das `{ close }` für die eigenen Dialoge zurückgibt. Sie zeigt sich ganz in der Inhaltssprache.
 
 ## Profile: `profiles/<id>.json`
@@ -64,6 +65,7 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 | `regelkarten` | `{ sections: [{ id, title, accent, text?, rules: [Regel] }] }`. **Formel-Modus** (Mathe, Chemie), Regel: `label`, `card` (TeX), `title?`, `formula`, `condition?`, `inWords`, `steps?`, `whyLabel?`, `why`, `derivation?`, `examples: [TeX \| { tex, note?, ok? }]`, `mistakes?: [{ wrong, right, note? }]`. **Text-Modus** (Sprachen, ohne KaTeX), sobald ein Abschnitt `text: true` hat. Regel: `art`, `label`, `word` (Beispielwort, HTML), `rule` (Kurzbegriff), `merksatz`, `examples: [{ word, note? }]`, `mistake?: { wrong, right, note }`. Sonderfall `art: "satz"`: `label`, `rule`, `words: [{ w, color }]`, `legend: [{ label, color }]`, jedes Wort als Chip in seiner Palettenfarbe |
 | `lernkarten` | `{ cards: [{ front, section \| accent, intro?, ordered?, items: [{ label, tex \| text }], explainBtn? }] }`. `section` übernimmt die Farbe des Regelkarten-Abschnitts |
 | `uebungen` | `{ tasks: [{ topic, level: easy\|medium\|hard, type, q \| qHtml, note, ergebnis? \| ergebnisHtml?, solution: [{ title, rule?, text?, tex? }] }] }`. `topic` = `id` eines Regelkarten-Abschnitts. `q`/`ergebnis` sind TeX (groß gesetzt), `qHtml`/`ergebnisHtml` reines HTML für Aufgaben ohne Formeln (Sprachen); HTML gewinnt, wenn beides da ist |
+| `quiz` | `{ topics?: { <id>: "Name" }, fragen: [{ topic, level: easy\|medium\|hard, q, opts: ["richtig", "falsch", …], tip?, fixed?, a? }] }`. Erste Antwort ist richtig, angezeigt wird gemischt; mit `fixed: true` bleibt die Reihenfolge und `a` ist der Index der richtigen. `q`, `opts`, `tip` sind HTML mit `$…$` für TeX. `topic` = Regelkarten-Abschnitt oder Schlüssel aus `topics`. Mathe fragt nach dem *Erkennen* (welche Regel, was zuerst), gerechnet wird in `uebungen`. Je Stufe mindestens rund 25 Fragen, damit sich Runden à 10 nicht wiederholen |
 | `spiele` | `{ spiele: [{ id, titel, untertitel, icon, accent, soon? }], arten: { <key>: { label, hint, accent, words: ["…"] } } }`. `id` wählt das Spiel aus `GAMES` (siehe Engines); unbekannte IDs oder `soon: true` erscheinen als „Bald“. `arten` = Wortarten mit Wortlisten, mindestens zwei (Spiele brauchen Störwörter) |
 | `tipps` | `{ tips: ["…"] }` |
 
@@ -73,7 +75,20 @@ Texte in Inhaltsdateien und in `data/i18n/` dürfen HTML und Formeln in `$…$` 
 
 Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (schließt ihre Dialoge, z. B. wenn eine Erklärung aufgeht). `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, modul, typ, sections, math, mascot }`: Übersetzer, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`), die Themen-Abschnitte des Moduls (aus den Regelkarten; Lernkarten und Übungen nehmen daraus Titel und Farben), KaTeX-Helfer in der Inhaltssprache (`createMath(lang)`) und das Maskottchen des Profils (`createNarrator(el)`, `showResult(el, erreicht, moeglich)`). Dialoge legt die Engine selbst an, einmal pro Seite. Neue Engines in `js/engine/registry.js` eintragen. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
 
-Engines: `regelkarten`, `lernkarten`, `uebungen`, `spiele`, `tipps`; dazu der Erklär-Player `explainer.js` (kein Katalog-Typ, sondern über `explain` im Modul).
+Engines: `regelkarten`, `lernkarten`, `uebungen`, `quiz`, `spiele`, `tipps`; dazu der Erklär-Player `explainer.js` (kein Katalog-Typ, sondern über `explain` im Modul).
+
+### Startfenster: `js/core/start.js`
+
+- Quiz und Übungen öffnen mit demselben Startfenster: Titel mit Panel-Icon, Modulname, bei Übungen die Themenwahl (Chips), dann drei Stufen-Karten. Ein Klick auf eine Stufe startet; Karten ohne Inhalt sind gesperrt. „Nochmal“ am Ende führt zurück hierher.
+- `startHtml(t, { icon, title, sub, topics?, levels })` + `bindStart(root, { onStart(topic, level), isEmpty? })`. Styles `.start`, `.topic-chip`, `.level-card` in `base.css`, Farbe aus dem Akzent des Dialogs.
+- Das Seitenmenü zeigt nur noch den Start-Button.
+
+### Quiz: `js/engine/quiz.js`
+
+- `mount` baut das Panel, `createQuiz(data, ctx)` → `{ open, close }` den Dialog: Stufe wählen → 10 Fragen → Ergebnis mit Maskottchen („Nochmal“ führt zurück zur Stufenwahl).
+- Die Chemie-Seiten nutzen `createQuiz` direkt mit ihrer eigenen `quiz`-Datei; ihr Panel-Button heißt `#quizBtn`.
+- **Keine ständigen Wiederholungen:** Je Modul (`storeKey`) merkt sich `localStorage` die gestellten Fragen. `pickSet` nimmt zuerst ungesehene, Themen reihum; erst wenn eine Stufe ganz durch ist, beginnt das Gedächtnis neu.
+- Styles in `css/engine/quiz.css` (Präfix `qz`), immer Quiz-Lila.
 
 ### Spiele: `js/engine/spiele.js` und `js/engine/spiele/<id>.js`
 

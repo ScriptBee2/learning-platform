@@ -1,19 +1,6 @@
 /* Engine „spiele" – Panel, Spielauswahl und was alle Spiele teilen.
    Was nur ein Spiel braucht, steht in spiele/<id>.css. Tokens aus base.css. */
 
-/* ===== Panel-Knopf in der Seitenleiste ===== */
-/* Würfel als Strich-Icon wie die Fach-Icons, in der Textfarbe des Knopfs (Maske + currentColor) */
-.spiel-panel__btn::before {
-  content: "";
-  display: inline-block;
-  width: 1.3em;
-  height: 1.3em;
-  margin-right: 0.45em;
-  vertical-align: -0.28em;
-  background: currentColor;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='4' width='16' height='16' rx='3.5'/%3E%3Ccircle cx='8.5' cy='8.5' r='1' fill='black' stroke='none'/%3E%3Ccircle cx='12' cy='12' r='1' fill='black' stroke='none'/%3E%3Ccircle cx='15.5' cy='15.5' r='1' fill='black' stroke='none'/%3E%3C/svg%3E") center / contain no-repeat;
-}
-
 /* ===== Spielauswahl: kleine Postits, viel Luft ===== */
 .spiel-choose { max-width: 560px; }
 .spiel-choose__head { text-align: center; margin: var(--sp-2) 0 var(--sp-8); }

@@ -145,8 +145,9 @@ test("rule cards open their detail dialog, and Escape closes it", async () => {
 
 test("an exercise set starts, shows its solution steps, and Escape steps back to the task and then closes", async () => {
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${STUDENT}`, THEMA_READY);
-  assert.deepEqual((await texts("#uebTopic option")).slice(1), ["Rechenregeln", "Brüche", "Potenzen", "Wurzeln", "Binomische Formeln"]);
   await page.click("#uebBtn");
+  assert.deepEqual((await texts("#uebIntro .topic-chip")).slice(1), ["Rechenregeln", "Brüche", "Potenzen", "Wurzeln", "Binomische Formeln"]);
+  await page.click("#uebIntro .level-card");
   assert.deepEqual(await texts("#uebCounter"), ["Aufgabe 1 von 8"]);
   await page.click("#uebSolutionBtn");
   assert.equal(await isShown("#uebSolutionStage"), true);
@@ -176,22 +177,18 @@ test("an explainer deep link opens the explanation on the periodic table page", 
   assertNoErrors();
 });
 
-test("a custom page hides its link to a module the profile cannot see", async () => {
-  await visit(`html/bindungsarten.html?id=${STUDENT}`, PAGE_SHOWN);
-  assert.equal(await isShown("#oktettPanel"), false);
-  await visit(`html/bindungsarten.html?id=${TEACHER}`, PAGE_SHOWN);
-  assert.equal(await isShown("#oktettPanel"), true);
-  assert.equal(new URL(await page.evaluate("document.getElementById('oktettLink').href")).hash, "#oktettregel");
-  assertNoErrors();
-});
-
 test("a custom page links back to its hub with the profile ID and runs its quiz", async () => {
   await visit(`html/bindungsarten.html?id=${STUDENT}`, PAGE_SHOWN);
   const back = new URL(await page.evaluate("document.querySelector('.back').href"));
   assert.equal(back.searchParams.get("fach"), "chemie");
   assert.equal(back.searchParams.get("id"), STUDENT);
   await page.click("#quizBtn");
-  assert.match((await texts("#quizCounter"))[0], /^Frage 1 von 10/);
+  assert.deepEqual(await texts(".start__title"), ["Quiz"]);
+  await page.click(".level-card");
+  assert.equal(await page.evaluate("document.querySelectorAll('.qz-dot').length"), 10);
+  assert.equal(await page.evaluate("document.querySelector('.qz-chip')"), null);
+  await page.click(".qz-opt[data-right]");
+  assert.equal(await page.evaluate("document.querySelectorAll('.qz-dot--ok').length"), 1);
   assertNoErrors();
 });
 
@@ -201,7 +198,7 @@ test("an English profile gets English interface, content and explanations", asyn
   assert.deepEqual(await texts(".hero__title"), [uiTexts.en["start.title"]]);
   assert.deepEqual(await cardTitles(), ["Maths"]);
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${ENGLISH_STUDENT}#binomische-formeln`, "document.getElementById('explOverlay')?.hidden === false");
-  assert.deepEqual(await texts(".panel__title"), ["Flashcards", "Exercises"]);
+  assert.deepEqual(await texts(".panel__title"), ["Flashcards", "Exercises", "Quiz"]);
   assert.equal((await texts(".rule-section__title"))[0], "Rules of arithmetic");
   assert.deepEqual(await texts("#explTitle"), ["Binomial formulas"]);
   assertNoErrors();
@@ -209,7 +206,7 @@ test("an English profile gets English interface, content and explanations", asyn
 
 test("content missing in the requested language falls back to German under an English interface", async () => {
   await visit(`html/page.html?view=thema&modul=${DRAFT_MODUL}&id=${TEACHER}&lang=en`, THEMA_READY);
-  assert.deepEqual(await texts(".panel__title"), ["Flashcards", "Exercises"]);
+  assert.deepEqual(await texts(".panel__title"), ["Flashcards", "Exercises", "Quiz"]);
   assert.equal((await texts(".rule-section__title"))[0], "Ausklammern");
   assertNoErrors();
 });
@@ -219,7 +216,8 @@ test("custom pages and their explanations render completely in English", async (
   assert.deepEqual(await texts(".topbar__title"), ["Types of bonds compared"]);
   assert.equal(await page.evaluate("!!document.querySelector('.back svg')"), true);
   await page.click("#quizBtn");
-  assert.match((await texts("#quizCounter"))[0], /^Question 1 of 10/);
+  await page.click(".level-card");
+  assert.match((await texts(".qz-q"))[0], /^Which type of bond|^What|^Why|^How|^Between/);
   await visit(`html/periodensystem.html?id=${TEACHER}&lang=en#lewis`, "document.getElementById('explOverlay')?.hidden === false");
   assert.deepEqual(await texts("#explTitle"), ["Lewis notation"]);
   assertNoErrors();
@@ -266,6 +264,7 @@ test("each profile gets its own mascot: Nacho for the teacher, the hamster or th
 test("the exercise solution and the explainer use the profile's mascot as narrator", async () => {
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${TEACHER}`, THEMA_READY);
   await page.click("#uebBtn");
+  await page.click("#uebIntro .level-card");
   await page.click("#uebSolutionBtn");
   await page.waitFor("document.querySelector('#uebNarrator .nacho-stage svg')");
   await visit(`html/periodensystem.html?id=${TEACHER}#lewis`, "document.querySelector('#explNarrator .nacho-stage svg')");
@@ -279,6 +278,7 @@ test("the narrator fills its 64 px slot for every mascot", async () => {
     assertNoErrors();
     await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${id}`, THEMA_READY);
     await page.click("#uebBtn");
+    await page.click("#uebIntro .level-card");
     await page.click("#uebSolutionBtn");
     await page.waitFor(`document.querySelector('#uebNarrator .${stage} svg')`);
     assert.deepEqual(await boxSizes("#uebNarrator", stage), [[64, 64], [64, 64]]);
@@ -289,6 +289,7 @@ test("the narrator fills its 64 px slot for every mascot", async () => {
 test("finishing an exercise set shows the result with the profile's mascot", async () => {
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${TEACHER}`, THEMA_READY);
   await page.click("#uebBtn");
+  await page.click("#uebIntro .level-card");
   for (let i = 0; i < 8; i++) await page.click("#uebNext");
   await page.waitFor("document.querySelector('#uebMascotResult .nacho-stage svg')");
   assert.deepEqual(await texts("#uebMascotResult .nacho-label"), ["Perfekt!!!"]);

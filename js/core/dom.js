@@ -1,3 +1,4 @@
+import { ICONS } from "./panel.js";
 const HTML_ESCAPES = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 
 export function escapeHtml(text) {
@@ -33,7 +34,10 @@ export function closeOnEscape(overlay, close) {
 }
 
 export function translateDom(root, t) {
-  for (const node of root.querySelectorAll("[data-t]")) node.textContent = t(node.dataset.t);
+  for (const node of root.querySelectorAll("[data-t]")) {
+    node.textContent = t(node.dataset.t);
+    if (node.dataset.icon) node.insertAdjacentHTML("afterbegin", ICONS[node.dataset.icon]);   // Panel-Titel fester Seiten
+  }
   for (const node of root.querySelectorAll("[data-t-html]")) node.innerHTML = t(node.dataset.tHtml);
   for (const node of root.querySelectorAll("[data-t-attr]")) {
     for (const pair of node.dataset.tAttr.split(";")) {

@@ -1,0 +1,977 @@
+{
+  "fragen": [
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "3 + 4 \\cdot 5",
+      "q": "What do you work out first?",
+      "opts": [
+        "$4 \\cdot 5$",
+        "$3 + 4$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "(3 + 4) \\cdot 5",
+      "q": "What do you work out first?",
+      "opts": [
+        "$3 + 4$",
+        "$4 \\cdot 5$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "12 - 2 \\cdot 3",
+      "q": "What do you work out first?",
+      "opts": [
+        "$2 \\cdot 3$",
+        "$12 - 2$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "2 \\cdot 3^2",
+      "q": "What do you work out first?",
+      "opts": [
+        "$3^2$",
+        "$2 \\cdot 3$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "5 \\cdot (2 + 3)",
+      "q": "What do you work out first?",
+      "opts": [
+        "$2 + 3$",
+        "$5 \\cdot 2$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "(-3) \\cdot (-4)",
+      "q": "Which sign does the result get?",
+      "opts": [
+        "Plus – two minuses cancel",
+        "Minus – minus stays minus"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "term": "5x^2 + 3x - 2x^2 + 7x",
+      "q": "What do you do here?",
+      "opts": [
+        "Combine like terms",
+        "Add everything into one term",
+        "Expand"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{6}{8}",
+      "q": "How do you simplify the fraction?",
+      "opts": [
+        "Divide top and bottom by 2",
+        "Subtract 2 from top and bottom",
+        "Multiply top and bottom by 2"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{3}{4} : \\frac{5}{7}",
+      "q": "What is the first step?",
+      "opts": [
+        "Multiply by the reciprocal of $\\frac{5}{7}$",
+        "First find a common denominator",
+        "Cross-add"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{3x}{7} + \\frac{2x}{7}",
+      "q": "How do you add the fractions?",
+      "opts": [
+        "Add the tops, keep the bottom",
+        "Add tops and bottoms",
+        "Cancel the 7",
+        "Expand to the denominator 49"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{1}{3} + \\frac{1}{4}",
+      "q": "How do you add the fractions?",
+      "opts": [
+        "First find a common denominator",
+        "Add tops and add bottoms",
+        "Multiply tops and multiply bottoms"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{2}{3} \\cdot \\frac{4}{5}",
+      "q": "How do you multiply the fractions?",
+      "opts": [
+        "Multiply tops and multiply bottoms",
+        "First find a common denominator",
+        "Multiply by the reciprocal"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "term": "\\frac{4a}{9} \\cdot \\frac{3}{2a}",
+      "q": "What is the smartest first step?",
+      "opts": [
+        "Cancel across",
+        "Find a common denominator",
+        "Flip the second fraction"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "x^5 \\cdot x^3",
+      "q": "How do you combine this?",
+      "opts": [
+        "Add the exponents",
+        "Multiply the exponents",
+        "Add bases and exponents"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "\\frac{y^9}{y^4}",
+      "q": "How do you simplify the fraction?",
+      "opts": [
+        "Subtract the exponents",
+        "Divide the exponents",
+        "Cancel the $y$s"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "(x^2)^3",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "Multiply the exponents",
+        "Add the exponents",
+        "Raise one exponent to the other"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "2^4 \\cdot 2^3",
+      "q": "How do you combine this?",
+      "opts": [
+        "Add the exponents",
+        "Multiply the bases",
+        "Multiply the exponents"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "term": "(5a^3b^2)^0",
+      "q": "What do you know about the value straight away?",
+      "opts": [
+        "It is 1",
+        "It is 0",
+        "It is 5"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "term": "\\sqrt{2} \\cdot \\sqrt{8}",
+      "q": "How do you combine this?",
+      "opts": [
+        "Write under one root",
+        "Add the numbers under the root",
+        "Not at all – different roots"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "term": "4\\sqrt{5} + 3\\sqrt{5}",
+      "q": "How do you combine this?",
+      "opts": [
+        "Like terms: add the numbers in front",
+        "Add the numbers under the root",
+        "Write under one root"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "term": "\\sqrt{9x^2}",
+      "q": "How do you simplify this? ($x \\ge 0$)",
+      "opts": [
+        "Take the root of each factor",
+        "Not at all – there is a product under it",
+        "Divide by 2"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "easy",
+      "term": "\\frac{\\sqrt{50}}{\\sqrt{2}}",
+      "q": "How do you combine this?",
+      "opts": [
+        "Write under one root and divide",
+        "Square top and bottom",
+        "Not at all – different roots"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "term": "(x + 3)^2",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "1st binomial formula",
+        "Square each term separately",
+        "3rd binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "term": "(x - 4)^2",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "2nd binomial formula",
+        "Square each term separately",
+        "1st binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "term": "(x + 2)(x - 2)",
+      "q": "Which shortcut saves you expanding?",
+      "opts": [
+        "3rd binomial formula",
+        "1st binomial formula",
+        "2nd binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "term": "(3a + 4b)^2",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "1st binomial formula",
+        "Square each term separately",
+        "2nd binomial formula"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "easy",
+      "q": "In which term does <b>multiplication come before addition</b>?",
+      "opts": [
+        "$2 + 3 \\cdot 4$",
+        "$(2 + 3) \\cdot 4$",
+        "$2 \\cdot 3 \\cdot 4$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "easy",
+      "q": "Which fractions can you add <b>straight away</b>?",
+      "opts": [
+        "$\\frac{1}{5} + \\frac{3}{5}$",
+        "$\\frac{1}{5} + \\frac{3}{4}$",
+        "$\\frac{1}{2} + \\frac{1}{3}$"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "easy",
+      "q": "Which term does the <b>3rd binomial formula</b> help with?",
+      "opts": [
+        "$(x + 4)(x - 4)$",
+        "$(x + 4)^2$",
+        "$(x - 4)^2$",
+        "$(x + 4)(y - 4)$"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "easy",
+      "q": "Where may you <b>add</b> the exponents?",
+      "opts": [
+        "$x^2 \\cdot x^5$",
+        "$x^2 + x^5$",
+        "$x^2 \\cdot y^5$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "term": "20 - 8 : 4",
+      "q": "What do you work out first?",
+      "opts": [
+        "$8 : 4$",
+        "$20 - 8$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "term": "18 : 3 \\cdot 2",
+      "q": "What do you work out first?",
+      "opts": [
+        "$18 : 3$",
+        "$3 \\cdot 2$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "term": "5 + (6 - 2)^2",
+      "q": "What do you work out first?",
+      "opts": [
+        "$6 - 2$",
+        "$2^2$",
+        "$5 + 6$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "term": "7x - (3x - 8)",
+      "q": "What do you watch out for when dropping the bracket?",
+      "opts": [
+        "Every sign in the bracket flips",
+        "Only the first sign flips",
+        "Nothing – just drop the bracket"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "medium",
+      "q": "Which term is <b>undefined</b>?",
+      "opts": [
+        "$\\frac{5}{0}$",
+        "$\\frac{0}{5}$",
+        "$0 \\cdot 5$",
+        "$5 - 5$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{12x}{18x}",
+      "q": "What do you cancel by?",
+      "opts": [
+        "$6x$",
+        "$12$",
+        "$18x$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{2}{x} + \\frac{5}{x + 1}",
+      "q": "What is the first step?",
+      "opts": [
+        "Rewrite over $x(x + 1)$",
+        "Add tops and add bottoms",
+        "Cancel the $x$s"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{\\;\\frac{a}{b}\\;}{\\frac{c}{d}}",
+      "q": "How do you turn this into a multiplication?",
+      "opts": [
+        "Multiply by the reciprocal of $\\frac{c}{d}$",
+        "Multiply tops and multiply bottoms",
+        "Cancel $b$ and $c$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "3 : \\frac{1}{2}",
+      "q": "What is the first step?",
+      "opts": [
+        "Multiply by the reciprocal $2$",
+        "Divide 3 by 2",
+        "Multiply by $\\frac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{x}{4} \\cdot \\frac{3}{y}",
+      "q": "How do you multiply the fractions?",
+      "opts": [
+        "Multiply tops and multiply bottoms",
+        "First find a common denominator",
+        "Multiply by the reciprocal"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "medium",
+      "term": "\\frac{4x + 6}{2}",
+      "q": "How do you divide by 2?",
+      "opts": [
+        "Divide each term by 2",
+        "Divide only $4x$ by 2",
+        "Divide only the 6 by 2"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "4^6 \\cdot 25^6",
+      "q": "How do you combine this cleverly?",
+      "opts": [
+        "Multiply the bases, keep the exponent",
+        "Add the bases, keep the exponent",
+        "Add the exponents"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "\\frac{18^4}{6^4}",
+      "q": "How do you combine this cleverly?",
+      "opts": [
+        "Write as one fraction to the power 4",
+        "Subtract the exponents",
+        "Subtract the bases"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "(a^3)^4 \\cdot a^2",
+      "q": "What do you do with the bracket first?",
+      "opts": [
+        "Multiply the exponents",
+        "Add the exponents",
+        "Move $a^2$ into the bracket"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "2^x \\cdot 8",
+      "q": "How does this become a single power?",
+      "opts": [
+        "Write 8 as $2^3$",
+        "Multiply the bases",
+        "Add 8 to the exponent"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "a^2 \\cdot a^{-5}",
+      "q": "How do you combine this?",
+      "opts": [
+        "Add the exponents – minus included",
+        "Drop the negative exponent",
+        "Multiply the exponents"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "\\frac{1}{x^{-3}}",
+      "q": "How do you get rid of the negative exponent?",
+      "opts": [
+        "Move the power up, exponent turns positive",
+        "Move the minus in front of the fraction",
+        "Just drop the exponent"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "term": "x^4 \\cdot y^4",
+      "q": "How do you combine this?",
+      "opts": [
+        "Multiply the bases, keep the exponent",
+        "Add the exponents",
+        "Not at all – different bases"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt{50}",
+      "q": "How do you simplify the root?",
+      "opts": [
+        "Split into a square number times the rest",
+        "Split into a sum",
+        "Divide by 2"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt{\\frac{16}{81}}",
+      "q": "How do you simplify this?",
+      "opts": [
+        "Root of top and bottom separately",
+        "Cancel the fraction first",
+        "Take the reciprocal"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt{3} \\cdot \\sqrt{12}",
+      "q": "How do you combine this?",
+      "opts": [
+        "Write under one root",
+        "Add the numbers under the root",
+        "Not at all – different roots"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt{\\sqrt{16}}",
+      "q": "How does this become a single root?",
+      "opts": [
+        "Multiply the root indices",
+        "Add the root indices",
+        "Not at all"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "term": "\\sqrt[3]{x^2}",
+      "q": "Which exponent does the power form have?",
+      "opts": [
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{2}$",
+        "$2 - 3$"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "(2x + y)^2",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "1st binomial formula",
+        "Square each term separately",
+        "3rd binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "(3a - 2b)^2",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "2nd binomial formula",
+        "Square each term separately",
+        "3rd binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "(5 - a)(5 + a)",
+      "q": "Which shortcut saves you expanding?",
+      "opts": [
+        "3rd binomial formula",
+        "2nd binomial formula",
+        "1st binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "x^2 - 12x + 36",
+      "q": "How do you write this as a square?",
+      "opts": [
+        "2nd binomial formula in reverse",
+        "3rd binomial formula in reverse",
+        "Factor out $x$"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "term": "x^2 + 6x + 9",
+      "q": "How do you write this as a square?",
+      "opts": [
+        "1st binomial formula in reverse",
+        "3rd binomial formula in reverse",
+        "Factor out $x$"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "medium",
+      "q": "Which term can <b>no</b> power law combine?",
+      "opts": [
+        "$x^2 + x^3$",
+        "$x^2 \\cdot x^3$",
+        "$(x^2)^3$",
+        "$x^3 : x^2$"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "medium",
+      "q": "Which roots can you combine into <b>one</b>?",
+      "opts": [
+        "$\\sqrt{3} \\cdot \\sqrt{5}$",
+        "$\\sqrt{3} + \\sqrt{5}$",
+        "$\\sqrt{3} - \\sqrt{5}$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "term": "-3^2",
+      "q": "What do you work out first?",
+      "opts": [
+        "$3^2$ – the minus comes after",
+        "$(-3)$ squared"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "term": "2 + 3 \\cdot (8 - 6)^2",
+      "q": "What do you work out first?",
+      "opts": [
+        "$8 - 6$",
+        "$3 \\cdot 8$",
+        "$2 + 3$"
+      ]
+    },
+    {
+      "topic": "rechenregeln",
+      "level": "hard",
+      "term": "10 - 4 - 3",
+      "q": "What do you work out first?",
+      "opts": [
+        "$10 - 4$",
+        "$4 - 3$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "term": "\\frac{3 + x}{3}",
+      "q": "Can you cancel the 3?",
+      "opts": [
+        "No – the top is a sum",
+        "Yes – 3 is on top and bottom"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "term": "\\frac{1}{x} + \\frac{1}{y}",
+      "q": "What is the first step?",
+      "opts": [
+        "Rewrite over $xy$",
+        "Add tops and add bottoms",
+        "Cancel $x$ and $y$"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\frac{x^3 \\cdot x^4}{x^2}",
+      "q": "How do you simplify the fraction?",
+      "opts": [
+        "Add on top, then subtract",
+        "Multiply all the exponents",
+        "Cross out the $x$s"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\frac{a^5 \\cdot b^3}{a^2}",
+      "q": "How do you simplify the fraction?",
+      "opts": [
+        "Subtract exponents for $a$ only",
+        "Subtract all the exponents",
+        "Divide $b^3$ by $a^2$"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\frac{a^{-2} \\cdot b^3}{a^4}",
+      "q": "How do you simplify the fraction?",
+      "opts": [
+        "For $a$: $-2 - 4$",
+        "Cancel $a^{-2}$ against $a^4$",
+        "Move the minus in front"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "3^n + 3^n + 3^n",
+      "q": "How do you combine this?",
+      "opts": [
+        "Factor out $3^n$",
+        "Add the exponents",
+        "Add the bases"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "x^n \\cdot x^{n+1}",
+      "q": "How do you combine this?",
+      "opts": [
+        "Add the exponents",
+        "Multiply the exponents",
+        "Not at all – $n$ is unknown"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "2^3 \\cdot 3^2",
+      "q": "Which power law helps?",
+      "opts": [
+        "None – base and exponent differ",
+        "Add the exponents",
+        "Multiply the bases, keep the exponent"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\left(\\frac{2}{3}\\right)^{-1}",
+      "q": "How do you get rid of the negative exponent?",
+      "opts": [
+        "Take the reciprocal",
+        "Put a minus in front",
+        "Multiply top and bottom by $-1$"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "x^2 + x^3",
+      "q": "How do you combine this?",
+      "opts": [
+        "Not at all – it is a sum",
+        "Add the exponents",
+        "Multiply the exponents"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "4^5 \\cdot 25^5",
+      "q": "How do you combine this cleverly?",
+      "opts": [
+        "Multiply the bases, keep the exponent",
+        "Add the exponents",
+        "Work out both powers first"
+      ]
+    },
+    {
+      "topic": "potenzen",
+      "level": "hard",
+      "term": "\\left(x^{\\frac{1}{2}}\\right)^4",
+      "q": "How do you remove the bracket?",
+      "opts": [
+        "Multiply the exponents",
+        "Add the exponents",
+        "Drop the fraction in the exponent"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{x^2 + 16}",
+      "q": "Can you take the roots separately?",
+      "opts": [
+        "No – not from a sum",
+        "Yes – from $x^2$ and $16$ separately"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{9 + 16}",
+      "q": "What is the first step?",
+      "opts": [
+        "Work out $9 + 16$ first",
+        "Take $\\sqrt{9}$ and $\\sqrt{16}$ separately"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "x^{\\frac{3}{4}} \\cdot \\sqrt[4]{x}",
+      "q": "How do you bring both into one form?",
+      "opts": [
+        "Write the root as a power",
+        "Cancel the 4",
+        "Multiply both by 4"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{\\sqrt[3]{x}}",
+      "q": "How does this become a single root?",
+      "opts": [
+        "Multiply the root indices",
+        "Add the root indices",
+        "Not at all"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{2a} \\cdot \\sqrt{8a}",
+      "q": "How do you combine this?",
+      "opts": [
+        "Write under one root",
+        "Combine only the numbers",
+        "Not at all – variables under the root"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\sqrt{x} \\cdot x^2",
+      "q": "What is the first step?",
+      "opts": [
+        "Write the root as a power",
+        "Drop the root",
+        "Multiply the exponents"
+      ]
+    },
+    {
+      "topic": "wurzeln",
+      "level": "hard",
+      "term": "\\frac{\\sqrt{12x^3}}{\\sqrt{3x}}",
+      "q": "How do you combine this?",
+      "opts": [
+        "Write under one root and cancel",
+        "Divide only the numbers",
+        "Not at all – variables under the root"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "(-a - b)^2",
+      "q": "Which formula fits?",
+      "opts": [
+        "1st binomial formula",
+        "2nd binomial formula",
+        "3rd binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "(-x + 6)^2",
+      "q": "Which formula fits?",
+      "opts": [
+        "2nd binomial formula",
+        "1st binomial formula",
+        "3rd binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "(x + 3)(x + 3)",
+      "q": "Which formula fits?",
+      "opts": [
+        "1st binomial formula",
+        "3rd binomial formula",
+        "2nd binomial formula"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "x^2 - 49",
+      "q": "How do you write this as a product?",
+      "opts": [
+        "3rd binomial formula in reverse",
+        "2nd binomial formula in reverse",
+        "Not at all"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "4x^2 + 4x + 1",
+      "q": "How do you write this as a square?",
+      "opts": [
+        "1st binomial formula in reverse",
+        "3rd binomial formula in reverse",
+        "Factor out $x$"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "term": "(x + 3)^2 = x^2 + 9",
+      "q": "What is wrong here?",
+      "opts": [
+        "The middle term is missing",
+        "It should be $x^2 - 9$",
+        "Nothing, it is correct"
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "hard",
+      "q": "Which term can <b>no</b> binomial formula rewrite?",
+      "opts": [
+        "$x^2 + 4$",
+        "$x^2 - 4$",
+        "$x^2 + 4x + 4$",
+        "$x^2 - 4x + 4$"
+      ]
+    },
+    {
+      "topic": "brueche",
+      "level": "hard",
+      "q": "Which term must you <b>not</b> cancel?",
+      "opts": [
+        "$\\frac{x + 4}{4}$",
+        "$\\frac{4x}{4}$",
+        "$\\frac{4(x + 1)}{4}$"
+      ]
+    }
+  ]
+}

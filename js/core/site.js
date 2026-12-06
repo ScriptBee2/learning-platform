@@ -13,7 +13,7 @@ export function siteUrl(path) {
 
 export async function fetchJson(path) {
   const url = siteUrl(path);
-  const response = await fetch(url);
+  const response = await fetch(url, { cache: "no-cache" });   // Inhalte ändern sich oft: immer nachfragen (sonst 304)
   if (!response.ok) throw new HttpError(url, response.status);
   return response.json();
 }

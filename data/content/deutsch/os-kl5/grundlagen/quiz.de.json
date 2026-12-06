@@ -1,0 +1,1432 @@
+{
+  "fragen": [
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Der <b><u>Hund</u></b> bellt laut.",
+      "opts": [
+        "Nomen",
+        "Artikel",
+        "Adjektiv",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Die Katze <b><u>schläft</u></b> auf dem Sofa.",
+      "opts": [
+        "Verb",
+        "Artikel",
+        "Nomen",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Das Auto ist <b><u>rot</u></b>.",
+      "opts": [
+        "Adjektiv",
+        "Nomen",
+        "Artikel",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Die</u></b> Sonne scheint.",
+      "opts": [
+        "Artikel",
+        "Nomen",
+        "Verb",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Mein <b><u>Bruder</u></b> spielt Fußball.",
+      "opts": [
+        "Nomen",
+        "Verb",
+        "Adjektiv",
+        "Artikel"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Wir <b><u>lachen</u></b> über den Witz.",
+      "opts": [
+        "Verb",
+        "Artikel",
+        "Nomen",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Der Kuchen ist sehr <b><u>lecker</u></b>.",
+      "opts": [
+        "Adjektiv",
+        "Artikel",
+        "Nomen",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Ein</u></b> Vogel singt im Baum.",
+      "opts": [
+        "Artikel",
+        "Verb",
+        "Nomen",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Lena <b><u>schreibt</u></b> einen Brief.",
+      "opts": [
+        "Verb",
+        "Nomen",
+        "Artikel",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Der <b><u>Apfel</u></b> liegt im Korb.",
+      "opts": [
+        "Nomen",
+        "Artikel",
+        "Adjektiv",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Das Wasser ist <b><u>kalt</u></b>.",
+      "opts": [
+        "Adjektiv",
+        "Nomen",
+        "Artikel",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Ich lese <b><u>das</u></b> Buch.",
+      "opts": [
+        "Artikel",
+        "Nomen",
+        "Adjektiv",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Die Kinder <b><u>rennen</u></b> über den Hof.",
+      "opts": [
+        "Verb",
+        "Nomen",
+        "Adjektiv",
+        "Artikel"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Der Elefant ist <b><u>groß</u></b>.",
+      "opts": [
+        "Adjektiv",
+        "Nomen",
+        "Artikel",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart ist das markierte Wort?<br>Die <b><u>Schule</u></b> beginnt um acht.",
+      "opts": [
+        "Nomen",
+        "Artikel",
+        "Verb",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Er</u></b> wohnt in Berlin.",
+      "opts": [
+        "Pronomen",
+        "Adjektiv",
+        "Nomen",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Das Buch liegt <b><u>auf</u></b> dem Tisch.",
+      "opts": [
+        "Präposition",
+        "Artikel",
+        "Verb",
+        "Nomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Gib <b><u>mir</u></b> bitte den Ball.",
+      "opts": [
+        "Pronomen",
+        "Adjektiv",
+        "Nomen",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Die Katze sitzt <b><u>unter</u></b> dem Stuhl.",
+      "opts": [
+        "Präposition",
+        "Adjektiv",
+        "Nomen",
+        "Pronomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Wir</u></b> gehen morgen ins Kino.",
+      "opts": [
+        "Pronomen",
+        "Adjektiv",
+        "Nomen",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Wir fahren <b><u>mit</u></b> dem Bus.",
+      "opts": [
+        "Präposition",
+        "Adjektiv",
+        "Pronomen",
+        "Verb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Der <b><u>kleine</u></b> Hund wedelt.",
+      "opts": [
+        "Adjektiv",
+        "Artikel",
+        "Verb",
+        "Pronomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Tim <b><u>hat</u></b> einen Hamster.",
+      "opts": [
+        "Verb",
+        "Pronomen",
+        "Adjektiv",
+        "Nomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Sie</u></b> malt ein Bild.",
+      "opts": [
+        "Pronomen",
+        "Adjektiv",
+        "Nomen",
+        "Präposition"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Der Ball rollt <b><u>hinter</u></b> das Tor.",
+      "opts": [
+        "Präposition",
+        "Adjektiv",
+        "Artikel",
+        "Nomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Die <b><u>Freude</u></b> war groß.",
+      "opts": [
+        "Nomen",
+        "Präposition",
+        "Pronomen",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Nach der Schule <b><u>essen</u></b> wir.",
+      "opts": [
+        "Verb",
+        "Pronomen",
+        "Nomen",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Kommst <b><u>du</u></b> mit?",
+      "opts": [
+        "Pronomen",
+        "Nomen",
+        "Verb",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Ich warte <b><u>vor</u></b> der Tür.",
+      "opts": [
+        "Präposition",
+        "Verb",
+        "Nomen",
+        "Artikel"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welche Wortart ist das markierte Wort?<br>Die Blumen sind <b><u>bunt</u></b>.",
+      "opts": [
+        "Adjektiv",
+        "Pronomen",
+        "Artikel",
+        "Präposition"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Heute</u></b> regnet es.",
+      "opts": [
+        "Adverb",
+        "Adjektiv",
+        "Pronomen",
+        "Präposition"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Wir spielen <b><u>oft</u></b> Karten.",
+      "opts": [
+        "Adverb",
+        "Artikel",
+        "Nomen",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Das <b><u>Laufen</u></b> macht Spaß.",
+      "opts": [
+        "Nomen",
+        "Artikel",
+        "Verb",
+        "Pronomen"
+      ],
+      "tip": "Steht ein Artikel davor? Dann ist es ein Nomen – auch wenn es nach Tunwort klingt."
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Ich warte <b><u>hier</u></b>.",
+      "opts": [
+        "Adverb",
+        "Nomen",
+        "Verb",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Beim <b><u>Schwimmen</u></b> friere ich.",
+      "opts": [
+        "Nomen",
+        "Präposition",
+        "Adverb",
+        "Artikel"
+      ],
+      "tip": "Steht ein Artikel davor? Dann ist es ein Nomen – auch wenn es nach Tunwort klingt."
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Gestern</u></b> war ich krank.",
+      "opts": [
+        "Adverb",
+        "Verb",
+        "Adjektiv",
+        "Pronomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Etwas <b><u>Schönes</u></b> ist passiert.",
+      "opts": [
+        "Nomen",
+        "Adverb",
+        "Präposition",
+        "Verb"
+      ],
+      "tip": "Steht ein Artikel davor? Dann ist es ein Nomen – auch wenn es nach Tunwort klingt."
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Er kommt <b><u>bald</u></b> zurück.",
+      "opts": [
+        "Adverb",
+        "Adjektiv",
+        "Präposition",
+        "Pronomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Das Spiel <b><u>war</u></b> spannend.",
+      "opts": [
+        "Verb",
+        "Adjektiv",
+        "Nomen",
+        "Adverb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Dort</u></b> steht ein Baum.",
+      "opts": [
+        "Adverb",
+        "Präposition",
+        "Adjektiv",
+        "Artikel"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Wir treffen uns <b><u>nach</u></b> der Schule.",
+      "opts": [
+        "Präposition",
+        "Verb",
+        "Nomen",
+        "Pronomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Das gehört <b><u>ihm</u></b>.",
+      "opts": [
+        "Pronomen",
+        "Präposition",
+        "Adverb",
+        "Artikel"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br><b><u>Ihr</u></b> kommt zu spät.",
+      "opts": [
+        "Pronomen",
+        "Nomen",
+        "Verb",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Das <b><u>Gute</u></b> daran: Es ist schon Freitag.",
+      "opts": [
+        "Nomen",
+        "Artikel",
+        "Pronomen",
+        "Präposition"
+      ],
+      "tip": "Steht ein Artikel davor? Dann ist es ein Nomen – auch wenn es nach Tunwort klingt."
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart ist das markierte Wort?<br>Wir bleiben <b><u>zu</u></b> Hause.",
+      "opts": [
+        "Präposition",
+        "Verb",
+        "Nomen",
+        "Pronomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Wie nennt man ein <b>Tunwort</b>?",
+      "opts": [
+        "Verb",
+        "Nomen",
+        "Adjektiv",
+        "Artikel"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Wie nennt man ein <b>Namenwort</b>?",
+      "opts": [
+        "Nomen",
+        "Verb",
+        "Pronomen",
+        "Adverb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Wie nennt man ein <b>Wiewort</b>?",
+      "opts": [
+        "Adjektiv",
+        "Adverb",
+        "Verb",
+        "Artikel"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welche Wortart schreibt man immer <b>groß</b>?",
+      "opts": [
+        "Nomen",
+        "Verb",
+        "Adjektiv",
+        "Präposition"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welches Wort ist ein <b>Nomen</b>?",
+      "opts": [
+        "Tisch",
+        "laufen",
+        "schön",
+        "unter"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welches Wort ist ein <b>Verb</b>?",
+      "opts": [
+        "springen",
+        "Sprung",
+        "sportlich",
+        "hier"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "Welches Wort ist ein <b>Adjektiv</b>?",
+      "opts": [
+        "fröhlich",
+        "Freude",
+        "freuen",
+        "mit"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Wie nennt man ein <b>Fürwort</b>?",
+      "opts": [
+        "Pronomen",
+        "Präposition",
+        "Artikel",
+        "Adverb"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Wie nennt man ein <b>Verhältniswort</b>?",
+      "opts": [
+        "Präposition",
+        "Pronomen",
+        "Adverb",
+        "Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welches Wort ist eine <b>Präposition</b>?",
+      "opts": [
+        "neben",
+        "neu",
+        "Nebel",
+        "nehmen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welches Wort ist ein <b>Pronomen</b>?",
+      "opts": [
+        "ihr",
+        "Igel",
+        "irren",
+        "immer"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Welches Adjektiv ist <b>gesteigert</b>?",
+      "opts": [
+        "schneller",
+        "schnell",
+        "Schnelligkeit",
+        "beschleunigen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "Wofür steht ein <b>Pronomen</b>?",
+      "opts": [
+        "Für ein Nomen",
+        "Für ein Verb",
+        "Für einen ganzen Satz",
+        "Für ein Adjektiv"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Wie nennt man ein <b>Umstandswort</b>?",
+      "opts": [
+        "Adverb",
+        "Adjektiv",
+        "Präposition",
+        "Pronomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welches Wort ist ein <b>Adverb</b>?",
+      "opts": [
+        "morgen",
+        "Morgen",
+        "Morgenrot",
+        "morgendlich"
+      ],
+      "tip": "Ein Adverb sagt, wann, wo, wie oder warum etwas geschieht."
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Welche Wortart verändert ihre Form <b>nie</b>?",
+      "opts": [
+        "Präposition",
+        "Verb",
+        "Adjektiv",
+        "Nomen"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "Woran erkennst du ein Nomen, das aus einem Verb gemacht wurde?",
+      "opts": [
+        "Ein Artikel steht davor",
+        "Es endet auf -en",
+        "Es steht am Satzanfang",
+        "Es ist kurz"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Welches Wort gehört zur Wortfamilie <b>fahr</b>?",
+      "opts": [
+        "Abfahrt",
+        "Farbe",
+        "Fahne",
+        "Pfarrer"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Was ist der Wortstamm von <b>fahrbar</b>?",
+      "opts": [
+        "fahr",
+        "bau",
+        "lauf",
+        "koch"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>fahr</b>?",
+      "opts": [
+        "Farbe",
+        "Abfahrt",
+        "fahrbar",
+        "Fahrer"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Welches Wort gehört zur Wortfamilie <b>spiel</b>?",
+      "opts": [
+        "Spieler",
+        "spitz",
+        "Spiegel",
+        "Speise"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Was ist der Wortstamm von <b>verspielt</b>?",
+      "opts": [
+        "spiel",
+        "schreib",
+        "koch",
+        "les"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>spiel</b>?",
+      "opts": [
+        "Spiegel",
+        "Spielplatz",
+        "verspielt",
+        "spielen"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Welches Wort gehört zur Wortfamilie <b>lauf</b>?",
+      "opts": [
+        "Ablauf",
+        "laut",
+        "Laub",
+        "Lauch"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Was ist der Wortstamm von <b>Ablauf</b>?",
+      "opts": [
+        "lauf",
+        "bau",
+        "schreib",
+        "trink"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>lauf</b>?",
+      "opts": [
+        "Laub",
+        "läuft",
+        "Ablauf",
+        "Läufer"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Welches Wort gehört zur Wortfamilie <b>schreib</b>?",
+      "opts": [
+        "Schreiber",
+        "Schrei",
+        "Scheibe",
+        "schreien"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Was ist der Wortstamm von <b>Schreibheft</b>?",
+      "opts": [
+        "schreib",
+        "trink",
+        "fahr",
+        "bau"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>schreib</b>?",
+      "opts": [
+        "schreien",
+        "Schreibtisch",
+        "aufschreiben",
+        "Schreibheft"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Welches Wort gehört zur Wortfamilie <b>les</b>?",
+      "opts": [
+        "vorlesen",
+        "Lasso",
+        "Leiste",
+        "leise"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Was ist der Wortstamm von <b>Lesebuch</b>?",
+      "opts": [
+        "les",
+        "lauf",
+        "fahr",
+        "schreib"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>les</b>?",
+      "opts": [
+        "leise",
+        "Lesung",
+        "vorlesen",
+        "lesbar"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört zur Wortfamilie <b>sing</b>?",
+      "opts": [
+        "Gesang",
+        "Sinn",
+        "Ring",
+        "sinken"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Was ist der Wortstamm von <b>mitsingen</b>?",
+      "opts": [
+        "sing",
+        "les",
+        "trink",
+        "koch"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>sing</b>?",
+      "opts": [
+        "sinken",
+        "mitsingen",
+        "Gesang",
+        "Sänger"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört zur Wortfamilie <b>trink</b>?",
+      "opts": [
+        "austrinken",
+        "Tinte",
+        "Trick",
+        "Zink"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Was ist der Wortstamm von <b>austrinken</b>?",
+      "opts": [
+        "trink",
+        "schreib",
+        "sing",
+        "bau"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>trink</b>?",
+      "opts": [
+        "Trick",
+        "austrinken",
+        "Trinkflasche",
+        "trinkbar"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört zur Wortfamilie <b>bau</b>?",
+      "opts": [
+        "Bauer",
+        "Bauch",
+        "blau",
+        "Baum"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Was ist der Wortstamm von <b>Baustelle</b>?",
+      "opts": [
+        "bau",
+        "wohn",
+        "les",
+        "sing"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>bau</b>?",
+      "opts": [
+        "Bauch",
+        "Bauer",
+        "bauen",
+        "Baustelle"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört zur Wortfamilie <b>koch</b>?",
+      "opts": [
+        "gekocht",
+        "Koffer",
+        "Knochen",
+        "Kuchen"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Was ist der Wortstamm von <b>gekocht</b>?",
+      "opts": [
+        "koch",
+        "lauf",
+        "fahr",
+        "schreib"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>koch</b>?",
+      "opts": [
+        "Knochen",
+        "kochen",
+        "gekocht",
+        "Koch"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort gehört zur Wortfamilie <b>wohn</b>?",
+      "opts": [
+        "wohnen",
+        "wohl",
+        "Lohn",
+        "Mohn"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Was ist der Wortstamm von <b>Wohnung</b>?",
+      "opts": [
+        "wohn",
+        "schreib",
+        "fahr",
+        "koch"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welches Wort gehört <b>nicht</b> zur Wortfamilie <b>wohn</b>?",
+      "opts": [
+        "Lohn",
+        "Wohnzimmer",
+        "Bewohner",
+        "wohnen"
+      ],
+      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Was ist der <b>Wortstamm</b>?",
+      "opts": [
+        "Der Kern eines Wortes",
+        "Der erste Buchstabe",
+        "Die Endung",
+        "Die Vorsilbe"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Was ist eine <b>Wortfamilie</b>?",
+      "opts": [
+        "Wörter mit dem gleichen Stamm",
+        "Wörter mit dem gleichen Anfangsbuchstaben",
+        "Wörter, die sich reimen",
+        "Wörter derselben Wortart"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Welcher Teil von <b>ver-spiel-t</b> ist die Vorsilbe?",
+      "opts": [
+        "ver",
+        "spiel",
+        "t",
+        "verspiel"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welcher Teil von <b>Fahr-er</b> ist die Nachsilbe?",
+      "opts": [
+        "er",
+        "Fahr",
+        "Fahre",
+        "r"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort hat eine <b>Vorsilbe</b>?",
+      "opts": [
+        "abfahren",
+        "fahren",
+        "Fahrer",
+        "fahrbar"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welches Wort hat eine <b>Nachsilbe</b>?",
+      "opts": [
+        "Freundschaft",
+        "Freund",
+        "Feind",
+        "frei"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welche Form ist richtig? <b>fahren – er …</b>",
+      "opts": [
+        "fährt",
+        "fahrt",
+        "fährd",
+        "fuhrt"
+      ],
+      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welche Form ist richtig? <b>laufen – sie …</b>",
+      "opts": [
+        "läuft",
+        "lauft",
+        "leuft",
+        "liefft"
+      ],
+      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welche Form ist richtig? <b>singen – gestern …</b>",
+      "opts": [
+        "sang",
+        "singte",
+        "sung",
+        "sangte"
+      ],
+      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welche Form ist richtig? <b>trinken – wir haben …</b>",
+      "opts": [
+        "getrunken",
+        "getrinkt",
+        "getrankt",
+        "trinkt"
+      ],
+      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welche Form ist richtig? <b>schreiben – ich …</b>",
+      "opts": [
+        "schrieb",
+        "schreibte",
+        "schrub",
+        "schreibt"
+      ],
+      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welche Form ist richtig? <b>lesen – du …</b>",
+      "opts": [
+        "liest",
+        "lest",
+        "liesst",
+        "lässt"
+      ],
+      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Welche Form ist richtig? <b>helfen – er …</b>",
+      "opts": [
+        "hilft",
+        "helft",
+        "hälft",
+        "hulf"
+      ],
+      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Welche Form ist richtig? <b>geben – sie …</b>",
+      "opts": [
+        "gibt",
+        "gebt",
+        "gäbt",
+        "gib"
+      ],
+      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Bäume",
+        "Beume"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Baum</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Hände",
+        "Hende"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Hand</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Mäuse",
+        "Meuse"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Maus</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "länger",
+        "lenger"
+      ],
+      "tip": "Denk an das verwandte Wort <b>lang</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Räuber",
+        "Reuber"
+      ],
+      "tip": "Denk an das verwandte Wort <b>rauben</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Gesänge",
+        "Gesenge"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Gesang</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "färben",
+        "ferben"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Farbe</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Gehäuse",
+        "Geheuse"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Haus</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Blätter",
+        "Bletter"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Blatt</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Träume",
+        "Treume"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Traum</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Gläser",
+        "Gleser"
+      ],
+      "tip": "Denk an das verwandte Wort <b>Glas</b>."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Leute",
+        "Läute"
+      ],
+      "tip": "Gibt es ein verwandtes Wort mit a oder au? Wenn nicht, schreibt man e oder eu."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Bett",
+        "Bätt"
+      ],
+      "tip": "Gibt es ein verwandtes Wort mit a oder au? Wenn nicht, schreibt man e oder eu."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Wie schreibt man richtig?",
+      "opts": [
+        "Freude",
+        "Fräude"
+      ],
+      "tip": "Gibt es ein verwandtes Wort mit a oder au? Wenn nicht, schreibt man e oder eu."
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>Wald</b> und <b>Gewalt</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>Lied</b> und <b>Lid</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>Meer</b> und <b>mehr</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>Weise</b> und <b>Waise</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>Ende</b> und <b>Ente</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>Kraft</b> und <b>kräftig</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>Schule</b> und <b>Schüler</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>Haus</b> und <b>Gehäuse</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "Gehören <b>fahren</b> und <b>Gefährt</b> zur gleichen Wortfamilie?",
+      "opts": [
+        "Ja, sie haben den gleichen Stamm",
+        "Nein, sie klingen nur ähnlich"
+      ],
+      "a": 0,
+      "fixed": true
+    }
+  ]
+}
