@@ -3,7 +3,7 @@ import { panelHtml } from "../core/panel.js";
 
 export const PANEL = { title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
 
-// Karteikasten im Seitenmenü: füllt box (ein leeres Element) mit Karten-Reitern und der Kastenfront.
+// Karteikasten im Seitenmenü (nur die Reiter, ohne Dialog): füllt box (ein leeres Element) mit Karten-Reitern und der Kastenfront.
 // cards: [{ front, open, color? }]; color ist eine Akzentfarbe für setAccent, oder style(button) färbt selbst.
 export function fillCardBox(box, cards, t) {
   box.classList.add("card-box");
@@ -24,14 +24,49 @@ export function fillCardBox(box, cards, t) {
   }
 }
 
-function cardDialogHtml(t) {
+function cardDialogHtml(t, size) {
   return '<div class="overlay" id="cardOverlay" hidden>' +
-    '<div class="dialog bigcard" id="bigcard" role="dialog" aria-modal="true" aria-labelledby="cardTitle">' +
+    '<div class="dialog' + (size ? " dialog--" + size : "") + ' bigcard" id="bigcard" role="dialog" aria-modal="true" aria-labelledby="cardTitle">' +
       '<button type="button" class="close close--on-accent" id="cardClose" aria-label="' + t("common.close") + '">&times;</button>' +
       '<div class="bigcard__title" id="cardTitle"></div>' +
       '<div class="bigcard__body prose" id="cardBody"></div>' +
     "</div>" +
   "</div>";
+}
+
+// Lernkarten einer Seite: Karteikasten in box und der Dialog für die große Karte.
+// cards: [{ front, body, color?, style? }]
+//   body   HTML der Rückseite (fertig gebaut: aus JSON, aus Formeln oder von der Seite erzeugt)
+//   color  Akzentfarbe für setAccent, oder style(element) färbt Reiter und Dialog selbst (z. B. data-cat)
+// ctx: { t, size? }  size: Dialoggröße ("sm", "lg"), sonst Standard
+// Gibt { open(index), close } zurück; close schließt die offene Karte (für Seiten, die alle Dialoge schließen).
+export function createLernkarten(box, cards, { t, size }) {
+  const overlay = appendHtml(document.body, cardDialogHtml(t, size));
+  const dialog = overlay.querySelector("#bigcard");
+  const title = overlay.querySelector("#cardTitle");
+  const body = overlay.querySelector("#cardBody");
+  const closeButton = overlay.querySelector("#cardClose");
+
+  function open(index) {
+    const card = cards[index];
+    dialog.removeAttribute("style");
+    delete dialog.dataset.cat;
+    if (card.color) setAccent(dialog, card.color);
+    card.style?.(dialog);
+    title.textContent = card.front;
+    body.innerHTML = card.body;
+    overlay.hidden = false;
+    closeButton.focus();
+  }
+  function close() {
+    overlay.hidden = true;
+  }
+
+  fillCardBox(box, cards.map((card, index) => ({ front: card.front, color: card.color, style: card.style, open: () => open(index) })), t);
+  closeButton.addEventListener("click", close);
+  closeOnBackdrop(overlay, close);
+  closeOnEscape(overlay, close);
+  return { open, close };
 }
 
 function cardBodyHtml(card, t, math) {
@@ -53,29 +88,7 @@ function cardBodyHtml(card, t, math) {
 export function mount(slot, data, ctx) {
   const { t, sections, math } = ctx;
   const panel = appendHtml(slot, panelHtml(t, PANEL, '<div class="card-box"></div>'));
-  const overlay = appendHtml(document.body, cardDialogHtml(t));
-  const dialog = overlay.querySelector("#bigcard");
-  const title = overlay.querySelector("#cardTitle");
-  const body = overlay.querySelector("#cardBody");
-  const closeButton = overlay.querySelector("#cardClose");
-
   const accentOf = card => card.accent || sections.find(section => section.id === card.section).accent;
-
-  function open(card) {
-    setAccent(dialog, accentOf(card));
-    title.textContent = card.front;
-    body.innerHTML = cardBodyHtml(card, t, math);
-    overlay.hidden = false;
-    closeButton.focus();
-  }
-  function close() {
-    overlay.hidden = true;
-  }
-
-  fillCardBox(panel.querySelector(".card-box"), data.cards.map(card => ({ front: card.front, color: accentOf(card), open: () => open(card) })), t);
-
-  closeButton.addEventListener("click", close);
-  closeOnBackdrop(overlay, close);
-  closeOnEscape(overlay, close);
-  return { close };
+  const cards = data.cards.map(card => ({ front: card.front, color: accentOf(card), body: cardBodyHtml(card, t, math) }));
+  return createLernkarten(panel.querySelector(".card-box"), cards, { t });
 }

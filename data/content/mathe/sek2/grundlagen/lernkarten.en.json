@@ -1,17 +1,16 @@
 {
   "cards": [
     {
-      "front": "Order of operations",
+      "front": "Rules of arithmetic",
       "section": "rechenregeln",
-      "ordered": true,
-      "intro": "Work things out in this order:",
+      "intro": "First the order, then the signs:",
       "items": [
         {
           "label": "Brackets first",
           "tex": "(3 + 4) \\cdot 2 = 14"
         },
         {
-          "label": "Powers",
+          "label": "Powers before × ÷ + −",
           "tex": "2 + 3^2 = 2 + 9 = 11"
         },
         {
@@ -21,14 +20,7 @@
         {
           "label": "Equal rank from left to right",
           "tex": "12 \\div 4 \\cdot 3 = 9"
-        }
-      ]
-    },
-    {
-      "front": "Signs",
-      "section": "rechenregeln",
-      "accent": "cyan",
-      "items": [
+        },
         {
           "label": "Minus times minus gives plus",
           "tex": "(-3) \\cdot (-4) = +12"

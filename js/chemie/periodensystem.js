@@ -1,6 +1,6 @@
 import { runCustomPage } from "../page/custom.js";
 import { createQuiz } from "../engine/quiz.js";
-import { fillCardBox } from "../engine/lernkarten.js";
+import { createLernkarten } from "../engine/lernkarten.js";
 import { ELEMENTS, loadElementNames } from "./elements.js";
 
 async function startPeriodensystem({ session, modul, content, texts }) {
@@ -340,33 +340,9 @@ async function startPeriodensystem({ session, modul, content, texts }) {
     }
   ];
 
-  const cardOverlay = document.getElementById("cardOverlay");
-  const bigcard = document.getElementById("bigcard");
-  const cardTitle = document.getElementById("cardTitle");
-  const cardBody = document.getElementById("cardBody");
-  const cardClose = document.getElementById("cardClose");
-
-  function openCard(i) {
-    const c = FLASHCARDS[i];
-    bigcard.dataset.cat = c.cat;
-    cardTitle.textContent = c.front;
-    cardBody.innerHTML = c.back;
-    cardOverlay.hidden = false;
-    cardClose.focus();
-  }
-  function closeCard() { cardOverlay.hidden = true; }
-
-  fillCardBox(document.getElementById("cards"), FLASHCARDS.map((c, i) => ({
-    front: c.front, style: button => { button.dataset.cat = c.cat; }, open: () => openCard(i)
-  })), session.t);
-
-  cardClose.addEventListener("click", closeCard);
-  cardOverlay.addEventListener("click", function (e) {
-    if (e.target === cardOverlay) closeCard();
-  });
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !cardOverlay.hidden) closeCard();
-  });
+  // Lernkarten: gemeinsame Engine; die Rückseiten baut die Seite selbst (Legende, Lewis-Formeln)
+  const cards = createLernkarten(document.getElementById("cards"),
+    FLASHCARDS.map(c => ({ front: c.front, body: c.back, style: element => { element.dataset.cat = c.cat; } })), { t: session.t, size: "sm" });
 
   let bondMode = false;
   let bondFirst = null;
@@ -524,7 +500,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   return {
     close() {
       closeDetail();
-      closeCard();
+      cards.close();
       quiz.close();
       bondOverlay.hidden = true;
     }

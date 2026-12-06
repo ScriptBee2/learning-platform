@@ -83,6 +83,14 @@ Engines: `regelkarten`, `lernkarten`, `uebungen`, `quiz`, `spiele`, `tipps`; daz
 - `startHtml(t, { icon, title, sub, topics?, levels })` + `bindStart(root, { onStart(topic, level), isEmpty? })`. Styles `.start`, `.topic-chip`, `.level-card` in `base.css`, Farbe aus dem Akzent des Dialogs.
 - Das Seitenmenü zeigt nur noch den Start-Button.
 
+### Lernkarten: `js/engine/lernkarten.js`
+
+- Im Seitenmenü steht ein **Karteikasten**: farbige Reiter abwechselnd links/rechts, flache Holzfront mit Etikett („6 Karten“). Hover/Fokus zieht eine Karte heraus („Karte öffnen →“). Klick öffnet die große Karte im Dialog.
+- `createLernkarten(box, cards, { t, size? })` → `{ open(index), close }` baut Kasten und Dialog. `cards: [{ front, body, color? | style? }]`: `body` ist das fertige HTML der Rückseite, `color` eine Akzentfarbe (`setAccent`), `style(element)` färbt Reiter und Dialog selbst (z. B. `data-cat` im Periodensystem). `size` z. B. `"sm"` für den schmalen Dialog.
+- `mount` baut die Rückseiten aus der `lernkarten`-Datei (Formel-Liste) und ruft `createLernkarten`. Die Chemie-Seiten rufen `createLernkarten` direkt: Bindungsarten mit `karten.<lang>.json` (`{ front, color, body }`), das Periodensystem mit selbst gebauten Rückseiten.
+- `fillCardBox(box, cards, t)` baut nur den Kasten (ohne Dialog). Styles `.card-box*` in `base.css`.
+- Trefferfläche ist nur die sichtbare Form (Reiter + Kartenfläche), nicht das Rechteck neben dem Reiter; Karten haben unten keinen Rand und werden hinter der Front abgeschnitten.
+
 ### Quiz: `js/engine/quiz.js`
 
 - `mount` baut das Panel, `createQuiz(data, ctx)` → `{ open, close }` den Dialog: Stufe wählen → 10 Fragen → Ergebnis mit Maskottchen („Nochmal“ führt zurück zur Stufenwahl).

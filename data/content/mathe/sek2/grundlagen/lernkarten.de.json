@@ -1,17 +1,16 @@
 {
   "cards": [
     {
-      "front": "Rechenreihenfolge",
+      "front": "Rechenregeln",
       "section": "rechenregeln",
-      "ordered": true,
-      "intro": "In dieser Reihenfolge rechnest du:",
+      "intro": "Erst die Reihenfolge, dann die Vorzeichen:",
       "items": [
         {
           "label": "Klammern zuerst",
           "tex": "(3 + 4) \\cdot 2 = 14"
         },
         {
-          "label": "Potenzen",
+          "label": "Potenzen vor Punkt und Strich",
           "tex": "2 + 3^2 = 2 + 9 = 11"
         },
         {
@@ -21,14 +20,7 @@
         {
           "label": "Gleichrangiges von links nach rechts",
           "tex": "12 \\div 4 \\cdot 3 = 9"
-        }
-      ]
-    },
-    {
-      "front": "Vorzeichen",
-      "section": "rechenregeln",
-      "accent": "cyan",
-      "items": [
+        },
         {
           "label": "Minus mal Minus ergibt Plus",
           "tex": "(-3) \\cdot (-4) = +12"
