@@ -35,6 +35,9 @@
   --wood-edge:        #b8b0a2;
   --wood-grain:       #d7cfc2;
   --wood-line:        #c7beb0;
+  --brass:            #e4d3a6;   /* Etikettenhalter am Karteikasten */
+  --brass-dark:       #b8964a;
+  --card-rule:        rgba(96, 165, 250, 0.30);   /* blaue Lineatur der Lernkarten */
 
   /* Palette (Akzentfarben) */
   --blue:   #60a5fa;
@@ -516,25 +519,109 @@ a.choice:hover {
   font-size: var(--fs-lg);
 }
 .panel__icon { width: 20px; height: 20px; flex: none; color: var(--text-muted); }
-.panel .card-stack + .btn { margin-top: var(--sp-4); }
+.panel .card-box + .btn { margin-top: var(--sp-4); }
 
-/* Karteikasten: gestapelte Lernkarten-Reiter */
-.card-stack { display: flex; flex-direction: column; }
-.card-chip {
+/* Karteikasten: Lernkarten im Seitenmenü (Aufbau: fillCardBox in js/engine/lernkarten.js).
+   Jede Karte ist 120 px hoch; sichtbar sind Reiter und Kopfstreifen, die nächste Karte folgt nach --card-step.
+   Die Karten haben unten keinen Rand und werden hinter der Kastenfront abgeschnitten: auch herausgezogen
+   taucht keine Unterkante auf. Trefferfläche ist nur die sichtbare Form (Reiter + Kartenfläche), nicht das
+   leere Rechteck neben dem Reiter – sonst fängt eine herausgezogene Karte die Maus über der Karte davor ab. */
+.card-box { --card-step: 32px; position: relative; padding-top: 20px; }   /* Luft zum Herausziehen der obersten Karte */
+.card-box__cards {
+  display: flex;
+  flex-direction: column;
+  height: calc((var(--n) - 1) * var(--card-step) + 66px);
+  margin: 0 4px;
+  clip-path: inset(-60px -24px 12px -24px);   /* unten hinter der Front abschneiden, oben Platz zum Herausziehen */
+}
+.card-box__card {
+  --tab: color-mix(in srgb, var(--accent) 30%, var(--surface));
   position: relative;
+  flex: none;
+  display: block;
   width: 100%;
-  margin-top: -12px;
-  padding: var(--sp-3) var(--sp-4) var(--sp-4);
+  height: 120px;
+  margin-top: calc(var(--card-step) - 120px);
+  padding: 0;
   border: 0;
-  border-radius: var(--r-md);
-  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
-  color: var(--accent-text);
-  font-weight: 700;
+  background: none;
   text-align: left;
+  pointer-events: none;
   transition: transform var(--t-fast);
 }
-.card-chip:first-child { margin-top: 0; }
-.card-chip:hover { z-index: var(--z-raised); transform: translateY(-5px); }
+.card-box__card:first-child { margin-top: 0; }
+.card-box__card::before {
+  content: "";
+  position: absolute;
+  inset: 24px 0 0;
+  border: 1.5px solid var(--sidebar-edge);
+  border-bottom: 0;
+  border-radius: 4px 4px 0 0;
+  background:
+    linear-gradient(var(--tab), var(--tab)) 0 0 / 100% 7px no-repeat,
+    repeating-linear-gradient(transparent 0 15px, var(--card-rule) 15px 16px) 0 12px / 100% 100% no-repeat,
+    var(--surface);
+  pointer-events: auto;
+  transition: box-shadow var(--t-fast);
+}
+.card-box__tab {
+  position: absolute;
+  top: 0;
+  max-width: 94%;
+  height: 27px;
+  padding: 3px 9px 0;
+  border: 1.5px solid var(--sidebar-edge);
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background: var(--tab);
+  color: var(--accent-text);
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: auto;
+}
+.card-box__card:nth-child(odd) .card-box__tab { left: 10px; }
+.card-box__card:nth-child(even) .card-box__tab { right: 10px; }
+/* Reiter und Kopfstreifen sind ein Stück: der Reiter deckt die Kartenkante unter sich ab */
+.card-box__tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 4px; background: inherit; }
+.card-box__peek {
+  position: absolute;
+  left: 14px;
+  top: 34px;
+  font-family: 'Kalam', cursive;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-text);
+  opacity: 0;
+  transition: opacity var(--t-fast);
+}
+.card-box__card:is(:hover, :focus-visible) { transform: translateY(-26px); --tab: color-mix(in srgb, var(--accent) 60%, var(--surface)); outline: none; }
+.card-box__card:is(:hover, :focus-visible)::before { box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.12); }
+.card-box__card:is(:hover, :focus-visible) .card-box__peek { opacity: 1; }
+.card-box__front {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  height: 46px;
+  margin-top: -22px;
+  border: 1.5px solid var(--sidebar-edge);
+  border-radius: 4px 4px 10px 10px;
+  background: var(--wood-face);
+}
+.card-box__label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 6px;
+  border: 1.5px solid var(--sidebar-edge);
+  border-radius: 4px;
+  background: var(--brass);
+}
+.card-box__label span { padding: 0 12px; border-radius: 2px; background: var(--surface); font-family: 'Kalam', cursive; font-size: 0.92rem; font-weight: 700; color: var(--ink); }
+.card-box__label i { width: 4px; height: 4px; border-radius: 50%; background: var(--brass-dark); }   /* Nieten */
 
 /* ---------- 8. Overlay & Dialoge ---------- */
 .overlay {

@@ -1,5 +1,6 @@
 import { runCustomPage } from "../page/custom.js";
 import { createQuiz } from "../engine/quiz.js";
+import { fillCardBox } from "../engine/lernkarten.js";
 import { setAccent } from "../core/dom.js";
 
 function startBindungsarten({ session, modul, content, texts }) {
@@ -21,16 +22,7 @@ function startBindungsarten({ session, modul, content, texts }) {
   }
   function closeCard() { cardOverlay.hidden = true; }
 
-  const cardsBox = document.getElementById("cards");
-  CARDS.forEach(function (c, i) {
-    const chip = document.createElement("button");
-    chip.type = "button";
-    chip.className = "card-chip";
-    setAccent(chip, c.color);
-    chip.textContent = c.front;
-    chip.addEventListener("click", function () { openCard(i); });
-    cardsBox.appendChild(chip);
-  });
+  fillCardBox(document.getElementById("cards"), CARDS.map((c, i) => ({ front: c.front, color: c.color, open: () => openCard(i) })), session.t);
 
   cardClose.addEventListener("click", closeCard);
   cardOverlay.addEventListener("click", function (e) { if (e.target === cardOverlay) closeCard(); });

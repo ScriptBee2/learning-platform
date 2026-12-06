@@ -3,6 +3,27 @@ import { panelHtml } from "../core/panel.js";
 
 export const PANEL = { title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
 
+// Karteikasten im Seitenmenü: füllt box (ein leeres Element) mit Karten-Reitern und der Kastenfront.
+// cards: [{ front, open, color? }]; color ist eine Akzentfarbe für setAccent, oder style(button) färbt selbst.
+export function fillCardBox(box, cards, t) {
+  box.classList.add("card-box");
+  box.innerHTML = '<div class="card-box__cards" style="--n:' + cards.length + '"></div>' +
+    '<div class="card-box__front"><div class="card-box__label"><i></i><span></span><i></i></div></div>';
+  box.querySelector(".card-box__label span").textContent =
+    cards.length === 1 ? t("lernkarten.countOne") : t("lernkarten.count", { n: cards.length });
+  const list = box.firstChild;
+  for (const card of cards) {
+    const button = appendHtml(list, '<button type="button" class="card-box__card"><span class="card-box__tab"></span><span class="card-box__peek" aria-hidden="true"></span></button>');
+    const tab = button.firstChild;
+    tab.textContent = card.front;
+    tab.title = card.front;
+    button.lastChild.textContent = t("lernkarten.open");
+    if (card.color) setAccent(button, card.color);
+    card.style?.(button);
+    button.addEventListener("click", card.open);
+  }
+}
+
 function cardDialogHtml(t) {
   return '<div class="overlay" id="cardOverlay" hidden>' +
     '<div class="dialog bigcard" id="bigcard" role="dialog" aria-modal="true" aria-labelledby="cardTitle">' +
@@ -31,7 +52,7 @@ function cardBodyHtml(card, t, math) {
 
 export function mount(slot, data, ctx) {
   const { t, sections, math } = ctx;
-  const panel = appendHtml(slot, panelHtml(t, PANEL, '<div class="card-stack"></div>'));
+  const panel = appendHtml(slot, panelHtml(t, PANEL, '<div class="card-box"></div>'));
   const overlay = appendHtml(document.body, cardDialogHtml(t));
   const dialog = overlay.querySelector("#bigcard");
   const title = overlay.querySelector("#cardTitle");
@@ -51,13 +72,7 @@ export function mount(slot, data, ctx) {
     overlay.hidden = true;
   }
 
-  const stack = panel.querySelector(".card-stack");
-  for (const card of data.cards) {
-    const chip = appendHtml(stack, '<button type="button" class="card-chip"></button>');
-    setAccent(chip, accentOf(card));
-    chip.textContent = card.front;
-    chip.addEventListener("click", () => open(card));
-  }
+  fillCardBox(panel.querySelector(".card-box"), data.cards.map(card => ({ front: card.front, color: accentOf(card), open: () => open(card) })), t);
 
   closeButton.addEventListener("click", close);
   closeOnBackdrop(overlay, close);

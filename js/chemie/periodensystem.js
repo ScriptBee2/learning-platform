@@ -1,5 +1,6 @@
 import { runCustomPage } from "../page/custom.js";
 import { createQuiz } from "../engine/quiz.js";
+import { fillCardBox } from "../engine/lernkarten.js";
 import { ELEMENTS, loadElementNames } from "./elements.js";
 
 async function startPeriodensystem({ session, modul, content, texts }) {
@@ -355,16 +356,9 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   }
   function closeCard() { cardOverlay.hidden = true; }
 
-  const cardsBox = document.getElementById("cards");
-  FLASHCARDS.forEach(function (c, i) {
-    const chip = document.createElement("button");
-    chip.type = "button";
-    chip.className = "card-chip";
-    chip.dataset.cat = c.cat;
-    chip.textContent = c.front;
-    chip.addEventListener("click", function () { openCard(i); });
-    cardsBox.appendChild(chip);
-  });
+  fillCardBox(document.getElementById("cards"), FLASHCARDS.map((c, i) => ({
+    front: c.front, style: button => { button.dataset.cat = c.cat; }, open: () => openCard(i)
+  })), session.t);
 
   cardClose.addEventListener("click", closeCard);
   cardOverlay.addEventListener("click", function (e) {

@@ -160,7 +160,7 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Knopfgruppen | `.btn-row` (nebeneinander), `.btn-stack` (untereinander) | |
 | Seitenleiste | `aside.sidebar#sidebar` > `button.sidebar__toggle#sidebarToggle` + `.sidebar__content` > `.panel` | Auf-/Zuklappen übernimmt `js/core/sidebar.js`. Unter 900 px startet sie zugeklappt |
 | Panel | `.panel` > `.panel__title`, Knöpfe | |
-| Lernkarten-Stapel | `.card-stack` > `button.card-chip` | Farbe über `--accent` je Chip |
+| Lernkarten-Kasten | `.card-box` > `.card-box__cards` > `button.card-box__card` (+ `.card-box__front`), gebaut von `fillCardBox` | Farbe über `--accent` je Karte; Hover zieht die Karte heraus |
 | Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px) | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
 | Schließen | `button.close` oben rechts, auf farbigem Titel `.close--on-accent` | |
 | Lernkarte | `.dialog.bigcard` > `.bigcard__counter`, `.bigcard__title`, `.bigcard__body.prose`, `.btn.btn--primary.bigcard__action` | |

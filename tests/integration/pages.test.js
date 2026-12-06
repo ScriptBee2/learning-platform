@@ -11,7 +11,7 @@ const ENGLISH_STUDENT = "cccccc";
 const FISH_STUDENT = "dddddd";
 const DRAFT_MODUL = "mathe-sek2-termumformung";
 const HERO_READY = "document.querySelector('.hero__subtitle')";
-const THEMA_READY = "document.querySelector('.card-chip')";
+const THEMA_READY = "document.querySelector('.card-box__card')";
 const CARDS_READY = "document.querySelector('.choice')";
 const PAGE_SHOWN = "document.body.hidden === false";
 
@@ -161,7 +161,7 @@ test("an exercise set starts, shows its solution steps, and Escape steps back to
 
 test("a flashcard's step-by-step button opens the explainer in the explanation's accent", async () => {
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${STUDENT}`, THEMA_READY);
-  await page.evaluate(`[...document.querySelectorAll(".card-chip")].find(chip => chip.textContent === "Binomische Formeln").click()`);
+  await page.evaluate(`[...document.querySelectorAll(".card-box__card")].find(card => card.querySelector(".card-box__tab").textContent === "Binomische Formeln").click()`);
   await page.click("#cardBody [data-explain]");
   assert.equal(await isShown("#cardOverlay"), false);
   assert.equal(await isShown("#explOverlay"), true);
