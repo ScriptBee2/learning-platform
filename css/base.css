@@ -38,6 +38,7 @@
   --brass:            #e4d3a6;   /* Etikettenhalter am Karteikasten */
   --brass-dark:       #b8964a;
   --card-rule:        rgba(96, 165, 250, 0.30);   /* blaue Lineatur der Lernkarten */
+  --card-grid:        rgba(96, 165, 250, 0.18);   /* Karomuster der Karteikarten auf der Fachseite */
 
   /* Palette (Akzentfarben) */
   --blue:   #60a5fa;
@@ -304,94 +305,83 @@ strong { color: var(--text-strong); font-weight: 700; }
 .topbar__hint { color: var(--text-muted); font-size: var(--fs-sm); }
 
 .hero { text-align: center; }
-.hero__title { font-size: var(--fs-hero); letter-spacing: -0.02em; color: var(--text); }
+.hero__title { font-family: 'Kalam', cursive; font-size: var(--fs-hero); font-weight: 700; line-height: 1.1; color: var(--ink); }   /* Handschrift wie die Zettel */
 
 .hero__subtitle { margin-top: var(--sp-2); font-size: var(--fs-lg); color: var(--text-muted); }
 
 /* ---------- 5. Auswahl-Karten (Start- und Übersichtsseiten) ---------- */
+/* Startseite: jedes Fach ein Post-it-Stapel, der sich beim Drüberfahren auffächert.
+   Fachseite: karierte Karteikarten in der Farbe des obersten Post-its (die Fachfarbe bleibt).
+   Aufbau in js/page/cards.js; --r ist die leichte Schräglage je Zettel. */
 .choices {
   display: grid;
-  grid-template-columns: repeat(2, auto);
-  gap: var(--sp-12);
-  width: fit-content;
+  grid-template-columns: repeat(2, 220px);
+  gap: var(--sp-12) 72px;    /* breit: der aufgefächerte Stapel braucht Platz zum Nachbarn */
   padding-top: 16px;
-  justify-items: center;
 }
+.choices--cards { grid-template-columns: repeat(2, 250px); gap: var(--sp-10) var(--sp-10); }
 
 .choice {
+  --paper: #fffdf5;
+  --note: color-mix(in srgb, var(--accent) 30%, var(--paper));   /* Farbe des obersten Post-its */
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: var(--sp-3);
-  padding: var(--sp-10) var(--sp-6);
-  border: none;
-  border-radius: 2px;
-  background: white;
-  box-shadow: var(--shadow-sm);
+  gap: var(--sp-2);
+  aspect-ratio: 1 / 1;
+  padding: var(--sp-6) var(--sp-4);
   color: var(--text);
   text-align: center;
   text-decoration: none;
-  position: relative;
-  transition: transform var(--t-fast), box-shadow var(--t-fast);
-  width: auto;
-  aspect-ratio: 1 / 1;
+  transform: rotate(var(--r, 0deg));
+  transition: transform 0.2s ease, box-shadow var(--t-fast);
 }
-.choice:nth-child(1) { transform: rotate(-1.5deg); }
-.choice:nth-child(2) { transform: rotate(0.8deg);  }
-.choice:nth-child(3) { transform: rotate(-0.5deg); }
-.choice:nth-child(4) { transform: rotate(1.2deg);  }
+.choice__icon { color: var(--accent-text); line-height: 1; }
+.choice__icon svg { width: 46px; height: 46px; display: block; }
+.choice__title { font-family: 'Kalam', cursive; font-size: var(--fs-2xl); font-weight: 700; line-height: 1.15; color: var(--ink); }
+.choice__text { color: var(--text-muted); font-size: var(--fs-sm); line-height: 1.4; }
 
-a.choice:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-md);
-}
-
-/* Klebeband */
-.choice::before {
-  content: '';
+/* Post-it-Stapel: zwei hellere Blätter dahinter, oben ein dunklerer Klebestreifen */
+.stack { position: relative; transform: rotate(var(--r, 0deg)); }
+.stack__sheet {
   position: absolute;
-  top: -9px;
-  left: 50%;
-  width: 60px;
-  height: 28px;
+  inset: 0;
   border-radius: 2px;
-  opacity: 0.72;
-  z-index: 2;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.10);
+  transition: transform 0.2s ease;
 }
-.choice:nth-child(1)::before { background: color-mix(in srgb, var(--red) 40%, transparent);  transform: translateX(-50%) rotate(-2deg); }
-.choice:nth-child(2)::before { background: color-mix(in srgb, var(--yellow) 40%, transparent);  transform: translateX(-50%) rotate(1deg); }
-.choice:nth-child(3)::before { background: color-mix(in srgb, var(--indigo) 35%, transparent); transform: translateX(-50%) rotate(-0.5deg); }
-.choice:nth-child(4)::before { background: color-mix(in srgb, var(--green) 35%, transparent); transform: translateX(-50%) rotate(2deg); }
+.stack__sheet:nth-child(1) { background: color-mix(in srgb, var(--accent) 13%, #fffdf5); transform: translate(9px, 8px) rotate(2deg); }
+.stack__sheet:nth-child(2) { background: color-mix(in srgb, var(--accent) 20%, #fffdf5); transform: translate(4px, 4px) rotate(1deg); }
+.choice--postit {
+  transform: none;
+  border-radius: 2px;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--accent) 42%, var(--paper)) 0 18px, transparent 18px), var(--note);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.06), 0 12px 12px -10px rgba(0, 0, 0, 0.28);
+}
+.stack:hover .stack__sheet:nth-child(1), .stack:focus-within .stack__sheet:nth-child(1) { transform: translate(30px, 6px) rotate(9deg); }
+.stack:hover .stack__sheet:nth-child(2), .stack:focus-within .stack__sheet:nth-child(2) { transform: translate(15px, 2px) rotate(4.5deg); }
+.stack:hover .choice--postit, .stack:focus-within .choice--postit { transform: translate(-4px, -4px) rotate(-2deg); }
 
-/* Farbstreifen oben */
-.choice::after {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0;
-  height: 6px;
-  border-radius: 2px 2px 0 0;
-  background: var(--accent);
+/* Karteikarte, kariert: Kopfstreifen in Post-it-Farbe mit roter Linie, Titel in der Kopfzeile */
+.choice--card {
+  justify-content: flex-start;
+  aspect-ratio: auto;
+  min-height: 230px;
+  padding: 0 var(--sp-4) var(--sp-5);
+  border: 1.5px solid var(--sidebar-edge);
+  border-radius: 4px;
+  background:
+    linear-gradient(var(--note), var(--note)) 0 0 / 100% 56px no-repeat,
+    linear-gradient(rgba(239, 68, 68, 0.5), rgba(239, 68, 68, 0.5)) 0 56px / 100% 1.5px no-repeat,
+    repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px) 0 58px / 100% 100% no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px) 0 58px / 100% 100% no-repeat,
+    var(--paper);
+  box-shadow: var(--shadow-sm);
 }
-
-.choice__icon {
-  display: grid;
-  place-items: center;
-  width: 88px;
-  height: 88px;
-  color: var(--accent);
-  font-size: 2.6rem;
-  line-height: 1;
-}
-.choice__icon svg { width: 46px; height: 46px; }
-
-.choice__title {
-  font-family: 'Kalam', cursive;
-  font-size: var(--fs-2xl);
-  font-weight: 700;
-  color: var(--ink);
-}
-.choice__text { color: var(--text-muted); font-size: var(--fs-sm); width: 200px; }
+.choice--card .choice__title { order: -1; display: flex; align-items: center; justify-content: center; height: 56px; margin-bottom: var(--sp-3); }
+.choice--card:hover, .choice--card:focus-visible { transform: translateY(-5px) rotate(var(--r, 0deg)); box-shadow: var(--shadow-md); }
 
 .badge {
   display: inline-block;
@@ -840,8 +830,10 @@ a.choice:hover {
   .page--hub { padding: var(--sp-6) var(--sp-4); justify-content: flex-start; }
   .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .back svg, .home svg { height: 36px; }
-  .choices { gap: var(--sp-4); }
-  .choice { padding: var(--sp-6) var(--sp-4); }
+  .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-8) var(--sp-8); width: 100%; max-width: 360px; }
+  .choices--cards { grid-template-columns: minmax(0, 1fr); max-width: 300px; }
+  .choice { padding: var(--sp-4) var(--sp-3); }
+  .choice--card { padding: 0 var(--sp-4) var(--sp-4); min-height: 0; }
   .quiz { padding: var(--sp-10) var(--sp-4) var(--sp-4); }
   .bigcard__body { padding: var(--sp-4); }
   .overlay { padding: var(--sp-3); }

@@ -16,7 +16,8 @@ function renderStart(session) {
   document.body.innerHTML =
     '<header class="hero"><h1 class="hero__title">' + t("start.title") + "</h1></header>" +
     '<main class="choices">' +
-      visibleFaecher.map(fach => choiceCardHtml({
+      visibleFaecher.map((fach, index) => choiceCardHtml({
+        index,
         href: hubLink(fach, session),
         accent: fach.accent,
         icon: fach.icon,

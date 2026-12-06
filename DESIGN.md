@@ -155,7 +155,7 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 |---|---|---|
 | Zurück | `<a class="back" href="…">&#8592; Zurück</a>` | immer erstes Element im `body` |
 | Kopf | `.topbar` > `.topbar__title`, optional `.topbar__hint` | Übersichtsseiten: `.hero` > `.hero__title` + `.hero__subtitle` |
-| Auswahl-Karte | `<a class="choice accent-…">` > `.choice__icon`, `.choice__title`, `.choice__text`, `.badge` | Entwurf: `.badge` „Entwurf“ (nur Lehrer-Profil) |
+| Auswahl-Karte | gebaut von `choiceCardHtml` (`js/page/cards.js`): Startseite `.stack.accent-…` > 2 × `.stack__sheet` + `a.choice.choice--postit` (Post-it-Stapel, fächert beim Hover auf); Fachseite `a.choice.choice--card.accent-<fach>` (karierte Karteikarte in Fachfarbe). Inhalt: `.choice__icon`, `.choice__title`, `.choice__text`, `.badge` | Schräglage `--r` reihum je Zettel; Entwurf: `.badge` „Entwurf“ (nur Lehrer-Profil) |
 | Knopf | `.btn` (Kontur), `.btn--primary` (30 % `--accent`, Schrift `--accent-text`), `.btn--block`, `.btn--sm` | gilt auch für `<a>`. Pro Bereich höchstens **ein** `.btn--primary` |
 | Knopfgruppen | `.btn-row` (nebeneinander), `.btn-stack` (untereinander) | |
 | Seitenleiste | `aside.sidebar#sidebar` > `button.sidebar__toggle#sidebarToggle` + `.sidebar__content` > `.panel` | Auf-/Zuklappen übernimmt `js/core/sidebar.js`. Unter 900 px startet sie zugeklappt |

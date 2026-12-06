@@ -19,10 +19,12 @@ export function renderHub(session, fachId) {
   document.body.innerHTML =
     '<div class="nav-buttons"><a class="back" href="' + startLink(session) + '" aria-label="' + t("common.back") + '">' + backArrowSvg(t("common.backSign")) + '</a></div>' +
     '<header class="hero"><h1 class="hero__title">' + escapeHtml(text(fach.titel)) + "</h1></header>" +
-    '<main class="choices">' +
-      module.map(modul => choiceCardHtml({
+    '<main class="choices choices--cards">' +
+      module.map((modul, index) => choiceCardHtml({
+        index,
+        kind: "card",
         href: modulLink(modul, session),
-        accent: modul.accent,
+        accent: fach.accent,   // Fachfarbe statt Themenfarbe: Mathe bleibt lila
         icon: modul.icon,
         title: text(modul.titel),
         text: text(modul.text),
