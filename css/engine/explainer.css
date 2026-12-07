@@ -291,3 +291,28 @@
 .expl-stage .object--real .object__head { fill: #16a34a; }
 .expl-stage .object--seen .object__stem { stroke: #16a34a; stroke-opacity: 0.4; stroke-dasharray: 6 5; }
 .expl-stage .object--seen .object__head { fill: #16a34a; fill-opacity: 0.4; }
+/* Bewegung: Straße, Fahrzeuge, Uhr */
+.expl-stage .street          { fill: #94a3b8; }
+.expl-stage .street__line    { stroke: #fff; stroke-width: 2; stroke-dasharray: 12 10; }
+.expl-stage .place__post     { stroke: var(--text); stroke-width: 3; }
+.expl-stage .place__name     { fill: var(--text); font-family: var(--font); font-size: 20px; font-weight: 700; text-anchor: middle; }
+.expl-stage .vehicle__body   { stroke: #1e293b; stroke-width: 2; }
+.expl-stage .vehicle--bus .vehicle__body { fill: #facc15; }
+.expl-stage .vehicle--car .vehicle__body { fill: #ef4444; }
+.expl-stage .vehicle__window { fill: #e0f2fe; }
+.expl-stage .vehicle__wheel  { fill: #1e293b; }
+.expl-stage .clock           { fill: #fff; stroke: #1e293b; stroke-width: 3; }
+.expl-stage .clock__tick     { stroke: #1e293b; stroke-width: 2; }
+.expl-stage .clock__hour     { stroke: #1e293b; stroke-width: 5; stroke-linecap: round; }
+.expl-stage .clock__minute   { stroke: #b45309; stroke-width: 3; stroke-linecap: round; }
+.expl-stage .clock__pin      { fill: #1e293b; }
+.expl-stage .clock__text     { fill: var(--text); font-family: var(--font); font-size: 18px; font-weight: 700; text-anchor: middle; }
+.expl-stage .hour-piece--a   { fill: #bfdbfe; }
+.expl-stage .hour-piece--b   { fill: #93c5fd; }
+.expl-stage .hour-piece__time { fill: #b45309; font-family: var(--font); font-size: 16px; font-weight: 700; text-anchor: middle; }
+.expl-stage .hour-piece__km  { fill: #1e3a8a; font-family: var(--font); font-size: 16px; font-weight: 700; text-anchor: middle; }
+.expl-stage .brace           { fill: none; stroke: #1e3a8a; stroke-width: 2; }
+.expl-stage .calc            { fill: var(--text); font-family: var(--font); font-size: 26px; font-weight: 700; text-anchor: middle; }
+.expl-stage .calc__result    { fill: #1d4ed8; }
+.expl-stage .calc--formula   { font-size: 34px; font-style: italic; }
+.expl-stage .pause-label     { fill: #dc2626; font-family: var(--font); font-size: 18px; font-weight: 700; text-anchor: middle; }

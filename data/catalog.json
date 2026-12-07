@@ -156,7 +156,7 @@
         { "typ": "lernkarten", "slot": "aside" },
         { "typ": "tipps" }
       ],
-      "explain": ["licht-schatten", "licht-spiegel", "licht-brechung", "licht-linse"]
+      "explain": ["licht-schatten", "licht-spiegel", "licht-brechung", "licht-linse", "geschwindigkeit"]
     },
     {
       "id": "physik-os-kl6-bewegung",

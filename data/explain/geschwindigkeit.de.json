@@ -1,0 +1,42 @@
+{
+  "title": "Wie schnell ist der Bus?",
+  "short": "Geschwindigkeit",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Ein Bus fährt von A nach B",
+      "text": "<p>Von A nach B sind es <b>60 km</b>. Der Bus fährt los, die Uhr läuft mit.</p><p>Er braucht <b>2 Stunden</b>.</p><p>Wie schnell ist der Bus?</p>"
+    },
+    {
+      "title": "Wer ist schneller?",
+      "text": "<p>Ein Auto und ein Bus fahren <b>gleich lange</b>: 1 Stunde.</p><p>Das Auto schafft <b>60 km</b>, der Bus nur <b>30 km</b>.</p><p>Wer in der gleichen Zeit <b>weiter</b> kommt, ist <b>schneller</b>.</p>"
+    },
+    {
+      "title": "Wie weit in 1 Stunde?",
+      "text": "<p>Zurück zu unserem Bus: <b>60 km</b> in <b>2 Stunden</b>.</p><p>Wir teilen die Strecke in <b>Stunden-Stücke</b>. In jeder Stunde schafft er <b>30 km</b>.</p><p>Das ist seine Geschwindigkeit: <b>30 km/h</b> – „30 Kilometer pro Stunde“.</p>"
+    },
+    {
+      "title": "Länger fahren",
+      "text": "<p>Der Bus fährt mit 30 km/h einfach weiter.</p><p>Jede Stunde kommt ein Stück mit <b>30 km</b> dazu.</p><p>In <b>3 Stunden</b> schafft er also <b>3 · 30 km = 90 km</b>.</p>"
+    },
+    {
+      "title": "Pausen zählen mit",
+      "text": "<p>Diesmal macht der Bus <b>1 Stunde Pause</b>. Die Uhr läuft dabei weiter.</p><p>Er schafft <b>60 km</b> in <b>3 Stunden</b>.</p><p>Im Durchschnitt: 60 km : 3 h = <b>20 km/h</b>. Langsamer als vorher, weil die Pause mitzählt.</p>"
+    },
+    {
+      "title": "Das Wichtigste",
+      "text": "<p>Geschwindigkeit heißt: <b>wie weit in 1 Stunde</b>.</p><p>Rechnen: <b>Strecke : Zeit</b>, kurz <b>v = s : t</b>.</p><p>Doppelte Zeit → doppelte Strecke. Pausen zählen mit.</p>"
+    }
+  ],
+  "labels": {
+    "a": "A",
+    "b": "B",
+    "km": "km",
+    "kmh": "km/h",
+    "h": "h",
+    "min": "min",
+    "car": "Auto",
+    "bus": "Bus",
+    "pause": "1 h Pause"
+  }
+}

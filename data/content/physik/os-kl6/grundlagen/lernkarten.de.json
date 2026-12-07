@@ -155,7 +155,46 @@
     {
       "front": "Bewegung",
       "section": "bewegung",
-      "items": []
+      "merksatz": "Die Geschwindigkeit sagt, wie weit man in einer Stunde kommt. Man teilt die Strecke durch die Zeit.",
+      "items": [
+        {
+          "label": "Geschwindigkeit",
+          "tex": "v = s : t"
+        }
+      ],
+      "points": [
+        {
+          "term": "km/h",
+          "text": "so viele Kilometer in 1 Stunde"
+        },
+        {
+          "term": "Beispiel",
+          "text": "60 km in 2 h → 30 km/h"
+        },
+        {
+          "term": "länger fahren",
+          "text": "doppelte Zeit → doppelte Strecke"
+        },
+        {
+          "term": "Durchschnitt",
+          "text": "Pausen zählen mit"
+        },
+        {
+          "term": "Bewegungsarten",
+          "text": "geradeaus, im Kreis, hin und her"
+        }
+      ],
+      "explainBtn": "geschwindigkeit",
+      "pictures": [
+        {
+          "src": "assets/bilder/physik/g-geschwindigkeit.svg",
+          "caption": "Geschwindigkeit"
+        },
+        {
+          "src": "assets/bilder/physik/g-bewegungsarten.svg",
+          "caption": "Bewegungsarten"
+        }
+      ]
     },
     {
       "front": "Dichte",

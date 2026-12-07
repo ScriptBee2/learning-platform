@@ -1,4 +1,5 @@
-// Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel, Brechung, Linse.
+// Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel, Brechung, Linse;
+// Bewegung: Straße, Fahrzeuge, Uhr, Stunden-Stücke.
 // Beschriftungen kommen fertig übersetzt von der Erklärung (D.t), hier steht kein Text.
 
 const LAMP_R = 22;
@@ -250,6 +251,80 @@ export function physikWerkzeug({ el, txt, tween }) {
     return tween(ms, t => glow.setAttribute("r", 6 + 10 * Math.abs(Math.sin(t * Math.PI * 3))));
   }
 
+  // --- Bewegung ---
+  // Strecken in km; scale = { x0, km } rechnet km in x um (x0 + km · px pro km)
+
+  function street(scale, y, toKm) {
+    const x = km => scale.x0 + km * scale.km;
+    el("rect", { x: scale.x0 - 10, y, width: toKm * scale.km + 20, height: 22, rx: 4, class: "street" });
+    el("line", { x1: x(0), y1: y + 11, x2: x(toKm), y2: y + 11, class: "street__line" });
+  }
+
+  // Ortsschild: Pfosten und Name über der Straße
+  function place(scale, km, y, name) {
+    const x = scale.x0 + km * scale.km;
+    el("line", { x1: x, y1: y - 34, x2: x, y2: y, class: "place__post" });
+    txt(name, { class: "place__name", x, y: y - 42 });
+  }
+
+  // Fahrzeug, vorne an der Position; kind "bus" oder "car"; at(km) fährt dorthin
+  function vehicle(scale, kind, y, parent) {
+    const g = el("g", { class: "vehicle vehicle--" + kind }, parent);
+    if (kind === "bus") {
+      el("rect", { x: -64, y: -34, width: 64, height: 28, rx: 5, class: "vehicle__body" }, g);
+      for (let k = 0; k < 4; k++) el("rect", { x: -58 + k * 14, y: -29, width: 10, height: 10, rx: 2, class: "vehicle__window" }, g);
+    } else {
+      el("path", { d: "M-52 -6 L-52 -18 L-38 -18 L-30 -30 L-12 -30 L-4 -18 L0 -18 L0 -6 Z", class: "vehicle__body" }, g);
+      el("rect", { x: -28, y: -27, width: 14, height: 8, rx: 2, class: "vehicle__window" }, g);
+    }
+    el("circle", { cx: kind === "bus" ? -50 : -40, cy: -5, r: 6, class: "vehicle__wheel" }, g);
+    el("circle", { cx: kind === "bus" ? -14 : -12, cy: -5, r: 6, class: "vehicle__wheel" }, g);
+    const v = { g, at(km) { g.setAttribute("transform", `translate(${scale.x0 + km * scale.km} ${y})`); } };
+    v.at(0);
+    return v;
+  }
+
+  // Uhr mit Stunden- und Minutenzeiger; set(h) zeigt die vergangene Zeit, units = { h, min }
+  function clock(x, y, units) {
+    el("circle", { cx: x, cy: y, r: 32, class: "clock" });
+    for (let k = 0; k < 12; k++) {
+      const a = k * Math.PI / 6;
+      el("line", { x1: x + Math.sin(a) * 26, y1: y - Math.cos(a) * 26, x2: x + Math.sin(a) * 30, y2: y - Math.cos(a) * 30, class: "clock__tick" });
+    }
+    const hourHand = el("line", { x1: x, y1: y, x2: x, y2: y - 16, class: "clock__hour" });
+    const minuteHand = el("line", { x1: x, y1: y, x2: x, y2: y - 24, class: "clock__minute" });
+    el("circle", { cx: x, cy: y, r: 3, class: "clock__pin" });
+    const label = txt("0 " + units.h, { class: "clock__text", x, y: y + 56 });
+    function set(h) {
+      const m = h * 2 * Math.PI, hh = h * Math.PI / 6;
+      minuteHand.setAttribute("x2", x + Math.sin(m) * 24); minuteHand.setAttribute("y2", y - Math.cos(m) * 24);
+      hourHand.setAttribute("x2", x + Math.sin(hh) * 16); hourHand.setAttribute("y2", y - Math.cos(hh) * 16);
+      const total = Math.round(h * 60), full = Math.floor(total / 60), rest = total % 60;
+      label.textContent = rest === 0 ? full + " " + units.h : (full ? full + " " + units.h + " " : "") + rest + " " + units.min;
+    }
+    return { set };
+  }
+
+  // n Stunden-Stücke à kmEach ab km from: farbige Streifen unter der Straße, oben Zeit, unten Strecke
+  function hourPieces(scale, y, n, kmEach, from, first, hourText, kmText, parent) {
+    const g = el("g", {}, parent);
+    for (let k = 0; k < n; k++) {
+      const x1 = scale.x0 + (from + k * kmEach) * scale.km, x2 = x1 + kmEach * scale.km;
+      el("rect", { x: x1, y: y + 30, width: x2 - x1, height: 14, class: "hour-piece hour-piece--" + ((k + first) % 2 ? "b" : "a") }, g);
+      txt(hourText, { class: "hour-piece__time", x: (x1 + x2) / 2, y: y - 50 }, g);
+      txt(kmText, { class: "hour-piece__km", x: (x1 + x2) / 2, y: y + 66 }, g);
+    }
+    return g;
+  }
+
+  // geschweifte Klammer unter der Straße von km1 bis km2
+  function brace(scale, km1, km2, y, text) {
+    const x1 = scale.x0 + km1 * scale.km, x2 = scale.x0 + km2 * scale.km, mid = (x1 + x2) / 2;
+    el("path", { d: `M${x1} ${y} q0 10 10 10 L${mid - 8} ${y + 10} q8 0 8 10 q0 -10 8 -10 L${x2 - 10} ${y + 10} q10 0 10 -10`, class: "brace" });
+    txt(text, { class: "hour-piece__km", x: mid, y: y + 42 });
+  }
+
   return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc,
-    belowNormal, refracted, water, normalLine, eye, sun, lens, axis, lensRay, beamPath, objectArrow, hotSpot };
+    belowNormal, refracted, water, normalLine, eye, sun, lens, axis, lensRay, beamPath, objectArrow, hotSpot,
+    street, place, vehicle, clock, hourPieces, brace };
 }

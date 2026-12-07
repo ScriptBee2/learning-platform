@@ -1,0 +1,42 @@
+{
+  "title": "How fast is the bus?",
+  "short": "Speed",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "A bus drives from A to B",
+      "text": "<p>From A to B it is <b>60 km</b>. The bus sets off and the clock runs.</p><p>It takes <b>2 hours</b>.</p><p>How fast is the bus?</p>"
+    },
+    {
+      "title": "Who is faster?",
+      "text": "<p>A car and a bus drive for <b>the same time</b>: 1 hour.</p><p>The car covers <b>60 km</b>, the bus only <b>30 km</b>.</p><p>Whoever gets <b>further</b> in the same time is <b>faster</b>.</p>"
+    },
+    {
+      "title": "How far in 1 hour?",
+      "text": "<p>Back to our bus: <b>60 km</b> in <b>2 hours</b>.</p><p>We split the road into <b>hour pieces</b>. In each hour it covers <b>30 km</b>.</p><p>That is its speed: <b>30 km/h</b> – “30 kilometres per hour”.</p>"
+    },
+    {
+      "title": "Driving longer",
+      "text": "<p>The bus just keeps going at 30 km/h.</p><p>Every hour another piece of <b>30 km</b> is added.</p><p>So in <b>3 hours</b> it covers <b>3 · 30 km = 90 km</b>.</p>"
+    },
+    {
+      "title": "Breaks count too",
+      "text": "<p>This time the bus takes a <b>1 hour break</b>. The clock keeps running.</p><p>It covers <b>60 km</b> in <b>3 hours</b>.</p><p>On average: 60 km : 3 h = <b>20 km/h</b>. Slower than before, because the break counts.</p>"
+    },
+    {
+      "title": "The key points",
+      "text": "<p>Speed means: <b>how far in 1 hour</b>.</p><p>To calculate: <b>distance : time</b>, in short <b>v = s : t</b>.</p><p>Double the time → double the distance. Breaks count too.</p>"
+    }
+  ],
+  "labels": {
+    "a": "A",
+    "b": "B",
+    "km": "km",
+    "kmh": "km/h",
+    "h": "h",
+    "min": "min",
+    "car": "Car",
+    "bus": "Bus",
+    "pause": "1 h break"
+  }
+}
