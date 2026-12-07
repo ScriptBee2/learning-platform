@@ -1,5 +1,6 @@
 // Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel, Brechung, Linse;
-// Bewegung: Straße, Fahrzeuge, Uhr, Stunden-Stücke; Dichte: Würfel, Waage, Wasserbecken.
+// Bewegung: Straße, Fahrzeuge, Uhr, Stunden-Stücke; Dichte: Würfel, Waage, Wasserbecken;
+// Temperatur: Thermometer, Teilchen.
 // Beschriftungen kommen fertig übersetzt von der Erklärung (D.t), hier steht kein Text.
 
 const LAMP_R = 22;
@@ -386,7 +387,95 @@ export function physikWerkzeug({ el, txt, tween }) {
     el("path", { d: `M${x} ${y} L${x} ${y + height} L${x + width} ${y + height} L${x + width} ${y}`, class: "tank" });
   }
 
+  // --- Temperatur ---
+
+  // Thermometer: Röhre bei x von top bis bottom (dort die Kugel), Bereich minC…maxC;
+  // marks: [{ c, text }] Striche mit Beschriftung rechts; set(c) stellt die Säule ein
+  function thermometer(x, top, bottom, minC, maxC, marks, parent) {
+    const g = el("g", {}, parent);
+    const y = c => bottom - 20 - (c - minC) / (maxC - minC) * (bottom - 20 - top - 10);
+    el("rect", { x: x - 10, y: top, width: 20, height: bottom - top, rx: 10, class: "thermo__tube" }, g);
+    const column = el("rect", { x: x - 5, width: 10, class: "thermo__liquid" }, g);
+    el("circle", { cx: x, cy: bottom + 6, r: 18, class: "thermo__bulb" }, g);
+    for (const mark of marks) {
+      el("line", { x1: x + 12, y1: y(mark.c), x2: x + 26, y2: y(mark.c), class: "thermo__tick" }, g);
+      txt(mark.text, { class: "note text-start", x: x + 34, y: y(mark.c) + 5 }, g);
+    }
+    function set(c) { const top = y(c); column.setAttribute("y", top); column.setAttribute("height", bottom + 6 - top); }
+    set(minC);
+    return { set, y };
+  }
+
+  // Farbe eines Teilchens: kalt (0) blau → warm (1) rot
+  function heatColor(heat) {
+    const cold = [59, 130, 246], warm = [239, 68, 68];
+    return "rgb(" + cold.map((c, k) => Math.round(c + (warm[k] - c) * heat)).join(",") + ")";
+  }
+
+  // Teilchen in einem Kasten box = { x, y, w, h }; kind:
+  //   "solid"  feste Plätze im Gitter (cols · rows), zittern auf der Stelle; spacing = Abstand
+  //   "liquid" dicht unten im Kasten (bis fill · Höhe), rutschen aneinander vorbei
+  //   "gas"    fliegen frei durch den ganzen Kasten
+  // step(dt, speed) bewegt sie (speed in px/s), setHeat(heat) färbt sie, setSpacing(s) für "solid"
+  function particles(box, kind, options, parent) {
+    const { n = 12, cols = 4, rows = 3, spacing = 24, fill = 0.5, r = 9 } = options;
+    const g = el("g", {}, parent), list = [];
+    let gap = spacing, time = 0;
+    const count = kind === "solid" ? cols * rows : n;
+    for (let k = 0; k < count; k++) {
+      const p = { node: el("circle", { r, class: "particle" }, g), phase: Math.random() * 6.3, phase2: Math.random() * 6.3,
+        col: k % cols, row: Math.floor(k / cols) };
+      const angle = Math.random() * Math.PI * 2;
+      p.vx = Math.cos(angle); p.vy = Math.sin(angle);
+      const minY = kind === "liquid" ? box.y + box.h * (1 - fill) : box.y;
+      p.x = box.x + r + Math.random() * (box.w - 2 * r);
+      p.y = minY + r + Math.random() * (box.y + box.h - minY - 2 * r);
+      list.push(p);
+    }
+    function home(p) {
+      const width = (cols - 1) * gap, height = (rows - 1) * gap;
+      return { x: box.x + box.w / 2 - width / 2 + p.col * gap, y: box.y + box.h - r - 4 - height + p.row * gap };
+    }
+    function step(dt, speed) {
+      time += dt;
+      for (const p of list) {
+        if (kind === "solid") {
+          const h = home(p), a = Math.min(6, speed * 0.03);
+          p.x = h.x + Math.sin(time * 9 + p.phase) * a;
+          p.y = h.y + Math.sin(time * 11 + p.phase2) * a;
+        } else {
+          const minY = kind === "liquid" ? box.y + box.h * (1 - fill) : box.y;
+          if (kind === "liquid") {            // leicht zufällig die Richtung ändern
+            const turn = (Math.random() - 0.5) * 4 * dt, c = Math.cos(turn), s = Math.sin(turn);
+            [p.vx, p.vy] = [p.vx * c - p.vy * s, p.vx * s + p.vy * c];
+          }
+          p.x += p.vx * speed * dt; p.y += p.vy * speed * dt;
+          if (p.x < box.x + r) { p.x = box.x + r; p.vx = Math.abs(p.vx); }
+          if (p.x > box.x + box.w - r) { p.x = box.x + box.w - r; p.vx = -Math.abs(p.vx); }
+          if (p.y < minY + r) { p.y = minY + r; p.vy = Math.abs(p.vy); }
+          if (p.y > box.y + box.h - r) { p.y = box.y + box.h - r; p.vy = -Math.abs(p.vy); }
+        }
+        p.node.setAttribute("cx", p.x); p.node.setAttribute("cy", p.y);
+      }
+    }
+    function setHeat(heat) { for (const p of list) p.node.setAttribute("fill", heatColor(heat)); }
+    function setSpacing(value) { gap = value; }
+    function bounds() {   // Umriss der Teilchen ("solid")
+      const width = (cols - 1) * gap + 2 * r, height = (rows - 1) * gap + 2 * r;
+      return { x: box.x + box.w / 2 - width / 2, y: box.y + box.h - 4 - height, w: width, h: height };
+    }
+    step(0, 0);
+    setHeat(0.3);
+    return { g, step, setHeat, setSpacing, bounds };
+  }
+
+  // Kasten (Gefäß) für Teilchen
+  function vessel(box, parent) {
+    return el("rect", { x: box.x - 4, y: box.y - 4, width: box.w + 8, height: box.h + 8, rx: 8, class: "vessel" }, parent);
+  }
+
   return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc,
     belowNormal, refracted, water, normalLine, eye, sun, lens, axis, lensRay, beamPath, objectArrow, hotSpot,
-    street, place, vehicle, clock, hourPieces, brace, cubes, balance, tank };
+    street, place, vehicle, clock, hourPieces, brace, cubes, balance, tank,
+    thermometer, heatColor, particles, vessel };
 }

@@ -335,3 +335,18 @@
 .expl-stage .balance__pivot  { fill: #1e293b; }
 .expl-stage .tank            { fill: none; stroke: #64748b; stroke-width: 4; stroke-linejoin: round; }
 .expl-stage .water--front   { fill-opacity: 0.35; pointer-events: none; }
+/* Temperatur: Thermometer, Teilchen */
+.expl-stage .thermo__tube    { fill: #fff; stroke: #64748b; stroke-width: 3; }
+.expl-stage .thermo__bulb, .expl-stage .thermo__liquid { fill: #ef4444; }
+.expl-stage .thermo__bulb    { stroke: #64748b; stroke-width: 3; }
+.expl-stage .thermo__tick    { stroke: #475569; stroke-width: 2; }
+.expl-stage .particle        { stroke: rgba(15, 23, 42, 0.35); stroke-width: 1.5; }
+.expl-stage .vessel          { fill: #fff; fill-opacity: 0.6; stroke: #64748b; stroke-width: 3; }
+.expl-stage .expand-outline  { fill: none; stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 5; }
+.expl-stage .level-line      { stroke-width: 2; stroke-dasharray: 6 5; }
+.expl-stage .level-line--water { stroke: #3b82f6; }
+.expl-stage .level-line--ice { stroke: #0e7490; }
+.expl-stage .lake-ice        { fill: #ecfeff; stroke: #67e8f9; stroke-width: 2; }
+.expl-stage .fish            { fill: #f97316; stroke: #9a3412; stroke-width: 1.5; }
+.expl-stage .fish__eye       { fill: #1e293b; }
+.expl-stage .ice-bond        { stroke: #67e8f9; stroke-width: 3; }

@@ -240,7 +240,40 @@
     {
       "front": "Temperatur",
       "section": "temperatur",
-      "items": []
+      "merksatz": "Alles besteht aus winzigen Teilchen, die sich immer bewegen. Je wärmer, desto schneller.",
+      "points": [
+        {
+          "term": "Thermometer",
+          "text": "misst die Temperatur in °C"
+        },
+        {
+          "term": "0 °C",
+          "text": "Wasser gefriert, bei 100 °C kocht es"
+        },
+        {
+          "term": "Zustände",
+          "text": "fest, flüssig, gasförmig"
+        },
+        {
+          "term": "Ausdehnung",
+          "text": "warm braucht mehr Platz"
+        },
+        {
+          "term": "Wasser ist besonders",
+          "text": "Eis braucht mehr Platz und schwimmt, Seen frieren von oben zu"
+        }
+      ],
+      "explainBtn": "teilchen",
+      "pictures": [
+        {
+          "src": "assets/bilder/physik/g-thermometer.svg",
+          "caption": "Thermometer"
+        },
+        {
+          "src": "assets/bilder/physik/g-teilchen.svg",
+          "caption": "Teilchen"
+        }
+      ]
     },
     {
       "front": "Stromkreise",

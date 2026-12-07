@@ -1,0 +1,64 @@
+{
+  "title": "What happens when it gets warm?",
+  "short": "Temperature",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "The thermometer",
+      "text": "<p><b>Temperature</b> is measured with a <b>thermometer</b>, in <b>degrees Celsius</b> (°C).</p><p>At <b>0 °C</b> water freezes, at <b>100 °C</b> it boils.</p><p>A classroom is about 20 °C, your body about 37 °C.</p>"
+    },
+    {
+      "title": "Everything is made of particles",
+      "text": "<p>Every substance – water, air, even a stone – is made of tiny <b>particles</b>.</p><p>They are far too small to see. And they are <b>always moving</b>.</p>"
+    },
+    {
+      "title": "Warmer means faster",
+      "text": "<p>When a substance gets <b>warmer</b>, its particles move <b>faster</b>.</p><p>When it cools down they get <b>slower</b> again. But they never stand completely still.</p><p class=\"hint\">That is temperature: how fast the particles move.</p>"
+    },
+    {
+      "title": "Solid, liquid, gas",
+      "text": "<p><b>Solid</b> (ice): the particles stay in their place and only jiggle.</p><p><b>Liquid</b> (water): they slide past each other.</p><p><b>Gas</b> (steam): they fly fast through the whole space.</p><p>From left to right it gets <b>warmer</b>.</p>"
+    },
+    {
+      "title": "Warm needs more space",
+      "text": "<p>When a substance gets warm, its particles jiggle more and need <b>more space</b>. The substance <b>expands</b>.</p><p>The particles themselves do <b>not get bigger</b> – only the gaps do.</p><p>That is why bridges have gaps: in summer they get a little longer.</p>"
+    },
+    {
+      "title": "Water is special",
+      "text": "<p>Almost all substances need <b>less</b> space when they get cold and solid. <b>Not water!</b></p><p>When it freezes, the particles arrange themselves in a loose pattern with gaps. <b>Ice needs more space</b> than water.</p><p>That is why ice is lighter than water – it <b>floats</b>. And a full bottle in the freezer can burst.</p>"
+    },
+    {
+      "title": "Lakes freeze from the top",
+      "text": "<p>In winter the ice forms <b>on top</b> of the lake, because ice floats.</p><p>At the bottom the water stays liquid, at about <b>4 °C</b>. At 4 °C water is heaviest, so it sinks to the bottom.</p><p>That is how <b>fish</b> survive the winter.</p>"
+    },
+    {
+      "title": "The key points",
+      "text": "<p>Everything is made of <b>particles</b> that are always moving.</p><p><b>Warmer</b> → faster. <b>Colder</b> → slower.</p><p>It is measured in <b>°C</b>. Water is special: <b>ice needs more space</b> and floats.</p>"
+    }
+  ],
+  "labels": {
+    "freeze": "0 °C: water freezes",
+    "room": "20 °C: room",
+    "body": "37 °C: body",
+    "boil": "100 °C: water boils",
+    "tiny": "drawn much, much bigger",
+    "cold": "cold",
+    "warm": "warm",
+    "solid": "solid",
+    "liquid": "liquid",
+    "gas": "gas",
+    "ice": "ice",
+    "water": "water",
+    "steam": "steam",
+    "warmer": "cold → warm",
+    "biggerWarm": "warm: needs more space",
+    "slow": "slow",
+    "fast": "fast",
+    "waterLevel": "water",
+    "iceLevel": "ice",
+    "moreSpace": "Ice needs more space!",
+    "winterAir": "Winter: −5 °C",
+    "iceTop": "ice",
+    "bottom4": "4 °C"
+  }
+}

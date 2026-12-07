@@ -1,0 +1,64 @@
+{
+  "title": "Was passiert, wenn es warm wird?",
+  "short": "Temperatur",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Das Thermometer",
+      "text": "<p>Die <b>Temperatur</b> misst man mit dem <b>Thermometer</b>, in <b>Grad Celsius</b> (°C).</p><p>Bei <b>0 °C</b> gefriert Wasser, bei <b>100 °C</b> kocht es.</p><p>Im Klassenzimmer sind es etwa 20 °C, dein Körper hat etwa 37 °C.</p>"
+    },
+    {
+      "title": "Alles besteht aus Teilchen",
+      "text": "<p>Jeder Stoff – Wasser, Luft, sogar ein Stein – besteht aus winzigen <b>Teilchen</b>.</p><p>Sie sind viel zu klein, um sie zu sehen. Und sie sind <b>immer in Bewegung</b>.</p>"
+    },
+    {
+      "title": "Wärmer heißt schneller",
+      "text": "<p>Wird ein Stoff <b>wärmer</b>, bewegen sich seine Teilchen <b>schneller</b>.</p><p>Kühlt er ab, werden sie wieder <b>langsamer</b>. Ganz still stehen sie aber nie.</p><p class=\"hint\">Das ist Temperatur: wie schnell die Teilchen sich bewegen.</p>"
+    },
+    {
+      "title": "Fest, flüssig, gasförmig",
+      "text": "<p><b>Fest</b> (Eis): Die Teilchen sitzen fest auf ihrem Platz und zittern nur.</p><p><b>Flüssig</b> (Wasser): Sie rutschen aneinander vorbei.</p><p><b>Gasförmig</b> (Dampf): Sie fliegen schnell durch den ganzen Raum.</p><p>Von links nach rechts wird es <b>wärmer</b>.</p>"
+    },
+    {
+      "title": "Warm braucht mehr Platz",
+      "text": "<p>Wird ein Stoff warm, zittern die Teilchen stärker und brauchen <b>mehr Platz</b>. Der Stoff <b>dehnt sich aus</b>.</p><p>Die Teilchen selbst werden dabei <b>nicht größer</b> – nur die Abstände.</p><p>Darum haben Brücken Fugen: Im Sommer werden sie ein Stück länger.</p>"
+    },
+    {
+      "title": "Wasser ist besonders",
+      "text": "<p>Fast alle Stoffe brauchen <b>weniger</b> Platz, wenn sie kalt und fest werden. <b>Wasser nicht!</b></p><p>Beim Gefrieren ordnen sich die Teilchen in einem lockeren Gitter mit Lücken an. <b>Eis braucht mehr Platz</b> als Wasser.</p><p>Darum ist Eis leichter als Wasser – es <b>schwimmt</b>. Und eine volle Flasche im Gefrierfach kann platzen.</p>"
+    },
+    {
+      "title": "Seen frieren von oben zu",
+      "text": "<p>Im Winter bildet sich das Eis <b>oben</b> auf dem See, weil Eis schwimmt.</p><p>Am Grund bleibt das Wasser flüssig, bei etwa <b>4 °C</b>. Bei 4 °C ist Wasser am schwersten, darum sinkt es nach unten.</p><p>So können die <b>Fische</b> im Winter überleben.</p>"
+    },
+    {
+      "title": "Das Wichtigste",
+      "text": "<p>Alles besteht aus <b>Teilchen</b>, die sich immer bewegen.</p><p><b>Wärmer</b> → schneller. <b>Kälter</b> → langsamer.</p><p>Gemessen wird in <b>°C</b>. Wasser ist besonders: <b>Eis braucht mehr Platz</b> und schwimmt oben.</p>"
+    }
+  ],
+  "labels": {
+    "freeze": "0 °C: Wasser gefriert",
+    "room": "20 °C: Zimmer",
+    "body": "37 °C: Körper",
+    "boil": "100 °C: Wasser kocht",
+    "tiny": "viel, viel größer gezeichnet",
+    "cold": "kalt",
+    "warm": "warm",
+    "solid": "fest",
+    "liquid": "flüssig",
+    "gas": "gasförmig",
+    "ice": "Eis",
+    "water": "Wasser",
+    "steam": "Dampf",
+    "warmer": "kalt → warm",
+    "biggerWarm": "warm: braucht mehr Platz",
+    "slow": "langsam",
+    "fast": "schnell",
+    "waterLevel": "Wasser",
+    "iceLevel": "Eis",
+    "moreSpace": "Eis braucht mehr Platz!",
+    "winterAir": "Winter: −5 °C",
+    "iceTop": "Eis",
+    "bottom4": "4 °C"
+  }
+}
