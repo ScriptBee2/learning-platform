@@ -9,6 +9,7 @@ const TEACHER = "aaaaaa";
 const STUDENT = "bbbbbb";
 const ENGLISH_STUDENT = "cccccc";
 const FISH_STUDENT = "dddddd";
+const TURTLE_STUDENT = "eeeeee";
 const DRAFT_MODUL = "mathe-sek2-termumformung";
 const HERO_READY = "document.querySelector('.hero__subtitle')";
 const THEMA_READY = "document.querySelector('.card-box__card')";
@@ -256,13 +257,15 @@ test("when the catalog cannot be loaded, the page says so in both languages inst
   }
 });
 
-test("each profile gets its own mascot: Nacho for the teacher, the hamster or the fish for students", async () => {
+test("each profile gets its own mascot: Nacho for the teacher, the hamster, the fish or the turtle for students", async () => {
   await visit(`?${TEACHER}`, "document.querySelector('.nacho-tip svg')");
   assert.equal(await page.evaluate("!!document.querySelector('.hamster-tip')"), false);
   await visit(`?${STUDENT}`, "document.querySelector('.hamster-tip svg')");
   assert.equal(await page.evaluate("!!document.querySelector('.nacho-tip')"), false);
   await visit(`?${FISH_STUDENT}`, "document.querySelector('.fisch-tip svg')");
   assert.equal(await page.evaluate("!!document.querySelector('.nacho-tip, .hamster-tip')"), false);
+  await visit(`?${TURTLE_STUDENT}`, "document.querySelector('.schildkroete-tip svg')");
+  assert.equal(await page.evaluate("!!document.querySelector('.nacho-tip, .hamster-tip, .fisch-tip')"), false);
   assertNoErrors();
 });
 
@@ -277,7 +280,7 @@ test("the exercise solution and the explainer use the profile's mascot as narrat
 });
 
 test("the narrator fills its 64 px slot for every mascot", async () => {
-  for (const [id, stage] of [[TEACHER, "nacho-stage"], [STUDENT, "hamster-stage"], [FISH_STUDENT, "fisch-stage"]]) {
+  for (const [id, stage] of [[TEACHER, "nacho-stage"], [STUDENT, "hamster-stage"], [FISH_STUDENT, "fisch-stage"], [TURTLE_STUDENT, "schildkroete-stage"]]) {
     await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${id}#binomische-formeln`, `document.querySelector('#explNarrator .${stage} svg')`);
     assert.deepEqual(await boxSizes("#explNarrator", stage), [[64, 64], [64, 64]]);
     assertNoErrors();
@@ -289,6 +292,36 @@ test("the narrator fills its 64 px slot for every mascot", async () => {
     assert.deepEqual(await boxSizes("#uebNarrator", stage), [[64, 64], [64, 64]]);
     assertNoErrors();
   }
+});
+
+test("the game runner poses the turtle in place, faces right and falls back to existing clips for other mascots", async () => {
+  await visit(`?${TURTLE_STUDENT}`, "document.querySelector('.schildkroete-tip svg')");
+  const turtle = await page.evaluate(`(async () => {
+    const { loadFigure, createMascot } = await import("./js/core/mascot.js");
+    const el = Object.assign(document.createElement("div"), { style: "--mascot-size: 86px" });
+    document.body.appendChild(el);
+    const figur = createMascot(await loadFigure("schildkroete"), { typ: "schildkroete", name: "Testi" }, key => key).createRunner(el);
+    figur.run();
+    await figur.jump(300);
+    await figur.trip(200);
+    const flip = el.querySelector('[data-p="flip"]').getAttribute("transform");
+    const size = [el.querySelector("svg").clientWidth, el.querySelector("svg").clientHeight];
+    figur.destroy();
+    return { flip, size, empty: el.innerHTML === "" };
+  })()`);
+  assert.deepEqual(turtle, { flip: "translate(200 0) scale(-1 1)", size: [86, 86], empty: true });
+  const fallback = await page.evaluate(`(async () => {
+    const { loadFigure, createMascot } = await import("./js/core/mascot.js");
+    const el = document.body.appendChild(document.createElement("div"));
+    const figur = createMascot(await loadFigure("hamster"), { typ: "hamster", name: "Dr. Hermann" }, key => key).createRunner(el);
+    figur.run();
+    await figur.jump();
+    const drawn = !!el.querySelector(".hamster-stage svg");
+    figur.destroy();
+    return drawn;
+  })()`);
+  assert.equal(fallback, true);
+  assertNoErrors();
 });
 
 test("finishing an exercise set shows the result with the profile's mascot", async () => {

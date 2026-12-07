@@ -6,8 +6,11 @@ const CALM_LOOP = ["idleCalm", "idleLook"];
 const FIGURES = {
   hamster: { script: "lib/hamster/hamster.js", stylesheet: "lib/hamster/hamster.css", global: "Hamster" },
   nacho: { script: "lib/nacho/nacho.js", stylesheet: "lib/nacho/nacho.css", global: "Nacho" },
-  fisch: { script: "lib/fisch/fisch.js", stylesheet: "lib/fisch/fisch.css", global: "Fisch" }
+  fisch: { script: "lib/fisch/fisch.js", stylesheet: "lib/fisch/fisch.css", global: "Fisch" },
+  schildkroete: { script: "lib/schildkroete/schildkroete.js", stylesheet: "lib/schildkroete/schildkroete.css", global: "Schildkroete" }
 };
+// Spielclips für Figuren, die (noch) keine eigenen haben: vorhandene Clips, damit jedes Profil spielen kann
+const GAME_FALLBACK = { stand: "idleCalm", walk: "idleCalm", run: "idleCalm", swim: "idleCalm", air: "idleCalm", jump: "tipHop", land: "tipHop", trip: "tipHop", cheer: "tipHop" };
 
 export const MASCOT_TYPES = Object.keys(FIGURES);
 
@@ -61,6 +64,36 @@ function narrator(figure, container) {
   };
 }
 
+// Läufer für Spiele: das Spiel bewegt den Container, die Figur liefert nur die Pose (auf der Stelle).
+function runner(figure, container, { facing = "right", shadow = true } = {}) {
+  const stage = document.createElement("div");
+  stage.className = "mascot-runner";
+  container.appendChild(stage);
+  const own = figure.gameClips ?? [];
+  const clipFor = name => own.includes(name) ? name : GAME_FALLBACK[name];
+  const character = figure.create(stage, { clip: clipFor("stand"), facing, shadow });
+  const loop = name => character.setLoop(clipFor(name));
+  // Einmal-Clips kehren danach von selbst zur laufenden Schleife zurück; ms streckt den Clip auf die Spieldauer
+  const once = (name, ms) => new Promise(resolve => character.play(clipFor(name), resolve, ms));
+
+  return {
+    stand: () => loop("stand"),
+    walk: () => loop("walk"),
+    run: () => loop("run"),
+    swim: () => loop("swim"),
+    air: () => loop("air"),
+    jump: ms => once("jump", ms),
+    land: ms => once("land", ms),
+    trip: ms => once("trip", ms),
+    cheer: () => once("cheer"),
+    face: direction => character.setFacing?.(direction),
+    destroy() {
+      character.destroy();
+      container.innerHTML = "";
+    }
+  };
+}
+
 export function createMascot(figure, maskottchen, t) {
   const name = maskottchen.name;
   return {
@@ -88,6 +121,7 @@ export function createMascot(figure, maskottchen, t) {
         }
       });
     },
-    createNarrator: container => narrator(figure, container)
+    createNarrator: container => narrator(figure, container),
+    createRunner: (container, options) => runner(figure, container, options)
   };
 }

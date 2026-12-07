@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schildkröte – Animationen</title>
+  <link rel="stylesheet" href="../schildkroete.css">
+  <style>
+    /* Heller Papier-Hintergrund wie css/base.css; "Dunkler Hintergrund" schaltet um */
+    :root {
+      --bg: #f2ede4; --bg-soft: #fdfaf4; --line: rgba(148, 163, 184, 0.4);
+      --text: #2c3440; --text-dim: #64748b; --accent: #22d3ee;
+      --paper: linear-gradient(rgba(180,160,120,0.15) 1px, transparent 1px);
+    }
+    body.dark {
+      --bg: #0f172a; --bg-soft: #1e293b; --line: #334155;
+      --text: #e2e8f0; --text-dim: #94a3b8; --paper: none;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem;
+      background: var(--bg) var(--paper) 0 0 / 100% 28px fixed; color: var(--text);
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      transition: background .2s, color .2s;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    header { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.5rem; margin-bottom: 1.2rem; }
+    h1 { margin: 0; font-size: 1.6rem; }
+    h2 { font-size: 1rem; color: var(--text-dim); font-weight: 600; margin: 2.4rem 0 .8rem; }
+
+    .toolbar, .actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+    .toolbar { position: sticky; top: 0; z-index: 20; padding: .6rem 0; background: var(--bg) var(--paper) 0 0 / 100% 28px fixed; }
+    button.btn {
+      font: inherit; font-size: .9rem; font-weight: 600;
+      padding: .45rem .9rem; border-radius: 10px; cursor: pointer;
+      background: var(--bg-soft); color: var(--text); border: 1px solid var(--line);
+    }
+    button.btn:hover { border-color: var(--accent); }
+    button.btn[aria-pressed="true"] { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+    .seg { display: inline-flex; }
+    .seg .btn { border-radius: 0; }
+    .seg .btn:first-child { border-radius: 10px 0 0 10px; }
+    .seg .btn:last-child  { border-radius: 0 10px 10px 0; }
+    .toolbar .label { font-size: .8rem; color: var(--text-dim); margin-left: .4rem; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+    .grid--small { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
+    .card {
+      position: relative; background: var(--bg-soft); border: 1px solid var(--line);
+      border-radius: 16px; padding: .9rem 1rem 1rem; text-align: center; overflow: hidden;
+    }
+    .card__head { display: flex; justify-content: space-between; align-items: flex-start; gap: .5rem; text-align: left; }
+    .card__name { font-weight: 700; font-family: ui-monospace, monospace; font-size: .88rem; }
+    .card__desc { font-size: .8rem; color: var(--text-dim); margin-top: .15rem; }
+    .card__replay {
+      font: inherit; font-size: 1rem; line-height: 1; padding: .3rem .45rem; border-radius: 8px; flex: none;
+      background: transparent; color: var(--text-dim); border: 1px solid var(--line); cursor: pointer;
+    }
+    .card__replay:hover { color: var(--text); border-color: var(--accent); }
+    .card__stage { min-height: 280px; display: flex; align-items: flex-end; justify-content: center; }
+    .grid--small .card__stage { min-height: 190px; padding-bottom: .4rem; }
+    .grid--small .schildkroete-stage { width: 120px; height: 120px; }
+
+    .tipdemo {
+      position: relative; height: 360px; overflow: hidden;
+      background: var(--bg-soft); border: 1px solid var(--line); border-radius: 16px;
+      margin-top: .8rem;
+    }
+    .lane {
+      position: relative; height: 200px; overflow: hidden; margin-top: .8rem;
+      border: 1px solid var(--line); border-radius: 16px;
+      background: linear-gradient(180deg, #bfe3f5 0%, #dff1f8 55%, #eaf6ee 100%);
+    }
+    .lane__ground {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 46px;
+      background: repeating-linear-gradient(90deg, #e8a08f 0 60px, #f0b3a3 60px 120px);
+      border-top: 4px solid #2f9e5a; animation: laneScroll .9s linear infinite;
+    }
+    .lane--walk .lane__ground { animation-duration: 2.6s; }
+    .lane--stand .lane__ground { animation-play-state: paused; }
+    @keyframes laneScroll { to { background-position-x: -120px; } }
+    .lane__runner { position: absolute; left: 16%; bottom: 30px; width: 86px; }
+    .lane__fig { --mascot-size: 86px; }
+    .lane__runner.is-jumping { animation: laneJump .62s ease; }
+    @keyframes laneJump { 0%, 14%, 100% { transform: translateY(0); } 50% { transform: translateY(-78px); } 82% { transform: translateY(0); } }
+    .tipdemo__hint { position: absolute; right: 1rem; top: .8rem; max-width: 46%; font-size: .85rem; color: var(--text-dim); text-align: right; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Schildkröte – Animationen</h1>
+  </header>
+
+  <div class="toolbar">
+    <button type="button" class="btn" id="replayAll">&#8635; Alle neu abspielen</button>
+    <button type="button" class="btn" id="pause" aria-pressed="false">&#10074;&#10074; Pause</button>
+    <span class="label">Tempo</span>
+    <span class="seg" id="speed">
+      <button type="button" class="btn" data-rate="1" aria-pressed="true">1×</button>
+      <button type="button" class="btn" data-rate="0.5" aria-pressed="false">½×</button>
+      <button type="button" class="btn" data-rate="0.25" aria-pressed="false">¼×</button>
+    </span>
+    <button type="button" class="btn" id="theme" aria-pressed="false">Dunkler Hintergrund</button>
+  </div>
+
+  <h2>Quiz-Ergebnis – mit Auftritt, danach Endlosschleife</h2>
+  <div class="grid" id="moods"></div>
+
+  <h2>Tipp-Schildkröte – live zum Ausprobieren</h2>
+  <div class="actions">
+    <button type="button" class="btn" id="tipGreet">Begrüßung</button>
+    <button type="button" class="btn" id="tipNext">Nächster Tipp</button>
+    <button type="button" class="btn" id="tipClose">Schließen</button>
+  </div>
+  <div class="tipdemo" id="tipdemo">
+    <p class="tipdemo__hint">Auf die Schildkröte klicken = neuer Tipp.<br>Nach „Schließen“ lugt sie schüchtern über den Rand – ihre Augen folgen der Maus.</p>
+  </div>
+
+  <h2>Spiele – Seitscroller (86 px, Blick nach rechts; das Spiel bewegt, die Figur posiert)</h2>
+  <div class="actions" id="laneBtns">
+    <button type="button" class="btn" data-loop="walk">Gehen</button>
+    <button type="button" class="btn" data-loop="run" aria-pressed="true">Rennen</button>
+    <button type="button" class="btn" data-loop="swim">Schwimmen</button>
+    <button type="button" class="btn" data-loop="stand">Stehen</button>
+    <button type="button" class="btn" id="laneJump">Springen (Leertaste)</button>
+    <button type="button" class="btn" id="laneTrip">Stolpern</button>
+    <button type="button" class="btn" id="laneCheer">Jubeln</button>
+  </div>
+  <div class="lane" id="lane"><div class="lane__ground"></div><div class="lane__runner" id="laneRunner"><div class="lane__fig"></div></div></div>
+  <div class="grid grid--small" id="game"></div>
+
+  <h2>Alle Clips einzeln (Schleife)</h2>
+  <div class="grid grid--small" id="clips"></div>
+
+  <script src="../schildkroete.js"></script>
+  <script>
+    (function () {
+      const MOODS = {
+        sad:     "0–4 richtig",
+        ok:      "5–7 richtig",
+        great:   "8–9 richtig",
+        perfect: "10 von 10"
+      };
+      const CLIPS = [
+        ["intro_ok",     "Auftritt: plumpst herein, federt, Bläschen"],
+        ["intro_sad",    "Auftritt traurig"],
+        ["sad",          "Tränen, Schluchzer, zieht den Kopf ein, wischt sich übers Auge, lugt hoffnungsvoll"],
+        ["ok",           "Umschauen, verlegen rot werden, kleines Winken, Nicken"],
+        ["great",        "Zwei Freudenhüpfer, Wackeltanz, Winken"],
+        ["perfect",      "Salto, Konfetti, Jubelflattern, stolz"],
+        ["tipEnter",     "Tipp: paddelt von unten herauf, winkt"],
+        ["tipTalk",      "Tipp: erzählt und zeigt mit der Flosse"],
+        ["tipHop",       "Tipp: Hüpfer vor dem nächsten Tipp"],
+        ["tipBye",       "Tipp: winkt, zieht den Kopf ein, taucht ab"],
+        ["tipPeek",      "Tipp: lugt über den Rand, mal schüchtern"],
+        ["tipPopUp",     "Tipp: springt überrascht hoch"],
+        ["idleLook",     "Leerlauf: Hals lang, neugierig umschauen"],
+        ["idleShy",      "Leerlauf: wird rot, zieht den Kopf ein, lugt"],
+        ["idleBubble",   "Leerlauf: blubbert Bläschen"],
+        ["idleSwim",     "Leerlauf: paddelt träumerisch in der Luft"],
+        ["idleYawn",     "Leerlauf: gähnt, streckt sich, döst kurz"]
+      ];
+      const GAME = [
+        ["stand", "Stehen"], ["walk", "Gehen"], ["run", "Rennen"], ["swim", "Schwimmen"],
+        ["jump", "Springen (0,62 s)"], ["air", "Flugphase"], ["land", "Landen"], ["trip", "Stolpern"], ["cheer", "Jubeln"]
+      ];
+
+      function card(parent, name, desc, start) {
+        const el = document.createElement("div");
+        el.className = "card";
+        el.innerHTML =
+          '<div class="card__head"><div><div class="card__name">' + name + "</div>" +
+          '<div class="card__desc">' + desc + "</div></div>" +
+          '<button type="button" class="card__replay" title="Neu abspielen">&#8635;</button></div>' +
+          '<div class="card__stage"></div>';
+        parent.appendChild(el);
+        const stage = el.querySelector(".card__stage");
+        function play() { start(stage); }
+        el.querySelector(".card__replay").addEventListener("click", play);
+        play();
+        return play;
+      }
+
+      const replays = [];
+      Object.keys(MOODS).forEach(function (m) {
+        replays.push(card(document.getElementById("moods"), m, MOODS[m], function (stage) {
+          Schildkroete.show(stage, m === "perfect" ? 10 : m === "great" ? 9 : m === "ok" ? 6 : 2, 10);
+        }));
+      });
+      CLIPS.forEach(function (c) {
+        replays.push(card(document.getElementById("clips"), c[0], c[1], function (stage) {
+          stage.innerHTML = '<div class="schildkroete-stage"></div>';
+          Schildkroete.create(stage.firstChild, { clip: c[0], hold: 0.6 });
+        }));
+      });
+
+      GAME.forEach(function (c) {
+        replays.push(card(document.getElementById("game"), c[0], c[1], function (stage) {
+          stage.innerHTML = '<div class="schildkroete-stage"></div>';
+          Schildkroete.create(stage.firstChild, { clip: c[0], facing: "right", hold: c[0] === "jump" || c[0] === "trip" || c[0] === "land" || c[0] === "cheer" ? 0.5 : 0 });
+        }));
+      });
+
+      // Spielstreifen: Figur läuft auf der Stelle, der Boden scrollt; Sprunghöhe macht das „Spiel" per CSS
+      const lane = document.getElementById("lane"), runner = document.getElementById("laneRunner");
+      const fig = Schildkroete.create(runner.firstChild, { clip: "run", facing: "right" });
+      let loop = "run";
+      lane.className = "lane lane--run";
+      document.querySelectorAll("#laneBtns [data-loop]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          loop = b.dataset.loop;
+          lane.className = "lane lane--" + loop;
+          fig.setLoop(loop);
+          document.querySelectorAll("#laneBtns [data-loop]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        });
+      });
+      function jump() {
+        runner.classList.remove("is-jumping"); void runner.offsetWidth; runner.classList.add("is-jumping");
+        fig.play("jump", null, 620);
+      }
+      document.getElementById("laneJump").addEventListener("click", jump);
+      document.getElementById("laneTrip").addEventListener("click", function () { fig.play("trip"); });
+      document.getElementById("laneCheer").addEventListener("click", function () { fig.play("cheer"); });
+      document.addEventListener("keydown", function (e) { if (e.code === "Space" && e.target === document.body) { e.preventDefault(); jump(); } });
+
+      // Tipp-Schildkröte in der Demo-Box
+      const GREETING = "Hallo! Ich bin dein Lern-Schildkroete. Klick mich an, wenn du einen Tipp brauchst!";
+      const tip = Schildkroete.tips({
+        container: document.getElementById("tipdemo"),
+        remember: false, delay: 400, greeting: GREETING,
+        tips: [
+          "Metall + Nichtmetall? Dann ist es eine Ionenbindung.",
+          "Die Hauptgruppen-Nummer verrät die Zahl der Außenelektronen.",
+          "Edelgase haben eine volle Außenschale. Deshalb reagieren sie kaum.",
+          "Quiz-Trick: Prüf zuerst, ob ein Metall dabei ist. Das spart Zeit!"
+        ]
+      });
+      document.getElementById("tipGreet").addEventListener("click", function () { tip.tell(GREETING, "Hallo!"); });
+      document.getElementById("tipNext").addEventListener("click", function () { tip.tell(); });
+      document.getElementById("tipClose").addEventListener("click", function () { tip.close(); });
+
+      // Toolbar
+      document.getElementById("replayAll").addEventListener("click", function () {
+        replays.forEach(function (r) { r(); });
+      });
+      const pauseBtn = document.getElementById("pause");
+      let paused = false;
+      pauseBtn.addEventListener("click", function () {
+        paused = !paused;
+        Schildkroete.setPaused(paused);
+        pauseBtn.setAttribute("aria-pressed", String(paused));
+        pauseBtn.innerHTML = paused ? "&#9654; Weiter" : "&#10074;&#10074; Pause";
+      });
+      document.querySelectorAll("#speed .btn").forEach(function (b) {
+        b.addEventListener("click", function () {
+          Schildkroete.setSpeed(parseFloat(b.dataset.rate));
+          document.querySelectorAll("#speed .btn").forEach(function (x) {
+            x.setAttribute("aria-pressed", String(x === b));
+          });
+        });
+      });
+      const themeBtn = document.getElementById("theme");
+      themeBtn.addEventListener("click", function () {
+        themeBtn.setAttribute("aria-pressed", String(document.body.classList.toggle("dark")));
+      });
+    })();
+  </script>
+</body>
+</html>
