@@ -116,7 +116,7 @@
     <p class="tipdemo__hint">Auf die Schildkröte klicken = neuer Tipp.<br>Nach „Schließen“ lugt sie schüchtern über den Rand – ihre Augen folgen der Maus.</p>
   </div>
 
-  <h2>Spiele – Seitscroller (86 px, Blick nach rechts; das Spiel bewegt, die Figur posiert)</h2>
+  <h2>Spiele – Seitscroller (Seitenansicht, 86 px; das Spiel bewegt, die Figur posiert)</h2>
   <div class="actions" id="laneBtns">
     <button type="button" class="btn" data-loop="walk">Gehen</button>
     <button type="button" class="btn" data-loop="run" aria-pressed="true">Rennen</button>
@@ -197,13 +197,13 @@
       GAME.forEach(function (c) {
         replays.push(card(document.getElementById("game"), c[0], c[1], function (stage) {
           stage.innerHTML = '<div class="schildkroete-stage"></div>';
-          Schildkroete.create(stage.firstChild, { clip: c[0], facing: "right", hold: c[0] === "jump" || c[0] === "trip" || c[0] === "land" || c[0] === "cheer" ? 0.5 : 0 });
+          Schildkroete.create(stage.firstChild, { clip: c[0], view: "side", hold: c[0] === "jump" || c[0] === "trip" || c[0] === "land" || c[0] === "cheer" ? 0.5 : 0 });
         }));
       });
 
       // Spielstreifen: Figur läuft auf der Stelle, der Boden scrollt; Sprunghöhe macht das „Spiel" per CSS
       const lane = document.getElementById("lane"), runner = document.getElementById("laneRunner");
-      const fig = Schildkroete.create(runner.firstChild, { clip: "run", facing: "right" });
+      const fig = Schildkroete.create(runner.firstChild, { clip: "run", view: "side" });
       let loop = "run";
       lane.className = "lane lane--run";
       document.querySelectorAll("#laneBtns [data-loop]").forEach(function (b) {

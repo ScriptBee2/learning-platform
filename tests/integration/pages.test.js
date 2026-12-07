@@ -294,7 +294,7 @@ test("the narrator fills its 64 px slot for every mascot", async () => {
   }
 });
 
-test("the game runner poses the turtle in place, faces right and falls back to existing clips for other mascots", async () => {
+test("the game runner poses the turtle in place in its side view and falls back to existing clips for other mascots", async () => {
   await visit(`?${TURTLE_STUDENT}`, "document.querySelector('.schildkroete-tip svg')");
   const turtle = await page.evaluate(`(async () => {
     const { loadFigure, createMascot } = await import("./js/core/mascot.js");
@@ -307,13 +307,17 @@ test("the game runner poses the turtle in place, faces right and falls back to e
     const replaced = figur.jump(600);
     const tripped = await figur.trip(200);
     const settled = [done, await replaced, tripped];
-    const flip = el.querySelector('[data-p="flip"]').getAttribute("transform");
+    const flipper = () => el.querySelector('[data-p="flip"]').getAttribute("transform");
+    const flip = [flipper()];
+    figur.face("left");
+    flip.push(flipper());
+    const side = !!el.querySelector('[data-p="eyeR"]') && !el.querySelector('[data-p="eyeL"]');
     const size = [el.querySelector("svg").clientWidth, el.querySelector("svg").clientHeight];
     const last = figur.jump(5000);
     figur.destroy();
-    return { settled, flip, size, empty: el.innerHTML === "", afterDestroy: await last };
+    return { settled, flip, side, size, empty: el.innerHTML === "", afterDestroy: await last };
   })()`);
-  assert.deepEqual(turtle, { settled: [true, false, true], flip: "translate(200 0) scale(-1 1)", size: [86, 86], empty: true, afterDestroy: false });
+  assert.deepEqual(turtle, { settled: [true, false, true], flip: ["", "translate(200 0) scale(-1 1)"], side: true, size: [86, 86], empty: true, afterDestroy: false });
   const fallback = await page.evaluate(`(async () => {
     const { loadFigure, createMascot } = await import("./js/core/mascot.js");
     const el = document.body.appendChild(document.createElement("div"));

@@ -71,7 +71,7 @@ function runner(figure, container, { facing = "right", shadow = true } = {}) {
   container.appendChild(stage);
   const own = figure.gameClips ?? [];
   const clipFor = name => own.includes(name) ? name : GAME_FALLBACK[name];
-  const character = figure.create(stage, { clip: clipFor("stand"), facing, shadow });
+  const character = figure.create(stage, { clip: clipFor("stand"), facing, shadow, view: "side" });
   if (!shadow) stage.querySelector('[data-p="shadow"]')?.style.setProperty("display", "none");
   // Die Figur kennt nur einen Abschluss-Callback: ein neuer Clip beendet das Warten auf den alten (mit false)
   let pending = null;
