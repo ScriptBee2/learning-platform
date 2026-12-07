@@ -1,0 +1,44 @@
+{
+  "title": "How does a mirror work?",
+  "short": "Light & mirror",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "Like a ball",
+      "text": "<p>Throw a ball <b>at an angle</b> onto the floor. It bounces back up <b>at the same angle</b> – just to the other side.</p><p>Light does exactly the same at a mirror.</p>"
+    },
+    {
+      "title": "Light hits the mirror",
+      "text": "<p>Now we shine a <b>torch</b> at a <b>mirror</b> at an angle.</p><p>The ray bounces off and leaves <b>on the other side</b> – just like the ball.</p>"
+    },
+    {
+      "title": "The normal",
+      "text": "<p>At the point where the light hits, we imagine a line standing <b>at right angles</b> to the mirror. It is called the <b>normal</b>.</p><p>We measure the angles from this line – <b>not</b> from the mirror.</p>"
+    },
+    {
+      "title": "Two equal angles",
+      "text": "<p>The angle between the incoming ray and the normal is the <b>angle of incidence</b> (yellow).</p><p>The angle between the outgoing ray and the normal is the <b>angle of reflection</b> (blue).</p><p>Both are <b>the same size</b>.</p>"
+    },
+    {
+      "title": "Steeper in, steeper out",
+      "text": "<p>If you tilt the torch, <b>both</b> angles change together.</p><p>Flat in → flat out. Steep in → steep out.</p><p><b>Angle of incidence = angle of reflection</b>.</p>"
+    },
+    {
+      "title": "Smooth or rough",
+      "text": "<p>A <b>mirror</b> is perfectly smooth: all rays bounce off <b>in order</b>. That is why you see <b>yourself</b> in it.</p><p>Under a magnifying glass, paper is <b>rough</b>: the rays fly off <b>every which way</b>.</p><p>That is why you can't see yourself in paper.</p>"
+    },
+    {
+      "title": "The key points",
+      "text": "<p>Light bounces off a mirror <b>like a ball</b>.</p><p>Angles are measured from the <b>normal</b>.</p><p><b>Angle of incidence = angle of reflection</b>.</p>"
+    }
+  ],
+  "labels": {
+    "floor": "Floor",
+    "mirror": "Mirror",
+    "normal": "Normal",
+    "paper": "Paper (rough)",
+    "incidence": "Angle of incidence",
+    "reflection": "Angle of reflection",
+    "rule": "Angle of incidence = angle of reflection"
+  }
+}

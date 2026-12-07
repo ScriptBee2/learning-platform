@@ -1,0 +1,44 @@
+{
+  "title": "Wie funktioniert ein Spiegel?",
+  "short": "Licht & Spiegel",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Wie ein Ball",
+      "text": "<p>Wirf einen Ball <b>schräg</b> auf den Boden. Er springt <b>genauso schräg</b> wieder hoch – nur auf die andere Seite.</p><p>Genau so macht es das Licht am Spiegel.</p>"
+    },
+    {
+      "title": "Licht trifft den Spiegel",
+      "text": "<p>Jetzt leuchten wir mit einer <b>Taschenlampe</b> schräg auf einen <b>Spiegel</b>.</p><p>Der Lichtstrahl prallt ab und geht <b>auf der anderen Seite</b> wieder weg – wie der Ball.</p>"
+    },
+    {
+      "title": "Das Lot",
+      "text": "<p>Am Auftreffpunkt denken wir uns eine Linie, die <b>senkrecht</b> auf dem Spiegel steht. Sie heißt <b>Lot</b>.</p><p>Von dieser Linie aus messen wir die Winkel – <b>nicht</b> vom Spiegel aus.</p>"
+    },
+    {
+      "title": "Zwei gleiche Winkel",
+      "text": "<p>Der Winkel zwischen ankommendem Strahl und Lot heißt <b>Einfallswinkel</b> (gelb).</p><p>Der Winkel zwischen weggehendem Strahl und Lot heißt <b>Reflexionswinkel</b> (blau).</p><p>Beide sind <b>gleich groß</b>.</p>"
+    },
+    {
+      "title": "Schräger rein, schräger raus",
+      "text": "<p>Kippst du die Taschenlampe, ändern sich <b>beide</b> Winkel gleich mit.</p><p>Flach rein → flach raus. Steil rein → steil raus.</p><p><b>Einfallswinkel = Reflexionswinkel</b>.</p>"
+    },
+    {
+      "title": "Glatt oder rau",
+      "text": "<p>Ein <b>Spiegel</b> ist ganz glatt: Alle Strahlen prallen <b>geordnet</b> ab. Darum siehst du darin <b>dich selbst</b>.</p><p>Papier ist unter der Lupe <b>rau</b>: Die Strahlen fliegen <b>durcheinander</b> in alle Richtungen.</p><p>Deshalb spiegelst du dich nicht im Papier.</p>"
+    },
+    {
+      "title": "Das Wichtigste",
+      "text": "<p>Licht prallt vom Spiegel ab <b>wie ein Ball</b>.</p><p>Gemessen wird vom <b>Lot</b> aus.</p><p><b>Einfallswinkel = Reflexionswinkel</b>.</p>"
+    }
+  ],
+  "labels": {
+    "floor": "Boden",
+    "mirror": "Spiegel",
+    "normal": "Lot",
+    "paper": "Papier (rau)",
+    "incidence": "Einfallswinkel",
+    "reflection": "Reflexionswinkel",
+    "rule": "Einfallswinkel = Reflexionswinkel"
+  }
+}

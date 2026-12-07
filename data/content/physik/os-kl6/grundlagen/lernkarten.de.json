@@ -41,7 +41,40 @@
     {
       "front": "Licht & Spiegel",
       "section": "licht",
-      "items": []
+      "merksatz": "Licht prallt vom Spiegel ab wie ein Ball vom Boden: so schräg, wie es ankommt, geht es wieder weg.",
+      "points": [
+        {
+          "term": "Lot",
+          "text": "gedachte Linie, senkrecht auf dem Spiegel"
+        },
+        {
+          "term": "Einfallswinkel",
+          "text": "zwischen ankommendem Strahl und Lot"
+        },
+        {
+          "term": "Reflexionswinkel",
+          "text": "zwischen weggehendem Strahl und Lot"
+        },
+        {
+          "term": "Regel",
+          "text": "Einfallswinkel = Reflexionswinkel"
+        },
+        {
+          "term": "glatt oder rau",
+          "text": "Spiegel wirft geordnet zurück, Papier streut in alle Richtungen"
+        }
+      ],
+      "explainBtn": "licht-spiegel",
+      "pictures": [
+        {
+          "src": "assets/bilder/physik/reflexion.svg",
+          "caption": "Spiegel"
+        },
+        {
+          "src": "assets/bilder/physik/streuung.svg",
+          "caption": "Papier streut"
+        }
+      ]
     },
     {
       "front": "Licht & Brechung",

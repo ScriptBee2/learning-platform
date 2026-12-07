@@ -1,4 +1,4 @@
-// Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten.
+// Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel.
 // Beschriftungen kommen fertig übersetzt von der Erklärung (D.t), hier steht kein Text.
 
 const LAMP_R = 22;
@@ -44,11 +44,11 @@ export function physikWerkzeug({ el, txt, tween }) {
     return { dx, dy, length };
   }
 
-  // Lichtstrahl, der sich von der Lampe aus zeichnet (ms = 0: sofort da)
-  function ray(from, deg, wallX, bodies, ms) {
+  // Lichtstrahl, der sich von der Lampe aus zeichnet (ms = 0: sofort da); parent: z. B. eine Gruppe, die neu gezeichnet wird
+  function ray(from, deg, wallX, bodies, ms, parent) {
     const { dx, dy, length } = rayLength(from, deg, wallX, bodies);
     const start = LAMP_R + 2, run = Math.max(0, length - start);
-    const line = el("line", { x1: from.x + dx * start, y1: from.y + dy * start, x2: from.x + dx * length, y2: from.y + dy * length, class: "ray" });
+    const line = el("line", { x1: from.x + dx * start, y1: from.y + dy * start, x2: from.x + dx * length, y2: from.y + dy * length, class: "ray" }, parent);
     if (ms) {
       line.style.strokeDasharray = run;
       line.style.strokeDashoffset = run;
@@ -58,9 +58,9 @@ export function physikWerkzeug({ el, txt, tween }) {
   }
 
   // Fächer aus Strahlen zwischen zwei Winkeln
-  function rays(from, fromDeg, toDeg, step, wallX, bodies, ms) {
+  function rays(from, fromDeg, toDeg, step, wallX, bodies, ms, parent) {
     const lines = [];
-    for (let deg = fromDeg; deg <= toDeg + 0.001; deg += step) lines.push(ray(from, deg, wallX, bodies, ms));
+    for (let deg = fromDeg; deg <= toDeg + 0.001; deg += step) lines.push(ray(from, deg, wallX, bodies, ms, parent));
     return lines;
   }
 
@@ -81,5 +81,69 @@ export function physikWerkzeug({ el, txt, tween }) {
     return el("polygon", { points: `${b.x},${b.y - b.r} ${wallX},${span[0]} ${wallX},${span[1]} ${b.x},${b.y + b.r}`, class: "shadow-cone" }, parent);
   }
 
-  return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone };
+  // --- Spiegel ---
+
+  // waagerechter Spiegel von x1 bis x2 auf Höhe y, mit Schraffur darunter
+  function mirror(x1, x2, y, text) {
+    el("rect", { x: x1, y, width: x2 - x1, height: 14, rx: 3, class: "mirror" });
+    el("line", { x1: x1 + 6, y1: y + 3, x2: x2 - 6, y2: y + 3, class: "mirror__shine" });
+    for (let x = x1 + 10; x <= x2 - 4; x += 20) el("line", { x1: x, y1: y + 14, x2: x - 12, y2: y + 28, class: "mirror__hatch" });
+    label(text, x2 + 34, y + 12);
+  }
+
+  // raue Fläche (z. B. Papier) als Zickzack
+  function rough(x1, x2, y, text) {
+    let d = `M${x1} ${y}`;
+    for (let x = x1 + 20, k = 0; x <= x2; x += 20, k++) d += ` L${x} ${y - (k % 2 ? 4 : 12)}`;
+    el("path", { d: d + ` L${x2} ${y + 12} L${x1} ${y + 12} Z`, class: "rough" });
+    label(text, (x1 + x2) / 2, y + 34);
+  }
+
+  // Punkt im Abstand len vom Auftreffpunkt p, Winkel deg zum Lot; side -1 links (ankommend), +1 rechts (weggehend)
+  function fromNormal(p, deg, side, len) {
+    const a = deg * Math.PI / 180;
+    return { x: p.x + side * Math.sin(a) * len, y: p.y - Math.cos(a) * len };
+  }
+
+  // gerader Lichtstrahl von from nach to, zeichnet sich in ms auf; Rückgabe wartet auf das Ende
+  function beam(from, to, ms, parent) {
+    const line = el("line", { x1: from.x, y1: from.y, x2: to.x, y2: to.y, class: "ray" }, parent);
+    if (!ms) return Promise.resolve(line);
+    const length = Math.hypot(to.x - from.x, to.y - from.y);
+    line.style.strokeDasharray = length;
+    line.style.strokeDashoffset = length;
+    return tween(ms, t => { line.style.strokeDashoffset = length * (1 - t); }).then(() => line);
+  }
+
+  // Pfeilspitze in der Mitte eines Strahls (zeigt die Richtung des Lichts)
+  function arrow(from, to, parent) {
+    const a = Math.atan2(to.y - from.y, to.x - from.x), mx = (from.x + to.x) / 2, my = (from.y + to.y) / 2;
+    const points = [[10, 0], [-6, -6], [-6, 6]]
+      .map(([u, v]) => (mx + u * Math.cos(a) - v * Math.sin(a)) + "," + (my + u * Math.sin(a) + v * Math.cos(a))).join(" ");
+    return el("polygon", { points, class: "ray-arrow" }, parent);
+  }
+
+  // Taschenlampe, die von pos aus auf target zeigt
+  function torch(pos, target, parent) {
+    const deg = Math.atan2(target.y - pos.y, target.x - pos.x) * 180 / Math.PI;
+    const g = el("g", { transform: `translate(${pos.x} ${pos.y}) rotate(${deg})` }, parent);
+    el("rect", { x: -34, y: -9, width: 30, height: 18, rx: 4, class: "torch" }, g);
+    el("rect", { x: -6, y: -12, width: 10, height: 24, rx: 3, class: "torch__head" }, g);
+    return g;
+  }
+
+  // gestricheltes Lot über dem Punkt p
+  function normal(p, height, text, parent) {
+    const line = el("line", { x1: p.x, y1: p.y, x2: p.x, y2: p.y - height, class: "normal" }, parent);
+    if (text) txt(text, { class: "note small", x: p.x, y: p.y - height - 8 }, parent);
+    return line;
+  }
+
+  // Winkelbogen zwischen Lot und Strahl; kind "in" (Einfallswinkel) oder "out" (Reflexionswinkel)
+  function angleArc(p, deg, side, r, kind, parent) {
+    const end = fromNormal(p, deg, side, r);
+    return el("path", { d: `M${p.x} ${p.y} L${p.x} ${p.y - r} A${r} ${r} 0 0 ${side > 0 ? 1 : 0} ${end.x} ${end.y} Z`, class: "angle angle--" + kind }, parent);
+  }
+
+  return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc };
 }

@@ -239,3 +239,21 @@
 .expl-stage .shadow--core { fill: #334155; }
 .expl-stage .shadow--half { fill: #94a3b8; }
 .expl-stage .shadow-cone  { fill: #475569; fill-opacity: 0.18; }
+.expl-stage .ray-arrow     { fill: #f59e0b; }
+.expl-stage .mirror        { fill: #cbd5e1; stroke: #64748b; stroke-width: 2; }
+.expl-stage .mirror__shine { stroke: #f8fafc; stroke-width: 3; }
+.expl-stage .mirror__hatch { stroke: #94a3b8; stroke-width: 2; }
+.expl-stage .rough         { fill: #e7d9c3; stroke: #a8916f; stroke-width: 2; }
+.expl-stage .floor         { fill: #d6c7ad; stroke: #a8916f; stroke-width: 2; }
+.expl-stage .torch         { fill: #475569; }
+.expl-stage .torch__head   { fill: #fbbf24; }
+.expl-stage .normal        { stroke: #64748b; stroke-width: 2; stroke-dasharray: 6 6; }
+.expl-stage .angle         { fill-opacity: 0.7; stroke-width: 2; }
+.expl-stage .angle--in     { fill: #fde68a; stroke: #d97706; }
+.expl-stage .angle--out    { fill: #bfdbfe; stroke: #2563eb; }
+.expl-stage .angle-label   { font-weight: 700; }
+.expl-stage .angle-label--in  { fill: #b45309; }
+.expl-stage .angle-label--out { fill: #1d4ed8; }
+.expl-stage .rule-line     { font-size: 17px; font-weight: 700; }
+.expl-stage .bounce-ball   { fill: #ef4444; stroke: #991b1b; stroke-width: 2; }
+.expl-stage .bounce-trail  { fill: none; stroke: #ef4444; stroke-width: 2.5; stroke-dasharray: 4 6; }

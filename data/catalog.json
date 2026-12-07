@@ -156,7 +156,7 @@
         { "typ": "lernkarten", "slot": "aside" },
         { "typ": "tipps" }
       ],
-      "explain": ["licht-schatten"]
+      "explain": ["licht-schatten", "licht-spiegel"]
     },
     {
       "id": "physik-os-kl6-bewegung",

@@ -47,10 +47,11 @@ const SCENES = [
     run: async function (D) {
       const lamp = room(D);
       const live = D.el("g", {});
-      const ball = D.ball(300, MID, 35);
+      const ball = D.ball(300, MID, 35, D.t("ball"));
       function draw() {
         while (live.firstChild) live.removeChild(live.firstChild);
         const span = D.shadowSpan(lamp, ball, WALL_X);
+        D.rays(lamp, -18, 18, 3, WALL_X, [ball], 0, live);
         D.shadowCone(ball, span, WALL_X, live);
         D.shade(WALL_X, span, "core", live);
       }
