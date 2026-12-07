@@ -722,6 +722,26 @@ strong { color: var(--text-strong); font-weight: 700; }
 .prose ul, .prose ol, .card-list { padding-left: var(--sp-5); }
 .card-list { line-height: var(--lh-relaxed); }
 .prose li + li, .card-list li + li { margin-top: var(--sp-2); }
+
+/* Lernkarten-Rückseiten (Lernkarten-Engine und Periodensystem): Merksatz oben, kleine Beispielbilder unten */
+.merksatz {
+  padding: var(--sp-4);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  background: var(--surface-sunken);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+}
+.card-example {
+  display: flex;
+  gap: var(--sp-4);
+  margin-top: var(--sp-6);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--border);
+}
+.card-example__item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: var(--sp-1); }
+.card-example__cap { font-size: var(--fs-sm); color: var(--text-muted); }
+.card-example__item img { height: 80px; max-width: 100%; }
 .prose .muted { font-size: var(--fs-sm); }
 
 /* ---------- 10. Quiz ---------- */

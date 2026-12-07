@@ -1,7 +1,55 @@
 {
   "cards": [
     {
-      "front": "Licht",
+      "front": "Licht & Schatten",
+      "section": "licht",
+      "merksatz": "Licht geht geradeaus. Steht ein Körper im Weg, entsteht dahinter ein Schatten.",
+      "points": [
+        {
+          "term": "Lichtquelle",
+          "text": "leuchtet selbst – Sonne, Lampe, Kerze"
+        },
+        {
+          "term": "beleuchtet",
+          "text": "wirft nur Licht zurück – Mond, Buch"
+        },
+        {
+          "term": "Schatten",
+          "text": "hat die Form des Körpers"
+        },
+        {
+          "term": "näher an der Lampe",
+          "text": "größerer Schatten"
+        },
+        {
+          "term": "zwei Lampen",
+          "text": "Kernschatten und Halbschatten"
+        }
+      ],
+      "explainBtn": "licht-schatten",
+      "pictures": [
+        {
+          "src": "assets/bilder/physik/lichtquelle.svg",
+          "caption": "Lichtquelle"
+        },
+        {
+          "src": "assets/bilder/physik/schatten.svg",
+          "caption": "Schatten"
+        }
+      ]
+    },
+    {
+      "front": "Licht & Spiegel",
+      "section": "licht",
+      "items": []
+    },
+    {
+      "front": "Licht & Brechung",
+      "section": "licht",
+      "items": []
+    },
+    {
+      "front": "Licht & Linse",
       "section": "licht",
       "items": []
     },

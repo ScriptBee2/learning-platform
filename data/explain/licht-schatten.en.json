@@ -1,0 +1,42 @@
+{
+  "title": "How does a shadow form?",
+  "short": "Light & shadow",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "Light travels in straight lines",
+      "text": "<p>A <b>lamp</b> is a light source. It sends light in <b>all directions</b>.</p><p>Every single ray goes <b>dead straight</b> until it hits something – here, the wall.</p>"
+    },
+    {
+      "title": "A ball is in the way",
+      "text": "<p>Now we put a <b>ball</b> between the lamp and the wall.</p><p>Light <b>cannot pass through</b> the ball. The rays that hit it stop there.</p>"
+    },
+    {
+      "title": "Behind it, it gets dark",
+      "text": "<p><b>No light</b> reaches the area behind the ball. This dark spot is the <b>shadow</b>.</p><p>It has the <b>shape</b> of the object: a ball casts a round shadow.</p>"
+    },
+    {
+      "title": "Closer to the lamp",
+      "text": "<p>Move the ball <b>closer to the lamp</b> and the shadow gets <b>bigger</b>.</p><p>Move it further away and it gets <b>smaller</b>.</p><p class=\"hint\">Try it with a torch and your hand!</p>"
+    },
+    {
+      "title": "Two lamps: umbra and penumbra",
+      "text": "<p>With <b>two lamps</b> there are two shadows that overlap.</p><p>Where <b>neither</b> lamp reaches, it is completely dark: the <b>umbra</b>.</p><p>Where only <b>one</b> lamp reaches, it is half bright: the <b>penumbra</b>.</p>"
+    },
+    {
+      "title": "The key points",
+      "text": "<p><b>Light travels in straight lines.</b> If an object is in the way, a <b>shadow</b> forms behind it.</p><p>Closer to the lamp → <b>bigger</b> shadow.</p><p>Two lamps → <b>umbra</b> and <b>penumbra</b>.</p>"
+    }
+  ],
+  "labels": {
+    "lamp": "Lamp",
+    "wall": "Wall",
+    "ball": "Ball",
+    "shadow": "Shadow",
+    "bigShadow": "big shadow",
+    "coreShadow": "Umbra",
+    "halfShadow": "Penumbra",
+    "sumLight": "Light straight",
+    "sumBody": "Object in the way"
+  }
+}

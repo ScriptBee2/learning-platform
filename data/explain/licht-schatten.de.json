@@ -1,0 +1,42 @@
+{
+  "title": "Wie entsteht ein Schatten?",
+  "short": "Licht & Schatten",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Licht geht geradeaus",
+      "text": "<p>Eine <b>Lampe</b> ist eine Lichtquelle. Sie schickt Licht in <b>alle Richtungen</b>.</p><p>Jeder einzelne Strahl geht <b>schnurgerade</b>, bis er auf etwas trifft – hier auf die Wand.</p>"
+    },
+    {
+      "title": "Ein Ball steht im Weg",
+      "text": "<p>Jetzt stellen wir einen <b>Ball</b> zwischen Lampe und Wand.</p><p>Licht kann <b>nicht durch</b> den Ball. Die Strahlen, die ihn treffen, enden an ihm.</p>"
+    },
+    {
+      "title": "Dahinter wird es dunkel",
+      "text": "<p>Hinter dem Ball kommt <b>kein Licht</b> an. Diese dunkle Stelle ist der <b>Schatten</b>.</p><p>Er hat die <b>Form</b> des Körpers: Ein Ball macht einen runden Schatten.</p>"
+    },
+    {
+      "title": "Näher an die Lampe",
+      "text": "<p>Schiebst du den Ball <b>näher an die Lampe</b>, wird der Schatten <b>größer</b>.</p><p>Schiebst du ihn weiter weg, wird er <b>kleiner</b>.</p><p class=\"hint\">Probier es mit einer Taschenlampe und deiner Hand aus!</p>"
+    },
+    {
+      "title": "Zwei Lampen: Kern- und Halbschatten",
+      "text": "<p>Mit <b>zwei Lampen</b> gibt es zwei Schatten, die sich überlappen.</p><p>Wo <b>keine</b> Lampe hinkommt, ist es ganz dunkel: der <b>Kernschatten</b>.</p><p>Wo nur <b>eine</b> Lampe hinkommt, ist es halb hell: der <b>Halbschatten</b>.</p>"
+    },
+    {
+      "title": "Das Wichtigste",
+      "text": "<p><b>Licht geht geradeaus.</b> Steht ein Körper im Weg, entsteht dahinter ein <b>Schatten</b>.</p><p>Näher an der Lampe → <b>größerer</b> Schatten.</p><p>Zwei Lampen → <b>Kernschatten</b> und <b>Halbschatten</b>.</p>"
+    }
+  ],
+  "labels": {
+    "lamp": "Lampe",
+    "wall": "Wand",
+    "ball": "Ball",
+    "shadow": "Schatten",
+    "bigShadow": "großer Schatten",
+    "coreShadow": "Kernschatten",
+    "halfShadow": "Halbschatten",
+    "sumLight": "Licht geradeaus",
+    "sumBody": "Körper im Weg"
+  }
+}

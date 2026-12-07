@@ -1,5 +1,6 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
 import { panelHtml } from "../core/panel.js";
+import { siteUrl } from "../core/site.js";
 
 export const PANEL = { title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
 
@@ -69,20 +70,37 @@ export function createLernkarten(box, cards, { t, size }) {
   return { open, close };
 }
 
+// Rückseite aus JSON: merksatz?, intro?, items? (Formel-Liste), points? (Stichpunkte), Schritt-für-Schritt-Knopf, pictures?
 function cardBodyHtml(card, t, math) {
   const listTag = card.ordered ? "ol" : "ul";
-  return (card.intro ? "<p>" + card.intro + "</p>" : "") +
-    "<" + listTag + ' class="formula-list">' +
-      card.items.map(item =>
-        "<li>" +
-          '<span class="formula-list__label">' + item.label + "</span>" +
-          '<span class="formula-list__math">' + (item.tex ? math.big(item.tex) : "<strong>" + item.text + "</strong>") + "</span>" +
-        "</li>"
-      ).join("") +
-    "</" + listTag + ">" +
+  const formulas = card.items?.length
+    ? "<" + listTag + ' class="formula-list">' +
+        card.items.map(item =>
+          "<li>" +
+            '<span class="formula-list__label">' + item.label + "</span>" +
+            '<span class="formula-list__math">' + (item.tex ? math.big(item.tex) : "<strong>" + item.text + "</strong>") + "</span>" +
+          "</li>"
+        ).join("") +
+      "</" + listTag + ">"
+    : "";
+  const points = card.points?.length
+    ? '<ul class="card-list">' + card.points.map(point => "<li><strong>" + point.term + "</strong>: " + point.text + "</li>").join("") + "</ul>"
+    : "";
+  const pictures = card.pictures?.length
+    ? '<div class="card-example">' +
+        card.pictures.map(picture =>
+          '<div class="card-example__item"><img src="' + siteUrl(picture.src).href + '" alt=""><span class="card-example__cap">' + picture.caption + "</span></div>"
+        ).join("") +
+      "</div>"
+    : "";
+  return (card.merksatz ? '<p class="merksatz">' + card.merksatz + "</p>" : "") +
+    (card.intro ? "<p>" + card.intro + "</p>" : "") +
+    formulas +
+    points +
     (card.explainBtn
       ? '<button type="button" class="btn btn--primary btn--block lernkarte__explain" data-explain="' + card.explainBtn + '">&#9654; ' + t("lernkarten.explain") + "</button>"
-      : "");
+      : "") +
+    pictures;
 }
 
 export function mount(slot, data, ctx) {
