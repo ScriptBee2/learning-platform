@@ -6,6 +6,7 @@ const SVG_NS = "http://www.w3.org/2000/svg";
 const explanations = {};
 
 let ui = null, closeOthers = null, mascot = null;
+let returnTo = null;   // Overlay (z. B. Lernkarte), aus dem die Erklärung geöffnet wurde; Zurück auf Schritt 1 führt dorthin
 let currentId = null, current = null, sceneIndex = 0, token = 0, narrator = null, accentClass = null;
 
 export function register(id, definition) {
@@ -129,7 +130,7 @@ function show(i) {
   ui.steps.scrollTop = 0;
   Array.from(ui.steps.children).forEach((section, k) => section.classList.toggle("on", k === sceneIndex));
   Array.from(ui.dots.children).forEach((dot, k) => dot.classList.toggle("on", k === sceneIndex));
-  ui.prev.disabled = sceneIndex === 0;
+  ui.prev.disabled = sceneIndex === 0 && !returnTo;
 
   const chain = chainTarget();
   const last = sceneIndex === current.scenes.length - 1;
@@ -155,7 +156,21 @@ function open(id) {
   ui.next.focus({ preventScroll: true });
 }
 
+// Zurück auf Schritt 1: Erklärung zu, die Lernkarte darunter wieder zeigen
+function back() {
+  const target = returnTo;
+  hide();
+  if (target) target.hidden = false;
+}
+
+// ✕ und Escape: Erklärung und die Lernkarte, aus der sie kam, schließen
 function close() {
+  hide();
+  closeOthers();
+}
+
+function hide() {
+  returnTo = null;
   clearStage();
   if (narrator) narrator.destroy();
   narrator = null;
@@ -176,7 +191,8 @@ export function initExplainer(t, pageMascot, closeOtherDialogs) {
     title: $("explTitle"), subtitle: $("explSubtitle"), stepNo: $("explStepNo"), stepTitle: $("explStepTitle"),
     narrator: $("explNarrator"), prev: $("explPrev"), next: $("explNext")
   };
-  ui.prev.addEventListener("click", () => show(sceneIndex - 1));
+  // auf Schritt 1 führt Zurück wieder zur Lernkarte, von der die Erklärung geöffnet wurde
+  ui.prev.addEventListener("click", () => (sceneIndex === 0 ? back() : show(sceneIndex - 1)));
   ui.next.addEventListener("click", () => {
     const chain = chainTarget();
     if (chain) open(chain);
@@ -185,18 +201,20 @@ export function initExplainer(t, pageMascot, closeOtherDialogs) {
   });
   $("explAgain").addEventListener("click", () => show(sceneIndex));
   $("explClose").addEventListener("click", close);
-  overlay.addEventListener("click", event => { if (event.target === overlay) close(); });
   document.addEventListener("keydown", event => {
     if (overlay.hidden) return;
     if (event.key === "ArrowRight") show(sceneIndex + 1);
-    if (event.key === "ArrowLeft") show(sceneIndex - 1);
+    if (event.key === "ArrowLeft") show(Math.max(0, sceneIndex - 1));
     if (event.key === "Escape") close();
   });
   document.addEventListener("click", event => {
     const button = event.target.closest("[data-explain]");
     if (!button || !has(button.dataset.explain)) return;
     event.stopPropagation();
+    // aus einer offenen Lernkarte heraus: Karte nur ausblenden, Zurück holt sie wieder
+    const from = button.closest(".overlay");
     closeOthers();
+    returnTo = from;
     open(button.dataset.explain);
   }, true);
 }

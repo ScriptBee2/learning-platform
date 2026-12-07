@@ -159,7 +159,7 @@ test("an exercise set starts, shows its solution steps, and Escape steps back to
   assertNoErrors();
 });
 
-test("a flashcard's step-by-step button opens the explainer in the explanation's accent", async () => {
+test("a flashcard's step-by-step button opens the explainer, back on step 1 returns to the card", async () => {
   await visit(`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${STUDENT}`, THEMA_READY);
   await page.evaluate(`[...document.querySelectorAll(".card-box__card")].find(card => card.querySelector(".card-box__tab").textContent === "Binomische Formeln").click()`);
   await page.click("#cardBody [data-explain]");
@@ -167,6 +167,11 @@ test("a flashcard's step-by-step button opens the explainer in the explanation's
   assert.equal(await isShown("#explOverlay"), true);
   assert.deepEqual(await texts("#explTitle"), ["Binomische Formeln"]);
   assert.equal(await page.evaluate("document.querySelector('.expl-dialog').classList.contains('accent-red')"), true);
+  // auf Schritt 1 führt Zurück wieder zur Lernkarte
+  assert.equal(await page.evaluate("document.getElementById('explPrev').disabled"), false);
+  await page.click("#explPrev");
+  assert.equal(await isShown("#explOverlay"), false);
+  assert.equal(await isShown("#cardOverlay"), true);
   assertNoErrors();
 });
 
