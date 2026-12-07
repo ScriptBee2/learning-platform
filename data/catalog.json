@@ -154,6 +154,7 @@
       "typen": [
         { "typ": "regelkarten", "slot": "main" },
         { "typ": "lernkarten", "slot": "aside" },
+        { "typ": "quiz", "slot": "aside" },
         { "typ": "tipps" }
       ],
       "explain": ["licht-schatten", "licht-spiegel", "licht-brechung", "licht-linse", "geschwindigkeit", "dichte", "teilchen", "stromkreis"]

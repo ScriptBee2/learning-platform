@@ -1,0 +1,1040 @@
+{
+  "fragen": [
+    {
+      "topic": "licht",
+      "level": "easy",
+      "q": "Welche davon ist eine <b>Lichtquelle</b>?",
+      "opts": [
+        "Sonne",
+        "Mond",
+        "Spiegel",
+        "Buch"
+      ],
+      "tip": "Eine Lichtquelle leuchtet selbst. Der Mond wird nur von der Sonne beleuchtet."
+    },
+    {
+      "topic": "licht",
+      "level": "easy",
+      "q": "Wie breitet sich Licht aus?",
+      "opts": [
+        "geradeaus",
+        "in Kurven",
+        "im Zickzack",
+        "nur nach oben"
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "easy",
+      "q": "Wann entsteht ein <b>Schatten</b>?",
+      "opts": [
+        "wenn ein Körper dem Licht im Weg steht",
+        "wenn es draußen dunkel ist",
+        "wenn Licht auf einen Spiegel fällt",
+        "wenn die Lampe heller wird"
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "easy",
+      "q": "Wie heißt die gedachte Linie, die senkrecht auf dem Spiegel steht?",
+      "opts": [
+        "Lot",
+        "Strahl",
+        "Achse",
+        "Schatten"
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "easy",
+      "q": "Was macht ein Spiegel mit dem Licht?",
+      "opts": [
+        "Er wirft es zurück.",
+        "Er verschluckt es.",
+        "Er lässt es durch.",
+        "Er macht es heller."
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "easy",
+      "q": "Wie heißt der Punkt, in dem eine Sammellinse das Licht bündelt?",
+      "opts": [
+        "Brennpunkt",
+        "Mittelpunkt",
+        "Lichtpunkt",
+        "Schattenpunkt"
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "medium",
+      "q": "Der Mond leuchtet nachts hell. Warum?",
+      "opts": [
+        "Er wird von der Sonne beleuchtet.",
+        "Er ist eine Lichtquelle.",
+        "Er ist sehr heiß.",
+        "Er spiegelt die Lampen der Städte."
+      ],
+      "tip": "Der Mond leuchtet nicht selbst. Er wirft nur das Sonnenlicht zurück."
+    },
+    {
+      "topic": "licht",
+      "level": "medium",
+      "q": "Licht trifft schräg auf einen Spiegel. Wie geht es wieder weg?",
+      "opts": [
+        "genauso schräg, wie es ankommt",
+        "immer senkrecht nach oben",
+        "flacher, als es ankommt",
+        "steiler, als es ankommt"
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "medium",
+      "q": "Einfallswinkel und Reflexionswinkel sind …",
+      "opts": [
+        "gleich groß",
+        "verschieden groß",
+        "immer rechte Winkel",
+        "immer ganz klein"
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "medium",
+      "q": "Warum spiegelst du dich nicht in einem Blatt Papier?",
+      "opts": [
+        "Die raue Oberfläche wirft das Licht in alle Richtungen.",
+        "Papier verschluckt das ganze Licht.",
+        "Papier ist durchsichtig.",
+        "Papier ist zu dünn."
+      ],
+      "tip": "Papier ist rau. Jede kleine Unebenheit wirft das Licht in eine andere Richtung."
+    },
+    {
+      "topic": "licht",
+      "level": "medium",
+      "q": "Licht geht schräg von Luft in Wasser. Was passiert an der Grenze?",
+      "opts": [
+        "Es knickt zum Lot hin ab.",
+        "Es knickt vom Lot weg ab.",
+        "Es geht ohne Knick weiter.",
+        "Es wird ganz zurückgeworfen."
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "medium",
+      "q": "Woran erkennst du eine <b>Sammellinse</b>?",
+      "opts": [
+        "Sie ist in der Mitte dicker als am Rand.",
+        "Sie ist am Rand dicker als in der Mitte.",
+        "Sie ist überall gleich dick.",
+        "Sie ist immer eine Kugel."
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "medium",
+      "q": "Ein Stift steht schräg in einem Glas Wasser. Wie sieht er von der Seite aus?",
+      "opts": [
+        "an der Wasseroberfläche geknickt",
+        "ganz gerade",
+        "unsichtbar",
+        "doppelt so lang"
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "hard",
+      "q": "Du hältst deine Hand <b>näher an die Lampe</b>. Was passiert mit dem Schatten an der Wand?",
+      "opts": [
+        "Er wird größer.",
+        "Er wird kleiner.",
+        "Er bleibt gleich groß.",
+        "Er verschwindet."
+      ],
+      "tip": "Je näher der Körper an der Lampe ist, desto mehr Licht hält er ab – der Schatten wird größer."
+    },
+    {
+      "topic": "licht",
+      "level": "hard",
+      "q": "Zwei Lampen beleuchten einen Ball. Wo ist es hinter dem Ball <b>ganz dunkel</b>?",
+      "opts": [
+        "im Kernschatten",
+        "im Halbschatten",
+        "neben dem Schatten",
+        "nirgends"
+      ],
+      "tip": "Im Kernschatten kommt von keiner Lampe Licht an, im Halbschatten nur von einer."
+    },
+    {
+      "topic": "licht",
+      "level": "hard",
+      "q": "Licht trifft <b>genau senkrecht</b> auf eine Wasseroberfläche. Was passiert?",
+      "opts": [
+        "Es geht ohne Knick weiter.",
+        "Es knickt zum Lot hin ab.",
+        "Es knickt vom Lot weg ab.",
+        "Es wird zurückgeworfen."
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "hard",
+      "q": "Warum knickt Licht, wenn es schräg ins Wasser geht?",
+      "opts": [
+        "Im Wasser ist Licht langsamer.",
+        "Im Wasser ist Licht schneller.",
+        "Wasser ist kälter als Luft.",
+        "Das Lot zieht das Licht an."
+      ],
+      "tip": "Wie beim Bollerwagen im Sand: Die Seite, die zuerst langsamer wird, lässt ihn abdrehen."
+    },
+    {
+      "topic": "licht",
+      "level": "hard",
+      "q": "Eine Linse wird in der Mitte <b>dicker</b>. Was passiert mit dem Brennpunkt?",
+      "opts": [
+        "Er rückt näher an die Linse.",
+        "Er rückt weiter weg.",
+        "Er bleibt, wo er ist.",
+        "Er verschwindet."
+      ]
+    },
+    {
+      "topic": "licht",
+      "level": "hard",
+      "q": "Ein Schwimmbecken sieht <b>flacher</b> aus, als es ist. Warum?",
+      "opts": [
+        "Licht knickt, wenn es aus dem Wasser kommt.",
+        "Wasser verschluckt das Licht.",
+        "Der Boden spiegelt.",
+        "Das Wasser ist trüb."
+      ],
+      "tip": "Dein Auge denkt, das Licht kommt geradeaus – darum sieht es den Boden höher."
+    },
+    {
+      "topic": "licht",
+      "level": "hard",
+      "q": "Warum sieht eine Ameise unter der Lupe größer aus?",
+      "opts": [
+        "Die Lupe knickt das Licht, und das Auge verlängert die Strahlen geradeaus.",
+        "Die Lupe macht die Ameise wirklich größer.",
+        "Die Lupe macht das Licht heller.",
+        "Die Lupe spiegelt die Ameise."
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "easy",
+      "q": "Ein Karussell dreht sich. Welche Bewegung ist das?",
+      "opts": [
+        "im Kreis",
+        "geradeaus",
+        "hin und her"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "easy",
+      "q": "Wie bewegt sich eine Schaukel?",
+      "opts": [
+        "hin und her",
+        "im Kreis",
+        "geradeaus"
+      ],
+      "tip": "Die Schaukel dreht keinen ganzen Kreis, sie kommt immer wieder zurück."
+    },
+    {
+      "topic": "bewegung",
+      "level": "easy",
+      "q": "Ein Auto fährt auf einer geraden Straße. Welche Bewegung ist das?",
+      "opts": [
+        "geradeaus",
+        "im Kreis",
+        "hin und her"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "easy",
+      "q": "Was sagt die <b>Geschwindigkeit</b>?",
+      "opts": [
+        "wie weit man in einer bestimmten Zeit kommt",
+        "wie lang eine Strecke ist",
+        "wie schwer ein Fahrzeug ist",
+        "wie spät es ist"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "easy",
+      "q": "Was bedeutet <b>km/h</b>?",
+      "opts": [
+        "Kilometer pro Stunde",
+        "Kilometer mal Stunde",
+        "Kilometer und Höhe",
+        "Kilogramm pro Stunde"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "easy",
+      "q": "Mit welchem Buchstaben kürzt man die Geschwindigkeit ab?",
+      "opts": [
+        "v",
+        "s",
+        "t",
+        "m"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "medium",
+      "q": "In $v = s : t$ – wofür steht <b>s</b>?",
+      "opts": [
+        "Strecke",
+        "Sekunde",
+        "Schnelligkeit",
+        "Stunde"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "medium",
+      "q": "In $v = s : t$ – wofür steht <b>t</b>?",
+      "opts": [
+        "Zeit",
+        "Temperatur",
+        "Tempo",
+        "Tonne"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "medium",
+      "q": "Ein Auto und ein Fahrrad fahren <b>gleich lange</b>. Das Auto kommt weiter. Was weißt du?",
+      "opts": [
+        "Das Auto ist schneller.",
+        "Das Fahrrad ist schneller.",
+        "Beide sind gleich schnell.",
+        "Das kann man nicht sagen."
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "medium",
+      "q": "Zwei Kinder laufen die <b>gleiche Strecke</b>. Lea braucht weniger Zeit als Tom. Wer ist schneller?",
+      "opts": [
+        "Lea",
+        "Tom",
+        "beide gleich",
+        "Das kann man nicht sagen."
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "medium",
+      "q": "Was zählt beim <b>Durchschnitt</b> mit?",
+      "opts": [
+        "auch die Pausen",
+        "nur die Zeit, in der man fährt",
+        "nur die schnellste Stelle",
+        "nur der Anfang"
+      ],
+      "tip": "Die Uhr läuft in der Pause weiter."
+    },
+    {
+      "topic": "bewegung",
+      "level": "medium",
+      "q": "Wie bewegt sich das Pendel einer Standuhr?",
+      "opts": [
+        "hin und her",
+        "im Kreis",
+        "geradeaus"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "hard",
+      "q": "Ein Bus fährt mit gleichem Tempo <b>doppelt so lange</b>. Wie weit kommt er?",
+      "opts": [
+        "doppelt so weit",
+        "halb so weit",
+        "gleich weit",
+        "viermal so weit"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "hard",
+      "q": "Ein Bus macht unterwegs eine lange Pause. Was passiert mit seiner <b>Durchschnittsgeschwindigkeit</b>?",
+      "opts": [
+        "Sie wird kleiner.",
+        "Sie wird größer.",
+        "Sie bleibt gleich.",
+        "Sie wird null."
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "hard",
+      "q": "Ein Auto fährt <b>50 km/h</b>. Was heißt das?",
+      "opts": [
+        "In 1 Stunde schafft es 50 km.",
+        "Es fährt insgesamt 50 km weit.",
+        "Es fährt 50 Stunden lang.",
+        "Es braucht 50 Minuten für 1 km."
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "hard",
+      "q": "Der Tacho im Auto zeigt 30. Was zeigt er an?",
+      "opts": [
+        "die Geschwindigkeit in diesem Moment",
+        "die gefahrene Strecke",
+        "die Durchschnittsgeschwindigkeit",
+        "die Uhrzeit"
+      ]
+    },
+    {
+      "topic": "bewegung",
+      "level": "hard",
+      "q": "Jemand sagt „30 Stundenkilometer“. Wie heißt es richtig?",
+      "opts": [
+        "30 Kilometer pro Stunde",
+        "30 Kilometer mal Stunde",
+        "30 Stunden pro Kilometer",
+        "30 Kilometer-Stunden"
+      ],
+      "tip": "km/h heißt: so viele Kilometer in einer Stunde."
+    },
+    {
+      "topic": "bewegung",
+      "level": "hard",
+      "q": "Warum ist eine Schaukel <b>keine</b> Kreisbewegung?",
+      "opts": [
+        "Sie kommt immer zurück und dreht keinen ganzen Kreis.",
+        "Sie ist zu langsam.",
+        "Sie hängt an Seilen.",
+        "Sie steht draußen."
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "easy",
+      "q": "Was sagt das <b>Volumen</b>?",
+      "opts": [
+        "wie viel Platz ein Körper braucht",
+        "wie schwer ein Körper ist",
+        "wie warm ein Körper ist",
+        "wie schnell ein Körper ist"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "easy",
+      "q": "Womit misst man die <b>Masse</b>?",
+      "opts": [
+        "mit der Waage",
+        "mit dem Lineal",
+        "mit dem Thermometer",
+        "mit der Uhr"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "easy",
+      "q": "Ein Würfelzucker ist 1 cm lang, 1 cm breit und 1 cm hoch. Welches Volumen hat er?",
+      "opts": [
+        "1 cm³",
+        "1 cm",
+        "1 g",
+        "3 cm"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "easy",
+      "q": "In welcher Einheit gibt man die <b>Masse</b> an?",
+      "opts": [
+        "Gramm und Kilogramm",
+        "Zentimeter",
+        "Grad Celsius",
+        "Kilometer pro Stunde"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "easy",
+      "q": "In welcher Einheit gibt man das <b>Volumen</b> an?",
+      "opts": [
+        "cm³",
+        "cm",
+        "g",
+        "°C"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "easy",
+      "q": "Welches Zeichen steht für die <b>Dichte</b>?",
+      "opts": [
+        "$\\rho$",
+        "$v$",
+        "$m$",
+        "$t$"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "medium",
+      "q": "Was sagt die <b>Dichte</b>?",
+      "opts": [
+        "wie schwer 1 cm³ von einem Stoff ist",
+        "wie groß ein Körper ist",
+        "wie warm ein Stoff ist",
+        "wie hart ein Stoff ist"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "medium",
+      "q": "Ein Holzwürfel und ein Eisenwürfel sind <b>gleich groß</b>. Welcher ist schwerer?",
+      "opts": [
+        "der Eisenwürfel",
+        "der Holzwürfel",
+        "beide gleich",
+        "Das hängt von der Farbe ab."
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "medium",
+      "q": "Was ist schwerer: 1 kg Eisen oder 1 kg Federn?",
+      "opts": [
+        "Beide sind gleich schwer.",
+        "1 kg Eisen",
+        "1 kg Federn",
+        "Das kann man nicht sagen."
+      ],
+      "tip": "Beide haben die Masse 1 kg. Eisen braucht nur viel weniger Platz."
+    },
+    {
+      "topic": "dichte",
+      "level": "medium",
+      "q": "Wie rechnet man die Dichte aus?",
+      "opts": [
+        "Masse : Volumen",
+        "Volumen : Masse",
+        "Masse · Volumen",
+        "Masse + Volumen"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "medium",
+      "q": "Welche Dichte hat Wasser?",
+      "opts": [
+        "1 g/cm³",
+        "10 g/cm³",
+        "0 g/cm³",
+        "100 g/cm³"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "medium",
+      "q": "Ein Stoff hat eine <b>größere</b> Dichte als Wasser. Was passiert im Wasser?",
+      "opts": [
+        "Er sinkt.",
+        "Er schwimmt.",
+        "Er schwebt genau in der Mitte.",
+        "Er löst sich auf."
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "hard",
+      "q": "Ein Luftballon ist groß, aber sehr leicht. Was zeigt das?",
+      "opts": [
+        "Viel Volumen heißt nicht viel Masse.",
+        "Große Dinge sind immer schwer.",
+        "Der Ballon hat gar kein Volumen.",
+        "Der Ballon hat keine Masse."
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "hard",
+      "q": "Ein dicker Baumstamm ist schwer und schwimmt trotzdem. Warum?",
+      "opts": [
+        "Holz hat eine kleinere Dichte als Wasser.",
+        "Schwere Dinge schwimmen immer.",
+        "Baumstämme sind innen hohl.",
+        "Wasser trägt alles, was groß ist."
+      ],
+      "tip": "Ob etwas schwimmt, hängt nicht vom Gewicht ab, sondern von der Dichte."
+    },
+    {
+      "topic": "dichte",
+      "level": "hard",
+      "q": "Ein Eisenwürfel wird in zwei Hälften gesägt. Was passiert mit der <b>Dichte</b>?",
+      "opts": [
+        "Sie bleibt gleich.",
+        "Sie wird halb so groß.",
+        "Sie wird doppelt so groß.",
+        "Sie wird null."
+      ],
+      "tip": "Masse und Volumen werden beide halbiert. 1 cm³ Eisen wiegt immer gleich viel."
+    },
+    {
+      "topic": "dichte",
+      "level": "hard",
+      "q": "Warum schwimmt Eis auf Wasser?",
+      "opts": [
+        "Eis hat eine kleinere Dichte als Wasser.",
+        "Eis ist kälter als Wasser.",
+        "Eis ist härter als Wasser.",
+        "Eis ist weiß."
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "hard",
+      "q": "Wie bestimmst du das Volumen eines Quaders?",
+      "opts": [
+        "Länge · Breite · Höhe",
+        "Länge + Breite + Höhe",
+        "nur Länge · Breite",
+        "nur Länge · Höhe"
+      ]
+    },
+    {
+      "topic": "dichte",
+      "level": "hard",
+      "q": "Eine Holzkugel und eine Eisenkugel sind <b>gleich schwer</b>. Welche ist größer?",
+      "opts": [
+        "die Holzkugel",
+        "die Eisenkugel",
+        "beide gleich groß",
+        "Das kann man nicht sagen."
+      ],
+      "tip": "Holz hat eine kleinere Dichte. Für die gleiche Masse braucht es mehr Platz."
+    },
+    {
+      "topic": "temperatur",
+      "level": "easy",
+      "q": "Womit misst man die <b>Temperatur</b>?",
+      "opts": [
+        "mit dem Thermometer",
+        "mit der Waage",
+        "mit dem Lineal",
+        "mit dem Tacho"
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "easy",
+      "q": "In welcher Einheit misst man die Temperatur?",
+      "opts": [
+        "Grad Celsius (°C)",
+        "Gramm (g)",
+        "Kilometer (km)",
+        "Kubikzentimeter (cm³)"
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "easy",
+      "q": "Bei wie viel Grad <b>gefriert</b> Wasser?",
+      "opts": [
+        "0 °C",
+        "100 °C",
+        "10 °C",
+        "37 °C"
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "easy",
+      "q": "Bei wie viel Grad <b>kocht</b> Wasser?",
+      "opts": [
+        "100 °C",
+        "0 °C",
+        "50 °C",
+        "37 °C"
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "easy",
+      "q": "Welche drei Zustände kann ein Stoff haben?",
+      "opts": [
+        "fest, flüssig, gasförmig",
+        "heiß, warm, kalt",
+        "groß, mittel, klein",
+        "hart, weich, nass"
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "easy",
+      "q": "In welchem Zustand ist <b>Wasserdampf</b>?",
+      "opts": [
+        "gasförmig",
+        "fest",
+        "flüssig"
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "medium",
+      "q": "Was passiert mit den Teilchen, wenn ein Stoff <b>wärmer</b> wird?",
+      "opts": [
+        "Sie bewegen sich schneller.",
+        "Sie bewegen sich langsamer.",
+        "Sie werden größer.",
+        "Sie bleiben stehen."
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "medium",
+      "q": "Bewegen sich die Teilchen in einem kalten Stein?",
+      "opts": [
+        "Ja, nur langsam.",
+        "Nein, sie stehen still.",
+        "Nur im Sommer.",
+        "Steine haben keine Teilchen."
+      ],
+      "tip": "Die Teilchen bewegen sich immer – auch im Eis zittern sie hin und her."
+    },
+    {
+      "topic": "temperatur",
+      "level": "medium",
+      "q": "Wie heißt es, wenn Eis zu Wasser wird?",
+      "opts": [
+        "schmelzen",
+        "verdampfen",
+        "gefrieren",
+        "verdunsten"
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "medium",
+      "q": "Eine Pfütze in der Sonne verschwindet. Was passiert mit dem Wasser?",
+      "opts": [
+        "Es verdunstet.",
+        "Es schmilzt.",
+        "Es gefriert.",
+        "Es wird fest."
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "medium",
+      "q": "Was passiert mit den meisten Stoffen, wenn sie warm werden?",
+      "opts": [
+        "Sie dehnen sich aus.",
+        "Sie ziehen sich zusammen.",
+        "Sie werden schwerer.",
+        "Nichts."
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "medium",
+      "q": "In welchem Zustand sitzen die Teilchen fest auf ihrem Platz und zittern nur?",
+      "opts": [
+        "fest",
+        "flüssig",
+        "gasförmig"
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "hard",
+      "q": "Warum haben Brücken <b>Dehnungsfugen</b>?",
+      "opts": [
+        "Im Sommer dehnt sich die Brücke aus.",
+        "Damit der Regen abläuft.",
+        "Damit die Brücke leichter ist.",
+        "Als Verzierung."
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "hard",
+      "q": "Ein Stoff dehnt sich beim Erwärmen aus. Was passiert mit den Teilchen?",
+      "opts": [
+        "Sie bewegen sich stärker und brauchen mehr Platz.",
+        "Sie werden größer.",
+        "Es kommen neue Teilchen dazu.",
+        "Sie werden schwerer."
+      ],
+      "tip": "Die Teilchen selbst bleiben gleich groß – nur die Abstände wachsen."
+    },
+    {
+      "topic": "temperatur",
+      "level": "hard",
+      "q": "Was ist der weiße Nebel über einem Kochtopf?",
+      "opts": [
+        "winzige Wassertröpfchen",
+        "Wasserdampf",
+        "Rauch",
+        "warme Luft"
+      ],
+      "tip": "Echter Wasserdampf ist unsichtbar. Den Nebel sieht man, weil der Dampf an der Luft wieder zu Tröpfchen wird."
+    },
+    {
+      "topic": "temperatur",
+      "level": "hard",
+      "q": "Warum friert ein See <b>von oben</b> zu?",
+      "opts": [
+        "Eis ist leichter als Wasser und schwimmt oben.",
+        "Der Grund des Sees ist aus Eis.",
+        "Die Fische wärmen das Wasser oben.",
+        "Oben ist das Wasser salziger."
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "hard",
+      "q": "Eine volle Glasflasche Wasser im Gefrierfach kann platzen. Warum?",
+      "opts": [
+        "Wasser dehnt sich beim Gefrieren aus.",
+        "Glas wird in der Kälte weich.",
+        "Das Wasser beginnt zu kochen.",
+        "Die Flasche zieht sich zusammen."
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "hard",
+      "q": "Was ist an Wasser <b>besonders</b>?",
+      "opts": [
+        "Eis braucht mehr Platz als flüssiges Wasser.",
+        "Wasser kann nicht gefrieren.",
+        "Wasser kocht schon bei 0 °C.",
+        "Eis sinkt im Wasser nach unten."
+      ]
+    },
+    {
+      "topic": "temperatur",
+      "level": "hard",
+      "q": "Zucker löst sich in heißem Tee schneller auf als in kaltem. Warum?",
+      "opts": [
+        "Die Teilchen bewegen sich schneller.",
+        "Heißer Tee ist süßer.",
+        "Zucker wird in der Wärme größer.",
+        "In kaltem Tee gibt es keine Teilchen."
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "easy",
+      "q": "Wann leuchtet die Lampe?",
+      "opts": [
+        "wenn der Stromkreis geschlossen ist",
+        "wenn der Stromkreis offen ist",
+        "wenn die Batterie fehlt",
+        "immer"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "easy",
+      "q": "Was macht ein <b>Schalter</b>?",
+      "opts": [
+        "Er öffnet und schließt den Stromkreis.",
+        "Er erzeugt Strom.",
+        "Er macht die Lampe heller.",
+        "Er speichert Strom."
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "easy",
+      "q": "Welcher Stoff leitet Strom?",
+      "opts": [
+        "Metall",
+        "Holz",
+        "Gummi",
+        "Glas"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "easy",
+      "q": "Wie heißen Stoffe, die <b>keinen</b> Strom durchlassen?",
+      "opts": [
+        "Isolatoren",
+        "Leiter",
+        "Batterien",
+        "Schalter"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "easy",
+      "q": "Welches Schaltzeichen steht für eine <b>Lampe</b>?",
+      "opts": [
+        "ein Kreis mit Kreuz",
+        "ein langer und ein kurzer Strich",
+        "ein schräg abstehender Strich",
+        "eine Zickzack-Linie"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "easy",
+      "q": "Womit darfst du Versuche mit Strom machen?",
+      "opts": [
+        "mit Batterien",
+        "mit der Steckdose",
+        "an der Oberleitung der Bahn",
+        "an einem kaputten Kabel"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "medium",
+      "q": "Der Schalter ist <b>offen</b>. Was passiert?",
+      "opts": [
+        "Die Lampe ist aus.",
+        "Die Lampe leuchtet.",
+        "Die Lampe leuchtet heller.",
+        "Die Batterie wird voll."
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "medium",
+      "q": "Was ist ein <b>Leiter</b>?",
+      "opts": [
+        "ein Stoff, der Strom durchlässt",
+        "ein Stoff, der keinen Strom durchlässt",
+        "ein Gerät, das Strom erzeugt",
+        "ein Kabel ohne Hülle"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "medium",
+      "q": "Was legst du in die Lücke, damit die Lampe leuchtet?",
+      "opts": [
+        "eine Büroklammer",
+        "einen Radiergummi",
+        "einen Holzstab",
+        "eine Glasmurmel"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "medium",
+      "q": "Wie ist ein Kabel aufgebaut?",
+      "opts": [
+        "innen Metall, außen Kunststoff",
+        "innen Kunststoff, außen Metall",
+        "nur aus Gummi",
+        "nur aus Holz"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "medium",
+      "q": "Wie zeichnet man Leitungen im <b>Schaltplan</b>?",
+      "opts": [
+        "als gerade Linien mit Ecken",
+        "als Wellenlinien",
+        "als Kreise",
+        "frei Hand, gebogen"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "medium",
+      "q": "Wie sieht das Schaltzeichen einer <b>Batterie</b> aus?",
+      "opts": [
+        "ein langer dünner und ein kurzer dicker Strich",
+        "ein Kreis mit Kreuz",
+        "ein schräg abstehender Strich",
+        "ein Dreieck"
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "hard",
+      "q": "Zwei Lampen sind <b>hintereinander</b> geschaltet. Eine geht kaputt. Was passiert?",
+      "opts": [
+        "Beide gehen aus.",
+        "Die andere leuchtet weiter.",
+        "Die andere leuchtet heller.",
+        "Nichts."
+      ],
+      "tip": "Hintereinander gibt es nur einen Weg. Ist er unterbrochen, fließt nirgends mehr Strom."
+    },
+    {
+      "topic": "strom",
+      "level": "hard",
+      "q": "Zwei Lampen sind <b>verzweigt</b> geschaltet. Eine geht kaputt. Was passiert?",
+      "opts": [
+        "Die andere leuchtet weiter.",
+        "Beide gehen aus.",
+        "Die andere geht auch kaputt.",
+        "Die Batterie geht aus."
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "hard",
+      "q": "Warum kannst du die Lampen in deiner Wohnung einzeln ein- und ausschalten?",
+      "opts": [
+        "Sie sind verzweigt angeschlossen.",
+        "Sie sind hintereinander angeschlossen.",
+        "Jede hat ihre eigene Batterie.",
+        "Das ist Zufall."
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "hard",
+      "q": "Warum darfst du nie mit nassen Händen an einen Stecker fassen?",
+      "opts": [
+        "Wasser leitet Strom.",
+        "Der Stecker rostet.",
+        "Wasser ist ein Isolator.",
+        "Die Hände werden kalt."
+      ],
+      "tip": "Leitungswasser leitet Strom – der Strom könnte durch deinen Körper fließen."
+    },
+    {
+      "topic": "strom",
+      "level": "hard",
+      "q": "Ein Schraubendreher hat einen Griff aus Kunststoff. Warum?",
+      "opts": [
+        "Kunststoff ist ein Isolator.",
+        "Kunststoff leitet besonders gut.",
+        "Kunststoff ist schwerer.",
+        "Damit er bunt ist."
+      ]
+    },
+    {
+      "topic": "strom",
+      "level": "hard",
+      "q": "Bei einer alten Lichterkette ist eine Birne kaputt und alle sind dunkel. Wie ist sie geschaltet?",
+      "opts": [
+        "unverzweigt (hintereinander)",
+        "verzweigt",
+        "gar nicht",
+        "mit zwei Batterien"
+      ]
+    }
+  ]
+}
