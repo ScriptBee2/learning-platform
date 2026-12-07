@@ -168,10 +168,6 @@
           "text": "so viele Kilometer in 1 Stunde"
         },
         {
-          "term": "Beispiel",
-          "text": "60 km in 2 h → 30 km/h"
-        },
-        {
           "term": "länger fahren",
           "text": "doppelte Zeit → doppelte Strecke"
         },
@@ -278,7 +274,40 @@
     {
       "front": "Stromkreise",
       "section": "strom",
-      "items": []
+      "merksatz": "Strom fließt nur im geschlossenen Kreis: von der Batterie durch die Lampe und wieder zurück.",
+      "points": [
+        {
+          "term": "Schalter",
+          "text": "geschlossen: Lampe an, offen: aus"
+        },
+        {
+          "term": "Leiter",
+          "text": "lassen Strom durch – alle Metalle"
+        },
+        {
+          "term": "Isolatoren",
+          "text": "lassen keinen Strom durch – Holz, Gummi"
+        },
+        {
+          "term": "unverzweigt",
+          "text": "eine Lampe kaputt – alle aus"
+        },
+        {
+          "term": "verzweigt",
+          "text": "jede Lampe hat ihren Zweig und leuchtet weiter"
+        }
+      ],
+      "explainBtn": "stromkreis",
+      "pictures": [
+        {
+          "src": "assets/bilder/physik/g-schaltzeichen.svg",
+          "caption": "Schaltzeichen"
+        },
+        {
+          "src": "assets/bilder/physik/g-stromkreise.svg",
+          "caption": "unverzweigt und verzweigt"
+        }
+      ]
     }
   ]
 }

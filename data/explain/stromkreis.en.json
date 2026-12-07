@@ -1,0 +1,57 @@
+{
+  "title": "When does the lamp light up?",
+  "short": "Circuits",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "The circuit",
+      "text": "<p>A <b>battery</b>, a <b>lamp</b> and <b>wires</b>.</p><p>The current flows from the battery through the lamp and <b>back again</b> to the battery – in a loop, like on a race track.</p><p>That is why it is called a <b>circuit</b>.</p>"
+    },
+    {
+      "title": "The switch",
+      "text": "<p>The <b>switch</b> opens and closes the loop.</p><p><b>Closed</b>: the way is clear, the lamp lights up.</p><p><b>Open</b>: there is a gap. The current cannot get through, the lamp is off.</p>"
+    },
+    {
+      "title": "Conductor or insulator?",
+      "text": "<p>We put different things into the gap.</p><p><b>Conductors</b> let current through: all <b>metals</b>, for example a nail and a paper clip.</p><p><b>Insulators</b> do not let current through: wood, plastic, rubber, glass.</p>"
+    },
+    {
+      "title": "The circuit diagram",
+      "text": "<p>Instead of photos we draw a <b>circuit diagram</b> with <b>symbols</b>.</p><p>Lamp: circle with a cross. Battery: a long and a short line. Switch: a line that sticks out at an angle when it is open.</p><p>The wires are straight lines with corners.</p>"
+    },
+    {
+      "title": "One after the other",
+      "text": "<p>Two lamps sit <b>one after the other</b> in the same loop. This is called a <b>series circuit</b>.</p><p>If one lamp breaks, the way is cut – <b>both</b> go out.</p><p class=\"hint\">Old fairy lights worked like that.</p>"
+    },
+    {
+      "title": "Branched",
+      "text": "<p>Now each lamp has <b>its own branch</b>. This is called a <b>parallel circuit</b>.</p><p>If one lamp breaks, the current keeps flowing through the other branch – the other lamp <b>stays on</b>.</p><p class=\"hint\">That is how the lamps in your home are connected.</p>"
+    },
+    {
+      "title": "The key points",
+      "text": "<p>Current only flows in a <b>closed loop</b>.</p><p><b>Conductors</b> (metal) let it through, <b>insulators</b> do not.</p><p>Series: one breaks – all go out. Parallel: the others stay on.</p>"
+    }
+  ],
+  "labels": {
+    "battery": "Battery",
+    "lamp": "Lamp",
+    "wire": "Wire",
+    "switch": "Switch",
+    "openOff": "open: off",
+    "closedOn": "closed: lamp lights up",
+    "nail": "Nail",
+    "wood": "Wooden stick",
+    "paperclip": "Paper clip",
+    "eraser": "Eraser",
+    "conductor": "Conductor: lamp lights up",
+    "insulator": "Insulator: lamp stays off",
+    "lampSign": "Lamp",
+    "batterySign": "Battery",
+    "switchSign": "Switch (open)",
+    "ruler": "Wires: straight lines with corners",
+    "series": "series",
+    "allOff": "one broken – both off",
+    "parallel": "parallel",
+    "otherOn": "one broken – the other stays on"
+  }
+}

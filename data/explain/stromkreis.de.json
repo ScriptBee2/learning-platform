@@ -1,0 +1,57 @@
+{
+  "title": "Wann leuchtet die Lampe?",
+  "short": "Stromkreise",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Der Stromkreis",
+      "text": "<p>Eine <b>Batterie</b>, eine <b>Lampe</b> und <b>Kabel</b>.</p><p>Der Strom fließt von der Batterie durch die Lampe und <b>wieder zurück</b> zur Batterie – im Kreis, wie auf einer Rennbahn.</p><p>Darum heißt das <b>Stromkreis</b>.</p>"
+    },
+    {
+      "title": "Der Schalter",
+      "text": "<p>Der <b>Schalter</b> macht den Kreis auf und zu.</p><p><b>Geschlossen</b>: Der Weg ist frei, die Lampe leuchtet.</p><p><b>Offen</b>: Der Weg hat eine Lücke. Der Strom kommt nicht weiter, die Lampe ist aus.</p>"
+    },
+    {
+      "title": "Leiter oder Isolator?",
+      "text": "<p>Wir setzen verschiedene Dinge in die Lücke.</p><p><b>Leiter</b> lassen Strom durch: alle <b>Metalle</b>, zum Beispiel Nagel und Büroklammer.</p><p><b>Isolatoren</b> lassen keinen Strom durch: Holz, Kunststoff, Gummi, Glas.</p>"
+    },
+    {
+      "title": "Der Schaltplan",
+      "text": "<p>Statt Fotos zeichnet man einen <b>Schaltplan</b> mit <b>Schaltzeichen</b>.</p><p>Lampe: Kreis mit Kreuz. Batterie: langer und kurzer Strich. Schalter: ein Strich, der schräg absteht, wenn er offen ist.</p><p>Die Leitungen sind gerade Linien mit Ecken.</p>"
+    },
+    {
+      "title": "Hintereinander",
+      "text": "<p>Zwei Lampen liegen <b>hintereinander</b> im selben Kreis. Das heißt <b>unverzweigt</b>.</p><p>Geht eine Lampe kaputt, ist der Weg unterbrochen – <b>beide</b> gehen aus.</p><p class=\"hint\">So war es bei alten Lichterketten.</p>"
+    },
+    {
+      "title": "Verzweigt",
+      "text": "<p>Jetzt hat jede Lampe ihren <b>eigenen Zweig</b>. Das heißt <b>verzweigt</b>.</p><p>Geht eine Lampe kaputt, fließt der Strom durch den anderen Zweig weiter – die andere Lampe <b>leuchtet weiter</b>.</p><p class=\"hint\">So sind die Lampen in deiner Wohnung angeschlossen.</p>"
+    },
+    {
+      "title": "Das Wichtigste",
+      "text": "<p>Strom fließt nur im <b>geschlossenen Kreis</b>.</p><p><b>Leiter</b> (Metall) lassen ihn durch, <b>Isolatoren</b> nicht.</p><p>Unverzweigt: eine kaputt – alle aus. Verzweigt: die anderen leuchten weiter.</p>"
+    }
+  ],
+  "labels": {
+    "battery": "Batterie",
+    "lamp": "Lampe",
+    "wire": "Kabel",
+    "switch": "Schalter",
+    "openOff": "offen: aus",
+    "closedOn": "geschlossen: Lampe leuchtet",
+    "nail": "Nagel",
+    "wood": "Holzstab",
+    "paperclip": "Büroklammer",
+    "eraser": "Radiergummi",
+    "conductor": "Leiter: Lampe leuchtet",
+    "insulator": "Isolator: Lampe bleibt aus",
+    "lampSign": "Lampe",
+    "batterySign": "Batterie",
+    "switchSign": "Schalter (offen)",
+    "ruler": "Leitungen: gerade Linien mit Ecken",
+    "series": "unverzweigt",
+    "allOff": "eine kaputt – beide aus",
+    "parallel": "verzweigt",
+    "otherOn": "eine kaputt – die andere leuchtet"
+  }
+}

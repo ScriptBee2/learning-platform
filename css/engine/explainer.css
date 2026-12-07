@@ -350,3 +350,22 @@
 .expl-stage .fish            { fill: #f97316; stroke: #9a3412; stroke-width: 1.5; }
 .expl-stage .fish__eye       { fill: #1e293b; }
 .expl-stage .ice-bond        { stroke: #67e8f9; stroke-width: 3; }
+/* Strom: Schaltzeichen, fließender Strom */
+.expl-stage .wire            { fill: none; stroke: #1e293b; stroke-width: 3; stroke-linejoin: round; }
+.expl-stage .lamp-symbol     { fill: #fff; stroke: #1e293b; stroke-width: 3; }
+.expl-stage .lamp-symbol.is-on { fill: #fef08a; }
+.expl-stage .lamp-symbol__cross { stroke: #1e293b; stroke-width: 2.5; }
+.expl-stage .lamp-glow       { fill: #fde047; fill-opacity: 0.55; }
+.expl-stage .lamp-crack      { fill: none; stroke: #dc2626; stroke-width: 3.5; stroke-linejoin: round; }
+.expl-stage .battery__plus   { stroke: #1e293b; stroke-width: 3; }
+.expl-stage .battery__minus  { stroke: #1e293b; stroke-width: 8; }
+.expl-stage .switch__lever   { stroke: #1e293b; stroke-width: 3; stroke-linecap: round; }
+.expl-stage .switch__pin, .expl-stage .node { fill: #1e293b; }
+.expl-stage .clip            { fill: #64748b; }
+.expl-stage .current         { fill: #f59e0b; stroke: #b45309; stroke-width: 1; }
+.expl-stage .test-thing--nail      { fill: #94a3b8; stroke: #475569; stroke-width: 1.5; }
+.expl-stage .test-thing--paperclip { fill: #e2e8f0; stroke: #64748b; stroke-width: 1.5; }
+.expl-stage .test-thing--wood      { fill: #c08a54; stroke: #92400e; stroke-width: 1.5; }
+.expl-stage .test-thing--eraser    { fill: #f9a8d4; stroke: #be185d; stroke-width: 1.5; }
+.expl-stage .note.verdict--yes { fill: var(--success-text); font-weight: 700; }
+.expl-stage .note.verdict--no  { fill: #dc2626; font-weight: 700; }

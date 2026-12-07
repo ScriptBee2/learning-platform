@@ -1,6 +1,6 @@
 // Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel, Brechung, Linse;
 // Bewegung: Straße, Fahrzeuge, Uhr, Stunden-Stücke; Dichte: Würfel, Waage, Wasserbecken;
-// Temperatur: Thermometer, Teilchen.
+// Temperatur: Thermometer, Teilchen; Strom: Leitungen, Lampe, Batterie, Schalter, fließender Strom.
 // Beschriftungen kommen fertig übersetzt von der Erklärung (D.t), hier steht kein Text.
 
 const LAMP_R = 22;
@@ -474,8 +474,79 @@ export function physikWerkzeug({ el, txt, tween }) {
     return el("rect", { x: box.x - 4, y: box.y - 4, width: box.w + 8, height: box.h + 8, rx: 8, class: "vessel" }, parent);
   }
 
+  // --- Strom (Schaltzeichen, waagerecht eingebaut) ---
+
+  function wire(points, parent) {
+    return el("polyline", { points: points.map(p => p.x + "," + p.y).join(" "), class: "wire" }, parent);
+  }
+
+  // Lampe als Schaltzeichen (Kreis mit Kreuz) mit Leuchten; set(0…1), broken() zeigt sie kaputt
+  function lampSymbol(x, y, parent) {
+    const g = el("g", {}, parent);
+    const glow = el("circle", { cx: x, cy: y, r: 34, class: "lamp-glow", opacity: 0 }, g);
+    const body = el("circle", { cx: x, cy: y, r: 18, class: "lamp-symbol" }, g);
+    const d = 18 / Math.SQRT2;
+    el("line", { x1: x - d, y1: y - d, x2: x + d, y2: y + d, class: "lamp-symbol__cross" }, g);
+    el("line", { x1: x - d, y1: y + d, x2: x + d, y2: y - d, class: "lamp-symbol__cross" }, g);
+    return {
+      set(level) { glow.setAttribute("opacity", level); body.classList.toggle("is-on", level > 0.5); },
+      broken() {
+        el("path", { d: `M${x - 8} ${y - 26} L${x + 2} ${y - 4} L${x - 4} ${y + 2} L${x + 8} ${y + 26}`, class: "lamp-crack" }, g);
+      }
+    };
+  }
+
+  // Batterie als Schaltzeichen: langer dünner Strich (Plus) links, kurzer dicker rechts; Anschlüsse bei x − 6 und x + 6
+  function batterySymbol(x, y, parent) {
+    const g = el("g", {}, parent);
+    el("line", { x1: x - 6, y1: y - 22, x2: x - 6, y2: y + 22, class: "battery__plus" }, g);
+    el("line", { x1: x + 6, y1: y - 12, x2: x + 6, y2: y + 12, class: "battery__minus" }, g);
+    txt("+", { class: "note small", x: x - 16, y: y - 18 }, g);
+    return { left: x - 6, right: x + 6 };
+  }
+
+  // Schalter zwischen x1 und x2; set(open): 0 geschlossen, 1 offen (Hebel steht schräg ab)
+  function switchSymbol(x1, x2, y, parent) {
+    const g = el("g", {}, parent);
+    const lever = el("line", { x1, y1: y, x2, y2: y, class: "switch__lever" }, g);
+    el("circle", { cx: x1, cy: y, r: 4, class: "switch__pin" }, g);
+    el("circle", { cx: x2, cy: y, r: 4, class: "switch__pin" }, g);
+    const length = x2 - x1;
+    function set(open) {
+      const a = -open * 35 * Math.PI / 180;
+      lever.setAttribute("x2", x1 + Math.cos(a) * length);
+      lever.setAttribute("y2", y + Math.sin(a) * length);
+    }
+    set(0);
+    return { set };
+  }
+
+  // Strom als kleine Punkte, die an einem Linienzug entlangwandern; closed: Rundweg
+  function currentFlow(points, closed, n, parent) {
+    const path = closed ? [...points, points[0]] : points, lengths = [0];
+    for (let k = 1; k < path.length; k++) lengths.push(lengths[k - 1] + Math.hypot(path[k].x - path[k - 1].x, path[k].y - path[k - 1].y));
+    const total = lengths[lengths.length - 1], g = el("g", {}, parent);
+    const dots = Array.from({ length: n }, (_, k) => ({ s: k * total / n, node: el("circle", { r: 4, class: "current" }, g) }));
+    function at(s) {
+      let k = 1;
+      while (k < lengths.length - 1 && lengths[k] < s) k++;
+      const t = (s - lengths[k - 1]) / (lengths[k] - lengths[k - 1] || 1);
+      return { x: path[k - 1].x + (path[k].x - path[k - 1].x) * t, y: path[k - 1].y + (path[k].y - path[k - 1].y) * t };
+    }
+    function step(dt, speed) {
+      for (const dot of dots) {
+        dot.s = (dot.s + speed * dt) % total;
+        const p = at(dot.s);
+        dot.node.setAttribute("cx", p.x); dot.node.setAttribute("cy", p.y);
+      }
+    }
+    step(0, 0);
+    return { g, step };
+  }
+
   return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc,
     belowNormal, refracted, water, normalLine, eye, sun, lens, axis, lensRay, beamPath, objectArrow, hotSpot,
     street, place, vehicle, clock, hourPieces, brace, cubes, balance, tank,
-    thermometer, heatColor, particles, vessel };
+    thermometer, heatColor, particles, vessel,
+    wire, lampSymbol, batterySymbol, switchSymbol, currentFlow };
 }
