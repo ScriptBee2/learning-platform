@@ -117,7 +117,40 @@
     {
       "front": "Licht & Linse",
       "section": "licht",
-      "items": []
+      "merksatz": "Eine Sammellinse ist in der Mitte dicker. Sie bündelt Licht in einem Punkt: dem Brennpunkt.",
+      "points": [
+        {
+          "term": "Sammellinse",
+          "text": "in der Mitte dicker als am Rand"
+        },
+        {
+          "term": "Brennpunkt",
+          "text": "dort treffen sich die Strahlen"
+        },
+        {
+          "term": "Brennweite",
+          "text": "Abstand von der Linse zum Brennpunkt"
+        },
+        {
+          "term": "dicker",
+          "text": "knickt stärker, Brennpunkt näher"
+        },
+        {
+          "term": "Lupe",
+          "text": "nah ans Auge gehalten, vergrößert sie"
+        }
+      ],
+      "explainBtn": "licht-linse",
+      "pictures": [
+        {
+          "src": "assets/bilder/physik/sammellinse.svg",
+          "caption": "Brennpunkt"
+        },
+        {
+          "src": "assets/bilder/physik/lupe.svg",
+          "caption": "Lupe"
+        }
+      ]
     },
     {
       "front": "Bewegung",

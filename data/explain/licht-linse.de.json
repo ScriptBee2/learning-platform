@@ -1,0 +1,49 @@
+{
+  "title": "Wie bündelt eine Linse das Licht?",
+  "short": "Licht & Linse",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "In der Mitte dicker",
+      "text": "<p>Eine <b>Sammellinse</b> ist aus Glas oder Kunststoff. Sie ist in der <b>Mitte dick</b> und am <b>Rand dünn</b>.</p><p>Von der Seite sieht sie aus wie eine Linse aus der Suppe – daher der Name.</p>"
+    },
+    {
+      "title": "Ein Strahl knickt zweimal",
+      "text": "<p>Ein Lichtstrahl trifft auf die Linse. Beim <b>Hineingehen</b> ins Glas knickt er ein bisschen, beim <b>Herausgehen</b> noch einmal.</p><p>Das ist die <b>Brechung</b> von der letzten Karte. Am Ende zeigt der Strahl schräg zur Mitte hin.</p>"
+    },
+    {
+      "title": "Alle treffen sich im Brennpunkt",
+      "text": "<p>Alle Strahlen werden zur Mitte hin geknickt – oben nach unten, unten nach oben. Der Strahl genau in der Mitte geht <b>gerade</b> durch.</p><p>Hinter der Linse treffen sich alle in einem Punkt: dem <b>Brennpunkt</b>.</p><p>Der Abstand von der Linse bis zum Brennpunkt heißt <b>Brennweite</b>.</p>"
+    },
+    {
+      "title": "Dicker heißt stärker",
+      "text": "<p>Je <b>dicker</b> die Linse in der Mitte ist, desto <b>stärker</b> knickt sie das Licht.</p><p>Dann liegt der Brennpunkt <b>näher</b> an der Linse. Eine dünne Linse hat eine lange Brennweite.</p>"
+    },
+    {
+      "title": "Sonne und Lupe: Vorsicht, heiß!",
+      "text": "<p>Hältst du eine <b>Lupe</b> in die Sonne, bündelt sie das ganze Sonnenlicht in einem kleinen Punkt.</p><p>Dort wird es so <b>heiß</b>, dass Papier anfangen kann zu brennen.</p><p class=\"hint\">Darum: <b>Nie</b> durch eine Lupe in die Sonne schauen und keine Lupe in der Sonne liegen lassen!</p>"
+    },
+    {
+      "title": "Die Lupe vergrößert",
+      "text": "<p>Hältst du die Lupe <b>nah</b> an eine kleine Ameise, knickt sie das Licht, das von der Ameise zu deinem Auge kommt.</p><p>Dein Auge denkt, das Licht kommt <b>geradeaus</b>. Es verlängert die Strahlen zurück – und dort sieht es die Ameise <b>viel größer</b>.</p>"
+    },
+    {
+      "title": "Das Wichtigste",
+      "text": "<p>Eine <b>Sammellinse</b> ist in der Mitte dicker.</p><p>Sie bündelt Licht im <b>Brennpunkt</b>. Der Abstand dorthin ist die <b>Brennweite</b>.</p><p>Dicker → stärker. Nah ans Auge gehalten: <b>Lupe</b>, sie vergrößert.</p>"
+    }
+  ],
+  "labels": {
+    "lens": "Sammellinse",
+    "thick": "dick",
+    "thin": "dünn",
+    "bendIn": "Knick 1",
+    "bendOut": "Knick 2",
+    "focus": "Brennpunkt",
+    "focalLength": "Brennweite",
+    "magnifier": "Lupe",
+    "paper": "Papier",
+    "hot": "heiß!",
+    "small": "Ameise",
+    "bigSeen": "so groß siehst du sie"
+  }
+}

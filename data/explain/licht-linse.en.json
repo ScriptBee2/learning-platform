@@ -1,0 +1,49 @@
+{
+  "title": "How does a lens focus light?",
+  "short": "Light & lens",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "Thicker in the middle",
+      "text": "<p>A <b>converging lens</b> is made of glass or plastic. It is <b>thick in the middle</b> and <b>thin at the edge</b>.</p><p>From the side it looks like a lentil – that is where the name comes from.</p>"
+    },
+    {
+      "title": "A ray bends twice",
+      "text": "<p>A ray of light hits the lens. <b>Entering</b> the glass it bends a little, and <b>leaving</b> it bends again.</p><p>That is the <b>refraction</b> from the last card. In the end the ray points towards the middle.</p>"
+    },
+    {
+      "title": "They all meet at the focal point",
+      "text": "<p>All rays are bent towards the middle – the top ones down, the bottom ones up. The ray exactly in the middle goes <b>straight</b> through.</p><p>Behind the lens they all meet at one point: the <b>focal point</b>.</p><p>The distance from the lens to the focal point is the <b>focal length</b>.</p>"
+    },
+    {
+      "title": "Thicker means stronger",
+      "text": "<p>The <b>thicker</b> the lens is in the middle, the <b>more</b> it bends the light.</p><p>Then the focal point is <b>closer</b> to the lens. A thin lens has a long focal length.</p>"
+    },
+    {
+      "title": "Sun and magnifier: careful, hot!",
+      "text": "<p>If you hold a <b>magnifying glass</b> in the sun, it focuses all the sunlight into one tiny spot.</p><p>It gets so <b>hot</b> there that paper can start to burn.</p><p class=\"hint\">So: <b>never</b> look at the sun through a magnifier, and never leave one lying in the sun!</p>"
+    },
+    {
+      "title": "The magnifier makes things bigger",
+      "text": "<p>Hold the magnifier <b>close</b> to a tiny ant and it bends the light travelling from the ant to your eye.</p><p>Your eye assumes light comes <b>in a straight line</b>. It traces the rays back – and there it sees the ant <b>much bigger</b>.</p>"
+    },
+    {
+      "title": "The key points",
+      "text": "<p>A <b>converging lens</b> is thicker in the middle.</p><p>It focuses light at the <b>focal point</b>. The distance to it is the <b>focal length</b>.</p><p>Thicker → stronger. Held close to the eye: a <b>magnifier</b>, it makes things bigger.</p>"
+    }
+  ],
+  "labels": {
+    "lens": "Converging lens",
+    "thick": "thick",
+    "thin": "thin",
+    "bendIn": "Bend 1",
+    "bendOut": "Bend 2",
+    "focus": "Focal point",
+    "focalLength": "Focal length",
+    "magnifier": "Magnifier",
+    "paper": "Paper",
+    "hot": "hot!",
+    "small": "Ant",
+    "bigSeen": "this is how big you see it"
+  }
+}

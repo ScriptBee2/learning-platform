@@ -1,4 +1,4 @@
-// Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel, Brechung.
+// Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel, Brechung, Linse.
 // Beschriftungen kommen fertig übersetzt von der Erklärung (D.t), hier steht kein Text.
 
 const LAMP_R = 22;
@@ -184,6 +184,72 @@ export function physikWerkzeug({ el, txt, tween }) {
     return g;
   }
 
+  // --- Linse ---
+
+  // Sonne als Lichtquelle (Kreis mit kurzen Strahlen)
+  function sun(x, y, r, text) {
+    const g = el("g", { class: "sun" });
+    for (let k = 0; k < 8; k++) {
+      const a = k * Math.PI / 4;
+      el("line", { x1: x + Math.cos(a) * (r + 5), y1: y + Math.sin(a) * (r + 5), x2: x + Math.cos(a) * (r + 14), y2: y + Math.sin(a) * (r + 14), class: "sun__ray" }, g);
+    }
+    el("circle", { cx: x, cy: y, r, class: "sun__disc" }, g);
+    label(text, x, y + r + 32);
+    return g;
+  }
+
+  // Sammellinse (seitlich): Mitte bei x, Achse y, halbe Höhe half, Dicke in der Mitte thick
+  function lens(x, y, half, thick, text, parent) {
+    const g = el("g", {}, parent);
+    el("path", { d: `M${x} ${y - half} Q${x + thick} ${y} ${x} ${y + half} Q${x - thick} ${y} ${x} ${y - half} Z`, class: "lens" }, g);
+    if (text) txt(text, { class: "note small", x, y: y - half - 12 }, g);
+    return g;
+  }
+
+  // optische Achse (gestrichelt)
+  function axis(y, x1, x2, parent) {
+    return el("line", { x1, y1: y, x2, y2: y, class: "optic-axis" }, parent);
+  }
+
+  // Weg eines Strahls, der parallel zur Achse in Höhe y0 auf die Linse trifft und durch den Brennpunkt geht.
+  // Er knickt zweimal: an der Vorderseite ein bisschen, an der Rückseite noch einmal.
+  function lensRay(x0, y0, lensX, axisY, focal, thick, half, xEnd) {
+    const h = y0 - axisY, focus = { x: lensX + focal, y: axisY };
+    const edge = thick / 2 * (1 - (h / half) ** 2);         // halbe Linsendicke in dieser Höhe (ungefähr)
+    const front = { x: lensX - edge, y: y0 };
+    const outSlope = -h / focal;                            // Richtung nach der Linse: zum Brennpunkt
+    const back = { x: lensX + edge, y: y0 + outSlope * edge };   // innen: halber Knick (halbe Steigung über 2 · edge)
+    const slope = (focus.y - back.y) / (focus.x - back.x);
+    const end = { x: xEnd, y: back.y + slope * (xEnd - back.x) };
+    return [{ x: x0, y: y0 }, front, back, end];
+  }
+
+  // Linienzug, der sich in ms aufzeichnet
+  function beamPath(points, ms, parent) {
+    const line = el("polyline", { points: points.map(p => p.x + "," + p.y).join(" "), class: "ray" }, parent);
+    if (!ms) return Promise.resolve(line);
+    let length = 0;
+    for (let k = 1; k < points.length; k++) length += Math.hypot(points[k].x - points[k - 1].x, points[k].y - points[k - 1].y);
+    line.style.strokeDasharray = length;
+    line.style.strokeDashoffset = length;
+    return tween(ms, t => { line.style.strokeDashoffset = length * (1 - t); }).then(() => line);
+  }
+
+  // Gegenstand als Pfeil von der Achse nach oben (kind "real" oder "seen" für das vergrößerte Bild)
+  function objectArrow(x, axisY, height, kind, parent) {
+    const g = el("g", { class: "object object--" + kind }, parent);
+    el("line", { x1: x, y1: axisY, x2: x, y2: axisY - height + 10, class: "object__stem" }, g);
+    el("polygon", { points: `${x},${axisY - height} ${x - 8},${axisY - height + 14} ${x + 8},${axisY - height + 14}`, class: "object__head" }, g);
+    return g;
+  }
+
+  // leuchtender, heißer Punkt (pulsiert)
+  function hotSpot(x, y, ms) {
+    const glow = el("circle", { cx: x, cy: y, r: 0, class: "hot-spot" });
+    el("circle", { cx: x, cy: y, r: 4, class: "hot-spot__core" });
+    return tween(ms, t => glow.setAttribute("r", 6 + 10 * Math.abs(Math.sin(t * Math.PI * 3))));
+  }
+
   return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc,
-    belowNormal, refracted, water, normalLine, eye };
+    belowNormal, refracted, water, normalLine, eye, sun, lens, axis, lensRay, beamPath, objectArrow, hotSpot };
 }

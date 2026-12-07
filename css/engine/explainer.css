@@ -275,3 +275,19 @@
 .expl-stage .cart__wheel  { fill: #1e293b; }
 .expl-stage .cart-track   { fill: none; stroke: #ef4444; stroke-width: 2; stroke-dasharray: 4 6; }
 .expl-stage .label-start  { text-anchor: start; }
+.expl-stage .lens          { fill: #bfdbfe; fill-opacity: 0.8; stroke: #1d4ed8; stroke-width: 2.5; }
+.expl-stage .optic-axis    { stroke: #94a3b8; stroke-width: 1.5; stroke-dasharray: 8 6; }
+.expl-stage polyline.ray   { fill: none; }
+.expl-stage .focus         { fill: #dc2626; }
+.expl-stage .dimension     { stroke: #475569; stroke-width: 2; }
+.expl-stage .sun__disc     { fill: #fbbf24; stroke: #f59e0b; stroke-width: 3; }
+.expl-stage .sun__ray      { stroke: #f59e0b; stroke-width: 3; stroke-linecap: round; }
+.expl-stage .paper         { fill: #fffdf5; stroke: #94a3b8; stroke-width: 2; }
+.expl-stage .hot-spot      { fill: #f97316; fill-opacity: 0.45; }
+.expl-stage .hot-spot__core { fill: #dc2626; }
+.expl-stage .note.hot-label { fill: #dc2626; font-weight: 700; }
+.expl-stage .object__stem  { stroke-width: 5; stroke-linecap: round; }
+.expl-stage .object--real .object__stem { stroke: #16a34a; }
+.expl-stage .object--real .object__head { fill: #16a34a; }
+.expl-stage .object--seen .object__stem { stroke: #16a34a; stroke-opacity: 0.4; stroke-dasharray: 6 5; }
+.expl-stage .object--seen .object__head { fill: #16a34a; fill-opacity: 0.4; }
