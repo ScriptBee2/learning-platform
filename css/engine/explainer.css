@@ -250,10 +250,28 @@
 .expl-stage .normal        { stroke: #64748b; stroke-width: 2; stroke-dasharray: 6 6; }
 .expl-stage .angle         { fill-opacity: 0.7; stroke-width: 2; }
 .expl-stage .angle--in     { fill: #fde68a; stroke: #d97706; }
-.expl-stage .angle--out    { fill: #bfdbfe; stroke: #2563eb; }
+.expl-stage .angle--out    { fill: #93c5fd; stroke: #2563eb; }
 .expl-stage .angle-label   { font-weight: 700; }
 .expl-stage .angle-label--in  { fill: #b45309; }
 .expl-stage .angle-label--out { fill: #1d4ed8; }
 .expl-stage .rule-line     { font-size: 17px; font-weight: 700; }
 .expl-stage .bounce-ball   { fill: #ef4444; stroke: #991b1b; stroke-width: 2; }
 .expl-stage .bounce-trail  { fill: none; stroke: #ef4444; stroke-width: 2.5; stroke-dasharray: 4 6; }
+.expl-stage .air          { fill: #f8fafc; }
+.expl-stage .water        { fill: #bfdbfe; fill-opacity: 0.75; }
+.expl-stage .surface      { stroke: #3b82f6; stroke-width: 3; }
+.expl-stage .note.water-label { fill: #1e40af; }
+.expl-stage .glass        { fill: #f8fafc; stroke: #94a3b8; stroke-width: 4; }
+.expl-stage .pencil       { stroke: #f59e0b; stroke-width: 10; stroke-linecap: round; }
+.expl-stage .pencil--seen { opacity: 0.45; }
+.expl-stage .sight-line   { stroke: #64748b; stroke-width: 2; stroke-dasharray: 5 6; }
+.expl-stage .eye          { fill: #fff; stroke: #1e293b; stroke-width: 2.5; }
+.expl-stage .eye__pupil   { fill: #1d4ed8; }
+.expl-stage .road         { fill: #cbd5e1; }
+.expl-stage .sand         { fill: #fde68a; }
+.expl-stage .sand-edge    { stroke: #a16207; stroke-width: 3; }
+.expl-stage .cart         { fill: #ef4444; stroke: #991b1b; stroke-width: 2; }
+.expl-stage .cart__axle   { stroke: #1e293b; stroke-width: 4; }
+.expl-stage .cart__wheel  { fill: #1e293b; }
+.expl-stage .cart-track   { fill: none; stroke: #ef4444; stroke-width: 2; stroke-dasharray: 4 6; }
+.expl-stage .label-start  { text-anchor: start; }

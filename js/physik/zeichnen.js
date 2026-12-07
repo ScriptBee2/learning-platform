@@ -1,4 +1,4 @@
-// Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel.
+// Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel, Brechung.
 // Beschriftungen kommen fertig übersetzt von der Erklärung (D.t), hier steht kein Text.
 
 const LAMP_R = 22;
@@ -139,11 +139,51 @@ export function physikWerkzeug({ el, txt, tween }) {
     return line;
   }
 
-  // Winkelbogen zwischen Lot und Strahl; kind "in" (Einfallswinkel) oder "out" (Reflexionswinkel)
-  function angleArc(p, deg, side, r, kind, parent) {
-    const end = fromNormal(p, deg, side, r);
-    return el("path", { d: `M${p.x} ${p.y} L${p.x} ${p.y - r} A${r} ${r} 0 0 ${side > 0 ? 1 : 0} ${end.x} ${end.y} Z`, class: "angle angle--" + kind }, parent);
+  // Winkelbogen zwischen Lot und Strahl; kind "in" (gelb, ankommend) oder "out" (blau, weggehend / gebrochen);
+  // below: Bogen unterhalb von p (Strahl im Wasser)
+  function angleArc(p, deg, side, r, kind, parent, below) {
+    const end = below ? belowNormal(p, deg, side, r) : fromNormal(p, deg, side, r);
+    const sweep = (side > 0) !== !!below ? 1 : 0;
+    return el("path", { d: `M${p.x} ${p.y} L${p.x} ${p.y + (below ? r : -r)} A${r} ${r} 0 0 ${sweep} ${end.x} ${end.y} Z`, class: "angle angle--" + kind }, parent);
   }
 
-  return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc };
+  // --- Brechung ---
+
+  // wie fromNormal, aber unterhalb von p (im Wasser)
+  function belowNormal(p, deg, side, len) {
+    const a = deg * Math.PI / 180;
+    return { x: p.x + side * Math.sin(a) * len, y: p.y + Math.cos(a) * len };
+  }
+
+  // Winkel zum Lot nach der Brechung (Luft → Stoff mit Brechzahl n; n < 1 für Stoff → Luft)
+  function refracted(deg, n) {
+    return Math.asin(Math.min(1, Math.sin(deg * Math.PI / 180) / n)) * 180 / Math.PI;
+  }
+
+  // Luft oben, Wasser unten, Grenze auf Höhe y
+  function water(y, width, height, airText, waterText) {
+    el("rect", { x: 0, y: 0, width, height: y, class: "air" });
+    el("rect", { x: 0, y, width, height: height - y, class: "water" });
+    el("line", { x1: 0, y1: y, x2: width, y2: y, class: "surface" });
+    if (airText) txt(airText, { class: "note small", x: 40, y: y - 12 });
+    if (waterText) txt(waterText, { class: "note small water-label", x: 46, y: y + 24 });
+  }
+
+  // gestricheltes Lot durch p, von top bis bottom
+  function normalLine(p, top, bottom, text, parent) {
+    el("line", { x1: p.x, y1: top, x2: p.x, y2: bottom, class: "normal" }, parent);
+    if (text) txt(text, { class: "note small", x: p.x + 20, y: top + 12 }, parent);
+  }
+
+  // Auge bei pos, schaut in Richtung target
+  function eye(pos, target, parent) {
+    const deg = Math.atan2(target.y - pos.y, target.x - pos.x) * 180 / Math.PI + 180;
+    const g = el("g", { transform: `translate(${pos.x} ${pos.y}) rotate(${deg})` }, parent);
+    el("path", { d: "M-22 0 Q0 -16 22 0 Q0 16 -22 0 Z", class: "eye" }, g);
+    el("circle", { r: 6, class: "eye__pupil" }, g);
+    return g;
+  }
+
+  return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc,
+    belowNormal, refracted, water, normalLine, eye };
 }

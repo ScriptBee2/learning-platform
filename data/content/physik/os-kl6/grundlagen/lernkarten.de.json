@@ -79,7 +79,40 @@
     {
       "front": "Licht & Brechung",
       "section": "licht",
-      "items": []
+      "merksatz": "Geht Licht schräg von Luft in Wasser oder Glas, knickt es an der Grenze ab.",
+      "points": [
+        {
+          "term": "Grund",
+          "text": "Im Wasser ist Licht langsamer als in Luft"
+        },
+        {
+          "term": "Luft → Wasser",
+          "text": "knickt zum Lot hin"
+        },
+        {
+          "term": "Wasser → Luft",
+          "text": "knickt vom Lot weg"
+        },
+        {
+          "term": "senkrecht rein",
+          "text": "kein Knick"
+        },
+        {
+          "term": "Alltag",
+          "text": "Stift im Glas sieht geknickt aus, Wasser wirkt flacher"
+        }
+      ],
+      "explainBtn": "licht-brechung",
+      "pictures": [
+        {
+          "src": "assets/bilder/physik/brechung.svg",
+          "caption": "Brechung"
+        },
+        {
+          "src": "assets/bilder/physik/stift-im-glas.svg",
+          "caption": "Stift im Glas"
+        }
+      ]
     },
     {
       "front": "Licht & Linse",

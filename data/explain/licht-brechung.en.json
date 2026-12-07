@@ -1,0 +1,46 @@
+{
+  "title": "Why does light bend in water?",
+  "short": "Light & refraction",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "The pencil in the glass",
+      "text": "<p>Put a pencil in a glass of water. From the side it looks <b>bent</b> at the water surface.</p><p>But it is perfectly straight. How can that be?</p>"
+    },
+    {
+      "title": "Like a handcart",
+      "text": "<p>A handcart rolls <b>at an angle</b> from the smooth road into the <b>sand</b>.</p><p>One wheel reaches the sand first and <b>slows down</b>. The other one keeps rolling fast. That is why the cart <b>turns</b>.</p><p class=\"hint\">Light is slower in water – that is why it bends in the same way.</p>"
+    },
+    {
+      "title": "Light enters the water",
+      "text": "<p>Light does the same: the ray comes from the air at an angle and hits the water.</p><p>At the boundary it <b>bends</b> – <b>towards the normal</b>. In the water it travels on more steeply.</p>"
+    },
+    {
+      "title": "Straight down: no bend",
+      "text": "<p>If the lamp shines <b>straight down</b>, both sides of the ray arrive at the same time.</p><p>Then there is <b>no bend</b> – the light goes straight on.</p>"
+    },
+    {
+      "title": "Flatter in, stronger bend",
+      "text": "<p>The <b>flatter</b> the light hits the water, the <b>more</b> it bends.</p><p>The yellow angle in the air is always <b>bigger</b> than the blue one in the water.</p>"
+    },
+    {
+      "title": "That is why the pencil looks bent",
+      "text": "<p>Light travels from the pencil in the water to your <b>eye</b>. Leaving the water it bends – this time <b>away from the normal</b>.</p><p>But your eye assumes light always comes <b>in a straight line</b>. So you see the tip <b>higher</b> than it really is.</p>"
+    },
+    {
+      "title": "The key points",
+      "text": "<p>At an angle from air into water: light bends <b>towards the normal</b>.</p><p>From water into air: <b>away from the normal</b>.</p><p>Straight down: <b>no bend</b>. The reason: light is <b>slower</b> in water.</p>"
+    }
+  ],
+  "labels": {
+    "air": "Air",
+    "water": "Water",
+    "normal": "Normal",
+    "looksBent": "looks bent",
+    "road": "Road (fast)",
+    "sand": "Sand (slow)",
+    "seenHere": "you see the tip here",
+    "reallyHere": "it really is here",
+    "towardsNormal": "towards the normal"
+  }
+}

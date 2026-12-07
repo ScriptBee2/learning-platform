@@ -1,0 +1,46 @@
+{
+  "title": "Warum knickt Licht im Wasser?",
+  "short": "Licht & Brechung",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Der Stift im Glas",
+      "text": "<p>Stell einen Stift in ein Glas Wasser. Von der Seite sieht er aus, als wäre er an der Wasseroberfläche <b>geknickt</b>.</p><p>Dabei ist er ganz gerade. Wie kommt das?</p>"
+    },
+    {
+      "title": "Wie ein Bollerwagen",
+      "text": "<p>Ein Bollerwagen rollt <b>schräg</b> von der glatten Straße in den <b>Sand</b>.</p><p>Ein Rad kommt zuerst in den Sand und wird <b>langsamer</b>. Das andere rollt noch schnell weiter. Darum <b>dreht</b> der Wagen ab.</p><p class=\"hint\">Im Wasser ist Licht langsamer – darum knickt es genauso.</p>"
+    },
+    {
+      "title": "Licht geht ins Wasser",
+      "text": "<p>Genauso beim Licht: Der Strahl kommt schräg aus der Luft und trifft aufs Wasser.</p><p>An der Grenze <b>knickt</b> er ab – und zwar <b>zum Lot hin</b>. Im Wasser läuft er steiler weiter.</p>"
+    },
+    {
+      "title": "Senkrecht: kein Knick",
+      "text": "<p>Leuchtet die Lampe <b>genau senkrecht</b> von oben, kommen beide Seiten des Strahls gleichzeitig an.</p><p>Dann gibt es <b>keinen Knick</b> – das Licht geht gerade weiter.</p>"
+    },
+    {
+      "title": "Flacher rein, stärker geknickt",
+      "text": "<p>Je <b>flacher</b> das Licht aufs Wasser trifft, desto <b>stärker</b> knickt es ab.</p><p>Der gelbe Winkel in der Luft ist immer <b>größer</b> als der blaue im Wasser.</p>"
+    },
+    {
+      "title": "Darum sieht der Stift geknickt aus",
+      "text": "<p>Vom Stift im Wasser kommt Licht zu deinem <b>Auge</b>. Beim Austritt aus dem Wasser knickt es – diesmal <b>vom Lot weg</b>.</p><p>Dein Auge denkt aber, Licht kommt immer <b>geradeaus</b>. Darum siehst du die Spitze <b>höher</b>, als sie ist.</p>"
+    },
+    {
+      "title": "Das Wichtigste",
+      "text": "<p>Schräg von Luft ins Wasser: Licht knickt <b>zum Lot hin</b>.</p><p>Von Wasser in Luft: <b>vom Lot weg</b>.</p><p>Senkrecht: <b>kein Knick</b>. Der Grund: Im Wasser ist Licht <b>langsamer</b>.</p>"
+    }
+  ],
+  "labels": {
+    "air": "Luft",
+    "water": "Wasser",
+    "normal": "Lot",
+    "looksBent": "sieht geknickt aus",
+    "road": "Straße (schnell)",
+    "sand": "Sand (langsam)",
+    "seenHere": "hier siehst du die Spitze",
+    "reallyHere": "hier ist sie wirklich",
+    "towardsNormal": "zum Lot hin"
+  }
+}
