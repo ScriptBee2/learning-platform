@@ -1,5 +1,5 @@
 // Werkzeugkasten für Physik-Erklärungen (Licht): Lampe, Wand, Körper, Lichtstrahlen, Schatten, Spiegel, Brechung, Linse;
-// Bewegung: Straße, Fahrzeuge, Uhr, Stunden-Stücke.
+// Bewegung: Straße, Fahrzeuge, Uhr, Stunden-Stücke; Dichte: Würfel, Waage, Wasserbecken.
 // Beschriftungen kommen fertig übersetzt von der Erklärung (D.t), hier steht kein Text.
 
 const LAMP_R = 22;
@@ -324,7 +324,69 @@ export function physikWerkzeug({ el, txt, tween }) {
     txt(text, { class: "hour-piece__km", x: mid, y: y + 42 });
   }
 
+  // --- Dichte ---
+
+  // Quader aus nx · ny · nz kleinen Würfeln (Schrägbild), unten links vorne bei (x0, y0), Kantenlänge size;
+  // material: "sugar", "wood", "iron"; gibt die Würfel in Zeichenreihenfolge zurück (hinten → vorne, unten → oben)
+  function cubes(x0, y0, size, nx, ny, nz, material, parent) {
+    const g = el("g", { class: "cubes cubes--" + material }, parent);
+    const dx = size * 0.5, dy = size * 0.4, list = [];
+    for (let k = nz - 1; k >= 0; k--) {
+      for (let j = 0; j < ny; j++) {
+        for (let i = 0; i < nx; i++) {
+          const x = x0 + i * size + k * dx, y = y0 - (j + 1) * size - k * dy;
+          const cube = el("g", {}, g);
+          el("polygon", { points: `${x},${y} ${x + dx},${y - dy} ${x + size + dx},${y - dy} ${x + size},${y}`, class: "cube__top" }, cube);
+          el("polygon", { points: `${x + size},${y} ${x + size + dx},${y - dy} ${x + size + dx},${y + size - dy} ${x + size},${y + size}`, class: "cube__side" }, cube);
+          el("rect", { x, y, width: size, height: size, class: "cube__front" }, cube);
+          list.push(cube);
+        }
+      }
+    }
+    return { g, list };
+  }
+
+  // Tafelwaage: Mitte cx, Fuß bei baseY; tilt(deg) kippt (positiv = rechts unten).
+  // Die Schalen sitzen auf kurzen Stangen über den Balkenenden und bleiben waagerecht.
+  // left/right sind Gruppen auf den Schalen: Ursprung = vordere linke Ecke der Schalenoberseite,
+  // passend für cubes(…, 0, 0, …) mit Kantenlänge depth / 2 und 2 Würfeln Tiefe
+  function balance(cx, baseY, arm, depth = 40) {
+    const pivotY = baseY - 110, rod = 28, half = 62, dx = depth, dy = depth * 0.8;
+    el("rect", { x: cx - 55, y: baseY - 10, width: 110, height: 10, rx: 3, class: "balance__foot" });
+    el("rect", { x: cx - 5, y: pivotY, width: 10, height: 110, class: "balance__post" });
+    const beam = el("line", { class: "balance__beam" });
+    const pans = [-1, 1].map(side => {
+      const stick = el("line", { class: "balance__rod" });
+      const pan = el("g", {});
+      el("polygon", { points: `${-half},0 ${-half + dx},${-dy} ${half + dx},${-dy} ${half},0`, class: "balance__plate-top" }, pan);
+      el("rect", { x: -half, y: 0, width: 2 * half, height: 8, class: "balance__plate" }, pan);
+      const load = el("g", { transform: `translate(${-half / 2 - 4} 0)` }, pan);
+      return { side, stick, pan, load };
+    });
+    el("circle", { cx, cy: pivotY, r: 7, class: "balance__pivot" });
+    function tilt(deg) {
+      const a = deg * Math.PI / 180, ex = Math.cos(a) * arm, ey = Math.sin(a) * arm;
+      beam.setAttribute("x1", cx - ex); beam.setAttribute("y1", pivotY - ey);
+      beam.setAttribute("x2", cx + ex); beam.setAttribute("y2", pivotY + ey);
+      for (const p of pans) {
+        const px = cx + p.side * ex, py = pivotY + p.side * ey;
+        p.stick.setAttribute("x1", px); p.stick.setAttribute("y1", py);
+        p.stick.setAttribute("x2", px); p.stick.setAttribute("y2", py - rod);
+        p.pan.setAttribute("transform", `translate(${px - dx / 2} ${py - rod - 8})`);
+      }
+    }
+    tilt(0);
+    return { tilt, left: pans[0].load, right: pans[1].load };
+  }
+
+  // Wasserbecken: links oben (x, y), Wasserstand waterY
+  function tank(x, y, width, height, waterY) {
+    el("rect", { x, y: waterY, width, height: y + height - waterY, class: "water" });
+    el("line", { x1: x, y1: waterY, x2: x + width, y2: waterY, class: "surface" });
+    el("path", { d: `M${x} ${y} L${x} ${y + height} L${x + width} ${y + height} L${x + width} ${y}`, class: "tank" });
+  }
+
   return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc,
     belowNormal, refracted, water, normalLine, eye, sun, lens, axis, lensRay, beamPath, objectArrow, hotSpot,
-    street, place, vehicle, clock, hourPieces, brace };
+    street, place, vehicle, clock, hourPieces, brace, cubes, balance, tank };
 }

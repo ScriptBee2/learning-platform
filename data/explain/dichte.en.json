@@ -1,0 +1,45 @@
+{
+  "title": "How heavy is 1 cm³?",
+  "short": "Density",
+  "subtitle": "Explained simply, step by step",
+  "scenes": [
+    {
+      "title": "Volume: how much space?",
+      "text": "<p>A <b>sugar cube</b> is 1 cm long, wide and high. That is <b>1 cm³</b>.</p><p>We build a cuboid: 3 long, 2 wide, 2 high.</p><p>That makes <b>3 · 2 · 2 = 12</b> cubes, so <b>12 cm³</b>. That is its <b>volume</b>.</p>"
+    },
+    {
+      "title": "Same size, different weight",
+      "text": "<p>Two cubes, both exactly the same size: <b>8 cm³</b>. One made of <b>wood</b>, one of <b>iron</b>.</p><p>The scale shows: wood weighs <b>4 g</b>, iron <b>64 g</b>.</p><p>Same volume – but a very different <b>mass</b>.</p>"
+    },
+    {
+      "title": "How heavy is 1 cm³?",
+      "text": "<p>Each cube is made of <b>8</b> small cubes of 1 cm³.</p><p>Wood: 4 g : 8 = <b>0.5 g</b> per cm³.<br>Iron: 64 g : 8 = <b>8 g</b> per cm³.</p><p>How heavy 1 cm³ is, is called <b>density</b>.</p>"
+    },
+    {
+      "title": "How to calculate it",
+      "text": "<p>Density = <b>mass : volume</b>, in short <b>ρ = m : V</b>.</p><p>The sign ρ is called “rho”. The unit is <b>g/cm³</b>: grams per cubic centimetre.</p>"
+    },
+    {
+      "title": "Float or sink",
+      "text": "<p>1 cm³ of <b>water</b> weighs exactly <b>1 g</b>.</p><p>At 0.5 g/cm³ wood is <b>lighter</b> than water – it <b>floats</b>.</p><p>At 8 g/cm³ iron is <b>heavier</b> than water – it <b>sinks</b>.</p>"
+    },
+    {
+      "title": "The key points",
+      "text": "<p><b>Volume</b>: how much space, in cm³. <b>Mass</b>: how heavy, in g.</p><p><b>Density</b>: how heavy 1 cm³ is. ρ = m : V.</p><p>Less than 1 g/cm³: floats. More: sinks.</p>"
+    }
+  ],
+  "labels": {
+    "oneCube": "1 cm³",
+    "cm3": "cm³",
+    "g": "g",
+    "gcm3": "g/cm³",
+    "wood": "Wood",
+    "iron": "Iron",
+    "sameSize": "both 8 cm³",
+    "water": "Water: 1 g/cm³",
+    "floats": "floats",
+    "sinks": "sinks",
+    "light": "light",
+    "heavy": "heavy"
+  }
+}

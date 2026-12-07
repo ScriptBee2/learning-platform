@@ -316,3 +316,22 @@
 .expl-stage .calc__result    { fill: #1d4ed8; }
 .expl-stage .calc--formula   { font-size: 34px; font-style: italic; }
 .expl-stage .pause-label     { fill: #dc2626; font-family: var(--font); font-size: 18px; font-weight: 700; text-anchor: middle; }
+/* Dichte: Würfel, Waage, Becken */
+.expl-stage .cube__front, .expl-stage .cube__top, .expl-stage .cube__side { stroke: #475569; stroke-width: 1.5; stroke-linejoin: round; }
+.expl-stage .cubes--sugar .cube__front { fill: #ffffff; }
+.expl-stage .cubes--sugar .cube__top   { fill: #f8fafc; }
+.expl-stage .cubes--sugar .cube__side  { fill: #e2e8f0; }
+.expl-stage .cubes--wood .cube__front  { fill: #d6a26a; stroke: #92400e; }
+.expl-stage .cubes--wood .cube__top    { fill: #e8c094; stroke: #92400e; }
+.expl-stage .cubes--wood .cube__side   { fill: #b98048; stroke: #92400e; }
+.expl-stage .cubes--iron .cube__front  { fill: #94a3b8; stroke: #334155; }
+.expl-stage .cubes--iron .cube__top    { fill: #cbd5e1; stroke: #334155; }
+.expl-stage .cubes--iron .cube__side   { fill: #64748b; stroke: #334155; }
+.expl-stage .balance__foot, .expl-stage .balance__post { fill: #64748b; }
+.expl-stage .balance__beam   { stroke: #334155; stroke-width: 8; stroke-linecap: round; }
+.expl-stage .balance__rod    { stroke: #475569; stroke-width: 6; }
+.expl-stage .balance__plate  { fill: #94a3b8; stroke: #475569; stroke-width: 2; }
+.expl-stage .balance__plate-top { fill: #e2e8f0; stroke: #475569; stroke-width: 2; stroke-linejoin: round; }
+.expl-stage .balance__pivot  { fill: #1e293b; }
+.expl-stage .tank            { fill: none; stroke: #64748b; stroke-width: 4; stroke-linejoin: round; }
+.expl-stage .water--front   { fill-opacity: 0.35; pointer-events: none; }

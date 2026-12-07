@@ -1,0 +1,45 @@
+{
+  "title": "Wie schwer ist 1 cm³?",
+  "short": "Dichte",
+  "subtitle": "Einfach erklärt, Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Volumen: wie viel Platz?",
+      "text": "<p>Ein Stück <b>Würfelzucker</b> ist 1 cm lang, breit und hoch. Das ist <b>1 cm³</b>.</p><p>Wir bauen einen Quader: 3 lang, 2 breit, 2 hoch.</p><p>Das sind <b>3 · 2 · 2 = 12</b> Stücke, also <b>12 cm³</b>. Das ist sein <b>Volumen</b>.</p>"
+    },
+    {
+      "title": "Gleich groß, verschieden schwer",
+      "text": "<p>Zwei Würfel, beide genau gleich groß: <b>8 cm³</b>. Einer aus <b>Holz</b>, einer aus <b>Eisen</b>.</p><p>Auf der Waage sieht man: Holz wiegt <b>4 g</b>, Eisen <b>64 g</b>.</p><p>Gleiches Volumen – aber ganz verschiedene <b>Masse</b>.</p>"
+    },
+    {
+      "title": "Wie schwer ist 1 cm³?",
+      "text": "<p>Jeder Würfel besteht aus <b>8</b> kleinen Würfeln mit 1 cm³.</p><p>Holz: 4 g : 8 = <b>0,5 g</b> pro cm³.<br>Eisen: 64 g : 8 = <b>8 g</b> pro cm³.</p><p>Wie schwer 1 cm³ ist, heißt <b>Dichte</b>.</p>"
+    },
+    {
+      "title": "So rechnet man",
+      "text": "<p>Dichte = <b>Masse : Volumen</b>, kurz <b>ρ = m : V</b>.</p><p>Das Zeichen ρ heißt „rho“. Die Einheit ist <b>g/cm³</b>: Gramm pro Kubikzentimeter.</p>"
+    },
+    {
+      "title": "Schwimmen oder sinken",
+      "text": "<p>1 cm³ <b>Wasser</b> wiegt genau <b>1 g</b>.</p><p>Holz ist mit 0,5 g/cm³ <b>leichter</b> als Wasser – es <b>schwimmt</b>.</p><p>Eisen ist mit 8 g/cm³ <b>schwerer</b> als Wasser – es <b>sinkt</b>.</p>"
+    },
+    {
+      "title": "Das Wichtigste",
+      "text": "<p><b>Volumen</b>: wie viel Platz, in cm³. <b>Masse</b>: wie schwer, in g.</p><p><b>Dichte</b>: wie schwer 1 cm³ ist. ρ = m : V.</p><p>Kleiner als 1 g/cm³: schwimmt. Größer: sinkt.</p>"
+    }
+  ],
+  "labels": {
+    "oneCube": "1 cm³",
+    "cm3": "cm³",
+    "g": "g",
+    "gcm3": "g/cm³",
+    "wood": "Holz",
+    "iron": "Eisen",
+    "sameSize": "beide 8 cm³",
+    "water": "Wasser: 1 g/cm³",
+    "floats": "schwimmt",
+    "sinks": "sinkt",
+    "light": "leicht",
+    "heavy": "schwer"
+  }
+}

@@ -199,7 +199,43 @@
     {
       "front": "Dichte",
       "section": "dichte",
-      "items": []
+      "merksatz": "Die Dichte sagt, wie schwer 1 cm³ von einem Stoff ist. Man teilt die Masse durch das Volumen.",
+      "items": [
+        {
+          "label": "Volumen",
+          "tex": "V = a \\cdot b \\cdot c"
+        },
+        {
+          "label": "Dichte",
+          "tex": "\\rho = m : V"
+        }
+      ],
+      "itemsInRow": true,
+      "points": [
+        {
+          "term": "Volumen",
+          "text": "wie viel Platz, in cm³"
+        },
+        {
+          "term": "Masse",
+          "text": "wie schwer, in g und kg – mit der Waage"
+        },
+        {
+          "term": "Wasser",
+          "text": "1 cm³ wiegt 1 g"
+        }
+      ],
+      "explainBtn": "dichte",
+      "pictures": [
+        {
+          "src": "assets/bilder/physik/g-quader.svg",
+          "caption": "Volumen"
+        },
+        {
+          "src": "assets/bilder/physik/g-schwimmen.svg",
+          "caption": "Schwimmen oder sinken"
+        }
+      ]
     },
     {
       "front": "Temperatur",

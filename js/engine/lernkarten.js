@@ -70,11 +70,11 @@ export function createLernkarten(box, cards, { t, size }) {
   return { open, close };
 }
 
-// Rückseite aus JSON: merksatz?, intro?, items? (Formel-Liste), points? (Stichpunkte), Schritt-für-Schritt-Knopf, pictures?
+// Rückseite aus JSON: merksatz?, intro?, items? (Formel-Liste, itemsInRow: nebeneinander), points? (Stichpunkte), Schritt-für-Schritt-Knopf, pictures?
 function cardBodyHtml(card, t, math) {
   const listTag = card.ordered ? "ol" : "ul";
   const formulas = card.items?.length
-    ? "<" + listTag + ' class="formula-list">' +
+    ? "<" + listTag + ' class="formula-list' + (card.itemsInRow ? " formula-list--row" : "") + '">' +
         card.items.map(item =>
           "<li>" +
             '<span class="formula-list__label">' + item.label + "</span>" +
