@@ -72,9 +72,24 @@ function runner(figure, container, { facing = "right", shadow = true } = {}) {
   const own = figure.gameClips ?? [];
   const clipFor = name => own.includes(name) ? name : GAME_FALLBACK[name];
   const character = figure.create(stage, { clip: clipFor("stand"), facing, shadow });
-  const loop = name => character.setLoop(clipFor(name));
+  if (!shadow) stage.querySelector('[data-p="shadow"]')?.style.setProperty("display", "none");
+  // Die Figur kennt nur einen Abschluss-Callback: ein neuer Clip beendet das Warten auf den alten (mit false)
+  let pending = null;
+  const settle = done => {
+    const resolve = pending;
+    pending = null;
+    resolve?.(done);
+  };
+  const loop = name => {
+    settle(false);
+    character.setLoop(clipFor(name));
+  };
   // Einmal-Clips kehren danach von selbst zur laufenden Schleife zurück; ms streckt den Clip auf die Spieldauer
-  const once = (name, ms) => new Promise(resolve => character.play(clipFor(name), resolve, ms));
+  const once = (name, ms) => new Promise(resolve => {
+    settle(false);
+    pending = resolve;
+    character.play(clipFor(name), () => { if (pending === resolve) settle(true); }, ms);
+  });
 
   return {
     stand: () => loop("stand"),
@@ -88,6 +103,7 @@ function runner(figure, container, { facing = "right", shadow = true } = {}) {
     cheer: () => once("cheer"),
     face: direction => character.setFacing?.(direction),
     destroy() {
+      settle(false);
       character.destroy();
       container.innerHTML = "";
     }

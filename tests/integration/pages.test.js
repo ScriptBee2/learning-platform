@@ -302,25 +302,30 @@ test("the game runner poses the turtle in place, faces right and falls back to e
     document.body.appendChild(el);
     const figur = createMascot(await loadFigure("schildkroete"), { typ: "schildkroete", name: "Testi" }, key => key).createRunner(el);
     figur.run();
-    await figur.jump(300);
-    await figur.trip(200);
+    const done = await figur.jump(300);
+    // ein neuer Clip mitten im alten: beide Promises erfüllen sich, das abgelöste mit false
+    const replaced = figur.jump(600);
+    const tripped = await figur.trip(200);
+    const settled = [done, await replaced, tripped];
     const flip = el.querySelector('[data-p="flip"]').getAttribute("transform");
     const size = [el.querySelector("svg").clientWidth, el.querySelector("svg").clientHeight];
+    const last = figur.jump(5000);
     figur.destroy();
-    return { flip, size, empty: el.innerHTML === "" };
+    return { settled, flip, size, empty: el.innerHTML === "", afterDestroy: await last };
   })()`);
-  assert.deepEqual(turtle, { flip: "translate(200 0) scale(-1 1)", size: [86, 86], empty: true });
+  assert.deepEqual(turtle, { settled: [true, false, true], flip: "translate(200 0) scale(-1 1)", size: [86, 86], empty: true, afterDestroy: false });
   const fallback = await page.evaluate(`(async () => {
     const { loadFigure, createMascot } = await import("./js/core/mascot.js");
     const el = document.body.appendChild(document.createElement("div"));
-    const figur = createMascot(await loadFigure("hamster"), { typ: "hamster", name: "Dr. Hermann" }, key => key).createRunner(el);
+    const figur = createMascot(await loadFigure("hamster"), { typ: "hamster", name: "Dr. Hermann" }, key => key).createRunner(el, { shadow: false });
     figur.run();
     await figur.jump();
     const drawn = !!el.querySelector(".hamster-stage svg");
+    const shadow = getComputedStyle(el.querySelector('[data-p="shadow"]')).display;
     figur.destroy();
-    return drawn;
+    return { drawn, shadow };
   })()`);
-  assert.equal(fallback, true);
+  assert.deepEqual(fallback, { drawn: true, shadow: "none" });
   assertNoErrors();
 });
 
