@@ -396,3 +396,22 @@ test("the word race stays on the cancel screen when cancelled right after an ans
   assert.deepEqual(await texts("#rennenNo"), ["1 / 10"], "no further hurdle came");
   assertNoErrors();
 });
+
+const PHYSIK_PAGE = "html/page.html?view=thema&modul=physik-os-kl6-grundlagen&id=" + TEACHER;
+
+test("the research lab explains in the mascot's speech bubble and stays cancelled while it is reading time", async () => {
+  await visit(PHYSIK_PAGE, "document.getElementById('spielOpen')");
+  await openGame("forscherlabor");
+  assert.equal(await isShown("#spielLabor"), true);
+  await page.click("#lStartBtn");
+  assert.ok(await count("#laborOpts .spiel-race-opt") >= 2);
+  await page.click("#laborOpts [data-richtig]");
+  await page.waitFor("document.querySelector('#laborMascot .is-open')");
+  assert.deepEqual(await texts("#laborScore"), ["1"]);
+
+  await page.click("#laborAbbr");
+  await pause(8000);
+  assert.equal(await count("#lAgain"), 1, "the cancel screen is still shown, no next experiment came");
+  assert.equal(await isShown("#laborPlay"), false);
+  assertNoErrors();
+});

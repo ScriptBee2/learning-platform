@@ -110,6 +110,22 @@ function runner(figure, container, { facing = "right", shadow = true } = {}) {
   };
 }
 
+// Sprecher für Spiele: die Tipp-Figur mit Sprechblase, eingebettet in einen Container statt unten links auf der Seite.
+// Die Figur lugt hervor, say() lässt sie hochhüpfen und den Text tippen, hide() duckt sie wieder weg.
+function speaker(figure, container, name, t) {
+  const tip = figure.tips({
+    container, tips: [], remember: false, delay: 0,
+    texts: { greetingTitle: name, tipTitle: name, open: t("mascot.open", { name }), more: t("mascot.more"), close: t("mascot.close") }
+  });
+  let retry = null;
+  return {
+    say: (text, title) => { clearTimeout(retry); tip.tell(text, title); },
+    // Schließen geht erst, wenn die Blase ganz offen ist; während sie aufgeht, kurz danach nochmal
+    hide() { clearTimeout(retry); tip.close(); retry = setTimeout(() => tip.close(), 700); },
+    destroy() { clearTimeout(retry); tip.destroy(); }
+  };
+}
+
 export function createMascot(figure, maskottchen, t) {
   const name = maskottchen.name;
   return {
@@ -138,6 +154,7 @@ export function createMascot(figure, maskottchen, t) {
       });
     },
     createNarrator: container => narrator(figure, container),
-    createRunner: (container, options) => runner(figure, container, options)
+    createRunner: (container, options) => runner(figure, container, options),
+    createSpeaker: container => speaker(figure, container, name, t)
   };
 }

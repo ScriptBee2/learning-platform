@@ -1,0 +1,88 @@
+{
+  "spiele": [
+    {"id": "forscherlabor", "titel": "Forscher-Labor", "untertitel": "Erst vorhersagen, dann ausprobieren", "icon": "🔬", "accent": "purple"}
+  ],
+  "versuche": [
+    {
+      "id": "schatten",
+      "name": "Ball und Taschenlampe",
+      "frage": "Du schiebst den Ball <b>näher an die Taschenlampe</b>. Was passiert mit dem Schatten?",
+      "antworten": ["Er wird größer", "Er wird kleiner", "Er bleibt gleich"],
+      "warum": "Nah an der Taschenlampe hält der Ball mehr Licht ab – der Schatten an der Wand wird größer.",
+      "labels": {"taschenlampe": "Taschenlampe", "wand": "Wand"}
+    },
+    {
+      "id": "eisen",
+      "name": "kleines Stück Eisen",
+      "frage": "Ein <b>kleines Stück Eisen</b> fällt ins Wasser. Was passiert?",
+      "antworten": ["Es sinkt", "Es schwimmt", "Es schwebt in der Mitte"],
+      "warum": "Es kommt nicht auf die Größe an, sondern auf die Dichte. Eisen hat eine größere Dichte als Wasser – auch ein kleines Stück sinkt.",
+      "labels": {"eisen": "Eisen"}
+    },
+    {
+      "id": "baumstamm",
+      "name": "schwerer Baumstamm",
+      "frage": "Ein <b>dicker, schwerer Baumstamm</b> kommt ins Wasser. Was passiert?",
+      "antworten": ["Er schwimmt", "Er sinkt", "Er sinkt langsam bis zum Grund"],
+      "warum": "Holz hat eine kleinere Dichte als Wasser. Ob etwas schwimmt, hängt nicht vom Gewicht ab.",
+      "labels": {"schwer": "schwer!"}
+    },
+    {
+      "id": "reihe",
+      "name": "Lampen hintereinander",
+      "frage": "Zwei Lampen sind <b>hintereinander</b> geschaltet. Die rechte geht kaputt. Was passiert mit der linken?",
+      "antworten": ["Sie geht auch aus", "Sie leuchtet weiter", "Sie leuchtet heller"],
+      "warum": "Hintereinander gibt es nur einen Weg für den Strom. Ist er unterbrochen, fließt nirgends mehr Strom.",
+      "labels": {"kaputt": "kaputt"}
+    },
+    {
+      "id": "verzweigt",
+      "name": "Lampen im Haus",
+      "frage": "Im Haus sind die Lampen <b>verzweigt</b> angeschlossen. Die Lampe im <b>Wohnzimmer</b> geht kaputt. Was passiert mit der Lampe in der <b>Küche</b>?",
+      "antworten": ["Sie leuchtet weiter", "Sie geht auch aus", "Sie flackert"],
+      "warum": "Verzweigt hat jede Lampe ihren eigenen Weg. Im Wohnzimmer ist der Weg unterbrochen – durch die Küche fließt der Strom weiter.",
+      "labels": {"kaputt": "kaputt", "kueche": "Küche", "wohnzimmer": "Wohnzimmer"}
+    },
+    {
+      "id": "flasche",
+      "name": "Flasche im Gefrierfach",
+      "frage": "Eine <b>volle Glasflasche Wasser</b> kommt über Nacht ins Gefrierfach. Was passiert?",
+      "antworten": ["Sie kann platzen", "Das Wasser schrumpft", "Nichts"],
+      "warum": "Wasser ist besonders: Beim Gefrieren dehnt es sich aus. Eis braucht mehr Platz – die Flasche kann platzen.",
+      "labels": {"wasser": "Wasser", "eis": "Eis"}
+    },
+    {
+      "id": "tinte",
+      "name": "Tinte warm / kalt",
+      "frage": "Ein Tropfen Tinte kommt in <b>kaltes</b> und in <b>warmes</b> Wasser. Wo verteilt er sich schneller?",
+      "antworten": ["im warmen Wasser", "im kalten Wasser", "überall gleich schnell"],
+      "warum": "Im warmen Wasser bewegen sich die Teilchen schneller und schubsen die Tinte schneller herum.",
+      "labels": {"kalt": "kalt", "warm": "warm"}
+    },
+    {
+      "id": "brechung",
+      "name": "Licht ins Wasser",
+      "frage": "Licht fällt <b>schräg ins Wasser</b>. Wie geht es weiter?",
+      "antworten": ["Knickt zum Lot hin", "Geht gerade weiter", "Knickt vom Lot weg"],
+      "warum": "Im Wasser ist Licht langsamer. Darum knickt es an der Grenze ab – zum Lot hin.",
+      "labels": {"lot": "Lot", "geradeWeiter": "gerade weiter"}
+    },
+    {
+      "id": "spiegel",
+      "name": "Licht am Spiegel",
+      "frage": "Licht trifft so auf den Spiegel. Wo geht es hin?",
+      "antworten": ["B", "A", "C"],
+      "warum": "So schräg, wie das Licht ankommt, geht es auch wieder weg – wie ein Ball, der vom Boden abprallt.",
+      "sortiert": true,
+      "labels": {"spiegel": "Spiegel"}
+    },
+    {
+      "id": "autos",
+      "name": "Zwei Autos",
+      "frage": "Das blaue Auto ist <b>doppelt so schnell</b>, fährt aber nur <b>halb so lange</b>. Wer kommt weiter?",
+      "antworten": ["Beide gleich weit", "Das blaue Auto", "Das rote Auto"],
+      "warum": "Doppelt so schnell, aber nur halb so lange – das gleicht sich aus. Beide fahren gleich weit.",
+      "labels": {"blau": "doppelt so schnell · halb so lange", "rot": "normal schnell"}
+    }
+  ]
+}

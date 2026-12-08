@@ -4,9 +4,10 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
 import * as wortfangen from "./spiele/wortfangen.js";
 import * as wortrennen from "./spiele/wortrennen.js";
+import * as forscherlabor from "./spiele/forscherlabor.js";
 import { panelHtml } from "../core/panel.js";
 
-export const GAMES = { wortfangen, wortrennen };
+export const GAMES = { wortfangen, wortrennen, forscherlabor };
 export const PANEL = { title: "spiele.panelTitle", icon: "wuerfel", accent: "green", rank: 4 };
 
 function panelBody(t) {

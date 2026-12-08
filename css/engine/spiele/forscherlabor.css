@@ -1,0 +1,57 @@
+/* Spiel „Forscher-Labor": Versuchsbühne, Frage-Zeile mit Maskottchen-Sprechblase. Gemeinsames in ../spiele.css,
+   die runden Antwortknöpfe (.spiel-race-opt) aus wortrennen.css. */
+
+/* Spielfenster schmaler als die anderen Spiele: passt so samt Frage-Zeile auf den Bildschirm */
+#spielLabor .spiel-dialog { max-width: 790px; width: min(92vw, 790px); }
+
+/* Bühne: Rahmen wie die Rennszene */
+.labor-scene {
+  position: relative; overflow: hidden;
+  border: 1px solid var(--border-strong); border-radius: var(--r-lg);
+  box-shadow: var(--shadow-inset); background: #f6f1e8;
+}
+.labor-scene svg { display: block; width: 100%; height: auto; }
+
+/* Frage-Zeile: Frage und Antworten mittig unter der Bühne, das Maskottchen (seine Sprechblase erklärt) unten links */
+.labor-ask { position: relative; }
+.labor-ask__mascot {
+  position: absolute; left: 0; bottom: 0; width: 120px; height: 120px; z-index: 4;
+  --mascot-tip-size: 120px; --hamster-tip-size: 120px;
+}
+.labor-q {
+  margin: var(--sp-5) auto var(--sp-4); max-width: 640px; text-align: center;
+  font-size: var(--fs-lg); font-weight: 700; color: var(--text-strong);
+}
+.labor-q b { color: var(--accent-text); }
+
+/* Sprechblase: breiter, Überschrift sichtbar und eingefärbt (alle Maskottchen: <figur>-tip__…) */
+.labor-ask [class*="-tip__bubble"] { max-width: 340px; font-size: 1rem; }
+.labor-ask [class*="-tip__title"] {
+  clip: auto; white-space: normal; font-weight: 800; font-size: 1.05rem; margin-bottom: .3rem;
+}
+.labor-ask.is-right [class*="-tip__title"] { color: var(--success-text); }
+.labor-ask.is-wrong [class*="-tip__title"] { color: var(--danger-text); }
+
+/* Antworten in einer Reihe */
+.labor-ask .spiel-race-opts { flex-wrap: nowrap; }
+.labor-ask .spiel-race-opt { padding: var(--sp-2) var(--sp-3); white-space: nowrap; }
+
+/* Antworten: nach dem Tippen gesperrt, die anderen blass bis zum Ergebnis */
+.labor-ask .spiel-race-opt:disabled { cursor: default; transform: none; box-shadow: none; }
+.labor-ask .spiel-race-opt.labor-dim { opacity: .45; }
+.labor-ask .spiel-race-opt.spiel-right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
+.labor-ask .spiel-race-opt.spiel-wrong { background: var(--danger); border-color: var(--danger); color: var(--on-accent); }
+
+/* Punkt dazu */
+.labor-pop { display: inline-block; animation: labor-pop .45s ease; }
+@keyframes labor-pop { 50% { transform: scale(1.4); color: var(--success-text); } }
+
+.labor-screen { min-height: 300px; padding: var(--sp-4) var(--sp-2); }
+
+@media (max-width: 640px) {
+  .labor-ask__mascot { width: 90px; height: 90px; --mascot-tip-size: 90px; --hamster-tip-size: 90px; }
+  .labor-ask .spiel-race-opts { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .labor-pop { animation: none; }
+}
