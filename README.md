@@ -40,7 +40,7 @@ Details: [`docs/architektur.md`](docs/architektur.md). Design and writing rules:
 | Styling | Custom CSS design system (`css/base.css`, `css/engine/*.css`) |
 | Logic | Vanilla JS ES modules, no framework, no bundler, no npm dependencies |
 | Math | [KaTeX](https://katex.org/), bundled under `lib/katex/` |
-| Mascots | Animated SVG figures: Hamster (`lib/hamster/`), Nacho the cat (`lib/nacho/`) and a fish (`lib/fisch/`), chosen per profile |
+| Mascots | Animated SVG figures: Hamster (`lib/hamster/`), Nacho the cat (`lib/nacho/`), a fish (`lib/fisch/`) and a turtle (`lib/schildkroete/`), chosen per profile |
 | Tests | `node --test`: unit tests, data consistency, page tests in headless Chrome |
 
 ---

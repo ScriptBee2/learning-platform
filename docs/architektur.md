@@ -52,8 +52,8 @@ Einzige Quelle dafür, was es gibt. Zugang regelt der Katalog nicht, das machen 
 { "module": ["mathe-sek2-grundlagen"], "sprache": "de", "maskottchen": { "typ": "hamster", "name": "Dr. Hermann" } }
 ```
 
-- Dateiname = ID: sechs Kleinbuchstaben, zufällig. Neues Profil: `npm run new-profile -- --module <id,id|*> [--sprache en] [--typ hamster|nacho|fisch] [--maskottchen "Name"]` gibt die ID aus.
-- `maskottchen.typ`: `hamster`, `nacho` oder `fisch` (Registry in `js/core/mascot.js`); jeder Typ braucht `mascot.greeting.<typ>` in `data/i18n/`.
+- Dateiname = ID: sechs Kleinbuchstaben, zufällig. Neues Profil: `npm run new-profile -- --module <id,id|*> [--sprache en] [--typ hamster|nacho|fisch|schildkroete] [--maskottchen "Name"]` gibt die ID aus.
+- `maskottchen.typ`: `hamster`, `nacho`, `fisch` oder `schildkroete` (Registry in `js/core/mascot.js`); jeder Typ braucht `mascot.greeting.<typ>` in `data/i18n/`.
 - `"*"` = Lehrer: sieht alle Module, auch Entwürfe (mit Badge „Entwurf“). Schüler sehen nur eingetragene Module, Entwürfe nie.
 - Zuordnung Name → ID nur lokal in `AGENTS.local.md` (gitignored).
 - **Profile sind öffentlich** (öffentliches Repo, GitHub Pages). Die ID personalisiert die Ansicht, sie schützt nichts. In Profile gehören keine Namen, Noten oder sonstige personenbezogene Daten.
@@ -73,7 +73,7 @@ Texte in Inhaltsdateien und in `data/i18n/` dürfen HTML und Formeln in `$…$` 
 
 ## Engines: `js/engine/<typ>.js`
 
-Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (schließt ihre Dialoge, z. B. wenn eine Erklärung aufgeht). `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, modul, typ, sections, math, mascot }`: Übersetzer, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`), die Themen-Abschnitte des Moduls (aus den Regelkarten; Lernkarten und Übungen nehmen daraus Titel und Farben), KaTeX-Helfer in der Inhaltssprache (`createMath(lang)`) und das Maskottchen des Profils (`createNarrator(el)`, `showResult(el, erreicht, moeglich)`). Dialoge legt die Engine selbst an, einmal pro Seite. Neue Engines in `js/engine/registry.js` eintragen. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
+Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (schließt ihre Dialoge, z. B. wenn eine Erklärung aufgeht). `slot` ist das DOM-Element des Slots, `data` die Inhaltsdatei, `ctx` = `{ t, modul, typ, sections, math, mascot }`: Übersetzer, Katalog-Eintrag, Typ-Eintrag (z. B. `accent`), die Themen-Abschnitte des Moduls (aus den Regelkarten; Lernkarten und Übungen nehmen daraus Titel und Farben), KaTeX-Helfer in der Inhaltssprache (`createMath(lang)`) und das Maskottchen des Profils (`createNarrator(el)`, `showResult(el, erreicht, moeglich)`, `createRunner(el, { facing })` für Spiele, siehe unten). Dialoge legt die Engine selbst an, einmal pro Seite. Neue Engines in `js/engine/registry.js` eintragen. `js/page/thema.js` lädt Inhalte und Erklärungen, baut die Hülle und ruft die Engines in Katalog-Reihenfolge auf.
 
 Engines: `regelkarten`, `lernkarten`, `uebungen`, `quiz`, `spiele`, `tipps`; dazu der Erklär-Player `explainer.js` (kein Katalog-Typ, sondern über `explain` im Modul).
 
@@ -105,6 +105,13 @@ Engines: `regelkarten`, `lernkarten`, `uebungen`, `quiz`, `spiele`, `tipps`; daz
 - **Zeitsteuerung nur über `createTimers()`** aus `js/core/timers.js` (`later`, `every`, `frame`, `clear`). Beim Abbrechen, Schließen und vor jedem neuen Schirm ruft das Spiel `timers.clear()`, damit nichts unsichtbar weiterläuft. Zufall über `pick`/`pickOther` aus `js/core/random.js` (`pickOther` gibt `null` zurück statt endlos zu suchen, wenn es keine andere Wahl gibt).
 - **Styles:** Gemeinsames (Panel, Auswahl, HUD, Schirme, Maskottchen, Chips) in `css/engine/spiele.css`, alles Spieleigene in `css/engine/spiele/<id>.css`.
 - **Neues Spiel:** Modul anlegen und in `GAMES` eintragen, CSS-Datei anlegen und in `html/page.html` verlinken, neue Texte unter `spiele.…` in jede Datei in `data/i18n/`, Eintrag in `spiele` der Spieldatei. Bis das Modul fertig ist, steht der Eintrag mit `soon: true` als „Bald“ in der Auswahl.
+- **Maskottchen als Spielfigur:** `const figur = ctx.mascot.createRunner(el, { facing: "right", shadow: true })`. Regel: **das Spiel bewegt, die Figur posiert.** Position und Sprunghöhe setzt das Spiel am Container (`el`), die Figur bleibt auf der Stelle und liefert nur die Pose. Größe über `--mascot-size` am Container. Hebt das Spiel den Container an, wandert der eingebaute Schatten mit; dann `shadow: false` und einen eigenen Schatten auf den Boden zeichnen.
+  - Schleifen: `stand()`, `walk()`, `run()`, `swim()`, `air()` (Flugphase, wenn das Spiel die Luftzeit selbst bestimmt).
+  - Einmal-Clips geben ein Promise zurück (`true` = fertig gespielt, `false` = von einem neuen Clip oder `destroy()` abgelöst) und kehren danach von selbst zur laufenden Schleife zurück: `jump(ms)`, `land(ms)`, `trip(ms)`, `cheer()`. `ms` streckt den Clip auf die Dauer des Spiels. Beim Sprung duckt sich die Figur bis 14 % der Dauer, springt bei 22 % ab und landet ab 80 %. Den Container also erst ab etwa 14 % anheben.
+  - Die Figur erscheint in ihrer Seitenansicht (Schildkröte: Profil, ein Auge). Quiz, Tipps und Erzähler zeigen weiter die Vorderansicht.
+  - `face("left" | "right")` dreht die Figur, `destroy()` räumt auf.
+  - Figuren mit eigenen Spielclips (Liste in `figure.gameClips`): die Schildkröte. Die anderen nehmen bis dahin vorhandene Clips (Hüpfer statt Sprung) und blicken weiter nach vorn.
+  - Ansehen und ausprobieren: `lib/schildkroete/dev/animationen.html`, Abschnitt „Spiele“ (Leertaste = Sprung).
 
 ## Sprachen
 
