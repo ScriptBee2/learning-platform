@@ -415,3 +415,37 @@ test("the research lab explains in the mascot's speech bubble and stays cancelle
   assert.equal(await isShown("#laborPlay"), false);
   assertNoErrors();
 });
+
+test("the sorting belt scores a drop into the right box and explains a wrong one", async () => {
+  await visit(PHYSIK_PAGE, "document.getElementById('spielOpen')");
+  await openGame("sortierband");
+  assert.equal(await isShown("#spielSortier"), true);
+  await page.click("#sbStartBtn");
+  // Teil per Zeiger-Ereignissen in eine Kiste ziehen: erst die richtige (aus den Spieldaten), dann eine falsche
+  const dragInto = pickRight => page.evaluate(`(async () => {
+    const data = await (await fetch("../data/content/physik/os-kl6/grundlagen/spiele.de.json")).json();
+    const item = document.querySelector("#sortierHall .sb-item:not(.is-in):not(.is-falling)");
+    const name = item.querySelector(".sb-item__name").textContent;
+    const thema = data.sortierband.find(th => th.kisten.some(k => k.dinge.some(d => d.name === name)) &&
+      [...document.querySelectorAll("#sortierBins .sb-bin")].every(bin => th.kisten.some(k => k.name === bin.dataset.kiste)));
+    const right = thema.kisten.find(k => k.dinge.some(d => d.name === name)).name;
+    const box = [...document.querySelectorAll("#sortierBins .sb-bin")].find(bin => (bin.dataset.kiste === right) === ${pickRight});
+    const from = item.getBoundingClientRect(), to = box.getBoundingClientRect();
+    const fire = (type, x, y) => item.dispatchEvent(new PointerEvent(type, { bubbles: true, clientX: x, clientY: y, pointerId: 1 }));
+    fire("pointerdown", from.left + 20, from.top + 20);
+    fire("pointermove", to.left + to.width / 2, to.top + 30);
+    fire("pointerup", to.left + to.width / 2, to.top + 30);
+  })()`);
+  await page.waitFor("document.querySelector('#sortierHall .sb-item')");
+  await dragInto(true);
+  assert.deepEqual(await texts("#sortierScore"), ["1"]);
+  await page.waitFor("document.querySelectorAll('#sortierHall .sb-item:not(.is-in):not(.is-falling)').length > 0");
+  await dragInto(false);
+  assert.deepEqual(await texts("#sortierScore"), ["1"]);
+  assert.equal(await isShown("#sortierNote"), true, "a wrong box shows the explanation note");
+
+  await page.click("#sortierAbbr");
+  assert.equal(await count("#sbAgain"), 1);
+  assert.equal(await isShown("#sortierHall"), false);
+  assertNoErrors();
+});

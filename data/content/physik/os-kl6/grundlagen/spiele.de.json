@@ -1,6 +1,7 @@
 {
   "spiele": [
-    {"id": "forscherlabor", "titel": "Forscher-Labor", "untertitel": "Erst vorhersagen, dann ausprobieren", "icon": "🔬", "accent": "purple"}
+    {"id": "forscherlabor", "titel": "Forscher-Labor", "untertitel": "Erst vorhersagen, dann ausprobieren", "icon": "🔬", "accent": "purple"},
+    {"id": "sortierband", "titel": "Sortierband", "untertitel": "Zieh jedes Teil in die richtige Kiste", "icon": "📦", "accent": "blue"}
   ],
   "versuche": [
     {
@@ -83,6 +84,165 @@
       "antworten": ["Beide gleich weit", "Das blaue Auto", "Das rote Auto"],
       "warum": "Doppelt so schnell, aber nur halb so lange – das gleicht sich aus. Beide fahren gleich weit.",
       "labels": {"blau": "doppelt so schnell · halb so lange", "rot": "normal schnell"}
+    }
+  ],
+  "sortierband": [
+    {
+      "name": "Strom",
+      "kisten": [
+        {
+          "name": "Leiter",
+          "farbe": "#f59e0b",
+          "dinge": [
+            {"name": "Nagel", "icon": "🔩"},
+            {"name": "Büroklammer", "icon": "📎"},
+            {"name": "Münze", "icon": "🪙"},
+            {"name": "Schlüssel", "icon": "🔑"},
+            {"name": "Löffel aus Metall", "icon": "🥄"},
+            {"name": "Kette", "icon": "⛓️"}
+          ]
+        },
+        {
+          "name": "Isolator",
+          "farbe": "#64748b",
+          "dinge": [
+            {"name": "Holz", "icon": "🪵"},
+            {"name": "Papier", "icon": "📄"},
+            {"name": "Wolle", "icon": "🧶"},
+            {"name": "Plastiklineal", "icon": "📏"},
+            {"name": "Glas", "icon": "🫙", "warum": "Glas leitet keinen Strom – auch wenn es hart und glatt ist wie Metall."},
+            {"name": "Luftballon", "icon": "🎈"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dichte",
+      "kisten": [
+        {
+          "name": "schwimmt",
+          "farbe": "#38bdf8",
+          "dinge": [
+            {"name": "Holz", "icon": "🪵"},
+            {"name": "Korken", "icon": "🍾"},
+            {"name": "Eiswürfel", "icon": "🧊", "warum": "Eis hat eine kleinere Dichte als Wasser – darum schwimmt es."},
+            {"name": "Apfel", "icon": "🍎"},
+            {"name": "Kerze", "icon": "🕯️", "warum": "Wachs hat eine kleinere Dichte als Wasser – die Kerze schwimmt."},
+            {"name": "Blatt", "icon": "🍃"}
+          ]
+        },
+        {
+          "name": "sinkt",
+          "farbe": "#475569",
+          "dinge": [
+            {"name": "Stein", "icon": "🪨"},
+            {"name": "Nagel", "icon": "🔩"},
+            {"name": "Münze", "icon": "🪙", "warum": "Auch eine kleine Münze sinkt: Metall hat eine größere Dichte als Wasser."},
+            {"name": "Schlüssel", "icon": "🔑"},
+            {"name": "Löffel aus Metall", "icon": "🥄"},
+            {"name": "Murmel", "icon": "🔮"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Licht",
+      "kisten": [
+        {
+          "name": "Lichtquelle",
+          "farbe": "#facc15",
+          "dinge": [
+            {"name": "Sonne", "icon": "☀️"},
+            {"name": "Kerze", "icon": "🕯️"},
+            {"name": "Taschenlampe", "icon": "🔦"},
+            {"name": "Lagerfeuer", "icon": "🔥"},
+            {"name": "Glühbirne", "icon": "💡"},
+            {"name": "Stern", "icon": "⭐", "warum": "Sterne sind ferne Sonnen – sie leuchten selbst."}
+          ]
+        },
+        {
+          "name": "beleuchtet",
+          "farbe": "#94a3b8",
+          "dinge": [
+            {"name": "Mond", "icon": "🌙", "warum": "Der Mond leuchtet nicht selbst – die Sonne beleuchtet ihn."},
+            {"name": "Buch", "icon": "📕"},
+            {"name": "Spiegel", "icon": "🪞", "warum": "Ein Spiegel wirft nur Licht zurück – selbst leuchtet er nicht."},
+            {"name": "Baum", "icon": "🌳"},
+            {"name": "Wolke", "icon": "☁️"},
+            {"name": "Stuhl", "icon": "🪑"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Temperatur",
+      "kisten": [
+        {
+          "name": "fest",
+          "farbe": "#94a3b8",
+          "dinge": [
+            {"name": "Eiswürfel", "icon": "🧊"},
+            {"name": "Stein", "icon": "🪨"},
+            {"name": "Holz", "icon": "🪵"},
+            {"name": "Schokolade", "icon": "🍫"}
+          ]
+        },
+        {
+          "name": "flüssig",
+          "farbe": "#38bdf8",
+          "dinge": [
+            {"name": "Milch", "icon": "🥛"},
+            {"name": "Saft", "icon": "🧃"},
+            {"name": "Regen", "icon": "🌧️"},
+            {"name": "Öl", "icon": "🫗"}
+          ]
+        },
+        {
+          "name": "gasförmig",
+          "farbe": "#e2e8f0",
+          "dinge": [
+            {"name": "Wasserdampf", "icon": "♨️", "warum": "Wasserdampf ist Wasser als Gas – man sieht ihn eigentlich gar nicht."},
+            {"name": "Luft", "icon": "💨"},
+            {"name": "Helium im Ballon", "icon": "🎈"},
+            {"name": "Atemluft", "icon": "🌬️"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bewegung",
+      "kisten": [
+        {
+          "name": "geradeaus",
+          "farbe": "#3b82f6",
+          "dinge": [
+            {"name": "Zug", "icon": "🚆"},
+            {"name": "Aufzug", "icon": "🛗"},
+            {"name": "Rakete", "icon": "🚀"},
+            {"name": "fallender Apfel", "icon": "🍎"}
+          ]
+        },
+        {
+          "name": "im Kreis",
+          "farbe": "#f97316",
+          "dinge": [
+            {"name": "Karussell", "icon": "🎠"},
+            {"name": "Riesenrad", "icon": "🎡"},
+            {"name": "Uhrzeiger", "icon": "🕐"},
+            {"name": "Erde um die Sonne", "icon": "🌍"}
+          ]
+        },
+        {
+          "name": "hin und her",
+          "farbe": "#22c55e",
+          "dinge": [
+            {"name": "Pendeluhr", "icon": "🕰️"},
+            {"name": "Schaukel", "icon": "🪢"},
+            {"name": "Metronom", "icon": "🎵"},
+            {"name": "Wippe", "icon": "⚖️"}
+          ]
+        }
+      ]
     }
   ]
 }

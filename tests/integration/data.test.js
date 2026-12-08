@@ -66,7 +66,7 @@ test("every flashcard without its own accent names a rule card section of its mo
 test("every game file names playable or announced games and has the content its games need", () => {
   for (const modul of catalog.module.filter(candidate => contentNames(candidate).includes("spiele"))) {
     for (const lang of modul.sprachen.filter(lang => hasContent(modul, "spiele", lang))) {
-      const { spiele, arten, versuche } = readJson(contentPath(modul, "spiele", lang));
+      const { spiele, arten, versuche, sortierband } = readJson(contentPath(modul, "spiele", lang));
       const ids = spiele.map(spiel => spiel.id);
       assert.equal(new Set(ids).size, ids.length, `${modul.id}: game IDs are unique`);
       for (const spiel of spiele) {
@@ -88,6 +88,17 @@ test("every game file names playable or announced games and has the content its 
           assert.ok(VERSUCH_IDS.includes(versuch.id), `${modul.id}: no drawing for experiment ${versuch.id}`);
           for (const field of ["name", "frage", "warum"]) assert.ok(versuch[field], `${modul.id}: ${versuch.id}.${field}`);
           assert.ok(versuch.antworten.length >= 2, `${modul.id}: ${versuch.id} needs answers`);
+        }
+      }
+      // Sortierband: jedes Thema hat mindestens zwei Kisten mit Farbe und Dingen (Name und Bild)
+      if (ids.includes("sortierband")) {
+        assert.ok(sortierband?.length > 0, `${modul.id}: sortierband needs topics`);
+        for (const thema of sortierband) {
+          assert.ok(thema.name && thema.kisten?.length >= 2, `${modul.id}: topic ${thema.name} needs at least two boxes`);
+          for (const kiste of thema.kisten) {
+            assert.ok(kiste.name && kiste.farbe && kiste.dinge?.length > 0, `${modul.id}: ${thema.name}/${kiste.name}`);
+            for (const ding of kiste.dinge) assert.ok(ding.name && ding.icon, `${modul.id}: ${thema.name}/${kiste.name} item`);
+          }
         }
       }
     }
