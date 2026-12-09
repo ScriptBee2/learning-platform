@@ -1,0 +1,412 @@
+{
+  "sections": [
+    {
+      "id": "grundlagen",
+      "title": "Basics",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "Octet rule",
+          "cardText": "8 outer electrons\n= like a noble gas",
+          "merksatz": "Atoms form bonds until they have <b>8 outer electrons</b> – just like a <b>noble gas</b>. Hydrogen is already happy with <b>2</b>.",
+          "examples": [
+            {
+              "word": "Neon, argon",
+              "note": "already have 8 – hardly react"
+            },
+            {
+              "word": "Chlorine",
+              "note": "has 7 – needs 1 more"
+            },
+            {
+              "word": "Hydrogen",
+              "note": "needs 2 like helium"
+            }
+          ],
+          "mistake": {
+            "wrong": "Every atom wants 8 electrons in total.",
+            "right": "Every atom wants 8 outer electrons.",
+            "note": "Only the outermost shell counts."
+          }
+        },
+        {
+          "label": "Reading outer electrons",
+          "cardText": "main group I–VIII\n= number of outer electrons",
+          "merksatz": "For the <b>main groups</b> the periodic table tells you the number of outer electrons directly: group I has 1, group VII has 7.",
+          "examples": [
+            {
+              "word": "Na (group I)",
+              "note": "1 outer electron"
+            },
+            {
+              "word": "O (group VI)",
+              "note": "6 outer electrons"
+            },
+            {
+              "word": "Cl (group VII)",
+              "note": "7 outer electrons"
+            }
+          ],
+          "mistake": {
+            "wrong": "The period tells you the outer electrons.",
+            "right": "The main group tells you the outer electrons.",
+            "note": "The period tells you how many shells there are."
+          }
+        },
+        {
+          "label": "Metal or non-metal",
+          "cardText": "left and bottom: metals\ntop right: non-metals",
+          "merksatz": "Whether an element is a <b>metal</b> or a <b>non-metal</b> depends on its place in the periodic table. That decides which bond forms.",
+          "examples": [
+            {
+              "word": "Na, Mg, Al, Fe, Cu",
+              "note": "metals"
+            },
+            {
+              "word": "H, C, N, O, Cl",
+              "note": "non-metals"
+            }
+          ],
+          "mistake": {
+            "wrong": "Hydrogen is a metal because it is on the left.",
+            "right": "Hydrogen is a non-metal.",
+            "note": "It is only in group I because of its one electron."
+          }
+        },
+        {
+          "label": "Electronegativity",
+          "cardText": "EN = how strongly an atom\npulls on electrons",
+          "merksatz": "<b>Electronegativity (EN)</b> tells you how strongly an atom pulls the electrons of a bond towards itself. It increases towards the <b>top right</b>. Fluorine has the highest value, 4.0.",
+          "examples": [
+            {
+              "word": "F 4.0 · O 3.5 · Cl 3.0",
+              "note": "pull strongly"
+            },
+            {
+              "word": "Na 0.9 · Mg 1.2",
+              "note": "pull weakly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ion",
+      "title": "Ionic bond",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "Electrons move over",
+          "cardText": "metal gives away\nnon-metal takes",
+          "merksatz": "The <b>metal</b> gives away its outer electrons, the <b>non-metal</b> takes them. Afterwards both have 8 outer electrons.",
+          "examples": [
+            {
+              "word": "Na + Cl",
+              "note": "1 electron moves from Na to Cl"
+            },
+            {
+              "word": "Mg + O",
+              "note": "2 electrons move from Mg to O"
+            }
+          ],
+          "mistake": {
+            "wrong": "Sodium and chlorine share an electron.",
+            "right": "Sodium gives an electron to chlorine.",
+            "note": "Sharing only happens in a covalent bond."
+          }
+        },
+        {
+          "label": "Cation and anion",
+          "cardText": "given away → positive (cation)\ntaken → negative (anion)",
+          "merksatz": "An atom that <b>gives away</b> electrons becomes <b>positive</b>: a <b>cation</b>. An atom that <b>takes</b> electrons becomes <b>negative</b>: an <b>anion</b>. Plus and minus attract each other.",
+          "examples": [
+            {
+              "word": "Na → Na⁺ + e⁻",
+              "note": "cation"
+            },
+            {
+              "word": "Cl + e⁻ → Cl⁻",
+              "note": "anion"
+            }
+          ],
+          "mistake": {
+            "wrong": "Na has one more electron, so Na⁺.",
+            "right": "Na has one electron fewer, so Na⁺.",
+            "note": "Electrons are negative. If one is missing, a plus is left over."
+          }
+        },
+        {
+          "label": "Reading the charge",
+          "cardText": "group → charge\nI +1 · II +2 · III +3\nVI −2 · VII −1",
+          "merksatz": "Metals give away as many electrons as they have on the outside. Non-metals take as many as they are missing up to 8.",
+          "examples": [
+            {
+              "word": "Mg (group II)",
+              "note": "Mg²⁺"
+            },
+            {
+              "word": "Al (group III)",
+              "note": "Al³⁺"
+            },
+            {
+              "word": "O (group VI)",
+              "note": "O²⁻"
+            }
+          ]
+        },
+        {
+          "label": "Formula of an ionic compound",
+          "cardText": "plus and minus balance out\nMg²⁺ + 2 Cl⁻ → MgCl₂",
+          "merksatz": "In a salt the charges balance out exactly. The small numbers in the formula tell you the <b>ratio</b> of the ions.",
+          "examples": [
+            {
+              "word": "Na⁺ and Cl⁻",
+              "note": "NaCl (1 : 1)"
+            },
+            {
+              "word": "Mg²⁺ and Cl⁻",
+              "note": "MgCl₂ (1 : 2)"
+            },
+            {
+              "word": "Al³⁺ and O²⁻",
+              "note": "Al₂O₃ (2 : 3)"
+            }
+          ],
+          "mistake": {
+            "wrong": "Magnesium chloride is MgCl.",
+            "right": "Magnesium chloride is MgCl₂.",
+            "note": "Mg gives away 2 electrons, each Cl takes only 1."
+          }
+        },
+        {
+          "label": "Ionic lattice",
+          "cardText": "salt = ionic lattice\nhard, brittle, melt conducts",
+          "merksatz": "The ions line up alternately in a solid <b>ionic lattice</b>. There are no separate molecules. Salts are <b>hard and brittle</b> and only melt at <b>high temperatures</b>. Molten or dissolved in water they <b>conduct</b> electricity.",
+          "examples": [
+            {
+              "word": "Table salt NaCl",
+              "note": "melts only at 801 °C"
+            },
+            {
+              "word": "Salt water",
+              "note": "conducts electricity"
+            }
+          ],
+          "mistake": {
+            "wrong": "Solid table salt conducts electricity.",
+            "right": "Salt only conducts when molten or dissolved.",
+            "note": "In the solid lattice the ions cannot move."
+          }
+        }
+      ]
+    },
+    {
+      "id": "atom",
+      "title": "Covalent bond",
+      "accent": "cyan",
+      "rules": [
+        {
+          "label": "Shared electron pair",
+          "cardText": "share 1 electron each\n= 1 line",
+          "merksatz": "Two <b>non-metals</b> do not give electrons away. Each one adds one electron and both use the pair <b>together</b>. A shared pair is written as a <b>line</b>.",
+          "examples": [
+            {
+              "word": "H–H",
+              "note": "hydrogen, 1 pair"
+            },
+            {
+              "word": "Cl–Cl",
+              "note": "chlorine, 1 pair"
+            }
+          ],
+          "mistake": {
+            "wrong": "A line is one electron.",
+            "right": "A line is an electron pair.",
+            "note": "So always two electrons."
+          }
+        },
+        {
+          "label": "How many bonds?",
+          "cardText": "8 − outer electrons\n(hydrogen: 1)",
+          "merksatz": "A non-metal forms as many bonds as it is missing up to 8 electrons. Hydrogen is only missing one up to 2.",
+          "examples": [
+            {
+              "word": "Cl (7)",
+              "note": "1 bond"
+            },
+            {
+              "word": "O (6)",
+              "note": "2 bonds – H₂O"
+            },
+            {
+              "word": "N (5)",
+              "note": "3 bonds – NH₃"
+            },
+            {
+              "word": "C (4)",
+              "note": "4 bonds – CH₄"
+            }
+          ]
+        },
+        {
+          "label": "Single, double, triple",
+          "cardText": "H–H · O=O · N≡N",
+          "merksatz": "If an atom is missing several electrons, it can also share <b>two</b> or <b>three</b> pairs with the same partner: double and triple bonds.",
+          "examples": [
+            {
+              "word": "O=O",
+              "note": "oxygen, double bond"
+            },
+            {
+              "word": "O=C=O",
+              "note": "carbon dioxide, two double bonds"
+            },
+            {
+              "word": "N≡N",
+              "note": "nitrogen, triple bond"
+            }
+          ]
+        },
+        {
+          "label": "Polar or non-polar",
+          "cardText": "same EN → non-polar\ndifferent EN → polar",
+          "merksatz": "If both atoms pull equally hard, the pair sits in the middle: <b>non-polar</b>. If one pulls harder (higher EN), the pair slides towards it: it becomes slightly negative <b>δ−</b>, the partner slightly positive <b>δ+</b>. That is a <b>polar</b> covalent bond.",
+          "examples": [
+            {
+              "word": "Cl–Cl, H–H",
+              "note": "non-polar"
+            },
+            {
+              "word": "H–Cl",
+              "note": "polar, Cl is δ−"
+            },
+            {
+              "word": "O–H in water",
+              "note": "polar, O is δ−"
+            }
+          ]
+        },
+        {
+          "label": "Molecules",
+          "cardText": "covalent bond → molecules\nusually low boiling point",
+          "merksatz": "Covalent bonds make separate <b>molecules</b>. Only weak forces hold the molecules together. That is why many molecular substances are <b>gases or liquids</b> at room temperature. They do <b>not conduct</b> electricity.",
+          "examples": [
+            {
+              "word": "O₂, N₂, CO₂",
+              "note": "gases"
+            },
+            {
+              "word": "H₂O",
+              "note": "liquid – thanks to polar bonds"
+            },
+            {
+              "word": "Sugar",
+              "note": "solid, but melts at only 186 °C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metall",
+      "title": "Metallic bond",
+      "accent": "yellow",
+      "rules": [
+        {
+          "label": "Electron gas",
+          "cardText": "atomic cores (+)\n+ freely moving electrons",
+          "merksatz": "Metal atoms put their outer electrons into a shared pool. What remains are positive <b>atomic cores</b> in a lattice. The electrons move freely between them like a <b>gas</b> and hold everything together.",
+          "examples": [
+            {
+              "word": "Copper, iron, aluminium",
+              "note": "pure metals"
+            },
+            {
+              "word": "Brass, steel",
+              "note": "alloys – also metallic bonds"
+            }
+          ],
+          "mistake": {
+            "wrong": "In metals the electrons belong to one atom.",
+            "right": "In metals the outer electrons move freely.",
+            "note": "That is why metals conduct electricity."
+          }
+        },
+        {
+          "label": "Properties of metals",
+          "cardText": "conduct electricity and heat\nbendable · shiny",
+          "merksatz": "The free electrons make metals good <b>conductors</b> of electricity and heat. When bent, the atomic cores slide past each other, but the electron gas still holds them together: metals are <b>bendable</b>.",
+          "examples": [
+            {
+              "word": "Copper cable",
+              "note": "conducts electricity"
+            },
+            {
+              "word": "Aluminium foil",
+              "note": "can be rolled very thin"
+            },
+            {
+              "word": "Cooking pot",
+              "note": "conducts heat"
+            }
+          ],
+          "mistake": {
+            "wrong": "Metals are brittle like salt.",
+            "right": "Metals are bendable.",
+            "note": "In a salt lattice like charges repel when shifted – in a metal they don't."
+          }
+        }
+      ]
+    },
+    {
+      "id": "welche",
+      "title": "Which bond?",
+      "accent": "orange",
+      "rules": [
+        {
+          "label": "By the elements",
+          "cardText": "metal + non-metal → ionic bond\nnon-metal + non-metal → covalent bond\nmetal + metal → metallic bond",
+          "merksatz": "First look at the periodic table: which elements meet? That almost always tells you the type of bond.",
+          "examples": [
+            {
+              "word": "NaCl, MgO, CaF₂",
+              "note": "ionic bond"
+            },
+            {
+              "word": "H₂O, CO₂, NH₃, Cl₂",
+              "note": "covalent bond"
+            },
+            {
+              "word": "Cu, Fe, brass",
+              "note": "metallic bond"
+            }
+          ],
+          "mistake": {
+            "wrong": "H₂O is an ionic bond because water is polar.",
+            "right": "H₂O is a polar covalent bond.",
+            "note": "H and O are both non-metals."
+          }
+        },
+        {
+          "label": "By the EN difference",
+          "cardText": "ΔEN < 0.4 → non-polar\nΔEN 0.4–1.7 → polar\nΔEN > 1.7 → ions",
+          "merksatz": "To be more precise, use the <b>difference in electronegativity (ΔEN)</b>: larger value minus smaller value. The larger ΔEN, the more one partner pulls the electrons towards itself – until they move over completely. The limits are a rule of thumb.",
+          "examples": [
+            {
+              "word": "Cl₂: 3.0 − 3.0 = 0",
+              "note": "non-polar"
+            },
+            {
+              "word": "HCl: 3.0 − 2.1 = 0.9",
+              "note": "polar"
+            },
+            {
+              "word": "NaCl: 3.0 − 0.9 = 2.1",
+              "note": "ionic bond"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

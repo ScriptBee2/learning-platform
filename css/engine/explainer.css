@@ -102,6 +102,7 @@
 .expl-stage .pt.hot rect { fill: var(--pt-hot); }
 .expl-stage .pt.on .pt-sym, .expl-stage .pt.row .pt-sym, .expl-stage .pt.col .pt-sym, .expl-stage .pt.hot .pt-sym { fill: var(--on-accent); }
 .expl-stage .pt-sym--lg { font-size: 16px; }
+.expl-stage .pt.on .pt-label { fill: var(--on-accent); }
 .expl-stage .pt.dim rect { opacity: 0.35; }
 .expl-stage .pt-label  { fill: var(--text-muted); font-family: var(--font); font-size: 12px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
 
@@ -148,7 +149,6 @@
 }
 .expl-nav { flex-wrap: wrap; }
 .expl-nav .btn { white-space: nowrap; }
-.expl-nav .btn.is-chain { order: 10; flex: 1 1 100%; }
 .expl-nav .btn.is-done { --accent: var(--success); --accent-text: var(--success-text); }
 .expl-dots { display: flex; gap: 6px; }
 .expl-dots span { width: 9px; height: 9px; border-radius: 50%; background: var(--border-strong); }

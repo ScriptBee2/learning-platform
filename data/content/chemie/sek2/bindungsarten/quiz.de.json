@@ -1,1467 +1,455 @@
 {
   "fragen": [
     {
-      "topic": "stoffe",
+      "topic": "welche",
       "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>NaCl (Kochsalz)</b>",
+      "q": "Natrium ist ein <b>Metall</b>, Chlor ein <b>Nichtmetall</b>. Welche Bindung entsteht?",
       "opts": [
         "Ionenbindung",
         "Atombindung",
         "Metallbindung"
       ],
       "a": 0,
-      "fixed": true
+      "fixed": true,
+      "tip": "Metall + Nichtmetall"
     },
     {
-      "topic": "stoffe",
+      "topic": "welche",
       "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>MgO (Magnesiumoxid)</b>",
+      "q": "Wasserstoff und Sauerstoff sind beide <b>Nichtmetalle</b>. Welche Bindung hält das Wasser-Molekül zusammen?",
       "opts": [
         "Ionenbindung",
         "Atombindung",
         "Metallbindung"
       ],
-      "a": 0,
+      "a": 1,
       "fixed": true
     },
     {
-      "topic": "stoffe",
+      "topic": "welche",
       "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>KBr (Kaliumbromid)</b>",
+      "q": "Ein Kupferdraht besteht nur aus Kupfer, einem <b>Metall</b>. Wie halten die Atome zusammen?",
       "opts": [
         "Ionenbindung",
         "Atombindung",
         "Metallbindung"
       ],
-      "a": 0,
+      "a": 2,
       "fixed": true
     },
     {
-      "topic": "stoffe",
+      "topic": "grundlagen",
       "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>CaO (Calciumoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>LiF (Lithiumfluorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>NaF (Natriumfluorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>KCl (Kaliumchlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>MgCl₂ (Magnesiumchlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>CaCl₂ (Calciumchlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>NaBr (Natriumbromid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>KI (Kaliumiodid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>CaF₂ (Calciumfluorid, Flussspat)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>BaO (Bariumoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>FeCl₂ (Eisenchlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>CuO (Kupfer(II)-oxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>ZnO (Zinkoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>FeO (Eisenoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Na₂O (Natriumoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>MgS (Magnesiumsulfid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>CaS (Calciumsulfid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>NaI (Natriumiodid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>SrO (Strontiumoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>BaCl₂ (Bariumchlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>AgCl (Silberchlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>PbO (Blei(II)-oxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>NiO (Nickeloxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>CoO (Cobaltoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Li₂O (Lithiumoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>K₂S (Kaliumsulfid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>CuCl₂ (Kupfer(II)-chlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Al₂O₃ (Aluminiumoxid, Korund)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>FeCl₃ (Eisentrichlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>MnO (Manganoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Hart, spröde und kristallin</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Schmelze leitet elektrischen Strom</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Wässrige Lösung leitet Strom (Elektrolyt)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Hoher Schmelzpunkt, zerbricht beim Biegen</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Besteht aus einem geordneten Gitter aus + und − Ionen</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Feststoff mit regelmäßigem Kristallgitter aus entgegengesetzt geladenen Ionen</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>CsCl (Caesiumchlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>RbF (Rubidiumfluorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>SrCl₂ (Strontiumchlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>O₂ (Sauerstoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>H₂O (Wasser)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>CO₂ (Kohlenstoffdioxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>N₂ (Stickstoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>HCl (Chlorwasserstoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>NH₃ (Ammoniak)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>CH₄ (Methan)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>H₂ (Wasserstoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>Cl₂ (Chlorgas)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>F₂ (Fluor)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>HF (Fluorwasserstoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>SO₂ (Schwefeldioxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>H₂S (Schwefelwasserstoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>NO₂ (Stickstoffdioxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>HBr (Bromwasserstoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>C₂H₆ (Ethan)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>C₃H₈ (Propan)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>C₆H₆ (Benzol)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>CCl₄ (Tetrachlormethan)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>HI (Iodwasserstoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>N₂O (Distickstoffoxid, Lachgas)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>CO (Kohlenmonoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>I₂ (Iod)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>PCl₃ (Phosphortrichlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>SO₃ (Schwefeltrioxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>CS₂ (Kohlenstoffdisulfid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>P₄ (weißer Phosphor)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>S₈ (Schwefel, Feststoff)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>NO (Stickstoffmonoxid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>CF₄ (Tetrafluormethan)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Leitet keinen elektrischen Strom</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Meist niedrige Schmelz- und Siedetemperatur</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Besteht aus Molekülen (z. B. H₂O, CO₂)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Atome teilen gemeinsame Elektronenpaare (kovalent)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Br₂ (flüssiges Brom)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>C₂H₄ (Ethen)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>BCl₃ (Bortrichlorid)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>Kupfer</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>Eisen</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Aluminium (rein)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>Gold</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>Silber</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Welche Bindungsart liegt vor?<br><b>Zink</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Nickel</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Titan</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Wolfram</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Chrom</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Platin</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Cobalt</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Blei</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Welche Bindungsart liegt vor?<br><b>Zinn</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Natrium (rein)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Kalium (rein)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Calcium (rein)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Stahl (Eisen-Kohlenstoff-Legierung)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Messing (Kupfer-Zink-Legierung)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Bronze (Kupfer-Zinn-Legierung)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Gut verformbar (duktil und hämmerbar)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Metallischer Glanz (reflektiert Licht)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Leitet Strom und Wärme gut</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Frei bewegliche Elektronen (Elektronengas)</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Zu welcher Bindungsart passt das?<br><b>Knetbar und dehnbar, nicht spröde</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Iridium</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Osmium</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Welche Bindungsart liegt vor?<br><b>Palladium</b>",
-      "opts": [
-        "Ionenbindung",
-        "Atombindung",
-        "Metallbindung"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "begriffe",
-      "level": "easy",
-      "q": "Was besagt die <b>Oktettregel</b>?",
-      "opts": [
-        "Atome streben acht Außenelektronen an",
-        "Atome haben höchstens acht Protonen",
-        "Moleküle bestehen aus acht Atomen"
+      "q": "Was wollen Atome nach der <b>Oktettregel</b> erreichen?",
+      "opts": [
+        "Außen 8 Elektronen, wie ein Edelgas",
+        "Genau 8 Schalen",
+        "8 Bindungspartner",
+        "Die Ladung 8"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "grundlagen",
       "level": "easy",
-      "q": "Zwischen welchen Elementen entsteht meist eine <b>Ionenbindung</b>?",
+      "q": "Warum gehen Neon und Argon kaum Bindungen ein?",
       "opts": [
-        "Metall und Nichtmetall",
-        "Zwei Nichtmetallen",
-        "Zwei Metallen"
+        "Sie haben außen schon 8",
+        "Sie haben keine Elektronen",
+        "Sie sind Metalle",
+        "Sie sind zu groß"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "grundlagen",
       "level": "easy",
-      "q": "Zwischen welchen Elementen entsteht meist eine <b>Atombindung</b>?",
+      "q": "Wo stehen im Periodensystem die <b>Nichtmetalle</b>?",
       "opts": [
-        "Zwei Nichtmetallen",
-        "Metall und Nichtmetall",
-        "Zwei Metallen"
+        "Rechts oben",
+        "Links unten",
+        "In der Mitte",
+        "Ganz unten"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "ion",
       "level": "easy",
-      "q": "Was hält eine <b>Metallbindung</b> zusammen?",
+      "q": "Was macht das <b>Metall</b> bei der Ionenbindung?",
       "opts": [
-        "Atomrümpfe und frei bewegliche Elektronen",
-        "Gemeinsame Elektronenpaare",
-        "Positive und negative Ionen"
+        "Es gibt Elektronen ab",
+        "Es nimmt Elektronen auf",
+        "Es teilt Elektronen",
+        "Gar nichts"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "ion",
       "level": "easy",
-      "q": "Was ist ein <b>Kation</b>?",
+      "q": "Ein Atom hat ein Elektron <b>abgegeben</b>. Wie ist es jetzt geladen?",
       "opts": [
-        "Ein positiv geladenes Ion",
-        "Ein negativ geladenes Ion",
-        "Ein neutrales Atom"
+        "Positiv",
+        "Negativ",
+        "Gar nicht"
+      ],
+      "fixed": true,
+      "tip": "Elektronen sind negativ."
+    },
+    {
+      "topic": "ion",
+      "level": "easy",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-16 -16 122 92\" style=\"height:110px\" aria-hidden=\"true\"><circle class=\"qz-pos\" cx=\"0\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"0\">+</text><circle class=\"qz-neg\" cx=\"30\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"0\">−</text><circle class=\"qz-pos\" cx=\"60\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"0\">+</text><circle class=\"qz-neg\" cx=\"90\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"0\">−</text><circle class=\"qz-neg\" cx=\"0\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"30\">−</text><circle class=\"qz-pos\" cx=\"30\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"30\">+</text><circle class=\"qz-neg\" cx=\"60\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"30\">−</text><circle class=\"qz-pos\" cx=\"90\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"0\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"60\">+</text><circle class=\"qz-neg\" cx=\"30\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"60\">−</text><circle class=\"qz-pos\" cx=\"60\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"60\">+</text><circle class=\"qz-neg\" cx=\"90\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"60\">−</text></svg></span>Das Bild zeigt abwechselnd <b>+</b> und <b>−</b> Teilchen in einem festen Gitter. Welche Bindung ist das?",
+      "opts": [
+        "Ionenbindung",
+        "Atombindung",
+        "Metallbindung"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "atom",
+      "level": "easy",
+      "q": "Was bedeutet ein <b>Strich</b> zwischen zwei Atomen, z. B. H–H?",
+      "opts": [
+        "Ein gemeinsames Elektronenpaar",
+        "Ein einzelnes Elektron",
+        "Ein Proton",
+        "Eine Ladung"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "atom",
       "level": "easy",
-      "q": "Was ist ein <b>Anion</b>?",
+      "q": "Was entsteht bei der Atombindung?",
       "opts": [
-        "Ein negativ geladenes Ion",
-        "Ein positiv geladenes Ion",
+        "Einzelne Moleküle",
+        "Ein Ionengitter",
+        "Ein Elektronengas",
+        "Eine Legierung"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "easy",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-22 -22 134 74\" style=\"height:110px\" aria-hidden=\"true\"><rect class=\"qz-gas\" x=\"-18\" y=\"-18\" width=\"126\" height=\"66\" rx=\"14\"/><circle class=\"qz-pos\" cx=\"0\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"0\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"30\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"30\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"60\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"60\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"90\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"90\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"0\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"0\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"30\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"30\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"60\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"60\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"90\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"90\" y=\"30\">+</text><circle class=\"qz-e\" cx=\"15\" cy=\"-12\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"45\" cy=\"14\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"75\" cy=\"-10\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"100\" cy=\"20\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"-8\" cy=\"16\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"30\" cy=\"40\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"62\" cy=\"42\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"88\" cy=\"-14\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"14\" cy=\"18\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"57\" cy=\"-14\" r=\"3.2\"/></svg></span>Das Bild zeigt positive Atomrümpfe und dazwischen frei bewegliche Elektronen. Welche Bindung ist das?",
+      "opts": [
+        "Ionenbindung",
+        "Atombindung",
+        "Metallbindung"
+      ],
+      "a": 2,
+      "fixed": true
+    },
+    {
+      "topic": "metall",
+      "level": "easy",
+      "q": "Warum leiten Metalle den Strom?",
+      "opts": [
+        "Ihre Elektronen sind frei beweglich",
+        "Sie bestehen aus Ionen",
+        "Sie sind hart",
+        "Sie bestehen aus Molekülen"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "Magnesium (<b>Metall</b>) trifft auf Sauerstoff (<b>Nichtmetall</b>). Welche Bindung liegt in MgO vor?",
+      "opts": [
+        "Ionenbindung",
+        "Atombindung",
+        "Metallbindung"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "<b>Messing</b> besteht aus Kupfer und Zink – beides Metalle. Welche Bindung hält es zusammen?",
+      "opts": [
+        "Ionenbindung",
+        "Atombindung",
+        "Metallbindung"
+      ],
+      "a": 2,
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "Kohlenstoff und Sauerstoff sind <b>Nichtmetalle</b>. Welche Bindung liegt in CO₂ vor?",
+      "opts": [
+        "Ionenbindung",
+        "Atombindung",
+        "Metallbindung"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "Kalium (Metall) und Brom (Nichtmetall) bilden KBr. Was passiert mit dem Außenelektron von Kalium?",
+      "opts": [
+        "Es wandert zum Brom",
+        "Beide teilen es sich",
+        "Es bleibt beim Kalium",
+        "Es verschwindet"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "Warum ist Natrium im Salz <b>Na⁺</b> und nicht Na⁻?",
+      "opts": [
+        "Es hat ein (negatives) Elektron abgegeben",
+        "Es hat ein Elektron aufgenommen",
+        "Es hat ein Proton bekommen",
+        "Natrium ist immer positiv"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "Mg gibt <b>2</b> Elektronen ab, jedes Cl nimmt nur <b>1</b> auf. Was folgt daraus?",
+      "opts": [
+        "Auf ein Mg kommen zwei Cl: MgCl₂",
+        "Es entsteht MgCl",
+        "Es entsteht Mg₂Cl",
+        "Mg gibt dann nur eins ab"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "Leitet festes Kochsalz den Strom?",
+      "opts": [
+        "Nein, die Ionen sitzen im Gitter fest",
+        "Ja, wie ein Metall",
+        "Ja, aber nur wenig",
+        "Nein, Salz hat keine Ladungen"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "Warum bildet Sauerstoff zwei Bindungen?",
+      "opts": [
+        "Ihm fehlen 2 Elektronen bis 8",
+        "Es hat 2 Schalen",
+        "Es steht in Periode 2",
+        "Es hat 2 Protonen"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "Ist die Bindung in Cl–Cl polar oder unpolar?",
+      "opts": [
+        "Unpolar, beide ziehen gleich stark",
+        "Polar, ein Cl zieht stärker",
+        "Es ist eine Ionenbindung"
+      ],
+      "fixed": true
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "Warum sind O₂ und CO₂ bei Raumtemperatur Gase?",
+      "opts": [
+        "Zwischen den Molekülen wirken nur schwache Kräfte",
+        "Sie haben keine Elektronen",
+        "Sie bestehen aus Ionen",
+        "Sie enthalten Metall"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "medium",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-22 -22 134 74\" style=\"height:110px\" aria-hidden=\"true\"><rect class=\"qz-gas\" x=\"-18\" y=\"-18\" width=\"126\" height=\"66\" rx=\"14\"/><circle class=\"qz-pos\" cx=\"0\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"0\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"30\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"30\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"60\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"60\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"90\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"90\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"0\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"0\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"30\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"30\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"60\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"60\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"90\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"90\" y=\"30\">+</text><circle class=\"qz-e\" cx=\"15\" cy=\"-12\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"45\" cy=\"14\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"75\" cy=\"-10\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"100\" cy=\"20\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"-8\" cy=\"16\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"30\" cy=\"40\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"62\" cy=\"42\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"88\" cy=\"-14\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"14\" cy=\"18\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"57\" cy=\"-14\" r=\"3.2\"/></svg></span>Was hält die positiven Atomrümpfe im Bild zusammen?",
+      "opts": [
+        "Das Elektronengas",
+        "Die Neutronen",
+        "Bindungsstriche",
+        "Gar nichts"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "medium",
+      "q": "Warum lässt sich Alufolie dünn walzen?",
+      "opts": [
+        "Die Atomrümpfe gleiten aneinander vorbei, das Elektronengas hält sie",
+        "Aluminium ist leicht",
+        "Aluminium ist ein Ionengitter",
+        "Aluminium ist flüssig"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "medium",
+      "q": "Was sagt die <b>Elektronegativität (EN)</b>?",
+      "opts": [
+        "Wie stark ein Atom Bindungselektronen anzieht",
+        "Wie schwer ein Atom ist",
+        "Wie viele Elektronen ein Atom hat",
+        "Wie schnell ein Atom reagiert"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "medium",
+      "q": "Wasserstoff steht links in Gruppe I. Ist er ein Metall?",
+      "opts": [
+        "Nein, ein Nichtmetall – er steht nur wegen seines einen Elektrons dort",
+        "Ja, alles links ist Metall",
+        "Ja, aber nur als Gas",
+        "Er ist weder noch"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "In H–Cl zieht Chlor stärker an den Elektronen (EN 3,0 gegen 2,1). Welche Bindung ist das?",
+      "opts": [
+        "Polare Atombindung",
+        "Unpolare Atombindung",
+        "Ionenbindung",
+        "Metallbindung"
+      ],
+      "fixed": true,
+      "tip": "ΔEN = 0,9"
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "Natrium (EN 0,9) und Chlor (EN 3,0) unterscheiden sich um 2,1. Was sagt dir das?",
+      "opts": [
+        "Über 1,7: Die Elektronen wandern ganz hinüber – Ionenbindung",
+        "Polare Atombindung",
+        "Unpolare Atombindung",
+        "Metallbindung"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "Wasser ist polar. Ist es deshalb eine Ionenbindung?",
+      "opts": [
+        "Nein: H und O sind Nichtmetalle – polare Atombindung",
+        "Ja, polar heißt Ionen",
+        "Ja, weil Wasser Strom leitet",
+        "Nein, es ist eine Metallbindung"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "Welches Atom ist in H–Cl leicht negativ (δ−)?",
+      "opts": [
+        "Cl, weil es die höhere EN hat",
+        "H, weil es kleiner ist",
+        "Beide gleich",
+        "Keins von beiden"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "Stickstoff hat 5 Außenelektronen. Warum ist N₂ eine Dreifachbindung?",
+      "opts": [
+        "Jedem fehlen 3 Elektronen bis 8",
+        "5 − 2 = 3",
+        "Stickstoff hat 3 Schalen",
+        "Dreifach ist immer stabil"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-34 -34 68 68\" style=\"height:110px\" aria-hidden=\"true\"><text class=\"qz-sym\">C</text><circle class=\"qz-ld\" cx=\"0\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"22\" cy=\"0\" r=\"3\"/><circle class=\"qz-ld\" cx=\"0\" cy=\"22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"-22\" cy=\"0\" r=\"3\"/></svg></span>Wie viele Bindungen bildet Kohlenstoff (4 Außenelektronen)?",
+      "opts": [
+        "4, weil ihm 4 bis 8 fehlen",
+        "8",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "Warum leitet eine Salz<b>schmelze</b> den Strom, festes Salz aber nicht?",
+      "opts": [
+        "In der Schmelze können sich die Ionen bewegen",
+        "Die Schmelze hat freie Elektronen wie ein Metall",
+        "Alles Heiße leitet Strom",
+        "Das Salz wird zu Metall"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "Al bildet Al³⁺, Sauerstoff O²⁻. Warum heißt die Formel Al₂O₃?",
+      "opts": [
+        "So gleichen sich die Ladungen aus: 2 · (+3) und 3 · (−2)",
+        "Aluminium hat 2 Schalen, Sauerstoff 3",
+        "Das ist Zufall",
+        "Weil Al in Periode 3 steht"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-16 -16 122 92\" style=\"height:110px\" aria-hidden=\"true\"><circle class=\"qz-pos\" cx=\"0\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"0\">+</text><circle class=\"qz-neg\" cx=\"30\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"0\">−</text><circle class=\"qz-pos\" cx=\"60\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"0\">+</text><circle class=\"qz-neg\" cx=\"90\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"0\">−</text><circle class=\"qz-neg\" cx=\"0\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"30\">−</text><circle class=\"qz-pos\" cx=\"30\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"30\">+</text><circle class=\"qz-neg\" cx=\"60\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"30\">−</text><circle class=\"qz-pos\" cx=\"90\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"0\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"60\">+</text><circle class=\"qz-neg\" cx=\"30\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"60\">−</text><circle class=\"qz-pos\" cx=\"60\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"60\">+</text><circle class=\"qz-neg\" cx=\"90\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"60\">−</text></svg></span>Warum gibt es bei der Ionenbindung keine einzelnen Moleküle?",
+      "opts": [
+        "Jedes Ion zieht alle Nachbarn an – es entsteht ein Gitter",
+        "Die Ionen stoßen sich ab",
+        "Ionen sind zu klein",
+        "Es gibt doch Moleküle"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "hard",
+      "q": "Warum ist Salz spröde, Metall aber verformbar?",
+      "opts": [
+        "Im Salz treffen beim Verschieben gleiche Ladungen aufeinander – im Metall hält das Elektronengas",
+        "Metall ist wärmer",
+        "Salz ist nass",
+        "Metall hat keine Elektronen"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "hard",
+      "q": "Was ist ein <b>Atomrumpf</b>?",
+      "opts": [
+        "Ein Metall-Atom ohne seine Außenelektronen, also positiv",
+        "Ein Kern ohne Protonen",
+        "Ein negatives Ion",
         "Ein Molekül"
       ]
     },
     {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Was ist ein <b>Molekül</b>?",
-      "opts": [
-        "Atome, die über Atombindungen verbunden sind",
-        "Ein geladenes Teilchen",
-        "Ein Gitter aus Ionen"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Was ist ein <b>bindendes Elektronenpaar</b>?",
-      "opts": [
-        "Zwei Elektronen, die zwei Atome gemeinsam nutzen",
-        "Zwei Elektronen eines Ions",
-        "Zwei Protonen im Kern"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Was gibt ein Natriumatom bei der Ionenbindung ab?",
-      "opts": [
-        "Ein Elektron",
-        "Ein Proton",
-        "Zwei Elektronen"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Was nimmt ein Chloratom bei der Ionenbindung auf?",
-      "opts": [
-        "Ein Elektron",
-        "Ein Proton",
-        "Ein Neutron"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Was ist ein <b>Ionengitter</b>?",
-      "opts": [
-        "Eine regelmäßige Anordnung von Kationen und Anionen",
-        "Ein Haufen Moleküle",
-        "Ein Metall mit Elektronengas"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Warum leiten Metalle den Strom?",
-      "opts": [
-        "Sie haben frei bewegliche Elektronen",
-        "Sie bestehen aus Ionen in Lösung",
-        "Sie haben feste Elektronenpaare"
-      ]
-    },
-    {
-      "topic": "begriffe",
+      "topic": "grundlagen",
       "level": "hard",
-      "q": "Was ist die <b>Elektronegativitätsdifferenz</b> bei einer Ionenbindung?",
+      "q": "Die EN steigt nach rechts oben. Welche Reihenfolge stimmt?",
       "opts": [
-        "Groß (etwa über 1,7)",
-        "Null",
-        "Klein (unter 0,4)"
+        "Na < Cl < F",
+        "F < Cl < Na",
+        "Cl < Na < F",
+        "Na < F < Cl"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "grundlagen",
       "level": "hard",
-      "q": "Was ist eine <b>polare Atombindung</b>?",
+      "q": "Chlor hat 7 Außenelektronen. Welche Aussage passt?",
       "opts": [
-        "Die Elektronen sind zu einem Atom hin verschoben",
-        "Die Elektronen sind ganz abgegeben",
-        "Beide Atome sind Metalle"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "hard",
-      "q": "Warum ist ein Ionenkristall <b>spröde</b>?",
-      "opts": [
-        "Beim Verschieben stoßen sich gleiche Ladungen ab",
-        "Er hat frei bewegliche Elektronen",
-        "Seine Moleküle sind sehr klein"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "hard",
-      "q": "Warum leitet festes Kochsalz <b>keinen</b> Strom, die Schmelze aber schon?",
-      "opts": [
-        "In der Schmelze sind die Ionen beweglich",
-        "In der Schmelze entstehen Elektronen",
-        "Festes Salz hat keine Ionen"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "hard",
-      "q": "Wie viele Elektronenpaare teilen sich die Atome im <b>O₂-Molekül</b>?",
-      "opts": [
-        "Zwei (Doppelbindung)",
-        "Eins (Einfachbindung)",
-        "Drei (Dreifachbindung)"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "hard",
-      "q": "Wie viele Elektronenpaare teilen sich die Atome im <b>N₂-Molekül</b>?",
-      "opts": [
-        "Drei (Dreifachbindung)",
-        "Zwei (Doppelbindung)",
-        "Eins (Einfachbindung)"
+        "Es braucht noch 1: nimmt eins auf oder teilt ein Paar",
+        "Es gibt alle 7 ab",
+        "Es ist schon voll",
+        "Es bildet 7 Bindungen"
       ]
     }
   ]

@@ -36,7 +36,8 @@
   </main>
 
   <div class="bondbar" id="bondbar" hidden>
-    <span class="bondbar__text" id="bondbarText"></span>
+    <div class="bondbar__picked" id="bondPicked"></div>
+    <button type="button" class="btn btn--primary bondbar__go" id="bondGo" data-t="bond.go" disabled></button>
     <button type="button" class="bondbar__cancel" id="bondCancel" data-t="bond.finish"></button>
   </div>
 
@@ -53,56 +54,77 @@
         <button type="button" class="btn btn--primary btn--block" id="quizBtn" data-t="quiz.start"></button>
       </section>
 
-      <section class="panel">
-        <h2 class="panel__title" data-t="bond.title"></h2>
-        <button type="button" class="btn btn--block" id="bondBtn" data-t="bond.title"></button>
+      <section class="panel accent-cyan">
+        <h2 class="panel__title" data-t="bond.title" data-icon="bindung"></h2>
+        <button type="button" class="btn btn--primary btn--block" id="bondBtn" data-t="bond.title"></button>
       </section>
     </div>
   </aside>
 
   <div class="overlay" id="overlay" hidden>
-    <div class="dialog dialog--sm detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="dName">
+    <div class="dialog detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="dName">
       <button type="button" class="close" id="closeBtn" data-t-attr="aria-label:common.close">&times;</button>
 
-      <div class="tcell" id="tcell">
-        <span class="tcell__z tip" id="dNumber" data-t-attr="data-tip:detail.number.tip"></span>
-        <span class="tcell__mass tip tip--end" id="dMass" data-t-attr="data-tip:detail.mass.tip"></span>
-        <span class="tcell__en tip" id="dEN" data-t-attr="data-tip:detail.en.tip"></span>
-        <span class="tcell__sym" id="dSymbol"></span>
-        <span class="tcell__name" id="dName"></span>
-      </div>
-
-      <dl class="facts">
-        <div><dt class="tip" data-t="detail.mass" data-t-attr="data-tip:detail.mass.factTip"></dt><dd id="lMass"></dd></div>
-        <div><dt class="tip tip--end" data-t="detail.en" data-t-attr="data-tip:detail.en.factTip"></dt><dd id="lEN"></dd></div>
-        <div><dt class="tip" data-t="detail.group" data-t-attr="data-tip:detail.group.tip"></dt><dd id="lGroup"></dd></div>
-        <div><dt class="tip tip--end" data-t="detail.period" data-t-attr="data-tip:detail.period.tip"></dt><dd id="lPeriod"></dd></div>
-        <div class="facts__wide"><dt class="tip" data-t="detail.category" data-t-attr="data-tip:detail.category.tip"></dt><dd id="lCat"></dd></div>
-      </dl>
-
-      <div class="lewis" id="lewisBox">
-        <div class="lewis__col">
-          <h3 class="lewis__title tip" data-t="lewis.title" data-t-attr="data-tip:lewis.tip"></h3>
-          <div class="lewis__fig" id="lewisFig"></div>
+      <div class="detail__head">
+        <div class="tcell" id="tcell">
+          <span class="tcell__z tip" id="dNumber" data-t-attr="data-tip:detail.number.tip"></span>
+          <span class="tcell__mass tip tip--end" id="dMass" data-t-attr="data-tip:detail.mass.tip"></span>
+          <span class="tcell__en tip" id="dEN" data-t-attr="data-tip:detail.en.tip"></span>
+          <span class="tcell__sym" id="dSymbol"></span>
+          <span class="tcell__name" id="dShortName"></span>
         </div>
-        <div class="lewis__col">
-          <h3 class="lewis__title tip tip--end" data-t="valence.title" data-t-attr="data-tip:valence.tip"></h3>
-          <div class="lewis__fig" id="valenceFig"></div>
+        <div>
+          <h2 class="detail__name" id="dName"></h2>
+          <span class="detail__chip" id="dCat"></span>
         </div>
       </div>
+
+      <div class="detail__body">
+        <dl class="facts">
+          <div><dt class="tip" data-t="detail.mass" data-t-attr="data-tip:detail.mass.factTip"></dt><dd id="lMass"></dd></div>
+          <div><dt class="tip tip--end" data-t="detail.en" data-t-attr="data-tip:detail.en.factTip"></dt><dd id="lEN"></dd></div>
+          <div><dt class="tip" data-t="detail.group" data-t-attr="data-tip:detail.group.tip"></dt><dd id="lGroup"></dd></div>
+          <div><dt class="tip tip--end" data-t="detail.period" data-t-attr="data-tip:detail.period.tip"></dt><dd id="lPeriod"></dd></div>
+        </dl>
+        <figure class="detail__shell">
+          <figcaption data-t="detail.shell"></figcaption>
+          <div class="detail__shellfig" id="dShell"></div>
+          <div class="detail__shelltxt" id="dShellText"></div>
+        </figure>
+      </div>
+
+      <nav class="detail__nav">
+        <button type="button" class="detail__step" id="dPrev" data-d="-1" data-t-attr="aria-label:detail.prev"></button>
+        <button type="button" class="detail__step" id="dNext" data-d="1" data-t-attr="aria-label:detail.next"></button>
+      </nav>
     </div>
   </div>
 
   <div class="overlay" id="bondOverlay" hidden>
-    <div class="dialog bonddetail accent-cyan" role="dialog" aria-modal="true" aria-labelledby="bondTitle">
-      <button type="button" class="close" id="bondClose" data-t-attr="aria-label:bond.close">&times;</button>
-      <h2 class="bonddetail__title" id="bondTitle"></h2>
-      <span class="bond-badge" id="bondType"></span>
-      <div class="bond-figs" id="bondFigs"></div>
-      <p class="bond-explain" id="bondExplain"></p>
-      <div class="btn-stack">
-        <button type="button" class="btn btn--primary btn--block" id="bondAgain" data-t="bond.again"></button>
-        <button type="button" class="btn btn--block" data-explain="oktettregel" data-t="bond.explainOctet"></button>
+    <div class="dialog bondfilm" role="dialog" aria-modal="true" aria-labelledby="bondHeading">
+      <header class="bondfilm__head">
+        <h2 class="bondfilm__title" id="bondHeading"><span data-t="bond.heading"></span><span class="bondfilm__chip" id="bondChip"></span></h2>
+        <button type="button" class="close close--on-accent" id="bondClose" data-t-attr="aria-label:bond.close">&times;</button>
+      </header>
+      <div class="bondfilm__body" id="bondBody">
+        <div class="expl-stage bondfilm__stage"><svg id="bondStage" role="img"></svg></div>
+        <div class="bondfilm__side">
+          <p class="bondfilm__cap" id="bondCap" aria-live="polite"></p>
+          <div class="bondfilm__end" id="bondEnd">
+            <div class="bondfilm__formula" id="bondFormula"></div>
+            <div class="bondfilm__name" id="bondName"></div>
+            <span class="bondfilm__type" id="bondType"></span>
+            <div class="bondfilm__btns">
+              <button type="button" class="btn" id="bondAgain" data-t="bond.again"></button>
+              <button type="button" class="btn btn--primary" id="bondOther" data-t="bond.other"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bondfilm__stop" id="bondStop" hidden>
+        <h3 id="bondStopTitle"></h3>
+        <p id="bondStopText"></p>
+        <button type="button" class="btn btn--primary" id="bondStopBtn" data-t="film.stop.again"></button>
       </div>
     </div>
   </div>

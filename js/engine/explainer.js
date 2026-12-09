@@ -96,10 +96,6 @@ function dialogHtml(t) {
   "</div>";
 }
 
-function chainTarget() {
-  const last = sceneIndex === current.scenes.length - 1;
-  return last && current.next && has(current.next) ? current.next : null;
-}
 
 function build() {
   ui.dots.innerHTML = "";
@@ -132,14 +128,11 @@ function show(i) {
   Array.from(ui.dots.children).forEach((dot, k) => dot.classList.toggle("on", k === sceneIndex));
   ui.prev.disabled = sceneIndex === 0 && !returnTo;
 
-  const chain = chainTarget();
+  // Am Ende immer „Fertig“: keine Kette zur nächsten Erklärung
   const last = sceneIndex === current.scenes.length - 1;
   ui.next.disabled = false;
-  ui.next.textContent = chain
-    ? t("explainer.continueWith", { title: explanations[chain].short })
-    : last ? t("common.done") : t("common.next");
-  ui.next.classList.toggle("is-chain", !!chain);
-  ui.next.classList.toggle("is-done", last && !chain);
+  ui.next.textContent = last ? t("common.done") : t("common.next");
+  ui.next.classList.toggle("is-done", last);
   if (narrator) narrator.talk();
   scene.run(toolbox());
 }
@@ -194,9 +187,7 @@ export function initExplainer(t, pageMascot, closeOtherDialogs) {
   // auf Schritt 1 führt Zurück wieder zur Lernkarte, von der die Erklärung geöffnet wurde
   ui.prev.addEventListener("click", () => (sceneIndex === 0 ? back() : show(sceneIndex - 1)));
   ui.next.addEventListener("click", () => {
-    const chain = chainTarget();
-    if (chain) open(chain);
-    else if (sceneIndex === current.scenes.length - 1) close();
+    if (sceneIndex === current.scenes.length - 1) close();
     else show(sceneIndex + 1);
   });
   $("explAgain").addEventListener("click", () => show(sceneIndex));

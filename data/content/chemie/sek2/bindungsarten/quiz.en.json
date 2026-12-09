@@ -1,1467 +1,455 @@
 {
   "fragen": [
     {
-      "topic": "stoffe",
+      "topic": "welche",
       "level": "easy",
-      "q": "Which type of bond?<br><b>NaCl (table salt)</b>",
+      "q": "Sodium is a <b>metal</b>, chlorine a <b>non-metal</b>. Which bond forms?",
       "opts": [
         "Ionic bond",
         "Covalent bond",
         "Metallic bond"
       ],
       "a": 0,
-      "fixed": true
+      "fixed": true,
+      "tip": "Metal + non-metal"
     },
     {
-      "topic": "stoffe",
+      "topic": "welche",
       "level": "easy",
-      "q": "Which type of bond?<br><b>MgO (magnesium oxide)</b>",
+      "q": "Hydrogen and oxygen are both <b>non-metals</b>. Which bond holds the water molecule together?",
       "opts": [
         "Ionic bond",
         "Covalent bond",
         "Metallic bond"
       ],
-      "a": 0,
+      "a": 1,
       "fixed": true
     },
     {
-      "topic": "stoffe",
+      "topic": "welche",
       "level": "easy",
-      "q": "Which type of bond?<br><b>KBr (potassium bromide)</b>",
+      "q": "A copper wire is made only of copper, a <b>metal</b>. How do the atoms hold together?",
       "opts": [
         "Ionic bond",
         "Covalent bond",
         "Metallic bond"
       ],
-      "a": 0,
+      "a": 2,
       "fixed": true
     },
     {
-      "topic": "stoffe",
+      "topic": "grundlagen",
       "level": "easy",
-      "q": "Which type of bond?<br><b>CaO (calcium oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>LiF (lithium fluoride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>NaF (sodium fluoride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>KCl (potassium chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>MgCl₂ (magnesium chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>CaCl₂ (calcium chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>NaBr (sodium bromide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>KI (potassium iodide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>CaF₂ (calcium fluoride, fluorspar)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>BaO (barium oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>FeCl₂ (iron chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>CuO (copper(II) oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>ZnO (zinc oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>FeO (iron oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Na₂O (sodium oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>MgS (magnesium sulfide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>CaS (calcium sulfide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>NaI (sodium iodide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>SrO (strontium oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>BaCl₂ (barium chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>AgCl (silver chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>PbO (lead(II) oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>NiO (nickel oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>CoO (cobalt oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Li₂O (lithium oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>K₂S (potassium sulfide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>CuCl₂ (copper(II) chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Al₂O₃ (aluminium oxide, corundum)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>FeCl₃ (iron trichloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>MnO (manganese oxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Which type of bond does this fit?<br><b>Hard, brittle and crystalline</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Which type of bond does this fit?<br><b>Conducts electricity when molten</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Which type of bond does this fit?<br><b>Conducts electricity in aqueous solution (electrolyte)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Which type of bond does this fit?<br><b>High melting point, breaks when bent</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Which type of bond does this fit?<br><b>Made of an ordered lattice of + and − ions</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Which type of bond does this fit?<br><b>Solid with a regular crystal lattice of oppositely charged ions</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>CsCl (caesium chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>RbF (rubidium fluoride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>SrCl₂ (strontium chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 0,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>O₂ (oxygen)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>H₂O (water)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>CO₂ (carbon dioxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>N₂ (nitrogen)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>HCl (hydrogen chloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>NH₃ (ammonia)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>CH₄ (methane)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>H₂ (hydrogen)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>Cl₂ (chlorine gas)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>F₂ (fluorine)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>HF (hydrogen fluoride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>SO₂ (sulfur dioxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>H₂S (hydrogen sulfide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>NO₂ (nitrogen dioxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>HBr (hydrogen bromide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>C₂H₆ (ethane)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>C₃H₈ (propane)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>C₆H₆ (benzene)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>CCl₄ (tetrachloromethane)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>HI (hydrogen iodide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>N₂O (dinitrogen oxide, laughing gas)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>CO (carbon monoxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>I₂ (iodine)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>PCl₃ (phosphorus trichloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>SO₃ (sulfur trioxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>CS₂ (carbon disulfide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>P₄ (white phosphorus)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>S₈ (sulfur, solid)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>NO (nitrogen monoxide)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>CF₄ (tetrafluoromethane)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Which type of bond does this fit?<br><b>Does not conduct electricity</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Which type of bond does this fit?<br><b>Usually low melting and boiling points</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Which type of bond does this fit?<br><b>Made of molecules (e.g. H₂O, CO₂)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Which type of bond does this fit?<br><b>Atoms share electron pairs (covalent)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Br₂ (liquid bromine)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>C₂H₄ (ethene)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>BCl₃ (boron trichloride)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 1,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>Copper</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>Iron</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Aluminium (pure)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>Gold</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>Silver</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "easy",
-      "q": "Which type of bond?<br><b>Zinc</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Nickel</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Titanium</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Tungsten</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Chromium</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Platinum</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Cobalt</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Lead</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "medium",
-      "q": "Which type of bond?<br><b>Tin</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Sodium (pure)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Potassium (pure)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Calcium (pure)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Steel (iron–carbon alloy)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Brass (copper–zinc alloy)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Bronze (copper–tin alloy)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Which type of bond does this fit?<br><b>Easy to shape (ductile and malleable)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Which type of bond does this fit?<br><b>Metallic lustre (reflects light)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Which type of bond does this fit?<br><b>Conducts electricity and heat well</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Which type of bond does this fit?<br><b>Free-moving electrons (electron gas)</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Which type of bond does this fit?<br><b>Can be shaped and stretched, not brittle</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Iridium</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Osmium</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "stoffe",
-      "level": "hard",
-      "q": "Which type of bond?<br><b>Palladium</b>",
-      "opts": [
-        "Ionic bond",
-        "Covalent bond",
-        "Metallic bond"
-      ],
-      "a": 2,
-      "fixed": true
-    },
-    {
-      "topic": "begriffe",
-      "level": "easy",
-      "q": "What does the <b>octet rule</b> say?",
-      "opts": [
-        "Atoms aim for eight outer electrons",
-        "Atoms have at most eight protons",
-        "Molecules consist of eight atoms"
+      "q": "What do atoms want to reach according to the <b>octet rule</b>?",
+      "opts": [
+        "8 outer electrons, like a noble gas",
+        "Exactly 8 shells",
+        "8 bonding partners",
+        "A charge of 8"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "grundlagen",
       "level": "easy",
-      "q": "Between which elements does an <b>ionic bond</b> usually form?",
+      "q": "Why do neon and argon hardly form bonds?",
       "opts": [
-        "A metal and a non-metal",
-        "Two non-metals",
-        "Two metals"
+        "They already have 8 outside",
+        "They have no electrons",
+        "They are metals",
+        "They are too big"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "grundlagen",
       "level": "easy",
-      "q": "Between which elements does a <b>covalent bond</b> usually form?",
+      "q": "Where are the <b>non-metals</b> in the periodic table?",
       "opts": [
-        "Two non-metals",
-        "A metal and a non-metal",
-        "Two metals"
+        "Top right",
+        "Bottom left",
+        "In the middle",
+        "At the very bottom"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "ion",
       "level": "easy",
-      "q": "What holds a <b>metallic bond</b> together?",
+      "q": "What does the <b>metal</b> do in an ionic bond?",
       "opts": [
-        "Metal cations and free-moving electrons",
-        "Shared electron pairs",
-        "Positive and negative ions"
+        "It gives away electrons",
+        "It takes in electrons",
+        "It shares electrons",
+        "Nothing at all"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "ion",
       "level": "easy",
-      "q": "What is a <b>cation</b>?",
+      "q": "An atom has <b>given away</b> an electron. What is its charge now?",
       "opts": [
-        "A positively charged ion",
-        "A negatively charged ion",
-        "A neutral atom"
+        "Positive",
+        "Negative",
+        "Not at all"
+      ],
+      "fixed": true,
+      "tip": "Electrons are negative."
+    },
+    {
+      "topic": "ion",
+      "level": "easy",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-16 -16 122 92\" style=\"height:110px\" aria-hidden=\"true\"><circle class=\"qz-pos\" cx=\"0\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"0\">+</text><circle class=\"qz-neg\" cx=\"30\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"0\">−</text><circle class=\"qz-pos\" cx=\"60\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"0\">+</text><circle class=\"qz-neg\" cx=\"90\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"0\">−</text><circle class=\"qz-neg\" cx=\"0\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"30\">−</text><circle class=\"qz-pos\" cx=\"30\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"30\">+</text><circle class=\"qz-neg\" cx=\"60\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"30\">−</text><circle class=\"qz-pos\" cx=\"90\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"0\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"60\">+</text><circle class=\"qz-neg\" cx=\"30\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"60\">−</text><circle class=\"qz-pos\" cx=\"60\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"60\">+</text><circle class=\"qz-neg\" cx=\"90\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"60\">−</text></svg></span>The picture shows <b>+</b> and <b>−</b> particles taking turns in a solid lattice. Which bond is this?",
+      "opts": [
+        "Ionic bond",
+        "Covalent bond",
+        "Metallic bond"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "atom",
+      "level": "easy",
+      "q": "What does a <b>line</b> between two atoms mean, e.g. H–H?",
+      "opts": [
+        "A shared electron pair",
+        "A single electron",
+        "A proton",
+        "A charge"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "atom",
       "level": "easy",
-      "q": "What is an <b>anion</b>?",
+      "q": "What forms in a covalent bond?",
       "opts": [
-        "A negatively charged ion",
-        "A positively charged ion",
+        "Separate molecules",
+        "An ionic lattice",
+        "An electron sea",
+        "An alloy"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "easy",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-22 -22 134 74\" style=\"height:110px\" aria-hidden=\"true\"><rect class=\"qz-gas\" x=\"-18\" y=\"-18\" width=\"126\" height=\"66\" rx=\"14\"/><circle class=\"qz-pos\" cx=\"0\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"0\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"30\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"30\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"60\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"60\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"90\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"90\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"0\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"0\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"30\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"30\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"60\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"60\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"90\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"90\" y=\"30\">+</text><circle class=\"qz-e\" cx=\"15\" cy=\"-12\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"45\" cy=\"14\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"75\" cy=\"-10\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"100\" cy=\"20\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"-8\" cy=\"16\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"30\" cy=\"40\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"62\" cy=\"42\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"88\" cy=\"-14\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"14\" cy=\"18\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"57\" cy=\"-14\" r=\"3.2\"/></svg></span>The picture shows positive atomic cores with freely moving electrons between them. Which bond is this?",
+      "opts": [
+        "Ionic bond",
+        "Covalent bond",
+        "Metallic bond"
+      ],
+      "a": 2,
+      "fixed": true
+    },
+    {
+      "topic": "metall",
+      "level": "easy",
+      "q": "Why do metals conduct electricity?",
+      "opts": [
+        "Their electrons can move freely",
+        "They are made of ions",
+        "They are hard",
+        "They are made of molecules"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "Magnesium (<b>metal</b>) meets oxygen (<b>non-metal</b>). Which bond is in MgO?",
+      "opts": [
+        "Ionic bond",
+        "Covalent bond",
+        "Metallic bond"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "<b>Brass</b> is made of copper and zinc – both metals. Which bond holds it together?",
+      "opts": [
+        "Ionic bond",
+        "Covalent bond",
+        "Metallic bond"
+      ],
+      "a": 2,
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "Carbon and oxygen are <b>non-metals</b>. Which bond is in CO₂?",
+      "opts": [
+        "Ionic bond",
+        "Covalent bond",
+        "Metallic bond"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "Potassium (metal) and bromine (non-metal) form KBr. What happens to potassium's outer electron?",
+      "opts": [
+        "It moves over to bromine",
+        "Both share it",
+        "It stays with potassium",
+        "It disappears"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "Why is sodium <b>Na⁺</b> in salt and not Na⁻?",
+      "opts": [
+        "It gave away a (negative) electron",
+        "It took in an electron",
+        "It gained a proton",
+        "Sodium is always positive"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "Mg gives away <b>2</b> electrons, each Cl only takes <b>1</b>. What follows?",
+      "opts": [
+        "One Mg goes with two Cl: MgCl₂",
+        "MgCl forms",
+        "Mg₂Cl forms",
+        "Mg then only gives one away"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "Does solid table salt conduct electricity?",
+      "opts": [
+        "No, the ions are stuck in the lattice",
+        "Yes, like a metal",
+        "Yes, but only a little",
+        "No, salt has no charges"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "Why does oxygen form two bonds?",
+      "opts": [
+        "It is 2 electrons short of 8",
+        "It has 2 shells",
+        "It is in period 2",
+        "It has 2 protons"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "Is the bond in Cl–Cl polar or non-polar?",
+      "opts": [
+        "Non-polar, both pull equally hard",
+        "Polar, one Cl pulls harder",
+        "It is an ionic bond"
+      ],
+      "fixed": true
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "Why are O₂ and CO₂ gases at room temperature?",
+      "opts": [
+        "Only weak forces act between the molecules",
+        "They have no electrons",
+        "They are made of ions",
+        "They contain metal"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "medium",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-22 -22 134 74\" style=\"height:110px\" aria-hidden=\"true\"><rect class=\"qz-gas\" x=\"-18\" y=\"-18\" width=\"126\" height=\"66\" rx=\"14\"/><circle class=\"qz-pos\" cx=\"0\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"0\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"30\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"30\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"60\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"60\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"90\" cy=\"0\" r=\"10\"/><text class=\"qz-ch\" x=\"90\" y=\"0\">+</text><circle class=\"qz-pos\" cx=\"0\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"0\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"30\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"30\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"60\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"60\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"90\" cy=\"30\" r=\"10\"/><text class=\"qz-ch\" x=\"90\" y=\"30\">+</text><circle class=\"qz-e\" cx=\"15\" cy=\"-12\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"45\" cy=\"14\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"75\" cy=\"-10\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"100\" cy=\"20\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"-8\" cy=\"16\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"30\" cy=\"40\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"62\" cy=\"42\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"88\" cy=\"-14\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"14\" cy=\"18\" r=\"3.2\"/><circle class=\"qz-e\" cx=\"57\" cy=\"-14\" r=\"3.2\"/></svg></span>What holds the positive atomic cores in the picture together?",
+      "opts": [
+        "The electron sea",
+        "The neutrons",
+        "Bond lines",
+        "Nothing at all"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "medium",
+      "q": "Why can aluminium foil be rolled so thin?",
+      "opts": [
+        "The cores slide past each other, the electron sea holds them",
+        "Aluminium is light",
+        "Aluminium is an ionic lattice",
+        "Aluminium is liquid"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "medium",
+      "q": "What does <b>electronegativity (EN)</b> tell you?",
+      "opts": [
+        "How strongly an atom pulls bonding electrons",
+        "How heavy an atom is",
+        "How many electrons an atom has",
+        "How fast an atom reacts"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "medium",
+      "q": "Hydrogen is on the left in group I. Is it a metal?",
+      "opts": [
+        "No, a non-metal – it is only there because of its one electron",
+        "Yes, everything on the left is a metal",
+        "Yes, but only as a gas",
+        "It is neither"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "In H–Cl chlorine pulls harder on the electrons (EN 3.0 vs 2.1). Which bond is this?",
+      "opts": [
+        "Polar covalent bond",
+        "Non-polar covalent bond",
+        "Ionic bond",
+        "Metallic bond"
+      ],
+      "fixed": true,
+      "tip": "ΔEN = 0.9"
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "Sodium (EN 0.9) and chlorine (EN 3.0) differ by 2.1. What does that tell you?",
+      "opts": [
+        "Above 1.7: the electrons move over completely – ionic bond",
+        "Polar covalent bond",
+        "Non-polar covalent bond",
+        "Metallic bond"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "Water is polar. Is it an ionic bond because of that?",
+      "opts": [
+        "No: H and O are non-metals – polar covalent bond",
+        "Yes, polar means ions",
+        "Yes, because water conducts",
+        "No, it is a metallic bond"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "Which atom in H–Cl is slightly negative (δ−)?",
+      "opts": [
+        "Cl, because it has the higher EN",
+        "H, because it is smaller",
+        "Both equally",
+        "Neither"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "Nitrogen has 5 outer electrons. Why is N₂ a triple bond?",
+      "opts": [
+        "Each one is 3 electrons short of 8",
+        "5 − 2 = 3",
+        "Nitrogen has 3 shells",
+        "Triple is always stable"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-34 -34 68 68\" style=\"height:110px\" aria-hidden=\"true\"><text class=\"qz-sym\">C</text><circle class=\"qz-ld\" cx=\"0\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"22\" cy=\"0\" r=\"3\"/><circle class=\"qz-ld\" cx=\"0\" cy=\"22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"-22\" cy=\"0\" r=\"3\"/></svg></span>How many bonds does carbon (4 outer electrons) form?",
+      "opts": [
+        "4, because it is 4 short of 8",
+        "8",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "Why does molten salt conduct electricity but solid salt does not?",
+      "opts": [
+        "In the melt the ions can move",
+        "The melt has free electrons like a metal",
+        "Everything hot conducts",
+        "The salt turns into metal"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "Al forms Al³⁺, oxygen O²⁻. Why is the formula Al₂O₃?",
+      "opts": [
+        "That balances the charges: 2 · (+3) and 3 · (−2)",
+        "Aluminium has 2 shells, oxygen 3",
+        "That is chance",
+        "Because Al is in period 3"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-16 -16 122 92\" style=\"height:110px\" aria-hidden=\"true\"><circle class=\"qz-pos\" cx=\"0\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"0\">+</text><circle class=\"qz-neg\" cx=\"30\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"0\">−</text><circle class=\"qz-pos\" cx=\"60\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"0\">+</text><circle class=\"qz-neg\" cx=\"90\" cy=\"0\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"0\">−</text><circle class=\"qz-neg\" cx=\"0\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"30\">−</text><circle class=\"qz-pos\" cx=\"30\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"30\">+</text><circle class=\"qz-neg\" cx=\"60\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"30\">−</text><circle class=\"qz-pos\" cx=\"90\" cy=\"30\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"30\">+</text><circle class=\"qz-pos\" cx=\"0\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"0\" y=\"60\">+</text><circle class=\"qz-neg\" cx=\"30\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"30\" y=\"60\">−</text><circle class=\"qz-pos\" cx=\"60\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"60\" y=\"60\">+</text><circle class=\"qz-neg\" cx=\"90\" cy=\"60\" r=\"11\"/><text class=\"qz-ch\" x=\"90\" y=\"60\">−</text></svg></span>Why are there no separate molecules in an ionic bond?",
+      "opts": [
+        "Each ion attracts all its neighbours – a lattice forms",
+        "The ions repel each other",
+        "Ions are too small",
+        "There are molecules"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "hard",
+      "q": "Why is salt brittle but metal bendable?",
+      "opts": [
+        "When salt shifts, like charges meet – in metal the electron sea holds",
+        "Metal is warmer",
+        "Salt is wet",
+        "Metal has no electrons"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "hard",
+      "q": "What is an <b>atomic core</b>?",
+      "opts": [
+        "A metal atom without its outer electrons, so positive",
+        "A nucleus without protons",
+        "A negative ion",
         "A molecule"
       ]
     },
     {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "What is a <b>molecule</b>?",
-      "opts": [
-        "Atoms joined by covalent bonds",
-        "A charged particle",
-        "A lattice of ions"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "What is a <b>bonding electron pair</b>?",
-      "opts": [
-        "Two electrons shared by two atoms",
-        "Two electrons of an ion",
-        "Two protons in the nucleus"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "What does a sodium atom give up in an ionic bond?",
-      "opts": [
-        "One electron",
-        "One proton",
-        "Two electrons"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "What does a chlorine atom take up in an ionic bond?",
-      "opts": [
-        "One electron",
-        "One proton",
-        "One neutron"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "What is an <b>ionic lattice</b>?",
-      "opts": [
-        "A regular arrangement of cations and anions",
-        "A heap of molecules",
-        "A metal with an electron sea"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Why do metals conduct electricity?",
-      "opts": [
-        "They have free-moving electrons",
-        "They consist of ions in solution",
-        "They have fixed electron pairs"
-      ]
-    },
-    {
-      "topic": "begriffe",
+      "topic": "grundlagen",
       "level": "hard",
-      "q": "How large is the <b>electronegativity difference</b> in an ionic bond?",
+      "q": "EN increases towards the top right. Which order is right?",
       "opts": [
-        "Large (above about 1.7)",
-        "Zero",
-        "Small (below 0.4)"
+        "Na < Cl < F",
+        "F < Cl < Na",
+        "Cl < Na < F",
+        "Na < F < Cl"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "grundlagen",
       "level": "hard",
-      "q": "What is a <b>polar covalent bond</b>?",
+      "q": "Chlorine has 7 outer electrons. Which statement fits?",
       "opts": [
-        "The electrons are shifted towards one atom",
-        "The electrons are given up completely",
-        "Both atoms are metals"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "hard",
-      "q": "Why is an ionic crystal <b>brittle</b>?",
-      "opts": [
-        "When layers shift, like charges repel each other",
-        "It has free-moving electrons",
-        "Its molecules are very small"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "hard",
-      "q": "Why does solid table salt <b>not</b> conduct electricity, but the melt does?",
-      "opts": [
-        "In the melt the ions can move",
-        "Electrons form in the melt",
-        "Solid salt has no ions"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "hard",
-      "q": "How many electron pairs do the atoms share in an <b>O₂ molecule</b>?",
-      "opts": [
-        "Two (double bond)",
-        "One (single bond)",
-        "Three (triple bond)"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "hard",
-      "q": "How many electron pairs do the atoms share in an <b>N₂ molecule</b>?",
-      "opts": [
-        "Three (triple bond)",
-        "Two (double bond)",
-        "One (single bond)"
+        "It needs 1 more: takes one in or shares a pair",
+        "It gives all 7 away",
+        "It is already full",
+        "It forms 7 bonds"
       ]
     }
   ]

@@ -1,0 +1,133 @@
+{
+  "cards": [
+    {
+      "front": "Oktettregel",
+      "section": "grundlagen",
+      "merksatz": "Atome wollen außen 8 Elektronen haben – wie ein Edelgas. Dafür gehen sie Bindungen ein.",
+      "points": [
+        {
+          "term": "Außenelektronen",
+          "text": "Hauptgruppe im Periodensystem"
+        },
+        {
+          "term": "Wasserstoff",
+          "text": "ist mit 2 voll"
+        },
+        {
+          "term": "Metalle",
+          "text": "geben Elektronen ab"
+        },
+        {
+          "term": "Nichtmetalle",
+          "text": "nehmen auf oder teilen"
+        }
+      ],
+      "explainBtn": "oktettregel"
+    },
+    {
+      "front": "Ionenbindung",
+      "section": "ion",
+      "merksatz": "Metall gibt Elektronen ab, Nichtmetall nimmt sie auf. Plus und Minus ziehen sich an.",
+      "points": [
+        {
+          "term": "Kation",
+          "text": "positiv, hat Elektronen abgegeben – Na⁺"
+        },
+        {
+          "term": "Anion",
+          "text": "negativ, hat Elektronen aufgenommen – Cl⁻"
+        },
+        {
+          "term": "Formel",
+          "text": "Ladungen gleichen sich aus – MgCl₂"
+        },
+        {
+          "term": "Ionengitter",
+          "text": "hart, spröde, hoher Schmelzpunkt"
+        },
+        {
+          "term": "Strom",
+          "text": "nur als Schmelze oder Lösung"
+        }
+      ]
+    },
+    {
+      "front": "Atombindung",
+      "section": "atom",
+      "merksatz": "Zwei Nichtmetalle teilen sich Elektronenpaare. Ein geteiltes Paar ist ein Strich.",
+      "points": [
+        {
+          "term": "Bindungen",
+          "text": "8 − Außenelektronen (H: 1)"
+        },
+        {
+          "term": "Mehrfach",
+          "text": "O=O doppelt, N≡N dreifach"
+        },
+        {
+          "term": "Polar",
+          "text": "Partner mit höherer EN wird δ−"
+        },
+        {
+          "term": "Moleküle",
+          "text": "oft Gase oder Flüssigkeiten"
+        },
+        {
+          "term": "Strom",
+          "text": "leiten nicht"
+        }
+      ],
+      "explainBtn": "oktettregel"
+    },
+    {
+      "front": "Metallbindung",
+      "section": "metall",
+      "merksatz": "Positive Atomrümpfe in einem Gitter, dazwischen frei bewegliche Elektronen: das Elektronengas.",
+      "points": [
+        {
+          "term": "Atomrumpf",
+          "text": "Metall-Atom ohne Außenelektronen"
+        },
+        {
+          "term": "Elektronengas",
+          "text": "hält alles zusammen"
+        },
+        {
+          "term": "Leiten",
+          "text": "Strom und Wärme"
+        },
+        {
+          "term": "Verformbar",
+          "text": "Rümpfe gleiten aneinander vorbei"
+        }
+      ]
+    },
+    {
+      "front": "Welche Bindung?",
+      "section": "welche",
+      "merksatz": "Erst die Elemente anschauen, dann entscheiden.",
+      "points": [
+        {
+          "term": "Metall + Nichtmetall",
+          "text": "Ionenbindung"
+        },
+        {
+          "term": "Nichtmetall + Nichtmetall",
+          "text": "Atombindung"
+        },
+        {
+          "term": "Metall + Metall",
+          "text": "Metallbindung"
+        },
+        {
+          "term": "ΔEN über 1,7",
+          "text": "Ionenbindung"
+        },
+        {
+          "term": "ΔEN 0,4 bis 1,7",
+          "text": "polare Atombindung"
+        }
+      ]
+    }
+  ]
+}

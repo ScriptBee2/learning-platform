@@ -1,9 +1,7 @@
 .ueb-result-btns { display: flex; gap: 10px; justify-content: center; }
 
-.ueb-tipp { margin-top: var(--sp-4); }
-.ueb-tipp__btns { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
 .ueb-tipp__body {
-  margin-top: var(--sp-2);
+  margin-top: var(--sp-3);
   padding: var(--sp-3) var(--sp-4);
   background: color-mix(in srgb, var(--yellow) 10%, var(--surface));
   border-left: 3px solid var(--yellow);
@@ -20,7 +18,17 @@
   font-size: var(--fs-lg);
 }
 
+/* Unten auf dem Blatt: ein Hauptknopf, darunter Tipp links und Weiter rechts */
 .ueb-actions { display: flex; flex-direction: column; gap: var(--sp-2); margin-top: var(--sp-5); }
+.ueb-main { min-height: 52px; border-radius: var(--r-pill); font-size: 1.05rem; font-weight: 700; }
+.ueb-main[hidden] { display: none; }
+.ueb-actions__row { display: flex; justify-content: space-between; align-items: center; }
+.ueb-link { min-height: 44px; padding: 0 6px; border: 0; background: none; font: 700 1rem var(--font); cursor: pointer; }
+.ueb-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.ueb-link--tip { color: var(--yellow-text); }
+.ueb-link--tip[aria-expanded="true"] { text-decoration: underline; text-underline-offset: 3px; }
+.ueb-link--next { color: var(--text-muted); }
+.ueb-link--next:hover { color: var(--text-strong); }
 .ueb-back { margin-top: var(--sp-4); }
 
 .ueb-rule-box {
@@ -57,3 +65,18 @@
    Greift nur bei Prompts mit <b>; Mathe-Prompts (KaTeX, kein <b>) bleiben unberührt. */
 .quiz__prompt:has(b) { font-weight: 400; }
 .quiz__prompt b { font-weight: 700; }
+#uebSolutionStage.paper .expl-card { padding: 0; border: 0; background: none; box-shadow: none; }
+
+/* Nichts hüpft: Fenster oben verankert, Blatt mit fester Mindesthöhe, Knöpfe immer unten */
+#uebOverlay { align-items: flex-start; padding-top: max(var(--sp-6), 7vh); }
+#uebStage.paper:not([hidden]) { display: flex; flex-direction: column; min-height: 380px; }
+#uebStage .ueb-actions { margin-top: auto; padding-top: var(--sp-5); }
+#uebStage .quiz__prompt:focus { outline: none; }
+
+/* Feste Fenstergröße wie beim Quiz: Aufgabe, Lösungsweg und Ergebnis im selben Rahmen */
+#uebBox { width: 560px; max-width: 100%; height: min(800px, calc(100dvh - 2 * max(var(--sp-6), 7vh))); display: flex; flex-direction: column; overflow-y: auto; }
+#uebBox > #uebStage:not([hidden]), #uebBox > #uebSolutionStage:not([hidden]) { flex: 1 0 auto; }
+#uebSolutionStage.paper:not([hidden]) { display: flex; flex-direction: column; }
+#uebSolutionStage.paper .expl-card { flex: 1; display: flex; flex-direction: column; }
+#uebSolutionStage.paper .expl-nav { margin-top: auto; }
+#uebStage.paper:not([hidden]) { min-height: 0; }

@@ -2,6 +2,7 @@ import { runCustomPage } from "../page/custom.js";
 import { createQuiz } from "../engine/quiz.js";
 import { createLernkarten } from "../engine/lernkarten.js";
 import { ELEMENTS, loadElementNames } from "./elements.js";
+import { planBond, bondType, createBondFilm, isMain } from "./bindung.js";
 
 async function startPeriodensystem({ session, modul, content, texts }) {
   const names = await loadElementNames(session.lang);
@@ -29,17 +30,6 @@ async function startPeriodensystem({ session, modul, content, texts }) {
     8: "VIII", 9: "VIII", 10: "VIII", 11: "I", 12: "II",
     13: "III", 14: "IV", 15: "V", 16: "VI", 17: "VII", 18: "VIII"
   };
-  const HELIUM_Z = 2;
-
-  function valenceElectrons(el) {
-    if (el.z === HELIUM_Z) return 2;
-    const g = el.group;
-    if (g === 1) return 1;
-    if (g === 2) return 2;
-    if (g >= 13) return g - 10;
-    return null;
-  }
-
   function buildLewisSVG(el, ve) {
     const C = 70, R = 44, d = 9;
     const sides = [
@@ -152,7 +142,44 @@ async function startPeriodensystem({ session, modul, content, texts }) {
     return buildBondSVG({ el: el, ve: ve }, { el: el, ve: ve }, mode);
   }
 
+  // Element-Blatt: Steckbrief mit Schalenmodell (nur Außenelektronen), zum Blättern
+  const ORBITALS = [[1, 2], [2, 2], [2, 6], [3, 2], [3, 6], [4, 2], [3, 10], [4, 6], [5, 2], [4, 10], [5, 6], [6, 2], [4, 14], [5, 10], [6, 6], [7, 2], [5, 14], [6, 10], [7, 6]];
+  function shellCounts(z) {
+    const shells = [];
+    let left = z;
+    for (const [n, cap] of ORBITALS) {
+      if (!left) break;
+      const k = Math.min(cap, left);
+      shells[n - 1] = (shells[n - 1] || 0) + k;
+      left -= k;
+    }
+    return shells;
+  }
+  // Nebengruppen: Außenelektronen meist 2; Ausnahmen nach der echten Elektronenkonfiguration
+  const OUTER_EXCEPTIONS = { 24: 1, 29: 1, 41: 1, 42: 1, 44: 1, 45: 1, 46: 0, 47: 1, 78: 1, 79: 1, 103: 3 };
+  function outerShellSVG(z, rings, outer) {
+    const R0 = 30, R1 = 92, step = rings > 1 ? (R1 - R0) / (rings - 1) : 0;
+    let g = "";
+    for (let i = 0; i < rings; i++) {
+      const r = rings === 1 ? 46 : R0 + i * step;
+      g += '<circle class="shm__ring" cx="100" cy="100" r="' + r + '"/>';
+      if (i === rings - 1) {
+        for (let k = 0; k < outer; k++) {
+          const a = -Math.PI / 2 + k * 2 * Math.PI / outer;
+          g += '<circle class="shm__e" cx="' + (100 + r * Math.cos(a)).toFixed(1) + '" cy="' + (100 + r * Math.sin(a)).toFixed(1) + '" r="5.5"/>';
+        }
+      }
+    }
+    return '<svg viewBox="0 0 200 200" class="shm">' + g + '<circle class="shm__core" cx="100" cy="100" r="17"/><text class="shm__z" x="100" y="100">' + z + "+</text></svg>";
+  }
+
+  const ELEMENT_BY_Z = {};
+  ELEMENTS.forEach(function (el) { ELEMENT_BY_Z[el.z] = el; });
+  const CHEVRON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
+  let detailZ = null;
+
   function openDetail(el) {
+    detailZ = el.z;
     const en = el.en === null ? "—" : el.en.toFixed(2);
     const isMain = el.group !== 0 && (el.group <= 2 || el.group >= 13);
     let gruppe = "—";
@@ -164,35 +191,56 @@ async function startPeriodensystem({ session, modul, content, texts }) {
     document.getElementById("dMass").textContent = el.mass;
     document.getElementById("dEN").textContent = en;
     document.getElementById("dSymbol").textContent = el.sym;
+    document.getElementById("dShortName").textContent = names.elements[el.sym];
     document.getElementById("dName").textContent = names.elements[el.sym];
+    document.getElementById("dCat").textContent = names.categories[el.cat];
 
     document.getElementById("lMass").textContent = el.mass + " u";
     document.getElementById("lEN").textContent = en;
     document.getElementById("lGroup").textContent = gruppe;
     document.getElementById("lPeriod").textContent = el.period;
-    document.getElementById("lCat").textContent = names.categories[el.cat];
 
     const detail = document.getElementById("detail");
     detail.dataset.cat = el.cat;
     document.getElementById("tcell").dataset.cat = el.cat;
 
-    const ve = valenceElectrons(el);
-    const lewisBox = document.getElementById("lewisBox");
-    const lewisFig = document.getElementById("lewisFig");
-    const valenceFig = document.getElementById("valenceFig");
-    if (ve === null) {
-      lewisBox.hidden = true;
-      lewisFig.innerHTML = "";
-      valenceFig.innerHTML = "";
+    // Hauptgruppen: ganze Belegung (2 · 8 · 7); Nebengruppen: nur die Zahl der Außenelektronen
+    const shellFig = document.getElementById("dShell"), shellText = document.getElementById("dShellText");
+    if (isMain || el.z <= 2) {
+      const shells = shellCounts(el.z), outer = shells[shells.length - 1];
+      shellFig.innerHTML = outerShellSVG(el.z, shells.length, outer);
+      shellText.innerHTML = shells.map(function (n, i) { return i === shells.length - 1 ? "<b>" + n + "</b>" : n; }).join(" · ");
     } else {
-      lewisBox.hidden = false;
-      valenceFig.innerHTML = buildMoleculeSVG(el, ve, "lines");
-      lewisFig.innerHTML = buildMoleculeSVG(el, ve, "dots");
+      const outer = el.z in OUTER_EXCEPTIONS ? OUTER_EXCEPTIONS[el.z] : 2;
+      shellFig.innerHTML = outerShellSVG(el.z, el.period, outer);
+      shellText.innerHTML = texts("detail.outer", { n: "<b>" + outer + "</b>" });
     }
 
-    overlay.hidden = false;
-    closeBtn.focus();
+    [["dPrev", -1], ["dNext", 1]].forEach(function ([id, d]) {
+      const next = ELEMENT_BY_Z[el.z + d], btn = document.getElementById(id);
+      btn.disabled = !next;
+      btn.innerHTML = !next ? "" : d < 0
+        ? CHEVRON + "<b>" + next.sym + "</b><small>" + next.z + "</small>"
+        : "<small>" + next.z + "</small><b>" + next.sym + "</b>" + CHEVRON;
+    });
+
+    if (overlay.hidden) {
+      overlay.hidden = false;
+      closeBtn.focus();
+    }
   }
+
+  function stepDetail(d) {
+    const next = ELEMENT_BY_Z[detailZ + d];
+    if (next) openDetail(next);
+  }
+  document.getElementById("dPrev").addEventListener("click", function () { stepDetail(-1); });
+  document.getElementById("dNext").addEventListener("click", function () { stepDetail(1); });
+  document.addEventListener("keydown", function (e) {
+    if (overlay.hidden) return;
+    if (e.key === "ArrowLeft") stepDetail(-1);
+    if (e.key === "ArrowRight") stepDetail(1);
+  });
 
   function closeDetail() {
     overlay.hidden = true;
@@ -212,7 +260,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
       '<span class="element__sym">' + el.sym + "</span>" +
       '<span class="element__name">' + names.elements[el.sym] + "</span>";
     cell.addEventListener("click", function () {
-      if (bondMode) selectBondElement(el, cell);
+      if (bondMode) selectBondElement(el);
       else openDetail(el);
     });
     table.appendChild(cell);
@@ -259,22 +307,30 @@ async function startPeriodensystem({ session, modul, content, texts }) {
     table.appendChild(head);
   }
 
-  function legendHTML() {
-    const groups = [
-      ["alkali", "erdalkali", "uebergang", "metall"],
-      ["halbmetall", "nichtmetall", "halogen"],
-      ["edelgas"],
-      ["lanthan", "actinoid"]
-    ];
-    let html = '<div class="legend">';
-    groups.forEach(function (group, i) {
-      if (i > 0) html += '<span class="legend__sep"></span>';
-      group.forEach(function (key) {
-        html += '<span class="legend__item" data-cat="' + key + '">' +
-          '<span class="legend__swatch"></span>' + names.categories[key] + "</span>";
-      });
-    });
-    return html + "</div>";
+  // Stoffgruppen als Knöpfe im freien Feld über den Nebengruppen (Perioden 1–3): antippen hebt die Gruppe hervor
+  const CATS_MAIN = ["alkali", "erdalkali", "metall", "halbmetall", "nichtmetall", "halogen", "edelgas"];
+  const CATS_SUB = ["uebergang", "lanthan", "actinoid"];
+  const catBox = document.createElement("div");
+  catBox.className = "catbox";
+  catBox.style.gridColumn = "4 / span 10";
+  catBox.style.gridRow = "3 / span 3";
+  catBox.innerHTML = '<span class="catbox__title">' + texts("table.categories") + "</span>" +
+    '<div class="catbox__chips">' +
+      CATS_MAIN.concat(CATS_SUB).map(function (key) {
+        return '<button type="button" class="catchip' + (CATS_SUB.includes(key) ? " catchip--sub" : "") + '" data-cat="' + key + '" aria-pressed="false">' +
+          '<span class="catchip__dot"></span>' + names.categories[key] + "</button>";
+      }).join("") +
+    "</div>";
+  catBox.addEventListener("click", function (e) {
+    const chip = e.target.closest(".catchip");
+    if (!chip) return;
+    setFilter(chip.getAttribute("aria-pressed") === "true" ? null : chip.dataset.cat);
+  });
+  table.appendChild(catBox);
+
+  function setFilter(cat) {
+    catBox.querySelectorAll(".catchip").forEach(function (chip) { chip.setAttribute("aria-pressed", String(chip.dataset.cat === cat)); });
+    ELEMENT_CELLS.forEach(function (entry) { entry.cell.classList.toggle("element--faded", !!cat && entry.el.cat !== cat); });
   }
 
   closeBtn.addEventListener("click", closeDetail);
@@ -301,12 +357,27 @@ async function startPeriodensystem({ session, modul, content, texts }) {
       "</div>";
   }
 
+  // Schalenmodell mit allen Elektronen; die äußere Schale ist hervorgehoben
+  function shellSVG(z, shells) {
+    const n = shells.length, R0 = 26, R1 = 86, step = n > 1 ? (R1 - R0) / (n - 1) : 0;
+    let g = "";
+    shells.forEach(function (count, i) {
+      const r = R0 + i * step, outer = i === n - 1;
+      g += '<circle class="shell__ring' + (outer ? " shell__ring--out" : "") + '" cx="100" cy="100" r="' + r + '"/>';
+      for (let k = 0; k < count; k++) {
+        const a = -Math.PI / 2 + k * 2 * Math.PI / count;
+        g += '<circle class="shell__e' + (outer ? " shell__e--out" : "") + '" cx="' + (100 + r * Math.cos(a)).toFixed(1) + '" cy="' + (100 + r * Math.sin(a)).toFixed(1) + '" r="' + (outer ? 6 : 5) + '"/>';
+      }
+    });
+    return '<svg viewBox="0 0 200 200" class="shell">' + g +
+      '<circle class="shell__core" cx="100" cy="100" r="16"/><text class="shell__z" x="100" y="100">' + z + "+</text></svg>";
+  }
+
   function cardList(keys) {
     return '<ul class="card-list">' + keys.map(function (key) { return "<li>" + texts(key) + "</li>"; }).join("") + "</ul>";
   }
 
   const FLASHCARDS = [
-    { front: texts("cards.groups.front"), cat: "nichtmetall", back: legendHTML() },
     {
       front: texts("cards.periods.front"), cat: "uebergang",
       back:
@@ -315,6 +386,17 @@ async function startPeriodensystem({ session, modul, content, texts }) {
           factRow("cards.periods.columnBadge", "cards.periods.columnText", "cards.periods.columnExample") +
         "</div>" +
         explainButton("perioden")
+    },
+    {
+      front: texts("cards.shell.front"), cat: "alkali",
+      back:
+        '<p class="merksatz">' + texts("cards.shell.rule") + "</p>" +
+        cardList(["cards.shell.count", "cards.shell.fill", "cards.shell.rest"]) +
+        explainButton("schalenmodell") +
+        '<div class="card-example">' +
+          exampleItem(shellSVG(11, [2, 8, 1]), "cards.shell.sodium") +
+          exampleItem(shellSVG(17, [2, 8, 7]), "cards.shell.chlorine") +
+        "</div>"
     },
     {
       front: texts("lewis.title"), cat: "halbmetall",
@@ -344,157 +426,124 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   const cards = createLernkarten(document.getElementById("cards"),
     FLASHCARDS.map(c => ({ front: c.front, body: c.back, style: element => { element.dataset.cat = c.cat; } })), { t: session.t, size: "sm" });
 
+  // Bindung bauen: 1–2 Elemente anklicken (nichts ausgegraut), „Los“ startet einen Film nach der Oktettregel
   let bondMode = false;
-  let bondFirst = null;
+  let picked = [];
+  let film = null;
+  const $ = id => document.getElementById(id);
+  const bondbar = $("bondbar"), bondPicked = $("bondPicked"), bondGo = $("bondGo");
+  const bondOverlay = $("bondOverlay"), bondBody = $("bondBody"), bondStop = $("bondStop");
+  const bondCap = $("bondCap"), bondEnd = $("bondEnd");
+  const elementName = sym => names.elements[sym];
 
-  const bondbar = document.getElementById("bondbar");
-  const bondbarText = document.getElementById("bondbarText");
-  const bondOverlay = document.getElementById("bondOverlay");
-  const bondTitle = document.getElementById("bondTitle");
-  const bondType = document.getElementById("bondType");
-  const bondFigs = document.getElementById("bondFigs");
-  const bondExplain = document.getElementById("bondExplain");
-
-  function isNonmetalAtom(el) {
-    return el.sym === "H" || el.cat === "nichtmetall" || el.cat === "halogen";
-  }
-  function isChalkogen(el) { return el.group === 16 && el.cat === "nichtmetall"; }
-
-  function bondBetween(a, b) {
-    const va = valenceElectrons(a), vb = valenceElectrons(b);
-    if (va === null || vb === null) return null;
-
-    if (isNonmetalAtom(a) && isNonmetalAtom(b)) {
-      const ba = bondCount(a, va), bb = bondCount(b, vb);
-      if (ba === bb && ba >= 1 && ba <= 3) return { type: "kovalent" };
-    }
-    function ionic(m, n) {
-      if (m.cat === "alkali" && n.cat === "halogen") return { type: "ionisch", metal: m, nonmetal: n, q: 1 };
-      if (m.cat === "erdalkali" && isChalkogen(n)) return { type: "ionisch", metal: m, nonmetal: n, q: 2 };
-      return null;
-    }
-    return ionic(a, b) || ionic(b, a);
+  function paintBondbar() {
+    bondPicked.innerHTML = picked.length
+      ? picked.map(function (el) {
+          return '<button type="button" class="bondpick" data-cat="' + el.cat + '" data-sym="' + el.sym + '" aria-label="' + texts("bond.remove", { el: elementName(el.sym) }) + '">' +
+            "<b>" + el.sym + "</b><i>×</i></button>";
+        }).join('<span class="bondbar__plus">+</span>')
+      : '<span class="bondbar__hint">' + texts("bond.hint") + "</span>";
+    bondGo.disabled = !picked.length;
+    ELEMENT_CELLS.forEach(function (item) { item.cell.classList.toggle("element--selected", picked.includes(item.el)); });
   }
 
-  function canStart(el) {
-    const ve = valenceElectrons(el);
-    if (ve === null) return false;
-    if (isNonmetalAtom(el)) { const b = bondCount(el, ve); return b >= 1 && b <= 3; }
-    return el.cat === "alkali" || el.cat === "erdalkali";
+  // Nebengruppen kann man nicht wählen: ausgegraut, solange „Bindung bauen“ läuft
+  function lockSubgroups(on) {
+    ELEMENT_CELLS.forEach(function (item) { item.cell.classList.toggle("element--locked", on && !isMain(item.el)); });
   }
 
-  function buildIonicSVG(metal, nonmetal, q) {
-    const sup = q === 2 ? { p: "²⁺", m: "²⁻" } : { p: "⁺", m: "⁻" };
-    const MX = 70, NX = 175, CY = 70, R = 30, d = 7;
-    function dot(x, y) { return '<circle cx="' + x + '" cy="' + y + '" r="4"/>'; }
-    const octet =
-      dot(NX - d, CY - R) + dot(NX + d, CY - R) +
-      dot(NX - d, CY + R) + dot(NX + d, CY + R) +
-      dot(NX - R, CY - d) + dot(NX - R, CY + d) +
-      dot(NX + R, CY - d) + dot(NX + R, CY + d);
-    return '<svg viewBox="0 0 240 140" class="lewis__svg lewis__svg--mol">' +
-      '<text x="' + MX + '" y="' + CY + '" class="lewis__sym">' + metal.sym + "</text>" +
-      '<text x="' + (MX + 28) + '" y="' + (CY - 24) + '" class="ion__charge">' + sup.p + "</text>" +
-      '<text x="' + NX + '" y="' + CY + '" class="lewis__sym">' + nonmetal.sym + "</text>" +
-      '<text x="' + (NX + 40) + '" y="' + (CY - 24) + '" class="ion__charge">' + sup.m + "</text>" +
-      '<g class="lewis__dots">' + octet + "</g>" +
-      "</svg>";
-  }
-
-  function updateBondSelectable() {
-    ELEMENT_CELLS.forEach(function (item) {
-      let ok;
-      if (!bondFirst) ok = canStart(item.el);
-      else if (item.cell === bondFirst.cell) ok = true;
-      else ok = !!bondBetween(bondFirst.el, item.el);
-      item.cell.classList.toggle("element--disabled", !ok);
-      item.cell.classList.toggle("element--selected", !!bondFirst && item.cell === bondFirst.cell);
-    });
+  function selectBondElement(el) {
+    if (!isMain(el)) return;
+    // Dasselbe Element darf zweimal gewählt werden (Cl + Cl → Cl₂); abwählen geht über das ✕ am Chip
+    if (picked.length >= 2) picked = [picked[1], el];
+    else picked.push(el);
+    paintBondbar();
   }
 
   function enterBondMode() {
     bondMode = true;
-    bondFirst = null;
+    setFilter(null);
+    lockSubgroups(true);
+    picked = [];
     bondbar.hidden = false;
-    bondbarText.textContent = texts("bond.pickFirst");
-    updateBondSelectable();
+    paintBondbar();
   }
   function exitBondMode() {
+    closeBondFilm();
     bondMode = false;
-    bondFirst = null;
+    lockSubgroups(false);
+    picked = [];
     bondbar.hidden = true;
-    bondOverlay.hidden = true;
-    ELEMENT_CELLS.forEach(function (item) {
-      item.cell.classList.remove("element--disabled", "element--selected");
-    });
+    paintBondbar();
   }
 
-  function showBond(a, b) {
-    const info = bondBetween(a, b);
-    if (!info) return;
-    if (info.type === "ionisch") {
-      const m = info.metal, n = info.nonmetal, q = info.q;
-      bondTitle.textContent = m.sym + " + " + n.sym;
-      bondType.textContent = texts("bond.ionic");
-      bondFigs.innerHTML = '<div class="ionpair">' + buildIonicSVG(m, n, q) + "</div>";
-      bondExplain.innerHTML = texts(q > 1 ? "bond.ionic.explainMany" : "bond.ionic.explainOne", {
-        metal: names.elements[m.sym], nonmetal: names.elements[n.sym], count: q
-      });
-    } else {
-      const hi = a.en >= b.en ? a : b;
-      bondTitle.textContent = a.sym + " – " + b.sym;
-      bondType.textContent = texts("bond.covalent");
-      bondFigs.innerHTML =
-        '<div class="lewis">' +
-          '<div class="lewis__col"><h3 class="lewis__title">' + texts("lewis.title") + "</h3>" +
-            '<div class="lewis__fig">' + buildBondSVG({ el: a, ve: valenceElectrons(a) }, { el: b, ve: valenceElectrons(b) }, "dots") + "</div></div>" +
-          '<div class="lewis__col"><h3 class="lewis__title">' + texts("valence.title") + "</h3>" +
-            '<div class="lewis__fig">' + buildBondSVG({ el: a, ve: valenceElectrons(a) }, { el: b, ve: valenceElectrons(b) }, "lines") + "</div></div>" +
-        "</div>";
-      bondExplain.innerHTML = (a.sym === b.sym)
-        ? texts("bond.covalent.nonpolar")
-        : texts("bond.covalent.polar", { element: names.elements[hi.sym] });
-    }
+  function openBondFilm() {
+    const same = picked.length === 2 && picked[0] === picked[1];
+    const plan = planBond(same ? [picked[0]] : picked, texts, elementName);
+    $("bondChip").textContent = picked.map(function (el) { return el.sym; }).join(" + ");
     bondOverlay.hidden = false;
-  }
-
-  function selectBondElement(el, cell) {
-    if (cell.classList.contains("element--disabled")) return;
-    if (bondFirst && cell === bondFirst.cell) {
-      bondFirst = null;
-      bondbarText.textContent = texts("bond.pickFirst");
-      updateBondSelectable();
-    } else if (!bondFirst) {
-      bondFirst = { el: el, cell: cell };
-      bondbarText.textContent = texts("bond.pickSecond");
-      updateBondSelectable();
-    } else {
-      showBond(bondFirst.el, el);
+    const stopped = plan.kind === "stop";
+    bondBody.hidden = stopped;
+    bondStop.hidden = !stopped;
+    if (stopped) {
+      $("bondStopTitle").textContent = plan.title;
+      $("bondStopText").textContent = plan.text;
+      $("bondStopBtn").focus();
+      return;
     }
+    $("bondFormula").textContent = plan.formula;
+    $("bondName").textContent = plan.name;
+    $("bondType").textContent = bondType(plan, texts);
+    film = createBondFilm($("bondStage"), plan, {
+      tx: texts, name: elementName,
+      say: function (html) { bondCap.innerHTML = html; bondCap.classList.remove("is-in"); void bondCap.offsetWidth; bondCap.classList.add("is-in"); },
+      done: function () { bondEnd.classList.add("is-shown"); }
+    });
+    playBondFilm();
+    $("bondClose").focus();
   }
-
-  function resetBondPick() {
-    bondFirst = null;
+  function playBondFilm() {
+    bondEnd.classList.remove("is-shown");
+    bondCap.innerHTML = "";
+    film.play();
+  }
+  function closeBondFilm() {
+    if (film) film.stop();
+    film = null;
     bondOverlay.hidden = true;
-    bondbarText.textContent = texts("bond.pickFirst");
-    updateBondSelectable();
+  }
+  // Zurück zur Auswahl: das Gewählte bleibt stehen, damit man nur eins austauschen kann
+  function backToPick() {
+    closeBondFilm();
+    paintBondbar();
   }
 
-  document.getElementById("bondBtn").addEventListener("click", enterBondMode);
-  document.getElementById("bondCancel").addEventListener("click", exitBondMode);
-  document.getElementById("bondClose").addEventListener("click", resetBondPick);
-  document.getElementById("bondAgain").addEventListener("click", resetBondPick);
-  bondOverlay.addEventListener("click", function (e) {
-    if (e.target === bondOverlay) bondOverlay.hidden = true;
+  bondPicked.addEventListener("click", function (e) {
+    const chip = e.target.closest(".bondpick");
+    if (!chip) return;
+    const i = Array.prototype.indexOf.call(bondPicked.querySelectorAll(".bondpick"), chip);
+    picked = picked.filter(function (_, k) { return k !== i; });
+    paintBondbar();
   });
+  bondGo.addEventListener("click", openBondFilm);
+  $("bondBtn").addEventListener("click", enterBondMode);
+  $("bondCancel").addEventListener("click", exitBondMode);
+  $("bondClose").addEventListener("click", backToPick);
+  $("bondOther").addEventListener("click", backToPick);
+  $("bondStopBtn").addEventListener("click", backToPick);
+  $("bondAgain").addEventListener("click", playBondFilm);
+  bondOverlay.addEventListener("click", function (e) {
+    if (e.target === bondOverlay) backToPick();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !bondOverlay.hidden) backToPick();
+  });
+
   // Quiz: gemeinsame Engine wie in allen Modulen
   const quiz = createQuiz(content.quiz, {
     t: session.t, mascot: session.mascot, title: modul.titel ? session.text(modul.titel) : "", storeKey: modul.id
   });
   document.getElementById("quizBtn").addEventListener("click", quiz.open);
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !bondOverlay.hidden) resetBondPick();
-  });
 
   session.mascot.showTips(content.tipps.tips);
   return {
@@ -502,7 +551,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
       closeDetail();
       cards.close();
       quiz.close();
-      bondOverlay.hidden = true;
+      closeBondFilm();
     }
   };
 }

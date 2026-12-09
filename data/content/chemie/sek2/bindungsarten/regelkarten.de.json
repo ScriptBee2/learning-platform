@@ -1,0 +1,412 @@
+{
+  "sections": [
+    {
+      "id": "grundlagen",
+      "title": "Grundlagen",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "Oktettregel",
+          "cardText": "außen 8 Elektronen\n= wie ein Edelgas",
+          "merksatz": "Atome gehen Bindungen ein, bis sie außen <b>8 Elektronen</b> haben – so wie ein <b>Edelgas</b>. Wasserstoff ist schon mit <b>2</b> zufrieden.",
+          "examples": [
+            {
+              "word": "Neon, Argon",
+              "note": "haben schon 8 – reagieren kaum"
+            },
+            {
+              "word": "Chlor",
+              "note": "hat 7 – braucht noch 1"
+            },
+            {
+              "word": "Wasserstoff",
+              "note": "braucht 2 wie Helium"
+            }
+          ],
+          "mistake": {
+            "wrong": "Jedes Atom will 8 Elektronen insgesamt.",
+            "right": "Jedes Atom will außen 8 Elektronen.",
+            "note": "Es zählt nur die äußerste Schale."
+          }
+        },
+        {
+          "label": "Außenelektronen ablesen",
+          "cardText": "Hauptgruppe I–VIII\n= Zahl der Außenelektronen",
+          "merksatz": "Bei den <b>Hauptgruppen</b> steht die Zahl der Außenelektronen direkt im Periodensystem: Gruppe I hat 1, Gruppe VII hat 7.",
+          "examples": [
+            {
+              "word": "Na (Gruppe I)",
+              "note": "1 Außenelektron"
+            },
+            {
+              "word": "O (Gruppe VI)",
+              "note": "6 Außenelektronen"
+            },
+            {
+              "word": "Cl (Gruppe VII)",
+              "note": "7 Außenelektronen"
+            }
+          ],
+          "mistake": {
+            "wrong": "Die Periode sagt die Außenelektronen.",
+            "right": "Die Hauptgruppe sagt die Außenelektronen.",
+            "note": "Die Periode sagt, wie viele Schalen es gibt."
+          }
+        },
+        {
+          "label": "Metall oder Nichtmetall",
+          "cardText": "links und unten: Metalle\nrechts oben: Nichtmetalle",
+          "merksatz": "Ob ein Element ein <b>Metall</b> oder ein <b>Nichtmetall</b> ist, siehst du an seinem Platz im Periodensystem. Das entscheidet, welche Bindung entsteht.",
+          "examples": [
+            {
+              "word": "Na, Mg, Al, Fe, Cu",
+              "note": "Metalle"
+            },
+            {
+              "word": "H, C, N, O, Cl",
+              "note": "Nichtmetalle"
+            }
+          ],
+          "mistake": {
+            "wrong": "Wasserstoff ist ein Metall, weil er links steht.",
+            "right": "Wasserstoff ist ein Nichtmetall.",
+            "note": "Er steht nur wegen seines einen Elektrons in Gruppe I."
+          }
+        },
+        {
+          "label": "Elektronegativität",
+          "cardText": "EN = wie stark ein Atom\nElektronen anzieht",
+          "merksatz": "Die <b>Elektronegativität (EN)</b> sagt, wie stark ein Atom die Elektronen einer Bindung zu sich zieht. Sie steigt nach <b>rechts oben</b>. Fluor hat mit 4,0 den höchsten Wert.",
+          "examples": [
+            {
+              "word": "F 4,0 · O 3,5 · Cl 3,0",
+              "note": "ziehen stark"
+            },
+            {
+              "word": "Na 0,9 · Mg 1,2",
+              "note": "ziehen schwach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ion",
+      "title": "Ionenbindung",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "Elektronen wandern",
+          "cardText": "Metall gibt ab\nNichtmetall nimmt auf",
+          "merksatz": "Das <b>Metall</b> gibt seine Außenelektronen ab, das <b>Nichtmetall</b> nimmt sie auf. Danach haben beide außen 8 Elektronen.",
+          "examples": [
+            {
+              "word": "Na + Cl",
+              "note": "1 Elektron wandert von Na zu Cl"
+            },
+            {
+              "word": "Mg + O",
+              "note": "2 Elektronen wandern von Mg zu O"
+            }
+          ],
+          "mistake": {
+            "wrong": "Natrium und Chlor teilen sich ein Elektron.",
+            "right": "Natrium gibt ein Elektron an Chlor ab.",
+            "note": "Teilen gibt es nur bei der Atombindung."
+          }
+        },
+        {
+          "label": "Kation und Anion",
+          "cardText": "abgegeben → positiv (Kation)\naufgenommen → negativ (Anion)",
+          "merksatz": "Wer Elektronen <b>abgibt</b>, wird <b>positiv</b>: ein <b>Kation</b>. Wer Elektronen <b>aufnimmt</b>, wird <b>negativ</b>: ein <b>Anion</b>. Plus und Minus ziehen sich an.",
+          "examples": [
+            {
+              "word": "Na → Na⁺ + e⁻",
+              "note": "Kation"
+            },
+            {
+              "word": "Cl + e⁻ → Cl⁻",
+              "note": "Anion"
+            }
+          ],
+          "mistake": {
+            "wrong": "Na hat ein Elektron mehr, also Na⁺.",
+            "right": "Na hat ein Elektron weniger, also Na⁺.",
+            "note": "Elektronen sind negativ. Fehlt eins, bleibt ein Plus übrig."
+          }
+        },
+        {
+          "label": "Ladung ablesen",
+          "cardText": "Gruppe → Ladung\nI +1 · II +2 · III +3\nVI −2 · VII −1",
+          "merksatz": "Metalle geben so viele Elektronen ab, wie sie außen haben. Nichtmetalle nehmen so viele auf, wie ihnen bis 8 fehlen.",
+          "examples": [
+            {
+              "word": "Mg (Gruppe II)",
+              "note": "Mg²⁺"
+            },
+            {
+              "word": "Al (Gruppe III)",
+              "note": "Al³⁺"
+            },
+            {
+              "word": "O (Gruppe VI)",
+              "note": "O²⁻"
+            }
+          ]
+        },
+        {
+          "label": "Verhältnisformel",
+          "cardText": "Plus und Minus gleichen sich aus\nMg²⁺ + 2 Cl⁻ → MgCl₂",
+          "merksatz": "Im Salz gleichen sich die Ladungen genau aus. Die kleinen Zahlen in der Formel sagen, in welchem <b>Verhältnis</b> die Ionen vorkommen.",
+          "examples": [
+            {
+              "word": "Na⁺ und Cl⁻",
+              "note": "NaCl (1 : 1)"
+            },
+            {
+              "word": "Mg²⁺ und Cl⁻",
+              "note": "MgCl₂ (1 : 2)"
+            },
+            {
+              "word": "Al³⁺ und O²⁻",
+              "note": "Al₂O₃ (2 : 3)"
+            }
+          ],
+          "mistake": {
+            "wrong": "Magnesiumchlorid ist MgCl.",
+            "right": "Magnesiumchlorid ist MgCl₂.",
+            "note": "Mg gibt 2 Elektronen ab, jedes Cl nimmt nur 1 auf."
+          }
+        },
+        {
+          "label": "Ionengitter",
+          "cardText": "Salz = Ionengitter\nhart, spröde, Schmelze leitet",
+          "merksatz": "Die Ionen ordnen sich abwechselnd zu einem festen <b>Ionengitter</b>. Es gibt keine einzelnen Moleküle. Salze sind <b>hart und spröde</b> und schmelzen erst bei <b>hohen Temperaturen</b>. Als Schmelze oder in Wasser gelöst <b>leiten</b> sie den Strom.",
+          "examples": [
+            {
+              "word": "Kochsalz NaCl",
+              "note": "schmilzt erst bei 801 °C"
+            },
+            {
+              "word": "Salzwasser",
+              "note": "leitet den Strom"
+            }
+          ],
+          "mistake": {
+            "wrong": "Festes Kochsalz leitet den Strom.",
+            "right": "Erst geschmolzen oder gelöst leitet Salz den Strom.",
+            "note": "Im festen Gitter können sich die Ionen nicht bewegen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "atom",
+      "title": "Atombindung",
+      "accent": "cyan",
+      "rules": [
+        {
+          "label": "Gemeinsames Elektronenpaar",
+          "cardText": "je 1 Elektron teilen\n= 1 Strich",
+          "merksatz": "Zwei <b>Nichtmetalle</b> geben keine Elektronen ab. Jedes steuert ein Elektron bei, und beide nutzen das Paar <b>gemeinsam</b>. Ein geteiltes Paar schreibt man als <b>Strich</b>.",
+          "examples": [
+            {
+              "word": "H–H",
+              "note": "Wasserstoff, 1 Paar"
+            },
+            {
+              "word": "Cl–Cl",
+              "note": "Chlor, 1 Paar"
+            }
+          ],
+          "mistake": {
+            "wrong": "Ein Strich ist ein Elektron.",
+            "right": "Ein Strich ist ein Elektronenpaar.",
+            "note": "Also immer zwei Elektronen."
+          }
+        },
+        {
+          "label": "Wie viele Bindungen?",
+          "cardText": "8 − Außenelektronen\n(Wasserstoff: 1)",
+          "merksatz": "Ein Nichtmetall bildet so viele Bindungen, wie ihm bis 8 Elektronen fehlen. Wasserstoff fehlt bis 2 nur eins.",
+          "examples": [
+            {
+              "word": "Cl (7)",
+              "note": "1 Bindung"
+            },
+            {
+              "word": "O (6)",
+              "note": "2 Bindungen – H₂O"
+            },
+            {
+              "word": "N (5)",
+              "note": "3 Bindungen – NH₃"
+            },
+            {
+              "word": "C (4)",
+              "note": "4 Bindungen – CH₄"
+            }
+          ]
+        },
+        {
+          "label": "Einfach, doppelt, dreifach",
+          "cardText": "H–H · O=O · N≡N",
+          "merksatz": "Fehlen einem Atom mehrere Elektronen, kann es mit demselben Partner auch <b>zwei</b> oder <b>drei</b> Paare teilen: Doppel- und Dreifachbindung.",
+          "examples": [
+            {
+              "word": "O=O",
+              "note": "Sauerstoff, Doppelbindung"
+            },
+            {
+              "word": "O=C=O",
+              "note": "Kohlenstoffdioxid, zwei Doppelbindungen"
+            },
+            {
+              "word": "N≡N",
+              "note": "Stickstoff, Dreifachbindung"
+            }
+          ]
+        },
+        {
+          "label": "Polar oder unpolar",
+          "cardText": "gleiche EN → unpolar\nungleiche EN → polar",
+          "merksatz": "Ziehen beide Atome gleich stark, liegt das Paar in der Mitte: <b>unpolar</b>. Zieht eins stärker (höhere EN), rutscht das Paar zu ihm: Es wird leicht negativ <b>δ−</b>, der Partner leicht positiv <b>δ+</b>. Das ist eine <b>polare</b> Atombindung.",
+          "examples": [
+            {
+              "word": "Cl–Cl, H–H",
+              "note": "unpolar"
+            },
+            {
+              "word": "H–Cl",
+              "note": "polar, Cl ist δ−"
+            },
+            {
+              "word": "O–H im Wasser",
+              "note": "polar, O ist δ−"
+            }
+          ]
+        },
+        {
+          "label": "Moleküle",
+          "cardText": "Atombindung → Moleküle\nmeist niedriger Siedepunkt",
+          "merksatz": "Bei der Atombindung entstehen einzelne <b>Moleküle</b>. Zwischen den Molekülen halten nur schwache Kräfte. Deshalb sind viele Molekülstoffe bei Raumtemperatur <b>Gase oder Flüssigkeiten</b>. Sie <b>leiten</b> den Strom <b>nicht</b>.",
+          "examples": [
+            {
+              "word": "O₂, N₂, CO₂",
+              "note": "Gase"
+            },
+            {
+              "word": "H₂O",
+              "note": "flüssig – dank polarer Bindungen"
+            },
+            {
+              "word": "Zucker",
+              "note": "fest, schmilzt aber schon bei 186 °C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metall",
+      "title": "Metallbindung",
+      "accent": "yellow",
+      "rules": [
+        {
+          "label": "Elektronengas",
+          "cardText": "Atomrümpfe (+)\n+ frei bewegliche Elektronen",
+          "merksatz": "Metall-Atome geben ihre Außenelektronen in einen gemeinsamen Topf. Übrig bleiben positive <b>Atomrümpfe</b> im Gitter. Die Elektronen bewegen sich frei zwischen ihnen wie ein <b>Gas</b> und halten alles zusammen.",
+          "examples": [
+            {
+              "word": "Kupfer, Eisen, Aluminium",
+              "note": "reine Metalle"
+            },
+            {
+              "word": "Messing, Stahl",
+              "note": "Legierungen – auch Metallbindung"
+            }
+          ],
+          "mistake": {
+            "wrong": "In Metallen gehören die Elektronen fest zu einem Atom.",
+            "right": "In Metallen sind die Außenelektronen frei beweglich.",
+            "note": "Darum leiten Metalle den Strom."
+          }
+        },
+        {
+          "label": "Eigenschaften der Metalle",
+          "cardText": "leiten Strom und Wärme\nverformbar · glänzen",
+          "merksatz": "Die freien Elektronen machen Metalle zu guten <b>Leitern</b> für Strom und Wärme. Beim Biegen gleiten die Atomrümpfe aneinander vorbei, das Elektronengas hält sie trotzdem zusammen: Metalle sind <b>verformbar</b>.",
+          "examples": [
+            {
+              "word": "Kupferkabel",
+              "note": "leitet Strom"
+            },
+            {
+              "word": "Alufolie",
+              "note": "lässt sich dünn walzen"
+            },
+            {
+              "word": "Kochtopf",
+              "note": "leitet Wärme"
+            }
+          ],
+          "mistake": {
+            "wrong": "Metalle sind spröde wie Salz.",
+            "right": "Metalle sind verformbar.",
+            "note": "Im Salzgitter stoßen sich beim Verschieben gleiche Ladungen ab – im Metall nicht."
+          }
+        }
+      ]
+    },
+    {
+      "id": "welche",
+      "title": "Welche Bindung?",
+      "accent": "orange",
+      "rules": [
+        {
+          "label": "Nach den Elementen",
+          "cardText": "Metall + Nichtmetall → Ionenbindung\nNichtmetall + Nichtmetall → Atombindung\nMetall + Metall → Metallbindung",
+          "merksatz": "Schau zuerst ins Periodensystem: Welche Elemente treffen aufeinander? Daraus folgt fast immer die Bindungsart.",
+          "examples": [
+            {
+              "word": "NaCl, MgO, CaF₂",
+              "note": "Ionenbindung"
+            },
+            {
+              "word": "H₂O, CO₂, NH₃, Cl₂",
+              "note": "Atombindung"
+            },
+            {
+              "word": "Cu, Fe, Messing",
+              "note": "Metallbindung"
+            }
+          ],
+          "mistake": {
+            "wrong": "H₂O ist eine Ionenbindung, weil Wasser polar ist.",
+            "right": "H₂O ist eine polare Atombindung.",
+            "note": "H und O sind beide Nichtmetalle."
+          }
+        },
+        {
+          "label": "Nach der EN-Differenz",
+          "cardText": "ΔEN < 0,4 → unpolar\nΔEN 0,4–1,7 → polar\nΔEN > 1,7 → Ionen",
+          "merksatz": "Genauer geht es mit der <b>Differenz der Elektronegativitäten (ΔEN)</b>: großer Wert minus kleiner Wert. Je größer ΔEN, desto stärker zieht ein Partner die Elektronen zu sich – bis sie ganz hinüberwandern. Die Grenzen sind eine Faustregel.",
+          "examples": [
+            {
+              "word": "Cl₂: 3,0 − 3,0 = 0",
+              "note": "unpolar"
+            },
+            {
+              "word": "HCl: 3,0 − 2,1 = 0,9",
+              "note": "polar"
+            },
+            {
+              "word": "NaCl: 3,0 − 0,9 = 2,1",
+              "note": "Ionenbindung"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Das Schalenmodell",
+  "short": "Schalenmodell",
+  "subtitle": "Woher kommt 2 · 8 · 1? Schritt für Schritt",
+  "scenes": [
+    {
+      "title": "Ordnungszahl = Zahl der Elektronen",
+      "text": "<p><b>Natrium</b> hat die Ordnungszahl <b>11</b>. Das heißt: Im Kern sitzen 11 Protonen, und drumherum gibt es <b>11 Elektronen</b>.</p><p>Diese 11 Elektronen verteilen wir jetzt auf die Schalen.</p>"
+    },
+    {
+      "title": "1. Schale: höchstens 2",
+      "text": "<p>Gefüllt wird <b>von innen nach außen</b>.</p><p>Auf die <b>erste Schale</b> passen nur <b>2 Elektronen</b>. Dann ist sie voll.</p>"
+    },
+    {
+      "title": "2. Schale: höchstens 8",
+      "text": "<p>Die nächsten Elektronen kommen auf die <b>zweite Schale</b>. Dort ist Platz für <b>8</b>.</p><p>2 + 8 = 10 Elektronen sind jetzt verteilt. Eins ist noch übrig.</p>"
+    },
+    {
+      "title": "Der Rest kommt nach außen",
+      "text": "<p>Das letzte Elektron bekommt eine <b>neue Schale</b>.</p><p>So entsteht <b>2 · 8 · 1</b>: 2 innen, 8 in der Mitte, 1 außen. Das eine Elektron außen ist das <b>Außenelektron</b>.</p>"
+    },
+    {
+      "title": "Noch einmal mit Chlor",
+      "text": "<p><b>Chlor</b> hat die Ordnungszahl <b>17</b>, also 17 Elektronen.</p><p>Erste Schale 2, zweite Schale 8, und die restlichen <b>7</b> kommen nach außen: <b>2 · 8 · 7</b>.</p>"
+    },
+    {
+      "title": "Merksatz",
+      "text": "<p><b>Ordnungszahl = Zahl der Elektronen.</b> Erste Schale höchstens 2, jede weitere höchstens 8, der Rest kommt nach außen.</p><p>Die Probe im Periodensystem: <b>Zahl der Schalen = Periode</b>, <b>Elektronen außen = Hauptgruppe</b>.</p><p class=\"hint\">Diese Regel gilt bis Calcium (Ordnungszahl 20). Danach wird es mit den Nebengruppen komplizierter.</p>"
+    }
+  ],
+  "labels": {
+    "atomicNumber": "Ordnungszahl {n}  →  {n} Elektronen",
+    "electrons": "{n} Elektronen",
+    "shellFull": "{k}. Schale: {n} – voll",
+    "periodShells": "3 Schalen  →  Periode {n}",
+    "mainGroupOuter": "{n} außen  →  Hauptgruppe {group}"
+  }
+}

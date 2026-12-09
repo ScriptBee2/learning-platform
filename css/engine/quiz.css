@@ -17,10 +17,10 @@
 
 /* Frage */
 .qz-stage { animation: qz-in 0.3s ease; }
-.qz-q { margin: var(--sp-5) 0 var(--sp-6); text-align: center; font-size: 1.35rem; font-weight: 600; line-height: 1.4; color: var(--text-strong); }
+.qz-q { margin: 0 0 var(--sp-5); text-align: center; font-size: 1.35rem; font-weight: 600; line-height: 1.4; color: var(--text-strong); }
 .qz-q:focus { outline: none; }
 .qz-q .katex { font-size: 1.15em; }
-.qz-term { margin: var(--sp-5) 0 var(--sp-2); text-align: center; color: var(--text-strong); }
+.qz-term { margin: 0 0 var(--sp-2); text-align: center; color: var(--text-strong); }
 .qz-term + .qz-q { margin-top: 0; }
 .qz-term .katex { font-size: 1.8em; }
 
@@ -75,3 +75,37 @@
   .qz { padding: var(--sp-4) var(--sp-4) var(--sp-5); }
   .qz-q { font-size: 1.15rem; }
 }
+.qz-stage.paper { margin-top: var(--sp-3); }
+
+/* Nichts hüpft: Fenster oben verankert (wächst nur nach unten), Platz für „Weiter“ ist von Anfang an da */
+.overlay:has(> .qz) { align-items: flex-start; padding-top: max(var(--sp-6), 7vh); }
+.qz-foot { min-height: 48px; }
+
+/* Bilder in Quizfragen (z. B. Chemie): Element-Kästchen, Schalenmodell, Lewis-Punkte, Gitter */
+.qz-fig { display: flex; justify-content: center; margin: 0 0 var(--sp-3); }
+.qz-fig svg { width: auto; max-width: 100%; overflow: visible; }
+.qz-tile {
+  position: relative; display: inline-grid; place-items: center; width: 88px; height: 88px;
+  border-radius: 12px; background: var(--surface); box-shadow: inset 0 0 0 2.5px var(--text-strong);
+  font-size: 2.3rem; font-weight: 800; line-height: 1;
+}
+.qz-tile small { position: absolute; top: 7px; left: 10px; font-size: 0.9rem; font-weight: 800; }
+.qz-ring { fill: none; stroke: var(--border-strong); stroke-width: 1.5; }
+.qz-e { fill: var(--accent); stroke: var(--text-strong); stroke-width: 1; }
+.qz-core { fill: var(--accent); }
+.qz-z { font: 800 8px var(--font); fill: var(--on-accent); text-anchor: middle; dominant-baseline: central; }
+.qz-sym { font: 800 24px var(--font); fill: var(--text-strong); text-anchor: middle; dominant-baseline: central; }
+.qz-ld { fill: var(--text-strong); }
+.qz-pos { fill: color-mix(in srgb, var(--red) 30%, var(--surface)); stroke: var(--red); stroke-width: 1.5; }
+.qz-neg { fill: color-mix(in srgb, var(--blue) 30%, var(--surface)); stroke: var(--blue); stroke-width: 1.5; }
+.qz-ch { font: 800 13px var(--font); fill: var(--text-strong); text-anchor: middle; dominant-baseline: central; }
+.qz-gas { fill: color-mix(in srgb, var(--yellow) 18%, transparent); stroke: color-mix(in srgb, var(--yellow) 60%, transparent); stroke-width: 1.5; stroke-dasharray: 5 4; }
+
+/* Feste Fenstergröße: Höhe und Breite ändern sich nie, egal wie lang Frage oder Antworten sind.
+   Das Blatt füllt den Platz; nur wenn etwas wirklich nicht passt, scrollt der Inhalt innen. */
+.qz { width: 560px; max-width: 100%; height: min(800px, calc(100dvh - 2 * max(var(--sp-6), 7vh))); display: flex; flex-direction: column; overflow: hidden; }
+.qz__body { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow-y: auto; }
+.qz-stage.paper { flex: 1 0 auto; display: flex; flex-direction: column; }
+.qz-stage.paper .qz-foot { margin-top: auto; }
+@keyframes qz-fade { from { opacity: 0; } to { opacity: 1; } }
+.qz-stage.paper { animation-name: qz-fade; }   /* nur einblenden, nicht schieben: sonst blitzt kurz ein Scrollbalken auf */

@@ -263,7 +263,6 @@ const SCENES = [
 register("lewis", {
   accent: "cyan",
   werkzeug: chemieWerkzeug,
-  next: "oktettregel",
   prepare: prepareChemie,
   scenes: SCENES
 });

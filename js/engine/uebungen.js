@@ -18,24 +18,23 @@ function dialogHtml(t) {
       '<button type="button" class="close" id="uebClose" aria-label="' + t("common.close") + '">&times;</button>' +
       '<div id="uebIntro"></div>' +
       '<div class="quiz__bar" id="uebBar"><p class="quiz__counter" id="uebCounter"></p></div>' +
-      '<div id="uebStage">' +
+      '<div id="uebStage" class="paper">' +
         '<p class="quiz__lead" id="uebLead"></p>' +
         '<p class="eyebrow ueb-type" id="uebType" hidden></p>' +
         '<p class="quiz__prompt" id="uebPrompt" tabindex="-1"></p>' +
-        '<div class="ueb-tipp">' +
-          '<div class="ueb-tipp__btns">' +
-            '<button type="button" class="btn btn--sm quiz__hint-btn" id="uebTippBtn" aria-expanded="false">&#128161; ' + t("uebungen.hint") + "</button>" +
-            '<button type="button" class="btn btn--sm quiz__hint-btn" id="uebResultBtn" aria-expanded="false">&#10003; ' + t("uebungen.result") + "</button>" +
-          "</div>" +
-          '<p class="ueb-tipp__body" id="uebTippBody" hidden></p>' +
-          '<div class="ueb-tipp__body ueb-tipp__body--result" id="uebResultBody" hidden></div>' +
-        "</div>" +
+        '<p class="ueb-tipp__body" id="uebTippBody" hidden></p>' +
+        '<div class="ueb-tipp__body ueb-tipp__body--result" id="uebResultBody" hidden></div>' +
+        // Unten auf dem Blatt: ein Hauptknopf (erst Ergebnis, dann Lösungsweg), darunter Tipp links und Weiter rechts
         '<div class="ueb-actions">' +
-          '<button type="button" class="btn btn--block" id="uebSolutionBtn">' + t("uebungen.showSolution") + "</button>" +
-          '<button type="button" class="btn btn--primary btn--block quiz__next" id="uebNext" hidden></button>' +
+          '<button type="button" class="btn btn--primary btn--block ueb-main" id="uebResultBtn">' + t("uebungen.showResult") + "</button>" +
+          '<button type="button" class="btn btn--primary btn--block ueb-main" id="uebSolutionBtn">' + t("uebungen.showSolution") + "</button>" +
+          '<div class="ueb-actions__row">' +
+            '<button type="button" class="ueb-link ueb-link--tip" id="uebTippBtn" aria-expanded="false">&#128161; ' + t("uebungen.hint") + "</button>" +
+            '<button type="button" class="ueb-link ueb-link--next" id="uebNext"></button>' +
+          "</div>" +
         "</div>" +
       "</div>" +
-      '<div id="uebSolutionStage" hidden>' +
+      '<div id="uebSolutionStage" class="paper" hidden>' +
         '<div class="expl-card">' +
           '<div class="expl-card__head">' +
             '<div class="expl-narrator" id="uebNarrator"></div>' +
@@ -149,13 +148,11 @@ export function mount(slot, data, ctx) {
 
     resultBody.innerHTML = task.ergebnisHtml ?? (task.ergebnis ? math.big(task.ergebnis) : "");
     resultBody.hidden = true;
-    resultBtn.hidden = task.ergebnisHtml == null && task.ergebnis == null;
-    resultBtn.setAttribute("aria-expanded", "false");
+    setMainButton(task.ergebnisHtml != null || task.ergebnis != null);
 
     stepContent.innerHTML = task.solution.map(step => stepSectionHtml(step, math)).join("");
     stepDots.innerHTML = task.solution.map((_, i) => "<span" + (i === 0 ? " class='on'" : "") + "></span>").join("");
 
-    nextBtn.hidden = false;
     nextBtn.textContent = taskIndex + 1 < taskSet.length ? t("common.next") : t("common.finish");
     prompt.focus();
   }
@@ -197,6 +194,17 @@ export function mount(slot, data, ctx) {
     prompt.focus();
   }
 
+  // Hauptknopf: „Ergebnis zeigen“, solange es ein verdecktes Ergebnis gibt, sonst „Lösungsweg zeigen“
+  function setMainButton(resultHidden) {
+    resultBtn.hidden = !resultHidden;
+    solutionBtn.hidden = resultHidden;
+  }
+  function revealResult() {
+    resultBody.hidden = false;
+    setMainButton(false);
+    solutionBtn.focus();
+  }
+
   function toggle(button, body) {
     const open = body.hidden;
     body.hidden = !open;
@@ -231,7 +239,7 @@ export function mount(slot, data, ctx) {
     else closeSolution();
   });
   tippBtn.addEventListener("click", () => toggle(tippBtn, tippBody));
-  resultBtn.addEventListener("click", () => toggle(resultBtn, resultBody));
+  resultBtn.addEventListener("click", revealResult);
   nextBtn.addEventListener("click", next);
   $("uebAgain").addEventListener("click", showIntro);
   $("uebFinish").addEventListener("click", () => close());

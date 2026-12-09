@@ -109,7 +109,7 @@ export function createQuiz(data, ctx) {
     const frage = set[index];
     const answers = frage.opts.map((text, i) => ({ text, right: i === (frage.a ?? 0) }));
     renderDots();
-    body.innerHTML = '<div class="qz-stage">' +
+    body.innerHTML = '<div class="qz-stage paper">' +
       (frage.term ? '<div class="qz-term">' + html("$" + frage.term + "$") + "</div>" : "") +
       '<p class="qz-q" tabindex="-1">' + html(frage.q) + "</p>" +
       '<div class="qz-opts">' + (frage.fixed ? answers : shuffle(answers)).map(answer =>

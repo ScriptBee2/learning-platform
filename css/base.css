@@ -787,11 +787,21 @@ strong { color: var(--text-strong); font-weight: 700; }
 /* Zähler links, Hinweis-Knopf rechts (Platz für das Schließen-Kreuz bleibt frei) */
 .quiz__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); min-height: 36px; margin: calc(var(--sp-3) - var(--sp-10)) 44px var(--sp-4) 0; }   /* gleiche Höhe wie das ✕ (top: --sp-3, 36 px) */
 .quiz__bar .quiz__counter { margin-bottom: 0; }
-.quiz__hint-btn { border-color: color-mix(in srgb, var(--yellow-text) 45%, transparent); color: var(--yellow-text); }
-.quiz__hint-btn:hover,
-.quiz__hint-btn[aria-expanded="true"] { background: color-mix(in srgb, var(--yellow) 16%, transparent); border-color: var(--yellow-text); color: var(--yellow-text); }
 
 .quiz__score { margin: var(--sp-2) 0 var(--sp-6); font-size: var(--fs-2xl); font-weight: 800; }
+
+/* Kariertes Blatt für Quiz und Übungen: Farbband oben, roter Rand, Kästchen */
+.paper {
+  padding: 46px var(--sp-5) var(--sp-5);
+  border-radius: 3px;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.08), 0 12px 18px -10px rgba(0, 0, 0, 0.3);
+  background:
+    linear-gradient(color-mix(in srgb, var(--accent) 38%, #fffdf5), color-mix(in srgb, var(--accent) 38%, #fffdf5)) 0 0 / 100% 14px no-repeat,
+    linear-gradient(rgba(239, 68, 68, 0.5), rgba(239, 68, 68, 0.5)) 0 34px / 100% 1.5px no-repeat,
+    repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px),
+    repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px),
+    #fffdf5;
+}
 
 /* ---------- 11. Tooltips ---------- */
 /* <span class="tip" data-tip="Erklärung">Begriff</span> */

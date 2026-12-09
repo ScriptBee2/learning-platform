@@ -139,7 +139,6 @@ const SCENES = [
 register("perioden", {
   accent: "cyan",
   werkzeug: chemieWerkzeug,
-  next: "lewis",
   prepare: prepareChemie,
   scenes: SCENES
 });

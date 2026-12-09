@@ -1,0 +1,38 @@
+{
+  "title": "The shell model",
+  "short": "Shell model",
+  "subtitle": "Where does 2 · 8 · 1 come from? Step by step",
+  "scenes": [
+    {
+      "title": "Atomic number = number of electrons",
+      "text": "<p><b>Sodium</b> has the atomic number <b>11</b>. That means: 11 protons sit in the nucleus, and around it there are <b>11 electrons</b>.</p><p>Now we put these 11 electrons on the shells.</p>"
+    },
+    {
+      "title": "1st shell: at most 2",
+      "text": "<p>The shells fill up <b>from the inside out</b>.</p><p>The <b>first shell</b> only holds <b>2 electrons</b>. Then it is full.</p>"
+    },
+    {
+      "title": "2nd shell: at most 8",
+      "text": "<p>The next electrons go on the <b>second shell</b>. It has room for <b>8</b>.</p><p>2 + 8 = 10 electrons are placed now. One is left over.</p>"
+    },
+    {
+      "title": "The rest goes outside",
+      "text": "<p>The last electron gets a <b>new shell</b>.</p><p>That gives <b>2 · 8 · 1</b>: 2 inside, 8 in the middle, 1 outside. The one electron on the outside is the <b>outer electron</b>.</p>"
+    },
+    {
+      "title": "Once more with chlorine",
+      "text": "<p><b>Chlorine</b> has the atomic number <b>17</b>, so 17 electrons.</p><p>First shell 2, second shell 8, and the remaining <b>7</b> go outside: <b>2 · 8 · 7</b>.</p>"
+    },
+    {
+      "title": "Key rule",
+      "text": "<p><b>Atomic number = number of electrons.</b> First shell at most 2, every further shell at most 8, the rest goes outside.</p><p>Check it in the periodic table: <b>number of shells = period</b>, <b>outer electrons = main group</b>.</p><p class=\"hint\">This rule works up to calcium (atomic number 20). After that the transition metals make it more complicated.</p>"
+    }
+  ],
+  "labels": {
+    "atomicNumber": "atomic number {n}  →  {n} electrons",
+    "electrons": "{n} electrons",
+    "shellFull": "shell {k}: {n} – full",
+    "periodShells": "3 shells  →  period {n}",
+    "mainGroupOuter": "{n} outside  →  main group {group}"
+  }
+}

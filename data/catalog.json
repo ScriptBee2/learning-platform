@@ -90,21 +90,25 @@
       "typen": [
         { "typ": "custom", "href": "html/periodensystem.html", "inhalte": ["texte", "quiz", "tipps"] }
       ],
-      "explain": ["perioden", "lewis", "oktettregel"]
+      "explain": ["schalenmodell", "perioden", "lewis", "oktettregel"]
     },
     {
       "id": "chemie-sek2-bindungsarten",
       "fach": "chemie", "stufe": "sek2", "thema": "bindungsarten",
       "titel": { "de": "Bindungsarten", "en": "Types of bonds" },
+      "seitentitel": { "de": "Chemie Bindungsarten", "en": "Chemistry Types of bonds" },
       "text": { "de": "Ionen-, Atom- & Metallbindung im Vergleich", "en": "Ionic, covalent & metallic bonds compared" },
       "accent": "indigo",
       "icon": "assets/icons/chemie-bindungsarten.svg",
       "draft": false,
       "sprachen": ["de", "en"],
       "typen": [
-        { "typ": "custom", "href": "html/bindungsarten.html", "inhalte": ["texte", "karten", "quiz", "tipps"] }
+        { "typ": "regelkarten", "slot": "main" },
+        { "typ": "lernkarten", "slot": "aside" },
+        { "typ": "quiz", "slot": "aside" },
+        { "typ": "tipps" }
       ],
-      "explain": []
+      "explain": ["oktettregel"]
     },
     {
       "id": "deutsch-os-kl5-grundlagen",

@@ -13,7 +13,7 @@ Live: https://scriptbee2.github.io/learning-platform/?&lt;student-id&gt;
 | Mathematics | `mathe-sek2-grundlagen` | Order of operations, signs, fractions, powers, roots, binomial formulas: rule cards, flashcards, practice exercises |
 | Mathematics | `mathe-sek2-termumformung` | Factoring out, expanding, factorising, rational expressions, simplifying roots: rule cards, flashcards, **practice exercises with step-by-step solutions** |
 | Chemistry | `chemie-sek2-periodensystem` | Periodic table: element details, bond builder, element quiz, step-by-step explainers |
-| Chemistry | `chemie-sek2-bindungsarten` | Types of chemical bonds: comparison table, flashcards, quiz |
+| Chemistry | `chemie-sek2-bindungsarten` | Types of chemical bonds: rule cards, flashcards, quiz |
 | German | `deutsch-os-kl5-grundlagen` | Parts of speech and word building, year 5: rule cards, exercises, **word games** (word catching, word race) |
 | English | `englisch-os-kl5-grundlagen` | Draft, no content yet (only visible in the teacher view) |
 

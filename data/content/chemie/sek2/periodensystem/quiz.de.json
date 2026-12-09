@@ -1,3252 +1,478 @@
 {
   "fragen": [
     {
-      "topic": "symbole",
+      "topic": "periode",
       "level": "easy",
-      "q": "Welches Element hat das Symbol <b>H</b>?",
+      "q": "Wofür steht die <b>Periode</b> (die Zeile) im Periodensystem?",
       "opts": [
-        "Wasserstoff",
-        "Quecksilber",
-        "Holmium",
-        "Helium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Wasserstoff</b>?",
-      "opts": [
-        "H",
-        "W",
-        "Wa",
-        "Wf"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>He</b>?",
-      "opts": [
-        "Helium",
-        "Quecksilber",
-        "Holmium",
-        "Hafnium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Helium</b>?",
-      "opts": [
-        "He",
-        "H",
-        "Hl",
-        "Hm"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Li</b>?",
-      "opts": [
-        "Lithium",
-        "Lanthan",
-        "Lutetium",
-        "Brom"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Lithium</b>?",
-      "opts": [
-        "Li",
-        "La",
-        "L",
-        "Lm"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Be</b>?",
-      "opts": [
-        "Beryllium",
-        "Barium",
-        "Brom",
-        "Bor"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Beryllium</b>?",
-      "opts": [
-        "Be",
-        "Bi",
-        "Br",
-        "Ba"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>B</b>?",
-      "opts": [
-        "Bor",
-        "Beryllium",
-        "Brom",
-        "Barium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Bor</b>?",
-      "opts": [
-        "B",
-        "Be",
-        "Bi",
-        "Ba"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>C</b>?",
-      "opts": [
-        "Kohlenstoff",
-        "Chlor",
-        "Calcium",
-        "Cer"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Kohlenstoff</b>?",
-      "opts": [
-        "C",
-        "Kr",
-        "Kh",
-        "K"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>F</b>?",
-      "opts": [
-        "Fluor",
-        "Eisen",
-        "Technetium",
-        "Lithium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Fluor</b>?",
-      "opts": [
-        "F",
-        "Fr",
-        "Fu",
-        "Fe"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Ne</b>?",
-      "opts": [
-        "Neon",
-        "Natrium",
-        "Niob",
-        "Stickstoff"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Neon</b>?",
-      "opts": [
-        "Ne",
-        "N",
-        "Nd",
-        "Na"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Mg</b>?",
-      "opts": [
-        "Magnesium",
-        "Mangan",
-        "Molybdän",
-        "Cobalt"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Magnesium</b>?",
-      "opts": [
-        "Mg",
-        "Mo",
-        "Mn",
-        "M"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Al</b>?",
-      "opts": [
-        "Aluminium",
-        "Astat",
-        "Argon",
-        "Gold"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Aluminium</b>?",
-      "opts": [
-        "Al",
-        "As",
-        "Ar",
-        "Am"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Si</b>?",
-      "opts": [
-        "Silicium",
-        "Selen",
-        "Schwefel",
-        "Samarium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Silicium</b>?",
-      "opts": [
-        "Si",
-        "Sm",
-        "Se",
-        "Sr"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>P</b>?",
-      "opts": [
-        "Phosphor",
-        "Blei",
-        "Polonium",
-        "Palladium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Phosphor</b>?",
-      "opts": [
-        "P",
-        "Pm",
-        "Po",
-        "Pd"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Cl</b>?",
-      "opts": [
-        "Chlor",
-        "Kupfer",
-        "Cer",
-        "Chrom"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Chlor</b>?",
-      "opts": [
-        "Cl",
-        "Cu",
-        "Ce",
-        "Cd"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Ar</b>?",
-      "opts": [
-        "Argon",
-        "Arsen",
-        "Aluminium",
-        "Silber"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Argon</b>?",
-      "opts": [
-        "Ar",
-        "Al",
-        "As",
-        "An"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Ca</b>?",
-      "opts": [
-        "Calcium",
-        "Caesium",
-        "Cadmium",
-        "Cobalt"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Calcium</b>?",
-      "opts": [
-        "Ca",
-        "Cu",
-        "C",
-        "Ce"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Zn</b>?",
-      "opts": [
-        "Zink",
-        "Zirconium",
-        "Germanium",
-        "Argon"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Zink</b>?",
-      "opts": [
-        "Zn",
-        "Zr",
-        "Zi",
-        "Zk"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Br</b>?",
-      "opts": [
-        "Brom",
-        "Beryllium",
-        "Bismut",
-        "Barium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Brom</b>?",
-      "opts": [
-        "Br",
-        "B",
-        "Bm",
-        "Bi"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>I</b>?",
-      "opts": [
-        "Iod",
-        "Iridium",
-        "Indium",
-        "Strontium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Iod</b>?",
-      "opts": [
-        "I",
-        "Ir",
-        "Id",
-        "Io"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Ni</b>?",
-      "opts": [
-        "Nickel",
-        "Natrium",
-        "Niob",
-        "Stickstoff"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Nickel</b>?",
-      "opts": [
-        "Ni",
-        "N",
-        "Na",
-        "Nc"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Element hat das Symbol <b>Mn</b>?",
-      "opts": [
-        "Mangan",
-        "Molybdän",
-        "Magnesium",
-        "Ruthenium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "easy",
-      "q": "Welches Symbol hat <b>Mangan</b>?",
-      "opts": [
-        "Mn",
-        "Mo",
-        "M",
-        "Mg"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>N</b>?",
-      "opts": [
-        "Stickstoff",
-        "Neodym",
-        "Neon",
-        "Nickel"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Stickstoff</b>?",
-      "opts": [
-        "N",
-        "Sc",
-        "Sf",
-        "Si"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>O</b>?",
-      "opts": [
-        "Sauerstoff",
-        "Osmium",
-        "Beryllium",
-        "Rubidium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Sauerstoff</b>?",
-      "opts": [
-        "O",
-        "Sm",
-        "Sa",
-        "Sr"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Na</b>?",
-      "opts": [
-        "Natrium",
-        "Niob",
-        "Nickel",
-        "Neodym"
+        "Für die Anzahl der Schalen",
+        "Für die Anzahl der Außenelektronen",
+        "Für die Anzahl der Neutronen",
+        "Für die Größe des Kerns"
       ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „natrium“."
+      "tip": "Zeile ↔ Schalen"
     },
     {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Natrium</b>?",
+      "topic": "periode",
+      "level": "easy",
+      "q": "Wofür steht die <b>Hauptgruppe</b> (die Spalte)?",
       "opts": [
-        "Na",
-        "Nd",
-        "Nt",
-        "Nb"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>K</b>?",
-      "opts": [
-        "Kalium",
-        "Krypton",
-        "Antimon",
-        "Silber"
+        "Für die Anzahl der Außenelektronen",
+        "Für die Anzahl der Schalen",
+        "Für die Atommasse",
+        "Für die Anzahl der Neutronen"
       ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „kalium“."
+      "tip": "Spalte ↔ Außenelektronen"
     },
     {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Kalium</b>?",
+      "topic": "periode",
+      "level": "easy",
+      "q": "<span class=\"qz-fig\"><span class=\"qz-tile\"><small>11</small>Na</span></span>Das ist ein Kästchen aus dem Periodensystem. Wofür steht die <b>11</b>?",
       "opts": [
-        "K",
-        "Kr",
-        "Kl",
-        "Ka"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>S</b>?",
-      "opts": [
-        "Schwefel",
-        "Silicium",
-        "Strontium",
-        "Selen"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Schwefel</b>?",
-      "opts": [
-        "S",
-        "Se",
-        "Sl",
-        "Si"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Fe</b>?",
-      "opts": [
-        "Eisen",
-        "Fluor",
-        "Aluminium",
-        "Rubidium"
+        "Ordnungszahl: so viele Protonen und Elektronen",
+        "Atommasse des Atoms",
+        "Zahl der Außenelektronen",
+        "Nummer der Periode"
       ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „ferrum“."
+      "tip": "Lernkarte „Schalenmodell“"
     },
     {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Eisen</b>?",
-      "opts": [
-        "Fe",
-        "Er",
-        "En",
-        "Ei"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Cu</b>?",
-      "opts": [
-        "Kupfer",
-        "Caesium",
-        "Cer",
-        "Calcium"
-      ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „cuprum“."
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Kupfer</b>?",
-      "opts": [
-        "Cu",
-        "K",
-        "Ku",
-        "Kp"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Ag</b>?",
-      "opts": [
-        "Silber",
-        "Aluminium",
-        "Astat",
-        "Gold"
-      ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „argentum“."
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Silber</b>?",
-      "opts": [
-        "Ag",
-        "Sc",
-        "Sn",
-        "Sm"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Au</b>?",
-      "opts": [
-        "Gold",
-        "Aluminium",
-        "Silber",
-        "Arsen"
-      ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „aurum“."
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Gold</b>?",
-      "opts": [
-        "Au",
-        "Ge",
-        "Go",
-        "Ga"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Hg</b>?",
-      "opts": [
-        "Quecksilber",
-        "Helium",
-        "Wasserstoff",
-        "Holmium"
-      ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „hydrargyrum“."
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Quecksilber</b>?",
-      "opts": [
-        "Hg",
-        "Qr",
-        "Qe",
-        "Qu"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Pb</b>?",
-      "opts": [
-        "Blei",
-        "Promethium",
-        "Polonium",
-        "Praseodym"
-      ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „plumbum“."
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Blei</b>?",
-      "opts": [
-        "Pb",
-        "Be",
-        "Br",
-        "Ba"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Sn</b>?",
-      "opts": [
-        "Zinn",
-        "Silicium",
-        "Samarium",
-        "Antimon"
-      ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „stannum“."
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Zinn</b>?",
-      "opts": [
-        "Sn",
-        "Zn",
-        "Z",
-        "Zi"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Ti</b>?",
-      "opts": [
-        "Titan",
-        "Technetium",
-        "Tantal",
-        "Thulium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Titan</b>?",
-      "opts": [
-        "Ti",
-        "Tc",
-        "Tb",
-        "Te"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Cr</b>?",
-      "opts": [
-        "Chrom",
-        "Cobalt",
-        "Calcium",
-        "Chlor"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Chrom</b>?",
-      "opts": [
-        "Cr",
-        "Cu",
-        "Cs",
-        "Cd"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Co</b>?",
-      "opts": [
-        "Cobalt",
-        "Calcium",
-        "Kohlenstoff",
-        "Cadmium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Cobalt</b>?",
-      "opts": [
-        "Co",
-        "Cu",
-        "Cb",
-        "Cl"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Ba</b>?",
-      "opts": [
-        "Barium",
-        "Bismut",
-        "Bor",
-        "Beryllium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Barium</b>?",
-      "opts": [
-        "Ba",
-        "Br",
-        "B",
-        "Bm"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>Pt</b>?",
-      "opts": [
-        "Platin",
-        "Blei",
-        "Polonium",
-        "Palladium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Platin</b>?",
-      "opts": [
-        "Pt",
-        "Po",
-        "Pm",
-        "Pd"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Element hat das Symbol <b>U</b>?",
-      "opts": [
-        "Uran",
-        "Argon",
-        "Eisen",
-        "Brom"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "medium",
-      "q": "Welches Symbol hat <b>Uran</b>?",
-      "opts": [
-        "U",
-        "Un",
-        "Ua",
-        "Ur"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Sb</b>?",
-      "opts": [
-        "Antimon",
-        "Silicium",
-        "Schwefel",
-        "Selen"
-      ],
-      "tip": "Das Symbol kommt vom lateinischen Namen „stibium“."
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Antimon</b>?",
-      "opts": [
-        "Sb",
-        "Al",
-        "Ar",
-        "As"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>W</b>?",
-      "opts": [
-        "Wolfram",
-        "Yttrium",
-        "Kalium",
-        "Bor"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Wolfram</b>?",
-      "opts": [
-        "W",
-        "Wm",
-        "Wl",
-        "Wo"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Bi</b>?",
-      "opts": [
-        "Bismut",
-        "Brom",
-        "Bor",
-        "Barium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Bismut</b>?",
-      "opts": [
-        "Bi",
-        "B",
-        "Bt",
-        "Bs"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Cs</b>?",
-      "opts": [
-        "Caesium",
-        "Cer",
-        "Kupfer",
-        "Chrom"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Caesium</b>?",
-      "opts": [
-        "Cs",
-        "Cm",
-        "Cr",
-        "C"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Rb</b>?",
-      "opts": [
-        "Rubidium",
-        "Radon",
-        "Rhodium",
-        "Ruthenium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Rubidium</b>?",
-      "opts": [
-        "Rb",
-        "Rh",
-        "Rm",
-        "Ru"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Sr</b>?",
-      "opts": [
-        "Strontium",
-        "Samarium",
-        "Scandium",
-        "Selen"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Strontium</b>?",
-      "opts": [
-        "Sr",
-        "Se",
-        "Sb",
-        "Sn"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Se</b>?",
-      "opts": [
-        "Selen",
-        "Schwefel",
-        "Scandium",
-        "Silicium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Selen</b>?",
-      "opts": [
-        "Se",
-        "Sm",
-        "Sn",
-        "Sc"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>As</b>?",
-      "opts": [
-        "Arsen",
-        "Gold",
-        "Argon",
-        "Aluminium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Arsen</b>?",
-      "opts": [
-        "As",
-        "Ar",
-        "A",
-        "At"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Ga</b>?",
-      "opts": [
-        "Gallium",
-        "Gadolinium",
-        "Germanium",
-        "Eisen"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Gallium</b>?",
-      "opts": [
-        "Ga",
-        "Gd",
-        "Gm",
-        "Ge"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Ge</b>?",
-      "opts": [
-        "Germanium",
-        "Gallium",
-        "Gadolinium",
-        "Silicium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Germanium</b>?",
-      "opts": [
-        "Ge",
-        "Gd",
-        "Gr",
-        "G"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Cd</b>?",
-      "opts": [
-        "Cadmium",
-        "Kupfer",
-        "Chrom",
-        "Cobalt"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Cadmium</b>?",
-      "opts": [
-        "Cd",
-        "C",
-        "Ce",
-        "Co"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Pd</b>?",
-      "opts": [
-        "Palladium",
-        "Blei",
-        "Polonium",
-        "Platin"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Palladium</b>?",
-      "opts": [
-        "Pd",
-        "Po",
-        "Pl",
-        "Pb"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Ir</b>?",
-      "opts": [
-        "Iridium",
-        "Iod",
-        "Indium",
-        "Zink"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Iridium</b>?",
-      "opts": [
-        "Ir",
-        "I",
-        "Ii",
-        "In"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Os</b>?",
-      "opts": [
-        "Osmium",
-        "Sauerstoff",
-        "Phosphor",
-        "Lithium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Osmium</b>?",
-      "opts": [
-        "Os",
-        "O",
-        "Om"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Mo</b>?",
-      "opts": [
-        "Molybdän",
-        "Magnesium",
-        "Mangan",
-        "Helium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Molybdän</b>?",
-      "opts": [
-        "Mo",
-        "Mg",
-        "Ml",
-        "Mn"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>V</b>?",
-      "opts": [
-        "Vanadium",
-        "Palladium",
-        "Ruthenium",
-        "Indium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Vanadium</b>?",
-      "opts": [
-        "V",
-        "Va",
-        "Vm",
-        "Vn"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Sc</b>?",
-      "opts": [
-        "Scandium",
-        "Samarium",
-        "Zinn",
-        "Schwefel"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Scandium</b>?",
-      "opts": [
-        "Sc",
-        "Sb",
-        "Sa",
-        "S"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Te</b>?",
-      "opts": [
-        "Tellur",
-        "Titan",
-        "Technetium",
-        "Terbium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Tellur</b>?",
-      "opts": [
-        "Te",
-        "Ti",
-        "Tb",
-        "Tm"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Rn</b>?",
-      "opts": [
-        "Radon",
-        "Rhenium",
-        "Rubidium",
-        "Ruthenium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Radon</b>?",
-      "opts": [
-        "Rn",
-        "Rh",
-        "R",
-        "Ru"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Xe</b>?",
-      "opts": [
-        "Xenon",
-        "Bor",
-        "Calcium",
-        "Titan"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Xenon</b>?",
-      "opts": [
-        "Xe",
-        "X",
-        "Xn"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Kr</b>?",
-      "opts": [
-        "Krypton",
-        "Kalium",
-        "Zinn",
-        "Yttrium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Krypton</b>?",
-      "opts": [
-        "Kr",
-        "K",
-        "Kn",
-        "Ky"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Element hat das Symbol <b>Ra</b>?",
-      "opts": [
-        "Radium",
-        "Radon",
-        "Rhodium",
-        "Rhenium"
-      ]
-    },
-    {
-      "topic": "symbole",
-      "level": "hard",
-      "q": "Welches Symbol hat <b>Radium</b>?",
-      "opts": [
-        "Ra",
-        "Rb",
-        "Rm",
-        "Rh"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
+      "topic": "periode",
       "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Natrium (Na)</b>?",
+      "q": "Wonach sind die Elemente im Periodensystem der Reihe nach geordnet?",
       "opts": [
-        "Alkalimetall",
-        "Halbmetall",
-        "Halogen",
-        "Edelgas"
+        "Nach der Ordnungszahl",
+        "Nach dem Alphabet",
+        "Nach dem Jahr der Entdeckung",
+        "Nach der Farbe"
       ]
     },
     {
-      "topic": "stoffgruppen",
+      "topic": "schalen",
       "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Kalium (K)</b>?",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-57 -57 114 114\" style=\"height:150px\" aria-hidden=\"true\"><circle class=\"qz-ring\" r=\"20\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-20.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"20.0\" r=\"4\"/><circle class=\"qz-ring\" r=\"35\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"-35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-ring\" r=\"50\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-50.0\" r=\"4\"/><circle class=\"qz-core\" r=\"11\"/><text class=\"qz-z\">11+</text></svg></span>Was zeigen die Punkte auf den Ringen?",
       "opts": [
-        "Alkalimetall",
-        "Edelgas",
-        "Halogen",
-        "Übergangsmetall"
+        "Elektronen",
+        "Protonen",
+        "Neutronen",
+        "Atome"
       ]
     },
     {
-      "topic": "stoffgruppen",
+      "topic": "schalen",
       "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Lithium (Li)</b>?",
+      "q": "In welcher Reihenfolge werden die Schalen mit Elektronen gefüllt?",
       "opts": [
-        "Alkalimetall",
-        "Edelgas",
-        "Halogen",
-        "Halbmetall"
+        "Von innen nach außen",
+        "Von außen nach innen",
+        "Zufällig",
+        "Alle gleichzeitig"
       ]
     },
     {
-      "topic": "stoffgruppen",
+      "topic": "schalen",
       "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Magnesium (Mg)</b>?",
-      "opts": [
-        "Erdalkalimetall",
-        "Edelgas",
-        "Halbmetall",
-        "Alkalimetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Calcium (Ca)</b>?",
-      "opts": [
-        "Erdalkalimetall",
-        "Edelgas",
-        "Halbmetall",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Fluor (F)</b>?",
-      "opts": [
-        "Halogen",
-        "Erdalkalimetall",
-        "Alkalimetall",
-        "Edelgas"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Chlor (Cl)</b>?",
-      "opts": [
-        "Halogen",
-        "Halbmetall",
-        "Übergangsmetall",
-        "Edelgas"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Helium (He)</b>?",
-      "opts": [
-        "Edelgas",
-        "Halbmetall",
-        "Halogen",
-        "Alkalimetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Neon (Ne)</b>?",
-      "opts": [
-        "Edelgas",
-        "Erdalkalimetall",
-        "Alkalimetall",
-        "Halogen"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Argon (Ar)</b>?",
-      "opts": [
-        "Edelgas",
-        "Halbmetall",
-        "Alkalimetall",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Eisen (Fe)</b>?",
-      "opts": [
-        "Übergangsmetall",
-        "Alkalimetall",
-        "Edelgas",
-        "Halogen"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Zu welcher Stoffgruppe gehört <b>Kupfer (Cu)</b>?",
-      "opts": [
-        "Übergangsmetall",
-        "Halbmetall",
-        "Halogen",
-        "Edelgas"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Rubidium (Rb)</b>?",
-      "opts": [
-        "Alkalimetall",
-        "Edelgas",
-        "Halogen",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Beryllium (Be)</b>?",
-      "opts": [
-        "Erdalkalimetall",
-        "Halbmetall",
-        "Alkalimetall",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Strontium (Sr)</b>?",
-      "opts": [
-        "Erdalkalimetall",
-        "Edelgas",
-        "Halogen",
-        "Halbmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Brom (Br)</b>?",
-      "opts": [
-        "Halogen",
-        "Halbmetall",
-        "Edelgas",
-        "Alkalimetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Iod (I)</b>?",
-      "opts": [
-        "Halogen",
-        "Edelgas",
-        "Übergangsmetall",
-        "Halbmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Krypton (Kr)</b>?",
-      "opts": [
-        "Edelgas",
-        "Alkalimetall",
-        "Halogen",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Zink (Zn)</b>?",
-      "opts": [
-        "Übergangsmetall",
-        "Halogen",
-        "Halbmetall",
-        "Alkalimetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Chrom (Cr)</b>?",
-      "opts": [
-        "Übergangsmetall",
-        "Halbmetall",
-        "Erdalkalimetall",
-        "Halogen"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Sauerstoff (O)</b>?",
-      "opts": [
-        "Nichtmetall",
-        "Metall",
-        "Übergangsmetall",
-        "Halbmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Stickstoff (N)</b>?",
-      "opts": [
-        "Nichtmetall",
-        "Metall",
-        "Halogen",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Schwefel (S)</b>?",
-      "opts": [
-        "Nichtmetall",
-        "Edelgas",
-        "Metall",
-        "Halogen"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Zu welcher Stoffgruppe gehört <b>Phosphor (P)</b>?",
-      "opts": [
-        "Nichtmetall",
-        "Edelgas",
-        "Erdalkalimetall",
-        "Halbmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Aluminium (Al)</b>?",
-      "opts": [
-        "Metall",
-        "Alkalimetall",
-        "Edelgas",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Silicium (Si)</b>?",
-      "opts": [
-        "Halbmetall",
-        "Edelgas",
-        "Erdalkalimetall",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Bor (B)</b>?",
-      "opts": [
-        "Halbmetall",
-        "Erdalkalimetall",
-        "Übergangsmetall",
-        "Alkalimetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Germanium (Ge)</b>?",
-      "opts": [
-        "Halbmetall",
-        "Erdalkalimetall",
-        "Edelgas",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Arsen (As)</b>?",
-      "opts": [
-        "Halbmetall",
-        "Halogen",
-        "Erdalkalimetall",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Antimon (Sb)</b>?",
-      "opts": [
-        "Halbmetall",
-        "Alkalimetall",
-        "Übergangsmetall",
-        "Erdalkalimetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Gallium (Ga)</b>?",
-      "opts": [
-        "Metall",
-        "Übergangsmetall",
-        "Halogen",
-        "Alkalimetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Zinn (Sn)</b>?",
-      "opts": [
-        "Metall",
-        "Halogen",
-        "Erdalkalimetall",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Blei (Pb)</b>?",
-      "opts": [
-        "Metall",
-        "Halogen",
-        "Alkalimetall",
-        "Übergangsmetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Wasserstoff (H)</b>?",
-      "opts": [
-        "Nichtmetall",
-        "Übergangsmetall",
-        "Halbmetall",
-        "Edelgas"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Selen (Se)</b>?",
-      "opts": [
-        "Nichtmetall",
-        "Edelgas",
-        "Übergangsmetall",
-        "Halogen"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Zu welcher Stoffgruppe gehört <b>Tellur (Te)</b>?",
-      "opts": [
-        "Halbmetall",
-        "Alkalimetall",
-        "Übergangsmetall",
-        "Erdalkalimetall"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Edelgas</b>?",
-      "opts": [
-        "Helium",
-        "Chlor",
-        "Wasserstoff",
-        "Sauerstoff"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Edelgas</b>?",
-      "opts": [
-        "Neon",
-        "Wasserstoff",
-        "Kohlenstoff",
-        "Fluor"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Edelgas</b>?",
-      "opts": [
-        "Argon",
-        "Kohlenstoff",
-        "Stickstoff",
-        "Natrium"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Halogen</b>?",
-      "opts": [
-        "Fluor",
-        "Stickstoff",
-        "Sauerstoff",
-        "Kohlenstoff"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Halogen</b>?",
-      "opts": [
-        "Chlor",
-        "Neon",
-        "Schwefel",
-        "Natrium"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Halogen</b>?",
-      "opts": [
-        "Brom",
-        "Argon",
-        "Stickstoff",
-        "Natrium"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Alkalimetall</b>?",
-      "opts": [
-        "Natrium",
-        "Eisen",
-        "Kupfer",
-        "Zink"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Alkalimetall</b>?",
-      "opts": [
-        "Kalium",
-        "Aluminium",
-        "Eisen",
-        "Magnesium"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "easy",
-      "q": "Welches Element ist ein <b>Alkalimetall</b>?",
-      "opts": [
-        "Lithium",
-        "Kupfer",
-        "Calcium",
-        "Magnesium"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Welches Element ist ein <b>Erdalkalimetall</b>?",
-      "opts": [
-        "Magnesium",
-        "Zink",
-        "Eisen",
-        "Natrium"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Welches Element ist ein <b>Erdalkalimetall</b>?",
-      "opts": [
-        "Calcium",
-        "Zink",
-        "Kalium",
-        "Eisen"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Welches Element ist ein <b>Erdalkalimetall</b>?",
-      "opts": [
-        "Barium",
-        "Lithium",
-        "Zink",
-        "Eisen"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Welches Element ist ein <b>Halbmetall</b>?",
-      "opts": [
-        "Silicium",
-        "Phosphor",
-        "Zinn",
-        "Aluminium"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Welches Element ist ein <b>Halbmetall</b>?",
-      "opts": [
-        "Bor",
-        "Phosphor",
-        "Schwefel",
-        "Kohlenstoff"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "hard",
-      "q": "Welches Element ist ein <b>Halbmetall</b>?",
-      "opts": [
-        "Arsen",
-        "Magnesium",
-        "Schwefel",
-        "Kohlenstoff"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Welches Element ist ein <b>Übergangsmetall</b>?",
-      "opts": [
-        "Eisen",
-        "Aluminium",
-        "Blei",
-        "Calcium"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Welches Element ist ein <b>Übergangsmetall</b>?",
-      "opts": [
-        "Kupfer",
-        "Magnesium",
-        "Zinn",
-        "Blei"
-      ]
-    },
-    {
-      "topic": "stoffgruppen",
-      "level": "medium",
-      "q": "Welches Element ist ein <b>Übergangsmetall</b>?",
-      "opts": [
-        "Zink",
-        "Natrium",
-        "Calcium",
-        "Zinn"
-      ]
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Natrium (Na)?",
-      "opts": [
-        "1",
-        "4",
-        "2",
-        "8"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Magnesium (Mg)?",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-42 -42 84 84\" style=\"height:120px\" aria-hidden=\"true\"><circle class=\"qz-ring\" r=\"20\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-20.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"20.0\" r=\"4\"/><circle class=\"qz-ring\" r=\"35\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-35.0\" r=\"4\"/><circle class=\"qz-core\" r=\"11\"/><text class=\"qz-z\">3+</text></svg></span>Wie viele Schalen hat dieses Atom?",
       "opts": [
         "2",
-        "5",
-        "8",
-        "6"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Aluminium (Al)?",
-      "opts": [
         "3",
-        "8",
-        "4",
-        "7"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Kohlenstoff (C)?",
-      "opts": [
-        "4",
-        "2",
-        "5",
-        "6"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Stickstoff (N)?",
-      "opts": [
-        "5",
-        "2",
-        "6",
-        "8"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Sauerstoff (O)?",
-      "opts": [
-        "6",
-        "8",
-        "7",
-        "5"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Chlor (Cl)?",
-      "opts": [
-        "7",
-        "3",
-        "1",
-        "2"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Neon (Ne)?",
-      "opts": [
-        "8",
-        "3",
-        "1",
-        "6"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Kalium (K)?",
-      "opts": [
-        "1",
-        "8",
-        "5",
-        "7"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Schwefel (S)?",
-      "opts": [
-        "6",
-        "4",
-        "5",
-        "8"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Wie viele <b>Außenelektronen</b> hat Silicium (Si)?",
-      "opts": [
-        "4",
-        "5",
-        "7",
-        "1"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Wie viele <b>Außenelektronen</b> hat Phosphor (P)?",
-      "opts": [
-        "5",
-        "1",
-        "6",
-        "7"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Wie viele <b>Außenelektronen</b> hat Brom (Br)?",
-      "opts": [
-        "7",
-        "4",
-        "8",
-        "6"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Außenelektronen</b> hat Calcium (Ca)?",
-      "opts": [
-        "2",
-        "5",
-        "8",
-        "3"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Wie viele <b>Außenelektronen</b> hat Selen (Se)?",
-      "opts": [
-        "6",
-        "1",
-        "4",
-        "7"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Wie viele <b>Außenelektronen</b> hat Gallium (Ga)?",
-      "opts": [
-        "3",
-        "5",
-        "2",
-        "6"
-      ],
-      "tip": "Die Hauptgruppe verrät es."
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Wie viele Außenelektronen hat ein Atom der <b>1. Hauptgruppe</b>?",
-      "opts": [
-        "1",
-        "8",
-        "2",
-        "3"
-      ]
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Wie viele Außenelektronen hat ein Atom der <b>2. Hauptgruppe</b>?",
-      "opts": [
-        "2",
-        "7",
-        "3",
-        "5"
-      ]
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Wie viele Außenelektronen hat ein Atom der <b>3. Hauptgruppe</b>?",
-      "opts": [
-        "3",
-        "6",
         "1",
         "4"
       ]
     },
     {
-      "topic": "atombau",
+      "topic": "lewis",
       "level": "easy",
-      "q": "Wie viele Außenelektronen hat ein Atom der <b>4. Hauptgruppe</b>?",
+      "q": "Was zeigt die <b>Lewis-Schreibweise</b> als Punkte rund um das Symbol?",
       "opts": [
-        "4",
-        "6",
+        "Nur die Außenelektronen",
+        "Alle Elektronen",
+        "Die Protonen",
+        "Die Schalen"
+      ]
+    },
+    {
+      "topic": "lewis",
+      "level": "easy",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-34 -34 68 68\" style=\"height:110px\" aria-hidden=\"true\"><text class=\"qz-sym\">N</text><circle class=\"qz-ld\" cx=\"-5\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"5\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"22\" cy=\"0\" r=\"3\"/><circle class=\"qz-ld\" cx=\"0\" cy=\"22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"-22\" cy=\"0\" r=\"3\"/></svg></span>Wie viele Außenelektronen hat dieses Atom?",
+      "opts": [
+        "5",
         "3",
-        "5"
-      ]
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Wie viele Außenelektronen hat ein Atom der <b>5. Hauptgruppe</b>?",
-      "opts": [
-        "5",
-        "8",
-        "4",
-        "1"
-      ]
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Wie viele Außenelektronen hat ein Atom der <b>6. Hauptgruppe</b>?",
-      "opts": [
-        "6",
-        "1",
-        "2",
-        "8"
-      ]
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Wie viele Außenelektronen hat ein Atom der <b>7. Hauptgruppe</b>?",
-      "opts": [
         "7",
-        "5",
-        "1",
-        "6"
-      ]
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Wie viele Außenelektronen hat ein Atom der <b>8. Hauptgruppe</b>?",
-      "opts": [
-        "8",
-        "4",
-        "1",
         "2"
-      ]
+      ],
+      "tip": "Zähle alle Punkte."
     },
     {
-      "topic": "atombau",
+      "topic": "oktett",
       "level": "easy",
-      "q": "Welches Element hat die <b>Ordnungszahl 1</b>?",
+      "q": "Was besagt die <b>Oktettregel</b>?",
       "opts": [
-        "Wasserstoff (H)",
-        "Beryllium (Be)",
-        "Lithium (Li)",
-        "Helium (He)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
+        "Atome wollen außen 8 Elektronen haben",
+        "Atome haben immer 8 Schalen",
+        "Jedes Atom hat 8 Protonen",
+        "Atome binden immer 8 Partner"
+      ]
     },
     {
-      "topic": "atombau",
+      "topic": "oktett",
       "level": "easy",
-      "q": "Welches Element hat die <b>Ordnungszahl 2</b>?",
+      "q": "Warum reagieren <b>Edelgase</b> wie Neon kaum?",
       "opts": [
-        "Helium (He)",
-        "Lithium (Li)",
-        "Beryllium (Be)",
-        "Bor (B)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Welches Element hat die <b>Ordnungszahl 6</b>?",
-      "opts": [
-        "Kohlenstoff (C)",
-        "Stickstoff (N)",
-        "Lithium (Li)",
-        "Fluor (F)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Welches Element hat die <b>Ordnungszahl 7</b>?",
-      "opts": [
-        "Stickstoff (N)",
-        "Fluor (F)",
-        "Bor (B)",
-        "Sauerstoff (O)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "easy",
-      "q": "Welches Element hat die <b>Ordnungszahl 8</b>?",
-      "opts": [
-        "Sauerstoff (O)",
-        "Bor (B)",
-        "Kohlenstoff (C)",
-        "Stickstoff (N)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Welches Element hat die <b>Ordnungszahl 10</b>?",
-      "opts": [
-        "Neon (Ne)",
-        "Fluor (F)",
-        "Sauerstoff (O)",
-        "Stickstoff (N)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Welches Element hat die <b>Ordnungszahl 11</b>?",
-      "opts": [
-        "Natrium (Na)",
-        "Fluor (F)",
-        "Aluminium (Al)",
-        "Neon (Ne)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Welches Element hat die <b>Ordnungszahl 12</b>?",
-      "opts": [
-        "Magnesium (Mg)",
-        "Silicium (Si)",
-        "Natrium (Na)",
-        "Fluor (F)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Welches Element hat die <b>Ordnungszahl 13</b>?",
-      "opts": [
-        "Aluminium (Al)",
-        "Magnesium (Mg)",
-        "Silicium (Si)",
-        "Schwefel (S)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Welches Element hat die <b>Ordnungszahl 17</b>?",
-      "opts": [
-        "Chlor (Cl)",
-        "Calcium (Ca)",
-        "Schwefel (S)",
-        "Argon (Ar)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Welches Element hat die <b>Ordnungszahl 20</b>?",
-      "opts": [
-        "Calcium (Ca)",
-        "Titan (Ti)",
-        "Scandium (Sc)",
-        "Chlor (Cl)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Welches Element hat die <b>Ordnungszahl 26</b>?",
-      "opts": [
-        "Eisen (Fe)",
-        "Mangan (Mn)",
-        "Kupfer (Cu)",
-        "Chrom (Cr)"
-      ],
-      "tip": "Ordnungszahl = Anzahl der Protonen."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Protonen</b> hat ein Sauerstoff-Atom (O)?",
-      "opts": [
-        "8",
-        "11",
-        "12",
-        "7"
-      ],
-      "tip": "Schau auf die Ordnungszahl."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Protonen</b> hat ein Natrium-Atom (Na)?",
-      "opts": [
-        "11",
-        "12",
-        "9",
-        "8"
-      ],
-      "tip": "Schau auf die Ordnungszahl."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Protonen</b> hat ein Chlor-Atom (Cl)?",
-      "opts": [
-        "17",
-        "15",
-        "13",
-        "14"
-      ],
-      "tip": "Schau auf die Ordnungszahl."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Protonen</b> hat ein Kohlenstoff-Atom (C)?",
-      "opts": [
-        "6",
-        "8",
-        "5",
-        "10"
-      ],
-      "tip": "Schau auf die Ordnungszahl."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Protonen</b> hat ein Magnesium-Atom (Mg)?",
-      "opts": [
-        "12",
-        "16",
-        "14",
-        "13"
-      ],
-      "tip": "Schau auf die Ordnungszahl."
-    },
-    {
-      "topic": "atombau",
-      "level": "medium",
-      "q": "Wie viele <b>Protonen</b> hat ein Stickstoff-Atom (N)?",
-      "opts": [
-        "7",
-        "5",
-        "11",
-        "10"
-      ],
-      "tip": "Schau auf die Ordnungszahl."
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Natrium (Na)?",
-      "opts": [
-        "Na⁺",
-        "Na³⁺",
-        "Na²⁻",
-        "Na⁻"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Kalium (K)?",
-      "opts": [
-        "K⁺",
-        "K³⁻",
-        "K²⁺",
-        "K⁻"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Lithium (Li)?",
-      "opts": [
-        "Li⁺",
-        "Li⁻",
-        "Li²⁺",
-        "Li³⁻"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Magnesium (Mg)?",
-      "opts": [
-        "Mg²⁺",
-        "Mg⁺",
-        "Mg²⁻",
-        "Mg⁻"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Calcium (Ca)?",
-      "opts": [
-        "Ca²⁺",
-        "Ca⁻",
-        "Ca⁺",
-        "Ca³⁺"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Aluminium (Al)?",
-      "opts": [
-        "Al³⁺",
-        "Al²⁺",
-        "Al²⁻",
-        "Al³⁻"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Chlor (Cl)?",
-      "opts": [
-        "Cl⁻",
-        "Cl²⁺",
-        "Cl³⁻",
-        "Cl³⁺"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Fluor (F)?",
-      "opts": [
-        "F⁻",
-        "F³⁻",
-        "F²⁻",
-        "F²⁺"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Brom (Br)?",
-      "opts": [
-        "Br⁻",
-        "Br²⁻",
-        "Br²⁺",
-        "Br⁺"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Sauerstoff (O)?",
-      "opts": [
-        "O²⁻",
-        "O⁺",
-        "O²⁺",
-        "O⁻"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Schwefel (S)?",
-      "opts": [
-        "S²⁻",
-        "S⁺",
-        "S³⁻",
-        "S⁻"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "atombau",
-      "level": "hard",
-      "q": "Welches <b>Ion</b> bildet Stickstoff (N)?",
-      "opts": [
-        "N³⁻",
-        "N⁺",
-        "N⁻",
-        "N²⁻"
-      ],
-      "tip": "Wie viele Elektronen fehlen oder sind zu viel bis zum Oktett?"
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Sauerstoff",
-        "Natrium",
-        "Silber",
-        "Aluminium"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Stickstoff",
-        "Calcium",
-        "Eisen",
-        "Kupfer"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Schwefel",
-        "Eisen",
-        "Silber",
-        "Aluminium"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Phosphor",
-        "Aluminium",
-        "Eisen",
-        "Silber"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Kohlenstoff",
-        "Magnesium",
-        "Calcium",
-        "Nickel"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Chlor",
-        "Eisen",
-        "Magnesium",
-        "Natrium"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Fluor",
-        "Kalium",
-        "Eisen",
-        "Kupfer"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Brom",
-        "Nickel",
-        "Calcium",
-        "Kalium"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Iod",
-        "Aluminium",
-        "Natrium",
-        "Nickel"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches dieser Elemente ist ein <b>Nichtmetall</b>?",
-      "opts": [
-        "Neon",
-        "Natrium",
-        "Aluminium",
-        "Calcium"
-      ],
-      "tip": "Nichtmetalle stehen rechts oben im Periodensystem."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Welches dieser Elemente ist ein <b>Metall</b>?",
-      "opts": [
-        "Natrium",
-        "Kohlenstoff",
-        "Phosphor",
-        "Neon"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Welches dieser Elemente ist ein <b>Metall</b>?",
-      "opts": [
-        "Magnesium",
-        "Chlor",
-        "Iod",
-        "Schwefel"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Welches dieser Elemente ist ein <b>Metall</b>?",
-      "opts": [
-        "Aluminium",
-        "Kohlenstoff",
-        "Selen",
-        "Chlor"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Welches dieser Elemente ist ein <b>Metall</b>?",
-      "opts": [
-        "Eisen",
-        "Iod",
-        "Phosphor",
-        "Schwefel"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Welches dieser Elemente ist ein <b>Metall</b>?",
-      "opts": [
-        "Kupfer",
-        "Helium",
-        "Phosphor",
-        "Fluor"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Welches dieser Elemente ist ein <b>Metall</b>?",
-      "opts": [
-        "Zink",
-        "Sauerstoff",
-        "Chlor",
-        "Fluor"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Welches dieser Elemente ist ein <b>Metall</b>?",
-      "opts": [
-        "Kalium",
-        "Schwefel",
-        "Helium",
-        "Kohlenstoff"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Welches dieser Elemente ist ein <b>Metall</b>?",
-      "opts": [
-        "Calcium",
-        "Phosphor",
-        "Helium",
-        "Iod"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Was reagiert <b>heftiger</b> mit Wasser: Lithium oder Natrium?",
-      "opts": [
-        "Natrium",
-        "Lithium"
-      ],
-      "tip": "Bei den Alkalimetallen nimmt die Reaktivität nach unten zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Was reagiert <b>heftiger</b> mit Wasser: Natrium oder Kalium?",
-      "opts": [
-        "Kalium",
-        "Natrium"
-      ],
-      "tip": "Bei den Alkalimetallen nimmt die Reaktivität nach unten zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Was reagiert <b>heftiger</b> mit Wasser: Lithium oder Kalium?",
-      "opts": [
-        "Kalium",
-        "Lithium"
-      ],
-      "tip": "Bei den Alkalimetallen nimmt die Reaktivität nach unten zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Was reagiert <b>heftiger</b> mit Wasser: Kalium oder Rubidium?",
-      "opts": [
-        "Rubidium",
-        "Kalium"
-      ],
-      "tip": "Bei den Alkalimetallen nimmt die Reaktivität nach unten zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Was reagiert <b>heftiger</b> mit Wasser: Natrium oder Caesium?",
-      "opts": [
-        "Caesium",
-        "Natrium"
-      ],
-      "tip": "Bei den Alkalimetallen nimmt die Reaktivität nach unten zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Halogen ist <b>reaktionsfreudiger</b>: Chlor oder Fluor?",
-      "opts": [
-        "Fluor",
-        "Chlor"
-      ],
-      "tip": "Bei den Halogenen nimmt die Reaktivität nach oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Halogen ist <b>reaktionsfreudiger</b>: Brom oder Chlor?",
-      "opts": [
-        "Chlor",
-        "Brom"
-      ],
-      "tip": "Bei den Halogenen nimmt die Reaktivität nach oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Halogen ist <b>reaktionsfreudiger</b>: Iod oder Brom?",
-      "opts": [
-        "Brom",
-        "Iod"
-      ],
-      "tip": "Bei den Halogenen nimmt die Reaktivität nach oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Halogen ist <b>reaktionsfreudiger</b>: Iod oder Fluor?",
-      "opts": [
-        "Fluor",
-        "Iod"
-      ],
-      "tip": "Bei den Halogenen nimmt die Reaktivität nach oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Element hat die <b>höhere Elektronegativität</b>: Natrium oder Chlor?",
-      "opts": [
-        "Chlor",
-        "Natrium"
-      ],
-      "tip": "Die Elektronegativität nimmt nach rechts oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Element hat die <b>höhere Elektronegativität</b>: Kohlenstoff oder Sauerstoff?",
-      "opts": [
-        "Sauerstoff",
-        "Kohlenstoff"
-      ],
-      "tip": "Die Elektronegativität nimmt nach rechts oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Element hat die <b>höhere Elektronegativität</b>: Wasserstoff oder Fluor?",
-      "opts": [
-        "Fluor",
-        "Wasserstoff"
-      ],
-      "tip": "Die Elektronegativität nimmt nach rechts oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Element hat die <b>höhere Elektronegativität</b>: Magnesium oder Stickstoff?",
-      "opts": [
-        "Stickstoff",
-        "Magnesium"
-      ],
-      "tip": "Die Elektronegativität nimmt nach rechts oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Element hat die <b>höhere Elektronegativität</b>: Schwefel oder Chlor?",
-      "opts": [
-        "Chlor",
-        "Schwefel"
-      ],
-      "tip": "Die Elektronegativität nimmt nach rechts oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Element hat die <b>höhere Elektronegativität</b>: Kalium oder Brom?",
-      "opts": [
-        "Brom",
-        "Kalium"
-      ],
-      "tip": "Die Elektronegativität nimmt nach rechts oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Element hat die <b>höhere Elektronegativität</b>: Kohlenstoff oder Stickstoff?",
-      "opts": [
-        "Stickstoff",
-        "Kohlenstoff"
-      ],
-      "tip": "Die Elektronegativität nimmt nach rechts oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Element hat die <b>höhere Elektronegativität</b>: Lithium oder Sauerstoff?",
-      "opts": [
-        "Sauerstoff",
-        "Lithium"
-      ],
-      "tip": "Die Elektronegativität nimmt nach rechts oben zu."
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Metall ist bei Raumtemperatur <b>flüssig</b>?",
-      "opts": [
-        "Quecksilber",
-        "Gallium",
-        "Natrium",
-        "Blei"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "hard",
-      "q": "Welches Nichtmetall ist bei Raumtemperatur <b>flüssig</b>?",
-      "opts": [
-        "Brom",
-        "Iod",
-        "Chlor",
-        "Schwefel"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches Element ist bei Raumtemperatur ein <b>Gas</b>?",
-      "opts": [
-        "Sauerstoff",
-        "Schwefel",
-        "Eisen",
-        "Magnesium"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches Element ist bei Raumtemperatur ein <b>Gas</b>?",
-      "opts": [
-        "Stickstoff",
-        "Phosphor",
-        "Aluminium",
-        "Silicium"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches Element ist bei Raumtemperatur ein <b>Gas</b>?",
-      "opts": [
-        "Chlor",
-        "Iod",
-        "Silicium",
-        "Schwefel"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches Element ist bei Raumtemperatur ein <b>Gas</b>?",
-      "opts": [
-        "Neon",
-        "Kohlenstoff",
-        "Iod",
-        "Schwefel"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches Element ist bei Raumtemperatur ein <b>Gas</b>?",
-      "opts": [
-        "Wasserstoff",
-        "Eisen",
-        "Kupfer",
-        "Schwefel"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches Element ist bei Raumtemperatur ein <b>Gas</b>?",
-      "opts": [
-        "Helium",
-        "Natrium",
-        "Magnesium",
-        "Iod"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches Element ist bei Raumtemperatur ein <b>Gas</b>?",
-      "opts": [
-        "Fluor",
-        "Kohlenstoff",
-        "Magnesium",
-        "Schwefel"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welches Element ist bei Raumtemperatur ein <b>Gas</b>?",
-      "opts": [
-        "Argon",
-        "Eisen",
-        "Magnesium",
-        "Natrium"
-      ]
-    },
-    {
-      "topic": "eigenschaften",
-      "level": "easy",
-      "q": "Warum reagieren <b>Edelgase</b> kaum?",
-      "opts": [
-        "Ihre äußere Schale ist voll besetzt",
-        "Sie sind sehr schwer",
+        "Sie haben außen schon 8 Elektronen",
         "Sie haben keine Elektronen",
+        "Sie sind zu schwer",
         "Sie sind Metalle"
       ]
     },
     {
-      "topic": "eigenschaften",
+      "topic": "oktett",
       "level": "easy",
-      "q": "Was haben Elemente einer <b>Hauptgruppe</b> gemeinsam?",
+      "q": "Was machen <b>Metalle</b> wie Natrium, um außen 8 zu haben?",
       "opts": [
-        "Gleich viele Außenelektronen und ähnliche Eigenschaften",
-        "Die gleiche Atommasse",
-        "Gleich viele Protonen",
-        "Die gleiche Farbe"
+        "Sie geben Elektronen ab",
+        "Sie nehmen Elektronen auf",
+        "Sie bauen eine Schale dazu",
+        "Sie geben Protonen ab"
       ]
     },
     {
-      "topic": "eigenschaften",
-      "level": "medium",
-      "q": "Welche Eigenschaft haben <b>Metalle</b>?",
-      "opts": [
-        "Sie leiten elektrischen Strom",
-        "Sie sind meist gasförmig",
-        "Sie sind spröde und matt",
-        "Sie leiten keine Wärme"
-      ]
-    },
-    {
-      "topic": "begriffe",
+      "topic": "oktett",
       "level": "easy",
-      "q": "Was zeigt die <b>Lewis-Schreibweise</b>?",
+      "q": "Was machen zwei <b>Nichtmetalle</b>, um beide auf 8 zu kommen?",
       "opts": [
-        "Die Valenzelektronen als Punkte",
-        "Die Protonen im Kern",
-        "Die Anzahl der Schalen",
-        "Die Atommasse"
+        "Sie teilen sich Elektronen",
+        "Beide geben Elektronen ab",
+        "Sie werden zu Metallen",
+        "Gar nichts"
       ]
     },
     {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Wie wird in der <b>Valenzstrich-Formel</b> ein Elektronenpaar dargestellt?",
-      "opts": [
-        "Als Strich",
-        "Als einzelner Punkt",
-        "Als Kreis",
-        "Als Pfeil"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Wofür steht die <b>Periode</b> (Zeile im PSE)?",
-      "opts": [
-        "Anzahl der Elektronenschalen",
-        "Anzahl der Außenelektronen",
-        "Anzahl der Protonen",
-        "Atommasse"
-      ]
-    },
-    {
-      "topic": "begriffe",
+      "topic": "oktett",
       "level": "easy",
-      "q": "Wofür steht die <b>Hauptgruppe</b> (Spalte im PSE)?",
+      "q": "Wie viele Außenelektronen reichen <b>Wasserstoff</b>?",
       "opts": [
-        "Anzahl der Außenelektronen",
-        "Anzahl der Elektronenschalen",
-        "Anzahl der Neutronen",
-        "Ladungszahl"
+        "2, wie Helium",
+        "8, wie Neon",
+        "1",
+        "4"
       ]
     },
     {
-      "topic": "begriffe",
-      "level": "easy",
-      "q": "Was besagt die <b>Oktettregel</b>?",
-      "opts": [
-        "Atome streben 8 Außenelektronen an",
-        "Atome streben 2 Außenelektronen an",
-        "Atome haben immer 8 Protonen",
-        "Atome bilden immer 8 Bindungen"
-      ]
-    },
-    {
-      "topic": "begriffe",
+      "topic": "periode",
       "level": "medium",
-      "q": "Was ist die <b>Ordnungszahl</b> eines Elements?",
+      "q": "<span class=\"qz-fig\"><span class=\"qz-tile\"><small>17</small>Cl</span></span>Chlor steht in <b>Hauptgruppe VII</b>. Was verrät dir das?",
       "opts": [
-        "Die Anzahl der Protonen im Kern",
-        "Die Atommasse",
-        "Die Anzahl der Neutronen",
-        "Die Anzahl der Elektronen in der Hülle"
+        "Chlor hat 7 Außenelektronen",
+        "Chlor hat 7 Schalen",
+        "Chlor hat 7 Protonen",
+        "Chlor bildet 7 Bindungen"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "periode",
+      "level": "medium",
+      "q": "Kalium steht in <b>Periode 4</b> und <b>Hauptgruppe I</b>. Welche Aussage stimmt?",
+      "opts": [
+        "4 Schalen, 1 Außenelektron",
+        "1 Schale, 4 Außenelektronen",
+        "4 Schalen, 4 Außenelektronen",
+        "1 Schale, 1 Außenelektron"
+      ]
+    },
+    {
+      "topic": "periode",
+      "level": "medium",
+      "q": "Warum haben Elemente <b>einer Hauptgruppe</b> ähnliche Eigenschaften?",
+      "opts": [
+        "Sie haben gleich viele Außenelektronen",
+        "Sie haben gleich viele Schalen",
+        "Sie haben die gleiche Atommasse",
+        "Sie haben die gleiche Farbe"
+      ]
+    },
+    {
+      "topic": "periode",
+      "level": "medium",
+      "q": "Was haben alle Elemente <b>einer Periode</b> gemeinsam?",
+      "opts": [
+        "Gleich viele Schalen",
+        "Gleich viele Außenelektronen",
+        "Gleiche Eigenschaften",
+        "Die gleiche Ordnungszahl"
+      ]
+    },
+    {
+      "topic": "periode",
+      "level": "medium",
+      "q": "<span class=\"qz-fig\"><span class=\"qz-tile\"><small>8</small>O</span></span>Sauerstoff hat die <b>Ordnungszahl 8</b>. Wie viele Elektronen hat ein Sauerstoff-Atom?",
+      "opts": [
+        "8",
+        "6",
+        "2",
+        "16"
+      ],
+      "tip": "Ordnungszahl = Zahl der Elektronen"
+    },
+    {
+      "topic": "schalen",
+      "level": "medium",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-57 -57 114 114\" style=\"height:150px\" aria-hidden=\"true\"><circle class=\"qz-ring\" r=\"20\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-20.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"20.0\" r=\"4\"/><circle class=\"qz-ring\" r=\"35\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"-35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-ring\" r=\"50\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-50.0\" r=\"4\"/><circle class=\"qz-core\" r=\"11\"/><text class=\"qz-z\">11+</text></svg></span>Natrium hat 11 Elektronen. Warum sitzt eins <b>allein</b> auf der 3. Schale?",
+      "opts": [
+        "Die 1. und 2. Schale sind mit 2 und 8 schon voll",
+        "Die 3. Schale ist die größte",
+        "Elektronen mögen keine Nachbarn",
+        "Weil Natrium ein Metall ist"
+      ]
+    },
+    {
+      "topic": "schalen",
+      "level": "medium",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-57 -57 114 114\" style=\"height:150px\" aria-hidden=\"true\"><circle class=\"qz-ring\" r=\"20\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-20.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"20.0\" r=\"4\"/><circle class=\"qz-ring\" r=\"35\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"-35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-ring\" r=\"50\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-50.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"39.1\" cy=\"-31.2\" r=\"4\"/><circle class=\"qz-e\" cx=\"48.7\" cy=\"11.1\" r=\"4\"/><circle class=\"qz-e\" cx=\"21.7\" cy=\"45.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-21.7\" cy=\"45.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-48.7\" cy=\"11.1\" r=\"4\"/><circle class=\"qz-e\" cx=\"-39.1\" cy=\"-31.2\" r=\"4\"/><circle class=\"qz-core\" r=\"11\"/></svg></span>Zu welchem Element passt dieses Schalenmodell?",
+      "opts": [
+        "Chlor (17)",
+        "Natrium (11)",
+        "Argon (18)",
+        "Fluor (9)"
+      ],
+      "tip": "Zähle alle Elektronen: das ist die Ordnungszahl."
+    },
+    {
+      "topic": "schalen",
+      "level": "medium",
+      "q": "Woran liest du ab, wie viele Elektronen ein Atom hat?",
+      "opts": [
+        "An der Ordnungszahl",
+        "An der Atommasse",
+        "An der Periode",
+        "An der Elektronegativität"
+      ]
+    },
+    {
+      "topic": "schalen",
+      "level": "medium",
+      "q": "Warum hat Natrium (11) eine Schale <b>mehr</b> als Neon (10)?",
+      "opts": [
+        "Bei Neon ist die 2. Schale voll, das 11. Elektron braucht eine neue",
+        "Natrium ist schwerer",
+        "Natrium ist ein Metall",
+        "Neon ist ein Gas"
+      ]
+    },
+    {
+      "topic": "lewis",
+      "level": "medium",
+      "q": "In der Lewis-Schreibweise: Was bedeutet ein <b>einzelner</b> Punkt?",
+      "opts": [
+        "Hier kann eine Bindung entstehen",
+        "Ein Elektron, das gleich wegfliegt",
+        "Ein Proton",
+        "Eine volle Schale"
+      ]
+    },
+    {
+      "topic": "lewis",
+      "level": "medium",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-34 -34 68 68\" style=\"height:110px\" aria-hidden=\"true\"><text class=\"qz-sym\">O</text><circle class=\"qz-ld\" cx=\"-5\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"5\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"22\" cy=\"-5\" r=\"3\"/><circle class=\"qz-ld\" cx=\"22\" cy=\"5\" r=\"3\"/><circle class=\"qz-ld\" cx=\"0\" cy=\"22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"-22\" cy=\"0\" r=\"3\"/></svg></span>Wie viele Bindungen kann dieses Atom eingehen?",
+      "opts": [
+        "2",
+        "6",
+        "4",
+        "1"
+      ],
+      "tip": "Zähle die einzelnen Punkte."
+    },
+    {
+      "topic": "lewis",
+      "level": "medium",
+      "q": "In Cl₂ teilen sich die Atome ein Elektronenpaar. Wie schreibt man das?",
+      "opts": [
+        "Cl–Cl",
+        "Cl=Cl",
+        "Cl≡Cl",
+        "Cl·Cl"
+      ],
+      "tip": "Ein Paar = ein Strich"
+    },
+    {
+      "topic": "oktett",
+      "level": "medium",
+      "q": "Chlor hat 7 Außenelektronen. Wie kommt es am einfachsten auf 8?",
+      "opts": [
+        "Es nimmt 1 Elektron auf",
+        "Es gibt 7 Elektronen ab",
+        "Es bekommt eine neue Schale",
+        "Es gibt 1 Proton ab"
+      ]
+    },
+    {
+      "topic": "oktett",
+      "level": "medium",
+      "q": "Was entsteht, wenn Natrium sein Außenelektron abgibt?",
+      "opts": [
+        "Na⁺",
+        "Na⁻",
+        "Na₂",
+        "Neon"
+      ],
+      "tip": "Elektronen sind negativ."
+    },
+    {
+      "topic": "oktett",
+      "level": "medium",
+      "q": "Zwei Chlor-Atome wollen beide 8. Was machen sie?",
+      "opts": [
+        "Sie teilen sich ein Elektronenpaar",
+        "Eines gibt dem anderen 7 Elektronen",
+        "Sie stoßen sich ab",
+        "Sie werden zu Argon"
+      ]
+    },
+    {
+      "topic": "schalen",
       "level": "hard",
-      "q": "Was gibt die <b>Atommasse</b> an?",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-57 -57 114 114\" style=\"height:150px\" aria-hidden=\"true\"><circle class=\"qz-ring\" r=\"20\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-20.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"20.0\" r=\"4\"/><circle class=\"qz-ring\" r=\"35\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"-35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-ring\" r=\"50\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-50.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"47.6\" cy=\"-15.5\" r=\"4\"/><circle class=\"qz-e\" cx=\"29.4\" cy=\"40.5\" r=\"4\"/><circle class=\"qz-e\" cx=\"-29.4\" cy=\"40.5\" r=\"4\"/><circle class=\"qz-e\" cx=\"-47.6\" cy=\"-15.5\" r=\"4\"/><circle class=\"qz-core\" r=\"11\"/><text class=\"qz-z\">15+</text></svg></span>Wie viele Elektronen liegen auf der <b>innersten</b> Schale?",
       "opts": [
-        "Die durchschnittliche Masse eines Atoms in u",
-        "Die Anzahl der Protonen",
-        "Die Anzahl der Neutronen",
-        "Die Dichte des Elements"
+        "2",
+        "8",
+        "5",
+        "15"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "schalen",
       "level": "hard",
-      "q": "Was ist <b>Elektronegativität</b>?",
+      "q": "Magnesium hat die Ordnungszahl 12. Wie viele Elektronen liegen auf der <b>innersten</b> Schale?",
       "opts": [
-        "Die Fähigkeit eines Atoms, Bindungselektronen anzuziehen",
-        "Die Anzahl der Außenelektronen",
-        "Die Ladung des Atoms",
-        "Die Bindungsenergie"
-      ]
+        "2",
+        "8",
+        "12",
+        "4"
+      ],
+      "tip": "Die 1. Schale fasst höchstens 2."
     },
     {
-      "topic": "begriffe",
+      "topic": "schalen",
       "level": "hard",
-      "q": "Welches Element hat die <b>höchste Elektronegativität</b>?",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-42 -42 84 84\" style=\"height:120px\" aria-hidden=\"true\"><circle class=\"qz-ring\" r=\"20\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-20.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"20.0\" r=\"4\"/><circle class=\"qz-ring\" r=\"35\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"-35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-core\" r=\"11\"/><text class=\"qz-z\">10+</text></svg></span>Warum reagiert dieses Atom kaum?",
       "opts": [
-        "Fluor (F)",
-        "Sauerstoff (O)",
-        "Stickstoff (N)",
-        "Chlor (Cl)"
+        "Seine Außenschale ist voll",
+        "Es hat zu wenige Elektronen",
+        "Es hat nur 2 Schalen",
+        "Sein Kern ist zu klein"
       ]
     },
     {
-      "topic": "begriffe",
-      "level": "easy",
-      "q": "Wie heißen die <b>Spalten</b> im Periodensystem?",
-      "opts": [
-        "Gruppen",
-        "Perioden",
-        "Schalen",
-        "Reihen"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "easy",
-      "q": "Wonach sind die Elemente im Periodensystem <b>geordnet</b>?",
-      "opts": [
-        "Nach der Ordnungszahl",
-        "Nach dem Alphabet",
-        "Nach der Farbe",
-        "Nach dem Entdeckungsjahr"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Was ist ein <b>Ion</b>?",
-      "opts": [
-        "Ein geladenes Teilchen",
-        "Ein neutrales Atom",
-        "Ein Molekül aus zwei Atomen",
-        "Ein Elektronenpaar"
-      ]
-    },
-    {
-      "topic": "begriffe",
-      "level": "medium",
-      "q": "Was ist die <b>Edelgaskonfiguration</b>?",
-      "opts": [
-        "Eine voll besetzte äußere Schale",
-        "Ein Atom ohne Elektronen",
-        "Eine Bindung zwischen Edelgasen",
-        "Eine leere äußere Schale"
-      ]
-    },
-    {
-      "topic": "begriffe",
+      "topic": "schalen",
       "level": "hard",
-      "q": "Was sind <b>Isotope</b>?",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-72 -72 144 144\" style=\"height:150px\" aria-hidden=\"true\"><circle class=\"qz-ring\" r=\"20\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-20.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"20.0\" r=\"4\"/><circle class=\"qz-ring\" r=\"35\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"35.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"24.7\" r=\"4\"/><circle class=\"qz-e\" cx=\"-35.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-24.7\" cy=\"-24.7\" r=\"4\"/><circle class=\"qz-ring\" r=\"50\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-50.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"35.4\" cy=\"-35.4\" r=\"4\"/><circle class=\"qz-e\" cx=\"50.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"35.4\" cy=\"35.4\" r=\"4\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"50.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-35.4\" cy=\"35.4\" r=\"4\"/><circle class=\"qz-e\" cx=\"-50.0\" cy=\"0.0\" r=\"4\"/><circle class=\"qz-e\" cx=\"-35.4\" cy=\"-35.4\" r=\"4\"/><circle class=\"qz-ring\" r=\"65\"/><circle class=\"qz-e\" cx=\"0.0\" cy=\"-65.0\" r=\"4\"/><circle class=\"qz-core\" r=\"11\"/><text class=\"qz-z\">19+</text></svg></span>Wie viele Außenelektronen hat dieses Atom – und in welcher Hauptgruppe steht es also?",
       "opts": [
-        "Atome eines Elements mit unterschiedlich vielen Neutronen",
-        "Atome mit unterschiedlich vielen Protonen",
-        "Geladene Atome",
-        "Verschiedene Elemente gleicher Masse"
+        "1, Hauptgruppe I",
+        "8, Hauptgruppe VIII",
+        "19, keine Hauptgruppe",
+        "4, Hauptgruppe IV"
       ]
     },
     {
-      "topic": "begriffe",
+      "topic": "periode",
       "level": "hard",
-      "q": "Ein Atom hat 11 Protonen und 10 Elektronen. Was ist es?",
+      "q": "Ein Atom hat <b>3 Schalen</b> und <b>2 Außenelektronen</b>. Wo steht es im Periodensystem?",
       "opts": [
-        "Ein positives Ion (Na⁺)",
-        "Ein neutrales Natriumatom",
-        "Ein negatives Ion",
-        "Ein Neonatom"
+        "Periode 3, Hauptgruppe II",
+        "Periode 2, Hauptgruppe III",
+        "Periode 3, Hauptgruppe III",
+        "Periode 2, Hauptgruppe II"
       ]
+    },
+    {
+      "topic": "periode",
+      "level": "hard",
+      "q": "Lithium, Natrium und Kalium haben je 1 Außenelektron. Was unterscheidet sie?",
+      "opts": [
+        "Die Zahl der Schalen",
+        "Die Zahl der Außenelektronen",
+        "Die Hauptgruppe",
+        "Nichts"
+      ]
+    },
+    {
+      "topic": "periode",
+      "level": "hard",
+      "q": "Fluor und Chlor stehen beide in Hauptgruppe VII. Was stimmt?",
+      "opts": [
+        "Gleich viele Außenelektronen, verschieden viele Schalen",
+        "Gleich viele Schalen, verschieden viele Außenelektronen",
+        "Beides ist gleich",
+        "Beides ist verschieden"
+      ]
+    },
+    {
+      "topic": "lewis",
+      "level": "hard",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-34 -34 68 68\" style=\"height:110px\" aria-hidden=\"true\"><text class=\"qz-sym\">N</text><circle class=\"qz-ld\" cx=\"-5\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"5\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"22\" cy=\"0\" r=\"3\"/><circle class=\"qz-ld\" cx=\"0\" cy=\"22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"-22\" cy=\"0\" r=\"3\"/></svg></span>Stickstoff hat 3 einzelne Punkte. Was folgt daraus für N₂?",
+      "opts": [
+        "Eine Dreifachbindung N≡N",
+        "Eine Einfachbindung N–N",
+        "Eine Doppelbindung N=N",
+        "Gar keine Bindung"
+      ]
+    },
+    {
+      "topic": "lewis",
+      "level": "hard",
+      "q": "Warum zeichnet man in der Lewis-Schreibweise nur die Außenelektronen?",
+      "opts": [
+        "Nur sie nehmen an Bindungen teil",
+        "Innere Elektronen gibt es nicht",
+        "Sie sind schwerer",
+        "Damit es übersichtlich bleibt, sonst egal"
+      ]
+    },
+    {
+      "topic": "lewis",
+      "level": "hard",
+      "q": "<span class=\"qz-fig\"><svg viewBox=\"-34 -34 68 68\" style=\"height:110px\" aria-hidden=\"true\"><text class=\"qz-sym\">C</text><circle class=\"qz-ld\" cx=\"0\" cy=\"-22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"22\" cy=\"0\" r=\"3\"/><circle class=\"qz-ld\" cx=\"0\" cy=\"22\" r=\"3\"/><circle class=\"qz-ld\" cx=\"-22\" cy=\"0\" r=\"3\"/></svg></span>Wie viele Wasserstoff-Atome kann dieses Atom binden?",
+      "opts": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "tip": "Jeder einzelne Punkt ist eine mögliche Bindung."
+    },
+    {
+      "topic": "oktett",
+      "level": "hard",
+      "q": "Zwei Sauerstoff-Atome teilen sich <b>zwei</b> Paare (O=O). Warum zwei?",
+      "opts": [
+        "Jedem fehlen 2 Elektronen bis 8",
+        "Sauerstoff hat 2 Schalen",
+        "Sauerstoff steht in Periode 2",
+        "Doppelt hält immer besser"
+      ]
+    },
+    {
+      "topic": "oktett",
+      "level": "hard",
+      "q": "Magnesium (Hauptgruppe II) trifft auf Sauerstoff (VI). Was passiert?",
+      "opts": [
+        "Mg gibt 2 Elektronen an O ab",
+        "O gibt 6 Elektronen an Mg ab",
+        "Sie teilen sich 4 Paare",
+        "Nichts"
+      ]
+    },
+    {
+      "topic": "oktett",
+      "level": "hard",
+      "q": "Welche beiden Teilchen haben außen genauso viele Elektronen wie Neon?",
+      "opts": [
+        "Na⁺ und F⁻",
+        "Na und F",
+        "Na⁻ und F⁺",
+        "Ar und He"
+      ],
+      "tip": "Na gibt eins ab, F nimmt eins auf."
     }
   ]
 }

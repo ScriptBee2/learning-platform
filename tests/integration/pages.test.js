@@ -115,7 +115,7 @@ test("every link on start, hub, topic and custom pages keeps the profile ID", as
     [`?${TEACHER}`, CARDS_READY],
     [`html/page.html?view=hub&fach=chemie&id=${TEACHER}`, CARDS_READY],
     [`html/page.html?view=thema&modul=mathe-sek2-grundlagen&id=${TEACHER}`, THEMA_READY],
-    [`html/bindungsarten.html?id=${TEACHER}`, PAGE_SHOWN]
+    [`html/periodensystem.html?id=${TEACHER}`, PAGE_SHOWN]
   ];
   for (const [pathAndQuery, ready] of pages) {
     await visit(pathAndQuery, ready);
@@ -184,10 +184,10 @@ test("an explainer deep link opens the explanation on the periodic table page", 
 });
 
 test("a custom page links back to its hub with the profile ID and runs its quiz", async () => {
-  await visit(`html/bindungsarten.html?id=${STUDENT}`, PAGE_SHOWN);
+  await visit(`html/periodensystem.html?id=${TEACHER}`, PAGE_SHOWN);
   const back = new URL(await page.evaluate("document.querySelector('.back').href"));
   assert.equal(back.searchParams.get("fach"), "chemie");
-  assert.equal(back.searchParams.get("id"), STUDENT);
+  assert.equal(back.searchParams.get("id"), TEACHER);
   await page.click("#quizBtn");
   assert.deepEqual(await texts(".start__title"), ["Quiz"]);
   await page.click(".level-card");
@@ -218,14 +218,15 @@ test("content missing in the requested language falls back to German under an En
 });
 
 test("custom pages and their explanations render completely in English", async () => {
-  await visit(`html/bindungsarten.html?id=${TEACHER}&lang=en`, PAGE_SHOWN);
-  assert.deepEqual(await texts(".topbar__title"), ["Types of bonds compared"]);
+  // Erst der Deep Link mit #lewis, dann ohne: nur ein anderes #Fragment löst kein neues Laden aus
+  await visit(`html/periodensystem.html?id=${TEACHER}&lang=en#lewis`, "document.getElementById('explOverlay')?.hidden === false");
+  assert.deepEqual(await texts("#explTitle"), ["Lewis notation"]);
+  await visit(`html/periodensystem.html?id=${TEACHER}&lang=en`, PAGE_SHOWN);
+  assert.deepEqual(await texts(".topbar__title"), ["Periodic table"]);
   assert.equal(await page.evaluate("!!document.querySelector('.back svg')"), true);
   await page.click("#quizBtn");
   await page.click(".level-card");
-  assert.match((await texts(".qz-q"))[0], /^Which type of bond|^What|^Why|^How|^Between/);
-  await visit(`html/periodensystem.html?id=${TEACHER}&lang=en#lewis`, "document.getElementById('explOverlay')?.hidden === false");
-  assert.deepEqual(await texts("#explTitle"), ["Lewis notation"]);
+  assert.match((await texts(".qz-q"))[0], /^Which|^What|^Why|^How|^An /);
   assertNoErrors();
 });
 
@@ -344,7 +345,7 @@ test("finishing an exercise set shows the result with the profile's mascot", asy
 });
 
 test("a custom page in another language than the interface loads the mascot library once", async () => {
-  await visit(`html/bindungsarten.html?id=${TEACHER}&lang=en`, PAGE_SHOWN);
+  await visit(`html/periodensystem.html?id=${TEACHER}&lang=en`, PAGE_SHOWN);
   await page.click("#quizBtn");
   assert.equal(await page.evaluate("document.querySelectorAll('script[src*=\"nacho.js\"]').length"), 1);
   assert.equal(await page.evaluate("document.querySelectorAll('link[href*=\"nacho.css\"]').length"), 1);

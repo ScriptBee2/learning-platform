@@ -1,0 +1,133 @@
+{
+  "cards": [
+    {
+      "front": "Octet rule",
+      "section": "grundlagen",
+      "merksatz": "Atoms want 8 outer electrons – like a noble gas. That is why they form bonds.",
+      "points": [
+        {
+          "term": "Outer electrons",
+          "text": "main group in the periodic table"
+        },
+        {
+          "term": "Hydrogen",
+          "text": "is full with 2"
+        },
+        {
+          "term": "Metals",
+          "text": "give electrons away"
+        },
+        {
+          "term": "Non-metals",
+          "text": "take or share"
+        }
+      ],
+      "explainBtn": "oktettregel"
+    },
+    {
+      "front": "Ionic bond",
+      "section": "ion",
+      "merksatz": "The metal gives electrons away, the non-metal takes them. Plus and minus attract each other.",
+      "points": [
+        {
+          "term": "Cation",
+          "text": "positive, has given electrons away – Na⁺"
+        },
+        {
+          "term": "Anion",
+          "text": "negative, has taken electrons – Cl⁻"
+        },
+        {
+          "term": "Formula",
+          "text": "charges balance out – MgCl₂"
+        },
+        {
+          "term": "Ionic lattice",
+          "text": "hard, brittle, high melting point"
+        },
+        {
+          "term": "Electricity",
+          "text": "only when molten or dissolved"
+        }
+      ]
+    },
+    {
+      "front": "Covalent bond",
+      "section": "atom",
+      "merksatz": "Two non-metals share electron pairs. A shared pair is one line.",
+      "points": [
+        {
+          "term": "Bonds",
+          "text": "8 − outer electrons (H: 1)"
+        },
+        {
+          "term": "Multiple",
+          "text": "O=O double, N≡N triple"
+        },
+        {
+          "term": "Polar",
+          "text": "partner with higher EN becomes δ−"
+        },
+        {
+          "term": "Molecules",
+          "text": "often gases or liquids"
+        },
+        {
+          "term": "Electricity",
+          "text": "do not conduct"
+        }
+      ],
+      "explainBtn": "oktettregel"
+    },
+    {
+      "front": "Metallic bond",
+      "section": "metall",
+      "merksatz": "Positive atomic cores in a lattice with freely moving electrons in between: the electron gas.",
+      "points": [
+        {
+          "term": "Atomic core",
+          "text": "metal atom without its outer electrons"
+        },
+        {
+          "term": "Electron gas",
+          "text": "holds everything together"
+        },
+        {
+          "term": "Conducting",
+          "text": "electricity and heat"
+        },
+        {
+          "term": "Bendable",
+          "text": "cores slide past each other"
+        }
+      ]
+    },
+    {
+      "front": "Which bond?",
+      "section": "welche",
+      "merksatz": "Look at the elements first, then decide.",
+      "points": [
+        {
+          "term": "Metal + non-metal",
+          "text": "ionic bond"
+        },
+        {
+          "term": "Non-metal + non-metal",
+          "text": "covalent bond"
+        },
+        {
+          "term": "Metal + metal",
+          "text": "metallic bond"
+        },
+        {
+          "term": "ΔEN above 1.7",
+          "text": "ionic bond"
+        },
+        {
+          "term": "ΔEN 0.4 to 1.7",
+          "text": "polar covalent bond"
+        }
+      ]
+    }
+  ]
+}
