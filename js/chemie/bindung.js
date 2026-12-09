@@ -154,21 +154,33 @@ export function createBondFilm(svg, p, { tx, name, say: show, done }) {
   }
   const ionLabel = (A, q) => { A.sym.textContent = A.e.sym + charge(Math.abs(q), q); };
 
-  // Nach dem Wechsel: alle Ionen schrumpfen etwas, zwischen Plus und Minus erscheint ein Strich
-  async function ionLines(atoms) {
-    const K = .74;
-    await tween(800, q => atoms.forEach(a => a.scale(1 - (1 - K) * q)));
+  // Nach dem Wechsel: das Metall-Ion schrumpft deutlich (äußere Schale weg), das Nichtmetall nur etwas, dann ziehen sich Plus und Minus an und rücken zusammen.
+  // Keine Striche: ein Strich wäre ein geteiltes Elektronenpaar, das gibt es bei der Ionenbindung nicht.
+  async function ionPull(atoms) {
+    const metals = atoms.filter(a => isMetal(a.e));
+    await tween(700, q => atoms.forEach(a => a.scale(1 - (isMetal(a.e) ? .3 : .12) * q)));
     const pairs = [];
-    for (const m of atoms.filter(a => isMetal(a.e))) for (const x of atoms.filter(a => !isMetal(a.e)))
+    for (const m of metals) for (const x of atoms.filter(a => !isMetal(a.e)))
       if (Math.hypot(m.x - x.x, m.y - x.y) < 175) pairs.push([m, x]);
-    const lines = pairs.map(([m, x]) => {
+    // kleine Anziehungs-Pfeile → ← in der Lücke
+    const arrows = pairs.map(([m, x]) => {
       const d = Math.hypot(x.x - m.x, x.y - m.y), ux = (x.x - m.x) / d, uy = (x.y - m.y) / d;
-      const l = el("line", { class: "bond", opacity: 0,
-        x1: m.x + ux * m.RO * K, y1: m.y + uy * m.RO * K, x2: x.x - ux * x.RO * K, y2: x.y - uy * x.RO * K });
-      svg.insertBefore(l, svg.firstChild);
-      return l;
+      const g0 = m.RO * m.k, g1 = d - x.RO * x.k, mid = (g0 + g1) / 2, len = Math.min(14, (g1 - g0) / 2 - 3);
+      const pt = t => [m.x + ux * t, m.y + uy * t];
+      const head = (t, dir) => { const [hx, hy] = pt(t), bx = -ux * dir, by = -uy * dir; return "M" + (hx + bx * 6 - uy * 4) + " " + (hy + by * 6 + ux * 4) + "L" + hx + " " + hy + "L" + (hx + bx * 6 + uy * 4) + " " + (hy + by * 6 - ux * 4); };
+      const [a0, a1] = [pt(mid - 3 - len), pt(mid - 3)], [b0, b1] = [pt(mid + 3 + len), pt(mid + 3)];
+      const d1 = "M" + a0[0] + " " + a0[1] + "L" + a1[0] + " " + a1[1] + head(mid - 3, 1) + "M" + b0[0] + " " + b0[1] + "L" + b1[0] + " " + b1[1] + head(mid + 3, -1);
+      return el("path", { d: d1, class: "pull", opacity: 0 });
     });
-    await tween(700, q => lines.forEach(l => l.setAttribute("opacity", q)));
+    await tween(500, q => arrows.forEach(n => n.setAttribute("opacity", q)));
+    await wait(700);
+    const cx = atoms.reduce((s, a) => s + a.x, 0) / atoms.length, cy = atoms.reduce((s, a) => s + a.y, 0) / atoms.length;
+    const st = atoms.map(a => [a.x, a.y]);
+    await tween(1000, q => {
+      atoms.forEach((a, i) => a.moveTo(st[i][0] + (cx - st[i][0]) * .09 * q, st[i][1] + (cy - st[i][1]) * .09 * q));
+      arrows.forEach(n => n.setAttribute("opacity", 1 - Math.min(1, q * 1.5)));
+    }, back);
+    arrows.forEach(n => n.remove());
   }
 
   // Elektronenpaarbindung: je ein Elektron wandert in die Mitte
@@ -336,7 +348,7 @@ export function createBondFilm(svg, p, { tx, name, say: show, done }) {
       }
       if (!alive()) return;
       await say(tx("film.ion.end", { m: M.sym, x: X.sym }));
-      await ionLines(atoms);
+      await ionPull(atoms);
     } else {
       const C = L.center, T = L.around;
       const ca = makeAtom(C.e, C.x, C.y);
