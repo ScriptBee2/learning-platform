@@ -162,6 +162,12 @@
   --hamster-z: var(--mascot-z);
 }
 
+/* Fisch und Schildkröte schauen nach links. Unten links am Rand würden sie aus dem Bild schauen:
+   auf dem Desktop deshalb gespiegelt (nur die Figur, nicht die Sprechblase). */
+@media (min-width: 601px) {
+  .fisch-tip__figure, .schildkroete-tip__figure { transform: scaleX(-1); }
+}
+
 /* Akzent-Hilfsklassen: setzen --accent und --accent-text für ein Element und alle Kinder */
 .accent-blue   { --accent: var(--blue);   --accent-text: var(--blue-text); }
 .accent-cyan   { --accent: var(--cyan);   --accent-text: var(--cyan-text); }
