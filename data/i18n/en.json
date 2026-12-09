@@ -107,8 +107,6 @@
   "spiele.sortier.perfectTitle": "All sorted correctly!",
   "spiele.sortier.resultTitle": "{n} of {total} sorted correctly",
   "spiele.sortier.topicLine": "Topic: {thema}",
-  "spiele.sortier.tricky": "These were the tricky ones:",
-  "spiele.sortier.otherTopic": "Other topic",
   "explainer.stage": "Animation for the explanation",
   "explainer.replay": "Play again",
   "mascot.greeting.hamster": "Hi! I'm {name}, your study hamster. Click me whenever you need a tip!",

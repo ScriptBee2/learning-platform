@@ -107,8 +107,6 @@
   "spiele.sortier.perfectTitle": "Alles richtig sortiert!",
   "spiele.sortier.resultTitle": "{n} von {total} richtig sortiert",
   "spiele.sortier.topicLine": "Thema: {thema}",
-  "spiele.sortier.tricky": "Das waren die kniffligen:",
-  "spiele.sortier.otherTopic": "Anderes Thema",
   "explainer.stage": "Animation zur Erklärung",
   "explainer.replay": "Nochmal abspielen",
   "mascot.greeting.hamster": "Hallo! Ich bin {name}, dein Lern-Hamster. Klick mich an, wenn du einen Tipp brauchst!",

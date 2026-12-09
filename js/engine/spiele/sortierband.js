@@ -4,6 +4,7 @@
 // Daten in der Spieldatei unter `sortierband: [{ name, kisten: [{ name, farbe, dinge: [{ name, icon, warum? }] }] }]`.
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../../core/dom.js";
 import { createTimers } from "../../core/timers.js";
+import { merkzettelHtml, ergebnisHtml } from "./merkzettel.js";
 
 const RUNDE = 10;            // Teile pro Runde
 const START_TEMPO = 48;      // px pro Sekunde
@@ -238,16 +239,14 @@ export function create(spiel, data, ctx) {
     noteTimer = timers.later(() => { note.hidden = true; }, teil.warum ? ZETTEL_WARUM_MS : ZETTEL_MS);
   }
 
-  const nochmalHtml = andereThemen =>
+  const nochmalHtml = () =>
     '<div class="btn-row">' +
       '<button type="button" class="btn btn--primary" id="sbAgain">' + t("spiele.again") + "</button>" +
-      (andereThemen ? '<button type="button" class="btn" id="sbOther">' + t("spiele.sortier.otherTopic") + "</button>" : "") +
       '<button type="button" class="btn" id="sbStop">' + t("spiele.stop") + "</button>" +
     "</div>";
 
   function bindNochmal() {
-    ov.querySelector("#sbAgain").addEventListener("click", start);
-    ov.querySelector("#sbOther")?.addEventListener("click", zeigeStart);
+    ov.querySelector("#sbAgain").addEventListener("click", zeigeStart);   // Nochmal: zurück zum Startschirm, dort das Thema wählen
     ov.querySelector("#sbStop").addEventListener("click", close);
   }
 
@@ -255,15 +254,16 @@ export function create(spiel, data, ctx) {
     stopAll();
     hudRight.hidden = true;
     const gesamt = r.teile.length;
-    const chips = r.fehler.length
-      ? '<p class="spiel-chips__title">' + t("spiele.sortier.tricky") + '</p><div class="spiel-chips">' +
-        r.fehler.map(teil => '<span class="spiel-chip">' + teil.icon + " " + esc(teil.name) + " <b>· " + esc(teil.kiste) + "</b></span>").join("") + "</div>"
+    // weniger als die Hälfte richtig: das Thema noch einmal erklären (Merksatz und je Kiste ein Beispiel); sonst keine Liste
+    const th = themen[thema];
+    const merkHtml = r.punkte * 2 < gesamt
+      ? merkzettelHtml({ thema: { label: th.name, merksatz: th.merksatz, beispiele: th.beispiele } }, ["thema"], t)
       : "";
-    zeigeSchirm(
+    zeigeSchirm(ergebnisHtml(
       '<div class="spiel-mascot" id="sbEndMascot"></div>' +
       "<h2>" + (r.punkte === gesamt ? t("spiele.sortier.perfectTitle") : t("spiele.sortier.resultTitle", { n: r.punkte, total: gesamt })) + "</h2>" +
-      "<p>" + esc(t("spiele.sortier.topicLine", { thema: themen[thema].name })) + "</p>" +
-      chips + nochmalHtml(themen.length > 1));
+      "<p>" + esc(t("spiele.sortier.topicLine", { thema: th.name })) + "</p>",
+      merkHtml, nochmalHtml()));
     mascot.showResult(ov.querySelector("#sbEndMascot"), r.punkte, gesamt);
     bindNochmal();
   }
@@ -272,7 +272,7 @@ export function create(spiel, data, ctx) {
   function abbrechen() {
     stopAll();
     hudRight.hidden = true;
-    zeigeSchirm('<div class="spiel-mascot spiel-mascot--bare" id="sbAbbrMascot"></div>' + nochmalHtml(false));
+    zeigeSchirm('<div class="spiel-mascot spiel-mascot--bare" id="sbAbbrMascot"></div>' + nochmalHtml());
     mascot.showResult(ov.querySelector("#sbAbbrMascot"), 0, 1);
     bindNochmal();
   }

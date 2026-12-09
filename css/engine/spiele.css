@@ -116,7 +116,7 @@
   .spiel-result { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "merk" "btns"; flex: 1; align-content: space-between; row-gap: var(--sp-4); padding: var(--sp-2) 0 var(--sp-3); }
   .spiel-result__head { align-self: auto; }
   .spiel-result .spiel-mascot { --mascot-size: 80px; min-height: 80px; }
-  .spiel-result .btn-row { flex-wrap: nowrap; }
+  .spiel-result .btn-row { flex-wrap: wrap; }
 }
 
 /* richtig / falsch getippt – mit Wort/Knopf zusammen, sonst gewinnt deren eigener Hintergrund (steht in den Spiel-CSS später) */
