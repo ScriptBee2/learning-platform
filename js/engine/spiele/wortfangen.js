@@ -2,8 +2,9 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../../core/dom.js";
 import { pick, pickOther } from "../../core/random.js";
 import { createTimers } from "../../core/timers.js";
+import { merkzettelHtml, ergebnisHtml } from "./merkzettel.js";
 
-const RUNDE_MS = 60000;   // eine Minute pro Runde
+const RUNDE_MS = 30000;   // eine halbe Minute pro Runde
 const SPAWN_MS = 1100;    // ~54 Wörter/Minute
 const ZIEL_QUOTE = 0.42;  // Anteil Ziel-Wörter (~22 Ziel / ~32 Störer)
 const MAX_AKTIV = 8;
@@ -14,19 +15,21 @@ const BLASEN = 9;
 
 const rnd = (min, max) => min + Math.random() * (max - min);
 
-function gameHtml(t) {
+function gameHtml(t, titel) {
   return '<div class="overlay" id="spielGame" hidden>' +
-    '<div class="dialog spiel-dialog" id="spielDialog" role="dialog" aria-modal="true" aria-labelledby="spielTarget">' +
+    '<div class="dialog spiel-dialog" id="spielDialog" role="dialog" aria-modal="true" aria-labelledby="spielTitel">' +
       '<button type="button" class="close" id="spielClose" aria-label="' + t("common.close") + '" hidden>&times;</button>' +
       '<div class="spiel-hud">' +
-        '<div class="spiel-hud__target" id="spielTarget"></div>' +
-        '<div class="spiel-hud__right" id="spielHudRight" hidden>' +
-          '<span class="spiel-hud__score">' + t("spiele.scoreLabel") + ' <b id="spielScore">0</b></span>' +
-          '<button type="button" class="btn btn--sm" id="spielAbbr" hidden>' + t("spiele.cancel") + "</button>" +
-        "</div>" +
+        '<div class="spiel-hud__target" id="spielTitel">' + titel + "</div>" +
+        '<button type="button" class="btn btn--sm" id="spielAbbr" hidden>' + t("spiele.cancel") + "</button>" +
       "</div>" +
       '<div class="spiel-field" id="spielField">' +
         '<div class="spiel-bubbles" id="spielBubbles"></div>' +
+        // Leiste im Feld: Ziel und Punkte. Start-, Intro- und Auswertungsschirm liegen darüber – dann ist sie weg.
+        '<div class="spiel-fieldbar spiel-hud" id="spielHudRight" hidden>' +
+          '<div class="spiel-hud__target" id="spielTarget"></div>' +
+          '<span class="spiel-hud__score">' + t("spiele.scoreLabel") + ' <b id="spielScore">0</b></span>' +
+        "</div>" +
         '<div class="spiel-timebar" id="spielTimebar"></div>' +
         '<div class="spiel-overlay spiel-screen" id="spielOv"></div>' +
       "</div>" +
@@ -39,7 +42,7 @@ export function create(spiel, data, ctx) {
   const arten = data.arten;
   const keys = Object.keys(arten);
 
-  const overlay = appendHtml(document.body, gameHtml(t));
+  const overlay = appendHtml(document.body, gameHtml(t, spiel.titel));
   const dialog   = overlay.querySelector("#spielDialog");
   const field    = overlay.querySelector("#spielField");
   const ov       = overlay.querySelector("#spielOv");
@@ -97,7 +100,6 @@ export function create(spiel, data, ctx) {
     reset({ closeVisible: true, hudVisible: false });
     runde = null;
     setAccent(spiel.accent);
-    targetEl.innerHTML = spiel.titel;
     total = 0;
     scoreEl.textContent = "0";
     ov.hidden = false;
@@ -114,7 +116,6 @@ export function create(spiel, data, ctx) {
   function zeigeIntro(key) {
     reset({ closeVisible: true, hudVisible: false });
     runde = null;
-    setAccent(arten[key].accent);
     ov.hidden = false;
     ov.innerHTML =
       '<p class="eyebrow">' + t("spiele.roundEyebrow") + "</p>" +
@@ -130,11 +131,11 @@ export function create(spiel, data, ctx) {
     btnAbbr.hidden = false;
     total = 0;
     scoreEl.textContent = "0";
-    setAccent(arten[key].accent);
+    // alles in der Farbe des Spiels (wie die Lochkartei Wortarten), keine eigene Farbe je Wortart
     targetEl.innerHTML = t("spiele.catchAll", { art: "<b>" + arten[key].label + "</b>" });
     ov.hidden = true;
     baueBubbles();
-    runde = { key, richtig: 0, fehler: 0, verpasst: [], gefangen: [], zielSpawns: 0, aktiv: [], t0: 0, lastSpawn: 0, fertig: false };
+    runde = { key, richtig: 0, fehler: 0, zielSpawns: 0, aktiv: [], t0: 0, lastSpawn: 0, fertig: false };
     timers.frame(loop);
   }
 
@@ -164,7 +165,6 @@ export function create(spiel, data, ctx) {
     if (rec.treffer) {
       total += PUNKTE_TREFFER;
       runde.richtig++;
-      if (!runde.gefangen.includes(rec.wort)) runde.gefangen.push(rec.wort);
       rec.el.classList.add("spiel-right");
     } else {
       total = Math.max(0, total - PUNKTE_FEHLER);
@@ -172,7 +172,7 @@ export function create(spiel, data, ctx) {
       rec.el.classList.add("spiel-wrong");
     }
     scoreEl.textContent = total;
-    timers.later(() => rec.el.remove(), 160);
+    timers.later(() => rec.el.remove(), 400);   // kurz grün/rot stehen lassen
     const i = runde.aktiv.indexOf(rec);
     if (i > -1) runde.aktiv.splice(i, 1);
   }
@@ -195,7 +195,6 @@ export function create(spiel, data, ctx) {
       const top = parseFloat(rec.el.style.top) - rec.vy;
       rec.el.style.top = top + "%";
       if (top < -8) {
-        if (rec.treffer && !rec.done) runde.verpasst.push(rec.wort);
         rec.el.remove();
         runde.aktiv.splice(i, 1);
       }
@@ -206,25 +205,19 @@ export function create(spiel, data, ctx) {
   // ---- Runde vorbei: Auswertung mit Maskottchen + Auswahl ----
   function rundeFertig() {
     runde.fertig = true;
-    reset({ closeVisible: false, hudVisible: true });
+    reset({ closeVisible: false, hudVisible: false });   // Auswertung: Ziel und Punkte im Feld verschwinden
 
-    const uebersehen = [...new Set(runde.verpasst)].filter(wort => !runde.gefangen.includes(wort));
     const erreicht = Math.max(0, runde.richtig * PUNKTE_TREFFER - runde.fehler * PUNKTE_FEHLER);
     const moeglich = runde.zielSpawns * PUNKTE_TREFFER;
 
-    let missedHtml = "";
-    if (uebersehen.length) {
-      const chips = uebersehen.map(wort => '<span class="spiel-chip">' + wort + "</span>").join("");
-      missedHtml = '<p class="spiel-chips__title">' + t("spiele.missed", { art: arten[runde.key].label }) + "</p>" +
-                   '<div class="spiel-chips">' + chips + "</div>";
-    }
+    // weniger als die Hälfte: die Wortart noch einmal erklären; sonst nur ein paar übersehen – keine Liste
+    const merkHtml = erreicht * 2 < moeglich ? merkzettelHtml(arten, [runde.key], t) : "";
 
     ov.hidden = false;
-    ov.innerHTML =
+    ov.innerHTML = ergebnisHtml(
       '<div class="spiel-mascot" id="spielMascotEnd"></div>' +
-      "<p>" + t("spiele.result", { erreicht: "<b>" + erreicht + "</b>", moeglich }) + "</p>" +
-      missedHtml +
-      auswertungButtonsHtml();
+      "<h2>" + t("spiele.result", { erreicht, moeglich }) + "</h2>",
+      merkHtml, auswertungButtonsHtml());
     if (moeglich > 0) mascot.showResult(ov.querySelector("#spielMascotEnd"), erreicht, moeglich);
     else mascot.showResult(ov.querySelector("#spielMascotEnd"), 0, 1);
     bindAuswertungButtons(runde.key);
@@ -234,7 +227,7 @@ export function create(spiel, data, ctx) {
   function abbrechen() {
     if (!runde) { zeigeStart(); return; }
     runde.fertig = true;
-    reset({ closeVisible: false, hudVisible: true });
+    reset({ closeVisible: false, hudVisible: false });   // Auswertung: Ziel und Punkte im Feld verschwinden
     ov.hidden = false;
     ov.innerHTML = '<div class="spiel-mascot spiel-mascot--bare" id="spielMascotEnd"></div>' + auswertungButtonsHtml();
     mascot.showResult(ov.querySelector("#spielMascotEnd"), 0, 1);
@@ -244,14 +237,13 @@ export function create(spiel, data, ctx) {
   function auswertungButtonsHtml() {
     return '<div class="btn-row">' +
       '<button type="button" class="btn btn--primary" id="spielAgain">' + t("spiele.again") + "</button>" +
-      (keys.length > 1 ? '<button type="button" class="btn" id="spielOther">' + t("spiele.other") + "</button>" : "") +
       '<button type="button" class="btn" id="spielStop">' + t("spiele.stop") + "</button>" +
     "</div>";
   }
 
   function bindAuswertungButtons(key) {
-    ov.querySelector("#spielAgain").addEventListener("click", () => zeigeIntro(key));
-    ov.querySelector("#spielOther")?.addEventListener("click", () => zeigeIntro(pickOther(keys, key)));
+    // Nochmal: zufällig eine andere Wortart (wie beim Wörter-Rennen)
+    ov.querySelector("#spielAgain").addEventListener("click", () => zeigeIntro(pickOther(keys, key) ?? key));
     ov.querySelector("#spielStop").addEventListener("click", close);
   }
 

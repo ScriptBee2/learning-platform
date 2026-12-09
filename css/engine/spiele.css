@@ -49,9 +49,10 @@
 
 /* Start-, Intro-, Abbruch- und Auswertungsschirm */
 .spiel-screen {
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--sp-3);
+  display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: var(--sp-3);
   text-align: center;
 }
+.spiel-screen > * { flex-shrink: 0; }   /* lieber scrollen/wachsen als Maskottchen und Text zusammenquetschen */
 .spiel-screen h2 { margin: 0; font-size: var(--fs-2xl); color: var(--text-strong); }
 .spiel-screen p { margin: 0; color: var(--text-muted); max-width: 460px; }
 
@@ -71,6 +72,53 @@
 }
 .spiel-chip b { font-weight: 800; color: var(--accent-text); }
 
-/* richtig / falsch getippt */
-.spiel-right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
-.spiel-wrong { background: var(--danger); border-color: var(--danger); color: var(--on-accent); }
+/* Merkzettel in der Auswertung: kariertes Blatt (.paper aus base.css) in der Farbe des Spiels.
+   Mehrere Wortarten: Reiter oben, alle Seiten liegen übereinander (Höhe = längste Seite, nichts hüpft). */
+.spiel-screen .spiel-merk__title { margin: var(--sp-2) 0 0; color: var(--text-muted); font-size: var(--fs-sm); font-weight: 700; }
+.spiel-merk { width: 100%; max-width: 420px; padding: 40px var(--sp-4) var(--sp-4); text-align: left; }
+.spiel-screen .spiel-merk p { max-width: none; }
+.spiel-merk__tabs { display: flex; gap: var(--sp-2); margin: 0 0 var(--sp-3); }
+.spiel-merk__tab {
+  flex: 1; display: grid; place-items: center; min-height: 36px; padding: 0 var(--sp-2); border-radius: var(--r-pill); cursor: pointer;
+  border: 2px solid var(--accent); background: var(--surface); color: var(--text-strong); font-weight: 700; font-size: var(--fs-sm);
+}
+.spiel-merk__tab input { position: absolute; opacity: 0; pointer-events: none; }
+.spiel-merk__tab:has(input:checked) { background: var(--accent); color: var(--on-accent); }
+.spiel-merk__tab:has(input:focus-visible) { outline: 3px solid var(--accent-text); outline-offset: 2px; }
+.spiel-merk__pages { display: grid; }
+.spiel-merk__page { grid-area: 1 / 1; visibility: hidden; }
+.spiel-merk__page:first-child,
+.spiel-merk:has(.spiel-merk__tab:nth-child(2) input:checked) .spiel-merk__page:nth-child(2),
+.spiel-merk:has(.spiel-merk__tab:nth-child(3) input:checked) .spiel-merk__page:nth-child(3) { visibility: visible; }
+.spiel-merk:has(.spiel-merk__tab:nth-child(n+2) input:checked) .spiel-merk__page:first-child { visibility: hidden; }
+.spiel-screen .spiel-merk__art { margin: 0 0 var(--sp-1); font-size: var(--fs-lg); font-weight: 800; color: var(--accent-text); }
+.spiel-merk__art span { font-size: var(--fs-sm); font-weight: 700; color: var(--text-muted); }
+.spiel-screen .spiel-merk__satz { margin: 0; color: var(--text-strong); line-height: 1.45; }
+.spiel-merk__bsp { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: var(--sp-3) 0 0; padding: 0; list-style: none; }
+.spiel-merk__bsp li { padding: 2px 10px; border-radius: var(--r-pill); background: color-mix(in srgb, var(--accent) 16%, var(--surface)); color: var(--text-strong); font-size: var(--fs-sm); }
+.spiel-merk__bsp b { color: var(--accent-text); }
+
+/* Auswertung mit Merkzettel: Raster, das ohne Scrollen passt.
+   Breit: Kopf und Knöpfe links, Zettel rechts. Schmal: untereinander, Maskottchen kleiner, nur ein Zettel. */
+.spiel-result {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); grid-template-areas: "head merk" "btns merk";
+  align-items: center; column-gap: var(--sp-6); row-gap: var(--sp-6); width: 100%; max-width: 820px;
+}
+.spiel-result__head { grid-area: head; display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); align-self: end; }
+.spiel-result__merk { grid-area: merk; display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); }
+.spiel-result__btns { grid-area: btns; align-self: start; }
+.spiel-result .spiel-merk { max-width: none; }
+.spiel-result .spiel-mascot { --mascot-size: 96px; min-height: 96px; }
+.spiel-result .spiel-mascot > * { margin-top: 0; }   /* der Maskottchen-Rahmen bringt eigenen Abstand nach oben mit */
+.spiel-result .btn-row { justify-content: center; }
+@media (max-width: 600px) {
+  /* Raster füllt die Höhe: Katze oben, Knöpfe unten, Zettel dazwischen – viel Luft zwischen den Teilen */
+  .spiel-result { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "merk" "btns"; flex: 1; align-content: space-between; row-gap: var(--sp-4); padding: var(--sp-2) 0 var(--sp-3); }
+  .spiel-result__head { align-self: auto; }
+  .spiel-result .spiel-mascot { --mascot-size: 80px; min-height: 80px; }
+  .spiel-result .btn-row { flex-wrap: nowrap; }
+}
+
+/* richtig / falsch getippt – mit Wort/Knopf zusammen, sonst gewinnt deren eigener Hintergrund (steht in den Spiel-CSS später) */
+:is(.spiel-word, .spiel-race-opt).spiel-right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
+:is(.spiel-word, .spiel-race-opt).spiel-wrong { background: var(--danger); border-color: var(--danger); color: var(--on-accent); }

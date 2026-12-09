@@ -1,12 +1,16 @@
 // Wörter-Rennen: Jede Hürde trägt ein Wort; die richtige Wortart lässt das Maskottchen springen.
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../../core/dom.js";
-import { pick } from "../../core/random.js";
+import { pick, shuffle } from "../../core/random.js";
 import { siteUrl } from "../../core/site.js";
 import { createTimers } from "../../core/timers.js";
+import { merkzettelHtml, ergebnisHtml } from "./merkzettel.js";
 
 const HUERDEN = 10;
 const STARK_AB = 7;                // so viele saubere Sprünge gelten als „stark"
 const APPROACH_MS = 7000;          // langsamer Anflug = Bedenkzeit
+const APPROACH_SCHMAL_MS = 10000;  // auf schmalen Bildschirmen (Handy) mehr Bedenkzeit
+const SCHMAL_BIS = 500;            // Szenenbreite in px, bis zu der die längere Bedenkzeit gilt
+const ARTEN_PRO_RUNDE = 3;         // so viele Wortarten pro Runde, jede Runde zufällig neu
 const SPRUNG_MS = 900;             // Hürde gleitet unter dem Sprung durch
 const FALL_MS = 700;               // Hürde kippt um
 const WEG_MS = 480;                // umgefallene Hürde rollt aus dem Bild
@@ -102,6 +106,17 @@ export function create(spiel, data, ctx) {
   const timers = createTimers();
   let nr = 0, sauber = 0, current = null, locked = false;
   let t0 = 0, best = null, narr = null, fehler = [], missTimer = null;
+  let rundenArten = keys, anflug = APPROACH_MS;
+
+  // Wortarten dieser Runde: zufällig, aber nicht genau dieselben wie in der Runde davor
+  function waehleArten() {
+    if (keys.length <= ARTEN_PRO_RUNDE) return keys;
+    const vorher = [...rundenArten].sort().join();
+    let neu;
+    do neu = shuffle(keys).slice(0, ARTEN_PRO_RUNDE);
+    while ([...neu].sort().join() === vorher);
+    return keys.filter(key => neu.includes(key));   // Knöpfe in der gewohnten Reihenfolge
+  }
 
   function dropNarr() {
     if (narr) { narr.destroy(); narr = null; }
@@ -158,9 +173,9 @@ export function create(spiel, data, ctx) {
 
   function baueKnoepfe() {
     opts.innerHTML = "";
-    keys.forEach(key => {
+    rundenArten.forEach(key => {
       const button = document.createElement("button");
-      button.className = "spiel-race-opt accent-" + arten[key].accent;
+      button.className = "spiel-race-opt";   // Farbe des Spiels, nicht der Wortart
       button.type = "button";
       button.dataset.art = key;
       button.textContent = arten[key].label;
@@ -172,6 +187,7 @@ export function create(spiel, data, ctx) {
   function start() {
     stopAll();
     nr = 0; sauber = 0; fehler = [];
+    rundenArten = waehleArten();
     versteckeOverlay();
     ask.hidden = false;
     hud.hidden = false;
@@ -181,7 +197,8 @@ export function create(spiel, data, ctx) {
     narr = mascot.createNarrator(fig);     // Läufer = Profil-Maskottchen
     // Bahn-Tempo an die Hürden-Geschwindigkeit koppeln (breitenunabhängig)
     const breite = scene.clientWidth || BAHN_TILE;
-    bahn.style.animationDuration = (BAHN_TILE * APPROACH_MS / ((1.06 - 0.17) * breite)) + "ms";
+    anflug = breite <= SCHMAL_BIS ? APPROACH_SCHMAL_MS : APPROACH_MS;
+    bahn.style.animationDuration = (BAHN_TILE * anflug / ((1.06 - 0.17) * breite)) + "ms";
     t0 = performance.now();
     clock.textContent = "0:00";
     timers.every(() => { clock.textContent = formatZeit(performance.now() - t0); }, TICK_MS);
@@ -196,7 +213,7 @@ export function create(spiel, data, ctx) {
     runner.classList.remove("spiel-runner--jump", "spiel-runner--trip");
     [...opts.children].forEach(button => button.classList.remove("spiel-right", "spiel-wrong"));
 
-    const key = pick(keys);
+    const key = pick(rundenArten);
     current = { key, wort: pick(arten[key].words) };
     wordEl.textContent = current.wort;                 // neutral – Farbe würde verraten
     hurdle.classList.remove("spiel-hurdle--down");
@@ -204,9 +221,9 @@ export function create(spiel, data, ctx) {
     hurdle.style.transition = "none";
     hurdle.style.left = "106%";
     void hurdle.offsetWidth;
-    hurdle.style.transition = "left " + APPROACH_MS + "ms linear";
+    hurdle.style.transition = "left " + anflug + "ms linear";
     hurdle.style.left = LAEUFER_LEFT;
-    missTimer = timers.later(verpasst, APPROACH_MS);   // nicht getippt → Hürde fällt um
+    missTimer = timers.later(verpasst, anflug);   // nicht getippt → Hürde fällt um
   }
 
   function hurdleAnhalten() {
@@ -222,7 +239,7 @@ export function create(spiel, data, ctx) {
 
   function stolpern() {
     markiereRichtige();
-    fehler.push({ wort: current.wort, art: arten[current.key].label });
+    fehler.push(current.key);
     runner.classList.remove("spiel-runner--jump");
     neuAnimieren(runner, "spiel-runner--trip");
     hurdleAnhalten();
@@ -283,23 +300,24 @@ export function create(spiel, data, ctx) {
       zeile = t("spiele.rennen.strongLine");
     } else {
       titel = t("spiele.rennen.weakTitle", { n: sauber, total: HUERDEN });
-      zeile = t("spiele.rennen.weakLine");
+      zeile = "";
     }
 
-    let chipsHtml = "";
-    if (fehler.length) {
-      const chips = fehler.map(f => '<span class="spiel-chip">' + f.wort + " <b>· " + f.art + "</b></span>").join("");
-      chipsHtml = '<p class="spiel-chips__title">' + t("spiele.rennen.tricky") + "</p>" +
-                  '<div class="spiel-chips">' + chips + "</div>";
+    // weniger als die Hälfte sauber: alle Wortarten der Runde noch einmal erklären (ein Zettel mit Reitern),
+    // die mit den meisten Stolperern liegt vorn
+    let merkHtml = "";
+    if (sauber * 2 < HUERDEN) {
+      const anzahl = key => fehler.filter(k => k === key).length;
+      merkHtml = merkzettelHtml(arten, [...rundenArten].sort((a, b) => anzahl(b) - anzahl(a)), t);
     }
 
     zeigeOverlay(
-      '<div class="spiel-mascot" id="rEndMascot"></div>' +
-      "<h2>" + titel + "</h2>" +
-      zeitHtml +
-      "<p>" + zeile + "</p>" +
-      chipsHtml +
-      nochmalAufhoerenHtml());
+      ergebnisHtml(
+        '<div class="spiel-mascot" id="rEndMascot"></div>' +
+        "<h2>" + titel + "</h2>" +
+        zeitHtml +
+        (zeile ? "<p>" + zeile + "</p>" : ""),
+        merkHtml, nochmalAufhoerenHtml()));
     mascot.showResult(ov.querySelector("#rEndMascot"), sauber, HUERDEN);
     bindNochmalAufhoeren();
   }
