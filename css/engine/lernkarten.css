@@ -83,6 +83,7 @@
    die Karten laufen unten einfach aus. Kein Herausziehen beim Antippen (kein Hover auf dem Handy). */
 @media (max-width: 600px) {
   /* Bilder der Lernkarte untereinander über die ganze Breite: die Schrift darin ist sonst nicht lesbar */
+  .card-example--bilder > .card-example__item--nur-pc { display: none; }   /* Bild nur am PC (pictures[].nurPc) */
   .card-example--bilder { --lk-bild-breite: 100%; --lk-bild-hoehe: auto; --lk-bild-max: 190px; --lk-bild-fit: contain; flex-direction: column; gap: var(--sp-5); }
   .panel[data-baustein="lernkarten"] .panel__title { justify-content: flex-start; margin: 0 0 var(--sp-4); font-size: var(--fs-xl); line-height: 1.5; text-align: left; }
   .panel[data-baustein="lernkarten"] .card-box { --card-step: 56px; --karte-h: 220px; padding-top: 8px; }

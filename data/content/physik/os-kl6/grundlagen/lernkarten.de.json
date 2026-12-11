@@ -30,11 +30,11 @@
       "pictures": [
         {
           "src": "assets/bilder/physik/lichtquelle.svg",
-          "caption": "Lichtquelle"
+          "caption": "Lichtquelle",
+          "nurPc": true
         },
         {
-          "src": "assets/bilder/physik/schatten.svg",
-          "caption": "Schatten"
+          "src": "assets/bilder/physik/schatten.svg"
         }
       ]
     },
