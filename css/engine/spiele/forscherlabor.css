@@ -1,5 +1,5 @@
 /* Spiel „Forscher-Labor": Versuchsbühne, Frage-Zeile mit Maskottchen-Sprechblase. Gemeinsames in ../spiele.css,
-   die runden Antwortknöpfe (.spiel-race-opt) aus wortrennen.css. */
+   die runden Antwortknöpfe (.spiel-race-opt) aus spiele.css. */
 
 /* Spielfenster schmaler als die anderen Spiele: passt so samt Frage-Zeile auf den Bildschirm */
 #spielLabor .spiel-dialog { max-width: 790px; width: min(92vw, 790px); }

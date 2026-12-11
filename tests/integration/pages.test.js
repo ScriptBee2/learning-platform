@@ -226,7 +226,9 @@ test("custom pages and their explanations render completely in English", async (
   assert.equal(await page.evaluate("!!document.querySelector('.back svg')"), true);
   await page.click("#quizBtn");
   await page.click(".level-card");
-  assert.match((await texts(".qz-q"))[0], /^Which|^What|^Why|^How|^An /);
+  // Fragen mit Bild (.qz-fig) tragen Beschriftungen im SVG; nur der Fragetext zählt
+  const question = await page.evaluate("(() => { const q = document.querySelector('.qz-q').cloneNode(true); q.querySelectorAll('.qz-fig').forEach(f => f.remove()); return q.textContent.trim(); })()");
+  assert.match(question, /^Which|^What|^Why|^How|^An /);
   assertNoErrors();
 });
 
@@ -420,7 +422,8 @@ test("the research lab explains in the mascot's speech bubble and stays cancelle
 test("the sorting belt scores a drop into the right box and explains a wrong one", async () => {
   await visit(PHYSIK_PAGE, "document.getElementById('spielOpen')");
   await openGame("sortierband");
-  assert.equal(await isShown("#spielSortier"), true);
+  // Spiel-Paket: Templates und CSS lädt das Spiel selbst, das Fenster kann einen Augenblick später kommen
+  await page.waitFor("document.querySelector('#spielSortier:not([hidden]) #sbStartBtn')");
   await page.click("#sbStartBtn");
   // Teil per Zeiger-Ereignissen in eine Kiste ziehen: erst die richtige (aus den Spieldaten), dann eine falsche
   const dragInto = pickRight => page.evaluate(`(async () => {

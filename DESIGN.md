@@ -20,6 +20,7 @@ html/<thema>.html        eigene Seiten (Typ custom), z. B. periodensystem.html
 css/base.css             Tokens + alle gemeinsamen Bausteine   ← zuerst lesen
 css/engine/<engine>.css  Styles einer Engine (regelkarten, lernkarten, uebungen, spiele, explainer)
 css/engine/spiele/<id>.css  Styles eines einzelnen Spiels (Gemeinsames in spiele.css)
+spiele/<id>/               Spiel-Paket: <id>.html (Templates), <id>.css, <id>.js – lädt sich selbst (siehe docs/architektur.md)
 css/<thema>.css          nur Styles einer eigenen Seite
 js/core/                 gemeinsame Module (Katalog, Profil, Sprache, Navigation, Hamster, KaTeX …)
 js/engine/               Engines: mount(slot, data, ctx)

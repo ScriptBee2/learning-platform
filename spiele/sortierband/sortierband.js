@@ -2,64 +2,58 @@
 // Jede Runde ein Thema (z. B. Leiter / Isolator). Falsch oder verpasst: die richtige Kiste leuchtet auf,
 // ein Zettel in der Halle erklärt kurz. Das Band wird mit jedem Teil schneller.
 // Daten in der Spieldatei unter `sortierband: [{ name, kisten: [{ name, farbe, dinge: [{ name, icon, warum? }] }] }]`.
-import { appendHtml, closeOnBackdrop, closeOnEscape } from "../../core/dom.js";
-import { createTimers } from "../../core/timers.js";
-import { merkzettelHtml, ergebnisHtml } from "./merkzettel.js";
+// Spiel-Paket: Gerüst in sortierband.html, Aussehen in sortierband.css, hier nur das Verhalten.
+import { closeOnBackdrop, closeOnEscape } from "../../js/core/dom.js";
+import { createTimers } from "../../js/core/timers.js";
+import { ladePaket, vorlage, neuAnimieren } from "../../js/engine/spiele/paket.js";
+import { merkzettelHtml, ergebnisKnoten } from "../../js/engine/spiele/merkzettel.js";
 
 const RUNDE = 10;            // Teile pro Runde
-const START_TEMPO = 48;      // px pro Sekunde
-const TEMPO_PLUS = 5;        // je Teil schneller
+// Tempo und Abstand in Bandlängen: auf einem schmalen Band (Handy) dauert die Fahrt genauso lang wie am PC.
+// Bezug: das Band am PC ist 630 px lang (dort 48 px/s, je Teil 5 px/s schneller, 200 px Abstand).
+const START_TEMPO = 48 / 630;  // Bandlängen pro Sekunde
+const TEMPO_PLUS = 5 / 630;    // je Teil schneller
+const ABSTAND = 200 / 630;     // nächstes Teil erst, wenn das letzte so weit gefahren ist …
+const ABSTAND_LUFT = 16;       // … mindestens aber eine Teilbreite plus diese Lücke (px)
 const BAND_MUSTER = 22;      // Breite eines Bandstreifens in px (für die Bandgeschwindigkeit)
 const ZETTEL_MS = 3000;      // so lange bleibt der Hinweis stehen, mit eigener Erklärung länger
 const ZETTEL_WARUM_MS = 5000;
 
 const shuffle = list => list.map(value => [Math.random(), value]).sort((a, b) => a[0] - b[0]).map(pair => pair[1]);
-const esc = text => String(text).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-
-function bandHtml(t, spiel) {
-  return '<div class="overlay" id="spielSortier" hidden>' +
-    '<div class="dialog spiel-dialog accent-' + spiel.accent + '" role="dialog" aria-modal="true" aria-labelledby="sortierTitel">' +
-      '<button type="button" class="close" id="sortierClose" aria-label="' + t("common.close") + '" hidden>&times;</button>' +
-      '<div class="spiel-hud">' +
-        '<div class="spiel-hud__target" id="sortierTitel">' + spiel.titel + "</div>" +
-        '<div class="spiel-hud__right" id="sortierHudRight" hidden>' +
-          '<span class="spiel-hud__score">' + t("spiele.scoreLabel") + ' <b id="sortierScore">0</b></span>' +
-          '<button type="button" class="btn btn--sm" id="sortierAbbr">' + t("spiele.cancel") + "</button>" +
-        "</div>" +
-      "</div>" +
-      '<div class="sb-hall" id="sortierHall" role="img" aria-label="' + t("spiele.sortier.hall") + '" hidden>' +
-        '<div class="sb-lamp sb-lamp--a"></div><div class="sb-lamp sb-lamp--b"></div>' +
-        '<div class="sb-floor"></div>' +
-        '<div class="sb-leg sb-leg--a"></div><div class="sb-leg sb-leg--b"></div>' +
-        '<div class="sb-frame"></div>' +
-        '<div class="sb-belt" id="sortierBelt"></div>' +
-        '<div class="sb-end"></div>' +
-        '<div class="sb-chute" id="sortierChute"></div>' +
-        '<div class="sb-bins" id="sortierBins"></div>' +
-        '<div class="sb-note" id="sortierNote" hidden></div>' +
-      "</div>" +
-      '<div class="spiel-screen sb-screen" id="sortierOv" hidden></div>' +
-    "</div>" +
-  "</div>";
-}
 
 export function create(spiel, data, ctx) {
   const { t, mascot } = ctx;
   const themen = data.sortierband;
-  const overlay  = appendHtml(document.body, bandHtml(t, spiel));
-  const $        = id => overlay.querySelector("#" + id);
-  const hall     = $("sortierHall");
-  const belt     = $("sortierBelt");
-  const chute    = $("sortierChute");
-  const bins     = $("sortierBins");
-  const note     = $("sortierNote");
-  const ov       = $("sortierOv");
-  const scoreEl  = $("sortierScore");
-  const hudRight = $("sortierHudRight");
-  const btnClose = $("sortierClose");
-
   const timers = createTimers();
   let thema = 0, runde = null, narr = null, noteTimer = null;
+  let teile = null, overlay, hall, belt, chute, bins, note, ov, scoreEl, hudRight, btnClose;
+
+  const bereit = ladePaket(new URL("./", import.meta.url), "sortierband").then(vorlagen => {
+    teile = name => vorlage(vorlagen, name, t);
+    overlay = teile("fenster").firstElementChild;
+    document.body.appendChild(overlay);
+    const $ = id => overlay.querySelector("#" + id);
+    hall = $("sortierHall");
+    belt = $("sortierBelt");
+    chute = $("sortierChute");
+    bins = $("sortierBins");
+    note = $("sortierNote");
+    ov = $("sortierOv");
+    scoreEl = $("sortierScore");
+    hudRight = $("sortierHudRight");
+    btnClose = $("sortierClose");
+    overlay.querySelector(".dialog").classList.add("accent-" + spiel.accent);
+    $("sortierTitel").textContent = spiel.titel;
+
+    // Alle Knöpfe über data-action, ein Zuhörer für das ganze Fenster (Schirme werden neu gefüllt, Zuhörer bleiben)
+    const aktionen = { close, cancel: abbrechen, start, again: zeigeStart, stop: close, thema: waehleThema };
+    overlay.addEventListener("click", event => {
+      const knopf = event.target.closest("[data-action]");
+      if (knopf) aktionen[knopf.dataset.action](knopf);
+    });
+    closeOnBackdrop(overlay, close);
+    closeOnEscape(overlay, close);
+  });
 
   function stopAll() {
     timers.clear();
@@ -70,10 +64,10 @@ export function create(spiel, data, ctx) {
     if (narr) { narr.destroy(); narr = null; }
   }
 
-  function zeigeSchirm(html) {
+  function zeigeSchirm(...inhalt) {
     hall.hidden = true;
     ov.hidden = false;
-    ov.innerHTML = html;
+    ov.replaceChildren(...inhalt);
   }
 
   const kistenText = index => t("spiele.sortier.boxes", { kisten: themen[index].kisten.map(kiste => kiste.name).join(" · ") });
@@ -82,22 +76,24 @@ export function create(spiel, data, ctx) {
     stopAll();
     hudRight.hidden = true;
     btnClose.hidden = false;
-    zeigeSchirm(
-      '<div class="spiel-mascot" id="sbStartMascot"></div>' +
-      "<h2>" + spiel.titel + "</h2>" +
-      "<p>" + t("spiele.sortier.startHint") + "</p>" +
-      '<div class="sb-topics" id="sbTopics">' +
-        themen.map((th, k) => '<button type="button" class="spiel-race-opt' + (k === thema ? " is-on" : "") + '" data-k="' + k + '">' + esc(th.name) + "</button>").join("") +
-      "</div>" +
-      '<p class="sb-topics__boxes" id="sbBoxes">' + esc(kistenText(thema)) + "</p>" +
-      '<button type="button" class="btn btn--primary" id="sbStartBtn">' + t("spiele.startCta") + "</button>");
-    narr = mascot.createNarrator(ov.querySelector("#sbStartMascot"));
-    ov.querySelectorAll("#sbTopics button").forEach(button => button.addEventListener("click", () => {
-      thema = Number(button.dataset.k);
-      ov.querySelectorAll("#sbTopics button").forEach(other => other.classList.toggle("is-on", other === button));
-      ov.querySelector("#sbBoxes").textContent = kistenText(thema);
+    const schirm = teile("start");
+    schirm.querySelector('[data-ref="titel"]').textContent = spiel.titel;
+    schirm.querySelector("#sbTopics").append(...themen.map((th, k) => {
+      const knopf = teile("thema").firstElementChild;
+      knopf.textContent = th.name;
+      knopf.dataset.k = k;
+      knopf.classList.toggle("is-on", k === thema);
+      return knopf;
     }));
-    ov.querySelector("#sbStartBtn").addEventListener("click", start);
+    schirm.querySelector("#sbBoxes").textContent = kistenText(thema);
+    zeigeSchirm(schirm);
+    narr = mascot.createNarrator(ov.querySelector("#sbStartMascot"));
+  }
+
+  function waehleThema(knopf) {
+    thema = Number(knopf.dataset.k);
+    ov.querySelectorAll("#sbTopics button").forEach(other => other.classList.toggle("is-on", other === knopf));
+    ov.querySelector("#sbBoxes").textContent = kistenText(thema);
   }
 
   function start() {
@@ -108,10 +104,15 @@ export function create(spiel, data, ctx) {
     hudRight.hidden = false;
     btnClose.hidden = true;
     scoreEl.textContent = "0";
-    bins.innerHTML = th.kisten.map(kiste =>
-      '<div class="sb-bin" data-kiste="' + esc(kiste.name) + '" style="--sign:' + esc(kiste.farbe) + '"><div class="sb-sign">' + esc(kiste.name) + "</div></div>").join("");
-    const teile = shuffle(th.kisten.flatMap(kiste => kiste.dinge.map(ding => ({ ...ding, kiste: kiste.name })))).slice(0, RUNDE);
-    const r = runde = { teile, aufBand: [], raus: 0, fertig: 0, punkte: 0, fehler: [], tempo: START_TEMPO, naechstesBei: 0.4, zeit: 0 };
+    bins.replaceChildren(...th.kisten.map(kiste => {
+      const bin = teile("kiste").firstElementChild;
+      bin.dataset.kiste = kiste.name;
+      bin.style.setProperty("--sign", kiste.farbe);
+      bin.firstElementChild.textContent = kiste.name;
+      return bin;
+    }));
+    const liste = shuffle(th.kisten.flatMap(kiste => kiste.dinge.map(ding => ({ ...ding, kiste: kiste.name })))).slice(0, RUNDE);
+    const r = runde = { teile: liste, aufBand: [], raus: 0, fertig: 0, punkte: 0, fehler: [], tempo: START_TEMPO, teilBreite: 0, naechstesBei: 0.4, zeit: 0 };
     belt.classList.add("is-running");
     chute.classList.remove("is-empty");
     let zuletzt = performance.now();
@@ -120,15 +121,19 @@ export function create(spiel, data, ctx) {
       const dt = Math.min(0.05, (jetzt - zuletzt) / 1000);
       zuletzt = jetzt;
       r.zeit += dt;
-      belt.style.setProperty("--belt-s", (BAND_MUSTER / r.tempo) + "s");
-      const platz = r.aufBand.every(teil => teil.weg || teil.x > 200);
+      // Maße aus dem Layout (CSS legt Band und Teile fest), erst lesen, dann schreiben
+      const bandLaenge = belt.offsetWidth, bandEnde = belt.offsetLeft + bandLaenge;
+      const tempo = r.tempo * bandLaenge;   // px pro Sekunde
+      belt.style.setProperty("--belt-s", (BAND_MUSTER / tempo) + "s");
+      const abstand = Math.max(ABSTAND * bandLaenge, r.teilBreite + ABSTAND_LUFT);
+      const platz = r.aufBand.every(teil => teil.weg || teil.x > abstand);
       if (r.raus < r.teile.length && r.zeit >= r.naechstesBei && platz) einwerfen(r);
-      const ende = hall.clientWidth - 70;
       for (const teil of r.aufBand) {
         if (teil.weg || teil.zieht) continue;
-        teil.x += r.tempo * dt;
+        teil.x += tempo * dt;
         teil.node.style.left = teil.x + "px";
-        if (teil.x > ende) einsortieren(teil, null);
+        // fällt herunter, sobald es zu zwei Dritteln über das Bandende ragt
+        if (teil.x + r.teilBreite / 3 > bandEnde) einsortieren(teil, null);
       }
       if (r.raus >= r.teile.length) chute.classList.add("is-empty");
       if (r.fertig >= r.teile.length) { timers.later(() => runde === r && auswertung(r), 700); return; }
@@ -139,10 +144,11 @@ export function create(spiel, data, ctx) {
 
   function einwerfen(r) {
     const ding = r.teile[r.raus++];
-    const node = document.createElement("div");
-    node.className = "sb-item";
-    node.innerHTML = '<span class="sb-item__icon" aria-hidden="true">' + ding.icon + '</span><span class="sb-item__name">' + esc(ding.name) + "</span>";
+    const node = teile("teil").firstElementChild;
+    node.querySelector(".sb-item__icon").textContent = ding.icon;
+    node.querySelector(".sb-item__name").textContent = ding.name;
     hall.appendChild(node);
+    r.teilBreite ||= node.offsetWidth;   // alle Teile sind gleich breit (CSS), einmal je Runde messen
     const teil = { ...ding, node, x: 6, weg: false, zieht: false };
     node.style.left = teil.x + "px";
     ziehbar(teil, r);
@@ -190,9 +196,7 @@ export function create(spiel, data, ctx) {
   }
 
   function blinken(bin, klasse, ms) {
-    bin.classList.remove(klasse);
-    void bin.offsetWidth;
-    bin.classList.add(klasse);
+    neuAnimieren(bin, klasse);
     timers.later(() => bin.classList.remove(klasse), ms);
   }
 
@@ -205,9 +209,7 @@ export function create(spiel, data, ctx) {
     if (bin === richtig) {
       r.punkte++;
       scoreEl.textContent = r.punkte;
-      scoreEl.classList.remove("sb-pop");
-      void scoreEl.offsetWidth;
-      scoreEl.classList.add("sb-pop");
+      neuAnimieren(scoreEl, "sb-pop");
       blinken(bin, "is-ok", 450);
       const halle = hall.getBoundingClientRect(), rect = bin.getBoundingClientRect();
       const mitte = rect.left - halle.left + rect.width / 2;
@@ -215,9 +217,7 @@ export function create(spiel, data, ctx) {
       teil.node.style.top = (rect.top - halle.top - 40) + "px";
       teil.node.classList.add("is-in");
       timers.later(() => teil.node.remove(), 350);
-      const plus = document.createElement("div");
-      plus.className = "sb-plus";
-      plus.textContent = "+1";
+      const plus = teile("plus").firstElementChild;
       plus.style.left = (mitte - 12) + "px";
       plus.style.top = (rect.top - halle.top - 30) + "px";
       hall.appendChild(plus);
@@ -229,25 +229,13 @@ export function create(spiel, data, ctx) {
     blinken(richtig, "is-hint", 1400);
     teil.node.classList.add("is-falling");
     timers.later(() => teil.node.remove(), 750);
-    note.innerHTML = "<b>" + t(bin ? "spiele.sortier.wrong" : "spiele.sortier.missed") + "</b> " +
-      (teil.warum ? esc(teil.warum) : teil.icon + " " + esc(t("spiele.sortier.belongs", { ding: teil.name, kiste: teil.kiste })));
+    note.querySelector('[data-ref="was"]').textContent = t(bin ? "spiele.sortier.wrong" : "spiele.sortier.missed");
+    note.querySelector('[data-ref="warum"]').textContent =
+      teil.warum || teil.icon + " " + t("spiele.sortier.belongs", { ding: teil.name, kiste: teil.kiste });
     note.hidden = false;
-    note.classList.remove("is-shown");
-    void note.offsetWidth;
-    note.classList.add("is-shown");
+    neuAnimieren(note, "is-shown");
     timers.cancel(noteTimer);
     noteTimer = timers.later(() => { note.hidden = true; }, teil.warum ? ZETTEL_WARUM_MS : ZETTEL_MS);
-  }
-
-  const nochmalHtml = () =>
-    '<div class="btn-row">' +
-      '<button type="button" class="btn btn--primary" id="sbAgain">' + t("spiele.again") + "</button>" +
-      '<button type="button" class="btn" id="sbStop">' + t("spiele.stop") + "</button>" +
-    "</div>";
-
-  function bindNochmal() {
-    ov.querySelector("#sbAgain").addEventListener("click", zeigeStart);   // Nochmal: zurück zum Startschirm, dort das Thema wählen
-    ov.querySelector("#sbStop").addEventListener("click", close);
   }
 
   function auswertung(r) {
@@ -259,38 +247,35 @@ export function create(spiel, data, ctx) {
     const merkHtml = r.punkte * 2 < gesamt
       ? merkzettelHtml({ thema: { label: th.name, merksatz: th.merksatz, beispiele: th.beispiele } }, ["thema"], t)
       : "";
-    zeigeSchirm(ergebnisHtml(
-      '<div class="spiel-mascot" id="sbEndMascot"></div>' +
-      "<h2>" + (r.punkte === gesamt ? t("spiele.sortier.perfectTitle") : t("spiele.sortier.resultTitle", { n: r.punkte, total: gesamt })) + "</h2>" +
-      "<p>" + esc(t("spiele.sortier.topicLine", { thema: th.name })) + "</p>",
-      merkHtml, nochmalHtml()));
+    const kopf = teile("ergebnis");
+    kopf.querySelector('[data-ref="titel"]').textContent = r.punkte === gesamt
+      ? t("spiele.sortier.perfectTitle")
+      : t("spiele.sortier.resultTitle", { n: r.punkte, total: gesamt });
+    kopf.querySelector('[data-ref="thema"]').textContent = t("spiele.sortier.topicLine", { thema: th.name });
+    zeigeSchirm(ergebnisKnoten(kopf, merkHtml, teile("knoepfe")));
     mascot.showResult(ov.querySelector("#sbEndMascot"), r.punkte, gesamt);
-    bindNochmal();
   }
 
   // vorzeitig abbrechen: trauriges Maskottchen, Nochmal / Aufhören (wie bei den anderen Spielen)
   function abbrechen() {
     stopAll();
     hudRight.hidden = true;
-    zeigeSchirm('<div class="spiel-mascot spiel-mascot--bare" id="sbAbbrMascot"></div>' + nochmalHtml());
+    zeigeSchirm(teile("abbruch"), teile("knoepfe"));
     mascot.showResult(ov.querySelector("#sbAbbrMascot"), 0, 1);
-    bindNochmal();
   }
 
   function open() {
-    overlay.hidden = false;
-    zeigeStart();
+    return bereit.then(() => {
+      overlay.hidden = false;
+      zeigeStart();
+    });
   }
 
   function close() {
+    if (!overlay) return;
     stopAll();
     overlay.hidden = true;
   }
-
-  $("sortierAbbr").addEventListener("click", abbrechen);
-  btnClose.addEventListener("click", close);
-  closeOnBackdrop(overlay, close);
-  closeOnEscape(overlay, close);
 
   return { open, close };
 }

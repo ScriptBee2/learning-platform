@@ -37,3 +37,23 @@ export function ergebnisHtml(kopfHtml, merkHtml, knoepfeHtml) {
     '<div class="spiel-result__btns">' + knoepfeHtml + "</div>" +
   "</div>";
 }
+
+// Wie ergebnisHtml, aber mit fertigen Knoten für Kopf und Knöpfe (Spiel-Pakete mit Templates).
+// Der Merkzettel bleibt HTML: Merksätze und Beispiele kommen mit <b> aus der Spieldatei.
+export function ergebnisKnoten(kopf, merkHtml, knoepfe) {
+  const frag = document.createDocumentFragment();
+  if (!merkHtml) {
+    frag.append(kopf, knoepfe);
+    return frag;
+  }
+  const teil = (klasse, inhalt) => {
+    const div = document.createElement("div");
+    div.className = klasse;
+    if (typeof inhalt === "string") div.innerHTML = inhalt; else div.append(inhalt);
+    return div;
+  };
+  const raster = teil("spiel-result", teil("spiel-result__head", kopf));
+  raster.append(teil("spiel-result__merk", merkHtml), teil("spiel-result__btns", knoepfe));
+  frag.append(raster);
+  return frag;
+}

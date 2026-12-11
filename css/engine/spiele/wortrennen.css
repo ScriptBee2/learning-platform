@@ -72,14 +72,6 @@
 /* Zuordnen */
 .spiel-race-ask { margin-top: var(--sp-5); text-align: center; }
 .spiel-race-ask__lead { margin-bottom: var(--sp-3); font-size: var(--fs-sm); }
-.spiel-race-opts { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-2); }
-.spiel-race-opt {
-  padding: var(--sp-2) var(--sp-4); border-radius: var(--r-pill);
-  border: 2px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface));
-  color: var(--text-strong); font-family: var(--font); font-size: var(--fs-md); font-weight: 700;
-  cursor: pointer; transition: transform .12s, box-shadow .12s, background .12s;
-}
-.spiel-race-opt:hover { transform: translateY(-2px); box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 35%, transparent); }
 
 /* HUD: Hürden-Zähler + Stoppuhr */
 .spiel-race-hud {

@@ -36,7 +36,8 @@
 }
 
 /* ===== Spielfenster ===== */
-.spiel-dialog { max-width: 920px; width: min(92vw, 920px); padding: var(--sp-6); }
+/* Breite je Spiel über --spiel-breite (Spiel-Paket setzt sie an seinem Fenster) */
+.spiel-dialog { max-width: var(--spiel-breite, 920px); width: min(92vw, var(--spiel-breite, 920px)); padding: var(--sp-6); }
 .spiel-hud {
   display: flex; flex-wrap: wrap; gap: var(--sp-3);
   align-items: center; justify-content: space-between; margin-bottom: var(--sp-4);
@@ -46,6 +47,16 @@
 .spiel-hud__right { display: flex; align-items: center; gap: var(--sp-5); font-size: var(--fs-lg); }
 .spiel-hud__score { color: var(--text-muted); }
 .spiel-hud__score b { color: var(--text-strong); }
+
+/* Runde Auswahlknöpfe (Wörter-Rennen, Forscher-Labor, Sortierband) */
+.spiel-race-opts { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-2); }
+.spiel-race-opt {
+  padding: var(--sp-2) var(--sp-4); border-radius: var(--r-pill);
+  border: 2px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  color: var(--text-strong); font-family: var(--font); font-size: var(--fs-md); font-weight: 700;
+  cursor: pointer; transition: transform .12s, box-shadow .12s, background .12s;
+}
+.spiel-race-opt:hover { transform: translateY(-2px); box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 35%, transparent); }
 
 /* Start-, Intro-, Abbruch- und Auswertungsschirm */
 .spiel-screen {
