@@ -85,12 +85,12 @@ export function physikWerkzeug({ el, txt, tween }) {
 
   // --- Spiegel ---
 
-  // waagerechter Spiegel von x1 bis x2 auf Höhe y, mit Schraffur darunter
-  function mirror(x1, x2, y, text) {
+  // waagerechter Spiegel von x1 bis x2 auf Höhe y, mit Schraffur darunter; Name rechts daneben oder bei at ({ x, y })
+  function mirror(x1, x2, y, text, at) {
     el("rect", { x: x1, y, width: x2 - x1, height: 14, rx: 3, class: "mirror" });
     el("line", { x1: x1 + 6, y1: y + 3, x2: x2 - 6, y2: y + 3, class: "mirror__shine" });
     for (let x = x1 + 10; x <= x2 - 4; x += 20) el("line", { x1: x, y1: y + 14, x2: x - 12, y2: y + 28, class: "mirror__hatch" });
-    label(text, x2 + 34, y + 12);
+    label(text, at ? at.x : x2 + 34, at ? at.y : y + 12);
   }
 
   // raue Fläche (z. B. Papier) als Zickzack
