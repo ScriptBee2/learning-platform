@@ -79,6 +79,7 @@ Reihenfolge der Stylesheets: KaTeX → `theme.css` → `base.css` → gemeinsame
 | `page--scroll` | Lese- und Lernseiten, die normal scrollen |
 | `page--fit` | Werkzeuge, die genau ins Fenster passen (Periodensystem) |
 | `page--with-sidebar` | hält rechts Platz für die Seitenleiste frei |
+| `page--thema` | Themenseite und eigene Seiten eines Themas (z. B. Periodensystem): auf dem Handy Kopfzeile oben, Leiste unten (siehe „Handy“ in Abschnitt 6) |
 
 ## 4. Tokens
 
@@ -97,7 +98,7 @@ Alle Werte sind CSS-Variablen auf `:root`: Farben und Schatten in `theme.css`, a
 | `--shine` | `#ffffff` | Glanzlichter, Weiß auf Farbe |
 | `--paper-line` / `--paper-margin` | braun / rot, transparent | Heftlinien und Randlinie des Seitenhintergrunds |
 | `--ink` | `#1a1310` | Tinte: Handschrift-Titel, Konturen der Holzschilder |
-| `--wood-…` | beige | Holzschilder Zurück-Pfeil und Home (`face`, `edge`, `grain`, `grain-light`, `line`) |
+| `--wood-…` | beige | Holzschilder Zurück-Pfeil und Home (`face`, `edge`, `grain`, `line`) |
 | `--text` | `#2c3440` | Fließtext |
 | `--text-muted` | `#56637a` | Hinweise, Beschriftungen |
 | `--text-strong` | `#1e293b` | Hervorhebungen, Formeln |
@@ -142,7 +143,8 @@ Zeilenhöhe: `--lh-normal` (1.5) für UI, `--lh-relaxed` (1.65) für Erklärtext
 
 - Feste Maße, die mehrfach vorkommen oder auf dem Handy anders sein müssen, stehen als Variable: global in `base.css` (`--content-max`, `--text-measure`, `--sidebar-w` …), sonst oben im Baustein oder Paket (`--fenster-breite`, `--spiel-hoehe`, `--sb-band-oben`, `--ps-kachel` …). Fürs Handy wird die Variable umgestellt, nicht die Regel wiederholt.
 - Abgeleitete Maße mit `calc()` aus der Variable bilden (z. B. Gestell = Bandoberkante + Bandhöhe), damit eine Änderung alles mitnimmt.
-- Grenzen: **Handy bis 600 px** (`max-width: 600px`, in JS dieselbe Zahl), Seitenleiste zu unter 900 px, Tablet 601–1180 px nur für Seitenraster. Keine weiteren Grenzen erfinden; Ausnahme ist der Erklär-Player mit seinen gezeichneten Bühnen.
+- Grenzen: **Handy bis 600 px** (`max-width: 600px`, in JS dieselbe Zahl), Seitenleiste zu unter 900 px, Tablet 601–1180 px nur für Seitenraster. Dazu **niedrige Handys** `(max-width: 600px) and (max-height: 760px)`: kleine Handys und jedes Handy mit eingeblendeten Browserleisten; dort nur Abstände und Größen enger, Aufbau gleich. Geprüft wird bei 390 × 844, 375 × 667 und 360 × 640. Keine weiteren Grenzen erfinden; Ausnahme ist der Erklär-Player mit seinen gezeichneten Bühnen.
+- Nur-PC-Regeln stehen in `@media not (max-width: 600px)`, damit das Handy sie nicht wieder überschreiben muss.
 
 ### Formen, Schatten, Ebenen
 
@@ -150,7 +152,7 @@ Muster: `--karo` (Karo-Papier, 14-px-Kästchen; einzeln `--karo-quer`/`--karo-la
 
 Radien: `--r-sm` 8 · `--r-md` 12 (Knöpfe, Karten) · `--r-lg` 16 · `--r-xl` 20 (Dialoge) · `--r-2xl` 24 (große Auswahl-Karten) · `--r-pill`.
 Schatten: `--shadow-sm` (aufliegendes Papier: Karten, Postits), `--shadow-md` (angehoben: Hover, Tooltip, schwebende Leisten), `--shadow-lg` (Dialoge), `--shadow-inset` (vertiefte Spielflächen). Farbige Leuchteffekte mit `color-mix()` aus `--accent` sind erlaubt.
-Ebenen (`z-index`): `--z-back` 5 · `--z-sidebar` 8 · `--z-float` 9 (Tipp-Hamster, Banner) · `--z-overlay` 10 · `--z-tooltip` 20. Keine anderen Zahlen verwenden.
+Ebenen (`z-index`): `--z-raised` 2 · `--z-back` 5 · `--z-sidebar` 8 (auch Ansichten auf dem Handy) · `--z-float` 9 (Maskottchen, Banner) · `--z-leiste` 10 (untere Leiste auf dem Handy: das Maskottchen schaut dahinter hervor) · `--z-overlay` 11 · `--z-tooltip` 20 (auch die Rückfrage von unten). Keine anderen Zahlen verwenden; innerhalb eines Spiels sind kleine Zahlen für die eigene Bühne erlaubt.
 
 ## 5. Akzentfarbe
 
@@ -181,13 +183,31 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Lernkarten-Kasten | `.card-box` > `.card-box__cards` > `button.card-box__card` (+ `.card-box__front`), gebaut von `fillCardBox` | Farbe über `--accent` je Karte; Hover zieht die Karte heraus |
 | Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px). Eigene Breite: nur `--fenster-breite` setzen; schmaler als der Bildschirm wird das Fenster von allein | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
 | Schließen | `button.close` oben rechts, auf farbigem Titel `.close--on-accent` | |
-| Lernkarte | `.dialog.bigcard` > `.bigcard__counter`, `.bigcard__title`, `.bigcard__body.prose`, `.btn.btn--primary.bigcard__action` | |
+| Lernkarte | `.dialog.bigcard` > `.bigcard__title` + `.bigcard__body.prose` (+ `.close`), gebaut von `createLernkarten` | auf dem Handy über den ganzen Schirm |
 | Lern-Fenster (Quiz, Übungen) | `.dialog.lern-fenster` > `.lern-fenster__kopf` (Fortschritt/Zähler + `.close`) + `.lern-fenster__inhalt` (scrollt, Innenabstand `--lf-rand`) > Startschirm `.start` oder Blatt `.paper` | feste Größe 560 px breit, oben verankert; Gerüste in `html/vorlagen/` |
 | Tooltip | `<span class="tip" data-tip="Erklärung">Begriff</span>` | rechts am Rand: `tip--end` |
 | Fließtext | `.prose` | Absätze und Listen mit einheitlichen Abständen |
 | Eyebrow | `<h3 class="eyebrow">Warum?</h3>` | kleine Großbuchstaben-Überschrift in Kästen |
 
 **Erklärungen gehören zum Thema.** Eine ausführliche Erklärung ist ein großer Dialog auf der Seite ihres Themas, keine eigene Seite und keine eigene Karte auf der Übersicht. Andere Seiten verlinken per Anker darauf: `periodensystem.html#oktettregel` öffnet den Dialog direkt. Knöpfe auf derselben Seite nutzen `data-explain="…"`.
+
+### Handy (bis 600 px)
+
+Das Handy zeigt dieselben Bausteine, nur anders angeordnet. Am PC ändert sich dadurch nichts; Handy-Teile, die es am PC nicht gibt, sind dort `display: none`.
+
+| Baustein | Markup / Klasse | Hinweise |
+|---|---|---|
+| Kopfzeile | `.thema-kopf` > `.nav-buttons` (Zurück, Haus) + `.topbar` | bleibt oben stehen; Titel höchstens zwei Zeilen; am PC `display: contents` |
+| Untere Leiste | `.leiste` > `button.leiste__tab[data-ansicht]`, gebaut von `baueLeiste` (`js/page/leiste.js`) | erster Eintrag ist die Seite selbst („Wissen“, im Periodensystem „PSE“), dann je Panel mit `data-baustein` einer (Name aus dem Panel-Titel oder `data-kurz`) |
+| Ansicht | `.overlay.overlay--ansicht` (setzt die Leiste) oder `.overlay--ansicht-fest` (fest im HTML) | Fenster ohne Rahmen zwischen Kopf und Leiste; das `×` entfällt, Wechsel über die Leiste |
+| Titelzeile einer Ansicht | Name mit Icon links, rechts `.kopf-link` | `.kopf-link`: unterstrichener Text-Knopf („Beenden“, „Alle Spiele“) – überall derselbe |
+| Fortschritt | `.lern-punkte` > `.lern-punkt` (`--ok`, `--no`, `--jetzt`) | offene Punkte über `--punkt-offen` |
+| Rückfrage | `.lern-rueckfrage` (von unten), gebaut von `lernRunde` (`js/core/lernrunde.js`) | vor dem Beenden einer laufenden Runde; Farbe wie das Fenster |
+| Runder Knopf | `.lern-rund`, Symbol über `--ico` (`--ico-weiter`, `--ico-zurueck`, `--ico-fertig`), Größe `--rund`, `--rund-symbol` | „Weiter“ im Quiz, ‹ › ✓ im Lösungsweg; Symbol ist eine Maske in Textfarbe |
+| Großer Knopf | `.lern-knopf` (`--haupt` in Akzentfarbe) | über die ganze Breite, z. B. „Beenden“ auf dem Ergebnis |
+| Maskottchen im Inhalt | Container mit `.maskottchen-ecke` | sitzt unten rechts wie das Tipp-Maskottchen, Blase geht darüber auf |
+
+Regeln: Daumen-Ziele mindestens 44 px hoch (Text-Links wie `.kopf-link` 40 px); kein Hover-Effekt; was auf dem Handy nicht passt, scrollt im Inhalt, nie die ganze Seite unter der Leiste. Feedback nur dort, wo es auch am PC eins gibt (z. B. im Quiz nur ✓/✗ an den Antworten).
 
 ### Schritt-für-Schritt-Erklärungen (Erklär-Player)
 
@@ -289,6 +309,7 @@ Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hams
 - **Erzähler** in Schritt-für-Schritt-Erklärungen: übernimmt der Erklär-Player automatisch (`D.cheer()` für einen Freudensprung).
 - Größen und Ebene kommen aus `base.css`: `--mascot-size`, `--mascot-tip-size`, `--mascot-z`; die Schriftfarbe `--mascot-label-color` aus `theme.css`. Sie gelten für jedes Maskottchen; wer eine Größe ändern will, setzt nur `--mascot-size` am Container (der Hamster bekommt sie in `base.css` auf seine eigenen `--hamster-…`-Variablen übertragen).
 - Scroll-Seiten haben unten genug Abstand (`page--scroll`), damit der Hamster keinen Inhalt dauerhaft verdeckt.
+- **Handy:** Das Maskottchen sitzt immer unten rechts (über der Leiste, ein Stück dahinter), auch im Inhalt eines Spiels (`.maskottchen-ecke`). Beim Sprechen springt es hoch, die Blase geht darüber auf und darf dabei kurz etwas überdecken. Während Quiz, Übungen oder einem Spiel macht das Tipp-Maskottchen Pause.
 
 ## 10. Texte
 

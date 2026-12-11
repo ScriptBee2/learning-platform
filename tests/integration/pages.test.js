@@ -495,7 +495,7 @@ test("on a phone 'Stop' in a running quiz asks first, and only once an answer wa
     assert.equal(await count(".overlay--ansicht .level-card"), 3, "nothing answered yet: straight back to the levels");
     await page.click(".overlay--ansicht .level-card:not(:disabled)");
     await page.click(".overlay--ansicht .qz-opt:not([data-right])");
-    assert.equal(await isShown(".qz-rueck"), true);
+    assert.equal(await isShown(".overlay--ansicht .qz-next"), true, "wrong answer: only the round next button");
     await page.click(".overlay--ansicht .lern-beenden");
     assert.equal(await count(".lern-rueckfrage:not([hidden])"), 1);
     await page.click(".lern-rueckfrage:not([hidden]) [data-ref='bleiben']");

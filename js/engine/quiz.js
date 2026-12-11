@@ -126,7 +126,6 @@ export function createQuiz(data, ctx) {
     else blatt.querySelectorAll(".qz-tipbtn, .qz-tip").forEach(el => el.remove());
     const weiterText = index + 1 < set.length ? t("common.next") : t("quiz.result");
     blatt.querySelector(".qz-next").textContent = weiterText;
-    blatt.querySelector(".qz-rueck .lern-rund").setAttribute("aria-label", weiterText.replace(/\s*→$/, ""));   // runder Knopf: Pfeil statt Text
     body.replaceChildren(blatt);
     body.querySelector(".qz-q").focus();
   }
@@ -148,19 +147,12 @@ export function createQuiz(data, ctx) {
     renderDots();
     const tipBtn = body.querySelector(".qz-tipbtn");
     if (tipBtn) { tipBtn.hidden = true; body.querySelector(".qz-tip").hidden = true; }
-    // Rückmeldung unten auf dem Blatt (zeigt nur das Handy-CSS)
-    const rueck = body.querySelector(".qz-rueck");
-    rueck.hidden = false;
-    rueck.classList.add(ok ? "qz-rueck--ok" : "qz-rueck--no");
-    rueck.querySelector(".qz-rueck__titel").textContent = t(ok ? "quiz.richtig" : "quiz.nichtGanz");
-    if (ok) rueck.querySelector(".qz-rueck__text").remove();
-    else rueck.querySelector(".qz-rueck__text b").innerHTML = right.firstElementChild.innerHTML;
     if (ok) timer = setTimeout(next, HANDY.matches ? AUTO_NEXT_HANDY_MS : AUTO_NEXT_MS);
     else {
       const nextBtn = body.querySelector(".qz-next");
       nextBtn.hidden = false;
-      (HANDY.matches ? rueck.querySelector(".lern-rund") : nextBtn).focus({ preventScroll: true });
-      if (HANDY.matches) rueck.scrollIntoView({ block: "nearest" });   // auf niedrigen Handys liegt „Weiter“ sonst unter dem Rand
+      nextBtn.focus({ preventScroll: true });
+      if (HANDY.matches) nextBtn.scrollIntoView({ block: "nearest" });   // auf niedrigen Handys liegt „Weiter“ sonst unter dem Rand
     }
   }
 
