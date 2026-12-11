@@ -116,8 +116,15 @@
 
 /* Handy (Spiel als Ansicht, css/engine/spiele.css): Szene oben, die Wortarten der Runde unten untereinander (Daumen) */
 @media (max-width: 600px) {
-  .overlay--ansicht .wr-scene { flex: none; height: 300px; }
+  .overlay--ansicht .wr-scene { flex: none; height: var(--wr-szene-h, 300px); }
   .overlay--ansicht .wr-ask { margin-top: auto; padding-top: var(--sp-3); }
   .overlay--ansicht .wr-ask .spiel-race-opts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .overlay--ansicht .wr-ask .spiel-race-opt { min-height: 58px; font-size: 1.15rem; }
+}
+@media (max-width: 600px) and (max-height: 760px) {
+  .overlay--ansicht .wr-scene { --wr-szene-h: 245px; }
+  .overlay--ansicht .wr-ask { padding-top: var(--sp-2); }
+  .overlay--ansicht .wr-ask__lead { margin-bottom: var(--sp-2); }
+  .overlay--ansicht .wr-ask .spiel-race-opts { gap: 8px; }
+  .overlay--ansicht .wr-ask .spiel-race-opt { min-height: 48px; font-size: 1.05rem; }
 }

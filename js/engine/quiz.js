@@ -160,6 +160,7 @@ export function createQuiz(data, ctx) {
       const nextBtn = body.querySelector(".qz-next");
       nextBtn.hidden = false;
       (HANDY.matches ? rueck.querySelector(".lern-knopf") : nextBtn).focus({ preventScroll: true });
+      if (HANDY.matches) rueck.scrollIntoView({ block: "nearest" });   // auf niedrigen Handys liegt „Weiter“ sonst unter dem Rand
     }
   }
 
@@ -191,6 +192,7 @@ export function createQuiz(data, ctx) {
     const tip = body.querySelector(".qz-tip");
     tip.hidden = !tip.hidden;
     tipBtn.setAttribute("aria-expanded", String(!tip.hidden));
+    if (HANDY.matches && !tip.hidden) tip.scrollIntoView({ block: "nearest" });
   }
   const AKTIONEN = { close, nochmal: showIntro, weiter: next, tipp: tippUmschalten, antwort: answer };
   overlay.addEventListener("click", event => {

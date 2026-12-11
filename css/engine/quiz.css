@@ -124,3 +124,10 @@
   .qz-done .lern-ende { display: block; }
   .qz:has(.qz-done) .lern-beenden { visibility: hidden; }   /* auf dem Ergebnis nur der eine Knopf unten */
 }
+@media (max-width: 600px) and (max-height: 760px) {
+  .qz-q { margin-bottom: var(--sp-3); font-size: 1.15rem; }
+  .qz-opts { margin: 0 0 var(--sp-3); }
+  .qz-opt { min-height: 48px; padding: 8px 14px; }
+  .qz-opt::before { width: 26px; height: 26px; }
+  .qz-tipbtn { min-height: 42px; }
+}

@@ -330,7 +330,7 @@
    Element-Blatt über den ganzen Schirm, Bindungsfilm als Ansicht zwischen Kopf und Leiste.
    ===================================================================== */
 @media (max-width: 600px) {
-  :root { --ps-min-breite: 0px; --ps-min-hoehe: 0px; --ps-kachel: 96px; --ps-schale: 320px; }
+  :root { --ps-min-breite: 0px; --ps-min-hoehe: 0px; --ps-kachel: 96px; --ps-schale: 320px; --ps-zeile-h: 52px; }
 
   .ptable-wrap { flex-direction: column; align-items: stretch; justify-content: flex-start; overflow: hidden; }
 
@@ -365,9 +365,10 @@
   .ptable[data-modus="haupt"] {
     overflow-x: hidden; padding-left: var(--sp-1);
     grid-template-columns: 26px repeat(2, 1fr) 12px repeat(9, 0) repeat(6, 1fr);
-    grid-template-rows: 0 22px repeat(7, minmax(52px, auto));
+    grid-template-rows: 0 22px repeat(7, minmax(0, var(--ps-zeile-h)));   /* schrumpft, wenn der Platz knapp ist */
   }
   .ptable[data-modus="haupt"] :is(.element--neben, .axis--span, .axis--corner, .axis--sub) { display: none; }
+  .ptable[data-modus="haupt"] > .element { min-height: 0; overflow: hidden; }
   .ptable[data-modus="haupt"] .element__sym { font-size: 1.3rem; }
   .ptable[data-modus="haupt"] .element__name { display: block; max-width: 100%; overflow: hidden; font-size: 0.56rem; text-overflow: ellipsis; white-space: nowrap; }
   .ptable[data-modus="haupt"] .ptable__luecke { display: block; justify-self: center; width: 0; border-left: 2px dashed var(--border-strong); }
@@ -423,4 +424,32 @@
   .bondfilm__formula { font-size: 2.2rem; }
   .bondfilm__btns { grid-template-columns: 1fr 1fr; margin-top: var(--sp-1); }
   .bondfilm__stop { display: flex; flex-direction: column; justify-content: center; padding: var(--sp-6) var(--sp-4); }
+}
+
+/* Niedrige Handys: Stoffgruppen, Element-Blatt und Bindungsfilm enger, damit alles ohne Rollen passt */
+@media (max-width: 600px) and (max-height: 760px) {
+  :root { --ps-kachel: 86px; --ps-schale: 200px; }
+  .ps-werkzeug { gap: 6px; padding-top: var(--sp-2); }
+  .ps-modus button { min-height: 32px; }
+  .catbox__chips { gap: 5px; }
+  .catchip { min-height: 26px; font-size: 0.75rem; }
+  .ptable[data-modus="haupt"] .element__sym { font-size: 1.1rem; }
+  .ptable[data-modus="haupt"] + .ps-hinweis { margin-top: var(--sp-1); font-size: 0.8rem; }
+  .overlay > .detail { padding-top: calc(var(--sp-3) + env(safe-area-inset-top)); padding-bottom: calc(var(--sp-2) + env(safe-area-inset-bottom)); }
+  .tcell__sym { font-size: 1.7rem; }
+  .detail__name { font-size: 1.35rem; }
+  .detail__body { margin-top: var(--sp-3); }
+  .detail__body .facts > div { padding: 5px 10px; }
+  .detail__shell { margin-top: var(--sp-2); }
+  .detail__nav { margin-top: var(--sp-1); }
+  .bondfilm__head { padding-bottom: var(--sp-2); }
+  .bondfilm__body { padding: var(--sp-2) var(--sp-3); }
+  .bondfilm .bondfilm__stage { margin-bottom: var(--sp-2); }
+  .bondfilm__side { gap: var(--sp-2); }
+  .bondfilm__cap { height: calc(3 * 1.4em + 14px); padding: 7px 10px; font-size: 0.88rem; line-height: 1.4; }
+  .bondfilm__end { gap: 4px; }
+  .bondfilm__formula { font-size: 1.7rem; }
+  .bondfilm__name { font-size: 0.95rem; }
+  .bondfilm__btns { margin-top: 0; }
+  .bondfilm__btns .btn { min-height: 40px; padding-block: 4px; }
 }

@@ -118,6 +118,8 @@
   .ueb.is-loesung .lern-fenster__inhalt { overflow: hidden; }
   .ueb.is-loesung .lern-fenster__inhalt > .ueb-stage { flex: none; margin-bottom: 0; padding-bottom: 4px; border-radius: 3px 3px 0 0; box-shadow: none; }
   .ueb.is-loesung :is(.ueb-actions, .ueb-tipp__body--result) { display: none; }
+  .ueb.is-loesung .ueb-type { margin-bottom: 0; }
+  .ueb.is-loesung .ueb-prompt { margin-bottom: var(--sp-1); padding: 0.2em 2px; font-size: 1.05rem; line-height: 1.4; }   /* Aufgabe klein, der Platz gehört dem Schritt */
   .ueb.is-loesung .lern-fenster__inhalt > .ueb-loesung { flex: 1 1 0; min-height: 0; margin-top: 0; padding-top: 4px; border-radius: 0 0 3px 3px; background: var(--karo), var(--paper); }
   .ueb-loesung .expl-card { min-height: 0; padding-top: var(--sp-3); border-top: 2px dashed color-mix(in srgb, var(--accent) 45%, transparent); }
   .ueb-step-prompt, .ueb-back { display: none; }
@@ -153,4 +155,11 @@
   .ueb-result-btns { display: none; }
   .ueb-result .lern-ende { display: block; }
   .ueb:has(.ueb-result:not([hidden])) .lern-beenden { visibility: hidden; }
+}
+@media (max-width: 600px) and (max-height: 760px) {
+  .ueb-prompt { margin-bottom: var(--sp-2); font-size: 1.2rem; }
+  .ueb-loesung :is(.expl-narrator, .mascot-narrator) { width: 40px; height: 40px; }
+  .ueb-loesung .expl-card { padding-top: var(--sp-2); }
+  .ueb-loesung .expl-nav { padding-top: var(--sp-2); }
+  .ueb-loesung .expl-nav .btn { width: 48px; height: 48px; }
 }
