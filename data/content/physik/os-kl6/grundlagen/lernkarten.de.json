@@ -34,7 +34,9 @@
           "nurPc": true
         },
         {
-          "src": "assets/bilder/physik/schatten.svg"
+          "src": "assets/bilder/physik/schatten.svg",
+          "caption": "Schatten",
+          "captionNurPc": true
         }
       ]
     },
@@ -67,7 +69,9 @@
       "explainBtn": "licht-spiegel",
       "pictures": [
         {
-          "src": "assets/bilder/physik/reflexion.svg"
+          "src": "assets/bilder/physik/reflexion.svg",
+          "caption": "Spiegel",
+          "captionNurPc": true
         }
       ]
     },
@@ -138,7 +142,14 @@
       "explainBtn": "licht-linse",
       "pictures": [
         {
-          "src": "assets/bilder/physik/sammellinse.svg"
+          "src": "assets/bilder/physik/sammellinse.svg",
+          "caption": "Brennpunkt",
+          "captionNurPc": true
+        },
+        {
+          "src": "assets/bilder/physik/lupe.svg",
+          "caption": "Lupe",
+          "nurPc": true
         }
       ]
     },

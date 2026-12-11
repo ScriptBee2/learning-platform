@@ -91,7 +91,7 @@ function cardBodyHtml(card, t, math) {
     ? '<div class="card-example card-example--bilder">' +
         card.pictures.map(picture =>
           '<div class="card-example__item' + (picture.nurPc ? " card-example__item--nur-pc" : "") + '"><img src="' + siteUrl(picture.src).href + '" alt="">' +
-            (picture.caption ? '<span class="card-example__cap">' + picture.caption + "</span>" : "") + "</div>"
+            (picture.caption ? '<span class="card-example__cap' + (picture.captionNurPc ? " card-example__cap--nur-pc" : "") + '">' + picture.caption + "</span>" : "") + "</div>"
         ).join("") +
       "</div>"
     : "";
