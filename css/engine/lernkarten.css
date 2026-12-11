@@ -82,6 +82,8 @@
 /* Handy, Ansicht „Lernkarten“ (untere Leiste): Überschrift links, Karteikarten wie am PC, aber ohne Kasten –
    die Karten laufen unten einfach aus. Kein Herausziehen beim Antippen (kein Hover auf dem Handy). */
 @media (max-width: 600px) {
+  /* Bilder der Lernkarte untereinander über die ganze Breite: die Schrift darin ist sonst nicht lesbar */
+  .card-example--bilder { --lk-bild-breite: 100%; --lk-bild-hoehe: auto; --lk-bild-max: 190px; --lk-bild-fit: contain; flex-direction: column; gap: var(--sp-5); }
   .panel[data-baustein="lernkarten"] .panel__title { justify-content: flex-start; margin: 0 0 var(--sp-4); font-size: var(--fs-xl); line-height: 1.5; text-align: left; }
   .panel[data-baustein="lernkarten"] .card-box { --card-step: 56px; --karte-h: 220px; padding-top: 8px; }
   .panel[data-baustein="lernkarten"] .card-box__front { display: none; }
@@ -146,7 +148,7 @@
 }
 .card-example__item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: var(--sp-1); }
 .card-example__cap { font-size: var(--fs-sm); color: var(--text-muted); }
-.card-example__item img { height: 80px; max-width: 100%; }
+.card-example__item img { width: var(--lk-bild-breite, auto); height: var(--lk-bild-hoehe, 80px); max-width: 100%; max-height: var(--lk-bild-max, none); object-fit: var(--lk-bild-fit, fill); }
 .prose .muted { font-size: var(--fs-sm); }
 
 .formula-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--sp-4); }

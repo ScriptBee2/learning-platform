@@ -88,7 +88,7 @@ function cardBodyHtml(card, t, math) {
     ? '<ul class="card-list">' + card.points.map(point => "<li><strong>" + point.term + "</strong>: " + point.text + "</li>").join("") + "</ul>"
     : "";
   const pictures = card.pictures?.length
-    ? '<div class="card-example">' +
+    ? '<div class="card-example card-example--bilder">' +
         card.pictures.map(picture =>
           '<div class="card-example__item"><img src="' + siteUrl(picture.src).href + '" alt=""><span class="card-example__cap">' + picture.caption + "</span></div>"
         ).join("") +
