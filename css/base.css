@@ -519,11 +519,29 @@ strong { color: var(--text-strong); font-weight: 700; }
   .page--with-sidebar:has(.sidebar--collapsed) { padding-right: var(--page-pad); }
 }
 @media (max-width: 600px) {
-  .page--hub { padding: var(--sp-6) var(--sp-4); justify-content: flex-start; }
+  /* Übersichtsseiten: oben beginnen; unten Platz, damit das Maskottchen (unten rechts) nichts verdeckt */
+  .page--hub { justify-content: flex-start; gap: var(--sp-5); min-height: 100dvh; padding: var(--sp-6) var(--sp-5) calc(110px + env(safe-area-inset-bottom)); }
   .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .back svg, .home svg { height: 36px; }
   .bigcard__body { padding: var(--sp-4); }
   .overlay { padding: var(--sp-3); }
+
+  /* Maskottchen-Tipp immer unten rechts (links liegt der Daumen auf dem Inhalt), Blase öffnet nach links.
+     Die Libs lesen --<figur>-tip-left/-bottom; --mascot-tip-unten hebt es über eine untere Leiste. */
+  :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline) {
+    --tip-unten: calc(var(--mascot-tip-unten, 0px) + env(safe-area-inset-bottom));
+    --hamster-tip-left: auto; --nacho-tip-left: auto; --fisch-tip-left: auto; --schildkroete-tip-left: auto;
+    --hamster-tip-bottom: var(--tip-unten); --nacho-tip-bottom: var(--tip-unten); --fisch-tip-bottom: var(--tip-unten); --schildkroete-tip-bottom: var(--tip-unten);
+    right: 6px;
+  }
+  :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline)
+    :is(.hamster-tip__bubble, .nacho-tip__bubble, .fisch-tip__bubble, .schildkroete-tip__bubble) {
+    left: auto; right: 4px; bottom: calc(var(--_size) * 0.98); max-width: calc(100vw - 32px); border-radius: 16px; transform-origin: 90% 100%;
+  }
+  :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline)
+    :is(.hamster-tip__bubble, .nacho-tip__bubble, .fisch-tip__bubble, .schildkroete-tip__bubble)::after {
+    left: auto; right: 26px; bottom: -10px; border: 10px solid transparent; border-bottom: 0; border-top-color: var(--_bubble);
+  }
 }
 
 /* ---------- 13. Bewegung reduzieren ---------- */

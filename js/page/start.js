@@ -13,6 +13,7 @@ function renderStart(session) {
     catalog.moduleOfFach(fach.id).some(modul => isVisible(modul, profile)));
 
   document.title = t("start.documentTitle");
+  document.body.className = "page page--hub page--start";
   document.body.innerHTML =
     '<header class="hero"><h1 class="hero__title"><img class="hero__logo" src="' + siteUrl("assets/logo/nubnub.svg").href + '" alt="">' +
       '<span class="sr-only">' + t("start.title") + "</span></h1></header>" +

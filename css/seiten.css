@@ -89,11 +89,48 @@
   font-weight: 600;
 }
 @media (max-width: 600px) {
-  .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-8) var(--sp-8); width: 100%; max-width: 360px; }
-  .choices > *, .choices--cards > * { width: auto; }
-  .choices--cards { grid-template-columns: minmax(0, 1fr); max-width: 300px; }
-  .choice { padding: var(--sp-4) var(--sp-3); }
-  .choice--card { padding: 0 var(--sp-4) var(--sp-4); min-height: 0; }
+  /* Eine Spalte, jeder Eintrag ein Streifen über die ganze Breite: Bild links, Name (und Text) rechts */
+  .choices { flex-direction: column; flex-wrap: nowrap; gap: 24px; width: 100%; max-width: 360px; padding-top: var(--sp-1); }
+  .choices > *, .choices--cards > * { width: 100%; }
+  .choice__icon svg { width: 36px; height: 36px; }
+  /* Kein Auffächern und kein Anheben: ohne Maus bliebe es nach dem Antippen hängen */
+  .stack:hover .stack__sheet:nth-child(1), .stack:focus-within .stack__sheet:nth-child(1) { transform: translate(9px, 8px) rotate(2deg); }
+  .stack:hover .stack__sheet:nth-child(2), .stack:focus-within .stack__sheet:nth-child(2) { transform: translate(4px, 4px) rotate(1deg); }
+  .stack:hover .choice--postit, .stack:focus-within .choice--postit { transform: none; }
+
+  /* Startseite: Fächer als Post-it-Streifen, Schräglage nur angedeutet */
+  .page--start { --mascot-tip-size: 96px; }
+  .page--start .hero__logo { height: 72px; }
+  .stack { transform: rotate(calc(var(--r, 0deg) * 0.4)); }
+  .choice--postit { aspect-ratio: auto; flex-direction: row; justify-content: flex-start; gap: var(--sp-4); min-height: 84px; padding: 26px var(--sp-5) 12px; text-align: left; }
+  .choice--postit .choice__title { font-size: 1.6rem; }
+
+  /* Fachseite: Holzschild und Fachname in einer Zeile, darunter die Themen als quer liegende Karteikarten
+     (farbiger Streifen links mit Bild, rote Randlinie, rechts kariert mit Titel und Beschreibung) */
+  .page--fach { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; align-content: start; gap: var(--sp-6) var(--sp-4); padding-top: var(--sp-5); padding-inline: var(--sp-4); }
+  .page--fach .nav-buttons { margin: 0; }
+  .page--fach .hero { text-align: left; }
+  .page--fach .hero__title { font-size: 2.2rem; }
+  .choices--cards { grid-column: 1 / -1; max-width: none; padding-top: 0; }
+  .choice--card {
+    --streifen: 64px;
+    display: grid; grid-template-columns: var(--streifen) minmax(0, 1fr); grid-template-areas: "icon title" "icon text" "icon badge";
+    align-content: center; align-items: center; justify-items: start; column-gap: var(--sp-4); row-gap: 2px;
+    min-height: 96px; padding: var(--sp-3) var(--sp-4) var(--sp-3) 0; text-align: left;
+    transform: rotate(calc(var(--r, 0deg) * 0.5));
+    background:
+      linear-gradient(var(--note), var(--note)) 0 0 / var(--streifen) 100% no-repeat,
+      linear-gradient(var(--paper-red), var(--paper-red)) var(--streifen) 0 / 1.5px 100% no-repeat,
+      var(--karo-quer),
+      var(--karo-laengs) calc(var(--streifen) + 2px) 0 / 100% 100% no-repeat,
+      var(--paper);
+  }
+  .choice--card .choice__icon { grid-area: icon; justify-self: center; }
+  .choice--card .choice__icon svg { width: 34px; height: 34px; }
+  .choice--card .choice__title { grid-area: title; order: 0; display: block; height: auto; margin: 0; font-size: 1.55rem; }
+  .choice--card .choice__text { grid-area: text; font-size: var(--fs-sm); line-height: 1.35; }
+  .choice--card .badge { grid-area: badge; margin-top: var(--sp-1); }
+  .choice--card:hover, .choice--card:focus-visible { transform: rotate(calc(var(--r, 0deg) * 0.5)); box-shadow: var(--shadow-sm); }
 }
 
 /* Willkommensseite ohne ID (js/page/messages.js, Gerüst html/vorlagen/willkommen.html): links Logo, Satz und
@@ -142,6 +179,17 @@
   .willkommen { grid-template-columns: minmax(0, 1fr); max-width: 560px; gap: var(--sp-8); }
   .page--welcome { --willkommen-logo: clamp(90px, 15vh, 160px); }
 }
-@media (max-width: 600px) {   /* nur damit nichts übersteht; die Handy-Ansicht kommt mit Schritt 5 (lokal-memory/mobil-final/willkommen.css) */
-  .page--welcome { padding-inline: var(--sp-4); --mascot-size: 64px; }
+@media (max-width: 600px) {   /* Logo und Satz oben, Blatt über die ganze Breite, der Wunsch-Zettel rutscht unter das Blatt */
+  .page--welcome { padding: var(--sp-6) var(--sp-4) var(--sp-8); --willkommen-logo: 72px; --blatt-rand: 32px; --mascot-size: 64px; }
+  .willkommen { gap: var(--sp-6); }
+  .willkommen__kopf { display: contents; }
+  .willkommen__logo { margin: 0 auto; }
+  .willkommen__satz { margin-top: calc(-1 * var(--sp-4)); text-align: center; font-size: 1.35rem; }
+  .blatt { order: 1; transform: none; padding: 22px 16px calc(var(--mascot-size) * 0.95) 46px; }
+  .blatt__titel { font-size: 1.4rem; margin-bottom: 10px; }
+  .blatt__liste { gap: 14px; }
+  .blatt__liste li { grid-template-columns: 40px 1fr; column-gap: 12px; }
+  .blatt__liste b { font-size: 1.2rem; }
+  .blatt__liste span:not(.blatt__bild) { font-size: var(--fs-sm); line-height: 1.4; }
+  .wunsch-zettel { order: 2; justify-self: center; max-width: 340px; margin-top: var(--sp-10); font-size: var(--fs-sm); }
 }
