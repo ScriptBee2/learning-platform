@@ -1,79 +1,32 @@
-import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
+// Engine „uebungen": Aufgaben mit Tipp, Ergebnis und Lösungsweg. Gerüst: html/vorlagen/uebungen.html.
+import { closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
 import { shuffle } from "../core/random.js";
-import { panelHtml } from "../core/panel.js";
-import { startHtml, bindStart, LEVELS } from "../core/start.js";
+import { panel } from "../core/panel.js";
+import { startSchirm, bindStart, LEVELS } from "../core/start.js";
+import { vorlage } from "../core/vorlagen.js";
 
 export const PANEL = { title: "uebungen.title", icon: "stift", accent: "blue", rank: 2 };
+export const VORLAGEN = ["kern", "uebungen"];
 
 const LEVEL_ACCENT = { easy: "blue", medium: "amber", hard: "red" };
 const SET_SIZE = 8;
 
-function panelBody(t) {
-  return '<button type="button" class="btn btn--primary btn--block" id="uebBtn">' + t("uebungen.start") + "</button>";
-}
-
-function dialogHtml(t) {
-  return '<div class="overlay" id="uebOverlay" hidden>' +
-    '<div class="dialog quiz" id="uebBox" role="dialog" aria-modal="true" aria-labelledby="uebLead">' +
-      '<button type="button" class="close" id="uebClose" aria-label="' + t("common.close") + '">&times;</button>' +
-      '<div id="uebIntro"></div>' +
-      '<div class="quiz__bar" id="uebBar"><p class="quiz__counter" id="uebCounter"></p></div>' +
-      '<div id="uebStage" class="paper">' +
-        '<p class="quiz__lead" id="uebLead"></p>' +
-        '<p class="eyebrow ueb-type" id="uebType" hidden></p>' +
-        '<p class="quiz__prompt" id="uebPrompt" tabindex="-1"></p>' +
-        '<p class="ueb-tipp__body" id="uebTippBody" hidden></p>' +
-        '<div class="ueb-tipp__body ueb-tipp__body--result" id="uebResultBody" hidden></div>' +
-        // Unten auf dem Blatt: ein Hauptknopf (erst Ergebnis, dann Lösungsweg), darunter Tipp links und Weiter rechts
-        '<div class="ueb-actions">' +
-          '<button type="button" class="btn btn--primary btn--block ueb-main" id="uebResultBtn">' + t("uebungen.showResult") + "</button>" +
-          '<button type="button" class="btn btn--primary btn--block ueb-main" id="uebSolutionBtn">' + t("uebungen.showSolution") + "</button>" +
-          '<div class="ueb-actions__row">' +
-            '<button type="button" class="ueb-link ueb-link--tip" id="uebTippBtn" aria-expanded="false">&#128161; ' + t("uebungen.hint") + "</button>" +
-            '<button type="button" class="ueb-link ueb-link--next" id="uebNext"></button>' +
-          "</div>" +
-        "</div>" +
-      "</div>" +
-      '<div id="uebSolutionStage" class="paper" hidden>' +
-        '<div class="expl-card">' +
-          '<div class="expl-card__head">' +
-            '<div class="expl-narrator" id="uebNarrator"></div>' +
-            '<div><span class="eyebrow expl-card__step" id="uebStepNo"></span><h3 class="expl-card__title" id="uebStepTitle"></h3></div>' +
-          "</div>" +
-          '<div class="ueb-step-prompt" id="uebStepPrompt"></div>' +
-          '<div class="expl-steps" id="uebStepContent"></div>' +
-          '<div class="expl-nav">' +
-            '<button type="button" class="btn" id="uebStepPrev" disabled>&#8592;</button>' +
-            '<div class="expl-dots" id="uebStepDots" aria-hidden="true"></div>' +
-            '<button type="button" class="btn btn--primary" id="uebStepNext">&#8594;</button>' +
-          "</div>" +
-        "</div>" +
-        '<button type="button" class="btn btn--block ueb-back" id="uebBackBtn">&#8592; ' + t("uebungen.backToTask") + "</button>" +
-      "</div>" +
-      '<div class="quiz__result" id="uebResult" hidden>' +
-        '<div id="uebMascotResult"></div>' +
-        '<p class="quiz__score" id="uebScore"></p>' +
-        '<div class="ueb-result-btns">' +
-          '<button type="button" class="btn" id="uebAgain">' + t("common.again") + "</button>" +
-          '<button type="button" class="btn btn--primary" id="uebFinish">' + t("common.finish") + "</button>" +
-        "</div>" +
-      "</div>" +
-    "</div>" +
-  "</div>";
-}
-
-function stepSectionHtml(step, math) {
-  let html = "";
-  if (step.rule) html += "<div class='ueb-rule-box'>" + math.big(step.rule) + "</div>";
-  if (step.text) html += "<div class='ueb-step-explain'>" + math.html(step.text) + "</div>";
-  if (step.tex) html += "<div class='ueb-step-formula'>" + math.big(step.tex) + "</div>";
-  return "<section>" + html + "</section>";
+// Ein Schritt des Lösungswegs; Regel, Erklärung und Formel kommen aus den Daten (KaTeX/HTML)
+function schritt(step, math) {
+  const node = vorlage("uebungen-schritt");
+  const [regel, text, formel] = node.children;
+  if (step.rule) regel.innerHTML = math.big(step.rule); else regel.remove();
+  if (step.text) text.innerHTML = math.html(step.text); else text.remove();
+  if (step.tex) formel.innerHTML = math.big(step.tex); else formel.remove();
+  return node;
 }
 
 export function mount(slot, data, ctx) {
   const { t, sections, math, mascot } = ctx;
-  const panel = appendHtml(slot, panelHtml(t, PANEL, panelBody(t)));
-  const overlay = appendHtml(document.body, dialogHtml(t));
+  const openBtn = vorlage("uebungen-panel", t);
+  slot.append(panel(t, PANEL, openBtn));
+  const overlay = vorlage("uebungen-fenster", t);
+  document.body.append(overlay);
   const $ = id => overlay.querySelector("#" + id);
 
   const box = $("uebBox"), counter = $("uebCounter"), lead = $("uebLead"), typeEl = $("uebType");
@@ -100,11 +53,11 @@ export function mount(slot, data, ctx) {
     setAccent(box, PANEL.accent);
     for (const el of [bar, stage, solutionStage, resultEl]) el.hidden = true;
     intro.hidden = false;
-    intro.innerHTML = startHtml(t, {
+    intro.replaceChildren(startSchirm(t, {
       icon: PANEL.icon, title: t("uebungen.title"), sub: ctx.text(ctx.modul.titel),
       topics: [{ id: "", title: t("uebungen.allTopics") }, ...sections.map(section => ({ id: section.id, title: section.title }))],
       levels: LEVELS.map(id => ({ id, desc: t("uebungen.levelDesc." + id) }))
-    });
+    }));
     bindStart(intro, {
       isEmpty: (topic, level) => poolFor(topic, level).length === 0,
       onStart: (topic, level) => { currentTopic = topic; currentLevel = level; start(); }
@@ -115,7 +68,7 @@ export function mount(slot, data, ctx) {
     overlay.hidden = false;
     showIntro();
   }
-  panel.querySelector("#uebBtn").addEventListener("click", open);
+  openBtn.addEventListener("click", open);
 
   function start() {
     taskSet = shuffle(poolFor(currentTopic, currentLevel)).slice(0, SET_SIZE);
@@ -150,8 +103,12 @@ export function mount(slot, data, ctx) {
     resultBody.hidden = true;
     setMainButton(task.ergebnisHtml != null || task.ergebnis != null);
 
-    stepContent.innerHTML = task.solution.map(step => stepSectionHtml(step, math)).join("");
-    stepDots.innerHTML = task.solution.map((_, i) => "<span" + (i === 0 ? " class='on'" : "") + "></span>").join("");
+    stepContent.replaceChildren(...task.solution.map(step => schritt(step, math)));
+    stepDots.replaceChildren(...task.solution.map((_, i) => {
+      const dot = document.createElement("span");
+      if (i === 0) dot.className = "on";
+      return dot;
+    }));
 
     nextBtn.textContent = taskIndex + 1 < taskSet.length ? t("common.next") : t("common.finish");
     prompt.focus();

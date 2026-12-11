@@ -1,5 +1,6 @@
 import { runCustomPage } from "../page/custom.js";
-import { createQuiz } from "../engine/quiz.js";
+import { createQuiz, VORLAGEN as QUIZ_VORLAGEN } from "../engine/quiz.js";
+import { ladeVorlagen } from "../core/vorlagen.js";
 import { createLernkarten } from "../engine/lernkarten.js";
 import { ELEMENTS, loadElementNames } from "./elements.js";
 import { planBond, bondType, createBondFilm, isMain } from "./bindung.js";
@@ -540,6 +541,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   });
 
   // Quiz: gemeinsame Engine wie in allen Modulen
+  await ladeVorlagen(QUIZ_VORLAGEN);
   const quiz = createQuiz(content.quiz, {
     t: session.t, mascot: session.mascot, title: modul.titel ? session.text(modul.titel) : "", storeKey: modul.id
   });

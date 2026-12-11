@@ -77,10 +77,12 @@ Jede Engine exportiert `mount(slot, data, ctx)` und gibt `{ close }` zurück (sc
 
 Engines: `regelkarten`, `lernkarten`, `uebungen`, `quiz`, `spiele`, `tipps`; dazu der Erklär-Player `explainer.js` (kein Katalog-Typ, sondern über `explain` im Modul).
 
+**Feste Gerüste als Vorlagen:** Fenster, Panels, Startschirm, Blätter und Karten stehen als `<template data-vorlage="…">` in `html/vorlagen/<datei>.html` (`kern` = Panel und Startschirm, dazu `quiz`, `uebungen`, `regelkarten`). Eine Engine nennt ihre Dateien in `export const VORLAGEN = [...]`; `thema.js` lädt sie zusammen mit den Inhalten (`ladeVorlagen` aus `js/core/vorlagen.js`), eigene Seiten laden sie selbst (Periodensystem: Quiz). Danach klont `vorlage(name, t)` ohne Warten und übersetzt `data-t`/`data-t-attr` (`data-t-vor` setzt ein Zeichen davor, z. B. „← “). Das JS füllt nur ein: Texte per `textContent`, `innerHTML` nur für Inhalte, die als HTML/KaTeX aus den Daten kommen. Panel: `panel(t, PANEL, inhalt)` aus `js/core/panel.js`. Gestylt wird über Klassen, nicht über IDs (IDs bleiben nur, wo JS oder Tests ein Teil finden).
+
 ### Startfenster: `js/core/start.js`
 
 - Quiz und Übungen öffnen mit demselben Startfenster: Titel mit Panel-Icon, Modulname, bei Übungen die Themenwahl (Chips), dann drei Stufen-Karten. Ein Klick auf eine Stufe startet; Karten ohne Inhalt sind gesperrt. „Nochmal“ am Ende führt zurück hierher.
-- `startHtml(t, { icon, title, sub, topics?, levels })` + `bindStart(root, { onStart(topic, level), isEmpty? })`. Styles `.start`, `.topic-chip`, `.level-card` in `base.css`, Farbe aus dem Akzent des Dialogs.
+- `startSchirm(t, { icon, title, sub, topics?, levels })` (Vorlagen `start`, `start-thema`, `start-stufe` in `html/vorlagen/kern.html`) + `bindStart(root, { onStart(topic, level), isEmpty? })`. Styles `.start`, `.topic-chip`, `.level-card` in `base.css`, Farbe aus dem Akzent des Dialogs.
 - Das Seitenmenü zeigt nur noch den Start-Button.
 
 ### Lernkarten: `js/engine/lernkarten.js`

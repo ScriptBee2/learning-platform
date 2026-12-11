@@ -1,31 +1,45 @@
 // Startschirm für Dialoge (Quiz, Übungen): Titel mit Icon, optional Themenwahl, dann Stufen-Karten.
-// Ein Klick auf eine Stufe startet. Farbe kommt aus dem Akzent des Dialogs. Styles: base.css (.start, .level-card).
-import { escapeHtml } from "./dom.js";
+// Ein Klick auf eine Stufe startet. Farbe kommt aus dem Akzent des Dialogs.
+// Gerüst: html/vorlagen/kern.html (start, start-thema, start-stufe). Styles: base.css (.start, .level-card).
 import { ICONS } from "./panel.js";
+import { vorlage, refs } from "./vorlagen.js";
 
 export const LEVELS = ["easy", "medium", "hard"];
 
 // topics: [{ id, title }] oder weglassen; levels: [{ id, desc, disabled }]
-export function startHtml(t, { icon, title, sub, topics, levels }) {
-  return '<div class="start">' +
-    '<h2 class="start__title">' + ICONS[icon] + escapeHtml(title) + "</h2>" +
-    (sub ? '<p class="start__sub">' + escapeHtml(sub) + "</p>" : "") +
-    (topics ? '<p class="start__label">' + t("start.topic") + "</p>" +
-      '<div class="start__topics" role="group" aria-label="' + t("start.topic") + '">' +
-        topics.map((topic, i) => '<button type="button" class="topic-chip" data-topic="' + topic.id + '" aria-pressed="' + (i === 0) + '">' +
-          escapeHtml(topic.title) + "</button>").join("") + "</div>" +
-      '<p class="start__label">' + t("start.level") + "</p>" : "") +
-    '<div class="start__levels">' + levels.map(level => levelCardHtml(t, level)).join("") + "</div>" +
-  "</div>";
+export function startSchirm(t, { icon, title, sub, topics, levels }) {
+  const node = vorlage("start", t);
+  const teil = refs(node);
+  const titel = node.querySelector(".start__title");
+  titel.textContent = title;
+  titel.insertAdjacentHTML("afterbegin", ICONS[icon]);
+  if (sub) teil.sub.textContent = sub; else teil.sub.remove();
+  if (topics) {
+    teil.themen.append(...topics.map((topic, i) => {
+      const chip = vorlage("start-thema");
+      chip.dataset.topic = topic.id;
+      chip.setAttribute("aria-pressed", String(i === 0));
+      chip.textContent = topic.title;
+      return chip;
+    }));
+  } else {
+    node.querySelectorAll("[data-themen]").forEach(el => el.remove());
+  }
+  node.querySelectorAll("[data-themen]").forEach(el => el.removeAttribute("data-themen"));
+  teil.stufen.append(...levels.map(level => stufenKarte(t, level)));
+  node.querySelectorAll("[data-ref]").forEach(el => el.removeAttribute("data-ref"));
+  return node;
 }
 
-function levelCardHtml(t, { id, desc, disabled }) {
+function stufenKarte(t, { id, desc, disabled }) {
+  const card = vorlage("start-stufe");
   const n = LEVELS.indexOf(id);
-  return '<button type="button" class="level-card" data-level="' + id + '"' + (disabled ? " disabled" : "") + ">" +
-    '<span class="level-card__bars" aria-hidden="true">' + [0, 1, 2].map(k => "<i" + (k <= n ? ' class="on"' : "") + "></i>").join("") + "</span>" +
-    '<span><span class="level-card__name">' + t("uebungen.level." + id) + "</span>" +
-    '<span class="level-card__desc">' + desc + "</span></span>" +
-  "</button>";
+  card.dataset.level = id;
+  card.disabled = Boolean(disabled);
+  card.querySelectorAll(".level-card__bars i").forEach((bar, k) => { if (k <= n) bar.className = "on"; });
+  card.querySelector(".level-card__name").textContent = t("uebungen.level." + id);
+  card.querySelector(".level-card__desc").textContent = desc;
+  return card;
 }
 
 // Verdrahtet Themen-Chips und Stufen-Karten. isEmpty(topic, level) sperrt Karten ohne Inhalt.

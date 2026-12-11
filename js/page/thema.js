@@ -6,6 +6,7 @@ import { initSidebar } from "../core/sidebar.js";
 import { backArrowSvg, homeButtonSvg } from "./back-arrow.js";
 import { loadExplanations, initExplainer, openFromHash } from "../engine/explainer.js";
 import { ENGINES } from "../engine/registry.js";
+import { ladeVorlagen } from "../core/vorlagen.js";
 import { createMath } from "../core/math.js";
 import { showUnavailable } from "./messages.js";
 
@@ -45,7 +46,9 @@ export async function renderThema(session, modulId) {
   const mounted = [];
   const closeDialogs = () => mounted.forEach(engine => engine.close());
   const lang = contentLanguage(modul, session.lang);
-  const [content] = await Promise.all([loadModulContent(modul, lang), loadExplanations(modul.explain, lang)]);
+  // Gerüste der Bausteine (html/vorlagen/): jede Engine nennt ihre Dateien in VORLAGEN
+  const vorlagen = modul.typen.flatMap(entry => ENGINES[entry.typ].VORLAGEN ?? []);
+  const [content] = await Promise.all([loadModulContent(modul, lang), loadExplanations(modul.explain, lang), ladeVorlagen(vorlagen)]);
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
   const slots = renderShell(session, modul, catalog.findFach(modul.fach), withSidebar);
   if (withSidebar) initSidebar(document.getElementById("sidebar"), document.querySelector(".sidebar__toggle"));

@@ -17,6 +17,7 @@ Die Umsetzung steht in `css/base.css`. Wenn dieses Dokument und der Code sich wi
 index.html               Startseite (Fächer aus Katalog + Profil)
 html/page.html           eine Hülle für Fach-Übersichten und Themen mit Engines
 html/<thema>.html        eigene Seiten (Typ custom), z. B. periodensystem.html
+html/vorlagen/           feste Gerüste der Engines als <template> (Panel, Startschirm, Quiz, Übungen, Regelkarten)
 css/base.css             Tokens + alle gemeinsamen Bausteine   ← zuerst lesen
 css/engine/<engine>.css  Styles einer Engine (regelkarten, lernkarten, uebungen, spiele, explainer)
 spiele/<id>/               Spiel-Paket: <id>.html (Templates), <id>.css, <id>.js – lädt sich selbst (siehe docs/architektur.md)
@@ -293,7 +294,7 @@ Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hams
 
 1. Modul in `data/catalog.json` eintragen: `id` = `<fach>-<stufe>-<thema>`, `typen` mit Slot, `sprachen`, neu angelegt mit `"draft": true`. Ein Entwurf darf noch ohne Inhaltsdateien sein und schon in Schüler-Profilen stehen; Schüler sehen ihn erst, wenn `draft` weg ist.
 2. Inhalte nach `data/content/<fach>/<stufe>/<thema>/<typ>.<sprache>.json` (Schemas in `docs/architektur.md`). Neue Oberflächentexte in **jede** Datei unter `data/i18n/`.
-3. Passt keine Engine: neue Engine in `js/engine/` mit `mount(slot, data, ctx)` und eigener CSS-Datei, oder eine eigene Seite (Typ `custom`, Vorlage Abschnitt 3).
+3. Passt keine Engine: neue Engine in `js/engine/` mit `mount(slot, data, ctx)`, eigener CSS-Datei und ihrem Gerüst als `<template>` in `html/vorlagen/` (`VORLAGEN` exportieren), oder eine eigene Seite (Typ `custom`, Vorlage Abschnitt 3).
 4. Nur Bausteine aus `base.css` verwenden. Formeln nach Abschnitt 7, Chemie nach Abschnitt 8.
 5. Tipp-Hamster mit Tipps zum Thema, Ergebnis-Hamster am Quiz-Ende.
 6. Prüfen: `npm test`, dann per `npm run serve` mit dem Lehrer-Profil öffnen, Konsole ohne Fehler, Breite 390 px und 1366 px, alle Dialoge mit Escape schließbar.

@@ -1,8 +1,9 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
-import { panelHtml } from "../core/panel.js";
+import { panel } from "../core/panel.js";
 import { siteUrl } from "../core/site.js";
 
 export const PANEL = { title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
+export const VORLAGEN = ["kern"];
 
 // Karteikasten im Seitenmenü (nur die Reiter, ohne Dialog): füllt box (ein leeres Element) mit Karten-Reitern und der Kastenfront.
 // cards: [{ front, open, color? }]; color ist eine Akzentfarbe für setAccent, oder style(button) färbt selbst.
@@ -105,8 +106,9 @@ function cardBodyHtml(card, t, math) {
 
 export function mount(slot, data, ctx) {
   const { t, sections, math } = ctx;
-  const panel = appendHtml(slot, panelHtml(t, PANEL, '<div class="card-box"></div>'));
+  const box = Object.assign(document.createElement("div"), { className: "card-box" });
+  slot.append(panel(t, PANEL, box));
   const accentOf = card => card.accent || sections.find(section => section.id === card.section).accent;
   const cards = data.cards.map(card => ({ front: card.front, color: accentOf(card), body: cardBodyHtml(card, t, math) }));
-  return createLernkarten(panel.querySelector(".card-box"), cards, { t });
+  return createLernkarten(box, cards, { t });
 }

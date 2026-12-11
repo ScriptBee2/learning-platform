@@ -35,7 +35,7 @@ export function closeOnEscape(overlay, close) {
 
 export function translateDom(root, t) {
   for (const node of root.querySelectorAll("[data-t]")) {
-    node.textContent = t(node.dataset.t);
+    node.textContent = (node.dataset.tVor ?? "") + t(node.dataset.t);   // data-t-vor: Zeichen davor, z. B. „← “
     if (node.dataset.icon) node.insertAdjacentHTML("afterbegin", ICONS[node.dataset.icon]);   // Panel-Titel fester Seiten
   }
   for (const node of root.querySelectorAll("[data-t-html]")) node.innerHTML = t(node.dataset.tHtml);

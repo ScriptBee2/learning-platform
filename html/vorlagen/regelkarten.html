@@ -1,0 +1,68 @@
+<!-- Regelkarten: Abschnitt mit Karten auf der Seite, großes Detail-Fenster und seine Bausteine.
+     Inhalte (Formeln, Merksätze mit <b>) kommen aus den Daten und setzt js/engine/regelkarten.js.
+     Leerraum nur zwischen Block-/Flex-Elementen; in Zeilen mit Text steht alles bewusst ohne Umbruch. -->
+
+<template data-vorlage="rk-fenster">
+  <div class="overlay" id="rkOverlay" hidden>
+    <div class="dialog dialog--lg bigcard" id="rkCard" role="dialog" aria-modal="true" aria-labelledby="rkTitle">
+      <button type="button" class="close close--on-accent" id="rkClose" data-t-attr="aria-label:common.close">&times;</button>
+      <div class="bigcard__title" id="rkTitle"></div>
+      <div class="bigcard__body rule-detail" id="rkBody"></div>
+    </div>
+  </div>
+</template>
+
+<!-- Auf der Seite: ein Abschnitt (Thema) mit seinen Karten -->
+<template data-vorlage="rk-abschnitt">
+  <section class="rule-section">
+    <header class="rule-section__head"><h2 class="rule-section__title"></h2></header>
+    <div class="rule-grid"></div>
+  </section>
+</template>
+
+<!-- Vorderseite: Name, dann Formel (Mathe), Text-Formel, oder Wort und Regel (Sprachen) -->
+<template data-vorlage="rk-karte">
+  <button type="button" class="rule-card"><span class="rule-card__label"></span></button>
+</template>
+<template data-vorlage="rk-karte-formel"><span class="rule-card__formula"></span></template>
+<template data-vorlage="rk-karte-wort"><span class="rk-word"></span></template>
+<template data-vorlage="rk-karte-regel"><span class="rk-rule"></span></template>
+
+<!-- Rückseite (Detail-Fenster) -->
+<template data-vorlage="rk-bild">
+  <figure class="rule-detail__bild"><img src="" alt=""></figure>
+</template>
+<template data-vorlage="rk-formel">
+  <div class="math-block"><p class="rule-detail__condition"></p></div>
+</template>
+<template data-vorlage="rk-worte"><p class="rule-detail__words"></p></template>
+<template data-vorlage="rk-schritte"><ol class="steps"></ol></template>
+<template data-vorlage="rk-schritt"><li><span></span></li></template>
+
+<!-- Kasten mit Überschrift (Warum? / Beispiele / Typischer Fehler); den Inhalt hängt das JS an -->
+<template data-vorlage="rk-kasten">
+  <section class="rule-detail__box"><h3 class="eyebrow"></h3></section>
+</template>
+<template data-vorlage="rk-text"><p></p></template>
+<template data-vorlage="rk-herleitung"><div class="rule-detail__derivation"></div></template>
+
+<template data-vorlage="rk-beispiele"><ul class="math-lines"></ul></template>
+<template data-vorlage="rk-beispiel"><li></li></template>
+<template data-vorlage="rk-beispiel-notiz"><span class="math-lines__note"></span></template>
+
+<template data-vorlage="rk-fehler-liste"><ul class="mistakes"></ul></template>
+<template data-vorlage="rk-fehler">
+  <li>
+    <div class="mistake__line mistake__line--wrong"><span class="mistake__mark" data-t-attr="aria-label:common.wrong">✗</span></div>
+    <div class="mistake__line mistake__line--right"><span class="mistake__mark" data-t-attr="aria-label:common.right">✓</span></div>
+    <p class="mistake__note"></p>
+  </li>
+</template>
+
+<!-- Sprachen: Satz aus farbigen Wörtern mit Legende, Beispiel-Liste -->
+<template data-vorlage="rk-satz"><div class="rk-satz-big"></div></template>
+<template data-vorlage="rk-chip"><span class="rk-chip"></span></template>
+<template data-vorlage="rk-legende"><div class="rk-legend"></div></template>
+<template data-vorlage="rk-legende-eintrag"><span class="rk-leg"><span class="rk-leg__dot"></span></span></template>
+<template data-vorlage="rk-text-beispiele"><ul class="rk-ex"></ul></template>
+<template data-vorlage="rk-text-beispiel-notiz"><span></span></template>

@@ -42,9 +42,4 @@ export function neuAnimieren(element, klasse) {
 
 // Ein übersetzter Satz mit hervorgehobenem Teil, z. B. „Fang alle {art}!": t(…, { art: LUECKE }) liefert den Satz mit Lücke,
 // textMitLuecke verteilt ihn auf [data-ref="vor"] und [data-ref="nach"]; das Spiel füllt den Teil dazwischen selbst.
-export const LUECKE = "\u0001";
-export function textMitLuecke(node, text) {
-  const [vor, nach = ""] = text.split(LUECKE);
-  node.querySelector('[data-ref="vor"]').textContent = vor;
-  node.querySelector('[data-ref="nach"]').textContent = nach;
-}
+export { LUECKE, textMitLuecke } from "../../core/vorlagen.js";

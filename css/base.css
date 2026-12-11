@@ -692,8 +692,9 @@ strong { color: var(--text-strong); font-weight: 700; }
   text-align: left;
   transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
 }
-/* Beim Anheben bleibt die Trefferfläche unter der Maus – sonst flackert es am unteren Rand */
-.level-card::after { content: ""; position: absolute; inset: 0 -2px -6px; }
+/* Beim Anheben bleibt die Trefferfläche unter der Maus – sonst flackert es am unteren Rand.
+   Nur nach unten verlängern: seitlich ragte sie bei Browser-Zoom unter 100 % 1 px über und das Quiz scrollte quer. */
+.level-card::after { content: ""; position: absolute; inset: 0 0 -6px; }
 .level-card:hover:not(:disabled) { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 30%, transparent); }
 .level-card:disabled { opacity: 0.45; cursor: default; }
 .level-card__bars { display: flex; gap: 3px; align-items: flex-end; flex: none; }

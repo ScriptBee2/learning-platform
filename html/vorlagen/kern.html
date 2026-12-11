@@ -1,0 +1,27 @@
+<!-- Kern-Gerüste für alle Bausteine: Panel der Seitenleiste und Startschirm (Quiz, Übungen).
+     Leerraum nur zwischen Block-/Flex-Elementen; in Zeilen mit Text steht alles bewusst ohne Umbruch. -->
+
+<!-- Panel: Titel (Icon + Text) setzt panel.js, den Inhalt hängt die Engine an -->
+<template data-vorlage="panel">
+  <section class="panel"><h2 class="panel__title"></h2></section>
+</template>
+
+<!-- Startschirm: Titel mit Icon, Untertitel, optional Themenwahl (data-themen), dann Stufen-Karten -->
+<template data-vorlage="start">
+  <div class="start">
+    <h2 class="start__title"></h2>
+    <p class="start__sub" data-ref="sub"></p>
+    <p class="start__label" data-themen data-t="start.topic"></p>
+    <div class="start__topics" role="group" data-themen data-ref="themen" data-t-attr="aria-label:start.topic"></div>
+    <p class="start__label" data-themen data-t="start.level"></p>
+    <div class="start__levels" data-ref="stufen"></div>
+  </div>
+</template>
+
+<template data-vorlage="start-thema">
+  <button type="button" class="topic-chip" aria-pressed="false"></button>
+</template>
+
+<template data-vorlage="start-stufe">
+  <button type="button" class="level-card"><span class="level-card__bars" aria-hidden="true"><i></i><i></i><i></i></span><span><span class="level-card__name"></span><span class="level-card__desc"></span></span></button>
+</template>

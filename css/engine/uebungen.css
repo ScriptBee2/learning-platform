@@ -40,9 +40,9 @@
   border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
   border-radius: var(--r-sm);
 }
-#uebSolutionStage .expl-steps { flex: none; overflow-y: visible; }
-#uebSolutionStage .expl-dots { display: flex; }
-#uebSolutionStage .expl-card__title { font-weight: 400; font-size: var(--fs-lg); }
+.ueb-loesung .expl-steps { flex: none; overflow-y: visible; }
+.ueb-loesung .expl-dots { display: flex; }
+.ueb-loesung .expl-card__title { font-weight: 400; font-size: var(--fs-lg); }
 .ueb-step-formula { display: flex; justify-content: center; padding: var(--sp-4) 0; }
 .ueb-step-explain { font-size: var(--fs-sm); line-height: var(--lh-relaxed); margin-bottom: var(--sp-2); }
 .ueb-step-explain b { color: var(--accent-text); }
@@ -65,18 +65,17 @@
    Greift nur bei Prompts mit <b>; Mathe-Prompts (KaTeX, kein <b>) bleiben unberührt. */
 .quiz__prompt:has(b) { font-weight: 400; }
 .quiz__prompt b { font-weight: 700; }
-#uebSolutionStage.paper .expl-card { padding: 0; border: 0; background: none; box-shadow: none; }
+.ueb-loesung .expl-card { padding: 0; border: 0; background: none; box-shadow: none; }
 
-/* Nichts hüpft: Fenster oben verankert, Blatt mit fester Mindesthöhe, Knöpfe immer unten */
-#uebOverlay { align-items: flex-start; padding-top: max(var(--sp-6), 7vh); }
-#uebStage.paper:not([hidden]) { display: flex; flex-direction: column; min-height: 380px; }
-#uebStage .ueb-actions { margin-top: auto; padding-top: var(--sp-5); }
-#uebStage .quiz__prompt:focus { outline: none; }
+/* Nichts hüpft: Fenster oben verankert, Knöpfe immer unten auf dem Blatt */
+.ueb-overlay { align-items: flex-start; padding-top: max(var(--sp-6), 7vh); }
+.ueb-stage:not([hidden]) { display: flex; flex-direction: column; }
+.ueb-stage .ueb-actions { margin-top: auto; padding-top: var(--sp-5); }
+.ueb-stage .quiz__prompt:focus { outline: none; }
 
 /* Feste Fenstergröße wie beim Quiz: Aufgabe, Lösungsweg und Ergebnis im selben Rahmen */
-#uebBox { width: 560px; max-width: 100%; height: min(800px, calc(100dvh - 2 * max(var(--sp-6), 7vh))); display: flex; flex-direction: column; overflow-y: auto; }
-#uebBox > #uebStage:not([hidden]), #uebBox > #uebSolutionStage:not([hidden]) { flex: 1 0 auto; }
-#uebSolutionStage.paper:not([hidden]) { display: flex; flex-direction: column; }
-#uebSolutionStage.paper .expl-card { flex: 1; display: flex; flex-direction: column; }
-#uebSolutionStage.paper .expl-nav { margin-top: auto; }
-#uebStage.paper:not([hidden]) { min-height: 0; }
+.ueb { width: 560px; max-width: 100%; height: min(800px, calc(100dvh - 2 * max(var(--sp-6), 7vh))); display: flex; flex-direction: column; overflow-y: auto; }
+.ueb > .ueb-stage:not([hidden]), .ueb > .ueb-loesung:not([hidden]) { flex: 1 0 auto; }
+.ueb-loesung:not([hidden]) { display: flex; flex-direction: column; }
+.ueb-loesung .expl-card { flex: 1; display: flex; flex-direction: column; }
+.ueb-loesung .expl-nav { margin-top: auto; }

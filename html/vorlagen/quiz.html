@@ -1,0 +1,52 @@
+<!-- Quiz: Fenster, Frage-Blatt, Antwort, Ergebnis. Inhalte setzt js/engine/quiz.js; Knöpfe über data-action.
+     Leerraum nur zwischen Block-/Flex-Elementen; in Zeilen mit Text steht alles bewusst ohne Umbruch. -->
+
+<template data-vorlage="quiz-panel">
+  <button type="button" class="btn btn--primary btn--block" id="quizOpen" data-t="quiz.start"></button>
+</template>
+
+<template data-vorlage="quiz-fenster">
+  <div class="overlay" hidden>
+    <div class="dialog qz accent-purple" role="dialog" aria-modal="true" data-t-attr="aria-label:quiz.title">
+      <div class="qz__head"><div class="qz-dots" aria-hidden="true"></div><button type="button" class="qz__close" data-action="close" data-t-attr="aria-label:common.close">&times;</button></div>
+      <div class="qz__body"></div>
+    </div>
+  </div>
+</template>
+
+<!-- Eine Frage: Formel (optional), Frage, Antworten, unten Tipp (optional) und Weiter -->
+<template data-vorlage="quiz-frage">
+  <div class="qz-stage paper">
+    <div class="qz-term"></div>
+    <p class="qz-q" tabindex="-1"></p>
+    <div class="qz-opts"></div>
+    <div class="qz-foot">
+      <button type="button" class="qz-tipbtn" data-action="tipp" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span data-t="uebungen.hint"></span></button>
+      <p class="qz-tip" hidden></p>
+      <button type="button" class="qz-next" data-action="weiter" hidden></button>
+    </div>
+  </div>
+</template>
+
+<template data-vorlage="quiz-antwort">
+  <button type="button" class="qz-opt" data-action="antwort"><span></span></button>
+</template>
+
+<!-- Zeichen an der Antwort nach dem Auflösen -->
+<template data-vorlage="quiz-haken">
+  <svg class="qz-opt__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+</template>
+<template data-vorlage="quiz-kreuz">
+  <svg class="qz-opt__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg>
+</template>
+
+<template data-vorlage="quiz-ergebnis">
+  <div class="qz-done">
+    <div class="qz-done__mascot"></div>
+    <p class="qz-done__score"><span data-ref="vor"></span><b data-ref="punkte"></b><span data-ref="nach"></span></p>
+    <div class="qz-done__btns">
+      <button type="button" class="btn qz-again" data-action="nochmal" data-t="common.again"></button>
+      <button type="button" class="btn btn--primary qz-finish" data-action="close" data-t="common.finish"></button>
+    </div>
+  </div>
+</template>

@@ -6,6 +6,8 @@
 //   rank   Platz im Lernweg: 1 Lernkarten, 2 Übungen, 3 Quiz, 4 Spiele
 // Die Seite sortiert die Panels nach rank; im Katalog steht nur, welche Bausteine ein Modul hat.
 
+import { vorlage } from "./vorlagen.js";
+
 const SVG = '<svg class="panel__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
 const DOT = 'fill="currentColor" stroke="none"';
 
@@ -17,9 +19,14 @@ export const ICONS = {
   bindung: SVG + '<circle cx="6.5" cy="12" r="3.5"/><circle cx="17.5" cy="12" r="3.5"/><path d="M10 11h4M10 13h4"/></svg>'
 };
 
-export function panelHtml(t, panel, body) {
-  return '<section class="panel' + (panel.accent ? " accent-" + panel.accent : "") + '">' +
-    '<h2 class="panel__title">' + (ICONS[panel.icon] ?? "") + t(panel.title) + "</h2>" +
-    body +
-  "</section>";
+// Panel aus der Vorlage „panel" (html/vorlagen/kern.html): Titel mit Icon, darunter der Inhalt der Engine.
+// Gibt das Panel zurück; die Engine hängt es selbst in ihren Platz.
+export function panel(t, panel, inhalt) {
+  const node = vorlage("panel");
+  if (panel.accent) node.classList.add("accent-" + panel.accent);
+  const titel = node.querySelector(".panel__title");
+  titel.textContent = t(panel.title);
+  titel.insertAdjacentHTML("afterbegin", ICONS[panel.icon] ?? "");
+  node.append(inhalt);
+  return node;
 }

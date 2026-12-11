@@ -6,13 +6,16 @@ import * as wortfangen from "../../spiele/wortfangen/wortfangen.js";
 import * as wortrennen from "../../spiele/wortrennen/wortrennen.js";
 import * as forscherlabor from "../../spiele/forscherlabor/forscherlabor.js";
 import * as sortierband from "../../spiele/sortierband/sortierband.js";
-import { panelHtml } from "../core/panel.js";
+import { panel } from "../core/panel.js";
 
 export const GAMES = { wortfangen, wortrennen, forscherlabor, sortierband };
 export const PANEL = { title: "spiele.panelTitle", icon: "wuerfel", accent: "green", rank: 4 };
+export const VORLAGEN = ["kern"];
 
-function panelBody(t) {
-  return '<button type="button" class="btn btn--primary btn--block" id="spielOpen">' + t("spiele.open") + "</button>";
+function panelKnopf(t) {
+  const knopf = Object.assign(document.createElement("button"), { type: "button", className: "btn btn--primary btn--block", id: "spielOpen" });
+  knopf.textContent = t("spiele.open");
+  return knopf;
 }
 
 function postitHtml(spiel, playable, t) {
@@ -42,7 +45,8 @@ export function mount(slot, data, ctx) {
   const games = new Map(data.spiele.filter(isPlayable)
     .map(spiel => [spiel.id, GAMES[spiel.id].create(spiel, data, ctx)]));
 
-  const panel = appendHtml(slot, panelHtml(t, PANEL, panelBody(t)));
+  const openBtn = panelKnopf(t);
+  slot.append(panel(t, PANEL, openBtn));
   const chooseOverlay = appendHtml(document.body, chooseHtml(t, data.spiele, isPlayable));
 
   function openChoose() {
@@ -54,7 +58,7 @@ export function mount(slot, data, ctx) {
     chooseOverlay.hidden = true;
   }
 
-  panel.querySelector("#spielOpen").addEventListener("click", openChoose);
+  openBtn.addEventListener("click", openChoose);
   chooseOverlay.querySelector("#spielChooseClose").addEventListener("click", closeChoose);
   closeOnBackdrop(chooseOverlay, closeChoose);
   closeOnEscape(chooseOverlay, closeChoose);
