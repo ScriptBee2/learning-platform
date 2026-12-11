@@ -117,8 +117,8 @@
 }
 
 .expl-card__head { flex: none; display: flex; align-items: center; gap: var(--sp-3); margin-bottom: var(--sp-3); }
-.expl-narrator { flex: none; width: 64px; height: 64px; }
-.expl-narrator .mascot-narrator { width: 64px; height: 64px; }
+.expl-narrator { --erzaehler: 64px; flex: none; width: var(--erzaehler); height: var(--erzaehler); }
+.expl-narrator .mascot-narrator { width: var(--erzaehler); height: var(--erzaehler); }   /* Rahmen und Maskottchen immer gleich groß */
 .expl-card__step { color: var(--accent-text); }
 .expl-card__title { margin-top: 2px; font-size: var(--fs-xl); }
 

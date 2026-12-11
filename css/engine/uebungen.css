@@ -124,7 +124,7 @@
   .ueb-loesung .expl-card { min-height: 0; padding-top: var(--sp-3); border-top: 2px dashed color-mix(in srgb, var(--accent) 45%, transparent); }
   .ueb-step-prompt, .ueb-back { display: none; }
   .ueb-loesung .expl-card__head { margin-bottom: var(--sp-2); }
-  .ueb-loesung :is(.expl-narrator, .mascot-narrator) { width: 52px; height: 52px; }
+  .ueb-loesung .expl-narrator { --erzaehler: 52px; }
   .ueb-loesung .expl-card__title { font-size: 1.2rem; font-weight: 700; }
   .ueb-step-explain { font-size: var(--fs-md); }
   .ueb-loesung .expl-steps { flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: var(--sp-2); }
@@ -158,7 +158,7 @@
 }
 @media (max-width: 600px) and (max-height: 760px) {
   .ueb-prompt { margin-bottom: var(--sp-2); font-size: 1.2rem; }
-  .ueb-loesung :is(.expl-narrator, .mascot-narrator) { width: 40px; height: 40px; }
+  .ueb-loesung .expl-narrator { --erzaehler: 40px; }
   .ueb-loesung .expl-card { padding-top: var(--sp-2); }
   .ueb-loesung .expl-nav { padding-top: var(--sp-2); }
   .ueb-loesung .expl-nav .btn { width: 48px; height: 48px; }
