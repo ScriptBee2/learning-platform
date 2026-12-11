@@ -189,7 +189,8 @@
         },
         {
           "src": "assets/bilder/physik/g-bewegungsarten.svg",
-          "caption": "Bewegungsarten"
+          "caption": "Bewegungsarten",
+          "nurPc": true
         }
       ]
     },
