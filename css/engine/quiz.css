@@ -104,21 +104,22 @@
   .qz-tip { line-height: 1.4; }
 
   /* Rückmeldung: leicht getönter Streifen mit Farblinie links, kein eigenes Kärtchen */
+  /* Text links, runder Weiter-Knopf rechts */
   .qz-rueck:not([hidden]) {
-    display: flex; flex-direction: column; gap: 2px; padding: 10px 14px 12px 18px;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: var(--sp-3); row-gap: 2px; padding: 12px 12px 12px 18px;
     border-radius: var(--r-md); background: color-mix(in srgb, var(--rueck-farbe) 9%, var(--surface));
     box-shadow: inset 4px 0 0 color-mix(in srgb, var(--rueck-farbe) 75%, var(--surface));
   }
   .qz-rueck p { margin: 0; }
   .qz-rueck__titel { font-size: 1.05rem; font-weight: 800; }
-  .qz-rueck__text { margin-bottom: 8px; font-size: 0.95rem; line-height: 1.35; }
+  .qz-rueck__text { grid-column: 1; font-size: 0.95rem; line-height: 1.35; }
   .qz-rueck__text .katex { font-size: 1.1em; }
-  .qz-rueck .lern-knopf { min-height: 44px; font-size: 1rem; }
+  .qz-rueck .lern-rund { --rund: 52px; grid-column: 2; grid-row: 1 / span 2; }
   .qz-rueck--ok { --rueck-farbe: var(--success); }
   .qz-rueck--ok .qz-rueck__titel { color: var(--success-text); }
   .qz-rueck--no { --rueck-farbe: var(--danger); }
   .qz-rueck--no .qz-rueck__titel, .qz-rueck--no b { color: var(--danger-text); }
-  .qz-rueck--ok .lern-knopf { display: none; }   /* richtig: geht von allein weiter */
+  .qz-rueck--ok .lern-rund { display: none; }   /* richtig: geht von allein weiter */
 
   .qz-done { flex: 1; display: flex; flex-direction: column; padding-top: var(--sp-4); }
   .qz-done__score { font-size: 1.1rem; }

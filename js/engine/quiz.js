@@ -126,7 +126,7 @@ export function createQuiz(data, ctx) {
     else blatt.querySelectorAll(".qz-tipbtn, .qz-tip").forEach(el => el.remove());
     const weiterText = index + 1 < set.length ? t("common.next") : t("quiz.result");
     blatt.querySelector(".qz-next").textContent = weiterText;
-    blatt.querySelector(".qz-rueck .lern-knopf").textContent = weiterText;
+    blatt.querySelector(".qz-rueck .lern-rund").setAttribute("aria-label", weiterText.replace(/\s*→$/, ""));   // runder Knopf: Pfeil statt Text
     body.replaceChildren(blatt);
     body.querySelector(".qz-q").focus();
   }
@@ -159,7 +159,7 @@ export function createQuiz(data, ctx) {
     else {
       const nextBtn = body.querySelector(".qz-next");
       nextBtn.hidden = false;
-      (HANDY.matches ? rueck.querySelector(".lern-knopf") : nextBtn).focus({ preventScroll: true });
+      (HANDY.matches ? rueck.querySelector(".lern-rund") : nextBtn).focus({ preventScroll: true });
       if (HANDY.matches) rueck.scrollIntoView({ block: "nearest" });   // auf niedrigen Handys liegt „Weiter“ sonst unter dem Rand
     }
   }

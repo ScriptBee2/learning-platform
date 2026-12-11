@@ -134,16 +134,16 @@
   /* Unten runde Knöpfe mit schlichten Winkeln: ‹ links, Punkte in der Mitte, › rechts; im letzten Schritt ✓ */
   .ueb-loesung .expl-nav { padding-top: var(--sp-3); border-top: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: nowrap; }
   .ueb-loesung .expl-nav .btn {
-    --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E");
+    --ico: var(--ico-zurueck);
     position: relative; flex: none; display: grid; place-items: center; width: 56px; height: 56px; min-height: 0; padding: 0; border-radius: 50%; font-size: 0;
   }
   .ueb-loesung .expl-nav .btn::after { content: ""; position: absolute; inset: 0; margin: auto; width: 26px; height: 26px; background: currentColor; mask: var(--ico) center / contain no-repeat; }
   .ueb-loesung .expl-nav .btn--primary {
-    --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E");
+    --ico: var(--ico-weiter);
     border: 0; background: var(--accent); color: var(--on-accent);
   }
   .ueb-loesung .expl-nav .is-done {
-    --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+    --ico: var(--ico-fertig);
     background: var(--success); color: var(--success-text);
   }
   .ueb-loesung .expl-dots { gap: 8px; }
