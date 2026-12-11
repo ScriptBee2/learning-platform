@@ -577,7 +577,7 @@ strong { color: var(--text-strong); font-weight: 700; }
   .page--thema {
     --thema-kopf-h: 61px;                                   /* Kopf 60 px + Linie; die Kapitel-Streifen kleben darunter */
     --leiste-h: calc(70px + env(safe-area-inset-bottom));   /* Ansichten enden über der Leiste */
-    padding: 0;
+    --page-pad: 0px;                                        /* Rand gibt der Inhalt selbst; gilt auch für die Seitenleisten-Regel */
   }
   .page--thema.page--with-sidebar { padding-bottom: calc(76px + env(safe-area-inset-bottom)); --mascot-tip-unten: 72px; --mascot-tip-size: 76px; }
 
