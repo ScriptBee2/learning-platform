@@ -86,3 +86,71 @@
 .ueb-stage .ueb-prompt:focus { outline: none; }
 .ueb-loesung .expl-card { flex: 1; display: flex; flex-direction: column; }
 .ueb-loesung .expl-nav { margin-top: auto; }
+
+/* Fortschrittspunkte gibt es nur auf dem Handy; am PC steht dort „Aufgabe 1 von 8“ */
+.ueb-punkte { display: none; }
+
+/* Lösungsweg offen (is-loesung, js/engine/uebungen.js): am PC tritt er an die Stelle der Aufgabe */
+@media not (max-width: 600px) {
+  .ueb.is-loesung .ueb-stage { display: none; }
+}
+
+/* Handy, laufende Übungen: Rahmen wie das Quiz (css/lernfenster.css), Punkte statt Zähler. Der Lösungsweg klappt
+   unter der Aufgabe auf demselben Blatt auf, immer nur der aktuelle Schritt; nichts scrollt außer einem zu langen Schritt. */
+@media (max-width: 600px) {
+  .ueb-counter, .ueb-lead { display: none; }
+  .ueb-punkte { display: flex; }
+
+  .ueb-type { margin: 0 0 var(--sp-2); }
+  /* Formeln: oben und unten Luft für Hochzahlen und Brüche; nur sehr breite Terme scrollen seitlich */
+  .ueb-prompt { margin: 0 0 var(--sp-3); padding: 0.5em 2px; font-size: 1.35rem; line-height: 1.6; overflow-x: auto; overflow-y: hidden; }
+  .ueb-prompt:has(b) { text-align: left; }
+  .ueb-prompt .katex { font-size: 1.15em; }
+  .ueb-tipp__body { margin: 0 0 var(--sp-3); border-radius: var(--r-sm); font-size: var(--fs-md); }
+  .ueb-tipp__body--result { padding: var(--sp-4); font-size: 1.3rem; }
+  .ueb-stage .ueb-actions { padding-top: var(--sp-3); }
+  .ueb-main { border: 0; background: var(--accent); color: var(--on-accent); }
+  .ueb-link:hover { text-decoration: none; }
+  .ueb-link[aria-expanded="true"] { text-decoration: underline; }
+  .ueb-actions button:focus:not(:focus-visible), .expl-nav .btn:focus:not(:focus-visible) { outline: none; }
+
+  /* Lösungsweg auf dem Aufgabenblatt: oben die Aufgabe (ohne Knöpfe und Ergebnis), darunter der Schritt */
+  .ueb.is-loesung .lern-fenster__inhalt { overflow: hidden; }
+  .ueb.is-loesung .lern-fenster__inhalt > .ueb-stage { flex: none; margin-bottom: 0; padding-bottom: 4px; border-radius: 3px 3px 0 0; box-shadow: none; }
+  .ueb.is-loesung :is(.ueb-actions, .ueb-tipp__body--result) { display: none; }
+  .ueb.is-loesung .lern-fenster__inhalt > .ueb-loesung { flex: 1 1 0; min-height: 0; margin-top: 0; padding-top: 4px; border-radius: 0 0 3px 3px; background: var(--karo), var(--paper); }
+  .ueb-loesung .expl-card { min-height: 0; padding-top: var(--sp-3); border-top: 2px dashed color-mix(in srgb, var(--accent) 45%, transparent); }
+  .ueb-step-prompt, .ueb-back { display: none; }
+  .ueb-loesung .expl-card__head { margin-bottom: var(--sp-2); }
+  .ueb-loesung :is(.expl-narrator, .mascot-narrator) { width: 52px; height: 52px; }
+  .ueb-loesung .expl-card__title { font-size: 1.2rem; font-weight: 700; }
+  .ueb-step-explain { font-size: var(--fs-md); }
+  .ueb-loesung .expl-steps { flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: var(--sp-2); }
+  .ueb-loesung .expl-steps > section { display: none; }
+  .ueb-loesung .expl-steps > section.on { display: block; visibility: visible; }
+
+  /* Unten runde Knöpfe mit schlichten Winkeln: ‹ links, Punkte in der Mitte, › rechts; im letzten Schritt ✓ */
+  .ueb-loesung .expl-nav { padding-top: var(--sp-3); border-top: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: nowrap; }
+  .ueb-loesung .expl-nav .btn {
+    --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E");
+    position: relative; flex: none; display: grid; place-items: center; width: 56px; height: 56px; min-height: 0; padding: 0; border-radius: 50%; font-size: 0;
+  }
+  .ueb-loesung .expl-nav .btn::after { content: ""; position: absolute; inset: 0; margin: auto; width: 26px; height: 26px; background: currentColor; mask: var(--ico) center / contain no-repeat; }
+  .ueb-loesung .expl-nav .btn--primary {
+    --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E");
+    border: 0; background: var(--accent); color: var(--on-accent);
+  }
+  .ueb-loesung .expl-nav .is-done {
+    --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+    background: var(--success); color: var(--success-text);
+  }
+  .ueb-loesung .expl-dots { gap: 8px; }
+  .ueb-loesung .expl-dots span { width: 10px; height: 10px; }
+
+  /* Geschafft: Maskottchen, Satz, unten ein Knopf „Beenden“ (zurück zur Stufenwahl) */
+  .ueb-result:not([hidden]) { flex: 1; display: flex; flex-direction: column; padding-top: var(--sp-4); }
+  .ueb-score { margin: 0 0 var(--sp-2); font-size: 1.5rem; }
+  .ueb-result-btns { display: none; }
+  .ueb-result .lern-ende { display: block; }
+  .ueb:has(.ueb-result:not([hidden])) .lern-beenden { visibility: hidden; }
+}

@@ -2,12 +2,7 @@
 
 .qz::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--accent); }
 
-/* Fortschritt: richtig ausgemalt, falsch nur Kreis, aktuelle Frage leuchtet */
-.qz-dots { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
-.qz-dot { width: 9px; height: 9px; border-radius: 50%; background: color-mix(in srgb, var(--neutral) 30%, var(--surface)); transition: transform var(--t-base), background var(--t-base); }
-.qz-dot--ok { background: var(--accent); }
-.qz-dot--no { background: var(--surface); box-shadow: inset 0 0 0 2px var(--accent); }
-.qz-dot--now { background: var(--accent); transform: scale(1.45); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); }
+/* Fortschrittspunkte: css/lernfenster.css (.lern-punkte) */
 
 @keyframes qz-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
@@ -57,9 +52,6 @@
 .qz-done__score b { color: var(--accent-text); font-size: var(--fs-xl); }
 .qz-done__btns { display: flex; gap: 10px; justify-content: center; }
 
-@media (max-width: 600px) {
-  .qz-q { font-size: var(--fs-lg); }
-}
 /* Platz für „Weiter“ ist von Anfang an da: nichts hüpft */
 .qz-foot { min-height: 48px; }
 
@@ -87,3 +79,48 @@
 .qz-stage.paper .qz-foot { margin-top: auto; }
 @keyframes qz-fade { from { opacity: 0; } to { opacity: 1; } }
 .qz-stage.paper { animation-name: qz-fade; }   /* nur einblenden, nicht schieben: sonst blitzt kurz ein Scrollbalken auf */
+
+/* Rückmeldung als Karte unten auf dem Blatt: nur auf dem Handy (am PC reicht „Weiter“) */
+.qz-rueck { display: none; }
+
+/* Handy, laufendes Quiz: ein Blatt mit Frage und Antworten (A–D), Tipp und Rückmeldung unten auf dem Blatt;
+   Ergebnis mit einem Knopf „Beenden“ (zurück zur Stufenwahl). Rahmen: css/lernfenster.css */
+@media (max-width: 600px) {
+  .qz-q { margin: 0 0 var(--sp-4); text-align: left; font-size: 1.3rem; line-height: 1.35; }
+  .qz-opts { counter-reset: antwort; margin: var(--sp-2) 0 var(--sp-4); }
+  .qz-opt { justify-content: flex-start; min-height: 60px; padding: 12px 16px; counter-increment: antwort; }
+  .qz-opt > span { flex: 1; }
+  .qz-opt::before {
+    content: counter(antwort, upper-alpha); flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+    background: color-mix(in srgb, var(--accent) 22%, var(--surface)); color: var(--accent-text); font-size: var(--fs-sm); font-weight: 800;
+  }
+  .qz-opt--ok::before { background: var(--success); color: var(--success-text); }
+  .qz-opt:focus:not(:focus-visible), .qz-tipbtn:focus:not(:focus-visible) { outline: none; }
+
+  .qz-stage.paper .qz-foot { flex: 1; min-height: 0; justify-content: flex-end; align-items: stretch; gap: var(--sp-2); }
+  .qz-next { display: none; }
+  .qz-tipbtn { justify-content: center; min-height: 48px; font-size: var(--fs-md); }
+  .qz-tipbtn:hover { background: none; }
+  .qz-tip { line-height: 1.4; }
+
+  .qz-rueck:not([hidden]) {
+    display: flex; flex-direction: column; gap: 6px; padding: var(--sp-3) var(--sp-4);
+    border-left: 6px solid; border-radius: var(--r-md); background: var(--surface); box-shadow: var(--shadow-sm);
+  }
+  .qz-rueck p { margin: 0; }
+  .qz-rueck__titel { font-size: 1.2rem; font-weight: 800; }
+  .qz-rueck__text { margin-bottom: 6px; line-height: 1.35; }
+  .qz-rueck__text .katex { font-size: 1.1em; }
+  .qz-rueck--ok { border-color: var(--success); }
+  .qz-rueck--ok .qz-rueck__titel { color: var(--success-text); }
+  .qz-rueck--no { border-color: color-mix(in srgb, var(--danger) 70%, var(--surface)); }
+  .qz-rueck--no .qz-rueck__titel, .qz-rueck--no b { color: var(--danger-text); }
+  .qz-rueck--ok .lern-knopf { display: none; }   /* richtig: geht von allein weiter */
+
+  .qz-done { flex: 1; display: flex; flex-direction: column; padding-top: var(--sp-4); }
+  .qz-done__score { font-size: 1.1rem; }
+  .qz-done__score b { font-size: 2.2rem; }
+  .qz-done__btns { display: none; }
+  .qz-done .lern-ende { display: block; }
+  .qz:has(.qz-done) .lern-beenden { visibility: hidden; }   /* auf dem Ergebnis nur der eine Knopf unten */
+}

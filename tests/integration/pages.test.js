@@ -191,10 +191,10 @@ test("a custom page links back to its hub with the profile ID and runs its quiz"
   await page.click("#quizBtn");
   assert.deepEqual(await texts(".start__title"), ["Quiz"]);
   await page.click(".level-card");
-  assert.equal(await page.evaluate("document.querySelectorAll('.qz-dot').length"), 10);
+  assert.equal(await page.evaluate("document.querySelectorAll('.lern-punkt').length"), 10);
   assert.equal(await page.evaluate("document.querySelector('.qz-chip')"), null);
   await page.click(".qz-opt[data-right]");
-  assert.equal(await page.evaluate("document.querySelectorAll('.qz-dot--ok').length"), 1);
+  assert.equal(await page.evaluate("document.querySelectorAll('.lern-punkt--ok').length"), 1);
   assertNoErrors();
 });
 

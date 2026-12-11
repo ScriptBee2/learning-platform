@@ -8,13 +8,14 @@
 <template data-vorlage="quiz-fenster">
   <div class="overlay" hidden>
     <div class="dialog lern-fenster qz accent-purple" role="dialog" aria-modal="true" data-t-attr="aria-label:quiz.title">
-      <div class="lern-fenster__kopf"><div class="qz-dots" aria-hidden="true"></div><button type="button" class="close" data-action="close" data-t-attr="aria-label:common.close">&times;</button></div>
+      <div class="lern-fenster__kopf"><div class="lern-punkte" aria-hidden="true"></div><button type="button" class="close" data-action="close" data-t-attr="aria-label:common.close">&times;</button></div>
       <div class="lern-fenster__inhalt"></div>
     </div>
   </div>
 </template>
 
-<!-- Eine Frage: Formel (optional), Frage, Antworten, unten Tipp (optional) und Weiter -->
+<!-- Eine Frage: Formel (optional), Frage, Antworten, unten Tipp (optional) und Weiter.
+     qz-rueck: Rückmeldung als Karte unten auf dem Blatt – nur auf dem Handy (dort statt „Weiter“ allein) -->
 <template data-vorlage="quiz-frage">
   <div class="qz-stage paper">
     <div class="qz-term"></div>
@@ -24,6 +25,7 @@
       <button type="button" class="qz-tipbtn" data-action="tipp" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg><span data-t="uebungen.hint"></span></button>
       <p class="qz-tip" hidden></p>
       <button type="button" class="qz-next" data-action="weiter" hidden></button>
+      <div class="qz-rueck" role="status" hidden><p class="qz-rueck__titel"></p><p class="qz-rueck__text"><span data-t="quiz.richtigIst"></span> <b></b></p><button type="button" class="lern-knopf lern-knopf--haupt" data-action="weiter"></button></div>
     </div>
   </div>
 </template>
@@ -44,6 +46,7 @@
   <div class="qz-done">
     <div class="qz-done__mascot"></div>
     <p class="qz-done__score"><span data-ref="vor"></span><b data-ref="punkte"></b><span data-ref="nach"></span></p>
+    <button type="button" class="lern-knopf lern-knopf--haupt lern-ende" data-action="nochmal" data-t="common.beenden"></button>
     <div class="qz-done__btns">
       <button type="button" class="btn qz-again" data-action="nochmal" data-t="common.again"></button>
       <button type="button" class="btn btn--primary qz-finish" data-action="close" data-t="common.finish"></button>

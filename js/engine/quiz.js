@@ -13,12 +13,15 @@ import { panel } from "../core/panel.js";
 import { startSchirm, bindStart, LEVELS } from "../core/start.js";
 import { vorlage, refs, LUECKE, textMitLuecke } from "../core/vorlagen.js";
 import { shuffle } from "../core/random.js";
+import { lernRunde } from "../core/lernrunde.js";
+import { HANDY } from "../core/handy.js";
 
 export const PANEL = { key: "quiz", title: "quiz.title", icon: "quiz", accent: "purple", rank: 3 };
 export const VORLAGEN = ["kern", "quiz"];
 
 const SET_SIZE = 10;
 const AUTO_NEXT_MS = 900;
+const AUTO_NEXT_HANDY_MS = 1300;   // auf dem Handy steht die richtige Antwort etwas länger
 const SEEN_KEY = "lernzentrum-quiz-gesehen:";
 
 // --- Auswahl: ungesehene zuerst, Themen reihum, Rest zufällig ---------------------------------
@@ -54,10 +57,16 @@ export function createQuiz(data, ctx) {
   const { t, math, mascot, title, storeKey } = ctx;
   const overlay = vorlage("quiz-fenster", t);
   document.body.append(overlay);
-  const dotsEl = overlay.querySelector(".qz-dots");
+  const dotsEl = overlay.querySelector(".lern-punkte");
   const body = overlay.querySelector(".lern-fenster__inhalt");
   const fragen = data.fragen;
   let set = [], index = 0, results = [], level = null, timer = null;
+  const runde = lernRunde(overlay, t, {
+    name: t("quiz.title"), icon: "quiz",
+    frage: t("quiz.frageBeenden"), text: t("quiz.textBeenden"), bleiben: t("quiz.bleiben"),
+    mittendrin: () => results.length > 0 && index < set.length,
+    beenden: () => showIntro()
+  });
 
   // Formeln voll setzen: Brüche und Exponenten sonst gestaucht wie im Fließtext
   const html = text => (math ? math.html(text.replace(/\$([^$]+)\$/g, (_, tex) => "$\\displaystyle " + tex + "$")) : text);
@@ -65,7 +74,7 @@ export function createQuiz(data, ctx) {
   function renderDots() {
     dotsEl.replaceChildren(...set.map((_, i) => {
       const dot = document.createElement("span");
-      dot.className = "qz-dot" + (i < results.length ? (results[i] ? " qz-dot--ok" : " qz-dot--no") : i === index ? " qz-dot--now" : "");
+      dot.className = "lern-punkt" + (i < results.length ? (results[i] ? " lern-punkt--ok" : " lern-punkt--no") : i === index ? " lern-punkt--jetzt" : "");
       return dot;
     }));
   }
@@ -73,6 +82,7 @@ export function createQuiz(data, ctx) {
   function showIntro() {
     clearTimeout(timer);
     set = []; renderDots();
+    runde.laeuft(false);
     body.replaceChildren(startSchirm(t, {
       icon: "quiz", title: t("quiz.title"), sub: title,
       levels: LEVELS.map(id => ({ id, desc: t("quiz.levelDesc." + id), disabled: !fragen.some(frage => frage.level === id) }))
@@ -82,6 +92,8 @@ export function createQuiz(data, ctx) {
 
   function start(id) {
     level = id;
+    runde.stufe(t("uebungen.level." + id));
+    runde.laeuft(true);
     const pool = fragen.filter(frage => frage.level === level);
     const seen = loadSeen(storeKey);
     set = pickSet(pool, seen);
@@ -112,7 +124,9 @@ export function createQuiz(data, ctx) {
     }));
     if (frage.tip) blatt.querySelector(".qz-tip").innerHTML = html(frage.tip);
     else blatt.querySelectorAll(".qz-tipbtn, .qz-tip").forEach(el => el.remove());
-    blatt.querySelector(".qz-next").textContent = index + 1 < set.length ? t("common.next") : t("quiz.result");
+    const weiterText = index + 1 < set.length ? t("common.next") : t("quiz.result");
+    blatt.querySelector(".qz-next").textContent = weiterText;
+    blatt.querySelector(".qz-rueck .lern-knopf").textContent = weiterText;
     body.replaceChildren(blatt);
     body.querySelector(".qz-q").focus();
   }
@@ -134,11 +148,18 @@ export function createQuiz(data, ctx) {
     renderDots();
     const tipBtn = body.querySelector(".qz-tipbtn");
     if (tipBtn) { tipBtn.hidden = true; body.querySelector(".qz-tip").hidden = true; }
-    if (ok) timer = setTimeout(next, AUTO_NEXT_MS);
+    // Rückmeldung unten auf dem Blatt (zeigt nur das Handy-CSS)
+    const rueck = body.querySelector(".qz-rueck");
+    rueck.hidden = false;
+    rueck.classList.add(ok ? "qz-rueck--ok" : "qz-rueck--no");
+    rueck.querySelector(".qz-rueck__titel").textContent = t(ok ? "quiz.richtig" : "quiz.nichtGanz");
+    if (ok) rueck.querySelector(".qz-rueck__text").remove();
+    else rueck.querySelector(".qz-rueck__text b").innerHTML = right.firstElementChild.innerHTML;
+    if (ok) timer = setTimeout(next, HANDY.matches ? AUTO_NEXT_HANDY_MS : AUTO_NEXT_MS);
     else {
       const nextBtn = body.querySelector(".qz-next");
       nextBtn.hidden = false;
-      nextBtn.focus();
+      (HANDY.matches ? rueck.querySelector(".lern-knopf") : nextBtn).focus({ preventScroll: true });
     }
   }
 

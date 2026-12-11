@@ -4,6 +4,8 @@ import { shuffle } from "../core/random.js";
 import { panel } from "../core/panel.js";
 import { startSchirm, bindStart, LEVELS } from "../core/start.js";
 import { vorlage } from "../core/vorlagen.js";
+import { lernRunde } from "../core/lernrunde.js";
+import { HANDY } from "../core/handy.js";
 
 export const PANEL = { key: "uebungen", title: "uebungen.title", icon: "stift", accent: "blue", rank: 2 };
 export const VORLAGEN = ["kern", "uebungen"];
@@ -37,13 +39,29 @@ export function mount(slot, data, ctx) {
   const stepNoEl = $("uebStepNo"), stepTitleEl = $("uebStepTitle"), stepContent = $("uebStepContent");
   const stepPromptEl = $("uebStepPrompt"), stepDots = $("uebStepDots");
   const stepPrevBtn = $("uebStepPrev"), stepNextBtn = $("uebStepNext"), backBtn = $("uebBackBtn");
-  const resultEl = $("uebResult"), scoreEl = $("uebScore");
+  const resultEl = $("uebResult"), scoreEl = $("uebScore"), punkte = overlay.querySelector(".ueb-punkte");
 
   let taskSet = [], taskIndex = 0, stepIndex = 0;
   let currentLevel = LEVELS[0], currentTopic = "";
   let narrator = null, task = null;
 
   const intro = $("uebIntro");
+  const runde = lernRunde(overlay, t, {
+    name: t("uebungen.title"), icon: PANEL.icon,
+    frage: t("uebungen.frageBeenden"), text: t("uebungen.textBeenden"), bleiben: t("uebungen.bleiben"),
+    mittendrin: () => taskIndex > 0 && resultEl.hidden,
+    beenden: () => showIntro()
+  });
+
+  // Fortschritt als Punkte (nur auf dem Handy zu sehen): erledigt, aktuell, offen
+  function renderPunkte() {
+    const fertig = !resultEl.hidden;
+    punkte.replaceChildren(...taskSet.map((_, i) => {
+      const punkt = document.createElement("span");
+      punkt.className = "lern-punkt" + (i < taskIndex || fertig ? " lern-punkt--ok" : i === taskIndex ? " lern-punkt--jetzt" : "");
+      return punkt;
+    }));
+  }
   const sectionById = id => sections.find(section => section.id === id);
   const poolFor = (topic, level) => data.tasks.filter(candidate => (!topic || candidate.topic === topic) && candidate.level === level);
 
@@ -51,6 +69,9 @@ export function mount(slot, data, ctx) {
   function showIntro() {
     removeNarrator();
     setAccent(box, PANEL.accent);
+    box.classList.remove("is-loesung");
+    runde.laeuft(false);
+    punkte.replaceChildren();
     for (const el of [counter, stage, solutionStage, resultEl]) el.hidden = true;
     intro.hidden = false;
     intro.replaceChildren(startSchirm(t, {
@@ -79,6 +100,8 @@ export function mount(slot, data, ctx) {
     const topic = currentTopic ? sectionById(currentTopic) : null;
     setAccent(box, topic ? topic.accent : LEVEL_ACCENT[currentLevel]);
     lead.textContent = (topic ? topic.title : t("uebungen.allTopics")) + " · " + t("uebungen.level." + currentLevel);
+    runde.stufe((topic ? topic.title + " · " : "") + t("uebungen.level." + currentLevel));
+    runde.laeuft(true);
 
     resultEl.hidden = true;
     stage.hidden = false;
@@ -89,6 +112,7 @@ export function mount(slot, data, ctx) {
   function renderTask() {
     task = taskSet[taskIndex];
     counter.textContent = t("uebungen.counter", { n: taskIndex + 1, total: taskSet.length });
+    renderPunkte();
     if (!solutionStage.hidden) closeSolution();
 
     typeEl.hidden = !task.type;
@@ -121,7 +145,7 @@ export function mount(slot, data, ctx) {
     stepTitleEl.textContent = task.solution[stepIndex].title || "";
     Array.from(stepContent.children).forEach((section, k) => section.classList.toggle("on", k === stepIndex));
     Array.from(stepDots.children).forEach((dot, k) => dot.classList.toggle("on", k === stepIndex));
-    stepPrevBtn.disabled = stepIndex === 0;
+    stepPrevBtn.disabled = stepIndex === 0 && !HANDY.matches;   // auf dem Handy schließt ‹ im ersten Schritt den Lösungsweg
 
     const isLast = stepIndex === stepCount - 1;
     stepNextBtn.textContent = isLast ? t("common.done") : "→";
@@ -131,7 +155,7 @@ export function mount(slot, data, ctx) {
   }
 
   function openSolution() {
-    stage.hidden = true;
+    box.classList.add("is-loesung");
     solutionStage.hidden = false;
     stepPromptEl.innerHTML = task.qHtml ?? math.big(task.q);
     if (!narrator) narrator = mascot.createNarrator(narratorEl);
@@ -146,7 +170,7 @@ export function mount(slot, data, ctx) {
 
   function closeSolution() {
     solutionStage.hidden = true;
-    stage.hidden = false;
+    box.classList.remove("is-loesung");
     removeNarrator();
     prompt.focus();
   }
@@ -171,14 +195,14 @@ export function mount(slot, data, ctx) {
   function next() {
     if (taskIndex + 1 < taskSet.length) {
       taskIndex++;
-      solutionStage.hidden = true;
-      stage.hidden = false;
       renderTask();
       return;
     }
     stage.hidden = true;
     solutionStage.hidden = true;
+    box.classList.remove("is-loesung");
     resultEl.hidden = false;
+    renderPunkte();
     scoreEl.textContent = t("uebungen.allDone", { total: taskSet.length });
     mascot.showResult($("uebMascotResult"), taskSet.length, taskSet.length);
   }
@@ -190,7 +214,10 @@ export function mount(slot, data, ctx) {
 
   solutionBtn.addEventListener("click", openSolution);
   backBtn.addEventListener("click", closeSolution);
-  stepPrevBtn.addEventListener("click", () => showStep(stepIndex - 1));
+  stepPrevBtn.addEventListener("click", () => {
+    if (stepIndex > 0) showStep(stepIndex - 1);
+    else closeSolution();
+  });
   stepNextBtn.addEventListener("click", () => {
     if (stepIndex < task.solution.length - 1) showStep(stepIndex + 1);
     else closeSolution();
@@ -199,6 +226,7 @@ export function mount(slot, data, ctx) {
   resultBtn.addEventListener("click", revealResult);
   nextBtn.addEventListener("click", next);
   $("uebAgain").addEventListener("click", showIntro);
+  $("uebEnde").addEventListener("click", showIntro);
   $("uebFinish").addEventListener("click", () => close());
   $("uebClose").addEventListener("click", close);
   closeOnBackdrop(overlay, close);

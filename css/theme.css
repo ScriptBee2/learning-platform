@@ -15,6 +15,7 @@
   --border:        color-mix(in srgb, var(--neutral) 20%, transparent);
   --border-strong: color-mix(in srgb, var(--neutral) 40%, transparent);
   --backdrop:      rgba(15, 23, 42, 0.72);   /* abgedunkelter Hintergrund hinter Dialogen */
+  --backdrop-sanft: rgba(20, 15, 10, 0.4);   /* leichter, warmer Schleier unter Blättern von unten (Rückfrage) */
   --shine:         #ffffff;   /* Glanzlichter */
 
   /* Heftpapier */

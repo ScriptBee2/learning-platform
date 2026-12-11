@@ -85,6 +85,13 @@ Engines: `regelkarten`, `lernkarten`, `uebungen`, `quiz`, `spiele`, `tipps`; daz
 - `startSchirm(t, { icon, title, sub, topics?, levels })` (Vorlagen `start`, `start-thema`, `start-stufe` in `html/vorlagen/kern.html`) + `bindStart(root, { onStart(topic, level), isEmpty? })`. Styles `.start`, `.topic-chip`, `.level-card` in `css/lernfenster.css`, zusammen mit dem Fenster-Gerüst von Quiz und Übungen; Farbe aus dem Akzent des Fensters.
 - Das Seitenmenü zeigt nur noch den Start-Button.
 
+### Laufende Runde auf dem Handy: `js/core/lernrunde.js`
+
+- `lernRunde(overlay, t, { name, icon, frage, text, bleiben, mittendrin, beenden })` → `{ stufe(text), laeuft(an) }`, genutzt von Quiz und Übungen. Baut die Titelzeile (Name mit Icon, Stufe als Schildchen), „Beenden“ neben den Fortschrittspunkten und die Rückfrage von unten (Vorlagen `lern-titel`, `lern-beenden`, `lern-rueckfrage` in `kern.html`). Gefragt wird nur, wenn `mittendrin()` wahr ist.
+- `is-laeuft` am Fenster: das Handy-CSS zeigt dann Titelzeile und Beenden und lässt das Maskottchen Pause machen. Am PC bleibt alles ausgeblendet.
+- Fortschrittspunkte `.lern-punkte`/`.lern-punkt--ok|--no|--jetzt` (css/lernfenster.css): im Quiz immer, bei den Übungen nur auf dem Handy (am PC „Aufgabe 1 von 8“).
+- Quiz auf dem Handy: Antworten A–D, Rückmeldung als Karte unten auf dem Blatt (`.qz-rueck`), richtig bleibt 1,3 s stehen, Ergebnis mit einem Knopf „Beenden“. Übungen: Lösungsweg klappt unter der Aufgabe auf (Klasse `is-loesung`, am PC ersetzt er die Aufgabe), ‹ im ersten Schritt schließt ihn.
+
 ### Lernkarten: `js/engine/lernkarten.js`
 
 - Im Seitenmenü steht ein **Karteikasten**: farbige Reiter abwechselnd links/rechts, flache Holzfront mit Etikett („6 Karten“). Hover/Fokus zieht eine Karte heraus („Karte öffnen →“). Klick öffnet die große Karte im Dialog.

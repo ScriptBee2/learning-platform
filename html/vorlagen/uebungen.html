@@ -1,5 +1,5 @@
 <!-- Übungen: Fenster mit Startschirm, Aufgaben-Blatt, Lösungsweg und Ergebnis; ein Schritt des Lösungswegs.
-     Inhalte setzt js/engine/uebungen.js. Die IDs bleiben, weil JS und Tests die Teile darüber finden;
+     Inhalte setzt js/engine/uebungen.js. Auf dem Handy: Punkte statt Zähler, ein Knopf „Beenden“ auf dem Ergebnis. Die IDs bleiben, weil JS und Tests die Teile darüber finden;
      gestylt wird nur über Klassen (css/engine/uebungen.css).
      Leerraum nur zwischen Block-/Flex-Elementen; in Zeilen mit Text steht alles bewusst ohne Umbruch. -->
 
@@ -10,7 +10,7 @@
 <template data-vorlage="uebungen-fenster">
   <div class="overlay" id="uebOverlay" hidden>
     <div class="dialog lern-fenster ueb" id="uebBox" role="dialog" aria-modal="true" aria-labelledby="uebLead">
-      <div class="lern-fenster__kopf"><p class="ueb-counter" id="uebCounter"></p><button type="button" class="close" id="uebClose" data-t-attr="aria-label:common.close">&times;</button></div>
+      <div class="lern-fenster__kopf"><p class="ueb-counter" id="uebCounter"></p><div class="lern-punkte ueb-punkte" aria-hidden="true"></div><button type="button" class="close" id="uebClose" data-t-attr="aria-label:common.close">&times;</button></div>
       <div class="lern-fenster__inhalt">
         <div id="uebIntro"></div>
         <!-- Aufgabe. Unten auf dem Blatt: ein Hauptknopf (erst Ergebnis, dann Lösungsweg), darunter Tipp links und Weiter rechts -->
@@ -29,7 +29,8 @@
             </div>
           </div>
         </div>
-        <!-- Lösungsweg Schritt für Schritt, erzählt vom Maskottchen -->
+        <!-- Lösungsweg Schritt für Schritt, erzählt vom Maskottchen. Offen: Klasse is-loesung am Fenster;
+             am PC tritt er an die Stelle der Aufgabe, auf dem Handy klappt er darunter auf dem Blatt auf -->
         <div class="paper ueb-loesung" id="uebSolutionStage" hidden>
           <div class="expl-card">
             <div class="expl-card__head">
@@ -49,6 +50,7 @@
         <div class="ueb-result" id="uebResult" hidden>
           <div id="uebMascotResult"></div>
           <p class="ueb-score" id="uebScore"></p>
+          <button type="button" class="lern-knopf lern-knopf--haupt lern-ende" id="uebEnde" data-t="common.beenden"></button>
           <div class="ueb-result-btns">
             <button type="button" class="btn" id="uebAgain" data-t="common.again"></button>
             <button type="button" class="btn btn--primary" id="uebFinish" data-t="common.finish"></button>
