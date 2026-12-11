@@ -5,8 +5,8 @@ const HIT = { x: 300, y: 270 };        // Auftreffpunkt auf dem Spiegel
 const LEN = 230;                       // Länge der Strahlen
 const TORCH_GAP = 22;                  // Taschenlampe sitzt etwas hinter dem Strahlanfang
 
-function setup(D, withNormal) {
-  D.mirror(90, 510, HIT.y, D.t("mirror"));
+function setup(D, withNormal, mitName = true) {
+  D.mirror(90, 510, HIT.y, mitName ? D.t("mirror") : "");
   if (withNormal) D.normal(HIT, 240, D.t("normal"));
 }
 
@@ -34,7 +34,7 @@ const SCENES = [
     // wie ein Ball
     run: async function (D) {
       D.el("rect", { x: 90, y: HIT.y, width: 420, height: 14, rx: 3, class: "floor" });
-      D.txt(D.t("floor"), { class: "note small", x: 544, y: HIT.y + 12 });
+      D.txt(D.t("floor"), D.handy ? { class: "note small", x: 460, y: HIT.y + 44 } : { class: "note small", x: 544, y: HIT.y + 12 });   // Handy: große Schrift unter dem Boden
       const r = 12, top = { x: HIT.x, y: HIT.y - r };
       const start = D.fromNormal(top, 45, -1, LEN), end = D.fromNormal(top, 45, 1, LEN);
       const trail = D.el("path", { d: "", class: "bounce-trail" });
@@ -79,10 +79,10 @@ const SCENES = [
       inArc.setAttribute("opacity", 0); outArc.setAttribute("opacity", 0);
       await D.wait(300);
       await D.fadeIn(inArc, 500);
-      D.fadeIn(D.txt(D.t("incidence"), { class: "note angle-label angle-label--in", x: HIT.x - 120, y: HIT.y - 18, opacity: 0 }));
+      D.fadeIn(D.txt(D.t("incidence"), { class: "note angle-label angle-label--in", x: HIT.x - (D.handy ? 165 : 120), y: HIT.y - 18, opacity: 0 }));   // Handy: große Schrift weiter weg vom Bogen
       await D.wait(400);
       await D.fadeIn(outArc, 500);
-      D.fadeIn(D.txt(D.t("reflection"), { class: "note angle-label angle-label--out", x: HIT.x + 125, y: HIT.y - 18, opacity: 0 }));
+      D.fadeIn(D.txt(D.t("reflection"), { class: "note angle-label angle-label--out", x: HIT.x + (D.handy ? 175 : 125), y: HIT.y - 18, opacity: 0 }));
       degreeLabels(D, 45);
       D.cheer();
     }
@@ -108,7 +108,7 @@ const SCENES = [
     run: async function (D) {
       const y = 270;
       D.mirror(30, 270, y);
-      D.txt(D.t("mirror"), { class: "note small", x: 150, y: y + 40 });
+      D.txt(D.t("mirror"), { class: "note small", x: 150, y: y + (D.handy ? 58 : 40) });   // Handy: große Schrift unter der Schraffur
       D.rough(330, 570, y + 8, D.t("paper"));
       for (const x of [110, 150, 190]) {
         const hit = { x, y };
@@ -126,7 +126,7 @@ const SCENES = [
   {
     // das Wichtigste
     run: async function (D) {
-      setup(D, true);
+      setup(D, true, !D.handy);   // Handy: „Spiegel“ läge unter dem Spiegel genau auf dem Merksatz
       angles(D, 40);
       light(D, 40);
       D.fadeIn(D.txt(D.t("rule"), { class: "note rule-line", x: 300, y: 330, opacity: 0 }));
