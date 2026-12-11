@@ -1,3 +1,135 @@
+/* Lernkarten: Karteikasten in der Seitenleiste und Rückseiten (Lernkarten-Engine und Periodensystem) */
+
+/* Karteikasten: Lernkarten im Seitenmenü (Aufbau: fillCardBox in js/engine/lernkarten.js).
+   Jede Karte ist 120 px hoch; sichtbar sind Reiter und Kopfstreifen, die nächste Karte folgt nach --card-step.
+   Die Karten haben unten keinen Rand und werden hinter der Kastenfront abgeschnitten: auch herausgezogen
+   taucht keine Unterkante auf. Trefferfläche ist nur die sichtbare Form (Reiter + Kartenfläche), nicht das
+   leere Rechteck neben dem Reiter – sonst fängt eine herausgezogene Karte die Maus über der Karte davor ab. */
+.card-box { --card-step: 32px; position: relative; padding-top: 20px; }   /* Luft zum Herausziehen der obersten Karte */
+.card-box__cards {
+  display: flex;
+  flex-direction: column;
+  height: calc((var(--n) - 1) * var(--card-step) + 66px);
+  margin: 0 4px;
+  clip-path: inset(-60px -24px 12px -24px);   /* unten hinter der Front abschneiden, oben Platz zum Herausziehen */
+}
+.card-box__card {
+  --tab: color-mix(in srgb, var(--accent) 30%, var(--surface));
+  position: relative;
+  flex: none;
+  display: block;
+  width: 100%;
+  height: 120px;
+  margin-top: calc(var(--card-step) - 120px);
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  pointer-events: none;
+  transition: transform var(--t-fast);
+}
+.card-box__card:first-child { margin-top: 0; }
+.card-box__card::before {
+  content: "";
+  position: absolute;
+  inset: 24px 0 0;
+  border: 1.5px solid var(--sidebar-edge);
+  border-bottom: 0;
+  border-radius: 4px 4px 0 0;
+  background:
+    linear-gradient(var(--tab), var(--tab)) 0 0 / 100% 7px no-repeat,
+    repeating-linear-gradient(transparent 0 15px, var(--card-rule) 15px 16px) 0 12px / 100% 100% no-repeat,
+    var(--surface);
+  pointer-events: auto;
+  transition: box-shadow var(--t-fast);
+}
+.card-box__tab {
+  position: absolute;
+  top: 0;
+  max-width: 94%;
+  height: 27px;
+  padding: 3px 9px 0;
+  border: 1.5px solid var(--sidebar-edge);
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background: var(--tab);
+  color: var(--accent-text);
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: auto;
+}
+.card-box__card:nth-child(odd) .card-box__tab { left: 10px; }
+.card-box__card:nth-child(even) .card-box__tab { right: 10px; }
+/* Reiter und Kopfstreifen sind ein Stück: der Reiter deckt die Kartenkante unter sich ab */
+.card-box__tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 4px; background: inherit; }
+.card-box__peek {
+  position: absolute;
+  left: 14px;
+  top: 34px;
+  font-family: 'Kalam', cursive;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-text);
+  opacity: 0;
+  transition: opacity var(--t-fast);
+}
+.card-box__card:is(:hover, :focus-visible) { transform: translateY(-26px); --tab: color-mix(in srgb, var(--accent) 60%, var(--surface)); outline: none; }
+.card-box__card:is(:hover, :focus-visible)::before { box-shadow: var(--shadow-tab); }
+.card-box__card:is(:hover, :focus-visible) .card-box__peek { opacity: 1; }
+.card-box__front {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  height: 46px;
+  margin-top: -22px;
+  border: 1.5px solid var(--sidebar-edge);
+  border-radius: 4px 4px 10px 10px;
+  background: var(--wood-face);
+}
+.card-box__label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 6px;
+  border: 1.5px solid var(--sidebar-edge);
+  border-radius: 4px;
+  background: var(--brass);
+}
+.card-box__label span { padding: 0 12px; border-radius: 2px; background: var(--surface); font-family: 'Kalam', cursive; font-size: 0.92rem; font-weight: 700; color: var(--ink); }
+.card-box__label i { width: 4px; height: 4px; border-radius: 50%; background: var(--brass-dark); }   /* Nieten */
+
+/* Fließtext auf Lernkarten-Rückseiten */
+.prose { line-height: var(--lh-relaxed); }
+.prose > * + * { margin-top: var(--sp-3); }
+.prose ul, .prose ol, .card-list { padding-left: var(--sp-5); }
+.card-list { line-height: var(--lh-relaxed); }
+.prose li + li, .card-list li + li { margin-top: var(--sp-2); }
+
+/* Lernkarten-Rückseiten (Lernkarten-Engine und Periodensystem): Merksatz oben, kleine Beispielbilder unten */
+.merksatz {
+  padding: var(--sp-4);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 var(--r-md) var(--r-md) 0;
+  background: var(--surface-sunken);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+}
+.card-example {
+  display: flex;
+  gap: var(--sp-4);
+  margin-top: var(--sp-6);
+  padding-top: var(--sp-5);
+  border-top: 1px solid var(--border);
+}
+.card-example__item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: var(--sp-1); }
+.card-example__cap { font-size: var(--fs-sm); color: var(--text-muted); }
+.card-example__item img { height: 80px; max-width: 100%; }
+.prose .muted { font-size: var(--fs-sm); }
+
 .formula-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--sp-4); }
 .formula-list--row { flex-direction: row; flex-wrap: wrap; column-gap: var(--sp-8); }
 ol.formula-list { counter-reset: fl; }

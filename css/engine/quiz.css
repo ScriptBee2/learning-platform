@@ -1,10 +1,6 @@
-/* Engine „quiz" – Stufenwahl, Frage, Ergebnis. Immer in Quiz-Lila (accent-purple am Dialog). Tokens aus base.css. */
+/* Engine „quiz" – Frage und Ergebnis im Lern-Fenster (css/lernfenster.css). Immer in Quiz-Lila (accent-purple am Fenster). */
 
-.qz { max-width: 560px; padding: var(--sp-5) 28px 28px; }
 .qz::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--accent); }
-.qz__head { display: flex; align-items: center; justify-content: space-between; min-height: 32px; margin-top: 4px; }
-.qz__close { width: 32px; height: 32px; border: 0; border-radius: var(--r-sm); background: none; color: var(--text-muted); font-size: 22px; }
-.qz__close:hover { background: var(--surface-hover); color: var(--text); }
 
 /* Fortschritt: richtig ausgemalt, falsch nur Kreis, aktuelle Frage leuchtet */
 .qz-dots { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
@@ -72,13 +68,9 @@
 .qz-done__btns { display: flex; gap: 10px; justify-content: center; }
 
 @media (max-width: 600px) {
-  .qz { padding: var(--sp-4) var(--sp-4) var(--sp-5); }
   .qz-q { font-size: 1.15rem; }
 }
-.qz-stage.paper { margin-top: var(--sp-3); }
-
-/* Nichts hüpft: Fenster oben verankert (wächst nur nach unten), Platz für „Weiter“ ist von Anfang an da */
-.overlay:has(> .qz) { align-items: flex-start; padding-top: max(var(--sp-6), 7vh); }
+/* Platz für „Weiter“ ist von Anfang an da: nichts hüpft */
 .qz-foot { min-height: 48px; }
 
 /* Bilder in Quizfragen (z. B. Chemie): Element-Kästchen, Schalenmodell, Lewis-Punkte, Gitter */
@@ -101,11 +93,7 @@
 .qz-ch { font: 800 13px var(--font); fill: var(--text-strong); text-anchor: middle; dominant-baseline: central; }
 .qz-gas { fill: color-mix(in srgb, var(--yellow) 18%, transparent); stroke: color-mix(in srgb, var(--yellow) 60%, transparent); stroke-width: 1.5; stroke-dasharray: 5 4; }
 
-/* Feste Fenstergröße: Höhe und Breite ändern sich nie, egal wie lang Frage oder Antworten sind.
-   Das Blatt füllt den Platz; nur wenn etwas wirklich nicht passt, scrollt der Inhalt innen. */
-.qz { width: 560px; max-width: 100%; height: min(800px, calc(100dvh - 2 * max(var(--sp-6), 7vh))); display: flex; flex-direction: column; overflow: hidden; }
-.qz__body { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow-y: auto; }
-.qz-stage.paper { flex: 1 0 auto; display: flex; flex-direction: column; }
+/* Fenster (feste Größe, Kopf, scrollender Inhalt): css/lernfenster.css */
 .qz-stage.paper .qz-foot { margin-top: auto; }
 @keyframes qz-fade { from { opacity: 0; } to { opacity: 1; } }
 .qz-stage.paper { animation-name: qz-fade; }   /* nur einblenden, nicht schieben: sonst blitzt kurz ein Scrollbalken auf */

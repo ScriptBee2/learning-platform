@@ -43,7 +43,7 @@ export function mount(slot, data, ctx) {
   let currentLevel = LEVELS[0], currentTopic = "";
   let narrator = null, task = null;
 
-  const intro = $("uebIntro"), bar = $("uebBar");
+  const intro = $("uebIntro");
   const sectionById = id => sections.find(section => section.id === id);
   const poolFor = (topic, level) => data.tasks.filter(candidate => (!topic || candidate.topic === topic) && candidate.level === level);
 
@@ -51,7 +51,7 @@ export function mount(slot, data, ctx) {
   function showIntro() {
     removeNarrator();
     setAccent(box, PANEL.accent);
-    for (const el of [bar, stage, solutionStage, resultEl]) el.hidden = true;
+    for (const el of [counter, stage, solutionStage, resultEl]) el.hidden = true;
     intro.hidden = false;
     intro.replaceChildren(startSchirm(t, {
       icon: PANEL.icon, title: t("uebungen.title"), sub: ctx.text(ctx.modul.titel),
@@ -73,7 +73,7 @@ export function mount(slot, data, ctx) {
   function start() {
     taskSet = shuffle(poolFor(currentTopic, currentLevel)).slice(0, SET_SIZE);
     intro.hidden = true;
-    bar.hidden = false;
+    counter.hidden = false;
     taskIndex = 0;
 
     const topic = currentTopic ? sectionById(currentTopic) : null;

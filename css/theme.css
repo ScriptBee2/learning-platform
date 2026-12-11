@@ -1,0 +1,126 @@
+/* =====================================================================
+   Theme: alle Farben der Seite an einer Stelle (Flächen, Text, Palette, Fächer, Schatten).
+   Wird vor base.css geladen. Andere Dateien nehmen nur diese Variablen, keine eigenen Farbwerte.
+   Ausnahmen mit eigener Palette (als Variablen oben in ihrer Datei): gezeichnete Bühnen und Figuren –
+   Spiele (spiele/<id>/), Erklär-Animationen (explainer.css), Periodensystem (Elementgruppen), Maskottchen (lib/).
+   ===================================================================== */
+:root {
+  color-scheme: light;
+  /* Flächen */
+  --bg:            #e8e1d3;   /* Seitenhintergrund (Papier) */
+  --surface:       #fdfaf4;
+  --surface-sunken: rgba(120, 100, 70, 0.10);
+  --neutral:       #94a3b8;   /* Grau für Linien, Ränder und neutrale Flächen */
+  --surface-hover:  color-mix(in srgb, var(--neutral) 12%, transparent);
+  --border:        color-mix(in srgb, var(--neutral) 20%, transparent);
+  --border-strong: color-mix(in srgb, var(--neutral) 40%, transparent);
+  --backdrop:      rgba(15, 23, 42, 0.72);   /* abgedunkelter Hintergrund hinter Dialogen */
+  --shine:         #ffffff;   /* Glanzlichter */
+
+  /* Heftpapier */
+  --paper-line:   rgba(180, 160, 120, 0.15);
+  --paper-margin: rgba(220, 100, 80, 0.2);
+
+  /* Text */
+  --text:        #2c3440;
+  --text-muted:  #56637a;
+  --text-strong: #1e293b;
+  --on-accent:   #0f172a;   /* Text auf farbigen Flächen */
+  --ink:         #1a1310;   /* Tinte: Handschrift-Titel, Konturen der Holzschilder */
+
+  /* Holzschilder (Zurück-Pfeil, Home-Haus) */
+  --wood-face:        #e5ddd1;
+  --wood-edge:        #b8b0a2;
+  --wood-grain:       #d7cfc2;
+  --wood-line:        #c7beb0;
+  --brass:            #e4d3a6;   /* Etikettenhalter am Karteikasten */
+  --brass-dark:       #b8964a;
+  --card-rule:        rgba(96, 165, 250, 0.30);   /* blaue Lineatur der Lernkarten */
+  --card-grid:        rgba(96, 165, 250, 0.18);   /* Karomuster der Karteikarten auf der Fachseite */
+
+  /* Palette (Akzentfarben) */
+  --blue:   #60a5fa;
+  --cyan:   #22d3ee;
+  --green:  #10b981;
+  --amber:  #f59e0b;
+  --yellow: #fbbf24;
+  --orange: #fb923c;
+  --red:    #f87171;
+  --purple: #c084fc;
+  --indigo: #6366f1;
+
+  /* Text in Akzentfarbe: dunkle Stufe jeder Palettenfarbe, auf Papier und Karten über 4,5:1.
+     Die hellen Farben oben bleiben für Flächen, Streifen, Punkte und Icons. */
+  --blue-text:   #1d4ed8;
+  --cyan-text:   #155e75;
+  --green-text:  #065f46;
+  --amber-text:  #92400e;
+  --yellow-text: #854d0e;
+  --orange-text: #9a3412;
+  --red-text:    #991b1b;
+  --purple-text: #7e22ce;
+  --indigo-text: #4338ca;
+
+  /* Fächer */
+  --c-mathe:  var(--blue);
+  --c-chemie: var(--yellow);
+  --c-deutsch:  var(--red);
+  --c-englisch: var(--green);
+  --c-physik:   var(--purple);
+  --c-mathe-text:    var(--blue-text);
+  --c-chemie-text:   var(--yellow-text);
+  --c-deutsch-text:  var(--red-text);
+  --c-englisch-text: var(--green-text);
+  --c-physik-text:   var(--purple-text);
+
+  /* Rückmeldung */
+  --success:      #6ee7b7;   /* Flächen, Linien */
+  --success-text: #065f46;   /* Schrift */
+  --danger:       var(--red);
+  --danger-text:  #b91c1c;
+
+  /* Akzent der aktuellen Komponente – wird lokal überschrieben */
+  --accent: var(--cyan);
+  --accent-text: var(--cyan-text);   /* Schrift in Akzentfarbe; immer zusammen mit --accent setzen */
+  --paper:        #fffdf5;   /* Karteikarten, Post-its und Blätter */
+  --paper-red:    rgba(239, 68, 68, 0.5);   /* rote Randlinie auf Karteikarten und Blättern */
+
+  /* Rand der Seitenleiste und ihres Griffs (wie die Regelkarten) */
+  --sidebar-edge: color-mix(in srgb, var(--neutral) 55%, var(--bg));
+
+  /* Eselsohr der Regelkarten (Papierfalz) */
+  --rule-card-fold:       #e8e3d8;
+  --rule-card-fold-shade: #e6dfd3;
+  --rule-card-edge: color-mix(in srgb, var(--neutral) 55%, var(--bg));   /* Rand der Karten, deckend */
+
+  /* Schatten */
+  --shadow-sm: 1px 3px 7px rgba(0, 0, 0, 0.11);    /* Papier liegt auf */
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.18);     /* angehoben (Hover, schwebende Leisten) */
+  --shadow-lg: 0 25px 60px rgba(0, 0, 0, 0.55);    /* Dialog über abgedunkeltem Hintergrund */
+  --shadow-inset: inset 0 2px 14px rgba(0, 0, 0, 0.08);
+  --shadow-sheet:   0 1px 2px rgba(0, 0, 0, 0.10);   /* Blätter im Post-it-Stapel */
+  --shadow-postit:  0 1px 1px rgba(0, 0, 0, 0.06), 0 12px 12px -10px rgba(0, 0, 0, 0.28);   /* Post-it, unten leicht gewölbt */
+  --shadow-paper:   0 2px 3px rgba(0, 0, 0, 0.08), 0 12px 18px -10px rgba(0, 0, 0, 0.3);    /* Blatt in Quiz und Übungen */
+  --shadow-sidebar: -5px 0 16px rgba(0, 0, 0, 0.10);   /* Leiste liegt wie ein Blatt auf der Seite */
+  --shadow-handle:  -5px 0 10px rgba(0, 0, 0, 0.08);   /* Griff der Leiste */
+  --shadow-tab:     0 -4px 10px rgba(0, 0, 0, 0.12);   /* Lernkarte hebt sich aus dem Kasten */
+  --rule-card-fold-shadow: -2px 2px 4px rgba(0, 0, 0, 0.08);   /* Eselsohr wirft Schatten nach links unten */
+
+  --mascot-label-color: var(--text);
+}
+
+/* Akzent-Hilfsklassen: setzen --accent und --accent-text für ein Element und alle Kinder */
+.accent-blue   { --accent: var(--blue);   --accent-text: var(--blue-text); }
+.accent-cyan   { --accent: var(--cyan);   --accent-text: var(--cyan-text); }
+.accent-green  { --accent: var(--green);  --accent-text: var(--green-text); }
+.accent-amber  { --accent: var(--amber);  --accent-text: var(--amber-text); }
+.accent-yellow { --accent: var(--yellow); --accent-text: var(--yellow-text); }
+.accent-orange { --accent: var(--orange); --accent-text: var(--orange-text); }
+.accent-red    { --accent: var(--red);    --accent-text: var(--red-text); }
+.accent-purple { --accent: var(--purple); --accent-text: var(--purple-text); }
+.accent-indigo { --accent: var(--indigo); --accent-text: var(--indigo-text); }
+.accent-mathe  { --accent: var(--c-mathe);  --accent-text: var(--c-mathe-text); }
+.accent-chemie { --accent: var(--c-chemie); --accent-text: var(--c-chemie-text); }
+.accent-deutsch  { --accent: var(--c-deutsch);  --accent-text: var(--c-deutsch-text); }
+.accent-englisch { --accent: var(--c-englisch); --accent-text: var(--c-englisch-text); }
+.accent-physik   { --accent: var(--c-physik);   --accent-text: var(--c-physik-text); }

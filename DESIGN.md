@@ -1,12 +1,12 @@
 # Design-Richtlinien – NUBNUB
 
 Verbindliche Regeln für Aussehen, CSS, Formeln und Texte. Wer eine Seite baut oder ändert, hält sich daran.
-Die Umsetzung steht in `css/base.css`. Wenn dieses Dokument und der Code sich widersprechen, wird einer von beiden korrigiert.
+Die Umsetzung steht in `css/theme.css` (Farben) und `css/base.css` (Maße und gemeinsame Bausteine). Wenn dieses Dokument und der Code sich widersprechen, wird einer von beiden korrigiert.
 
 ## 1. Grundsätze
 
 1. **Statisch, ohne Build-Schritt.** Die Seite läuft auf GitHub Pages, lokal mit `npm run serve` (Python-Server auf Port 8087). `file://` wird nicht unterstützt: Inhalte kommen per `fetch()`, Code ist in ES-Modulen. Keine npm-Abhängigkeiten.
-2. **Eine Quelle für Design.** Farben, Abstände, Schriftgrößen und Bausteine kommen aus `css/base.css`. Seiten-CSS enthält nur, was es nur auf dieser Seite gibt.
+2. **Eine Quelle für Design.** Farben (auch Schatten) stehen nur als Variablen in `css/theme.css`; Abstände, Schriftgrößen, Formen und Bausteine, die überall vorkommen, in `css/base.css`. Was nur ein Teil braucht, steht in seiner Datei (`seiten.css`, `lernfenster.css`, `css/engine/<engine>.css`, `spiele/<id>/`). Eigene Farbwerte nur in gezeichneten Bühnen und Figuren, dann als Variablen oben in der Datei. Kein `!important`, keine ID-Selektoren, um Regeln zu gewinnen.
 3. **Inhalt getrennt von Logik.** Texte, Formeln und Quizfragen stehen als JSON in `data/content/`, Oberflächentexte in `data/i18n/`, das Verhalten in `js/`. Was es gibt und wer es sieht, regeln `data/catalog.json` und `profiles/` (siehe `docs/architektur.md`).
 4. **Formeln immer mit KaTeX.** Keine selbstgebauten Brüche, keine Unicode-Hochzahlen in Mathe-Formeln (siehe Abschnitt 7).
 5. **Helles Papier-Design, ruhige Flächen, eine Akzentfarbe pro Baustein.**
@@ -18,7 +18,10 @@ index.html               Startseite (Fächer aus Katalog + Profil)
 html/page.html           eine Hülle für Fach-Übersichten und Themen mit Engines
 html/<thema>.html        eigene Seiten (Typ custom), z. B. periodensystem.html
 html/vorlagen/           feste Gerüste der Engines als <template> (Panel, Startschirm, Quiz, Übungen, Regelkarten)
-css/base.css             Tokens + alle gemeinsamen Bausteine   ← zuerst lesen
+css/theme.css            alle Farben und Schatten als Variablen, Akzent-Klassen   ← zuerst lesen
+css/base.css             Maße (Abstände, Schrift, Formen, Ebenen), Grundlayout, Bausteine für alle Seiten
+css/seiten.css           Start- und Fachseiten (Auswahl-Karten, Willkommen)
+css/lernfenster.css      Fenster von Quiz und Übungen (Kopf, scrollender Inhalt) und ihr Startschirm
 css/engine/<engine>.css  Styles einer Engine (regelkarten, lernkarten, uebungen, spiele, explainer)
 spiele/<id>/               Spiel-Paket: <id>.html (Templates), <id>.css, <id>.js – lädt sich selbst (siehe docs/architektur.md)
 css/<thema>.css          nur Styles einer eigenen Seite
@@ -48,6 +51,7 @@ Themen mit Engines brauchen keine eigene HTML-Datei: `html/page.html?view=thema&
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fach – Thema</title>
   <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../css/theme.css">
   <link rel="stylesheet" href="../css/base.css">
   <link rel="stylesheet" href="../lib/hamster/hamster.css">
   <link rel="stylesheet" href="../css/thema.css">             <!-- optional -->
@@ -64,7 +68,7 @@ Themen mit Engines brauchen keine eigene HTML-Datei: `html/page.html?view=thema&
 </html>
 ```
 
-Reihenfolge der Stylesheets: KaTeX → `base.css` → `hamster.css` → Engine- bzw. Seiten-CSS. Klassische Bibliotheken (`lib/`) vor den Modulen ans Ende von `<body>`.
+Reihenfolge der Stylesheets: KaTeX → `theme.css` → `base.css` → gemeinsame Teile (`seiten.css`, `lernfenster.css`) → `hamster.css` → Engine- bzw. Seiten-CSS. Klassische Bibliotheken (`lib/`) vor den Modulen ans Ende von `<body>`.
 
 ### Seitenrahmen (`body`-Klassen)
 
@@ -78,7 +82,7 @@ Reihenfolge der Stylesheets: KaTeX → `base.css` → `hamster.css` → Engine- 
 
 ## 4. Tokens
 
-Alle Werte sind CSS-Variablen auf `:root` in `base.css`. **Im Seiten-CSS keine eigenen Hex-Farben, px-Abstände oder Schatten**, sondern nur Tokens. Ausnahmen sind fachliche Farbskalen, die als eigene Variablen oben im Seiten-CSS definiert werden (z. B. die Stoffgruppen im Periodensystem).
+Alle Werte sind CSS-Variablen auf `:root`: Farben und Schatten in `theme.css`, alles andere in `base.css`. **Im Seiten-CSS keine eigenen Hex-Farben, px-Abstände oder Schatten**, sondern nur Tokens. Ausnahmen sind fachliche Farbskalen, die als eigene Variablen oben im Seiten-CSS definiert werden (z. B. die Stoffgruppen im Periodensystem).
 
 ### Farben
 
@@ -150,7 +154,7 @@ Mathe-Abschnitte haben feste Farben: Rechenregeln blau, Brüche grün, Potenzen 
 
 ## 6. Bausteine
 
-Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modifier (`quiz__opt--correct`) oder `[hidden]`.
+Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modifier (`qz-opt--ok`) oder `[hidden]`.
 
 | Baustein | Markup (Kurzform) | Hinweise |
 |---|---|---|
@@ -162,10 +166,10 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Seitenleiste | `aside.sidebar#sidebar` > `button.sidebar__toggle#sidebarToggle` + `.sidebar__content` > `.panel` | Auf-/Zuklappen übernimmt `js/core/sidebar.js`. Unter 900 px startet sie zugeklappt |
 | Panel | `.panel` > `.panel__title`, Knöpfe | |
 | Lernkarten-Kasten | `.card-box` > `.card-box__cards` > `button.card-box__card` (+ `.card-box__front`), gebaut von `fillCardBox` | Farbe über `--accent` je Karte; Hover zieht die Karte heraus |
-| Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px) | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
+| Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px). Eigene Breite: nur `--fenster-breite` setzen; schmaler als der Bildschirm wird das Fenster von allein | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
 | Schließen | `button.close` oben rechts, auf farbigem Titel `.close--on-accent` | |
 | Lernkarte | `.dialog.bigcard` > `.bigcard__counter`, `.bigcard__title`, `.bigcard__body.prose`, `.btn.btn--primary.bigcard__action` | |
-| Quiz | `.dialog.quiz` > `.quiz__counter`, `.quiz__lead`, `.quiz__prompt`, `.quiz__options` > `.quiz__opt`, `.quiz__feedback`, `.quiz__next`, `.quiz__result` > `#hamsterContainer` + `.quiz__score` | Rückmeldung mit `aria-live="polite"` |
+| Lern-Fenster (Quiz, Übungen) | `.dialog.lern-fenster` > `.lern-fenster__kopf` (Fortschritt/Zähler + `.close`) + `.lern-fenster__inhalt` (scrollt, Innenabstand `--lf-rand`) > Startschirm `.start` oder Blatt `.paper` | feste Größe 560 px breit, oben verankert; Gerüste in `html/vorlagen/` |
 | Tooltip | `<span class="tip" data-tip="Erklärung">Begriff</span>` | rechts am Rand: `tip--end` |
 | Fließtext | `.prose` | Absätze und Listen mit einheitlichen Abständen |
 | Eyebrow | `<h3 class="eyebrow">Warum?</h3>` | kleine Großbuchstaben-Überschrift in Kästen |
@@ -270,7 +274,7 @@ Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hams
 - **Tipp-Hamster** auf jeder Lernseite: Typ `tipps` im Katalog (`tipps.<sprache>.json`), eigene Seiten rufen `session.mascot.showTips(…)`. Name aus dem Profil. 4–7 kurze Tipps zum Thema, in Du-Form, je höchstens zwei Sätze. Die Begrüßung kommt automatisch einmal pro Sitzung.
 - **Ergebnis** nach jedem Quiz: `session.mascot.showResult(container, punkte, gesamt)`. Die Stimmung richtet sich nach dem Prozentwert (ab 80 % „Super“, ab 50 % „Schon gut“).
 - **Erzähler** in Schritt-für-Schritt-Erklärungen: übernimmt der Erklär-Player automatisch (`D.cheer()` für einen Freudensprung).
-- Größen und Ebene kommen aus `base.css`: `--mascot-size`, `--mascot-tip-size`, `--mascot-z`, `--mascot-label-color`. Sie gelten für jedes Maskottchen; wer eine Größe ändern will, setzt nur `--mascot-size` am Container (der Hamster bekommt sie in `base.css` auf seine eigenen `--hamster-…`-Variablen übertragen).
+- Größen und Ebene kommen aus `base.css`: `--mascot-size`, `--mascot-tip-size`, `--mascot-z`; die Schriftfarbe `--mascot-label-color` aus `theme.css`. Sie gelten für jedes Maskottchen; wer eine Größe ändern will, setzt nur `--mascot-size` am Container (der Hamster bekommt sie in `base.css` auf seine eigenen `--hamster-…`-Variablen übertragen).
 - Scroll-Seiten haben unten genug Abstand (`page--scroll`), damit der Hamster keinen Inhalt dauerhaft verdeckt.
 
 ## 10. Texte
@@ -295,7 +299,7 @@ Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hams
 1. Modul in `data/catalog.json` eintragen: `id` = `<fach>-<stufe>-<thema>`, `typen` mit Slot, `sprachen`, neu angelegt mit `"draft": true`. Ein Entwurf darf noch ohne Inhaltsdateien sein und schon in Schüler-Profilen stehen; Schüler sehen ihn erst, wenn `draft` weg ist.
 2. Inhalte nach `data/content/<fach>/<stufe>/<thema>/<typ>.<sprache>.json` (Schemas in `docs/architektur.md`). Neue Oberflächentexte in **jede** Datei unter `data/i18n/`.
 3. Passt keine Engine: neue Engine in `js/engine/` mit `mount(slot, data, ctx)`, eigener CSS-Datei und ihrem Gerüst als `<template>` in `html/vorlagen/` (`VORLAGEN` exportieren), oder eine eigene Seite (Typ `custom`, Vorlage Abschnitt 3).
-4. Nur Bausteine aus `base.css` verwenden. Formeln nach Abschnitt 7, Chemie nach Abschnitt 8.
+4. Nur Bausteine aus `base.css` (und den gemeinsamen Dateien) verwenden, Farben nur aus `theme.css`. Formeln nach Abschnitt 7, Chemie nach Abschnitt 8.
 5. Tipp-Hamster mit Tipps zum Thema, Ergebnis-Hamster am Quiz-Ende.
 6. Prüfen: `npm test`, dann per `npm run serve` mit dem Lehrer-Profil öffnen, Konsole ohne Fehler, Breite 390 px und 1366 px, alle Dialoge mit Escape schließbar.
 7. Fertig: alle Inhaltsdateien da, `draft` entfernen und das Modul in die Profile der Schüler eintragen (falls noch nicht geschehen).

@@ -100,13 +100,13 @@
 
 /* Element-Blatt: Steckbrief auf kariertem Papier, Farbband oben, Schalenmodell, Blättern */
 .detail {
-  max-width: 640px;
+  --fenster-breite: 640px;
   padding: var(--sp-6) var(--sp-6) var(--sp-5);
   border-top: 14px solid var(--accent, var(--text-muted));
   background:
     repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px),
     repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px),
-    #fffdf5;
+    var(--paper);
 }
 .detail .close { top: var(--sp-3); }
 .detail__head { display: flex; align-items: center; gap: var(--sp-5); padding-right: var(--sp-8); }
@@ -254,7 +254,7 @@
 .bondbar__cancel:hover { color: var(--text-strong); }
 
 /* Bindung bauen: der Film. Links die Bühne, rechts Satz und Ergebnis – beides mit festem Platz, nichts rutscht */
-.bondfilm { width: min(840px, 94vw); max-width: none; padding: 0; overflow: hidden; }
+.bondfilm { --fenster-breite: 840px; padding: 0; overflow: hidden; }
 .bondfilm__head { display: flex; align-items: center; justify-content: space-between; padding: var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-6); background: var(--cyan); color: var(--on-accent); }
 .bondfilm__head .close { position: static; flex: none; }
 .bondfilm__title { display: flex; align-items: center; gap: var(--sp-3); font-size: 1.3rem; }
@@ -263,7 +263,7 @@
   background:
     repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px),
     repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px),
-    #fffdf5;
+    var(--paper);
 }
 .bondfilm__body { display: grid; grid-template-columns: 1fr 280px; align-items: center; gap: var(--sp-5); padding: var(--sp-4) var(--sp-6) var(--sp-5); }
 .bondfilm__body[hidden] { display: none; }

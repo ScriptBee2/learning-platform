@@ -12,7 +12,7 @@
 .expl-dialog {
   display: flex;
   flex-direction: column;
-  max-width: 1180px;
+  --fenster-breite: 1180px;
   padding: var(--sp-5) var(--sp-6) var(--sp-6);
   overflow: hidden;}
 .expl-dialog__head {

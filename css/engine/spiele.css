@@ -2,7 +2,7 @@
    Was nur ein Spiel braucht, steht in spiele/<id>.css. Tokens aus base.css. */
 
 /* ===== Spielauswahl: kleine Postits, viel Luft ===== */
-.spiel-choose { max-width: 560px; }
+.spiel-choose { --fenster-breite: 560px; }
 .spiel-choose__head { text-align: center; margin: var(--sp-2) 0 var(--sp-8); }
 .spiel-choose__head h2 { margin: 0; }
 
@@ -38,8 +38,8 @@
 /* ===== Spielfenster ===== */
 /* Alle Spielfenster gleich groß: 790 × 560 (nie größer als der Bildschirm). Die Spiele richten sich danach. */
 .spiel-dialog {
-  --spiel-breite: 790px; --spiel-hoehe: 560px;
-  max-width: var(--spiel-breite); width: min(92vw, var(--spiel-breite)); padding: var(--sp-6);
+  --fenster-breite: 790px; --spiel-hoehe: 560px;
+  padding: var(--sp-6);
 }
 /* Fenster mit fester Höhe: Kopf oben, darunter die Spielfläche. Spiel, Start, Auswertung und Abbruch liegen alle
    in derselben Fläche (übereinander, immer nur eins sichtbar) – das Fenster springt nicht, wenn der Schirm wechselt.

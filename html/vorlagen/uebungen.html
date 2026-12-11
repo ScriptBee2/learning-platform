@@ -8,50 +8,51 @@
 </template>
 
 <template data-vorlage="uebungen-fenster">
-  <div class="overlay ueb-overlay" id="uebOverlay" hidden>
-    <div class="dialog quiz ueb" id="uebBox" role="dialog" aria-modal="true" aria-labelledby="uebLead">
-      <button type="button" class="close" id="uebClose" data-t-attr="aria-label:common.close">&times;</button>
-      <div id="uebIntro"></div>
-      <div class="quiz__bar" id="uebBar"><p class="quiz__counter" id="uebCounter"></p></div>
-      <!-- Aufgabe. Unten auf dem Blatt: ein Hauptknopf (erst Ergebnis, dann Lösungsweg), darunter Tipp links und Weiter rechts -->
-      <div class="paper ueb-stage" id="uebStage">
-        <p class="quiz__lead" id="uebLead"></p>
-        <p class="eyebrow ueb-type" id="uebType" hidden></p>
-        <p class="quiz__prompt" id="uebPrompt" tabindex="-1"></p>
-        <p class="ueb-tipp__body" id="uebTippBody" hidden></p>
-        <div class="ueb-tipp__body ueb-tipp__body--result" id="uebResultBody" hidden></div>
-        <div class="ueb-actions">
-          <button type="button" class="btn btn--primary btn--block ueb-main" id="uebResultBtn" data-t="uebungen.showResult"></button>
-          <button type="button" class="btn btn--primary btn--block ueb-main" id="uebSolutionBtn" data-t="uebungen.showSolution"></button>
-          <div class="ueb-actions__row">
-            <button type="button" class="ueb-link ueb-link--tip" id="uebTippBtn" aria-expanded="false" data-t-vor="&#128161; " data-t="uebungen.hint"></button>
-            <button type="button" class="ueb-link ueb-link--next" id="uebNext"></button>
+  <div class="overlay" id="uebOverlay" hidden>
+    <div class="dialog lern-fenster ueb" id="uebBox" role="dialog" aria-modal="true" aria-labelledby="uebLead">
+      <div class="lern-fenster__kopf"><p class="ueb-counter" id="uebCounter"></p><button type="button" class="close" id="uebClose" data-t-attr="aria-label:common.close">&times;</button></div>
+      <div class="lern-fenster__inhalt">
+        <div id="uebIntro"></div>
+        <!-- Aufgabe. Unten auf dem Blatt: ein Hauptknopf (erst Ergebnis, dann Lösungsweg), darunter Tipp links und Weiter rechts -->
+        <div class="paper ueb-stage" id="uebStage">
+          <p class="ueb-lead" id="uebLead"></p>
+          <p class="eyebrow ueb-type" id="uebType" hidden></p>
+          <p class="ueb-prompt" id="uebPrompt" tabindex="-1"></p>
+          <p class="ueb-tipp__body" id="uebTippBody" hidden></p>
+          <div class="ueb-tipp__body ueb-tipp__body--result" id="uebResultBody" hidden></div>
+          <div class="ueb-actions">
+            <button type="button" class="btn btn--primary btn--block ueb-main" id="uebResultBtn" data-t="uebungen.showResult"></button>
+            <button type="button" class="btn btn--primary btn--block ueb-main" id="uebSolutionBtn" data-t="uebungen.showSolution"></button>
+            <div class="ueb-actions__row">
+              <button type="button" class="ueb-link ueb-link--tip" id="uebTippBtn" aria-expanded="false" data-t-vor="&#128161; " data-t="uebungen.hint"></button>
+              <button type="button" class="ueb-link ueb-link--next" id="uebNext"></button>
+            </div>
           </div>
         </div>
-      </div>
-      <!-- Lösungsweg Schritt für Schritt, erzählt vom Maskottchen -->
-      <div class="paper ueb-loesung" id="uebSolutionStage" hidden>
-        <div class="expl-card">
-          <div class="expl-card__head">
-            <div class="expl-narrator" id="uebNarrator"></div>
-            <div><span class="eyebrow expl-card__step" id="uebStepNo"></span><h3 class="expl-card__title" id="uebStepTitle"></h3></div>
+        <!-- Lösungsweg Schritt für Schritt, erzählt vom Maskottchen -->
+        <div class="paper ueb-loesung" id="uebSolutionStage" hidden>
+          <div class="expl-card">
+            <div class="expl-card__head">
+              <div class="expl-narrator" id="uebNarrator"></div>
+              <div><span class="eyebrow expl-card__step" id="uebStepNo"></span><h3 class="expl-card__title" id="uebStepTitle"></h3></div>
+            </div>
+            <div class="ueb-step-prompt" id="uebStepPrompt"></div>
+            <div class="expl-steps" id="uebStepContent"></div>
+            <div class="expl-nav">
+              <button type="button" class="btn" id="uebStepPrev" disabled>&#8592;</button>
+              <div class="expl-dots" id="uebStepDots" aria-hidden="true"></div>
+              <button type="button" class="btn btn--primary" id="uebStepNext">&#8594;</button>
+            </div>
           </div>
-          <div class="ueb-step-prompt" id="uebStepPrompt"></div>
-          <div class="expl-steps" id="uebStepContent"></div>
-          <div class="expl-nav">
-            <button type="button" class="btn" id="uebStepPrev" disabled>&#8592;</button>
-            <div class="expl-dots" id="uebStepDots" aria-hidden="true"></div>
-            <button type="button" class="btn btn--primary" id="uebStepNext">&#8594;</button>
-          </div>
+          <button type="button" class="btn btn--block ueb-back" id="uebBackBtn" data-t-vor="&#8592; " data-t="uebungen.backToTask"></button>
         </div>
-        <button type="button" class="btn btn--block ueb-back" id="uebBackBtn" data-t-vor="&#8592; " data-t="uebungen.backToTask"></button>
-      </div>
-      <div class="quiz__result" id="uebResult" hidden>
-        <div id="uebMascotResult"></div>
-        <p class="quiz__score" id="uebScore"></p>
-        <div class="ueb-result-btns">
-          <button type="button" class="btn" id="uebAgain" data-t="common.again"></button>
-          <button type="button" class="btn btn--primary" id="uebFinish" data-t="common.finish"></button>
+        <div class="ueb-result" id="uebResult" hidden>
+          <div id="uebMascotResult"></div>
+          <p class="ueb-score" id="uebScore"></p>
+          <div class="ueb-result-btns">
+            <button type="button" class="btn" id="uebAgain" data-t="common.again"></button>
+            <button type="button" class="btn btn--primary" id="uebFinish" data-t="common.finish"></button>
+          </div>
         </div>
       </div>
     </div>

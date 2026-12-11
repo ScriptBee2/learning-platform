@@ -1,3 +1,17 @@
+/* Engine „uebungen" – Aufgabe, Lösungsweg, Ergebnis im Lern-Fenster (Gerüst und Größe: css/lernfenster.css) */
+.ueb-counter { margin: 0; font-size: var(--fs-xs); color: var(--text-muted); }
+.ueb-lead { text-align: center; font-size: var(--fs-sm); color: var(--text-muted); }
+.ueb-prompt {
+  min-height: 2.4rem;
+  margin: var(--sp-2) 0 var(--sp-6);
+  font-size: var(--fs-2xl);
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+.ueb-result { text-align: center; }
+.ueb-score { margin: var(--sp-2) 0 var(--sp-6); font-size: var(--fs-2xl); font-weight: 800; }
+
 .ueb-result-btns { display: flex; gap: 10px; justify-content: center; }
 
 .ueb-tipp__body {
@@ -59,23 +73,16 @@
   text-align: center;
   overflow-x: auto;
 }
-.quiz__prompt .katex { font-size: 1em; }
+.ueb-prompt .katex { font-size: 1em; }
 
 /* Text-Aufgaben (Sprachen): dünner Grundtext, fette Markierung — statt dick-auf-dick.
    Greift nur bei Prompts mit <b>; Mathe-Prompts (KaTeX, kein <b>) bleiben unberührt. */
-.quiz__prompt:has(b) { font-weight: 400; }
-.quiz__prompt b { font-weight: 700; }
+.ueb-prompt:has(b) { font-weight: 400; }
+.ueb-prompt b { font-weight: 700; }
 .ueb-loesung .expl-card { padding: 0; border: 0; background: none; box-shadow: none; }
 
-/* Nichts hüpft: Fenster oben verankert, Knöpfe immer unten auf dem Blatt */
-.ueb-overlay { align-items: flex-start; padding-top: max(var(--sp-6), 7vh); }
-.ueb-stage:not([hidden]) { display: flex; flex-direction: column; }
+/* Knöpfe immer unten auf dem Blatt (das Blatt füllt das Fenster, siehe lernfenster.css) */
 .ueb-stage .ueb-actions { margin-top: auto; padding-top: var(--sp-5); }
-.ueb-stage .quiz__prompt:focus { outline: none; }
-
-/* Feste Fenstergröße wie beim Quiz: Aufgabe, Lösungsweg und Ergebnis im selben Rahmen */
-.ueb { width: 560px; max-width: 100%; height: min(800px, calc(100dvh - 2 * max(var(--sp-6), 7vh))); display: flex; flex-direction: column; overflow-y: auto; }
-.ueb > .ueb-stage:not([hidden]), .ueb > .ueb-loesung:not([hidden]) { flex: 1 0 auto; }
-.ueb-loesung:not([hidden]) { display: flex; flex-direction: column; }
+.ueb-stage .ueb-prompt:focus { outline: none; }
 .ueb-loesung .expl-card { flex: 1; display: flex; flex-direction: column; }
 .ueb-loesung .expl-nav { margin-top: auto; }

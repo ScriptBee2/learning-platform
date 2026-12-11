@@ -1,0 +1,73 @@
+/* =====================================================================
+   Lern-Fenster: gemeinsames Gerüst von Quiz und Übungen, dazu ihr Startschirm.
+   Fester Kopf (links Fortschritt oder Zähler, rechts ✕), darunter der Inhalt, der bei Bedarf scrollt.
+   Der Innenabstand gehört zum scrollenden Bereich: was ein paar Pixel übersteht (Hover-Schatten,
+   Trefferflächen), liegt im Rand und erzeugt keinen Scrollbalken.
+   Feste Größe: Breite und Höhe ändern sich nie, egal was gerade zu sehen ist. Oben verankert.
+   ===================================================================== */
+.overlay:has(> .lern-fenster) { align-items: flex-start; padding-top: max(var(--sp-6), 7vh); }
+.lern-fenster {
+  --fenster-breite: 560px;
+  --lf-rand: var(--sp-6);   /* Innenabstand links, rechts und unten */
+  height: min(800px, calc(100dvh - 2 * max(var(--sp-6), 7vh)));
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.lern-fenster__kopf {
+  flex: none; display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-3) 0 var(--lf-rand);
+}
+.lern-fenster__kopf .close { position: static; margin-left: auto; }
+.lern-fenster__inhalt {
+  flex: 1; min-height: 0; overflow-y: auto;
+  display: flex; flex-direction: column;
+  padding: var(--sp-2) var(--lf-rand) var(--lf-rand);
+}
+/* Blatt (Frage, Aufgabe, Lösungsweg) füllt den Platz; Knöpfe stehen unten auf dem Blatt */
+.lern-fenster__inhalt > .paper:not([hidden]) { flex: 1 0 auto; display: flex; flex-direction: column; }
+@media (max-width: 600px) {
+  .lern-fenster { --lf-rand: var(--sp-4); }
+}
+
+/* Startschirm (Gerüst html/vorlagen/kern.html, Aufbau js/core/start.js). Farbe = Akzent des Fensters */
+.start { text-align: center; animation: start-in 0.3s ease; }
+@keyframes start-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.start__title { display: flex; align-items: center; justify-content: center; gap: var(--sp-2); margin: 4px 0; font-size: var(--fs-2xl); }
+.start__title .panel__icon { width: 26px; height: 26px; color: var(--accent-text); }
+.start__sub { margin: 0 0 var(--sp-5); color: var(--text-muted); }
+.start__label { margin: 0 0 var(--sp-2); text-align: left; font-size: var(--fs-xs); font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); }
+.start__topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: var(--sp-5); }
+.topic-chip {
+  padding: 6px 14px;
+  border: 2px solid color-mix(in srgb, var(--neutral) 35%, var(--surface));
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--fs-sm); font-weight: 600;
+  transition: border-color var(--t-fast), background var(--t-fast), color var(--t-fast);
+}
+.topic-chip:hover { border-color: var(--accent); }
+.topic-chip[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, var(--surface)); color: var(--accent-text); }
+.start__levels { display: flex; flex-direction: column; gap: 10px; }
+.level-card {
+  position: relative;
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px 18px;
+  border: 2px solid color-mix(in srgb, var(--neutral) 35%, var(--surface));
+  border-radius: var(--r-md);
+  background: var(--surface);
+  text-align: left;
+  transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
+}
+/* Beim Anheben bleibt die Trefferfläche unter der Maus – sonst flackert es am unteren Rand.
+   Nur nach unten verlängern: seitlich ragte sie bei Browser-Zoom unter 100 % 1 px über und das Quiz scrollte quer. */
+.level-card::after { content: ""; position: absolute; inset: 0 0 -6px; }
+.level-card:hover:not(:disabled) { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 30%, transparent); }
+.level-card:disabled { opacity: 0.45; cursor: default; }
+.level-card__bars { display: flex; gap: 3px; align-items: flex-end; flex: none; }
+.level-card__bars i { width: 6px; border-radius: 2px; background: color-mix(in srgb, var(--neutral) 30%, var(--surface)); }
+.level-card__bars i:nth-child(1) { height: 10px; }
+.level-card__bars i:nth-child(2) { height: 15px; }
+.level-card__bars i:nth-child(3) { height: 20px; }
+.level-card__bars i.on { background: var(--accent); }
+.level-card__name { display: block; font-weight: 700; font-size: 1.05rem; color: var(--text-strong); }
+.level-card__desc { display: block; font-size: var(--fs-sm); color: var(--text-muted); }

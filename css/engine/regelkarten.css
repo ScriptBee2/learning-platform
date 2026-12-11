@@ -1,10 +1,4 @@
-/* Eselsohr der Regelkarten (Papierfalz) */
-:root {
-  --rule-card-fold:       #e8e3d8;
-  --rule-card-fold-shade: #e6dfd3;
-  --rule-card-fold-shadow: -2px 2px 4px rgba(0, 0, 0, 0.08);   /* Eselsohr wirft Schatten nach links unten */
-  --rule-card-edge: color-mix(in srgb, var(--neutral) 55%, var(--bg));   /* Rand der Karten, deckend */
-}
+/* Farben der Karten (Eselsohr, Rand): css/theme.css */
 
 .rule-section + .rule-section { margin-top: var(--sp-10); }
 .rule-section__head {

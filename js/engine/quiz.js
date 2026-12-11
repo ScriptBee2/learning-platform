@@ -55,7 +55,7 @@ export function createQuiz(data, ctx) {
   const overlay = vorlage("quiz-fenster", t);
   document.body.append(overlay);
   const dotsEl = overlay.querySelector(".qz-dots");
-  const body = overlay.querySelector(".qz__body");
+  const body = overlay.querySelector(".lern-fenster__inhalt");
   const fragen = data.fragen;
   let set = [], index = 0, results = [], level = null, timer = null;
 

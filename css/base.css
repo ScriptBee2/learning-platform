@@ -1,6 +1,8 @@
 /* =====================================================================
    Lernzentrum – Basis-Styles
-   Tokens, Grundlayout und alle gemeinsamen Bausteine.
+   Maße (Abstände, Schrift, Formen, Ebenen), Grundlayout und Bausteine, die auf allen Seiten oder in
+   mehreren Engines vorkommen. Farben: theme.css (vorher geladen). Was nur ein Teil braucht, steht in seiner Datei:
+   seiten.css (Start- und Fachseiten), lernfenster.css (Quiz/Übungen), css/engine/<engine>.css, spiele/<id>/.
    Regeln und Beispiele: siehe DESIGN.md
    Seiten-CSS (z. B. periodensystem.css) enthält NUR seitenspezifische Teile.
    ===================================================================== */
@@ -13,83 +15,7 @@
 
 /* ---------- 1. Tokens ---------- */
 :root {
-  color-scheme: light;
-  /* Flächen */
-  --bg:            #e8e1d3;   /* Seitenhintergrund (Papier) */
-  --surface:       #fdfaf4;
-  --surface-sunken: rgba(120, 100, 70, 0.10);
-  --neutral:       #94a3b8;   /* Grau für Linien, Ränder und neutrale Flächen */
-  --surface-hover:  color-mix(in srgb, var(--neutral) 12%, transparent);
-  --border:        color-mix(in srgb, var(--neutral) 20%, transparent);
-  --border-strong: color-mix(in srgb, var(--neutral) 40%, transparent);
-  --backdrop:      rgba(15, 23, 42, 0.72);   /* abgedunkelter Hintergrund hinter Dialogen */
-  --shine:         #ffffff;   /* Glanzlichter */
-
-  /* Heftpapier */
-  --paper-line:   rgba(180, 160, 120, 0.15);
-  --paper-margin: rgba(220, 100, 80, 0.2);
-
-  /* Text */
-  --text:        #2c3440;
-  --text-muted:  #56637a;
-  --text-strong: #1e293b;
-  --on-accent:   #0f172a;   /* Text auf farbigen Flächen */
-  --ink:         #1a1310;   /* Tinte: Handschrift-Titel, Konturen der Holzschilder */
-
-  /* Holzschilder (Zurück-Pfeil, Home-Haus) */
-  --wood-face:        #e5ddd1;
-  --wood-edge:        #b8b0a2;
-  --wood-grain:       #d7cfc2;
-  --wood-line:        #c7beb0;
-  --brass:            #e4d3a6;   /* Etikettenhalter am Karteikasten */
-  --brass-dark:       #b8964a;
-  --card-rule:        rgba(96, 165, 250, 0.30);   /* blaue Lineatur der Lernkarten */
-  --card-grid:        rgba(96, 165, 250, 0.18);   /* Karomuster der Karteikarten auf der Fachseite */
-
-  /* Palette (Akzentfarben) */
-  --blue:   #60a5fa;
-  --cyan:   #22d3ee;
-  --green:  #10b981;
-  --amber:  #f59e0b;
-  --yellow: #fbbf24;
-  --orange: #fb923c;
-  --red:    #f87171;
-  --purple: #c084fc;
-  --indigo: #6366f1;
-
-  /* Text in Akzentfarbe: dunkle Stufe jeder Palettenfarbe, auf Papier und Karten über 4,5:1.
-     Die hellen Farben oben bleiben für Flächen, Streifen, Punkte und Icons. */
-  --blue-text:   #1d4ed8;
-  --cyan-text:   #155e75;
-  --green-text:  #065f46;
-  --amber-text:  #92400e;
-  --yellow-text: #854d0e;
-  --orange-text: #9a3412;
-  --red-text:    #991b1b;
-  --purple-text: #7e22ce;
-  --indigo-text: #4338ca;
-
-  /* Fächer */
-  --c-mathe:  var(--blue);
-  --c-chemie: var(--yellow);
-  --c-deutsch:  var(--red);
-  --c-englisch: var(--green);
-  --c-physik:   var(--purple);
-  --c-mathe-text:    var(--blue-text);
-  --c-chemie-text:   var(--yellow-text);
-  --c-deutsch-text:  var(--red-text);
-  --c-englisch-text: var(--green-text);
-  --c-physik-text:   var(--purple-text);
-
-  /* Rückmeldung */
-  --success:      #6ee7b7;   /* Flächen, Linien */
-  --success-text: #065f46;   /* Schrift */
-  --danger:       var(--red);
-  --danger-text:  #b91c1c;
-
-  /* Akzent der aktuellen Komponente – wird lokal überschrieben */
-  --accent: var(--cyan);
-  --accent-text: var(--cyan-text);   /* Schrift in Akzentfarbe; immer zusammen mit --accent setzen */
+  /* Farben und Schatten: css/theme.css */
 
   /* Abstände (4-px-Raster) */
   --sp-1: 4px;
@@ -124,11 +50,6 @@
   --r-2xl: 24px;
   --r-pill: 999px;
 
-  --shadow-sm: 1px 3px 7px rgba(0, 0, 0, 0.11);    /* Papier liegt auf */
-  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.18);     /* angehoben (Hover, schwebende Leisten) */
-  --shadow-lg: 0 25px 60px rgba(0, 0, 0, 0.55);    /* Dialog über abgedunkeltem Hintergrund */
-  --shadow-inset: inset 0 2px 14px rgba(0, 0, 0, 0.08);
-
   /* Bewegung */
   --t-fast: 0.15s ease;
   --t-base: 0.25s ease;
@@ -144,10 +65,8 @@
   /* Layout */
   --page-pad:  var(--sp-4);
   --sidebar-w: 260px;
-  --sidebar-edge: color-mix(in srgb, var(--neutral) 55%, var(--bg));   /* Rand von Leiste und Griff, wie Regelkarten */
   --content-max: 1100px;
 
-  --mascot-label-color: var(--text);
   --mascot-size: 150px;
   --mascot-tip-size: 120px;
   --mascot-z: var(--z-float);
@@ -167,22 +86,6 @@
 @media (min-width: 601px) {
   .fisch-tip__figure, .schildkroete-tip__figure { transform: scaleX(-1); }
 }
-
-/* Akzent-Hilfsklassen: setzen --accent und --accent-text für ein Element und alle Kinder */
-.accent-blue   { --accent: var(--blue);   --accent-text: var(--blue-text); }
-.accent-cyan   { --accent: var(--cyan);   --accent-text: var(--cyan-text); }
-.accent-green  { --accent: var(--green);  --accent-text: var(--green-text); }
-.accent-amber  { --accent: var(--amber);  --accent-text: var(--amber-text); }
-.accent-yellow { --accent: var(--yellow); --accent-text: var(--yellow-text); }
-.accent-orange { --accent: var(--orange); --accent-text: var(--orange-text); }
-.accent-red    { --accent: var(--red);    --accent-text: var(--red-text); }
-.accent-purple { --accent: var(--purple); --accent-text: var(--purple-text); }
-.accent-indigo { --accent: var(--indigo); --accent-text: var(--indigo-text); }
-.accent-mathe  { --accent: var(--c-mathe);  --accent-text: var(--c-mathe-text); }
-.accent-chemie { --accent: var(--c-chemie); --accent-text: var(--c-chemie-text); }
-.accent-deutsch  { --accent: var(--c-deutsch);  --accent-text: var(--c-deutsch-text); }
-.accent-englisch { --accent: var(--c-englisch); --accent-text: var(--c-englisch-text); }
-.accent-physik   { --accent: var(--c-physik);   --accent-text: var(--c-physik-text); }
 
 /* ---------- 2. Reset & Grundlagen ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -326,96 +229,6 @@ strong { color: var(--text-strong); font-weight: 700; }
 
 .hero__subtitle { margin-top: var(--sp-2); font-size: var(--fs-lg); color: var(--text-muted); }
 
-/* ---------- 5. Auswahl-Karten (Start- und Übersichtsseiten) ---------- */
-/* Startseite: jedes Fach ein Post-it-Stapel, der sich beim Drüberfahren auffächert.
-   Fachseite: karierte Karteikarten in der Farbe des obersten Post-its (die Fachfarbe bleibt).
-   Aufbau in js/page/cards.js; --r ist die leichte Schräglage je Zettel. */
-.choices {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;   /* egal wie viele: immer mittig unter dem Logo */
-  gap: var(--sp-12) 72px;    /* breit: der aufgefächerte Stapel braucht Platz zum Nachbarn */
-  max-width: calc(4 * 220px + 3 * 72px);   /* höchstens vier in einer Reihe */
-  padding-top: 16px;
-}
-.choices > * { width: 220px; }
-.choices--cards { gap: var(--sp-10); max-width: calc(2 * 250px + var(--sp-10)); }
-.choices--cards > * { width: 250px; }
-@media (min-width: 601px) and (max-width: 1180px) { .choices:not(.choices--cards) { max-width: calc(2 * 220px + 72px); } }   /* zu schmal für vier: 2 × 2 statt 3 + 1 */
-
-.choice {
-  --paper: #fffdf5;
-  --note: color-mix(in srgb, var(--accent) 30%, var(--paper));   /* Farbe des obersten Post-its */
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: var(--sp-2);
-  aspect-ratio: 1 / 1;
-  padding: var(--sp-6) var(--sp-4);
-  color: var(--text);
-  text-align: center;
-  text-decoration: none;
-  transform: rotate(var(--r, 0deg));
-  transition: transform 0.2s ease, box-shadow var(--t-fast);
-}
-.choice__icon { color: var(--accent-text); line-height: 1; }
-.choice__icon svg { width: 46px; height: 46px; display: block; }
-.choice__title { font-family: 'Kalam', cursive; font-size: var(--fs-2xl); font-weight: 700; line-height: 1.15; color: var(--ink); }
-.choice__text { color: var(--text-muted); font-size: var(--fs-sm); line-height: 1.4; }
-
-/* Post-it-Stapel: zwei hellere Blätter dahinter, oben ein dunklerer Klebestreifen */
-.stack { position: relative; transform: rotate(var(--r, 0deg)); }
-.stack__sheet {
-  position: absolute;
-  inset: 0;
-  border-radius: 2px;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.10);
-  transition: transform 0.2s ease;
-}
-.stack__sheet:nth-child(1) { background: color-mix(in srgb, var(--accent) 13%, #fffdf5); transform: translate(9px, 8px) rotate(2deg); }
-.stack__sheet:nth-child(2) { background: color-mix(in srgb, var(--accent) 20%, #fffdf5); transform: translate(4px, 4px) rotate(1deg); }
-.choice--postit {
-  transform: none;
-  border-radius: 2px;
-  background: linear-gradient(to bottom, color-mix(in srgb, var(--accent) 42%, var(--paper)) 0 18px, transparent 18px), var(--note);
-  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.06), 0 12px 12px -10px rgba(0, 0, 0, 0.28);
-}
-.stack:hover .stack__sheet:nth-child(1), .stack:focus-within .stack__sheet:nth-child(1) { transform: translate(30px, 6px) rotate(9deg); }
-.stack:hover .stack__sheet:nth-child(2), .stack:focus-within .stack__sheet:nth-child(2) { transform: translate(15px, 2px) rotate(4.5deg); }
-.stack:hover .choice--postit, .stack:focus-within .choice--postit { transform: translate(-4px, -4px) rotate(-2deg); }
-
-/* Karteikarte, kariert: Kopfstreifen in Post-it-Farbe mit roter Linie, Titel in der Kopfzeile */
-.choice--card {
-  justify-content: flex-start;
-  aspect-ratio: auto;
-  min-height: 230px;
-  padding: 0 var(--sp-4) var(--sp-5);
-  border: 1.5px solid var(--sidebar-edge);
-  border-radius: 4px;
-  background:
-    linear-gradient(var(--note), var(--note)) 0 0 / 100% 56px no-repeat,
-    linear-gradient(rgba(239, 68, 68, 0.5), rgba(239, 68, 68, 0.5)) 0 56px / 100% 1.5px no-repeat,
-    repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px) 0 58px / 100% 100% no-repeat,
-    repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px) 0 58px / 100% 100% no-repeat,
-    var(--paper);
-  box-shadow: var(--shadow-sm);
-}
-.choice--card .choice__title { order: -1; display: flex; align-items: center; justify-content: center; height: 56px; margin-bottom: var(--sp-3); }
-.choice--card:hover, .choice--card:focus-visible { transform: translateY(-5px) rotate(var(--r, 0deg)); box-shadow: var(--shadow-md); }
-
-.badge {
-  display: inline-block;
-  margin-top: var(--sp-2);
-  padding: var(--sp-1) var(--sp-3);
-  border-radius: var(--r-pill);
-  background: color-mix(in srgb, var(--neutral) 15%, transparent);
-  color: var(--text-muted);
-  font-size: var(--fs-sm);
-  font-weight: 600;
-}
-
 /* ---------- 6. Knöpfe ---------- */
 /* .btn = Kontur-Knopf (Standard), .btn--primary = gefüllt in --accent */
 .btn {
@@ -485,7 +298,7 @@ strong { color: var(--text-strong); font-weight: 700; }
   height: 100dvh;
   border-left: 1px solid var(--sidebar-edge);
   background: var(--surface);
-  box-shadow: -5px 0 16px rgba(0, 0, 0, 0.10);   /* Leiste liegt wie ein Blatt auf der Seite */
+  box-shadow: var(--shadow-sidebar);
   transition: transform var(--t-base);
 }
 .sidebar--collapsed { transform: translateX(100%); box-shadow: none; }
@@ -499,7 +312,7 @@ strong { color: var(--text-strong); font-weight: 700; }
   border-right: 0;
   border-radius: var(--r-md) 0 0 var(--r-md);
   background: var(--surface);
-  box-shadow: -5px 0 10px rgba(0, 0, 0, 0.08);
+  box-shadow: var(--shadow-handle);
   color: var(--text);
   font-size: 0;
   transform: translateY(-50%);
@@ -533,108 +346,6 @@ strong { color: var(--text-strong); font-weight: 700; }
 .panel__icon { width: 20px; height: 20px; flex: none; color: var(--text-muted); }
 .panel .card-box + .btn { margin-top: var(--sp-4); }
 
-/* Karteikasten: Lernkarten im Seitenmenü (Aufbau: fillCardBox in js/engine/lernkarten.js).
-   Jede Karte ist 120 px hoch; sichtbar sind Reiter und Kopfstreifen, die nächste Karte folgt nach --card-step.
-   Die Karten haben unten keinen Rand und werden hinter der Kastenfront abgeschnitten: auch herausgezogen
-   taucht keine Unterkante auf. Trefferfläche ist nur die sichtbare Form (Reiter + Kartenfläche), nicht das
-   leere Rechteck neben dem Reiter – sonst fängt eine herausgezogene Karte die Maus über der Karte davor ab. */
-.card-box { --card-step: 32px; position: relative; padding-top: 20px; }   /* Luft zum Herausziehen der obersten Karte */
-.card-box__cards {
-  display: flex;
-  flex-direction: column;
-  height: calc((var(--n) - 1) * var(--card-step) + 66px);
-  margin: 0 4px;
-  clip-path: inset(-60px -24px 12px -24px);   /* unten hinter der Front abschneiden, oben Platz zum Herausziehen */
-}
-.card-box__card {
-  --tab: color-mix(in srgb, var(--accent) 30%, var(--surface));
-  position: relative;
-  flex: none;
-  display: block;
-  width: 100%;
-  height: 120px;
-  margin-top: calc(var(--card-step) - 120px);
-  padding: 0;
-  border: 0;
-  background: none;
-  text-align: left;
-  pointer-events: none;
-  transition: transform var(--t-fast);
-}
-.card-box__card:first-child { margin-top: 0; }
-.card-box__card::before {
-  content: "";
-  position: absolute;
-  inset: 24px 0 0;
-  border: 1.5px solid var(--sidebar-edge);
-  border-bottom: 0;
-  border-radius: 4px 4px 0 0;
-  background:
-    linear-gradient(var(--tab), var(--tab)) 0 0 / 100% 7px no-repeat,
-    repeating-linear-gradient(transparent 0 15px, var(--card-rule) 15px 16px) 0 12px / 100% 100% no-repeat,
-    var(--surface);
-  pointer-events: auto;
-  transition: box-shadow var(--t-fast);
-}
-.card-box__tab {
-  position: absolute;
-  top: 0;
-  max-width: 94%;
-  height: 27px;
-  padding: 3px 9px 0;
-  border: 1.5px solid var(--sidebar-edge);
-  border-bottom: 0;
-  border-radius: 8px 8px 0 0;
-  background: var(--tab);
-  color: var(--accent-text);
-  font-size: 0.88rem;
-  font-weight: 700;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  pointer-events: auto;
-}
-.card-box__card:nth-child(odd) .card-box__tab { left: 10px; }
-.card-box__card:nth-child(even) .card-box__tab { right: 10px; }
-/* Reiter und Kopfstreifen sind ein Stück: der Reiter deckt die Kartenkante unter sich ab */
-.card-box__tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 4px; background: inherit; }
-.card-box__peek {
-  position: absolute;
-  left: 14px;
-  top: 34px;
-  font-family: 'Kalam', cursive;
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--accent-text);
-  opacity: 0;
-  transition: opacity var(--t-fast);
-}
-.card-box__card:is(:hover, :focus-visible) { transform: translateY(-26px); --tab: color-mix(in srgb, var(--accent) 60%, var(--surface)); outline: none; }
-.card-box__card:is(:hover, :focus-visible)::before { box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.12); }
-.card-box__card:is(:hover, :focus-visible) .card-box__peek { opacity: 1; }
-.card-box__front {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  place-items: center;
-  height: 46px;
-  margin-top: -22px;
-  border: 1.5px solid var(--sidebar-edge);
-  border-radius: 4px 4px 10px 10px;
-  background: var(--wood-face);
-}
-.card-box__label {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 3px 6px;
-  border: 1.5px solid var(--sidebar-edge);
-  border-radius: 4px;
-  background: var(--brass);
-}
-.card-box__label span { padding: 0 12px; border-radius: 2px; background: var(--surface); font-family: 'Kalam', cursive; font-size: 0.92rem; font-weight: 700; color: var(--ink); }
-.card-box__label i { width: 4px; height: 4px; border-radius: 50%; background: var(--brass-dark); }   /* Nieten */
-
 /* ---------- 8. Overlay & Dialoge ---------- */
 .overlay {
   position: fixed;
@@ -648,10 +359,11 @@ strong { color: var(--text-strong); font-weight: 700; }
   backdrop-filter: blur(3px);
 }
 
+/* Breite: jedes Fenster setzt nur --fenster-breite; schmaler als der Bildschirm wird es von allein
+   (der Rand kommt vom Padding des Overlays) */
 .dialog {
   position: relative;
-  width: 100%;
-  max-width: 480px;
+  width: min(100%, var(--fenster-breite, 480px));
   max-height: calc(100vh - 2 * var(--sp-6));
   max-height: calc(100dvh - 2 * var(--sp-6));
   overflow-y: auto;
@@ -660,51 +372,8 @@ strong { color: var(--text-strong); font-weight: 700; }
   box-shadow: var(--shadow-lg);
   animation: pop 0.18s ease;
 }
-.dialog--sm { max-width: 420px; }
-.dialog--lg { max-width: 680px; }
-/* Startschirm in Dialogen (Quiz, Übungen) – js/core/start.js. Farbe = Akzent des Dialogs */
-.start { text-align: center; animation: start-in 0.3s ease; }
-@keyframes start-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-.start__title { display: flex; align-items: center; justify-content: center; gap: var(--sp-2); margin: 4px 0; font-size: var(--fs-2xl); }
-.start__title .panel__icon { width: 26px; height: 26px; color: var(--accent-text); }
-.start__sub { margin: 0 0 var(--sp-5); color: var(--text-muted); }
-.start__label { margin: 0 0 var(--sp-2); text-align: left; font-size: var(--fs-xs); font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); }
-.start__topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: var(--sp-5); }
-.topic-chip {
-  padding: 6px 14px;
-  border: 2px solid color-mix(in srgb, var(--neutral) 35%, var(--surface));
-  border-radius: var(--r-pill);
-  background: var(--surface);
-  color: var(--text);
-  font-size: var(--fs-sm); font-weight: 600;
-  transition: border-color var(--t-fast), background var(--t-fast), color var(--t-fast);
-}
-.topic-chip:hover { border-color: var(--accent); }
-.topic-chip[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, var(--surface)); color: var(--accent-text); }
-.start__levels { display: flex; flex-direction: column; gap: 10px; }
-.level-card {
-  position: relative;
-  display: flex; align-items: center; gap: 14px;
-  padding: 14px 18px;
-  border: 2px solid color-mix(in srgb, var(--neutral) 35%, var(--surface));
-  border-radius: var(--r-md);
-  background: var(--surface);
-  text-align: left;
-  transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast);
-}
-/* Beim Anheben bleibt die Trefferfläche unter der Maus – sonst flackert es am unteren Rand.
-   Nur nach unten verlängern: seitlich ragte sie bei Browser-Zoom unter 100 % 1 px über und das Quiz scrollte quer. */
-.level-card::after { content: ""; position: absolute; inset: 0 0 -6px; }
-.level-card:hover:not(:disabled) { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 30%, transparent); }
-.level-card:disabled { opacity: 0.45; cursor: default; }
-.level-card__bars { display: flex; gap: 3px; align-items: flex-end; flex: none; }
-.level-card__bars i { width: 6px; border-radius: 2px; background: color-mix(in srgb, var(--neutral) 30%, var(--surface)); }
-.level-card__bars i:nth-child(1) { height: 10px; }
-.level-card__bars i:nth-child(2) { height: 15px; }
-.level-card__bars i:nth-child(3) { height: 20px; }
-.level-card__bars i.on { background: var(--accent); }
-.level-card__name { display: block; font-weight: 700; font-size: 1.05rem; color: var(--text-strong); }
-.level-card__desc { display: block; font-size: var(--fs-sm); color: var(--text-muted); }
+.dialog--sm { --fenster-breite: 420px; }   /* Klasse entsteht im JS: createLernkarten(…, { size: "sm" }) im Periodensystem */
+.dialog--lg { --fenster-breite: 680px; }
 
 @keyframes pop {
   from { transform: scale(0.94); opacity: 0; }
@@ -723,88 +392,21 @@ strong { color: var(--text-strong); font-weight: 700; }
 }
 .bigcard__body { flex: 1 1 auto; overflow-y: auto; padding: var(--sp-6); }
 
-/* ---------- 9. Fließtext in Karten ---------- */
-.prose { line-height: var(--lh-relaxed); }
-.prose > * + * { margin-top: var(--sp-3); }
-.prose ul, .prose ol, .card-list { padding-left: var(--sp-5); }
-.card-list { line-height: var(--lh-relaxed); }
-.prose li + li, .card-list li + li { margin-top: var(--sp-2); }
-
-/* Lernkarten-Rückseiten (Lernkarten-Engine und Periodensystem): Merksatz oben, kleine Beispielbilder unten */
-.merksatz {
-  padding: var(--sp-4);
-  border-left: 4px solid var(--accent);
-  border-radius: 0 var(--r-md) var(--r-md) 0;
-  background: var(--surface-sunken);
-  font-size: var(--fs-lg);
-  font-weight: 600;
-}
-.card-example {
-  display: flex;
-  gap: var(--sp-4);
-  margin-top: var(--sp-6);
-  padding-top: var(--sp-5);
-  border-top: 1px solid var(--border);
-}
-.card-example__item { flex: 1; display: flex; flex-direction: column; align-items: center; gap: var(--sp-1); }
-.card-example__cap { font-size: var(--fs-sm); color: var(--text-muted); }
-.card-example__item img { height: 80px; max-width: 100%; }
-.prose .muted { font-size: var(--fs-sm); }
-
-/* ---------- 10. Quiz ---------- */
-.quiz { padding: var(--sp-10) var(--sp-6) var(--sp-6); }
-.quiz__counter { margin-bottom: var(--sp-3); font-size: var(--fs-xs); color: var(--text-muted); }
-.quiz__lead { text-align: center; font-size: var(--fs-sm); color: var(--text-muted); }
-.quiz__prompt {
-  min-height: 2.4rem;
-  margin: var(--sp-2) 0 var(--sp-6);
-  font-size: var(--fs-2xl);
-  font-weight: 700;
-  line-height: 1.35;
-  text-align: center;
-}
-.quiz__options { display: flex; flex-direction: column; gap: var(--sp-2); }
-.quiz__opt {
-  padding: var(--sp-3) var(--sp-4);
-  border: 2px solid var(--accent);
-  border-radius: var(--r-md);
-  background: transparent;
-  color: var(--text);
-  font-weight: 600;
-  transition: background var(--t-fast), transform var(--t-fast);
-}
-.quiz__opt:hover { background: color-mix(in srgb, var(--accent) 18%, transparent); transform: translateY(-2px); }
-.quiz__opt--locked { cursor: default; transform: none; }
-.quiz__opt--locked:hover { background: transparent; transform: none; }
-.quiz__opt--correct,
-.quiz__opt--correct:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-.quiz__opt--wrong { border-color: var(--danger); color: var(--danger-text); }
-.quiz__feedback { min-height: 1.4em; margin-top: var(--sp-4); font-size: var(--fs-sm); line-height: var(--lh-normal); }
-.quiz__feedback--ok { color: var(--success-text); }
-.quiz__feedback--no { color: var(--danger-text); }
-.quiz__next { margin-top: var(--sp-4); }
-.quiz__result { text-align: center; }
-
-/* Zähler links, Hinweis-Knopf rechts (Platz für das Schließen-Kreuz bleibt frei) */
-.quiz__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); min-height: 36px; margin: calc(var(--sp-3) - var(--sp-10)) 44px var(--sp-4) 0; }   /* gleiche Höhe wie das ✕ (top: --sp-3, 36 px) */
-.quiz__bar .quiz__counter { margin-bottom: 0; }
-
-.quiz__score { margin: var(--sp-2) 0 var(--sp-6); font-size: var(--fs-2xl); font-weight: 800; }
-
-/* Kariertes Blatt für Quiz und Übungen: Farbband oben, roter Rand, Kästchen */
+/* ---------- 9. Blatt ---------- */
+/* Kariertes Blatt für Quiz, Übungen und den Merkzettel der Spiele: Farbband oben, roter Rand, Kästchen */
 .paper {
   padding: 46px var(--sp-5) var(--sp-5);
   border-radius: 3px;
-  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.08), 0 12px 18px -10px rgba(0, 0, 0, 0.3);
+  box-shadow: var(--shadow-paper);
   background:
-    linear-gradient(color-mix(in srgb, var(--accent) 38%, #fffdf5), color-mix(in srgb, var(--accent) 38%, #fffdf5)) 0 0 / 100% 14px no-repeat,
-    linear-gradient(rgba(239, 68, 68, 0.5), rgba(239, 68, 68, 0.5)) 0 34px / 100% 1.5px no-repeat,
+    linear-gradient(color-mix(in srgb, var(--accent) 38%, var(--paper)), color-mix(in srgb, var(--accent) 38%, var(--paper))) 0 0 / 100% 14px no-repeat,
+    linear-gradient(var(--paper-red), var(--paper-red)) 0 34px / 100% 1.5px no-repeat,
     repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px),
     repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px),
-    #fffdf5;
+    var(--paper);
 }
 
-/* ---------- 11. Tooltips ---------- */
+/* ---------- 10. Tooltips ---------- */
 /* <span class="tip" data-tip="Erklärung">Begriff</span> */
 .tip {
   position: relative;
@@ -840,7 +442,7 @@ strong { color: var(--text-strong); font-weight: 700; }
 .tip:hover::after, .tip:focus-visible::after { opacity: 1; transform: none; }
 .tip--end::after { left: auto; right: 0; }
 
-/* ---------- 12. Mathe (KaTeX) ---------- */
+/* ---------- 11. Mathe (KaTeX) ---------- */
 /* KaTeX setzt 1.21em – zur Segoe-UI-Textgröße passt 1.1em besser. */
 .katex { font-size: 1.1em; }
 
@@ -873,7 +475,7 @@ strong { color: var(--text-strong); font-weight: 700; }
 .math-lines__note--ok { color: var(--success-text); }
 .math-lines__note--no { color: var(--danger-text); }
 
-/* ---------- 13. Responsiv ---------- */
+/* ---------- 12. Responsiv ---------- */
 @media (max-width: 900px) {
   /* Seitenleiste schiebt sich über den Inhalt statt Platz zu reservieren */
   .page--with-sidebar,
@@ -883,48 +485,15 @@ strong { color: var(--text-strong); font-weight: 700; }
   .page--hub { padding: var(--sp-6) var(--sp-4); justify-content: flex-start; }
   .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .back svg, .home svg { height: 36px; }
-  .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-8) var(--sp-8); width: 100%; max-width: 360px; }
-  .choices > *, .choices--cards > * { width: auto; }
-  .choices--cards { grid-template-columns: minmax(0, 1fr); max-width: 300px; }
-  .choice { padding: var(--sp-4) var(--sp-3); }
-  .choice--card { padding: 0 var(--sp-4) var(--sp-4); min-height: 0; }
-  .quiz { padding: var(--sp-10) var(--sp-4) var(--sp-4); }
   .bigcard__body { padding: var(--sp-4); }
   .overlay { padding: var(--sp-3); }
 }
 
-/* ---------- 14. Bewegung reduzieren ---------- */
+/* ---------- 13. Bewegung reduzieren ---------- */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-
-/* Willkommensseite ohne ID (js/page/messages.js): Post-its erklären NUBNUB, keine Links.
-   Alles skaliert mit der Fensterhöhe, damit Logo, Zettel und Begleiter ohne Scrollen passen. */
-.page--welcome { gap: clamp(12px, 3.5vh, var(--sp-10)); padding-block: clamp(12px, 3vh, var(--sp-8)); }
-.page--welcome .hero__logo { height: clamp(80px, 19vh, 230px); }
-.welcome__lead { font-family: 'Kalam', cursive; font-size: clamp(1.2rem, 3.6vh, 2.2rem); color: var(--ink); margin-top: clamp(6px, 2vh, var(--sp-6)); }
-.welcome__notes { padding-top: 8px; }
-.welcome__notes > * { width: max(150px, min(30vh, calc((100vw - 330px) / 4), 290px)); }
-.welcome__notes { max-width: calc(4 * 290px + 3 * 72px); }
-.welcome__note .choice__title { font-size: clamp(1.4rem, 3.4vh, 2rem); }
-.welcome__note { cursor: default; }
-.welcome__note .choice__text { font-size: clamp(13px, 2.1vh, 18px); color: var(--text); }
-.welcome__mascots { display: flex; gap: var(--sp-6); align-items: flex-end; justify-content: center; --mascot-size: clamp(70px, 15vh, 160px); }
-.welcome__mascots > div { min-width: var(--mascot-size); min-height: var(--mascot-size); }
-@media (min-width: 601px) and (max-width: 1180px) {   /* 2 × 2: zwei Zettelreihen, darum kleiner */
-  .welcome__notes { row-gap: clamp(16px, 3vh, var(--sp-12)); }
-  .welcome__notes { max-width: calc(2 * 220px + 72px); }
-  .welcome__notes > * { width: clamp(120px, 20vh, 220px); }
-  .page--welcome .hero__logo { height: clamp(70px, 14vh, 200px); }
-  .welcome__mascots { --mascot-size: clamp(60px, 11vh, 140px); }
-}
-@media (max-width: 600px) {
-  .welcome__lead { font-size: 1.3rem; }
-  .welcome__notes > * { width: auto; }
-  .welcome__mascots { --mascot-size: 80px; gap: var(--sp-3); }
 }
