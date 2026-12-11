@@ -40,6 +40,6 @@ await runPage(async () => {
     renderStart(session);
     await showStartTips(session);
   } else {
-    showWelcome(session);
+    await showWelcome(session);
   }
 });

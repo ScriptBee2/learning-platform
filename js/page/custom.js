@@ -15,7 +15,7 @@ async function enter(modulId) {
   const modul = session.catalog.findModul(modulId);
   if (!modul) throw new Error(`Unknown module: ${modulId}`);
   if (!session.profile) {
-    showWelcome(session);
+    await showWelcome(session);
     return null;
   }
   if (!isVisible(modul, session.profile)) {

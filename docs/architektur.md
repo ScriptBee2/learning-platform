@@ -12,7 +12,7 @@ Wie Katalog, Profile, Inhalte und Engines zusammenspielen. Aussehen und Schreibr
 | `html/<thema>.html?id=<id>` | eigene Seite (Typ `custom`) |
 | `…#<erklärung>` | öffnet eine Schritt-für-Schritt-Erklärung direkt |
 
-Ohne gültiges Profil zeigt jede Seite nur die Willkommensseite („Bitte verwende deinen persönlichen Link.“). Module außerhalb des Profils zeigen „nicht freigeschaltet“. Alle Links tragen `id` (und ein ausdrücklich gewähltes `lang`) weiter, siehe `js/core/navigation.js`. `home.html` leitet auf `index.html` weiter.
+Ohne gültiges Profil zeigt jede Seite nur die Willkommensseite (`showWelcome` in `js/page/messages.js`, Gerüst `html/vorlagen/willkommen.html`, Styles in `css/seiten.css`; lädt `seiten.css` nach, wo die Seite es nicht einbindet). Module außerhalb des Profils zeigen „nicht freigeschaltet“. Alle Links tragen `id` (und ein ausdrücklich gewähltes `lang`) weiter, siehe `js/core/navigation.js`. `home.html` leitet auf `index.html` weiter.
 
 ## Katalog: `data/catalog.json`
 

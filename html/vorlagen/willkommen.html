@@ -1,0 +1,21 @@
+<!-- Willkommensseite ohne (gültige) ID: links Logo, Satz und Wunsch-Zettel, rechts ein kariertes Blatt mit dem,
+     was NUBNUB bietet. Die Figuren setzt messages.js in die leeren Plätze (data-figur). Nichts hier ist ein Link. -->
+<template data-vorlage="willkommen">
+  <div class="willkommen">
+    <header class="willkommen__kopf">
+      <h1 class="willkommen__titel"><img class="willkommen__logo" data-ref="logo" alt=""><span class="sr-only" data-t="start.title"></span></h1>
+      <p class="willkommen__satz" data-t="welcome.text"></p>
+      <p class="wunsch-zettel"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h32a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H22l-9 8v-8H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3z"/><circle cx="17" cy="21" r="1.6" fill="currentColor"/><circle cx="24" cy="21" r="1.6" fill="currentColor"/><circle cx="31" cy="21" r="1.6" fill="currentColor"/></svg><span data-t="welcome.wish"></span></p>
+    </header>
+    <main class="blatt">
+      <h2 class="blatt__titel" data-t="welcome.title"></h2>
+      <ul class="blatt__liste">
+        <li class="accent-blue"><span class="blatt__bild" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="34" height="30" rx="3"/><circle cx="14" cy="16" r="2.2" fill="currentColor" stroke="none"/><circle cx="14" cy="24" r="2.2" fill="currentColor" stroke="none"/><circle cx="14" cy="32" r="2.2" fill="currentColor" stroke="none"/><line x1="21" y1="17" x2="34" y2="17"/><line x1="21" y1="24" x2="34" y2="24"/><line x1="21" y1="31" x2="29" y2="31"/></svg></span><b data-t="welcome.rules.title"></b><span data-t="welcome.rules.text"></span></li>
+        <li class="accent-yellow"><span class="blatt__bild" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 22V9h18l4 4v9"/><path d="M6 22h36v17a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><line x1="19" y1="29" x2="29" y2="29"/></svg></span><b data-t="welcome.cards.title"></b><span data-t="welcome.cards.text"></span></li>
+        <li class="accent-red"><span class="blatt__bild" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6l5 11 12 1-9 8 3 12-11-7-11 7 3-12-9-8 12-1z"/></svg></span><b data-t="welcome.games.title"></b><span data-t="welcome.games.text"></span></li>
+        <li class="accent-green"><span class="blatt__bild" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h32a3 3 0 0 1 3 3v16a3 3 0 0 1-3 3H22l-9 8v-8H8a3 3 0 0 1-3-3V13a3 3 0 0 1 3-3z"/><circle cx="17" cy="21" r="1.6" fill="currentColor"/><circle cx="24" cy="21" r="1.6" fill="currentColor"/><circle cx="31" cy="21" r="1.6" fill="currentColor"/></svg></span><b data-t="welcome.mascot.title"></b><span data-t="welcome.mascot.text"></span></li>
+      </ul>
+      <div class="blatt__figuren" aria-hidden="true" data-ref="figuren"></div>
+    </main>
+  </div>
+</template>

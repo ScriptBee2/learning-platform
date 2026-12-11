@@ -11,7 +11,7 @@ const ENGLISH_STUDENT = "cccccc";
 const FISH_STUDENT = "dddddd";
 const TURTLE_STUDENT = "eeeeee";
 const DRAFT_MODUL = "mathe-sek2-termumformung";
-const HERO_READY = "document.querySelector('.hero__subtitle')";
+const HERO_READY = "document.querySelector('.hero__subtitle, .willkommen__satz')";
 const THEMA_READY = "document.querySelector('.card-box__card')";
 const CARDS_READY = "document.querySelector('.choice')";
 const PAGE_SHOWN = "document.body.hidden === false";
@@ -70,14 +70,14 @@ function boxSizes(slot, stage) {
 
 test("without a profile ID the start page explains NUBNUB and shows no subjects", async () => {
   await visit("index.html", HERO_READY);
-  assert.deepEqual(await texts(".hero__subtitle"), ["Individuell lernen – mit deinem eigenen Link."]);
+  assert.deepEqual(await texts(".willkommen__satz"), ["Individuelles Lernen"]);
   assert.equal(await page.evaluate("document.querySelectorAll('.choices a').length"), 0);
   assertNoErrors();
 });
 
 test("an unknown profile ID gets the same welcome page, and its 404 is the only console error", async () => {
   await visit("?zzzzzz", HERO_READY);
-  assert.deepEqual(await texts(".hero__subtitle"), ["Individuell lernen – mit deinem eigenen Link."]);
+  assert.deepEqual(await texts(".willkommen__satz"), ["Individuelles Lernen"]);
   assert.equal(page.errors.length, 1);
   assert.match(page.errors[0], /404.*profiles\/zzzzzz\.json/);
 });
