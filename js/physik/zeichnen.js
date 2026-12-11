@@ -5,7 +5,7 @@
 
 const LAMP_R = 22;
 
-export function physikWerkzeug({ el, txt, tween, handy }) {
+export function physikWerkzeug({ el, txt, tween }) {
   function label(text, x, y, cls) {
     if (text) txt(text, { class: "note small " + (cls || ""), x, y });
   }
@@ -90,8 +90,7 @@ export function physikWerkzeug({ el, txt, tween, handy }) {
     el("rect", { x: x1, y, width: x2 - x1, height: 14, rx: 3, class: "mirror" });
     el("line", { x1: x1 + 6, y1: y + 3, x2: x2 - 6, y2: y + 3, class: "mirror__shine" });
     for (let x = x1 + 10; x <= x2 - 4; x += 20) el("line", { x1: x, y1: y + 14, x2: x - 12, y2: y + 28, class: "mirror__hatch" });
-    if (handy) label(text, x2 - 50, y + 58);   // Handy: große Schrift passt nicht neben den Spiegel, also darunter
-    else label(text, x2 + 34, y + 12);
+    label(text, x2 + 34, y + 12);
   }
 
   // raue Fläche (z. B. Papier) als Zickzack
@@ -99,7 +98,7 @@ export function physikWerkzeug({ el, txt, tween, handy }) {
     let d = `M${x1} ${y}`;
     for (let x = x1 + 20, k = 0; x <= x2; x += 20, k++) d += ` L${x} ${y - (k % 2 ? 4 : 12)}`;
     el("path", { d: d + ` L${x2} ${y + 12} L${x1} ${y + 12} Z`, class: "rough" });
-    label(text, (x1 + x2) / 2, y + (handy ? 50 : 34));   // Handy: auf einer Linie mit „Spiegel“ darunter
+    label(text, (x1 + x2) / 2, y + 34);
   }
 
   // Punkt im Abstand len vom Auftreffpunkt p, Winkel deg zum Lot; side -1 links (ankommend), +1 rechts (weggehend)

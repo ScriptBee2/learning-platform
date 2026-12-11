@@ -1,7 +1,6 @@
 import { appendHtml } from "../core/dom.js";
 import { siteUrl, fetchJson } from "../core/site.js";
 import { createTranslator } from "../core/i18n.js";
-import { HANDY } from "../core/handy.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const explanations = {};
@@ -66,8 +65,7 @@ function calm() { if (narrator) narrator.calm(); }
 function toolbox() {
   const tools = {
     svg: ui.svg, ease: { io: easeInOut, back: easeBack },
-    el, txt, tween, wait, fadeIn, fadeOut, pol, sparkle, cheer, calm, t: current.t,
-    handy: HANDY.matches   // Handy: Schrift im Bild hat eine Mindestgröße (css/engine/explainer.css) – wo sie anstößt, setzt die Szene die Beschriftung anders
+    el, txt, tween, wait, fadeIn, fadeOut, pol, sparkle, cheer, calm, t: current.t
   };
   const withPrepared = { ...tools, ...current.prepared };
   return current.werkzeug ? { ...withPrepared, ...current.werkzeug(withPrepared) } : withPrepared;
