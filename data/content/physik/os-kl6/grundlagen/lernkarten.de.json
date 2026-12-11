@@ -67,12 +67,7 @@
       "explainBtn": "licht-spiegel",
       "pictures": [
         {
-          "src": "assets/bilder/physik/reflexion.svg",
-          "caption": "Spiegel"
-        },
-        {
-          "src": "assets/bilder/physik/streuung.svg",
-          "caption": "Papier streut"
+          "src": "assets/bilder/physik/reflexion.svg"
         }
       ]
     },

@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 110" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle">
-  <path d="M20 92 L40 84 L60 90 L80 81 L100 89 L120 82 L140 91 L160 83 L180 90 L200 84 L220 92 L220 104 L20 104 Z" fill="#e7d9c3" stroke="#a8916f" stroke-width="2"/>
-  <g stroke="#f59e0b" stroke-width="3" stroke-linecap="round" fill="none">
-    <path d="M45 12 L118 84"/>
-    <path d="M118 84 L70 28"/><path d="M118 84 L128 14"/><path d="M118 84 L190 36"/><path d="M118 84 L30 64"/><path d="M118 84 L214 70"/>
-  </g>
-</svg>
