@@ -173,6 +173,8 @@
   }
   .expl-stage svg { height: auto; max-height: var(--expl-buehne-max, 34dvh); }
   .expl-stage--hoch { --expl-buehne-max: 44dvh; --strahl-breite: 1.6; }   /* Handy-Fassung im Hochformat (definition.handy): darf höher werden, Lichtstrahlen dünner */
+  .expl-stage.expl-stage--hoch .calc { font-size: 20px; }   /* Rechnung über die ganze Breite der Handy-Bühne (260) */
+  .expl-stage.expl-stage--hoch .calc--formula { font-size: 30px; }
   .expl-dialog__head .muted { display: none; }
 }
 @media (max-width: 420px) {
