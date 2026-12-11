@@ -77,17 +77,75 @@ function glowPulse(D, dots, times) {
   return p;
 }
 
-function cl2(D, y) {
-  const L = latom(D, 252, y, "Cl", [{ side: "top", kind: "pair" }, { side: "left", kind: "pair" }, { side: "bottom", kind: "pair" }]);
-  const Rr = latom(D, 348, y, "Cl", [{ side: "top", kind: "pair" }, { side: "right", kind: "pair" }, { side: "bottom", kind: "pair" }]);
-  const bond = [D.el("circle", { cx: 300, cy: y - 8, r: 5, class: "e" }), D.el("circle", { cx: 300, cy: y + 8, r: 5, class: "e" })];
-  return { L: L, R: Rr, bond: bond };
+// Ein Maßblatt je Bühne: PC quer (600 × 340), Handy hoch (260 × 270), wie bei Licht-Schatten.
+// Lewis-Zeichen bleiben gleich groß; auf dem Handy stehen sie enger bzw. in zwei Reihen, lange Sätze umbrochen.
+const PC = {
+  cx: 300, wrap: 0,
+  shell: { atom: 150, inner: 34 },                      // Schalenmodell → Außenelektronen
+  dots: { atom: 160, sides: 74, sideY: 165, note: 300 }, // N wird zum Lewis-Zeichen
+  row: { big: [172, 44, 10, 58], name: [250, "sym"], count: 272,   // Periode 2 Punkt für Punkt
+         mini: { x0: 90, pitch: 60, y: 40, R: 15, d: 4, size: 17, dot: 2.6, perRow: 8, rowGap: 0 } },
+  hands: { pos: [[90, 140], [230, 140], [370, 140], [510, 140]], R: 32, d: 8, size: 42, count: 74, note: 96, free: 300 },
+  pair: {                                               // H₂ und Cl₂
+    h: { y: 92, from: [150, 450], to: [270, 330] }, shared: 138,
+    cl: { y: 238, from: [130, 470], to: [252, 348] }, octet: 320
+  },
+  cl2: { y: [100, 256], x: [252, 348], title: 40, middle: 196, bondLabel: 26, end: 320 },
+  nh3: { n: [300, 140], h: { right: [480, 376], left: [120, 224], bottom: [300, 216], bottomFrom: 300 }, name: 290, count: 316 }
+};
+const HANDY = {
+  viewBox: "0 0 260 270",
+  cx: 130, wrap: 32,
+  shell: { atom: 140, inner: 22 },
+  dots: { atom: 140, sides: 74, sideY: 145, note: 252 },
+  // kleine Reihe oben in zwei Zeilen zu je 4
+  row: { big: [166, 44, 10, 58], name: [234, "note text-bold"], count: 256,
+         mini: { x0: 40, pitch: 60, y: 24, R: 15, d: 4, size: 17, dot: 2.6, perRow: 4, rowGap: 46 } },
+  // N, O, F, Ne in zwei Reihen
+  hands: { pos: [[65, 40], [195, 40], [65, 148], [195, 148]], R: 26, d: 7, size: 34, count: 44, note: 62, free: 250 },
+  pair: {
+    h: { y: 60, from: [30, 230], to: [100, 160] }, shared: 104,
+    cl: { y: 170, from: [40, 220], to: [82, 178] }, octet: 248
+  },
+  cl2: { y: [70, 190], x: [82, 178], title: 22, middle: 134, bondLabel: 26, end: 258 },
+  nh3: { n: [130, 104], h: { right: [250, 200], left: [10, 48], bottom: [130, 180], bottomFrom: 262 }, name: 220, count: 254 }
+};
+
+// Satz in Zeilen zu höchstens max Zeichen; zuerst am „·“, sonst an Wortgrenzen; max 0: eine Zeile
+function zeilen(D, text, attrs, max) {
+  if (!max || text.length <= max) return D.txt(text, attrs);
+  let lines = text.split(" · ");
+  if (lines.length < 2 || lines.some(function (l) { return l.length > max; })) {
+    lines = [];
+    text.split(" ").forEach(function (word) {
+      const last = lines.length - 1;
+      if (last >= 0 && (lines[last] + " " + word).length <= max) lines[last] += " " + word;
+      else lines.push(word);
+    });
+  }
+  const node = D.txt("", attrs);
+  lines.forEach(function (line, n) {
+    D.el("tspan", { x: attrs.x, dy: n ? "1.2em" : (-(lines.length - 1) * 0.6) + "em" }, node).textContent = line;
+  });
+  return node;
 }
 
-const SCENES = [
+function szenen(M) {
+  const CX = M.cx;
+  const say = function (D, text, attrs) { return zeilen(D, text, attrs, M.wrap); };
+
+  function cl2(D, y) {
+    const [xl, xr] = M.cl2.x;
+    const L = latom(D, xl, y, "Cl", [{ side: "top", kind: "pair" }, { side: "left", kind: "pair" }, { side: "bottom", kind: "pair" }]);
+    const Rr = latom(D, xr, y, "Cl", [{ side: "top", kind: "pair" }, { side: "right", kind: "pair" }, { side: "bottom", kind: "pair" }]);
+    const bond = [D.el("circle", { cx: CX, cy: y - 8, r: 5, class: "e" }), D.el("circle", { cx: CX, cy: y + 8, r: 5, class: "e" })];
+    return { L: L, R: Rr, bond: bond };
+  }
+
+  return [
   {
     run: async function (D) {
-      const A = D.makeAtom(300, 150, { sym: D.atomLabel("N"), tone: "nichtmetall",
+      const A = D.makeAtom(CX, M.shell.atom, { sym: D.atomLabel("N"), tone: "nichtmetall",
         shells: [{ n: 2 }, { n: 5, angles: SLOTS.slice(0, 5) }] });
       await D.buildAtom(A);
       D.markOuter(A, 1);
@@ -98,20 +156,21 @@ const SCENES = [
         A.rings[0].el.setAttribute("opacity", op);
         A.es[0].forEach(function (e) { e.setAttribute("opacity", op); });
       });
-      D.fadeIn(D.txt(D.t("innerNotInvolved"), { class: "note small", x: 300, y: 34, opacity: 0 }));
+      D.fadeIn(say(D, D.t("innerNotInvolved"), { class: "note small", x: CX, y: M.shell.inner, opacity: 0 }));
       D.calm();
     }
   },
   {
     run: async function (D) {
-      const A = D.makeAtom(300, 160, { sym: "N", tone: "nichtmetall", shells: [{ n: 2 }, { n: 5, angles: SLOTS.slice(0, 5) }] });
+      const Y = M.dots.atom;
+      const A = D.makeAtom(CX, Y, { sym: "N", tone: "nichtmetall", shells: [{ n: 2 }, { n: 5, angles: SLOTS.slice(0, 5) }] });
       D.showAll(A);
       D.markOuter(A, 1);
       A.sym.setAttribute("opacity", 0);
       A.rings[0].el.setAttribute("opacity", 0.2);
       A.es[0].forEach(function (e) { e.setAttribute("opacity", 0.2); });
       await D.wait(800);
-      const S = D.txt("N", { class: "lsym", x: 300, y: 160, "font-size": 56, opacity: 0 });
+      const S = D.txt("N", { class: "lsym", x: CX, y: Y, "font-size": 56, opacity: 0 });
       const outer = A.es[1];
       const R = 42, d = 10;
       const from = outer.map(function (e) { return [+e.getAttribute("cx"), +e.getAttribute("cy")]; });
@@ -129,20 +188,21 @@ const SCENES = [
       });
       const sides = [D.t("top"), D.t("right"), D.t("bottom"), D.t("left")];
       for (let i = 0; i < 4; i++) {
-        const p = D.lewisPos(i, 5, 74, 0);
-        D.fadeIn(D.txt(sides[i], { class: "note small", x: 300 + p[0], y: 165 + p[1], opacity: 0 }), 300);
+        const p = D.lewisPos(i, 5, M.dots.sides, 0);
+        D.fadeIn(D.txt(sides[i], { class: "note small", x: CX + p[0], y: M.dots.sideY + p[1], opacity: 0 }), 300);
         await D.wait(250);
       }
-      D.fadeIn(D.txt(D.t("nitrogenLewis"), { class: "note", x: 300, y: 300, opacity: 0 }));
+      D.fadeIn(say(D, D.t("nitrogenLewis"), { class: "note", x: CX, y: M.dots.note, opacity: 0 }));
       D.cheer();
     }
   },
   {
     run: async function (D) {
+      const W = M.row, [by, bR, bd, bsize] = W.big, mini = W.mini;
       const row = ELEMENTS.filter(function (e) { return e.period === 2; }).sort(function (a, b) { return a.z - b.z; });
-      const L = D.lewis(300, 172, "Li", 0, { R: 44, d: 10, size: 58 });
-      const name = D.txt("", { class: "sym", x: 300, y: 250 });
-      const count = D.txt("", { class: "count", x: 300, y: 272 });
+      const L = D.lewis(CX, by, "Li", 0, { R: bR, d: bd, size: bsize });
+      const name = D.txt("", { class: W.name[1], x: CX, y: W.name[0] });
+      const count = D.txt("", { class: "count", x: CX, y: W.count });
       for (let k = 1; k <= 8; k++) {
         const e = row[k - 1];
         L.setSym(e.sym);
@@ -150,7 +210,7 @@ const SCENES = [
         await L.add();
         count.textContent = dotCount(D, k);
         count.setAttribute("class", "count" + (k === 8 ? " full" : ""));
-        D.lewis(90 + (k - 1) * 60, 40, e.sym, k, { R: 15, d: 4, size: 17, dot: 2.6 });
+        D.lewis(mini.x0 + ((k - 1) % mini.perRow) * mini.pitch, mini.y + Math.floor((k - 1) / mini.perRow) * mini.rowGap, e.sym, k, { R: mini.R, d: mini.d, size: mini.size, dot: mini.dot });
         if (k === 8) D.cheer();
         await D.wait(k === 1 ? 1100 : 950);
       }
@@ -158,53 +218,56 @@ const SCENES = [
   },
   {
     run: async function (D) {
-      const list = [["N", 5, 90], ["O", 6, 230], ["F", 7, 370], ["Ne", 8, 510]];
-      const syms = list.map(function (it) { return D.lewis(it[2], 140, it[0], it[1], { R: 32, d: 8, size: 42 }); });
+      const H = M.hands;
+      const list = [["N", 5], ["O", 6], ["F", 7], ["Ne", 8]];
+      const syms = list.map(function (it, i) { return D.lewis(H.pos[i][0], H.pos[i][1], it[0], it[1], { R: H.R, d: H.d, size: H.size }); });
       await D.wait(600);
       for (let i = 0; i < list.length; i++) {
-        const n = list[i][1], x = list[i][2];
+        const n = list[i][1], [x, y] = H.pos[i];
         const singles = syms[i].dots.filter(function (c, j) { return n <= (j % 4) + 4; });
         const k = singles.length;
-        D.fadeIn(D.txt(k === 1 ? D.t("singleOne") : D.t("singleMany", { n: k }), { class: "count" + (k ? " full" : ""), x: x, y: 214, opacity: 0 }), 300);
-        D.fadeIn(D.txt(k === 0 ? D.t("noBond") : k === 1 ? D.t("bondOne") : D.t("bondMany", { n: k }), { class: "note small", x: x, y: 236, opacity: 0 }), 300);
+        D.fadeIn(D.txt(k === 1 ? D.t("singleOne") : D.t("singleMany", { n: k }), { class: "count" + (k ? " full" : ""), x: x, y: y + H.count, opacity: 0 }), 300);
+        D.fadeIn(D.txt(k === 0 ? D.t("noBond") : k === 1 ? D.t("bondOne") : D.t("bondMany", { n: k }), { class: "note small", x: x, y: y + H.note, opacity: 0 }), 300);
         if (k) await glowPulse(D, singles, 2); else await D.wait(900);
         singles.forEach(function (c) { c.setAttribute("r", 5); });
       }
-      D.fadeIn(D.txt(D.t("freeHand"), { class: "note", x: 300, y: 300, opacity: 0 }));
+      D.fadeIn(say(D, D.t("freeHand"), { class: "note", x: CX, y: H.free, opacity: 0 }));
       D.calm();
     }
   },
   {
     run: async function (D) {
-      const H1 = latom(D, 150, 92, "H", [{ side: "right", kind: "single" }], { R: 22, size: 32 });
-      const H2 = latom(D, 450, 92, "H", [{ side: "left", kind: "single" }], { R: 22, size: 32 });
+      const P = M.pair, hy = P.h.y, cy = P.cl.y;
+      const H1 = latom(D, P.h.from[0], hy, "H", [{ side: "right", kind: "single" }], { R: 22, size: 32 });
+      const H2 = latom(D, P.h.from[1], hy, "H", [{ side: "left", kind: "single" }], { R: 22, size: 32 });
       await D.wait(500);
-      await moveAtoms(D, [{ A: H1, x: 270, y: 92 }, { A: H2, x: 330, y: 92 }], 900);
-      await glide(D, [H1.single("right"), H2.single("left")], [[300, 84], [300, 100]], 600);
-      await pairMark(D, 300, 92, true);
-      D.fadeIn(D.txt(D.t("sharedPairBond"), { class: "note small", x: 300, y: 138, opacity: 0 }));
+      await moveAtoms(D, [{ A: H1, x: P.h.to[0], y: hy }, { A: H2, x: P.h.to[1], y: hy }], 900);
+      await glide(D, [H1.single("right"), H2.single("left")], [[CX, hy - 8], [CX, hy + 8]], 600);
+      await pairMark(D, CX, hy, true);
+      D.fadeIn(say(D, D.t("sharedPairBond"), { class: "note small", x: CX, y: P.shared, opacity: 0 }));
       await D.wait(700);
-      const C1 = latom(D, 130, 238, "Cl", [{ side: "top", kind: "pair" }, { side: "left", kind: "pair" }, { side: "bottom", kind: "pair" }, { side: "right", kind: "single" }]);
-      const C2 = latom(D, 470, 238, "Cl", [{ side: "top", kind: "pair" }, { side: "right", kind: "pair" }, { side: "bottom", kind: "pair" }, { side: "left", kind: "single" }]);
+      const C1 = latom(D, P.cl.from[0], cy, "Cl", [{ side: "top", kind: "pair" }, { side: "left", kind: "pair" }, { side: "bottom", kind: "pair" }, { side: "right", kind: "single" }]);
+      const C2 = latom(D, P.cl.from[1], cy, "Cl", [{ side: "top", kind: "pair" }, { side: "right", kind: "pair" }, { side: "bottom", kind: "pair" }, { side: "left", kind: "single" }]);
       await D.wait(500);
-      await moveAtoms(D, [{ A: C1, x: 252, y: 238 }, { A: C2, x: 348, y: 238 }], 1000);
-      await glide(D, [C1.single("right"), C2.single("left")], [[300, 230], [300, 246]], 600);
-      await pairMark(D, 300, 238, true);
-      const o1 = D.el("circle", { cx: 252, cy: 238, r: 52, class: "octet", opacity: 0 });
-      const o2 = D.el("circle", { cx: 348, cy: 238, r: 52, class: "octet", opacity: 0 });
+      await moveAtoms(D, [{ A: C1, x: P.cl.to[0], y: cy }, { A: C2, x: P.cl.to[1], y: cy }], 1000);
+      await glide(D, [C1.single("right"), C2.single("left")], [[CX, cy - 8], [CX, cy + 8]], 600);
+      await pairMark(D, CX, cy, true);
+      const o1 = D.el("circle", { cx: P.cl.to[0], cy: cy, r: 52, class: "octet", opacity: 0 });
+      const o2 = D.el("circle", { cx: P.cl.to[1], cy: cy, r: 52, class: "octet", opacity: 0 });
       await D.fadeIn(o1); await D.wait(500); await D.fadeOut(o1, 300);
       await D.fadeIn(o2); await D.wait(500);
       await D.fadeIn(o1, 300);
-      D.txt(D.t("chlorineOctet"), { class: "count full", x: 300, y: 320 });
+      say(D, D.t("chlorineOctet"), { class: "count full", x: CX, y: P.octet });
       D.cheer();
     }
   },
   {
     run: async function (D) {
-      D.txt(D.t("lewisNotation"), { class: "note small", x: 300, y: 40 });
-      cl2(D, 100);
-      const lbl = D.txt(D.t("lewisNotation"), { class: "note small", x: 300, y: 196 });
-      const m = cl2(D, 256);
+      const K = M.cl2;
+      D.txt(D.t("lewisNotation"), { class: "note small", x: CX, y: K.title });
+      cl2(D, K.y[0]);
+      const lbl = D.txt(D.t("lewisNotation"), { class: "note small", x: CX, y: K.middle });
+      const m = cl2(D, K.y[1]);
       await D.wait(900);
       lbl.textContent = D.t("valenceFormula");
       lbl.setAttribute("style", "fill: var(--accent-text); font-weight: 700");
@@ -217,9 +280,9 @@ const SCENES = [
           line.setAttribute("x2", cx + (x2 - cx) * t); line.setAttribute("y2", cy + (y2 - cy) * t);
         });
       }
-      const y = 256, R = 30, Lh = 11;
-      await morph(m.bond, 274, y, 326, y);
-      D.fadeIn(D.txt(D.t("bond"), { class: "note small", x: 300, y: y + 26, opacity: 0 }), 300);
+      const y = K.y[1], R = 30, Lh = 11, half = (K.x[1] - K.x[0]) / 2 - 22;
+      await morph(m.bond, CX - half, y, CX + half, y);
+      D.fadeIn(D.txt(D.t("bond"), { class: "note small", x: CX, y: y + K.bondLabel, opacity: 0 }), 300);
       await D.wait(500);
       const jobs = [];
       [m.L, m.R].forEach(function (A) {
@@ -231,38 +294,41 @@ const SCENES = [
         });
       });
       await Promise.all(jobs);
-      D.fadeIn(D.txt(D.t("pairBecomesLine"), { class: "note", x: 300, y: 320, opacity: 0 }));
+      D.fadeIn(D.txt(D.t("pairBecomesLine"), { class: "note", x: CX, y: K.end, opacity: 0 }));
       D.cheer();
     }
   },
   {
     run: async function (D) {
-      const N = latom(D, 300, 140, "N", [{ side: "top", kind: "pair" }, { side: "right", kind: "single" }, { side: "bottom", kind: "single" }, { side: "left", kind: "single" }], { R: 32, size: 44 });
+      const Q = M.nh3, [nx, ny] = Q.n, Hs = Q.h;
+      const N = latom(D, nx, ny, "N", [{ side: "top", kind: "pair" }, { side: "right", kind: "single" }, { side: "bottom", kind: "single" }, { side: "left", kind: "single" }], { R: 32, size: 44 });
       await D.wait(400);
       await glowPulse(D, [N.single("right"), N.single("bottom"), N.single("left")], 2);
-      const HR = latom(D, 480, 140, "H", [{ side: "left", kind: "single" }], { R: 22, size: 32 });
-      const HB = latom(D, 300, 300, "H", [{ side: "top", kind: "single" }], { R: 22, size: 32 });
-      const HL = latom(D, 120, 140, "H", [{ side: "right", kind: "single" }], { R: 22, size: 32 });
+      const HR = latom(D, Hs.right[0], ny, "H", [{ side: "left", kind: "single" }], { R: 22, size: 32 });
+      const HB = latom(D, nx, Hs.bottomFrom, "H", [{ side: "top", kind: "single" }], { R: 22, size: 32 });
+      const HL = latom(D, Hs.left[0], ny, "H", [{ side: "right", kind: "single" }], { R: 22, size: 32 });
       [HR, HB, HL].forEach(function (H) { H.fade(0); });
       await D.tween(500, function (t) { [HR, HB, HL].forEach(function (H) { H.fade(t); }); });
-      await moveAtoms(D, [{ A: HR, x: 376, y: 140 }, { A: HB, x: 300, y: 216 }, { A: HL, x: 224, y: 140 }], 1000);
+      await moveAtoms(D, [{ A: HR, x: Hs.right[1], y: ny }, { A: HB, x: nx, y: Hs.bottom[1] }, { A: HL, x: Hs.left[1], y: ny }], 1000);
       await Promise.all([
-        glide(D, [N.single("right"), HR.single("left")], [[338, 132], [338, 148]], 600),
-        glide(D, [N.single("bottom"), HB.single("top")], [[292, 178], [308, 178]], 600),
-        glide(D, [N.single("left"), HL.single("right")], [[262, 132], [262, 148]], 600)
+        glide(D, [N.single("right"), HR.single("left")], [[nx + 38, ny - 8], [nx + 38, ny + 8]], 600),
+        glide(D, [N.single("bottom"), HB.single("top")], [[nx - 8, ny + 38], [nx + 8, ny + 38]], 600),
+        glide(D, [N.single("left"), HL.single("right")], [[nx - 38, ny - 8], [nx - 38, ny + 8]], 600)
       ]);
-      pairMark(D, 338, 140, true); pairMark(D, 300, 178, false); await pairMark(D, 262, 140, true);
-      await D.fadeIn(D.el("circle", { cx: 300, cy: 140, r: 48, class: "octet", opacity: 0 }));
-      D.fadeIn(D.txt(D.t("ammonia"), { class: "sym", x: 300, y: 290, opacity: 0 }));
-      D.txt(D.t("ammoniaCount"), { class: "count full", x: 300, y: 316 });
+      pairMark(D, nx + 38, ny, true); pairMark(D, nx, ny + 38, false); await pairMark(D, nx - 38, ny, true);
+      await D.fadeIn(D.el("circle", { cx: nx, cy: ny, r: 48, class: "octet", opacity: 0 }));
+      D.fadeIn(D.txt(D.t("ammonia"), { class: "sym", x: nx, y: Q.name, opacity: 0 }));
+      say(D, D.t("ammoniaCount"), { class: "count full", x: nx, y: Q.count });
       D.cheer();
     }
   }
-];
+  ];
+}
 
 register("lewis", {
   accent: "cyan",
   werkzeug: chemieWerkzeug,
   prepare: prepareChemie,
-  scenes: SCENES
+  scenes: szenen(PC),
+  handy: { viewBox: HANDY.viewBox, scenes: szenen(HANDY) }
 });
