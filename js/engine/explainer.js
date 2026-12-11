@@ -1,14 +1,18 @@
 import { appendHtml } from "../core/dom.js";
 import { siteUrl, fetchJson } from "../core/site.js";
 import { createTranslator } from "../core/i18n.js";
+import { HANDY } from "../core/handy.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 const explanations = {};
+const PC_BUEHNE = "0 0 600 340";   // Bühne quer; eine Handy-Fassung bringt ihre eigene mit
 
 let ui = null, closeOthers = null, mascot = null;
 let returnTo = null;   // Overlay (z. B. Lernkarte), aus dem die Erklärung geöffnet wurde; Zurück auf Schritt 1 führt dorthin
 let currentId = null, current = null, sceneIndex = 0, token = 0, narrator = null, accentClass = null;
 
+// definition.handy (optional): { viewBox, scenes: [{ run }] } – eigene Fassung im Hochformat fürs Handy,
+// gleich viele Szenen wie scenes (die Texte gelten für beide). Ohne sie zeigt auch das Handy die PC-Bühne.
 export function register(id, definition) {
   explanations[id] = definition;
 }
@@ -77,7 +81,7 @@ function dialogHtml(t) {
       '<button type="button" class="close" id="explClose" aria-label="' + t("common.close") + '">&times;</button>' +
       '<header class="expl-dialog__head"><h2 class="expl-dialog__title" id="explTitle"></h2><span class="muted" id="explSubtitle"></span></header>' +
       '<div class="expl">' +
-        '<div class="expl-stage"><svg id="explStage" viewBox="0 0 600 340" role="img" aria-label="' + t("explainer.stage") + '"></svg></div>' +
+        '<div class="expl-stage"><svg id="explStage" viewBox="' + PC_BUEHNE + '" role="img" aria-label="' + t("explainer.stage") + '"></svg></div>' +
         '<div class="expl-card">' +
           '<div class="expl-card__head">' +
             '<div class="expl-narrator" id="explNarrator"></div>' +
@@ -134,7 +138,10 @@ function show(i) {
   ui.next.textContent = last ? t("common.done") : t("common.next");
   ui.next.classList.toggle("is-done", last);
   if (narrator) narrator.talk();
-  scene.run(toolbox());
+  const handy = HANDY.matches && current.handy;
+  ui.svg.setAttribute("viewBox", handy ? current.handy.viewBox : PC_BUEHNE);
+  ui.stage.classList.toggle("expl-stage--hoch", Boolean(handy));
+  (handy ? current.handy.scenes[sceneIndex] : scene).run(toolbox());
 }
 
 function open(id) {
@@ -180,7 +187,7 @@ export function initExplainer(t, pageMascot, closeOtherDialogs) {
   ui = {
     t, overlay,
     dialog: overlay.querySelector(".expl-dialog"),
-    svg: $("explStage"), steps: $("explSteps"), dots: $("explDots"),
+    svg: $("explStage"), stage: $("explStage").parentElement, steps: $("explSteps"), dots: $("explDots"),
     title: $("explTitle"), subtitle: $("explSubtitle"), stepNo: $("explStepNo"), stepTitle: $("explStepTitle"),
     narrator: $("explNarrator"), prev: $("explPrev"), next: $("explNext")
   };
@@ -213,6 +220,7 @@ export function initExplainer(t, pageMascot, closeOtherDialogs) {
 function addTexts(id, texts, prepared) {
   const definition = explanations[id];
   if (texts.scenes.length !== definition.scenes.length) throw new Error(`${id}: ${texts.scenes.length} scene texts for ${definition.scenes.length} scenes`);
+  if (definition.handy && definition.handy.scenes.length !== definition.scenes.length) throw new Error(`${id}: ${definition.handy.scenes.length} handy scenes for ${definition.scenes.length} scenes`);
   explanations[id] = {
     ...definition,
     prepared,

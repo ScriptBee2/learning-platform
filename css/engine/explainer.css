@@ -171,11 +171,15 @@
     grid-template-rows: auto minmax(0, 1fr);
     gap: var(--sp-3);
   }
-  .expl-stage svg { height: auto; max-height: 34dvh; }
+  .expl-stage svg { height: auto; max-height: var(--expl-buehne-max, 34dvh); }
+  .expl-stage--hoch { --expl-buehne-max: 44dvh; }   /* Handy-Fassung im Hochformat (definition.handy): darf höher werden */
   .expl-dialog__head .muted { display: none; }
 }
 @media (max-width: 420px) {
   .expl-card { padding: var(--sp-3); }
+}
+@media (max-width: 600px) and (max-height: 760px) {
+  .expl-stage--hoch { --expl-buehne-max: 38dvh; }   /* niedrige Handys: Platz für den Erklärtext */
 }
 
 .expl-stage .area        { stroke: none; }
