@@ -191,6 +191,7 @@
 .rule-section__anzahl, .rule-section__pfeil { display: none; }
 
 @media (max-width: 600px) {
+  .rk-hinweis { margin-bottom: var(--sp-3); }
   .rule-card { min-height: 0; }   /* Lochkarten bleiben Lochkarten, nur ohne Mindesthöhe */
 
   /* Kapitel: jedes ein breiter Zettel-Streifen; Antippen klappt die Lochkarten auf, der Streifen bleibt oben stehen */

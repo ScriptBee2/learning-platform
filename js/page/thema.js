@@ -11,14 +11,15 @@ import { createMath } from "../core/math.js";
 import { showUnavailable } from "./messages.js";
 import { baueLeiste } from "./leiste.js";
 
-function renderShell(session, modul, fach, withSidebar) {
+function renderShell(session, modul, fach, withSidebar, hinweis) {
   const { t, text } = session;
   document.title = text(fach.titel) + " – " + text(modul.titel);
   document.body.className = "page page--scroll page--thema" + (withSidebar ? " page--with-sidebar" : "");
   document.body.innerHTML =
     '<div class="thema-kopf"><div class="nav-buttons"><a class="back" href="' + hubLink(fach, session) + '" aria-label="' + t("common.back") + '">' + backArrowSvg(t("common.backSign")) + '</a>' +
     '<a class="home" href="' + startLink(session) + '" aria-label="' + t("common.home") + '">' + homeButtonSvg() + '</a></div>' +
-    '<header class="topbar"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1></header></div>" +
+    '<header class="topbar"><div class="topbar__row"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1>" +
+      (hinweis ? '<span class="topbar__hint">' + escapeHtml(t(hinweis)) + "</span>" : "") + "</div></header></div>" +
     '<main class="container"></main>' +
     (withSidebar
       ? '<aside class="sidebar" id="sidebar">' +
@@ -52,11 +53,11 @@ export async function renderThema(session, modulId) {
   const [content] = await Promise.all([loadModulContent(modul, lang), loadExplanations(modul.explain, lang), ladeVorlagen(vorlagen)]);
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
   const fach = catalog.findFach(modul.fach);
-  const slots = renderShell(session, modul, fach, withSidebar);
+  const mainTyp = modul.typen.find(entry => entry.slot === "main")?.typ;
+  const slots = renderShell(session, modul, fach, withSidebar, ENGINES[mainTyp]?.HINWEIS);
   if (withSidebar) initSidebar(document.getElementById("sidebar"), document.querySelector(".sidebar__toggle"));
   initExplainer(t, session.mascot, closeDialogs);
 
-  const mainTyp = modul.typen.find(entry => entry.slot === "main")?.typ;
   const sections = content[mainTyp]?.sections ?? [];
   const math = createMath(lang);
   // Seitenleiste in fester Reihenfolge des Lernwegs (PANEL.rank), Hauptfläche wie im Katalog

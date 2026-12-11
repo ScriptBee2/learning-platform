@@ -7,6 +7,7 @@ import { vorlage } from "../core/vorlagen.js";
 import { HANDY } from "../core/handy.js";
 
 export const VORLAGEN = ["regelkarten"];
+export const HINWEIS = "regelkarten.hinweis";   // Themenseite: am PC neben dem Titel, auf dem Handy einmal über den Kapiteln
 
 // Vorlage klonen und Daten-HTML hineinsetzen
 function mitHtml(name, html) {
@@ -218,7 +219,10 @@ export function mount(slot, data, ctx) {
   const { t, math } = ctx;
   const isText = data.sections.some(section => section.text);
 
-  slot.append(...data.sections.map((section, i) => abschnitt(section, i, isText, math, t)));
+  const hinweis = document.createElement("p");
+  hinweis.className = "seiten-hinweis rk-hinweis";
+  hinweis.textContent = t(HINWEIS);
+  slot.append(hinweis, ...data.sections.map((section, i) => abschnitt(section, i, isText, math, t)));
   kapitelAufklappbar(slot);
 
   const overlay = vorlage("rk-fenster", t);

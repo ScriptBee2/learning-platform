@@ -205,6 +205,7 @@ Das Handy zeigt dieselben Bausteine, nur anders angeordnet. Am PC ändert sich d
 | Rückfrage | `.lern-rueckfrage` (von unten), gebaut von `lernRunde` (`js/core/lernrunde.js`) | vor dem Beenden einer laufenden Runde; Farbe wie das Fenster |
 | Runder Knopf | `.lern-rund`, Symbol über `--ico` (`--ico-weiter`, `--ico-zurueck`, `--ico-fertig`), Größe `--rund`, `--rund-symbol` | „Weiter“ im Quiz, ‹ › ✓ im Lösungsweg; Symbol ist eine Maske in Textfarbe |
 | Großer Knopf | `.lern-knopf` (`--haupt` in Akzentfarbe) | über die ganze Breite, z. B. „Beenden“ auf dem Ergebnis |
+| Hinweis auf der Seite | `p.seiten-hinweis` („👉 … antippen …“) | grau und zentriert, nur auf dem Handy; am PC steht derselbe Text als `.topbar__hint` neben dem Titel. Einmal pro Seite, nicht pro Kapitel (Periodensystem, Lochkarten über `HINWEIS` der Engine) |
 | Maskottchen im Inhalt | Container mit `.maskottchen-ecke` | sitzt unten rechts wie das Tipp-Maskottchen, Blase geht darüber auf |
 
 Regeln: Daumen-Ziele mindestens 44 px hoch (Text-Links wie `.kopf-link` 40 px); kein Hover-Effekt; was auf dem Handy nicht passt, scrollt im Inhalt, nie die ganze Seite unter der Leiste. Feedback nur dort, wo es auch am PC eins gibt (z. B. im Quiz nur ✓/✗ an den Antworten).
