@@ -555,11 +555,12 @@ strong { color: var(--text-strong); font-weight: 700; }
     --hamster-tip-bottom: var(--tip-unten); --nacho-tip-bottom: var(--tip-unten); --fisch-tip-bottom: var(--tip-unten); --schildkroete-tip-bottom: var(--tip-unten);
     right: 6px;
   }
-  :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline)
+  /* Blase über der Figur, Pfeil unten rechts – auch für Maskottchen, die im Inhalt unten rechts sitzen (.maskottchen-ecke) */
+  :is(:is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline), .maskottchen-ecke)
     :is(.hamster-tip__bubble, .nacho-tip__bubble, .fisch-tip__bubble, .schildkroete-tip__bubble) {
     left: auto; right: 4px; bottom: calc(var(--_size) * 0.98); max-width: calc(100vw - 32px); border-radius: 16px; transform-origin: 90% 100%;
   }
-  :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline)
+  :is(:is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline), .maskottchen-ecke)
     :is(.hamster-tip__bubble, .nacho-tip__bubble, .fisch-tip__bubble, .schildkroete-tip__bubble)::after {
     left: auto; right: 26px; bottom: -10px; border: 10px solid transparent; border-bottom: 0; border-top-color: var(--_bubble);
   }
