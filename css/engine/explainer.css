@@ -172,7 +172,7 @@
     gap: var(--sp-3);
   }
   .expl-stage svg { height: auto; max-height: var(--expl-buehne-max, 34dvh); }
-  .expl-stage--hoch { --expl-buehne-max: 44dvh; }   /* Handy-Fassung im Hochformat (definition.handy): darf höher werden */
+  .expl-stage--hoch { --expl-buehne-max: 44dvh; --strahl-breite: 1.6; }   /* Handy-Fassung im Hochformat (definition.handy): darf höher werden, Lichtstrahlen dünner */
   .expl-dialog__head .muted { display: none; }
 }
 @media (max-width: 420px) {
@@ -237,7 +237,7 @@
 /* Physik (Licht): Lampe, Strahlen, Wand, Körper, Schatten – js/physik/zeichnen.js */
 .expl-stage .lamp__glass  { fill: #fde68a; stroke: #f59e0b; stroke-width: 3; }
 .expl-stage .lamp__core   { fill: #fbbf24; }
-.expl-stage .ray          { stroke: #f59e0b; stroke-width: 2.5; stroke-linecap: round; }
+.expl-stage .ray          { stroke: #f59e0b; stroke-width: var(--strahl-breite, 2.5); stroke-linecap: round; }
 .expl-stage .wall         { fill: #fffdf5; stroke: var(--neutral, #94a3b8); stroke-width: 2; }
 .expl-stage .body circle  { fill: #93c5fd; stroke: #1d4ed8; stroke-width: 3; }
 .expl-stage .shadow--core { fill: #334155; }

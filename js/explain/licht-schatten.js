@@ -16,10 +16,10 @@ const PC = {
 const HANDY = {
   viewBox: "0 0 260 270",
   wallX: 220, top: 16, bottom: 226, mid: 121, lampX: 34,
-  rays: { fan: [-28, 28, 7], ball: [-28, 28, 4] },
+  rays: { fan: [-28, 28, 8], ball: [-28, 28, 7] },   // weniger Strahlen als am PC, sonst wird es auf der kleinen Bühne ein Brei
   ball: { x: 120, r: 24 }, ballTo: 96,
   // zwei Lampen: Wand weiter links, die Namen der Schatten stehen rechts neben ihr
-  twoLamps: { dy: 24, wallX: 140, ball: { x: 92, r: 15 }, up: [-36, 48, 7], down: [-48, 36, 7] },
+  twoLamps: { dy: 24, wallX: 140, ball: { x: 92, r: 15 }, up: [-36, 48, 12], down: [-48, 36, 12] },
   // Beschriftungen enden vor der Wand; „großer Schatten“ zweizeilig
   shadowLabel: { x: -6, cls: "note small text-end" }, bigLabel: { x: -6, cls: "note small text-end", zweizeilig: true },
   halfLabel: { x: 30, cls: "note small text-start", core: "note small text-start" },
