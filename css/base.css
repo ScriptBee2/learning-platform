@@ -521,7 +521,7 @@ strong { color: var(--text-strong); font-weight: 700; }
 @media (max-width: 600px) {
   /* Übersichtsseiten: oben beginnen; unten Platz, damit das Maskottchen (unten rechts) nichts verdeckt */
   .page--hub { justify-content: flex-start; gap: var(--sp-5); min-height: 100dvh; padding: var(--sp-6) var(--sp-5) calc(110px + env(safe-area-inset-bottom)); }
-  .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
+  .page--hub .nav-buttons { position: static; align-self: flex-start; margin-bottom: var(--sp-4); }
   .back svg, .home svg { height: 36px; }
   .bigcard__body { padding: var(--sp-4); }
   .overlay { padding: var(--sp-3); }
@@ -588,7 +588,7 @@ strong { color: var(--text-strong); font-weight: 700; }
     background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(6px);
     border-bottom: 1px solid var(--border);
   }
-  .thema-kopf .nav-buttons { position: static; align-self: center; margin: 0; gap: var(--sp-1); }   /* auf einer Linie mit dem Titel */
+  .thema-kopf .nav-buttons { position: static; gap: var(--sp-1); }
   .thema-kopf .back, .thema-kopf .home { min-width: 44px; min-height: 44px; display: grid; place-items: center; }
   .thema-kopf .topbar { flex: 1; min-width: 0; margin: 0; text-align: left; }
   .thema-kopf .topbar__row { justify-content: flex-start; }
