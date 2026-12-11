@@ -63,8 +63,9 @@
    da: nichts hüpft, wenn die Blase aufgeht. */
 @media (max-width: 600px) {
   .labor-ask .spiel-race-opts { flex-wrap: wrap; }
-  .overlay--ansicht .labor-play { display: flex; flex-direction: column; }
-  .overlay--ansicht .labor-scene { flex: none; width: 100%; height: auto; }
+  .overlay--ansicht .labor-play { display: flex; flex-direction: column; min-height: 0; }
+  /* Bühne über die ganze Breite; ist das Handy niedrig, gibt sie Höhe ab (Zeichnung bleibt unverzerrt, mittig) */
+  .overlay--ansicht .labor-scene { flex: 0 1 auto; width: 100%; height: auto; min-height: 0; }
   .overlay--ansicht .labor-q { margin: var(--sp-3) 0 var(--sp-2); font-size: 1.05rem; line-height: 1.4; text-align: left; }
   .overlay--ansicht .labor-ask { --labor-figur: 76px; display: flex; flex-direction: column-reverse; }
   .overlay--ansicht .labor-ask .spiel-race-opts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 7px; }
@@ -88,4 +89,12 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .labor-pop { animation: none; }
+}
+/* Niedrige Handys: nur Platz für die Figur, damit die Bühne Höhe behält; die Sprechblase geht nach dem Antworten
+   nach oben über die Antworten auf */
+@media (max-width: 600px) and (max-height: 760px) {
+  .overlay--ansicht .labor-ask { --labor-figur: 64px; }
+  .overlay--ansicht .labor-ask__mascot { height: var(--labor-figur); margin: var(--sp-2) 0 6px; }   /* unten Luft: die Figur ragt ein Stück unter ihren Rahmen */
+  .overlay--ansicht .labor-q { margin-top: var(--sp-2); }
+  .overlay--ansicht .labor-ask [class*="-tip__bubble"] { padding: 8px 10px; font-size: 0.85rem; }
 }
