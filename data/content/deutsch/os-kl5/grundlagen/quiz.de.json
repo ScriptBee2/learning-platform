@@ -361,8 +361,7 @@
         "Artikel",
         "Verb",
         "Pronomen"
-      ],
-      "tip": "Steht ein Artikel davor? Dann ist es ein Nomen – auch wenn es nach Tunwort klingt."
+      ]
     },
     {
       "topic": "wortarten",
@@ -384,8 +383,7 @@
         "Präposition",
         "Adverb",
         "Artikel"
-      ],
-      "tip": "Steht ein Artikel davor? Dann ist es ein Nomen – auch wenn es nach Tunwort klingt."
+      ]
     },
     {
       "topic": "wortarten",
@@ -407,8 +405,7 @@
         "Adverb",
         "Präposition",
         "Verb"
-      ],
-      "tip": "Steht ein Artikel davor? Dann ist es ein Nomen – auch wenn es nach Tunwort klingt."
+      ]
     },
     {
       "topic": "wortarten",
@@ -485,8 +482,7 @@
         "Artikel",
         "Pronomen",
         "Präposition"
-      ],
-      "tip": "Steht ein Artikel davor? Dann ist es ein Nomen – auch wenn es nach Tunwort klingt."
+      ]
     },
     {
       "topic": "wortarten",
@@ -662,8 +658,7 @@
         "Morgen",
         "Morgenrot",
         "morgendlich"
-      ],
-      "tip": "Ein Adverb sagt, wann, wo, wie oder warum etwas geschieht."
+      ]
     },
     {
       "topic": "wortarten",
@@ -718,8 +713,7 @@
         "Abfahrt",
         "fahrbar",
         "Fahrer"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -752,8 +746,7 @@
         "Spielplatz",
         "verspielt",
         "spielen"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -786,8 +779,7 @@
         "läuft",
         "Ablauf",
         "Läufer"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -820,8 +812,7 @@
         "Schreibtisch",
         "aufschreiben",
         "Schreibheft"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -854,8 +845,7 @@
         "Lesung",
         "vorlesen",
         "lesbar"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -888,8 +878,7 @@
         "mitsingen",
         "Gesang",
         "Sänger"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -922,8 +911,7 @@
         "austrinken",
         "Trinkflasche",
         "trinkbar"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -956,8 +944,7 @@
         "Bauer",
         "bauen",
         "Baustelle"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -990,8 +977,7 @@
         "kochen",
         "gekocht",
         "Koch"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1024,8 +1010,7 @@
         "Wohnzimmer",
         "Bewohner",
         "wohnen"
-      ],
-      "tip": "Klingt ähnlich heißt nicht verwandt – suche den gleichen Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1102,8 +1087,7 @@
         "fahrt",
         "fährd",
         "fuhrt"
-      ],
-      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1114,8 +1098,7 @@
         "lauft",
         "leuft",
         "liefft"
-      ],
-      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1126,8 +1109,7 @@
         "singte",
         "sung",
         "sangte"
-      ],
-      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1138,8 +1120,7 @@
         "getrinkt",
         "getrankt",
         "trinkt"
-      ],
-      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1150,8 +1131,7 @@
         "schreibte",
         "schrub",
         "schreibt"
-      ],
-      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1162,8 +1142,7 @@
         "lest",
         "liesst",
         "lässt"
-      ],
-      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1174,8 +1153,7 @@
         "helft",
         "hälft",
         "hulf"
-      ],
-      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1186,8 +1164,7 @@
         "gebt",
         "gäbt",
         "gib"
-      ],
-      "tip": "Bei manchen Verben wechselt der Selbstlaut im Stamm."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1196,8 +1173,7 @@
       "opts": [
         "Bäume",
         "Beume"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Baum</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1206,8 +1182,7 @@
       "opts": [
         "Hände",
         "Hende"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Hand</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1216,8 +1191,7 @@
       "opts": [
         "Mäuse",
         "Meuse"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Maus</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1226,8 +1200,7 @@
       "opts": [
         "länger",
         "lenger"
-      ],
-      "tip": "Denk an das verwandte Wort <b>lang</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1236,8 +1209,7 @@
       "opts": [
         "Räuber",
         "Reuber"
-      ],
-      "tip": "Denk an das verwandte Wort <b>rauben</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1246,8 +1218,7 @@
       "opts": [
         "Gesänge",
         "Gesenge"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Gesang</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1256,8 +1227,7 @@
       "opts": [
         "färben",
         "ferben"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Farbe</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1266,8 +1236,7 @@
       "opts": [
         "Gehäuse",
         "Geheuse"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Haus</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1276,8 +1245,7 @@
       "opts": [
         "Blätter",
         "Bletter"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Blatt</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1286,8 +1254,7 @@
       "opts": [
         "Träume",
         "Treume"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Traum</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1296,8 +1263,7 @@
       "opts": [
         "Gläser",
         "Gleser"
-      ],
-      "tip": "Denk an das verwandte Wort <b>Glas</b>."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1306,8 +1272,7 @@
       "opts": [
         "Leute",
         "Läute"
-      ],
-      "tip": "Gibt es ein verwandtes Wort mit a oder au? Wenn nicht, schreibt man e oder eu."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1316,8 +1281,7 @@
       "opts": [
         "Bett",
         "Bätt"
-      ],
-      "tip": "Gibt es ein verwandtes Wort mit a oder au? Wenn nicht, schreibt man e oder eu."
+      ]
     },
     {
       "topic": "wortfamilie",
@@ -1326,8 +1290,7 @@
       "opts": [
         "Freude",
         "Fräude"
-      ],
-      "tip": "Gibt es ein verwandtes Wort mit a oder au? Wenn nicht, schreibt man e oder eu."
+      ]
     },
     {
       "topic": "wortfamilie",

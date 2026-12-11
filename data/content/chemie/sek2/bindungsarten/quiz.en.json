@@ -10,8 +10,7 @@
         "Metallic bond"
       ],
       "a": 0,
-      "fixed": true,
-      "tip": "Metal + non-metal"
+      "fixed": true
     },
     {
       "topic": "welche",
@@ -90,8 +89,7 @@
         "Negative",
         "Not at all"
       ],
-      "fixed": true,
-      "tip": "Electrons are negative."
+      "fixed": true
     },
     {
       "topic": "ion",
@@ -317,8 +315,7 @@
         "Ionic bond",
         "Metallic bond"
       ],
-      "fixed": true,
-      "tip": "ΔEN = 0.9"
+      "fixed": true
     },
     {
       "topic": "welche",

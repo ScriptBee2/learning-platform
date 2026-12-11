@@ -9,8 +9,7 @@
         "Mond",
         "Spiegel",
         "Buch"
-      ],
-      "tip": "Eine Lichtquelle leuchtet selbst. Der Mond wird nur von der Sonne beleuchtet."
+      ]
     },
     {
       "topic": "licht",
@@ -76,8 +75,7 @@
         "Er ist eine Lichtquelle.",
         "Er ist sehr heiß.",
         "Er spiegelt die Lampen der Städte."
-      ],
-      "tip": "Der Mond leuchtet nicht selbst. Er wirft nur das Sonnenlicht zurück."
+      ]
     },
     {
       "topic": "licht",
@@ -110,8 +108,7 @@
         "Papier verschluckt das ganze Licht.",
         "Papier ist durchsichtig.",
         "Papier ist zu dünn."
-      ],
-      "tip": "Papier ist rau. Jede kleine Unebenheit wirft das Licht in eine andere Richtung."
+      ]
     },
     {
       "topic": "licht",
@@ -155,8 +152,7 @@
         "Er wird kleiner.",
         "Er bleibt gleich groß.",
         "Er verschwindet."
-      ],
-      "tip": "Je näher der Körper an der Lampe ist, desto mehr Licht hält er ab – der Schatten wird größer."
+      ]
     },
     {
       "topic": "licht",
@@ -167,8 +163,7 @@
         "im Halbschatten",
         "neben dem Schatten",
         "nirgends"
-      ],
-      "tip": "Im Kernschatten kommt von keiner Lampe Licht an, im Halbschatten nur von einer."
+      ]
     },
     {
       "topic": "licht",
@@ -190,8 +185,7 @@
         "Im Wasser ist Licht schneller.",
         "Wasser ist kälter als Luft.",
         "Das Lot zieht das Licht an."
-      ],
-      "tip": "Wie beim Bollerwagen im Sand: Die Seite, die zuerst langsamer wird, lässt ihn abdrehen."
+      ]
     },
     {
       "topic": "licht",
@@ -213,8 +207,7 @@
         "Wasser verschluckt das Licht.",
         "Der Boden spiegelt.",
         "Das Wasser ist trüb."
-      ],
-      "tip": "Dein Auge denkt, das Licht kommt geradeaus – darum sieht es den Boden höher."
+      ]
     },
     {
       "topic": "licht",
@@ -245,8 +238,7 @@
         "hin und her",
         "im Kreis",
         "geradeaus"
-      ],
-      "tip": "Die Schaukel dreht keinen ganzen Kreis, sie kommt immer wieder zurück."
+      ]
     },
     {
       "topic": "bewegung",
@@ -344,8 +336,7 @@
         "nur die Zeit, in der man fährt",
         "nur die schnellste Stelle",
         "nur der Anfang"
-      ],
-      "tip": "Die Uhr läuft in der Pause weiter."
+      ]
     },
     {
       "topic": "bewegung",
@@ -410,8 +401,7 @@
         "30 Kilometer mal Stunde",
         "30 Stunden pro Kilometer",
         "30 Kilometer-Stunden"
-      ],
-      "tip": "km/h heißt: so viele Kilometer in einer Stunde."
+      ]
     },
     {
       "topic": "bewegung",
@@ -521,8 +511,7 @@
         "1 kg Eisen",
         "1 kg Federn",
         "Das kann man nicht sagen."
-      ],
-      "tip": "Beide haben die Masse 1 kg. Eisen braucht nur viel weniger Platz."
+      ]
     },
     {
       "topic": "dichte",
@@ -577,8 +566,7 @@
         "Schwere Dinge schwimmen immer.",
         "Baumstämme sind innen hohl.",
         "Wasser trägt alles, was groß ist."
-      ],
-      "tip": "Ob etwas schwimmt, hängt nicht vom Gewicht ab, sondern von der Dichte."
+      ]
     },
     {
       "topic": "dichte",
@@ -589,8 +577,7 @@
         "Sie wird halb so groß.",
         "Sie wird doppelt so groß.",
         "Sie wird null."
-      ],
-      "tip": "Masse und Volumen werden beide halbiert. 1 cm³ Eisen wiegt immer gleich viel."
+      ]
     },
     {
       "topic": "dichte",
@@ -623,8 +610,7 @@
         "die Eisenkugel",
         "beide gleich groß",
         "Das kann man nicht sagen."
-      ],
-      "tip": "Holz hat eine kleinere Dichte. Für die gleiche Masse braucht es mehr Platz."
+      ]
     },
     {
       "topic": "temperatur",
@@ -711,8 +697,7 @@
         "Nein, sie stehen still.",
         "Nur im Sommer.",
         "Steine haben keine Teilchen."
-      ],
-      "tip": "Die Teilchen bewegen sich immer – auch im Eis zittern sie hin und her."
+      ]
     },
     {
       "topic": "temperatur",
@@ -777,8 +762,7 @@
         "Sie werden größer.",
         "Es kommen neue Teilchen dazu.",
         "Sie werden schwerer."
-      ],
-      "tip": "Die Teilchen selbst bleiben gleich groß – nur die Abstände wachsen."
+      ]
     },
     {
       "topic": "temperatur",
@@ -789,8 +773,7 @@
         "Wasserdampf",
         "Rauch",
         "warme Luft"
-      ],
-      "tip": "Echter Wasserdampf ist unsichtbar. Den Nebel sieht man, weil der Dampf an der Luft wieder zu Tröpfchen wird."
+      ]
     },
     {
       "topic": "temperatur",
@@ -977,8 +960,7 @@
         "Die andere leuchtet weiter.",
         "Die andere leuchtet heller.",
         "Nichts."
-      ],
-      "tip": "Hintereinander gibt es nur einen Weg. Ist er unterbrochen, fließt nirgends mehr Strom."
+      ]
     },
     {
       "topic": "strom",
@@ -1011,8 +993,7 @@
         "Der Stecker rostet.",
         "Wasser ist ein Isolator.",
         "Die Hände werden kalt."
-      ],
-      "tip": "Leitungswasser leitet Strom – der Strom könnte durch deinen Körper fließen."
+      ]
     },
     {
       "topic": "strom",

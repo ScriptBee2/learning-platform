@@ -10,8 +10,7 @@
         "Metallbindung"
       ],
       "a": 0,
-      "fixed": true,
-      "tip": "Metall + Nichtmetall"
+      "fixed": true
     },
     {
       "topic": "welche",
@@ -90,8 +89,7 @@
         "Negativ",
         "Gar nicht"
       ],
-      "fixed": true,
-      "tip": "Elektronen sind negativ."
+      "fixed": true
     },
     {
       "topic": "ion",
@@ -317,8 +315,7 @@
         "Ionenbindung",
         "Metallbindung"
       ],
-      "fixed": true,
-      "tip": "ΔEN = 0,9"
+      "fixed": true
     },
     {
       "topic": "welche",

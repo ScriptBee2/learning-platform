@@ -122,8 +122,6 @@ export function createQuiz(data, ctx) {
       btn.firstElementChild.innerHTML = html(answer.text);
       return btn;
     }));
-    if (frage.tip) blatt.querySelector(".qz-tip").innerHTML = html(frage.tip);
-    else blatt.querySelectorAll(".qz-tipbtn, .qz-tip").forEach(el => el.remove());
     const weiterText = index + 1 < set.length ? t("common.next") : t("quiz.result");
     blatt.querySelector(".qz-next").textContent = weiterText;
     body.replaceChildren(blatt);
@@ -145,8 +143,6 @@ export function createQuiz(data, ctx) {
     opts.forEach(btn => btn !== right && btn !== chosen && btn.classList.add("qz-opt--dim"));
     results.push(ok);
     renderDots();
-    const tipBtn = body.querySelector(".qz-tipbtn");
-    if (tipBtn) { tipBtn.hidden = true; body.querySelector(".qz-tip").hidden = true; }
     if (ok) timer = setTimeout(next, HANDY.matches ? AUTO_NEXT_HANDY_MS : AUTO_NEXT_MS);
     else {
       const nextBtn = body.querySelector(".qz-next");
@@ -180,13 +176,7 @@ export function createQuiz(data, ctx) {
   }
 
   // Alle Knöpfe im Fenster über data-action (die Stufen-Karten verdrahtet bindStart)
-  function tippUmschalten(tipBtn) {
-    const tip = body.querySelector(".qz-tip");
-    tip.hidden = !tip.hidden;
-    tipBtn.setAttribute("aria-expanded", String(!tip.hidden));
-    if (HANDY.matches && !tip.hidden) tip.scrollIntoView({ block: "nearest" });
-  }
-  const AKTIONEN = { close, nochmal: showIntro, weiter: next, tipp: tippUmschalten, antwort: answer };
+  const AKTIONEN = { close, nochmal: showIntro, weiter: next, antwort: answer };
   overlay.addEventListener("click", event => {
     const knopf = event.target.closest("[data-action]");
     if (knopf && overlay.contains(knopf)) AKTIONEN[knopf.dataset.action](knopf);
