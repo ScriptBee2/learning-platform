@@ -4,11 +4,35 @@ import { chemieWerkzeug, prepareChemie } from "../chemie/zeichnen.js";
 // Schalenmodell: Die Elektronen warten oben in einer Reihe und wandern Schale für Schale ins Atom.
 const NA = { sym: "Na", tone: "rose", z: 11, shells: [2, 8, 1] };
 const CL = { sym: "Cl", tone: "green", z: 17, shells: [2, 8, 7] };
-const POOL_Y = 34, ATOM_Y = 188;
+// Ein Maßblatt je Bühne: PC quer (600 × 340), Handy hoch (260 × 270), wie bei Licht-Schatten.
+// Das Atom bleibt gleich groß; auf dem Handy rücken die wartenden Elektronen enger zusammen.
+const PC = {
+  cx: 300, poolY: 34, atomY: 188, gapNa: 24, gapCl: 22,
+  intro: { tile: [255, 40], number: 158, poolY: 220, gap: 30, count: 262 },
+  pair: { x: [160, 440], y: 130, lines: [266, 290], split: false }
+};
+const HANDY = {
+  viewBox: "0 0 260 270",
+  cx: 130, poolY: 30, atomY: 150, gapNa: 18, gapCl: 14,
+  intro: { tile: [84, 12], number: 132, poolY: 170, gap: 20, count: 212 },
+  // zwei Atome nebeneinander, die Sätze darunter zweizeilig (nach dem „→“)
+  pair: { x: [66, 194], y: 88, lines: [214, 246], split: true }
+};
+let M = PC;   // aktuelles Maßblatt, gesetzt von szenen()
 
 function poolRow(D, n, gap) {
-  const x0 = 300 - (n - 1) * gap / 2;
-  return Array.from({ length: n }, (_, k) => D.el("circle", { cx: x0 + k * gap, cy: POOL_Y, r: 5, class: "e" }));
+  const x0 = M.cx - (n - 1) * gap / 2;
+  return Array.from({ length: n }, (_, k) => D.el("circle", { cx: x0 + k * gap, cy: M.poolY, r: 5, class: "e" }));
+}
+
+// Satz unter dem Atom; auf dem Handy nach dem „→“ umbrochen
+function satz(D, text, attrs) {
+  const node = D.txt(M.pair.split ? "" : text, attrs);
+  if (M.pair.split) {
+    const cut = text.indexOf("→"), lines = cut < 0 ? [text] : [text.slice(0, cut + 1).trim(), text.slice(cut + 1).trim()];
+    lines.forEach((line, n) => { D.el("tspan", { x: attrs.x, dy: n ? "1.15em" : 0 }, node).textContent = line; });
+  }
+  return node;
 }
 
 function makeAtom(D, a, x, y, label) {
@@ -19,7 +43,7 @@ const belegung = (shells, upto) => shells.slice(0, upto).join(" · ");
 
 // Bild bis vor Schale i: innere Schalen fertig, Rest wartet oben
 function before(D, a, i) {
-  const A = makeAtom(D, a, 300, ATOM_Y);
+  const A = makeAtom(D, a, M.cx, M.atomY);
   A.sym.setAttribute("opacity", 1);
   A.core.setAttribute("transform", "scale(1)");
   for (let k = 0; k < i; k++) {
@@ -28,7 +52,7 @@ function before(D, a, i) {
   }
   if (i > 0) A.setCount(belegung(a.shells, i));
   const rest = a.shells.slice(i).reduce((s, n) => s + n, 0);
-  return { A, pool: poolRow(D, rest, 24) };
+  return { A, pool: poolRow(D, rest, M.gapNa) };
 }
 
 async function fly(D, A, from, target, ms) {
@@ -54,14 +78,15 @@ async function fill(D, A, pool, i, ms) {
 const SCENES = [
   {
     run: async function (D) {
-      const tile = D.el("g", { class: "pt on", "data-cat": "alkali", transform: "translate(255 40) scale(1.9)" });
+      const I = M.intro;
+      const tile = D.el("g", { class: "pt on", "data-cat": "alkali", transform: "translate(" + I.tile[0] + " " + I.tile[1] + ") scale(1.9)" });
       D.el("rect", { width: 48, height: 48, rx: 7 }, tile);
       D.txt("11", { x: 10, y: 10, class: "pt-label" }, tile);
       D.txt("Na", { x: 24, y: 27, class: "pt-sym pt-sym--lg" }, tile);
-      await D.fadeIn(D.txt(D.t("atomicNumber", { n: 11 }), { class: "note", x: 300, y: 158, opacity: 0 }));
+      await D.fadeIn(D.txt(D.t("atomicNumber", { n: 11 }), { class: "note", x: M.cx, y: I.number, opacity: 0 }));
       await D.wait(400);
-      const pool = poolRow(D, 11, 30).map(e => { e.setAttribute("cy", 220); e.setAttribute("r", 0); return e; });
-      const count = D.txt("", { class: "note", x: 300, y: 262 });
+      const pool = poolRow(D, 11, I.gap).map(e => { e.setAttribute("cy", I.poolY); e.setAttribute("r", 0); return e; });
+      const count = D.txt("", { class: "note", x: M.cx, y: I.count });
       for (let k = 0; k < pool.length; k++) {
         D.popElectron(pool[k]);
         count.textContent = D.t("electrons", { n: k + 1 });
@@ -101,8 +126,8 @@ const SCENES = [
   },
   {
     run: async function (D) {
-      const A = makeAtom(D, CL, 300, ATOM_Y);
-      const pool = poolRow(D, 17, 22);
+      const A = makeAtom(D, CL, M.cx, M.atomY);
+      const pool = poolRow(D, 17, M.gapCl);
       await D.popCore(A);
       for (let i = 0; i < 3; i++) {
         await fill(D, A, pool, i, 260);
@@ -114,8 +139,9 @@ const SCENES = [
   },
   {
     run: async function (D) {
-      const atoms = [[NA, 160, "I"], [CL, 440, "VII"]].map(([a, x, group]) => {
-        const A = makeAtom(D, a, x, 130, a.sym);
+      const P = M.pair;
+      const atoms = [[NA, P.x[0], "I"], [CL, P.x[1], "VII"]].map(([a, x, group]) => {
+        const A = makeAtom(D, a, x, P.y, a.sym);
         D.showAll(A);
         D.markOuter(A, 2);
         A.setCount(belegung(a.shells, 3), true);
@@ -123,17 +149,21 @@ const SCENES = [
       });
       await D.wait(500);
       for (const { A, a, group } of atoms) {
-        await D.fadeIn(D.txt(D.t("periodShells", { n: 3 }), { class: "note small", x: A.x, y: 266, opacity: 0 }));
-        await D.fadeIn(D.txt(D.t("mainGroupOuter", { group, n: a.shells[2] }), { class: "note small", x: A.x, y: 290, opacity: 0 }));
+        await D.fadeIn(satz(D, D.t("periodShells", { n: 3 }), { class: "note small", x: A.x, y: P.lines[0], opacity: 0 }));
+        await D.fadeIn(satz(D, D.t("mainGroupOuter", { group, n: a.shells[2] }), { class: "note small", x: A.x, y: P.lines[1], opacity: 0 }));
       }
       D.cheer();
     }
   }
 ];
 
+// dieselben Szenen mit dem Maßblatt der Bühne
+const szenen = blatt => SCENES.map(scene => ({ run: D => { M = blatt; return scene.run(D); } }));
+
 register("schalenmodell", {
   accent: "cyan",
   werkzeug: chemieWerkzeug,
   prepare: prepareChemie,
-  scenes: SCENES
+  scenes: szenen(PC),
+  handy: { viewBox: HANDY.viewBox, scenes: szenen(HANDY) }
 });
