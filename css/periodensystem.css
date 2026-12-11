@@ -404,7 +404,7 @@
   .bondbar__go { min-width: 88px; min-height: 48px; }
   .element--selected { transform: none; outline-width: 4px; }
   body:has(> .bondbar:not([hidden])) .ptable-wrap { padding-bottom: 64px; }
-  body:has(> #bondOverlay:not([hidden])) .bondbar { display: none; }   /* der Film ist eine eigene Ansicht */
+  body:has(> .overlay:not([hidden]) > .bondfilm) .bondbar { display: none; }   /* der Film ist eine eigene Ansicht */
   body:has(> .bondbar:not([hidden])) .ps-hinweis { display: none; }
   body:has(> .bondbar:not([hidden])) :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline) { display: none; }
 

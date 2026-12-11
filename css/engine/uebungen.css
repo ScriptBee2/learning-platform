@@ -133,11 +133,7 @@
 
   /* Unten runde Knöpfe mit schlichten Winkeln: ‹ links, Punkte in der Mitte, › rechts; im letzten Schritt ✓ */
   .ueb-loesung .expl-nav { padding-top: var(--sp-3); border-top: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: nowrap; }
-  .ueb-loesung .expl-nav .btn {
-    --ico: var(--ico-zurueck);
-    position: relative; flex: none; display: grid; place-items: center; width: 56px; height: 56px; min-height: 0; padding: 0; border-radius: 50%; font-size: 0;
-  }
-  .ueb-loesung .expl-nav .btn::after { content: ""; position: absolute; inset: 0; margin: auto; width: 26px; height: 26px; background: currentColor; mask: var(--ico) center / contain no-repeat; }
+  .ueb-loesung .expl-nav .btn { --ico: var(--ico-zurueck); }   /* Form: runder Knopf in css/lernfenster.css */
   .ueb-loesung .expl-nav .btn--primary {
     --ico: var(--ico-weiter);
     border: 0; background: var(--accent); color: var(--on-accent);
@@ -161,5 +157,5 @@
   .ueb-loesung .expl-narrator { --erzaehler: 40px; }
   .ueb-loesung .expl-card { padding-top: var(--sp-2); }
   .ueb-loesung .expl-nav { padding-top: var(--sp-2); }
-  .ueb-loesung .expl-nav .btn { width: 48px; height: 48px; }
+  .ueb-loesung .expl-nav .btn { --rund: 48px; }
 }

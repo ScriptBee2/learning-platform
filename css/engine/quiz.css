@@ -114,7 +114,7 @@
   .qz-rueck__titel { font-size: 1.05rem; font-weight: 800; }
   .qz-rueck__text { grid-column: 1; font-size: 0.95rem; line-height: 1.35; }
   .qz-rueck__text .katex { font-size: 1.1em; }
-  .qz-rueck .lern-rund { --rund: 52px; grid-column: 2; grid-row: 1 / span 2; }
+  .qz-rueck .lern-rund { --rund: 52px; --rund-symbol: 24px; grid-column: 2; grid-row: 1 / span 2; }
   .qz-rueck--ok { --rueck-farbe: var(--success); }
   .qz-rueck--ok .qz-rueck__titel { color: var(--success-text); }
   .qz-rueck--no { --rueck-farbe: var(--danger); }

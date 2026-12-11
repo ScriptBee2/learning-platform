@@ -73,20 +73,26 @@
   .wahl:hover:not(:disabled) { transform: none; box-shadow: none; border-color: var(--line-control); }   /* kein Hover auf dem Handy */
 }
 
-/* Runder Knopf mit Symbol (Handy): Quiz-Rückmeldung „Weiter“, Lösungsweg der Übungen ‹ › ✓.
-   Das Symbol ist eine Maske in Textfarbe; --ico wählt es, --rund die Größe. */
+/* Runder Knopf mit Symbol (Handy): .lern-rund (Quiz-Rückmeldung „Weiter“) und die Knöpfe im Lösungsweg der Übungen
+   ‹ › ✓ (dort am PC normale Pfeil-Knöpfe). Das Symbol ist eine Maske in Textfarbe; --ico wählt es, --rund die Größe,
+   --rund-symbol die Größe des Symbols. Farben setzt jeder Knopf selbst. */
 :root {
   --ico-zurueck: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E");
   --ico-weiter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E");
   --ico-fertig: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
 }
-.lern-rund {
-  --ico: var(--ico-weiter); --rund: 56px;
-  position: relative; flex: none; display: grid; place-items: center; width: var(--rund); height: var(--rund); padding: 0;
-  border: 0; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 0;
+@media (max-width: 600px) {
+  .lern-rund, .ueb-loesung .expl-nav .btn {
+    position: relative; flex: none; display: grid; place-items: center; width: var(--rund, 56px); height: var(--rund, 56px); min-height: 0; padding: 0;
+    border-radius: 50%; font-size: 0;
+  }
+  .lern-rund::after, .ueb-loesung .expl-nav .btn::after {
+    content: ""; position: absolute; inset: 0; margin: auto; width: var(--rund-symbol, 26px); height: var(--rund-symbol, 26px);
+    background: currentColor; mask: var(--ico) center / contain no-repeat;
+  }
+  .lern-rund { --ico: var(--ico-weiter); border: 0; background: var(--accent); color: var(--on-accent); }
+  .lern-rund:focus:not(:focus-visible) { outline: none; }
 }
-.lern-rund::after { content: ""; position: absolute; inset: 0; margin: auto; width: calc(var(--rund) * 0.46); height: calc(var(--rund) * 0.46); background: currentColor; mask: var(--ico) center / contain no-repeat; }
-.lern-rund:focus:not(:focus-visible) { outline: none; }
 
 /* Laufende Runde auf dem Handy (js/core/lernrunde.js): Titelzeile mit Stufe, Beenden neben dem Fortschritt,
    Rückfrage von unten, große Knöpfe. Am PC gibt es das alles nicht. */
