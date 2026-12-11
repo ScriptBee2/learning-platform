@@ -289,16 +289,17 @@ export function createLab(svg, timers) {
       setup() {
         stageDefs();
         el("rect", { x: 0, y: 0, width: 600, height: 300, fill: "#e9e1d3" }, lBoard);
-        el("rect", { x: 96, y: 8, width: 408, height: 292, rx: 18, fill: F.schiefer50, stroke: F.schiefer300, "stroke-width": 3 }, lBoard);
-        el("rect", { x: 118, y: 28, width: 364, height: 272, rx: 8, fill: "url(#lab-gFreezer)", stroke: "#b6c8d6", "stroke-width": 2 }, lBoard);
-        el("path", { d: "M118 44 q 20 8 40 0 t 40 2 t 40 -2 t 40 3 t 40 -3 t 40 2 t 40 -1 t 40 1 t 44 -2 L482 28 L118 28 Z", fill: F.weiss, opacity: 0.9 }, lBoard);
-        el("path", { d: "M118 28 L118 300 L130 300 q 6 -30 0 -60 t 2 -70 t -2 -80 t 0 -62 Z", fill: F.weiss, opacity: 0.8 }, lBoard);
-        el("path", { d: "M482 28 L482 300 L470 300 q -6 -40 0 -80 t -2 -70 t 2 -60 t 0 -62 Z", fill: F.weiss, opacity: 0.8 }, lBoard);
-        [[160, 90, 9], [440, 120, 7], [215, 242, 7], [425, 230, 10], [150, 150, 5]].forEach(([x, y, r]) => snowflake(x, y, r, lBoard));
-        el("rect", { x: 386, y: 54, width: 78, height: 30, rx: 7, fill: F.schiefer800, stroke: F.schiefer900, "stroke-width": 2 }, lBoard);
-        txt("−18 °C", { x: 425, y: 74.5, "text-anchor": "middle", "font-size": 16, "font-weight": 800, fill: "#67e8f9" }, lBoard);
-        el("rect", { x: 122, y: 262, width: 356, height: 5, rx: 2.5, fill: F.schiefer400 }, lBoard);
-        for (let k = 0; k < 12; k++) el("line", { x1: 134 + k * 30, y1: 267, x2: 134 + k * 30, y2: 300, stroke: "#b6c3cf", "stroke-width": 2.5 }, lBoard);
+        // Gefrierfach über die ganze Bühne wie die anderen Versuche (Wand bis an den Rand), Flasche in der Mitte
+        el("rect", { x: 4, y: 8, width: 592, height: 292, rx: 18, fill: F.schiefer50, stroke: F.schiefer300, "stroke-width": 3 }, lBoard);
+        el("rect", { x: 26, y: 28, width: 548, height: 272, rx: 8, fill: "url(#lab-gFreezer)", stroke: "#b6c8d6", "stroke-width": 2 }, lBoard);
+        el("path", { d: "M26 44 q 20 8 40 0 t 40 2 t 40 -2 t 40 3 t 40 -3 t 40 2 t 40 -1 t 40 1 t 40 -2 t 40 2 t 40 -1 t 40 1 t 40 -2 t 28 1 L574 28 L26 28 Z", fill: F.weiss, opacity: 0.9 }, lBoard);
+        el("path", { d: "M26 28 L26 300 L38 300 q 6 -30 0 -60 t 2 -70 t -2 -80 t 0 -62 Z", fill: F.weiss, opacity: 0.8 }, lBoard);
+        el("path", { d: "M574 28 L574 300 L562 300 q -6 -40 0 -80 t -2 -70 t 2 -60 t 0 -62 Z", fill: F.weiss, opacity: 0.8 }, lBoard);
+        [[80, 90, 9], [190, 150, 6], [400, 130, 7], [530, 150, 6], [120, 238, 7], [460, 232, 10], [70, 170, 5], [540, 236, 6]].forEach(([x, y, r]) => snowflake(x, y, r, lBoard));
+        el("rect", { x: 476, y: 54, width: 78, height: 30, rx: 7, fill: F.schiefer800, stroke: F.schiefer900, "stroke-width": 2 }, lBoard);
+        txt("−18 °C", { x: 515, y: 74.5, "text-anchor": "middle", "font-size": 16, "font-weight": 800, fill: "#67e8f9" }, lBoard);
+        el("rect", { x: 30, y: 262, width: 540, height: 5, rx: 2.5, fill: F.schiefer400 }, lBoard);
+        for (let k = 0; k < 18; k++) el("line", { x1: 45 + k * 30, y1: 267, x2: 45 + k * 30, y2: 300, stroke: "#b6c3cf", "stroke-width": 2.5 }, lBoard);
         const bottle = "M287 86 L287 112 C287 126, 262 132, 262 150 L262 252 Q262 260 270 260 L330 260 Q338 260 338 252 L338 150 C338 132, 313 126, 313 112 L313 86 Z";
         el("clipPath", { id: "lab-cBottle" }, lBoard).appendChild(document.createElementNS(NS, "path")).setAttribute("d", bottle);
         shadow(300, 262, 44);
