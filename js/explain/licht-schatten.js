@@ -8,7 +8,7 @@ const PC = {
   wallX: 540, top: 20, bottom: 320, mid: 170, lampX: 80,
   rays: { fan: [-18, 18, 4.5], ball: [-18, 18, 3] },
   ball: { x: 300, r: 35 }, ballTo: 220,
-  twoLamps: { dy: 30, wallX: 540, ball: { x: 330, r: 40 }, up: [-14, 20, 4], down: [-20, 14, 4] },
+  twoLamps: { dy: 30, ball: { x: 330, r: 40 }, up: [-14, 20, 4], down: [-20, 14, 4] },
   shadowLabel: { x: -50, cls: "note" }, bigLabel: { x: -70, cls: "note" },
   halfLabel: { x: -56, cls: "note small", core: "note" },
   sum: (D, mid) => [[D.t("sumLight"), 120, mid + 5], ["+", 215, mid + 5], [D.t("sumBody"), 310, mid + 5], ["=", 400, mid + 5], [D.t("shadow"), 480, mid + 5]]
@@ -18,11 +18,12 @@ const HANDY = {
   wallX: 220, top: 16, bottom: 226, mid: 121, lampX: 34,
   rays: { fan: [-28, 28, 8], ball: [-28, 28, 7] },   // weniger Strahlen als am PC, sonst wird es auf der kleinen Bühne ein Brei
   ball: { x: 120, r: 24 }, ballTo: 96,
-  // zwei Lampen: Wand weiter links, die Namen der Schatten stehen rechts neben ihr
-  twoLamps: { dy: 24, wallX: 140, ball: { x: 92, r: 15 }, up: [-36, 48, 12], down: [-48, 36, 12] },
+  // zwei Lampen: der Ball muss so groß sein, dass ein Kernschatten bleibt – dann ist vor der Wand kein Platz
+  // für die Namen; sie stehen als Legende unter dem Bild (links neben „Wand“)
+  twoLamps: { dy: 24, ball: { x: 130, r: 22 }, up: [-22, 33, 11], down: [-33, 22, 11], legende: { y: 244, x: [8, 116] } },
   // Beschriftungen enden vor der Wand; „großer Schatten“ zweizeilig
   shadowLabel: { x: -6, cls: "note small text-end" }, bigLabel: { x: -6, cls: "note small text-end", zweizeilig: true },
-  halfLabel: { x: 30, cls: "note small text-start", core: "note small text-start" },
+
   sum: (D, mid) => [[D.t("sumLight"), 130, mid - 40], ["+ " + D.t("sumBody"), 130, mid + 5], ["= " + D.t("shadow"), 130, mid + 50]]
 };
 
@@ -101,25 +102,35 @@ function szenen(M) {
       // zwei Lampen: Kern- und Halbschatten
       run: async function (D) {
         const T = M.twoLamps;
-        D.wall(T.wallX, M.top, M.bottom, D.t("wall"));
+        D.wall(M.wallX, M.top, M.bottom, D.t("wall"));
         const l1 = D.lamp(M.lampX, M.mid - T.dy), l2 = D.lamp(M.lampX, M.mid + T.dy);
         const ball = { x: T.ball.x, y: M.mid, r: T.ball.r };
-        D.rays(l1, ...T.up, T.wallX, [ball], 900);
-        D.rays(l2, ...T.down, T.wallX, [ball], 900);
-        const s1 = D.shadowSpan(l1, ball, T.wallX), s2 = D.shadowSpan(l2, ball, T.wallX);
+        D.rays(l1, ...T.up, M.wallX, [ball], 900);
+        D.rays(l2, ...T.down, M.wallX, [ball], 900);
+        const s1 = D.shadowSpan(l1, ball, M.wallX), s2 = D.shadowSpan(l2, ball, M.wallX);
         const outer = [Math.min(s1[0], s2[0]), Math.max(s1[1], s2[1])], core = [Math.max(s1[0], s2[0]), Math.min(s1[1], s2[1])];
-        const half = D.shade(T.wallX, outer, "half"), dark = D.shade(T.wallX, core, "core");
+        const half = D.shade(M.wallX, outer, "half"), dark = D.shade(M.wallX, core, "core");
         D.ball(ball.x, ball.y, ball.r, D.t("ball"));
         half.setAttribute("opacity", 0); dark.setAttribute("opacity", 0);
         await D.wait(900);
         D.fadeIn(half, 600); await D.fadeIn(dark, 600);
-        const x = T.wallX + M.halfLabel.x;
-        const labels = [
-          label(D, D.t("halfShadow"), x, outer[0] + 14, M.halfLabel.cls),
-          label(D, D.t("coreShadow"), x, M.mid + 5, M.halfLabel.core),
-          label(D, D.t("halfShadow"), x, outer[1] - 4, M.halfLabel.cls)
-        ];
-        for (const lbl of labels) await D.fadeIn(lbl, 350);
+        if (T.legende) {
+          // Kästchen in der Farbe des Schattens + Name, nebeneinander unter dem Bild
+          for (const [k, [art, name]] of [["core", D.t("coreShadow")], ["half", D.t("halfShadow")]].entries()) {
+            const g = D.el("g", { opacity: 0 }), x = T.legende.x[k];
+            D.el("rect", { x, y: T.legende.y - 11, width: 12, height: 12, class: "shadow shadow--" + art }, g);
+            D.txt(name, { class: "note small text-start", x: x + 17, y: T.legende.y }, g);
+            await D.fadeIn(g, 350);
+          }
+        } else {
+          const x = M.wallX + M.halfLabel.x;
+          const labels = [
+            label(D, D.t("halfShadow"), x, outer[0] + 14, M.halfLabel.cls),
+            label(D, D.t("coreShadow"), x, M.mid + 5, M.halfLabel.core),
+            label(D, D.t("halfShadow"), x, outer[1] - 4, M.halfLabel.cls)
+          ];
+          for (const lbl of labels) await D.fadeIn(lbl, 350);
+        }
       }
     },
     {
