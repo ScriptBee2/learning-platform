@@ -14,7 +14,7 @@ import { startSchirm, bindStart, LEVELS } from "../core/start.js";
 import { vorlage, refs, LUECKE, textMitLuecke } from "../core/vorlagen.js";
 import { shuffle } from "../core/random.js";
 
-export const PANEL = { title: "quiz.title", icon: "quiz", accent: "purple", rank: 3 };
+export const PANEL = { key: "quiz", title: "quiz.title", icon: "quiz", accent: "purple", rank: 3 };
 export const VORLAGEN = ["kern", "quiz"];
 
 const SET_SIZE = 10;

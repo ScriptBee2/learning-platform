@@ -108,6 +108,9 @@
   --shadow-inset: inset 0 2px 14px rgba(0, 0, 0, 0.08);
   --shadow-sheet:   0 1px 2px rgba(0, 0, 0, 0.10);   /* Blätter im Post-it-Stapel */
   --shadow-postit:  0 1px 1px rgba(0, 0, 0, 0.06), 0 12px 12px -10px rgba(0, 0, 0, 0.28);   /* Post-it, unten leicht gewölbt */
+  --shadow-strip:   0 1px 1px rgba(0, 0, 0, 0.06), 0 8px 8px -8px rgba(0, 0, 0, 0.28);    /* Zettel-Streifen (Kapitel auf dem Handy) */
+  --shadow-tab-ruhig: 0 -2px 6px rgba(0, 0, 0, 0.06);   /* Karteikarte im Stapel (Handy, ohne Herausziehen) */
+  --shadow-leiste:  0 -4px 14px rgba(0, 0, 0, 0.06);   /* untere Leiste auf dem Handy */
   --shadow-paper:   0 2px 3px rgba(0, 0, 0, 0.08), 0 12px 18px -10px rgba(0, 0, 0, 0.3);    /* Blatt in Quiz und Übungen */
   --shadow-sidebar: -5px 0 16px rgba(0, 0, 0, 0.10);   /* Leiste liegt wie ein Blatt auf der Seite */
   --shadow-handle:  -5px 0 10px rgba(0, 0, 0, 0.08);   /* Griff der Leiste */

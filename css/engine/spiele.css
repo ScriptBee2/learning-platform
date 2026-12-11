@@ -5,6 +5,7 @@
 .spiel-choose { --fenster-breite: 560px; }
 .spiel-choose__head { text-align: center; margin: var(--sp-2) 0 var(--sp-8); }
 .spiel-choose__head h2 { margin: 0; }
+.spiel-choose__head .panel__icon { display: none; }   /* nur in der Handy-Ansicht, wie bei Quiz und Lernkarten */
 
 .spiel-grid {
   display: flex; justify-content: center; flex-wrap: wrap;
@@ -141,4 +142,26 @@
   .spiel-result__head { align-self: auto; }
   .spiel-result .spiel-mascot { --mascot-size: 80px; min-height: 80px; }
   .spiel-result .btn-row { flex-wrap: wrap; }
+}
+
+/* Handy: Spielauswahl als Ansicht der unteren Leiste – Überschrift oben am Rand, Spiele als breite Zettel untereinander */
+@media (max-width: 600px) {
+  .overlay--ansicht .spiel-choose { padding: var(--sp-5) var(--sp-4); }
+  .overlay--ansicht .spiel-choose__head { margin: 0; text-align: left; }
+  .overlay--ansicht .spiel-choose__head h2 {
+    display: flex; align-items: center; justify-content: flex-start; gap: var(--sp-2);
+    margin: 0 0 var(--sp-4); padding-bottom: var(--sp-2); border-bottom: 1px solid var(--border);
+    font-size: var(--fs-xl); line-height: 1.5; text-align: left;
+  }
+  .overlay--ansicht .spiel-choose__head .panel__icon { display: block; width: 1em; height: 1em; color: var(--accent-text); }
+  .overlay--ansicht .spiel-grid { flex-direction: column; flex-wrap: nowrap; gap: 20px; }
+  .overlay--ansicht .spiel-postit {
+    --kippen: -0.6deg;
+    flex-direction: row; justify-content: flex-start; gap: var(--sp-4); width: 100%; min-height: 84px; padding: 22px var(--sp-5) 10px; text-align: left;
+    transform: rotate(var(--kippen));
+  }
+  .overlay--ansicht .spiel-postit:nth-child(even) { --kippen: 0.6deg; }
+  .overlay--ansicht .spiel-postit:not(.spiel-postit--soon):hover { transform: rotate(var(--kippen)); box-shadow: var(--shadow-sm); }
+  .overlay--ansicht .spiel-postit::before { height: 10px; }
+  .overlay--ansicht .spiel-postit__icon { margin: 0; }
 }

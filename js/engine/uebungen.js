@@ -5,7 +5,7 @@ import { panel } from "../core/panel.js";
 import { startSchirm, bindStart, LEVELS } from "../core/start.js";
 import { vorlage } from "../core/vorlagen.js";
 
-export const PANEL = { title: "uebungen.title", icon: "stift", accent: "blue", rank: 2 };
+export const PANEL = { key: "uebungen", title: "uebungen.title", icon: "stift", accent: "blue", rank: 2 };
 export const VORLAGEN = ["kern", "uebungen"];
 
 const LEVEL_ACCENT = { easy: "blue", medium: "amber", hard: "red" };

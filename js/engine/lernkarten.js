@@ -2,7 +2,7 @@ import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/d
 import { panel } from "../core/panel.js";
 import { siteUrl } from "../core/site.js";
 
-export const PANEL = { title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
+export const PANEL = { key: "lernkarten", title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
 export const VORLAGEN = ["kern"];
 
 // Karteikasten im Seitenmenü (nur die Reiter, ohne Dialog): füllt box (ein leeres Element) mit Karten-Reitern und der Kastenfront.

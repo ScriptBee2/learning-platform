@@ -186,3 +186,27 @@
 .rk-legend { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-4); }
 .rk-leg { display: flex; align-items: center; gap: var(--sp-2); color: var(--text); }
 .rk-leg__dot { width: 14px; height: 14px; border-radius: 4px; background: var(--accent); }
+
+/* Anzahl und Pfeil am Kapitel gibt es nur auf dem Handy */
+.rule-section__anzahl, .rule-section__pfeil { display: none; }
+
+@media (max-width: 600px) {
+  .rule-card { min-height: 0; }   /* Lochkarten bleiben Lochkarten, nur ohne Mindesthöhe */
+
+  /* Kapitel: jedes ein breiter Zettel-Streifen; Antippen klappt die Lochkarten auf, der Streifen bleibt oben stehen */
+  .rule-section { scroll-margin-top: calc(var(--thema-kopf-h, 0px) + 8px); }
+  .rule-section + .rule-section { margin-top: 16px; }
+  .rule-section__head {
+    position: sticky; top: var(--thema-kopf-h, 0px); z-index: 2;
+    gap: var(--sp-3); min-height: 60px; margin: 0; padding: 18px var(--sp-4) 8px; border-radius: 2px; cursor: pointer; user-select: none;
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--accent) 42%, var(--paper)) 0 10px, transparent 10px), color-mix(in srgb, var(--accent) 26%, var(--paper));
+    box-shadow: var(--shadow-strip);
+  }
+  .rule-section__title { flex: 1; font-family: 'Kalam', cursive; font-weight: 700; font-size: 1.45rem; color: var(--ink); }
+  .rule-section__title::before { display: none; }
+  .rule-section__anzahl { display: block; font-size: var(--fs-sm); font-weight: 700; color: color-mix(in srgb, var(--ink) 55%, transparent); }
+  .rule-section__pfeil { display: block; width: 20px; height: 20px; color: color-mix(in srgb, var(--ink) 55%, transparent); transition: transform var(--t-fast); }
+  .rule-section.is-zu .rule-section__pfeil { transform: rotate(-90deg); }
+  .rule-section.is-zu .rule-grid { display: none; }
+  .rule-section:not(.is-zu) .rule-grid { margin-top: var(--sp-3); }
+}

@@ -48,3 +48,21 @@
 .level-card__bars i.on { background: var(--accent); }
 .level-card__name { display: block; font-weight: 700; font-size: var(--fs-md); color: var(--text-strong); }
 .level-card__desc { display: block; font-size: var(--fs-sm); color: var(--text-muted); }
+
+/* Handy: Startschirm als Ansicht der unteren Leiste (Übungen, Quiz). Überschrift oben am Rand wie bei „Lernkarten“,
+   kein Untertitel (das Thema steht schon im Kopf), leere Kopfzeile vor dem Start weg. */
+@media (max-width: 600px) {
+  .overlay--ansicht:has(> .lern-fenster) { padding: 0; }   /* sonst gilt der Abstand oben vom Lern-Fenster */
+  .overlay--ansicht .lern-fenster { --lf-rand: var(--sp-4); }
+  .overlay--ansicht .lern-fenster__kopf:not(:has(.qz-dots > *, .ueb-counter:not([hidden]))) { display: none; }
+  .overlay--ansicht .lern-fenster__inhalt { padding-top: var(--sp-5); }
+  .overlay--ansicht .start { text-align: left; animation: none; }
+  .overlay--ansicht .start__sub { display: none; }
+  .overlay--ansicht .start__title {
+    display: flex; align-items: center; justify-content: flex-start; gap: var(--sp-2);
+    margin: 0 0 var(--sp-4); padding-bottom: var(--sp-2); border-bottom: 1px solid var(--border);
+    font-size: var(--fs-xl); line-height: 1.5; text-align: left;
+  }
+  .overlay--ansicht .start__title .panel__icon { width: 1em; height: 1em; color: var(--accent-text); }
+  .wahl:hover:not(:disabled) { transform: none; box-shadow: none; border-color: var(--line-control); }   /* kein Hover auf dem Handy */
+}

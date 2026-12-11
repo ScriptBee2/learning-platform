@@ -9,15 +9,16 @@ import { ENGINES } from "../engine/registry.js";
 import { ladeVorlagen } from "../core/vorlagen.js";
 import { createMath } from "../core/math.js";
 import { showUnavailable } from "./messages.js";
+import { baueLeiste } from "./leiste.js";
 
 function renderShell(session, modul, fach, withSidebar) {
   const { t, text } = session;
   document.title = text(fach.titel) + " – " + text(modul.titel);
-  document.body.className = "page page--scroll" + (withSidebar ? " page--with-sidebar" : "");
+  document.body.className = "page page--scroll page--thema" + (withSidebar ? " page--with-sidebar" : "");
   document.body.innerHTML =
-    '<div class="nav-buttons"><a class="back" href="' + hubLink(fach, session) + '" aria-label="' + t("common.back") + '">' + backArrowSvg(t("common.backSign")) + '</a>' +
+    '<div class="thema-kopf"><div class="nav-buttons"><a class="back" href="' + hubLink(fach, session) + '" aria-label="' + t("common.back") + '">' + backArrowSvg(t("common.backSign")) + '</a>' +
     '<a class="home" href="' + startLink(session) + '" aria-label="' + t("common.home") + '">' + homeButtonSvg() + '</a></div>' +
-    '<header class="topbar"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1></header>" +
+    '<header class="topbar"><h1 class="topbar__title">' + escapeHtml(text(modul.seitentitel)) + "</h1></header></div>" +
     '<main class="container"></main>' +
     (withSidebar
       ? '<aside class="sidebar" id="sidebar">' +
@@ -50,7 +51,8 @@ export async function renderThema(session, modulId) {
   const vorlagen = modul.typen.flatMap(entry => ENGINES[entry.typ].VORLAGEN ?? []);
   const [content] = await Promise.all([loadModulContent(modul, lang), loadExplanations(modul.explain, lang), ladeVorlagen(vorlagen)]);
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
-  const slots = renderShell(session, modul, catalog.findFach(modul.fach), withSidebar);
+  const fach = catalog.findFach(modul.fach);
+  const slots = renderShell(session, modul, fach, withSidebar);
   if (withSidebar) initSidebar(document.getElementById("sidebar"), document.querySelector(".sidebar__toggle"));
   initExplainer(t, session.mascot, closeDialogs);
 
@@ -64,5 +66,6 @@ export async function renderThema(session, modulId) {
     const ctx = { t, text: session.text, modul, typ: entry, sections, math, mascot: session.mascot };
     mounted.push(ENGINES[entry.typ].mount(slots[entry.slot] ?? null, content[entry.typ], ctx));
   }
+  if (withSidebar) baueLeiste({ t, sidebar: document.getElementById("sidebar"), accent: fach.accent, schliesseFenster: closeDialogs });
   openFromHash();
 }

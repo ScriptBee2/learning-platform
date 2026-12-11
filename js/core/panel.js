@@ -4,6 +4,7 @@
 //   icon   Schlüssel in ICONS (Strich-Icon wie die Fach-Icons)
 //   accent feste Farbe des Bausteins (überall gleich), optional
 //   rank   Platz im Lernweg: 1 Lernkarten, 2 Übungen, 3 Quiz, 4 Spiele
+//   key    Name des Bausteins (data-baustein am Panel; auf dem Handy ein Eintrag der unteren Leiste)
 // Die Seite sortiert die Panels nach rank; im Katalog steht nur, welche Bausteine ein Modul hat.
 
 import { vorlage } from "./vorlagen.js";
@@ -16,6 +17,7 @@ export const ICONS = {
   stift: SVG + '<path d="M15.5 4.5l4 4L9 19H5v-4z"/><path d="M13 7l4 4"/></svg>',
   quiz: SVG + '<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.8" r=".7" ' + DOT + "/></svg>",
   wuerfel: SVG + '<rect x="4" y="4" width="16" height="16" rx="3.5"/><circle cx="8.5" cy="8.5" r="1" ' + DOT + '/><circle cx="12" cy="12" r="1" ' + DOT + '/><circle cx="15.5" cy="15.5" r="1" ' + DOT + "/></svg>",
+  lochkarte: SVG + '<path d="M5 4h11l3 3v13H5z"/><path d="M16 4v3h3"/><circle cx="8" cy="9" r=".9"/><circle cx="8" cy="13" r=".9"/><circle cx="8" cy="17" r=".9"/><path d="M11 10h5M11 14h5"/></svg>',
   bindung: SVG + '<circle cx="6.5" cy="12" r="3.5"/><circle cx="17.5" cy="12" r="3.5"/><path d="M10 11h4M10 13h4"/></svg>'
 };
 
@@ -24,6 +26,7 @@ export const ICONS = {
 export function panel(t, panel, inhalt) {
   const node = vorlage("panel");
   if (panel.accent) node.classList.add("accent-" + panel.accent);
+  if (panel.key) node.dataset.baustein = panel.key;
   const titel = node.querySelector(".panel__title");
   titel.textContent = t(panel.title);
   titel.insertAdjacentHTML("afterbegin", ICONS[panel.icon] ?? "");

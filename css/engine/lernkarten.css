@@ -78,6 +78,25 @@
 }
 .card-box__card:is(:hover, :focus-visible) { transform: translateY(-26px); --tab: color-mix(in srgb, var(--accent) 60%, var(--surface)); outline: none; }
 .card-box__card:is(:hover, :focus-visible)::before { box-shadow: var(--shadow-tab); }
+
+/* Handy, Ansicht „Lernkarten“ (untere Leiste): Überschrift links, Karteikarten wie am PC, aber ohne Kasten –
+   die Karten laufen unten einfach aus. Kein Herausziehen beim Antippen (kein Hover auf dem Handy). */
+@media (max-width: 600px) {
+  .panel[data-baustein="lernkarten"] .panel__title { justify-content: flex-start; margin: 0 0 var(--sp-4); font-size: var(--fs-xl); line-height: 1.5; text-align: left; }
+  .panel[data-baustein="lernkarten"] .card-box { --card-step: 56px; --karte-h: 220px; padding-top: 8px; }
+  .panel[data-baustein="lernkarten"] .card-box__front { display: none; }
+  .panel[data-baustein="lernkarten"] .card-box__cards {
+    height: calc((var(--n) - 1) * var(--card-step) + 150px); margin: 0; clip-path: none;
+    mask-image: linear-gradient(to bottom, #000 calc(100% - 110px), transparent);
+  }
+  .panel[data-baustein="lernkarten"] .card-box__card { height: var(--karte-h); margin-top: calc(var(--card-step) - var(--karte-h)); }
+  .panel[data-baustein="lernkarten"] .card-box__card:first-child { margin-top: 0; }
+  .panel[data-baustein="lernkarten"] .card-box__card::before { inset: 35px 0 0; box-shadow: var(--shadow-tab-ruhig); }
+  .panel[data-baustein="lernkarten"] .card-box__tab { height: 38px; padding: 7px 16px 0; font-size: 1.02rem; }
+  .panel[data-baustein="lernkarten"] .card-box__card:is(:hover, :focus-visible) { transform: none; --tab: color-mix(in srgb, var(--accent) 30%, var(--surface)); }
+  .panel[data-baustein="lernkarten"] .card-box__card:is(:hover, :focus-visible)::before { box-shadow: var(--shadow-tab-ruhig); }
+  .panel[data-baustein="lernkarten"] .card-box__card:is(:hover, :focus-visible) .card-box__peek { opacity: 0; }
+}
 .card-box__card:is(:hover, :focus-visible) .card-box__peek { opacity: 1; }
 .card-box__front {
   position: relative;

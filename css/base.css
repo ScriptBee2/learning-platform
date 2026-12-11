@@ -526,6 +526,24 @@ strong { color: var(--text-strong); font-weight: 700; }
   .bigcard__body { padding: var(--sp-4); }
   .overlay { padding: var(--sp-3); }
 
+  /* Lochkarte und Lernkarte geöffnet: ganzer Bildschirm wie bei Handy-Apps */
+  .overlay:has(> .bigcard) { padding: 0; align-items: stretch; }
+  .overlay > .bigcard { width: 100%; height: 100dvh; max-height: none; border-radius: 0; animation: none; }
+  .overlay > .bigcard .bigcard__title { padding-top: calc(var(--sp-4) + env(safe-area-inset-top)); }
+  .overlay > .bigcard .bigcard__body { padding: var(--sp-5) var(--sp-4) calc(var(--sp-6) + env(safe-area-inset-bottom)); }
+  .overlay > .bigcard .close { min-width: 44px; min-height: 44px; }
+
+  /* Fenster als Ansicht der unteren Leiste (Übungen, Quiz, Spielauswahl): zwischen Kopf und Leiste, ohne Rahmen */
+  .overlay--ansicht {
+    top: var(--thema-kopf-h); bottom: var(--leiste-h); z-index: var(--z-sidebar);
+    align-items: stretch; padding: 0; background: var(--bg); backdrop-filter: none;
+  }
+  .overlay--ansicht > .dialog {
+    width: 100%; height: 100%; max-height: none; border-radius: 0; border-top: 0; box-shadow: none; background: transparent; animation: none;
+  }
+  .overlay--ansicht > .dialog::before { display: none; }
+  .overlay--ansicht .close { display: none; }
+
   /* Maskottchen-Tipp immer unten rechts (links liegt der Daumen auf dem Inhalt), Blase öffnet nach links.
      Die Libs lesen --<figur>-tip-left/-bottom; --mascot-tip-unten hebt es über eine untere Leiste. */
   :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline) {

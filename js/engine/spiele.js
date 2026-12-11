@@ -6,10 +6,10 @@ import * as wortfangen from "../../spiele/wortfangen/wortfangen.js";
 import * as wortrennen from "../../spiele/wortrennen/wortrennen.js";
 import * as forscherlabor from "../../spiele/forscherlabor/forscherlabor.js";
 import * as sortierband from "../../spiele/sortierband/sortierband.js";
-import { panel } from "../core/panel.js";
+import { panel, ICONS } from "../core/panel.js";
 
 export const GAMES = { wortfangen, wortrennen, forscherlabor, sortierband };
-export const PANEL = { title: "spiele.panelTitle", icon: "wuerfel", accent: "green", rank: 4 };
+export const PANEL = { key: "spiele", title: "spiele.panelTitle", icon: "wuerfel", accent: "green", rank: 4 };
 export const VORLAGEN = ["kern"];
 
 function panelKnopf(t) {
@@ -32,7 +32,7 @@ function chooseHtml(t, spiele, isPlayable) {
   return '<div class="overlay" id="spielChoose" hidden>' +
     '<div class="dialog spiel-choose" role="dialog" aria-modal="true" aria-labelledby="spielChooseTitle">' +
       '<button type="button" class="close" id="spielChooseClose" aria-label="' + t("common.close") + '">&times;</button>' +
-      '<div class="spiel-choose__head"><h2 id="spielChooseTitle">' + t("spiele.chooseTitle") + "</h2></div>" +
+      '<div class="spiel-choose__head"><h2 id="spielChooseTitle">' + ICONS.wuerfel + t("spiele.chooseTitle") + "</h2></div>" +
       '<div class="spiel-grid">' + spiele.map(spiel => postitHtml(spiel, isPlayable(spiel), t)).join("") + "</div>" +
     "</div>" +
   "</div>";

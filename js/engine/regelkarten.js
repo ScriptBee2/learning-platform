@@ -4,6 +4,7 @@
 import { closeOnBackdrop, closeOnEscape } from "../core/dom.js";
 import { siteUrl } from "../core/site.js";
 import { vorlage } from "../core/vorlagen.js";
+import { HANDY } from "../core/handy.js";
 
 export const VORLAGEN = ["regelkarten"];
 
@@ -159,11 +160,13 @@ function textDetail(rule, t) {
 /* ============================================================
    Gemeinsam
 ============================================================ */
-function abschnitt(section, sectionIndex, isText, math) {
+function abschnitt(section, sectionIndex, isText, math, t) {
   const node = vorlage("rk-abschnitt");
   node.classList.add("accent-" + section.accent);
   node.id = section.id;
   node.querySelector(".rule-section__title").innerHTML = section.title;
+  const n = section.rules.length;
+  node.querySelector(".rule-section__anzahl").textContent = t(n === 1 ? "regelkarten.anzahl.eins" : "regelkarten.anzahl", { n });
   node.querySelector(".rule-grid").append(...section.rules.map((rule, ruleIndex) => {
     const karte = vorlage("rk-karte");
     karte.dataset.section = sectionIndex;
@@ -175,11 +178,48 @@ function abschnitt(section, sectionIndex, isText, math) {
   return node;
 }
 
+// Handy: jedes Kapitel ist ein Streifen, Antippen klappt seine Karten auf (zu Beginn alle zu: die Kapitel sind die Übersicht).
+// Am PC sind alle Kapitel offen; die Klasse is-zu wirkt nur im Handy-CSS, Knopf-Rolle und aria nur auf dem Handy.
+function kapitelAufklappbar(slot) {
+  const sections = [...slot.querySelectorAll(".rule-section")];
+  sections.forEach(section => section.classList.add("is-zu"));
+  const knopfRolle = () => sections.forEach(section => {
+    const head = section.querySelector(".rule-section__head");
+    if (HANDY.matches) {
+      head.setAttribute("role", "button");
+      head.tabIndex = 0;
+      head.setAttribute("aria-expanded", String(!section.classList.contains("is-zu")));
+    } else {
+      head.removeAttribute("role");
+      head.removeAttribute("tabindex");
+      head.removeAttribute("aria-expanded");
+    }
+  });
+  knopfRolle();
+  HANDY.addEventListener("change", knopfRolle);
+  const umschalten = head => {
+    if (!HANDY.matches) return;
+    const section = head.closest(".rule-section");
+    const offen = !section.classList.toggle("is-zu");
+    head.setAttribute("aria-expanded", String(offen));
+    if (offen) section.scrollIntoView({ block: "start", behavior: "smooth" });   // Abstand zum Kopf: scroll-margin-top im CSS
+  };
+  slot.addEventListener("click", event => {
+    const head = event.target.closest(".rule-section__head");
+    if (head) umschalten(head);
+  });
+  slot.addEventListener("keydown", event => {
+    const head = event.target.closest?.(".rule-section__head");
+    if (head && (event.key === "Enter" || event.key === " ")) { event.preventDefault(); umschalten(head); }
+  });
+}
+
 export function mount(slot, data, ctx) {
   const { t, math } = ctx;
   const isText = data.sections.some(section => section.text);
 
-  slot.append(...data.sections.map((section, i) => abschnitt(section, i, isText, math)));
+  slot.append(...data.sections.map((section, i) => abschnitt(section, i, isText, math, t)));
+  kapitelAufklappbar(slot);
 
   const overlay = vorlage("rk-fenster", t);
   document.body.append(overlay);
