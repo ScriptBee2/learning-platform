@@ -186,10 +186,6 @@
   }
   .spiel-kopf__name { display: flex; align-items: center; gap: var(--sp-2); margin: 0; font-size: var(--fs-xl); line-height: 1.5; color: var(--text-strong); }
   .spiel-kopf__name .panel__icon { width: 1em; height: 1em; color: var(--green-text); }
-  .spiel-kopf__link {
-    margin-left: auto; min-height: 40px; padding: 0 4px; border: 0; background: none;
-    color: var(--text-muted); font: 700 var(--fs-sm) var(--font); text-decoration: underline; text-underline-offset: 3px;
-  }
   .spiel-dialog:has(> .close[hidden]) .spiel-kopf__link--alle,
   .spiel-dialog:not(:has(> .spiel-hud [data-action="cancel"]:not([hidden], [hidden] *))) .spiel-kopf__link--beenden { display: none; }
 

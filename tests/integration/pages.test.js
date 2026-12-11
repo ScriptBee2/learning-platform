@@ -511,7 +511,7 @@ test("on a phone 'Stop' in a running quiz asks first, and only once an answer wa
   }
 });
 
-test("on a phone the periodic table has the bottom bar, a main-groups switch, and leaving 'Bond' ends the bond mode", async () => {
+test("on a phone the periodic table has the bottom bar, a main-groups switch, a way out of the bond film, and leaving 'Bond' ends the bond mode", async () => {
   await page.viewport(390, 844);
   try {
     await visit(`html/periodensystem.html?id=${TEACHER}`, "document.querySelector('.leiste') && document.querySelector('.element')");
@@ -524,6 +524,15 @@ test("on a phone the periodic table has the bottom bar, a main-groups switch, an
 
     await page.click('.leiste__tab[data-ansicht="bindung"]');
     assert.equal(await isShown("#bondbar"), true);
+    const tippe = sym => page.evaluate(`[...document.querySelectorAll('.element')].find(cell => cell.querySelector('.element__sym').textContent === '${sym}').click()`);
+    await tippe("Na");
+    await tippe("Cl");
+    await page.click("#bondGo");
+    assert.equal(await isShown("#bondOverlay"), true, "the film runs");
+    await page.click(".bondfilm__beenden");
+    assert.equal(await isShown("#bondOverlay"), false, "'Beenden' leaves the film at any time");
+    assert.equal(await isShown("#bondbar"), true, "back to choosing elements");
+
     await page.click('.leiste__tab[data-ansicht="wissen"]');
     assert.equal(await isShown("#bondbar"), false, "bond mode ends when another view is chosen");
     assertNoErrors();

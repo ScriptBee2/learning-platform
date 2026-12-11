@@ -574,6 +574,12 @@ strong { color: var(--text-strong); font-weight: 700; }
 .thema-kopf { display: contents; }
 .leiste { display: none; }
 
+/* Unterstrichener Text-Knopf rechts in einer Titelzeile („Beenden“, „Alle Spiele“): Quiz, Übungen, Spiele, Bindungsfilm */
+.kopf-link {
+  margin-left: auto; min-height: 40px; padding: 0 4px; border: 0; background: none;
+  color: var(--text-muted); font: 700 var(--fs-sm) var(--font); text-decoration: underline; text-underline-offset: 3px;
+}
+
 @media (max-width: 600px) {
   .page--thema {
     --thema-kopf-h: 61px;                                   /* Kopf 60 px + Linie; die Kapitel-Streifen kleben darunter */

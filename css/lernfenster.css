@@ -116,10 +116,7 @@
   .lern-titel__name { display: flex; align-items: center; gap: var(--sp-2); margin: 0; font-size: var(--fs-xl); line-height: 1.5; color: var(--text-strong); }
   .lern-titel__name .panel__icon { width: 1em; height: 1em; color: var(--accent-text); }
   .lern-titel__stufe { padding: 2px 10px; border-radius: var(--r-pill); background: color-mix(in srgb, var(--accent) 18%, var(--surface)); color: var(--accent-text); font-size: var(--fs-sm); font-weight: 700; }
-  .lern-fenster.is-laeuft .lern-beenden {
-    display: block; margin-left: auto; min-height: 40px; padding: 0 4px; border: 0; background: none;
-    color: var(--text-muted); font: 700 var(--fs-sm) var(--font); text-decoration: underline; text-underline-offset: 3px;
-  }
+  .lern-fenster.is-laeuft .lern-beenden { display: block; }
   .lern-fenster.is-laeuft .lern-fenster__kopf { padding-top: 0; }
   .lern-punkte { --punkt-offen: color-mix(in srgb, var(--neutral) 55%, var(--bg)); }   /* liegen hier auf dem Seitenhintergrund, nicht auf dem weißen Fenster */
   .overlay--ansicht .lern-fenster.is-laeuft .lern-fenster__kopf { padding-right: var(--lf-rand); }

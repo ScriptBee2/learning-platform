@@ -554,6 +554,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   $("bondBtn").addEventListener("click", enterBondMode);
   $("bondCancel").addEventListener("click", exitBondMode);
   $("bondClose").addEventListener("click", backToPick);
+  bondOverlay.querySelector(".bondfilm__beenden").addEventListener("click", backToPick);   // Handy: statt ×
   $("bondOther").addEventListener("click", backToPick);
   $("bondStopBtn").addEventListener("click", backToPick);
   $("bondAgain").addEventListener("click", playBondFilm);
