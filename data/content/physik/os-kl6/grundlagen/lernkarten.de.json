@@ -138,12 +138,7 @@
       "explainBtn": "licht-linse",
       "pictures": [
         {
-          "src": "assets/bilder/physik/sammellinse.svg",
-          "caption": "Brennpunkt"
-        },
-        {
-          "src": "assets/bilder/physik/lupe.svg",
-          "caption": "Lupe"
+          "src": "assets/bilder/physik/sammellinse.svg"
         }
       ]
     },

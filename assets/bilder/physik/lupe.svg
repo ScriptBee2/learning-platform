@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
-  <text x="40" y="100" font-size="16" fill="#1e293b">ab</text>
-  <circle cx="110" cy="58" r="44" fill="#dbeafe" fill-opacity="0.8" stroke="#475569" stroke-width="6"/>
-  <text x="110" y="76" font-size="48" font-weight="bold" fill="#1e293b">ab</text>
-  <line x1="142" y1="90" x2="180" y2="114" stroke="#92400e" stroke-width="12" stroke-linecap="round"/>
-</svg>
