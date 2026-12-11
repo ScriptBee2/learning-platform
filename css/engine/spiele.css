@@ -87,7 +87,7 @@
 }
 .spiel-screen > * { flex-shrink: 0; }   /* lieber scrollen/wachsen als Maskottchen und Text zusammenquetschen */
 .spiel-screen h2 { margin: 0; font-size: var(--fs-2xl); color: var(--text-strong); }
-.spiel-screen p { margin: 0; color: var(--text-muted); max-width: 460px; }
+.spiel-screen p { margin: 0; color: var(--text-muted); max-width: var(--text-measure); }
 
 /* Maskottchen auf diesen Schirmen; --mascot-size gilt für jedes Maskottchen */
 .spiel-mascot { --mascot-size: 120px; min-height: 120px; display: grid; place-items: center; }
@@ -97,13 +97,6 @@
 /* Wörter in der Auswertung (übersehen / knifflig) */
 .spiel-screen .spiel-chips__title { margin: var(--sp-1) 0 0; color: var(--text-muted); font-size: var(--fs-sm); }
 .spiel-chips { margin: 0; display: flex; flex-wrap: wrap; gap: var(--sp-2); justify-content: center; max-width: 520px; }
-.spiel-chip {
-  padding: var(--sp-1) var(--sp-3); border-radius: var(--r-pill);
-  font-size: var(--fs-sm); font-weight: 600; color: var(--text-strong);
-  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
-  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
-}
-.spiel-chip b { font-weight: 800; color: var(--accent-text); }
 
 /* Merkzettel in der Auswertung: kariertes Blatt (.paper aus base.css) in der Farbe des Spiels.
    Mehrere Wortarten: Reiter oben, alle Seiten liegen übereinander (Höhe = längste Seite, nichts hüpft). */
@@ -128,8 +121,6 @@
 .spiel-merk__art span { font-size: var(--fs-sm); font-weight: 700; color: var(--text-muted); }
 .spiel-screen .spiel-merk__satz { margin: 0; color: var(--text-strong); line-height: 1.45; }
 .spiel-merk__bsp { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: var(--sp-3) 0 0; padding: 0; list-style: none; }
-.spiel-merk__bsp li { padding: 2px 10px; border-radius: var(--r-pill); background: color-mix(in srgb, var(--accent) 16%, var(--surface)); color: var(--text-strong); font-size: var(--fs-sm); }
-.spiel-merk__bsp b { color: var(--accent-text); }
 
 /* Auswertung mit Merkzettel: Raster, das ohne Scrollen passt.
    Breit: Kopf und Knöpfe links, Zettel rechts. Schmal: untereinander, Maskottchen kleiner, nur ein Zettel. */

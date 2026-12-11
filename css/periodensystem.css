@@ -1,4 +1,12 @@
 :root {
+  /* Maße (fürs Handy hier umstellen) */
+  --ps-max-breite:  1200px;   /* Tafel auf großen Schirmen */
+  --ps-min-breite:  820px;    /* darunter scrollt die Tafel, statt zu quetschen */
+  --ps-min-hoehe:   560px;
+  --ps-kachel:      120px;    /* große Element-Kachel im Element-Blatt */
+  --ps-schale:      270px;    /* Schalenmodell im Element-Blatt */
+  --ps-lewis:       110px;    /* Lewis-Bild eines Atoms (auch Schalen-Bild auf Lernkarten) */
+
   --c-alkali:      var(--red);
   --c-erdalkali:   var(--orange);
   --c-uebergang:   var(--yellow);
@@ -52,7 +60,7 @@
   grid-template-rows: 1.1rem 1.2rem repeat(7, 1fr) 0.4rem repeat(2, 1fr);
   gap: 3px;
   width: 100%;
-  max-width: 1200px;
+  max-width: var(--ps-max-breite);
   height: 100%;
   margin: 0 auto;
   --text-muted: #4b5563;
@@ -104,8 +112,7 @@
   padding: var(--sp-6) var(--sp-6) var(--sp-5);
   border-top: 14px solid var(--accent, var(--text-muted));
   background:
-    repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px),
-    repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px),
+    var(--karo),
     var(--paper);
 }
 .detail .close { top: var(--sp-3); }
@@ -121,8 +128,8 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: auto 1fr auto;
-  width: 120px;
-  height: 120px;
+  width: var(--ps-kachel);
+  height: var(--ps-kachel);
   padding: var(--sp-2) var(--sp-3);
   border-radius: var(--r-lg);
   background: var(--accent, var(--text-muted));
@@ -144,7 +151,7 @@
 
 .detail__shell { margin: 0; text-align: center; }
 .detail__shell figcaption { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); }
-.shm { display: block; width: 270px; height: 270px; margin: var(--sp-1) auto; }
+.shm { display: block; width: var(--ps-schale); height: var(--ps-schale); margin: var(--sp-1) auto; }
 .shm__ring { fill: none; stroke: var(--border-strong); stroke-width: 1.5; }
 .shm__e { fill: var(--accent); stroke: var(--text-strong); stroke-width: 1.5; }
 .shm__core { fill: var(--accent); }
@@ -164,7 +171,7 @@
 .detail__step svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .detail__step:last-child svg { transform: scaleX(-1); }
 
-.lewis__svg { width: 110px; height: 110px; margin: 0 auto; }
+.lewis__svg { width: var(--ps-lewis); height: var(--ps-lewis); margin: 0 auto; }
 .lewis__svg--mol { width: 100%; max-width: 180px; height: auto; }
 .lewis__sym {
   fill: var(--text);
@@ -261,8 +268,7 @@
 .bondfilm__chip { padding: 2px 12px; border-radius: var(--r-pill); background: color-mix(in srgb, var(--shine) 45%, transparent); font-size: 1rem; }
 .bondfilm__body, .bondfilm__stop {
   background:
-    repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px),
-    repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px),
+    var(--karo),
     var(--paper);
 }
 .bondfilm__body { display: grid; grid-template-columns: 1fr 280px; align-items: center; gap: var(--sp-5); padding: var(--sp-4) var(--sp-6) var(--sp-5); }
@@ -297,12 +303,12 @@
 
 @media (max-width: 900px) {
   .ptable-wrap { overflow: auto; align-items: flex-start; justify-content: flex-start; }
-  .ptable { min-width: 820px; min-height: 560px; height: auto; }
+  .ptable { min-width: var(--ps-min-breite); min-height: var(--ps-min-hoehe); height: auto; }
   .element:hover { transform: none; }
 }
 
 /* Lernkarte Schalenmodell: Farben wie in der Schritt-für-Schritt-Erklärung */
-.card-example__item .shell { width: 110px; height: 110px; }
+.card-example__item .shell { width: var(--ps-lewis); height: var(--ps-lewis); }
 .shell__ring { fill: none; stroke: #475569; stroke-width: 2; }
 .shell__ring--out { stroke: var(--cyan); stroke-width: 3; }
 .shell__e { fill: var(--yellow); stroke: #92400e; stroke-width: 1.5; }

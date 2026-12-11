@@ -30,9 +30,9 @@
 .labor-q b { color: var(--accent-text); }
 
 /* Sprechblase: breiter, Überschrift sichtbar und eingefärbt (alle Maskottchen: <figur>-tip__…) */
-.labor-ask [class*="-tip__bubble"] { max-width: 340px; font-size: 1rem; }
+.labor-ask [class*="-tip__bubble"] { max-width: 340px; font-size: var(--fs-md); }
 .labor-ask [class*="-tip__title"] {
-  clip: auto; white-space: normal; font-weight: 800; font-size: 1.05rem; margin-bottom: .3rem;
+  clip: auto; white-space: normal; font-weight: 800; font-size: var(--fs-md); margin-bottom: .3rem;
 }
 .labor-ask.is-right [class*="-tip__title"] { color: var(--success-text); }
 .labor-ask.is-wrong [class*="-tip__title"] { color: var(--danger-text); }
@@ -58,7 +58,7 @@
 .labor-screen:has(.spiel-chips) .spiel-mascot { --mascot-size: 96px; min-height: 96px; }
 .labor-screen:has(.spiel-chips) .spiel-mascot > * { margin-top: 0; }   /* der Maskottchen-Rahmen bringt eigenen Abstand nach oben mit */
 
-@media (max-width: 640px) {
+@media (max-width: 600px) {
   .labor-ask__mascot { width: 90px; height: 90px; --mascot-tip-size: 90px; --hamster-tip-size: 90px; }
   .labor-ask .spiel-race-opts { flex-wrap: wrap; }
 }

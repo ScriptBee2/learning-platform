@@ -134,9 +134,19 @@ Schriftart `--font`: „Lern Sans“ = CMU Sans Serif aus `assets/fonts/cmu-sans
 | `--fs-3xl` | 24–32 px | Seitentitel |
 | `--fs-hero` | 32–56 px | Titel auf Übersichtsseiten |
 
+Schriftgrößen in Bausteinen immer aus dieser Skala, nicht als `rem`/`px` dazwischen (Ausnahmen: Zeichnungen und SVG-Beschriftungen, große Zeichen wie ✕). Größe relativ zum Text drumherum (`em`) ist erlaubt.
+
 Zeilenhöhe: `--lh-normal` (1.5) für UI, `--lh-relaxed` (1.65) für Erklärtexte.
 
+### Maße und Handy
+
+- Feste Maße, die mehrfach vorkommen oder auf dem Handy anders sein müssen, stehen als Variable: global in `base.css` (`--content-max`, `--text-measure`, `--sidebar-w` …), sonst oben im Baustein oder Paket (`--fenster-breite`, `--spiel-hoehe`, `--sb-band-oben`, `--ps-kachel` …). Fürs Handy wird die Variable umgestellt, nicht die Regel wiederholt.
+- Abgeleitete Maße mit `calc()` aus der Variable bilden (z. B. Gestell = Bandoberkante + Bandhöhe), damit eine Änderung alles mitnimmt.
+- Grenzen: **Handy bis 600 px** (`max-width: 600px`, in JS dieselbe Zahl), Seitenleiste zu unter 900 px, Tablet 601–1180 px nur für Seitenraster. Keine weiteren Grenzen erfinden; Ausnahme ist der Erklär-Player mit seinen gezeichneten Bühnen.
+
 ### Formen, Schatten, Ebenen
+
+Muster: `--karo` (Karo-Papier, 14-px-Kästchen; einzeln `--karo-quer`/`--karo-laengs`). Rahmen von Bedienelementen: `--line-control`.
 
 Radien: `--r-sm` 8 · `--r-md` 12 (Knöpfe, Karten) · `--r-lg` 16 · `--r-xl` 20 (Dialoge) · `--r-2xl` 24 (große Auswahl-Karten) · `--r-pill`.
 Schatten: `--shadow-sm` (aufliegendes Papier: Karten, Postits), `--shadow-md` (angehoben: Hover, Tooltip, schwebende Leisten), `--shadow-lg` (Dialoge), `--shadow-inset` (vertiefte Spielflächen). Farbige Leuchteffekte mit `color-mix()` aus `--accent` sind erlaubt.
@@ -165,6 +175,9 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Knopfgruppen | `.btn-row` (nebeneinander), `.btn-stack` (untereinander) | |
 | Seitenleiste | `aside.sidebar#sidebar` > `button.sidebar__toggle#sidebarToggle` + `.sidebar__content` > `.panel` | Auf-/Zuklappen übernimmt `js/core/sidebar.js`. Unter 900 px startet sie zugeklappt |
 | Panel | `.panel` > `.panel__title`, Knöpfe | |
+| Wahl-Karte | `button.wahl` + eigene Klasse für den Inhalt (`.level-card`, `.qz-opt`) | Rahmen, Hover-Anheben und Trefferfläche kommen von `.wahl`; der Baustein setzt nur Innenabstand und Aufbau |
+| Chip | `button.chip[aria-pressed]` | zum Antippen, an/aus (z. B. Themenwahl im Startschirm) |
+| Marke | `.marke`, fett darin `<b>` in `--accent-text` | nur Anzeige, z. B. Wörter in der Auswertung, Beispiele auf dem Merkzettel |
 | Lernkarten-Kasten | `.card-box` > `.card-box__cards` > `button.card-box__card` (+ `.card-box__front`), gebaut von `fillCardBox` | Farbe über `--accent` je Karte; Hover zieht die Karte heraus |
 | Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px). Eigene Breite: nur `--fenster-breite` setzen; schmaler als der Bildschirm wird das Fenster von allein | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
 | Schließen | `button.close` oben rechts, auf farbigem Titel `.close--on-accent` | |

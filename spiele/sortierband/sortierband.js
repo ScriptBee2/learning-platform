@@ -213,13 +213,14 @@ export function create(spiel, data, ctx) {
       blinken(bin, "is-ok", 450);
       const halle = hall.getBoundingClientRect(), rect = bin.getBoundingClientRect();
       const mitte = rect.left - halle.left + rect.width / 2;
-      teil.node.style.left = (mitte - teil.node.offsetWidth / 2) + "px";
-      teil.node.style.top = (rect.top - halle.top - 40) + "px";
+      const oben = rect.top - halle.top;   // Teil und „+1“ setzen über der Kistenmitte an, den Versatz regelt das CSS
+      teil.node.style.left = mitte + "px";
+      teil.node.style.top = oben + "px";
       teil.node.classList.add("is-in");
       timers.later(() => teil.node.remove(), 350);
       const plus = teile("plus").firstElementChild;
-      plus.style.left = (mitte - 12) + "px";
-      plus.style.top = (rect.top - halle.top - 30) + "px";
+      plus.style.left = mitte + "px";
+      plus.style.top = oben + "px";
       hall.appendChild(plus);
       timers.later(() => plus.remove(), 900);
       return;

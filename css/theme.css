@@ -84,6 +84,14 @@
   --accent-text: var(--cyan-text);   /* Schrift in Akzentfarbe; immer zusammen mit --accent setzen */
   --paper:        #fffdf5;   /* Karteikarten, Post-its und Blätter */
   --paper-red:    rgba(239, 68, 68, 0.5);   /* rote Randlinie auf Karteikarten und Blättern */
+  /* Karo-Papier (Kästchen 14 px): als Hintergrund-Ebenen, z. B. background: var(--karo), var(--paper).
+     Einzeln (--karo-quer, --karo-laengs), wenn die Ebenen eine eigene Position brauchen. */
+  --karo-quer:   repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px);
+  --karo-laengs: repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px);
+  --karo: var(--karo-quer), var(--karo-laengs);
+
+  /* Rahmen von Bedienelementen zum Antippen (Wahl-Karten, Chips) */
+  --line-control: color-mix(in srgb, var(--neutral) 35%, var(--surface));
 
   /* Rand der Seitenleiste und ihres Griffs (wie die Regelkarten) */
   --sidebar-edge: color-mix(in srgb, var(--neutral) 55%, var(--bg));

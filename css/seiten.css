@@ -70,8 +70,8 @@
   background:
     linear-gradient(var(--note), var(--note)) 0 0 / 100% 56px no-repeat,
     linear-gradient(var(--paper-red), var(--paper-red)) 0 56px / 100% 1.5px no-repeat,
-    repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px) 0 58px / 100% 100% no-repeat,
-    repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px) 0 58px / 100% 100% no-repeat,
+    var(--karo-quer) 0 58px / 100% 100% no-repeat,
+    var(--karo-laengs) 0 58px / 100% 100% no-repeat,
     var(--paper);
   box-shadow: var(--shadow-sm);
 }
@@ -117,7 +117,7 @@
   .welcome__mascots { --mascot-size: clamp(60px, 11vh, 140px); }
 }
 @media (max-width: 600px) {
-  .welcome__lead { font-size: 1.3rem; }
+  .welcome__lead { font-size: var(--fs-xl); }
   .welcome__notes > * { width: auto; }
   .welcome__mascots { --mascot-size: 80px; gap: var(--sp-3); }
 }

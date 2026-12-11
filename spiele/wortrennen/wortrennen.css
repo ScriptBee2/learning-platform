@@ -102,7 +102,6 @@
 
 /* Start-/Auswertungsschirm: ersetzt die Szene im Fluss, der Dialog wächst mit */
 .wr-screen { padding: var(--sp-4) var(--sp-2); }
-.wr-screen p { max-width: 440px; }
 .spiel-screen .wr-time-big {
   font-size: var(--fs-hero); font-weight: 800; color: var(--accent-text);
   font-variant-numeric: tabular-nums; line-height: 1;

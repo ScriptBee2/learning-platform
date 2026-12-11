@@ -101,10 +101,10 @@
   overflow-x: auto;
   overflow-y: hidden;
   color: var(--text-strong);
-  font-size: 1.1rem;
+  font-size: var(--fs-lg);
 }
 /* Text statt Formel (cardText): Seitenschrift, Zeilen setzt der Inhalt mit \n; zu lange Zeilen brechen um statt zu scrollen */
-.rule-card__formula--text { flex-direction: column; align-items: flex-start; justify-content: center; font-size: 1.15rem; line-height: 1.35; overflow: visible; }
+.rule-card__formula--text { flex-direction: column; align-items: flex-start; justify-content: center; font-size: var(--fs-lg); line-height: 1.35; overflow: visible; }
 /* nie ein Scrollbalken auf der Karte */
 .rule-card__formula { scrollbar-width: none; }
 .rule-card__formula::-webkit-scrollbar { display: none; }
@@ -173,7 +173,7 @@
    TEXT-MODUS (Sprachen, section.text = true): nur was es im Formel-Modus nicht gibt.
    Dialog, Kästen, Merksatz und typischer Fehler nutzen dieselben Klassen wie oben.
 ============================================================ */
-.rk-word { font-size: 1.1rem; font-weight: 400; color: var(--text-strong); }
+.rk-word { font-size: var(--fs-lg); font-weight: 400; color: var(--text-strong); }
 .rk-word b { color: inherit; font-weight: inherit; }
 .rk-rule { font-size: var(--fs-sm); color: var(--text-muted); line-height: var(--lh-normal); margin-top: auto; }
 .rk-chip { display: inline-block; padding: 2px 9px; border-radius: 7px; margin: 0 1px; color: var(--text-strong); background: var(--accent); }

@@ -54,7 +54,7 @@
   border-radius: 8px 8px 0 0;
   background: var(--tab);
   color: var(--accent-text);
-  font-size: 0.88rem;
+  font-size: var(--fs-sm);
   font-weight: 700;
   white-space: nowrap;
   overflow: hidden;
@@ -70,7 +70,7 @@
   left: 14px;
   top: 34px;
   font-family: 'Kalam', cursive;
-  font-size: 0.9rem;
+  font-size: var(--fs-sm);
   font-weight: 700;
   color: var(--accent-text);
   opacity: 0;
@@ -99,7 +99,7 @@
   border-radius: 4px;
   background: var(--brass);
 }
-.card-box__label span { padding: 0 12px; border-radius: 2px; background: var(--surface); font-family: 'Kalam', cursive; font-size: 0.92rem; font-weight: 700; color: var(--ink); }
+.card-box__label span { padding: 0 12px; border-radius: 2px; background: var(--surface); font-family: 'Kalam', cursive; font-size: var(--fs-sm); font-weight: 700; color: var(--ink); }
 .card-box__label i { width: 4px; height: 4px; border-radius: 50%; background: var(--brass-dark); }   /* Nieten */
 
 /* Fließtext auf Lernkarten-Rückseiten */
@@ -137,6 +137,6 @@ ol.formula-list { counter-reset: fl; }
 .formula-list__label { font-size: var(--fs-sm); font-weight: 600; color: var(--text-muted); }
 ol.formula-list li { counter-increment: fl; }
 ol.formula-list .formula-list__label::before { content: counter(fl) ". "; color: var(--accent-text); }
-.formula-list__math { color: var(--text-strong); font-size: 1.1rem; overflow-x: auto; overflow-y: hidden; }
+.formula-list__math { color: var(--text-strong); font-size: var(--fs-lg); overflow-x: auto; overflow-y: hidden; }
 .lernkarte__explain { margin-top: var(--sp-4); }
 .prose .formula-list li + li { margin-top: 0; }

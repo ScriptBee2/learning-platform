@@ -34,10 +34,10 @@
 
 /* Unten auf dem Blatt: ein Hauptknopf, darunter Tipp links und Weiter rechts */
 .ueb-actions { display: flex; flex-direction: column; gap: var(--sp-2); margin-top: var(--sp-5); }
-.ueb-main { min-height: 52px; border-radius: var(--r-pill); font-size: 1.05rem; font-weight: 700; }
+.ueb-main { min-height: 52px; border-radius: var(--r-pill); font-size: var(--fs-md); font-weight: 700; }
 .ueb-main[hidden] { display: none; }
 .ueb-actions__row { display: flex; justify-content: space-between; align-items: center; }
-.ueb-link { min-height: 44px; padding: 0 6px; border: 0; background: none; font: 700 1rem var(--font); cursor: pointer; }
+.ueb-link { min-height: 44px; padding: 0 6px; border: 0; background: none; font: 700 var(--fs-md) var(--font); cursor: pointer; }
 .ueb-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 .ueb-link--tip { color: var(--yellow-text); }
 .ueb-link--tip[aria-expanded="true"] { text-decoration: underline; text-underline-offset: 3px; }
@@ -69,7 +69,7 @@
   background: var(--surface);
   border-left: 3px solid var(--accent);
   border-radius: 0 var(--r-sm) var(--r-sm) 0;
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
   text-align: center;
   overflow-x: auto;
 }

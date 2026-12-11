@@ -66,6 +66,7 @@
   --page-pad:  var(--sp-4);
   --sidebar-w: 260px;
   --content-max: 1100px;
+  --text-measure: 460px;   /* lesbare Zeilenlänge für Erklärtexte (Schirme in Spielen) */
 
   --mascot-size: 150px;
   --mascot-tip-size: 120px;
@@ -241,7 +242,7 @@ strong { color: var(--text-strong); font-weight: 700; }
   border-radius: var(--r-md);
   background: transparent;
   color: var(--text);
-  font-size: 0.95rem;
+  font-size: var(--fs-md);
   font-weight: 600;
   line-height: var(--lh-tight);
   text-align: center;
@@ -286,6 +287,43 @@ strong { color: var(--text-strong); font-weight: 700; }
 .close:hover { color: var(--text); background: var(--surface-hover); }
 .close--on-accent { color: var(--on-accent); }
 .close--on-accent:hover { color: var(--on-accent); background: color-mix(in srgb, var(--shine) 25%, transparent); }
+
+/* Chip zum Antippen (an/aus über aria-pressed), z. B. Themenwahl */
+.chip {
+  padding: 6px 14px;
+  border: 2px solid var(--line-control);
+  border-radius: var(--r-pill);
+  background: var(--surface);
+  color: var(--text);
+  font-size: var(--fs-sm); font-weight: 600;
+  transition: border-color var(--t-fast), background var(--t-fast), color var(--t-fast);
+}
+.chip:hover { border-color: var(--accent); }
+.chip[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 18%, var(--surface)); color: var(--accent-text); }
+
+/* Marke: Etikett ohne Funktion, z. B. Wörter in der Auswertung, Beispiele auf dem Merkzettel */
+.marke {
+  padding: var(--sp-1) var(--sp-3); border-radius: var(--r-pill);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
+  color: var(--text-strong); font-size: var(--fs-sm); font-weight: 600;
+}
+.marke b { font-weight: 800; color: var(--accent-text); }
+
+/* Wahl-Karte: große Antippfläche (Stufe im Startschirm, Antwort im Quiz). Hebt sich beim Drüberfahren an. */
+.wahl {
+  position: relative;
+  border: 2px solid var(--line-control);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  text-align: left;
+  transition: transform var(--t-fast), border-color var(--t-fast), box-shadow var(--t-fast), opacity var(--t-fast);
+}
+/* Beim Anheben bleibt die Trefferfläche unter der Maus – sonst flackert es am unteren Rand. Nur nach unten
+   verlängern: seitlich würde sie bei Browser-Zoom unter 100 % über den Rand ragen (Querbalken). */
+.wahl::after { content: ""; position: absolute; inset: 0 0 -6px; }
+.wahl:hover:not(:disabled) { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 6px 14px color-mix(in srgb, var(--accent) 30%, transparent); }
+.wahl:disabled { cursor: default; }
 
 /* ---------- 7. Seitenleiste ---------- */
 .sidebar {
@@ -401,8 +439,7 @@ strong { color: var(--text-strong); font-weight: 700; }
   background:
     linear-gradient(color-mix(in srgb, var(--accent) 38%, var(--paper)), color-mix(in srgb, var(--accent) 38%, var(--paper))) 0 0 / 100% 14px no-repeat,
     linear-gradient(var(--paper-red), var(--paper-red)) 0 34px / 100% 1.5px no-repeat,
-    repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px),
-    repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px),
+    var(--karo),
     var(--paper);
 }
 
@@ -455,7 +492,7 @@ strong { color: var(--text-strong); font-weight: 700; }
 .katex .katex-root .katex-sizing.reset-size6.size1 { font-size: 0.7em; }
 
 /* Formeln, die man lesen und vergleichen muss (Beispiele, Lernkarten, Antworten, Hinweise): eine Stufe größer */
-.math-lines { font-size: 1.1rem; }
+.math-lines { font-size: var(--fs-lg); }
 .katex-display { margin: 0; overflow-x: auto; overflow-y: hidden; padding: var(--sp-1) 0; }
 
 /* Große, zentrierte Formel (Display-Modus) */
@@ -464,7 +501,7 @@ strong { color: var(--text-strong); font-weight: 700; }
   border-radius: var(--r-md);
   background: var(--surface-sunken);
   color: var(--text-strong);
-  font-size: 1.25rem;
+  font-size: var(--fs-xl);
   text-align: center;
 }
 

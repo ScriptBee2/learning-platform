@@ -1,6 +1,6 @@
 // Startschirm für Dialoge (Quiz, Übungen): Titel mit Icon, optional Themenwahl, dann Stufen-Karten.
 // Ein Klick auf eine Stufe startet. Farbe kommt aus dem Akzent des Dialogs.
-// Gerüst: html/vorlagen/kern.html (start, start-thema, start-stufe). Styles: base.css (.start, .level-card).
+// Gerüst: html/vorlagen/kern.html (start, start-thema, start-stufe). Styles: css/lernfenster.css (.start, .level-card), base.css (.wahl, .chip).
 import { ICONS } from "./panel.js";
 import { vorlage, refs } from "./vorlagen.js";
 

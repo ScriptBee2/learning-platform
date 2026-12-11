@@ -16,7 +16,7 @@ export function merkzettelHtml(arten, keys, t) {
     : "";
   const seiten = liste.map(key => {
     const art = arten[key];
-    const beispiele = (art.beispiele || []).map(b => "<li>" + b + "</li>").join("");
+    const beispiele = (art.beispiele || []).map(b => '<li class="marke">' + b + "</li>").join("");
     return '<div class="spiel-merk__page">' +
       '<p class="spiel-merk__art">' + art.label + (art.hint ? " <span>" + art.hint + "</span>" : "") + "</p>" +
       '<p class="spiel-merk__satz">' + art.merksatz + "</p>" +
