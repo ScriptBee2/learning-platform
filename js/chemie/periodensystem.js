@@ -4,6 +4,9 @@ import { ladeVorlagen } from "../core/vorlagen.js";
 import { createLernkarten } from "../engine/lernkarten.js";
 import { ELEMENTS, loadElementNames } from "./elements.js";
 import { planBond, bondType, createBondFilm, isMain } from "./bindung.js";
+import { HANDY } from "../core/handy.js";
+import { ICONS } from "../core/panel.js";
+import { baueLeiste } from "../page/leiste.js";
 
 async function startPeriodensystem({ session, modul, content, texts }) {
   const names = await loadElementNames(session.lang);
@@ -252,7 +255,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
     const pos = position(el);
     const cell = document.createElement("button");
     cell.type = "button";
-    cell.className = "element";
+    cell.className = "element" + (isMain(el) ? "" : " element--neben");   // Nebengruppen und f-Block: auf dem Handy erst bei „Alle“
     cell.dataset.cat = el.cat;
     cell.style.gridColumn = pos.col;
     cell.style.gridRow = pos.row;
@@ -281,6 +284,14 @@ async function startPeriodensystem({ session, modul, content, texts }) {
     span.textContent = s.label;
     table.appendChild(span);
   });
+
+  // Strichlinie, wo die Nebengruppen stehen (nur auf dem Handy bei „Hauptgruppen“ zu sehen)
+  const luecke = document.createElement("div");
+  luecke.className = "ptable__luecke";
+  luecke.setAttribute("aria-hidden", "true");
+  luecke.style.gridColumn = 4;
+  luecke.style.gridRow = "2 / span 8";
+  table.appendChild(luecke);
 
   const corner = document.createElement("div");
   corner.className = "axis axis--corner";
@@ -327,7 +338,20 @@ async function startPeriodensystem({ session, modul, content, texts }) {
     if (!chip) return;
     setFilter(chip.getAttribute("aria-pressed") === "true" ? null : chip.dataset.cat);
   });
-  table.appendChild(catBox);
+  // Am PC liegen die Stoffgruppen im freien Feld der Tafel, auf dem Handy über der Tafel (sie wischt bei „Alle“ seitlich)
+  const werkzeug = document.getElementById("psWerkzeug");
+  const catBoxPlatz = () => (HANDY.matches ? werkzeug : table).appendChild(catBox);
+  catBoxPlatz();
+  HANDY.addEventListener("change", catBoxPlatz);
+
+  // Handy: nur die Hauptgruppen (groß, mit Namen) oder die ganze Tafel (kleine Kästchen, seitlich wischen)
+  werkzeug.querySelector(".ps-modus").addEventListener("click", function (e) {
+    const knopf = e.target.closest("[data-modus]");
+    if (!knopf) return;
+    table.dataset.modus = knopf.dataset.modus;
+    werkzeug.querySelectorAll("[data-modus]").forEach(function (b) { b.setAttribute("aria-pressed", String(b === knopf)); });
+    table.scrollLeft = 0;
+  });
 
   function setFilter(cat) {
     catBox.querySelectorAll(".catchip").forEach(function (chip) { chip.setAttribute("aria-pressed", String(chip.dataset.cat === cat)); });
@@ -547,15 +571,23 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   });
   document.getElementById("quizBtn").addEventListener("click", quiz.open);
 
+  function close() {
+    closeDetail();
+    cards.close();
+    quiz.close();
+    closeBondFilm();
+  }
+
+  // Handy: untere Leiste PSE · Lernkarten · Quiz · Bindung (wie auf der Themenseite). Wechselt man die Ansicht,
+  // schließt alles, auch „Bindung bauen“.
+  baueLeiste({
+    t: session.t, sidebar: document.getElementById("sidebar"), accent: "yellow",
+    start: { name: texts("leiste.tabelle"), icon: ICONS.tabelle },
+    schliesseFenster: function () { close(); exitBondMode(); }
+  });
+
   session.mascot.showTips(content.tipps.tips);
-  return {
-    close() {
-      closeDetail();
-      cards.close();
-      quiz.close();
-      closeBondFilm();
-    }
-  };
+  return { close };
 }
 
 await runCustomPage("chemie-sek2-periodensystem", startPeriodensystem);

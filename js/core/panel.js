@@ -18,7 +18,8 @@ export const ICONS = {
   quiz: SVG + '<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="12" cy="16.8" r=".7" ' + DOT + "/></svg>",
   wuerfel: SVG + '<rect x="4" y="4" width="16" height="16" rx="3.5"/><circle cx="8.5" cy="8.5" r="1" ' + DOT + '/><circle cx="12" cy="12" r="1" ' + DOT + '/><circle cx="15.5" cy="15.5" r="1" ' + DOT + "/></svg>",
   lochkarte: SVG + '<path d="M5 4h11l3 3v13H5z"/><path d="M16 4v3h3"/><circle cx="8" cy="9" r=".9"/><circle cx="8" cy="13" r=".9"/><circle cx="8" cy="17" r=".9"/><path d="M11 10h5M11 14h5"/></svg>',
-  bindung: SVG + '<circle cx="6.5" cy="12" r="3.5"/><circle cx="17.5" cy="12" r="3.5"/><path d="M10 11h4M10 13h4"/></svg>'
+  bindung: SVG + '<circle cx="6.5" cy="12" r="3.5"/><circle cx="17.5" cy="12" r="3.5"/><path d="M10 11h4M10 13h4"/></svg>',
+  tabelle: SVG + '<rect x="3" y="4" width="4" height="4" rx=".6"/><rect x="17" y="4" width="4" height="4" rx=".6"/><rect x="3" y="10" width="4" height="4" rx=".6"/><rect x="8" y="10" width="4" height="4" rx=".6"/><rect x="12.5" y="10" width="4" height="4" rx=".6"/><rect x="17" y="10" width="4" height="4" rx=".6"/><rect x="3" y="16" width="4" height="4" rx=".6"/><rect x="8" y="16" width="4" height="4" rx=".6"/><rect x="12.5" y="16" width="4" height="4" rx=".6"/><rect x="17" y="16" width="4" height="4" rx=".6"/></svg>'
 };
 
 // Panel aus der Vorlage „panel" (html/vorlagen/kern.html): Titel mit Icon, darunter der Inhalt der Engine.

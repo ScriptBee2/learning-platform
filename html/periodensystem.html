@@ -21,21 +21,32 @@
   <link rel="stylesheet" href="../css/engine/explainer.css">
   <link rel="stylesheet" href="../css/engine/quiz.css">
 </head>
-<body class="page page--fit page--with-sidebar" hidden>
-  <div class="nav-buttons">
-    <a class="back" href="#"></a>
-    <a class="home" href="#"></a>
+<body class="page page--fit page--thema page--with-sidebar" hidden>
+  <!-- Kopf: am PC nur eine Klammer; auf dem Handy eine Zeile oben wie auf der Themenseite (css/base.css) -->
+  <div class="thema-kopf">
+    <div class="nav-buttons">
+      <a class="back" href="#"></a>
+      <a class="home" href="#"></a>
+    </div>
+
+    <header class="topbar">
+      <div class="topbar__row">
+        <h1 class="topbar__title" data-t="page.heading"></h1>
+        <span class="topbar__hint" data-t="page.hint"></span>
+      </div>
+    </header>
   </div>
 
-  <header class="topbar">
-    <div class="topbar__row">
-      <h1 class="topbar__title" data-t="page.heading"></h1>
-      <span class="topbar__hint" data-t="page.hint"></span>
-    </div>
-  </header>
-
   <main class="ptable-wrap">
-    <div class="ptable" id="ptable"></div>
+    <!-- Nur auf dem Handy: Umschalter Hauptgruppen / Alle; die Stoffgruppen-Knöpfe kommen dazu (js/chemie/periodensystem.js) -->
+    <div class="ps-werkzeug" id="psWerkzeug">
+      <div class="ps-modus" role="group" data-t-attr="aria-label:table.view">
+        <button type="button" data-modus="haupt" aria-pressed="true" data-t="table.modeMain"></button>
+        <button type="button" data-modus="alle" aria-pressed="false" data-t="table.modeAll"></button>
+      </div>
+    </div>
+    <div class="ptable" id="ptable" data-modus="haupt"></div>
+    <p class="ps-hinweis" data-t="page.hint"></p>
   </main>
 
   <div class="bondbar" id="bondbar" hidden>
@@ -47,17 +58,17 @@
   <aside class="sidebar" id="sidebar">
     <button type="button" class="sidebar__toggle" id="sidebarToggle" data-t-attr="aria-label:sidebar.toggle" aria-controls="sidebar">&rsaquo;</button>
     <div class="sidebar__content">
-      <section class="panel">
+      <section class="panel" data-baustein="lernkarten">
         <h2 class="panel__title" data-t="cards.title" data-icon="karten"></h2>
         <div id="cards"></div>
       </section>
 
-      <section class="panel accent-purple">
+      <section class="panel accent-purple" data-baustein="quiz">
         <h2 class="panel__title" data-t="panel.quiz" data-icon="quiz"></h2>
         <button type="button" class="btn btn--primary btn--block" id="quizBtn" data-t="quiz.start"></button>
       </section>
 
-      <section class="panel accent-cyan">
+      <section class="panel accent-cyan" data-baustein="bindung" data-t-attr="data-kurz:bond.heading">
         <h2 class="panel__title" data-t="bond.title" data-icon="bindung"></h2>
         <button type="button" class="btn btn--primary btn--block" id="bondBtn" data-t="bond.title"></button>
       </section>
@@ -103,10 +114,10 @@
     </div>
   </div>
 
-  <div class="overlay" id="bondOverlay" hidden>
+  <div class="overlay overlay--ansicht-fest" id="bondOverlay" hidden>
     <div class="dialog bondfilm" role="dialog" aria-modal="true" aria-labelledby="bondHeading">
       <header class="bondfilm__head">
-        <h2 class="bondfilm__title" id="bondHeading"><span data-t="bond.heading"></span><span class="bondfilm__chip" id="bondChip"></span></h2>
+        <h2 class="bondfilm__title" id="bondHeading"><span data-t="bond.heading" data-icon="bindung"></span><span class="bondfilm__chip" id="bondChip"></span></h2>
         <button type="button" class="close close--on-accent" id="bondClose" data-t-attr="aria-label:bond.close">&times;</button>
       </header>
       <div class="bondfilm__body" id="bondBody">

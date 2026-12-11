@@ -1,5 +1,6 @@
 // Untere Leiste der Themenseite auf dem Handy (am PC blendet das CSS sie aus).
-// Ein Eintrag „Wissen" (die Kapitel mit den Lochkarten) und einer je Panel der Seitenleiste, gleiche Icons und Reihenfolge.
+// Ein Eintrag für die Seite selbst – „Wissen" (die Kapitel mit den Lochkarten), auf Sonderseiten etwas anderes
+// (start = { name, icon }, z. B. „PSE" im Periodensystem) – und einer je Panel der Seitenleiste, gleiche Icons und Reihenfolge.
 // Jeder Eintrag ist eine eigene Ansicht zwischen Kopf und Leiste:
 //   Lernkarten  das Seitenmenü über die ganze Breite, nur mit dem Kartenstapel (data-ansicht="lernkarten" an <html>)
 //   Übungen, Quiz, Spiele  der Knopf im Panel öffnet sein Fenster; das Fenster wird mit .overlay--ansicht zur Ansicht.
@@ -7,14 +8,14 @@
 //   hat ein anderes Fenster die Klasse übernommen (Spielauswahl → Spiel und zurück, js/engine/spiele.js), gilt dieses.
 import { ICONS } from "../core/panel.js";
 
-export function baueLeiste({ t, sidebar, accent, schliesseFenster }) {
+export function baueLeiste({ t, sidebar, accent, schliesseFenster, start = { name: t("leiste.wissen"), icon: ICONS.lochkarte } }) {
   const panels = [...sidebar.querySelectorAll(".panel[data-baustein]")];
   if (!panels.length) return;
   const eintraege = [
-    { ansicht: "wissen", name: t("leiste.wissen"), icon: ICONS.lochkarte, accent },
+    { ansicht: "wissen", name: start.name, icon: start.icon, accent },
     ...panels.map(panel => ({
       ansicht: panel.dataset.baustein,
-      name: panel.querySelector(".panel__title").textContent.trim(),
+      name: panel.dataset.kurz ?? panel.querySelector(".panel__title").textContent.trim(),   // data-kurz: kürzerer Name für die Leiste
       icon: panel.querySelector(".panel__icon")?.outerHTML ?? "",
       accent: [...panel.classList].find(name => name.startsWith("accent-"))?.slice(7) ?? "yellow",
       panel

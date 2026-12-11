@@ -44,8 +44,13 @@
 [data-cat="lanthan"]     { --accent: var(--c-lanthan); --accent-text: var(--c-lanthan-text); }
 [data-cat="actinoid"]    { --accent: var(--c-actinoid); --accent-text: var(--c-actinoid-text); }
 
-.page { padding-top: var(--sp-3); padding-bottom: var(--sp-3); }
+@media not (max-width: 600px) {
+  .page { padding-top: var(--sp-3); padding-bottom: var(--sp-3); }   /* Handy: Rahmen der Themenseite (css/base.css) */
+}
 .topbar { margin-bottom: var(--sp-3); }
+
+/* Nur auf dem Handy: Umschalter über der Tafel, Hinweis darunter, Strichlinie für die Nebengruppen, Icon im Filmtitel */
+.ps-werkzeug, .ps-hinweis, .ptable__luecke, .bondfilm__title .panel__icon { display: none; }
 
 .ptable-wrap {
   flex: 1 1 auto;
@@ -316,3 +321,106 @@
 .shell__z { fill: #fff; font-size: 15px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
 .bondfilm .bondfilm__stage .sym { paint-order: stroke; stroke: #fffdf5; stroke-width: 6px; stroke-linejoin: round; }
 .bondfilm .bondfilm__stage .pull { fill: none; stroke: var(--text-muted); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* =====================================================================
+   Handy: Rahmen der Themenseite (Kopf oben, untere Leiste PSE · Lernkarten · Quiz · Bindung, js/page/leiste.js).
+   Tafel: „Hauptgruppen“ (8 breite Spalten mit Namen, passt ohne Wischen) oder „Alle“ (kleine Kästchen, seitlich wischen,
+   die Perioden bleiben links stehen). Die Spalten der Nebengruppen sind bei „Hauptgruppen“ 0 breit; damit sie keinen
+   Abstand kosten, liegt der Abstand nicht als column-gap zwischen den Spalten, sondern als Rand an den Kästchen.
+   Element-Blatt über den ganzen Schirm, Bindungsfilm als Ansicht zwischen Kopf und Leiste.
+   ===================================================================== */
+@media (max-width: 600px) {
+  :root { --ps-min-breite: 0px; --ps-min-hoehe: 0px; --ps-kachel: 96px; --ps-schale: 320px; }
+
+  .ptable-wrap { flex-direction: column; align-items: stretch; justify-content: flex-start; overflow: hidden; }
+
+  /* Umschalter und Stoffgruppen */
+  .ps-werkzeug { position: relative; z-index: 1; display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-3) var(--sp-4) var(--sp-2); }
+  .ps-modus { display: grid; grid-template-columns: 1fr 1fr; padding: 3px; border-radius: var(--r-pill); background: var(--surface-sunken); }
+  .ps-modus button { min-height: 38px; border: 0; border-radius: var(--r-pill); background: none; color: var(--text-muted); font: 700 0.95rem var(--font); }
+  .ps-modus [aria-pressed="true"] { background: var(--surface); color: var(--text-strong); box-shadow: var(--shadow-sm); }
+  .catbox { align-items: stretch; padding: 0; }
+  .catbox__title { display: none; }
+  .catbox__chips { justify-content: flex-start; }
+  .catchip { gap: 5px; padding: 0 10px; }
+  .catchip__dot { width: 10px; height: 10px; }
+  .catchip--sub { order: 1; }   /* „Alle“: Nebengruppen hinten */
+  .ps-werkzeug:has(+ .ptable[data-modus="haupt"]) .catchip--sub { display: none; }
+  .ps-werkzeug:has(+ .ptable[data-modus="haupt"]) .catchip:not([aria-pressed="true"]) { border-color: var(--border); background: var(--surface); }
+
+  /* Tafel: „Alle“ */
+  .ptable {
+    flex: 0 1 auto; width: auto; height: auto; max-width: none; margin: 0; padding: 0 var(--sp-4) var(--sp-3) 0;
+    overflow: auto; overscroll-behavior: contain; column-gap: 0;
+    grid-template-columns: 30px repeat(18, 47px); grid-template-rows: 22px 22px repeat(7, 48px) 10px repeat(2, 48px);
+  }
+  .ptable > :is(.element, .axis) { margin-inline: 1.5px; }
+  .element:hover { transform: none; box-shadow: none; }
+  .element__z { font-size: 0.62rem; }
+  .element__name { display: none; }
+  .axis--period, .axis--corner { position: sticky; left: 0; z-index: 4; padding-right: 0; background: var(--bg); }
+  .axis--corner { font-size: 0; }
+
+  /* Tafel: „Hauptgruppen“ */
+  .ptable[data-modus="haupt"] {
+    overflow-x: hidden; padding-left: var(--sp-1);
+    grid-template-columns: 26px repeat(2, 1fr) 12px repeat(9, 0) repeat(6, 1fr);
+    grid-template-rows: 0 22px repeat(7, minmax(52px, auto));
+  }
+  .ptable[data-modus="haupt"] :is(.element--neben, .axis--span, .axis--corner, .axis--sub) { display: none; }
+  .ptable[data-modus="haupt"] .element__sym { font-size: 1.3rem; }
+  .ptable[data-modus="haupt"] .element__name { display: block; max-width: 100%; overflow: hidden; font-size: 0.56rem; text-overflow: ellipsis; white-space: nowrap; }
+  .ptable[data-modus="haupt"] .ptable__luecke { display: block; justify-self: center; width: 0; border-left: 2px dashed var(--border-strong); }
+  .ptable[data-modus="haupt"] + .ps-hinweis { display: block; margin: var(--sp-3) 0 0; text-align: center; font-size: 0.9rem; color: var(--text-muted); }
+
+  /* Element-Blatt über den ganzen Schirm: oben Kästchen und Name, Werte 2 × 2, groß das Schalenmodell, unten Blättern */
+  .overlay:has(> .detail) { align-items: stretch; padding: 0; }
+  .overlay > .detail {
+    display: flex; flex-direction: column; width: 100%; height: 100dvh; max-height: none; border-radius: 0; animation: none;
+    padding: calc(22px + env(safe-area-inset-top)) var(--sp-4) calc(var(--sp-4) + env(safe-area-inset-bottom));
+  }
+  .detail .close { min-width: 44px; min-height: 44px; }
+  .detail__head { gap: var(--sp-4); padding-right: 36px; }
+  .detail__head .tcell { padding: 6px; }
+  .tcell__sym { font-size: 2.1rem; }
+  .tcell__name { font-size: 0.7rem; }
+  .detail__name { font-size: 1.6rem; }
+  .detail__body { flex: 1; display: flex; flex-direction: column; gap: 0; margin-top: var(--sp-4); }
+  .detail__body .facts { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .detail__body .facts > div { padding: 8px 10px; }
+  .detail__shell { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; margin-top: var(--sp-4); }
+  .detail__shell figcaption { font-size: 0.9rem; }
+  .detail__shell .shm { max-width: 100%; }
+  .detail__nav { margin-top: var(--sp-3); }
+
+  /* Bindung bauen: Leiste mit den gewählten Elementen über der unteren Leiste; „Beenden“ übernimmt die untere Leiste */
+  .bondbar {
+    left: 0; right: 0; bottom: var(--leiste-h); z-index: var(--z-float); transform: none; min-width: 0; min-height: 64px;
+    padding: var(--sp-2) var(--sp-3) var(--sp-2) var(--sp-4); border: 0; border-top: 1px solid var(--border); border-radius: 0; box-shadow: var(--shadow-leiste);
+  }
+  .bondbar__cancel { display: none; }
+  .bondpick { min-height: 44px; font-size: 1.15rem; }
+  .bondbar__go { min-width: 88px; min-height: 48px; }
+  .element--selected { transform: none; outline-width: 4px; }
+  body:has(> .bondbar:not([hidden])) .ptable-wrap { padding-bottom: 64px; }
+  body:has(> #bondOverlay:not([hidden])) .bondbar { display: none; }   /* der Film ist eine eigene Ansicht */
+  body:has(> .bondbar:not([hidden])) .ps-hinweis { display: none; }
+  body:has(> .bondbar:not([hidden])) :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline) { display: none; }
+
+  /* Bindungsfilm als Ansicht (overlay--ansicht-fest): Titel oben am Rand, darunter das Blatt mit Bühne, Satz und Ergebnis –
+     alles mit festem Platz, nichts rutscht */
+  .bondfilm { display: flex; flex-direction: column; padding: var(--sp-2) var(--sp-4) var(--sp-3); overflow: clip; }
+  .bondfilm__head { flex: none; padding: 2px 0 var(--sp-3); background: none; color: var(--text-strong); }
+  .bondfilm__title { gap: var(--sp-2); font-size: 1.15rem; }
+  .bondfilm__title > span:first-child { display: inline-flex; align-items: center; gap: var(--sp-2); }
+  .bondfilm__title .panel__icon { display: block; width: 22px; height: 22px; color: var(--cyan-text); }
+  .bondfilm__chip { padding: 2px 10px; background: color-mix(in srgb, var(--cyan) 22%, var(--surface)); color: var(--cyan-text); font-size: 0.85rem; }
+  .bondfilm__body, .bondfilm__stop { flex: 1; min-height: 0; border-top: 14px solid var(--cyan); border-radius: var(--r-lg); box-shadow: var(--shadow-sm); }
+  .bondfilm__body { display: flex; flex-direction: column; gap: 0; padding: var(--sp-3); }
+  .bondfilm .bondfilm__stage { flex: 1; min-height: 0; aspect-ratio: auto; margin-bottom: var(--sp-3); }
+  .bondfilm__side { flex: none; gap: var(--sp-3); }
+  .bondfilm__cap { height: calc(3 * 1.45em + 20px); padding: 10px 12px; font-size: 0.98rem; line-height: 1.45; }
+  .bondfilm__formula { font-size: 2.2rem; }
+  .bondfilm__btns { grid-template-columns: 1fr 1fr; margin-top: var(--sp-1); }
+  .bondfilm__stop { display: flex; flex-direction: column; justify-content: center; padding: var(--sp-6) var(--sp-4); }
+}

@@ -510,3 +510,24 @@ test("on a phone 'Stop' in a running quiz asks first, and only once an answer wa
     await page.viewport();
   }
 });
+
+test("on a phone the periodic table has the bottom bar, a main-groups switch, and leaving 'Bond' ends the bond mode", async () => {
+  await page.viewport(390, 844);
+  try {
+    await visit(`html/periodensystem.html?id=${TEACHER}`, "document.querySelector('.leiste') && document.querySelector('.element')");
+    assert.deepEqual(await page.evaluate("[...document.querySelectorAll('.leiste__tab')].map(tab => tab.dataset.ansicht)"), ["wissen", "lernkarten", "quiz", "bindung"]);
+    const sichtbar = "[...document.querySelectorAll('.element')].filter(cell => cell.offsetWidth > 0).length";
+    assert.equal(await page.evaluate(sichtbar), 50, "main groups only: H and He, then 8 per period from 2 to 7");
+    await page.click('.ps-modus [data-modus="alle"]');
+    assert.equal(await page.evaluate(sichtbar), await count(".element"), "'All' shows every element");
+    assert.equal(await page.evaluate("document.getElementById('psWerkzeug').contains(document.querySelector('.catbox'))"), true, "categories above the table");
+
+    await page.click('.leiste__tab[data-ansicht="bindung"]');
+    assert.equal(await isShown("#bondbar"), true);
+    await page.click('.leiste__tab[data-ansicht="wissen"]');
+    assert.equal(await isShown("#bondbar"), false, "bond mode ends when another view is chosen");
+    assertNoErrors();
+  } finally {
+    await page.viewport();
+  }
+});
