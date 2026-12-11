@@ -244,7 +244,8 @@ export function create(spiel, data, ctx) {
     if (runde) runde.fertig = true;
     runde = null;
     overlay.hidden = true;
+    ctx.nachSchliessen?.();
   }
 
-  return { open, close };
+  return { open, close, fenster: bereit.then(() => overlay) };
 }

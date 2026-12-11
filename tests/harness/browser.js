@@ -116,6 +116,11 @@ function createPage(client) {
     click(selector) {
       return evaluate(`document.querySelector(${JSON.stringify(selector)}).click()`);
     },
+    // Bildschirmgröße wie auf einem Handy (z. B. 390 × 844); ohne Angabe wieder das normale Fenster
+    viewport(width, height) {
+      if (!width) return client.send("Emulation.clearDeviceMetricsOverride");
+      return client.send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 2, mobile: true });
+    },
     pressKey(key) {
       return evaluate(`document.dispatchEvent(new KeyboardEvent("keydown", { key: ${JSON.stringify(key)}, bubbles: true }))`);
     }

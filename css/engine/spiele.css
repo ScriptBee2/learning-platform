@@ -165,3 +165,50 @@
   .overlay--ansicht .spiel-postit::before { height: 10px; }
   .overlay--ansicht .spiel-postit__icon { margin: 0; }
 }
+
+/* Spielkopf (html/vorlagen/spiele.html): nur in der Handy-Ansicht */
+.spiel-kopf { display: none; }
+
+/* Handy: ein Spiel ist eine Ansicht der unteren Leiste (wie Quiz und Übungen). Oben am Rand Name mit Würfel, rechts
+   „Alle Spiele“ (solange das Spiel sein ✕ zeigt) oder „Beenden“ (solange es seinen Abbrechen-Knopf zeigt).
+   Darunter die Spielfläche über die ganze Höhe; die Spielzeile (Punkte) liegt als Schild in ihrer rechten oberen Ecke:
+   beide teilen sich dieselbe Rasterzelle. */
+@media (max-width: 600px) {
+  .overlay--ansicht > .spiel-dialog {
+    display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); overflow: hidden;
+    padding: var(--sp-4) var(--sp-4) var(--sp-3);
+  }
+  .overlay--ansicht > .spiel-dialog > :not(.spiel-kopf, .close) { grid-area: 2 / 1; }
+
+  .overlay--ansicht .spiel-kopf {
+    display: flex; align-items: center; gap: var(--sp-2);
+    margin: 0 0 var(--sp-3); padding-bottom: var(--sp-2); border-bottom: 1px solid var(--border);
+  }
+  .spiel-kopf__name { display: flex; align-items: center; gap: var(--sp-2); margin: 0; font-size: var(--fs-xl); line-height: 1.5; color: var(--text-strong); }
+  .spiel-kopf__name .panel__icon { width: 1em; height: 1em; color: var(--green-text); }
+  .spiel-kopf__link {
+    margin-left: auto; min-height: 40px; padding: 0 4px; border: 0; background: none;
+    color: var(--text-muted); font: 700 var(--fs-sm) var(--font); text-decoration: underline; text-underline-offset: 3px;
+  }
+  .spiel-dialog:has(> .close[hidden]) .spiel-kopf__link--alle,
+  .spiel-dialog:not(:has(> .spiel-hud [data-action="cancel"]:not([hidden], [hidden] *))) .spiel-kopf__link--beenden { display: none; }
+
+  /* Spielzeile: Name steht oben, Abbrechen heißt dort „Beenden“ – übrig bleiben die Punkte als Schild */
+  .overlay--ansicht .spiel-dialog > .spiel-hud {
+    z-index: 5; align-self: start; justify-self: end; margin: 8px; pointer-events: none;
+  }
+  .overlay--ansicht .spiel-dialog > .spiel-hud :is(.spiel-hud__target, [data-action="cancel"]) { display: none; }
+  .overlay--ansicht .spiel-dialog > .spiel-hud .spiel-hud__score {
+    padding: 3px 10px; border-radius: var(--r-pill); font-size: var(--fs-sm);
+    background: color-mix(in srgb, var(--surface) 92%, transparent); box-shadow: var(--shadow-sm);
+  }
+
+  /* Start-, Ende- und Abbruchschirm: große Knöpfe; Antworten groß genug für den Daumen, kein Hover */
+  .overlay--ansicht .spiel-screen .btn-row { flex-wrap: wrap; justify-content: center; }
+  .overlay--ansicht .spiel-screen .btn { min-height: 52px; padding: 0 var(--sp-6); font-size: var(--fs-md); }
+  .overlay--ansicht .spiel-race-opt { min-height: 52px; font-size: var(--fs-md); }
+  .overlay--ansicht .spiel-race-opt:hover { transform: none; box-shadow: none; }
+
+  /* Maskottchen unten rechts macht während eines Spiels Pause (das im Spiel selbst bleibt) */
+  body:has(.overlay--ansicht:not([hidden]) > .spiel-dialog) :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline) { display: none; }
+}

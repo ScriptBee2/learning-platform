@@ -3,7 +3,8 @@
 // Jeder Eintrag ist eine eigene Ansicht zwischen Kopf und Leiste:
 //   Lernkarten  das Seitenmenü über die ganze Breite, nur mit dem Kartenstapel (data-ansicht="lernkarten" an <html>)
 //   Übungen, Quiz, Spiele  der Knopf im Panel öffnet sein Fenster; das Fenster wird mit .overlay--ansicht zur Ansicht.
-//   Schließt sich das Fenster (Beenden, Escape …), ist wieder „Wissen" gewählt.
+//   Schließt sich das Fenster (Beenden, Escape …), ist wieder „Wissen" gewählt – außer die Ansicht ist weitergewandert:
+//   hat ein anderes Fenster die Klasse übernommen (Spielauswahl → Spiel und zurück, js/engine/spiele.js), gilt dieses.
 import { ICONS } from "../core/panel.js";
 
 export function baueLeiste({ t, sidebar, accent, schliesseFenster }) {
@@ -50,8 +51,11 @@ export function baueLeiste({ t, sidebar, accent, schliesseFenster }) {
   };
   const alsAnsicht = overlay => {
     overlay.classList.add("overlay--ansicht");
+    beobachter?.disconnect();
     beobachter = new MutationObserver(() => {
       if (!overlay.hidden) return;
+      const weiter = overlay.classList.contains("overlay--ansicht") ? null : document.querySelector(".overlay--ansicht");
+      if (weiter) { alsAnsicht(weiter); return; }
       fensterZu();
       markieren("wissen");
     });

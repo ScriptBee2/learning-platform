@@ -459,3 +459,54 @@ test("the sorting belt scores a drop into the right box and explains a wrong one
   assert.equal(await isShown("#sortierHall"), false);
   assertNoErrors();
 });
+
+test("on a phone a game takes over the games view of the bottom bar and 'All games' brings the chooser back", async () => {
+  await page.viewport(390, 844);
+  try {
+    await visit(GAMES_PAGE, "document.querySelector('.leiste')");
+    await page.click('.leiste__tab[data-ansicht="spiele"]');
+    assert.equal(await isShown("#spielChoose.overlay--ansicht"), true);
+    await page.click('.spiel-postit[data-spiel="wortfangen"]');
+    await page.waitFor("!document.getElementById('spielGame').hidden");
+    assert.equal(await isShown("#spielGame.overlay--ansicht"), true, "the game is the view now");
+    assert.equal(await page.evaluate("document.querySelector('.leiste__tab[aria-current]').dataset.ansicht"), "spiele");
+    assert.equal(await page.evaluate("getComputedStyle(document.querySelector('#spielGame .spiel-kopf__link--alle')).display === 'none'"), false);
+    await page.click("#spielGame .spiel-kopf__link--alle");
+    await pause(50);
+    assert.equal(await isShown("#spielGame"), false);
+    assert.equal(await isShown("#spielChoose.overlay--ansicht"), true, "back on the chooser");
+    assert.equal(await page.evaluate("document.querySelector('.leiste__tab[aria-current]').dataset.ansicht"), "spiele");
+    await page.click('.leiste__tab[data-ansicht="wissen"]');
+    assert.equal(await count(".overlay--ansicht"), 0);
+    assertNoErrors();
+  } finally {
+    await page.viewport();
+  }
+});
+
+test("on a phone 'Stop' in a running quiz asks first, and only once an answer was given", async () => {
+  await page.viewport(390, 844);
+  try {
+    await visit(GAMES_PAGE, "document.querySelector('.leiste')");
+    await page.click('.leiste__tab[data-ansicht="quiz"]');
+    await page.click(".overlay--ansicht .level-card:not(:disabled)");
+    assert.equal(await count(".qz.is-laeuft"), 1);
+    await page.click(".overlay--ansicht .lern-beenden");
+    assert.equal(await count(".overlay--ansicht .level-card"), 3, "nothing answered yet: straight back to the levels");
+    await page.click(".overlay--ansicht .level-card:not(:disabled)");
+    await page.click(".overlay--ansicht .qz-opt:not([data-right])");
+    assert.equal(await isShown(".qz-rueck"), true);
+    await page.click(".overlay--ansicht .lern-beenden");
+    assert.equal(await count(".lern-rueckfrage:not([hidden])"), 1);
+    await page.click(".lern-rueckfrage:not([hidden]) [data-ref='bleiben']");
+    assert.equal(await count(".lern-rueckfrage:not([hidden])"), 0);
+    assert.equal(await count(".overlay--ansicht .qz-stage"), 1, "keep going stays on the question");
+    await page.click(".overlay--ansicht .lern-beenden");
+    await page.click(".lern-rueckfrage:not([hidden]) [data-ref='beenden']");
+    assert.equal(await count(".overlay--ansicht .level-card"), 3);
+    assert.equal(await count(".qz.is-laeuft"), 0);
+    assertNoErrors();
+  } finally {
+    await page.viewport();
+  }
+});

@@ -1,0 +1,7 @@
+<!-- Spiele: was alle Spiel-Fenster teilen. Einsetzen: js/engine/spiele.js.
+     Spielkopf: nur auf dem Handy (das Spiel als Ansicht der unteren Leiste). Name mit Würfel, rechts „Alle Spiele“
+     (vor und nach dem Spiel) oder „Beenden“ (während des Spiels). Die Knöpfe lösen die Aktionen des Spiels aus
+     (data-action); welcher zu sehen ist, folgt dem ✕ und dem Abbrechen-Knopf des Spiels (css/engine/spiele.css). -->
+<template data-vorlage="spiel-kopf">
+  <div class="spiel-kopf"><h2 class="spiel-kopf__name"></h2><button type="button" class="spiel-kopf__link spiel-kopf__link--alle" data-action="close" data-t="spiele.alle"></button><button type="button" class="spiel-kopf__link spiel-kopf__link--beenden" data-action="cancel" data-t="common.beenden"></button></div>
+</template>

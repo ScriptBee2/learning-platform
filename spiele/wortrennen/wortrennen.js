@@ -287,7 +287,8 @@ export function create(spiel, data, ctx) {
     stopAll();
     current = null;
     overlay.hidden = true;
+    ctx.nachSchliessen?.();
   }
 
-  return { open, close };
+  return { open, close, fenster: bereit.then(() => overlay) };
 }

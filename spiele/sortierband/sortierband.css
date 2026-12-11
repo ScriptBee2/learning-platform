@@ -134,3 +134,17 @@
 @media (prefers-reduced-motion: reduce) {
   .sb-belt, .sb-item, .sb-bin.is-ok, .sb-bin.is-no, .sb-note.is-shown, .sb-pop { animation: none; }
 }
+
+/* Handy (Spiel als Ansicht, css/engine/spiele.css): Halle oben, Kisten nah am Band, darunter bleibt frei.
+   Das Tempo rechnet sortierband.js in Bandlängen – auf dem schmalen Band bleibt genauso viel Zeit zum Ziehen. */
+@media (max-width: 600px) {
+  .spiel-sortierband.overlay--ansicht { --sb-halle-hoehe: 450px; --sb-kiste-hoehe: 140px; --sb-schacht-breite: 84px; }
+  .overlay--ansicht .sb-hall { align-self: start; height: var(--sb-halle-hoehe); min-height: 0; }
+  .overlay--ansicht .sb-lamp--b { left: 52%; }   /* Platz für das Punkte-Schild rechts oben */
+  .overlay--ansicht .sb-bins { gap: 14px; padding: 0 12px; }
+  .overlay--ansicht .sb-sign { min-width: 0; padding: 9px 14px 10px; }
+  /* drei Kisten: Schilder kleiner, sonst ragen sie über die Kisten hinaus */
+  .overlay--ansicht .sb-bins:has(.sb-bin:nth-child(3)) { gap: 10px; padding: 0 10px; }
+  .overlay--ansicht .sb-bins:has(.sb-bin:nth-child(3)) .sb-sign { padding: 7px 9px 8px; border-width: 2px; font-size: 13px; }
+  .overlay--ansicht .sb-note { top: 170px; width: calc(100% - 32px); padding: 8px 12px; }
+}

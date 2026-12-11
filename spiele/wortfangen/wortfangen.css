@@ -89,3 +89,10 @@
   .wf-bubble { animation: none; display: none; }
   .wf-field { transition: none; }
 }
+
+/* Handy (Spiel als Ansicht, css/engine/spiele.css): Feld füllt die Höhe, Ziel und Punkte stehen in der Leiste im Feld */
+@media (max-width: 600px) {
+  .overlay--ansicht .wf-fieldbar { padding: 0 var(--sp-3); }
+  .overlay--ansicht .wf-word { padding: 10px 18px; }
+  .overlay--ansicht .wf-word:hover { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+}

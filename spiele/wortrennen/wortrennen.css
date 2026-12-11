@@ -113,3 +113,11 @@
   .wr-runner--jump .wr-runner__fig, .wr-runner--trip .wr-runner__fig { animation: none; }
   .wr-hurdle { transition: none; }
 }
+
+/* Handy (Spiel als Ansicht, css/engine/spiele.css): Szene oben, die Wortarten der Runde unten untereinander (Daumen) */
+@media (max-width: 600px) {
+  .overlay--ansicht .wr-scene { flex: none; height: 300px; }
+  .overlay--ansicht .wr-ask { margin-top: auto; padding-top: var(--sp-3); }
+  .overlay--ansicht .wr-ask .spiel-race-opts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .overlay--ansicht .wr-ask .spiel-race-opt { min-height: 58px; font-size: 1.15rem; }
+}
