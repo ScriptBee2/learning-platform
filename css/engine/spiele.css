@@ -208,3 +208,11 @@
   /* Maskottchen unten rechts macht während eines Spiels Pause (das im Spiel selbst bleibt) */
   body:has(.overlay--ansicht:not([hidden]) > .spiel-dialog) :is(.hamster-tip, .nacho-tip, .fisch-tip, .schildkroete-tip):not(.hamster-tip--inline, .nacho-tip--inline, .fisch-tip--inline, .schildkroete-tip--inline) { display: none; }
 }
+
+/* Niedrige Handys: Start-, Ende- und Abbruchschirm enger, damit „Spiel starten“ ohne Rollen zu sehen ist */
+@media (max-width: 600px) and (max-height: 760px) {
+  .overlay--ansicht .spiel-screen { gap: var(--sp-2); }
+  .overlay--ansicht .spiel-screen .spiel-mascot { --mascot-size: 80px; min-height: 80px; }
+  .overlay--ansicht .spiel-screen h2 { font-size: var(--fs-xl); }
+  .overlay--ansicht .spiel-screen .btn { min-height: 48px; }
+}
