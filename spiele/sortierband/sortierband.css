@@ -3,7 +3,6 @@
    Die Halle ist eine Zeichnung: Farben, die mehrfach vorkommen, stehen als Palette oben; Einzeltöne beim gezeichneten Teil. */
 
 .spiel-sortierband {
-  --spiel-breite: 790px;            /* Spielfenster so breit wie das Forscher-Labor */
   --sb-metall-glanz: #e2e8f0;
   --sb-metall-hell:  #94a3b8;
   --sb-metall:       #64748b;
@@ -18,7 +17,7 @@
 
 /* Halle */
 .sb-hall {
-  position: relative; height: 380px; overflow: hidden; touch-action: none; user-select: none;
+  position: relative; min-height: 380px; overflow: hidden; touch-action: none; user-select: none;   /* füllt die Spielfläche */
   container-type: size;             /* Herunterfallen geht relativ zur Hallenhöhe (cqh) */
   border: 1px solid var(--border-strong); border-radius: var(--r-lg); box-shadow: var(--shadow-inset);
   background:
@@ -47,7 +46,7 @@
   background: linear-gradient(var(--sb-metall-hell), var(--sb-metall)); border: 2px solid var(--sb-metall-dunkel); border-top: none; }
 .sb-frame::before { content: ""; position: absolute; left: 6px; right: 6px; top: 4px; height: 12px;
   background: radial-gradient(circle at 6px 6px, var(--sb-metall-glanz) 0 3px, var(--sb-metall-dunkel) 3.5px 6px, transparent 6.5px) 0 0 / 30px 12px repeat-x; }
-.sb-leg { position: absolute; top: 162px; width: 14px; height: 156px; background: linear-gradient(90deg, var(--sb-metall), var(--sb-metall-hell), var(--sb-metall)); border: 2px solid var(--sb-metall-dunkel); border-top: none; }
+.sb-leg { position: absolute; top: 162px; bottom: 62px; width: 14px;   /* vom Band bis auf den Boden (Boden 64 px hoch) */ background: linear-gradient(90deg, var(--sb-metall), var(--sb-metall-hell), var(--sb-metall)); border: 2px solid var(--sb-metall-dunkel); border-top: none; }
 .sb-leg::after { content: ""; position: absolute; left: -9px; bottom: -4px; width: 28px; height: 8px; border-radius: 3px; background: var(--sb-metall-dunkel); }
 .sb-leg--a { left: 150px; }
 .sb-leg--b { right: 90px; }
@@ -119,7 +118,7 @@
 .sb-topics { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-2); margin: var(--sp-2) 0 var(--sp-3); }
 .sb-topics .spiel-race-opt.is-on { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .sb-topics__boxes { min-height: 1.4em; color: var(--text-muted); font-weight: 700; }
-.sb-screen { min-height: 420px; padding: var(--sp-4) var(--sp-2); }
+.sb-screen { padding: var(--sp-4) var(--sp-2); }
 
 @media (prefers-reduced-motion: reduce) {
   .sb-belt, .sb-item, .sb-bin.is-ok, .sb-bin.is-no, .sb-note.is-shown, .sb-pop { animation: none; }

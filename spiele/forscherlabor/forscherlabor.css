@@ -1,16 +1,20 @@
-/* Spiel „Forscher-Labor": Versuchsbühne, Frage-Zeile mit Maskottchen-Sprechblase. Gemeinsames in ../spiele.css,
-   die runden Antwortknöpfe (.spiel-race-opt) aus spiele.css. */
+/* Spiel „Forscher-Labor": Versuchsbühne, Frage-Zeile mit Maskottchen-Sprechblase.
+   Spiel-Paket: lädt sich selbst (forscherlabor.js). Gemeinsames (Fenster, HUD, Schirme, runde Knöpfe) in css/engine/spiele.css.
+   Die Versuche zeichnet forscherlabor-versuche.js (Farben dort als Palette). */
 
-/* Spielfenster schmaler als die anderen Spiele: passt so samt Frage-Zeile auf den Bildschirm */
-#spielLabor .spiel-dialog { max-width: 790px; width: min(92vw, 790px); }
 
-/* Bühne: Rahmen wie die Rennszene */
+/* Spiel in der Fläche: oben die Bühne, darunter die Frage-Zeile. Die Bühne bekommt die Höhe, die die Frage-Zeile
+   übrig lässt; die Breite folgt aus dem Seitenverhältnis 2 : 1 (Zeichnungen 600 × 300), mittig. So passt sie in jedes
+   Fenster, ohne abgeschnitten oder verzerrt zu werden. */
+.labor-play { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+
 .labor-scene {
   position: relative; overflow: hidden;
+  height: 100%; aspect-ratio: 2 / 1; max-width: 100%; justify-self: center;
   border: 1px solid var(--border-strong); border-radius: var(--r-lg);
   box-shadow: var(--shadow-inset); background: #f6f1e8;
 }
-.labor-scene svg { display: block; width: 100%; height: auto; }
+.labor-scene svg { display: block; width: 100%; height: 100%; }
 
 /* Frage-Zeile: Frage und Antworten mittig unter der Bühne, das Maskottchen (seine Sprechblase erklärt) unten links */
 .labor-ask { position: relative; }
@@ -46,7 +50,12 @@
 .labor-pop { display: inline-block; animation: labor-pop .45s ease; }
 @keyframes labor-pop { 50% { transform: scale(1.4); color: var(--success-text); } }
 
-.labor-screen { min-height: 300px; padding: var(--sp-4) var(--sp-2); }
+.labor-screen { padding: var(--sp-4) var(--sp-2); }
+/* Auswertung mit kniffligen Versuchen (bis zu 10 Chips): Chips über die ganze Breite, Maskottchen kleiner
+   (wie bei der Auswertung mit Merkzettel) – so passt alles in das feste Fenster */
+.labor-screen .spiel-chips { max-width: none; }
+.labor-screen:has(.spiel-chips) .spiel-mascot { --mascot-size: 96px; min-height: 96px; }
+.labor-screen:has(.spiel-chips) .spiel-mascot > * { margin-top: 0; }   /* der Maskottchen-Rahmen bringt eigenen Abstand nach oben mit */
 
 @media (max-width: 640px) {
   .labor-ask__mascot { width: 90px; height: 90px; --mascot-tip-size: 90px; --hamster-tip-size: 90px; }

@@ -226,9 +226,13 @@ test("custom pages and their explanations render completely in English", async (
   assert.equal(await page.evaluate("!!document.querySelector('.back svg')"), true);
   await page.click("#quizBtn");
   await page.click(".level-card");
-  // Fragen mit Bild (.qz-fig) tragen Beschriftungen im SVG; nur der Fragetext zählt
-  const question = await page.evaluate("(() => { const q = document.querySelector('.qz-q').cloneNode(true); q.querySelectorAll('.qz-fig').forEach(f => f.remove()); return q.textContent.trim(); })()");
-  assert.match(question, /^Which|^What|^Why|^How|^An /);
+  // Die Frage steht in der englischen Quizdatei (nicht die deutsche als Ersatz). Fragen mit Bild (.qz-fig)
+  // tragen Beschriftungen im SVG; verglichen wird nur der Fragetext.
+  const plain = html => { const node = document.createElement("div"); node.innerHTML = html; node.querySelectorAll(".qz-fig").forEach(f => f.remove()); return node.textContent.trim(); };
+  const shown = await page.evaluate(`(${plain})(document.querySelector('.qz-q').innerHTML)`);
+  const english = JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/content/chemie/sek2/periodensystem/quiz.en.json"), "utf8"));
+  const englishTexts = await page.evaluate(`${JSON.stringify(english.fragen.map(frage => frage.q))}.map(${plain})`);
+  assert.ok(englishTexts.includes(shown), `not an English question: ${shown}`);
   assertNoErrors();
 });
 
@@ -358,11 +362,15 @@ const GAMES_PAGE = "html/page.html?view=thema&modul=deutsch-os-kl5-grundlagen&id
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
 const count = selector => page.evaluate(`document.querySelectorAll(${JSON.stringify(selector)}).length`);
 
+// Spiele sind Pakete: Templates und CSS lädt das Spiel selbst, das Fenster kann einen Augenblick später kommen
+const GAME_WINDOWS = { wortfangen: "#spielGame", wortrennen: "#spielRennen", forscherlabor: "#spielLabor", sortierband: "#spielSortier" };
+
 async function openGame(id) {
   await page.click("#spielOpen");
   assert.equal(await isShown("#spielChoose"), true);
   await page.click(`.spiel-postit[data-spiel="${id}"]`);
   assert.equal(await isShown("#spielChoose"), false);
+  await page.waitFor(`document.querySelector('${GAME_WINDOWS[id]}:not([hidden]) .spiel-screen [data-action="start"]')`);
 }
 
 test("word catching stops for good when it is closed during the intro or cancelled mid-round", async () => {
@@ -370,18 +378,18 @@ test("word catching stops for good when it is closed during the intro or cancell
   await openGame("wortfangen");
   assert.equal(await isShown("#spielGame"), true);
   await page.click("#spielStart");
-  assert.equal(await count(".spiel-intro__art"), 1);
+  assert.equal(await count(".wf-intro__art"), 1);
   await page.click("#spielClose");
   await pause(3200);
-  assert.equal(await count(".spiel-word"), 0, "no round starts after closing during the intro");
+  assert.equal(await count(".wf-word"), 0, "no round starts after closing during the intro");
 
   await openGame("wortfangen");
   await page.click("#spielStart");
-  await page.waitFor("document.querySelector('.spiel-word')");
+  await page.waitFor("document.querySelector('.wf-word')");
   await page.click("#spielAbbr");
   assert.equal(await count("#spielAgain"), 1);
   await pause(1500);
-  assert.equal(await count(".spiel-word"), 0, "no words rise after cancelling");
+  assert.equal(await count(".wf-word"), 0, "no words rise after cancelling");
   assertNoErrors();
 });
 
@@ -422,8 +430,6 @@ test("the research lab explains in the mascot's speech bubble and stays cancelle
 test("the sorting belt scores a drop into the right box and explains a wrong one", async () => {
   await visit(PHYSIK_PAGE, "document.getElementById('spielOpen')");
   await openGame("sortierband");
-  // Spiel-Paket: Templates und CSS lädt das Spiel selbst, das Fenster kann einen Augenblick später kommen
-  await page.waitFor("document.querySelector('#spielSortier:not([hidden]) #sbStartBtn')");
   await page.click("#sbStartBtn");
   // Teil per Zeiger-Ereignissen in eine Kiste ziehen: erst die richtige (aus den Spieldaten), dann eine falsche
   const dragInto = pickRight => page.evaluate(`(async () => {

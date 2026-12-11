@@ -65,6 +65,6 @@ npm run new-profile -- --module mathe-sek2-grundlagen,chemie-sek2-bindungsarten 
 ## Adding content
 
 - **New rule card, flashcard, exercise or tip** → edit the JSON file of the module in `data/content/`. Schemas: `docs/architektur.md`.
-- **New game** → one module in `js/engine/spiele/<id>.js` plus `css/engine/spiele/<id>.css`, registered in `GAMES` in `js/engine/spiele.js`. Details: `docs/architektur.md`.
+- **New game** → a package folder `spiele/<id>/` with `<id>.html` (templates), `<id>.css` and `<id>.js`, registered in `GAMES` in `js/engine/spiele.js`. The package loads its own HTML and CSS. Details: `docs/architektur.md`.
 - **New topic** → add a module to `data/catalog.json` (start with `"draft": true`), add its content files, run `npm test`, check it with the teacher profile, then remove `draft` and add it to student profiles. A draft may still lack content files, and it may already be in a student profile: students only see it once `draft` is gone.
 - **New language** → add it to `sprachen` in the catalog, add `data/i18n/<lang>.json` with every key, then add a translation next to every `*.de.json` file (content, `data/explain/`, `data/chemie/`). `npm test` checks that each translation has the same structure as the German file.

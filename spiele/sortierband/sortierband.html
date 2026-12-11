@@ -3,7 +3,7 @@
 
 <template data-vorlage="fenster">
   <div class="overlay spiel-sortierband" id="spielSortier" hidden>
-    <div class="dialog spiel-dialog" role="dialog" aria-modal="true" aria-labelledby="sortierTitel">
+    <div class="dialog spiel-dialog spiel-dialog--fest" role="dialog" aria-modal="true" aria-labelledby="sortierTitel">
       <button type="button" class="close" id="sortierClose" data-action="close" data-t-attr="aria-label:common.close" hidden>&times;</button>
       <div class="spiel-hud">
         <div class="spiel-hud__target" id="sortierTitel"></div>
@@ -12,20 +12,22 @@
           <button type="button" class="btn btn--sm" id="sortierAbbr" data-action="cancel" data-t="spiele.cancel"></button>
         </div>
       </div>
-      <div class="sb-hall" id="sortierHall" role="img" data-t-attr="aria-label:spiele.sortier.hall" hidden>
-        <div class="sb-lamp sb-lamp--a"></div>
-        <div class="sb-lamp sb-lamp--b"></div>
-        <div class="sb-floor"></div>
-        <div class="sb-leg sb-leg--a"></div>
-        <div class="sb-leg sb-leg--b"></div>
-        <div class="sb-frame"></div>
-        <div class="sb-belt" id="sortierBelt"></div>
-        <div class="sb-end"></div>
-        <div class="sb-chute" id="sortierChute"></div>
-        <div class="sb-bins" id="sortierBins"></div>
-        <div class="sb-note" id="sortierNote" hidden><b data-ref="was"></b> <span data-ref="warum"></span></div>
+      <div class="spiel-flaeche">
+        <div class="sb-hall" id="sortierHall" role="img" data-t-attr="aria-label:spiele.sortier.hall" hidden>
+          <div class="sb-lamp sb-lamp--a"></div>
+          <div class="sb-lamp sb-lamp--b"></div>
+          <div class="sb-floor"></div>
+          <div class="sb-leg sb-leg--a"></div>
+          <div class="sb-leg sb-leg--b"></div>
+          <div class="sb-frame"></div>
+          <div class="sb-belt" id="sortierBelt"></div>
+          <div class="sb-end"></div>
+          <div class="sb-chute" id="sortierChute"></div>
+          <div class="sb-bins" id="sortierBins"></div>
+          <div class="sb-note" id="sortierNote" hidden><b data-ref="was"></b> <span data-ref="warum"></span></div>
+        </div>
+        <div class="spiel-screen sb-screen" id="sortierOv" hidden></div>
       </div>
-      <div class="spiel-screen sb-screen" id="sortierOv" hidden></div>
     </div>
   </div>
 </template>

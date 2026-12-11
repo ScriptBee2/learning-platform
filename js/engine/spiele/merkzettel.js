@@ -29,17 +29,8 @@ export function merkzettelHtml(arten, keys, t) {
 
 // Auswertung zusammensetzen. Mit Merkzettel: Kopf (Maskottchen, Ergebnis), Zettel und Knöpfe in einem Raster,
 // das ohne Scrollen passt – am PC Zettel rechts neben Kopf und Knöpfen, auf dem Handy untereinander.
-export function ergebnisHtml(kopfHtml, merkHtml, knoepfeHtml) {
-  if (!merkHtml) return kopfHtml + knoepfeHtml;
-  return '<div class="spiel-result">' +
-    '<div class="spiel-result__head">' + kopfHtml + "</div>" +
-    '<div class="spiel-result__merk">' + merkHtml + "</div>" +
-    '<div class="spiel-result__btns">' + knoepfeHtml + "</div>" +
-  "</div>";
-}
-
-// Wie ergebnisHtml, aber mit fertigen Knoten für Kopf und Knöpfe (Spiel-Pakete mit Templates).
-// Der Merkzettel bleibt HTML: Merksätze und Beispiele kommen mit <b> aus der Spieldatei.
+// Kopf und Knöpfe kommen als fertige Knoten aus den Templates des Spiels; der Merkzettel bleibt HTML
+// (Merksätze und Beispiele kommen mit <b> aus der Spieldatei).
 export function ergebnisKnoten(kopf, merkHtml, knoepfe) {
   const frag = document.createDocumentFragment();
   if (!merkHtml) {

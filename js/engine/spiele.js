@@ -1,10 +1,10 @@
 // Engine „spiele": Panel in der Seitenleiste, Spielauswahl und die einzelnen Spiele.
-// Ein Spiel ist ein Modul mit create(spiel, data, ctx) → { open, close }: noch in ./spiele/<id>.js, als Paket in spiele/<id>/ (HTML, CSS, JS).
+// Ein Spiel ist ein Paket in spiele/<id>/ (HTML-Templates, CSS, JS) mit create(spiel, data, ctx) → { open, close }.
 // Spiele aus den Daten, die es hier nicht gibt (oder mit "soon": true), erscheinen als „Bald".
 import { appendHtml, closeOnBackdrop, closeOnEscape } from "../core/dom.js";
-import * as wortfangen from "./spiele/wortfangen.js";
-import * as wortrennen from "./spiele/wortrennen.js";
-import * as forscherlabor from "./spiele/forscherlabor.js";
+import * as wortfangen from "../../spiele/wortfangen/wortfangen.js";
+import * as wortrennen from "../../spiele/wortrennen/wortrennen.js";
+import * as forscherlabor from "../../spiele/forscherlabor/forscherlabor.js";
 import * as sortierband from "../../spiele/sortierband/sortierband.js";
 import { panelHtml } from "../core/panel.js";
 

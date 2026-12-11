@@ -6,7 +6,7 @@ import { REPO_ROOT } from "../harness/static-server.js";
 import { modulId, contentPath, contentNames, CUSTOM_TYP } from "../../js/core/catalog.js";
 import { ENGINES } from "../../js/engine/registry.js";
 import { GAMES } from "../../js/engine/spiele.js";
-import { VERSUCH_IDS } from "../../js/engine/spiele/forscherlabor-versuche.js";
+import { VERSUCH_IDS } from "../../spiele/forscherlabor/forscherlabor-versuche.js";
 
 const WORD_GAMES = ["wortfangen", "wortrennen"];
 import { PROFILE_ID_PATTERN } from "../../js/core/profile.js";

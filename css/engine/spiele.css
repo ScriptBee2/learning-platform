@@ -36,8 +36,27 @@
 }
 
 /* ===== Spielfenster ===== */
-/* Breite je Spiel über --spiel-breite (Spiel-Paket setzt sie an seinem Fenster) */
-.spiel-dialog { max-width: var(--spiel-breite, 920px); width: min(92vw, var(--spiel-breite, 920px)); padding: var(--sp-6); }
+/* Alle Spielfenster gleich groß: 790 × 560 (nie größer als der Bildschirm). Die Spiele richten sich danach. */
+.spiel-dialog {
+  --spiel-breite: 790px; --spiel-hoehe: 560px;
+  max-width: var(--spiel-breite); width: min(92vw, var(--spiel-breite)); padding: var(--sp-6);
+}
+/* Fenster mit fester Höhe: Kopf oben, darunter die Spielfläche. Spiel, Start, Auswertung und Abbruch liegen alle
+   in derselben Fläche (übereinander, immer nur eins sichtbar) – das Fenster springt nicht, wenn der Schirm wechselt.
+   Jeder Schirm passt in die Fläche; was darüber hinaus fliegt (Konfetti des Maskottchens), wird am Rand abgeschnitten.
+   Scrollen nur, wo es nötig ist und nichts verschiebt: auf schmalen Bildschirmen (Scrollleiste liegt dort über dem
+   Inhalt) und wenn der Bildschirm niedriger ist als das Fenster (560 + Rand). */
+.spiel-dialog--fest {
+  display: flex; flex-direction: column; overflow: hidden;
+  height: min(var(--spiel-hoehe), 100vh - 2 * var(--sp-6));
+  height: min(var(--spiel-hoehe), 100dvh - 2 * var(--sp-6));
+}
+.spiel-dialog--fest > .spiel-hud { flex: none; }
+.spiel-flaeche { position: relative; flex: 1; min-height: 0; display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
+.spiel-flaeche > * { grid-area: 1 / 1; min-height: 0; }
+.spiel-flaeche > .spiel-screen { overflow: clip; }
+@media (max-width: 600px), (max-height: 610px) { .spiel-flaeche > .spiel-screen { overflow-y: auto; } }
+
 .spiel-hud {
   display: flex; flex-wrap: wrap; gap: var(--sp-3);
   align-items: center; justify-content: space-between; margin-bottom: var(--sp-4);
@@ -57,6 +76,9 @@
   cursor: pointer; transition: transform .12s, box-shadow .12s, background .12s;
 }
 .spiel-race-opt:hover { transform: translateY(-2px); box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 35%, transparent); }
+/* richtig / falsch getippt (zusammen mit der Knopf-Klasse, sonst gewinnt deren eigener Hintergrund) */
+.spiel-race-opt.spiel-right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
+.spiel-race-opt.spiel-wrong { background: var(--danger); border-color: var(--danger); color: var(--on-accent); }
 
 /* Start-, Intro-, Abbruch- und Auswertungsschirm */
 .spiel-screen {
@@ -129,7 +151,3 @@
   .spiel-result .spiel-mascot { --mascot-size: 80px; min-height: 80px; }
   .spiel-result .btn-row { flex-wrap: wrap; }
 }
-
-/* richtig / falsch getippt – mit Wort/Knopf zusammen, sonst gewinnt deren eigener Hintergrund (steht in den Spiel-CSS später) */
-:is(.spiel-word, .spiel-race-opt).spiel-right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
-:is(.spiel-word, .spiel-race-opt).spiel-wrong { background: var(--danger); border-color: var(--danger); color: var(--on-accent); }

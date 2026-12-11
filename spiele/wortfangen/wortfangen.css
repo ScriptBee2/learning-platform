@@ -1,10 +1,11 @@
-/* Spiel „Wörter-Fangen": Wörter steigen im Feld auf. Gemeinsames in ../spiele.css. */
+/* Spiel „Wörter-Fangen": Wörter steigen im Feld auf.
+   Spiel-Paket: lädt sich selbst (wortfangen.js). Gemeinsames (Fenster, HUD, Schirme) in css/engine/spiele.css. */
 
-/* helles Feld mit Akzent-Verlauf */
-.spiel-field {
+/* helles Feld mit Akzent-Verlauf; füllt das Fenster unter dem Kopf (Start-, Intro- und Auswertungsschirm liegen im Feld) */
+.wf-field {
   --fieldbar-h: 52px;
   position: relative; overflow: hidden; isolation: isolate;
-  height: min(58vh, 460px); border: 1px solid var(--border-strong); border-radius: var(--r-lg);
+  flex: 1; min-height: 0; border: 1px solid var(--border-strong); border-radius: var(--r-lg);
   background:
     radial-gradient(120% 70% at 50% 108%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 70%),
     radial-gradient(90% 60% at 15% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
@@ -14,8 +15,8 @@
 }
 
 /* aufsteigende Deko-Blasen (hinter den Wörtern) */
-.spiel-bubbles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-.spiel-bubble {
+.wf-bubbles { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.wf-bubble {
   position: absolute; bottom: -60px; border-radius: 50%;
   background:
     radial-gradient(circle at 32% 26%, color-mix(in srgb, var(--shine) 95%, transparent), color-mix(in srgb, var(--shine) 18%, transparent) 15%, transparent 32%),
@@ -25,9 +26,10 @@
         color-mix(in srgb, var(--accent) 45%, transparent) 92%, transparent 100%);
   border: 1px solid color-mix(in srgb, var(--accent) 30%, color-mix(in srgb, var(--shine) 70%, transparent));
   box-shadow: inset 0 0 12px color-mix(in srgb, var(--accent) 18%, transparent), var(--shadow-sm);
-  opacity: 0; animation: spiel-rise linear infinite;
+  opacity: 0; animation: wf-rise linear infinite;
+  width: var(--size); height: var(--size); left: var(--x); animation-duration: var(--dauer); animation-delay: var(--verz);
 }
-@keyframes spiel-rise {
+@keyframes wf-rise {
   0%   { transform: translate(0, 0) scale(.9);         opacity: 0; }
   12%  { opacity: .75; }
   50%  { transform: translate(14px, -250px) scale(1.05); }
@@ -36,22 +38,22 @@
 }
 
 /* Leiste oben im Feld: Ziel und Punkte – die Wörter steigen darunter durch (Abbrechen bleibt über dem Feld) */
-.spiel-fieldbar {
+.wf-fieldbar {
   position: absolute; top: 0; left: 0; right: 0; z-index: 4; height: var(--fieldbar-h); margin: 0;
   flex-wrap: nowrap; padding: 0 var(--sp-4);
   background: color-mix(in srgb, var(--surface) 94%, transparent); border-bottom: 1px solid var(--border);
 }
-.spiel-fieldbar[hidden] { display: none; }
+.wf-fieldbar[hidden] { display: none; }
 
 /* Rundentimer direkt unter der Leiste */
-.spiel-timebar {
-  position: absolute; top: var(--fieldbar-h); left: 0; height: 6px; width: 100%;
+.wf-timebar {
+  position: absolute; top: var(--fieldbar-h); left: 0; height: 6px; width: calc(var(--rest, 0) * 100%);
   background: var(--accent); z-index: 3;
   box-shadow: 0 0 10px color-mix(in srgb, var(--accent) 60%, transparent);
 }
 
 /* fliegendes Wort = Button (barrierefrei), hinter dem Timebalken (z-index 1) */
-.spiel-word {
+.wf-word {
   position: absolute; transform: translate(-50%, -50%); z-index: 1;
   padding: var(--sp-2) var(--sp-4);
   border: 1px solid var(--border-strong); border-radius: var(--r-pill);
@@ -61,29 +63,29 @@
   box-shadow: var(--shadow-sm);
   transition: background .12s, border-color .12s, transform .12s, box-shadow .12s;
 }
-.spiel-word:hover { border-color: var(--accent); box-shadow: 0 4px 16px color-mix(in srgb, var(--accent) 40%, transparent); }
-.spiel-word:disabled { pointer-events: none; }
-.spiel-word.spiel-right { transform: translate(-50%, -50%) scale(1.25); }
-.spiel-word.spiel-wrong { transform: translate(-50%, -50%) scale(.85); }
+.wf-word:hover { border-color: var(--accent); box-shadow: 0 4px 16px color-mix(in srgb, var(--accent) 40%, transparent); }
+.wf-word:disabled { pointer-events: none; }
+.wf-word.spiel-right { transform: translate(-50%, -50%) scale(1.25); background: var(--success); border-color: var(--success); color: var(--on-accent); }
+.wf-word.spiel-wrong { transform: translate(-50%, -50%) scale(.85); background: var(--danger); border-color: var(--danger); color: var(--on-accent); }
 
 /* Schirm über dem Feld: Start / Intro / Auswertung */
-.spiel-overlay {
+.wf-overlay {
   position: absolute; inset: 0; z-index: 5; padding: var(--sp-6);
   background: color-mix(in srgb, var(--surface) 82%, transparent);
   backdrop-filter: blur(2px);
 }
 
 /* Start- und Endschirm: ohne Feld-Rahmen und Blasen, wie bei den anderen Spielen auf dem Fenster-Hintergrund */
-.spiel-field:has(> .spiel-overlay:not([hidden]) .spiel-mascot) { background: none; border-color: transparent; box-shadow: none; }
-.spiel-field:has(> .spiel-overlay:not([hidden]) .spiel-mascot) .spiel-bubbles { display: none; }
-.spiel-overlay:has(.spiel-mascot) { background: none; backdrop-filter: none; padding: var(--sp-4) var(--sp-2); }
+.wf-field:has(> .wf-overlay:not([hidden]) .spiel-mascot) { background: none; border-color: transparent; box-shadow: none; }
+.wf-field:has(> .wf-overlay:not([hidden]) .spiel-mascot) .wf-bubbles { display: none; }
+.wf-overlay:has(.spiel-mascot) { background: none; backdrop-filter: none; padding: var(--sp-4) var(--sp-2); }
 
 /* Runden-Intro: kurze Erinnerung an die Wortart */
 /* .spiel-screen davor, damit die allgemeinen h2/p-Regeln des Schirms nicht gewinnen */
-.spiel-screen .spiel-intro__art { color: var(--accent-text); font-size: var(--fs-hero); line-height: 1.1; }
-.spiel-screen .spiel-intro__hint { font-size: var(--fs-xl); color: var(--text); }
+.spiel-screen .wf-intro__art { color: var(--accent-text); font-size: var(--fs-hero); line-height: 1.1; }
+.spiel-screen .wf-intro__hint { font-size: var(--fs-xl); color: var(--text); }
 
 @media (prefers-reduced-motion: reduce) {
-  .spiel-bubble { animation: none; display: none; }
-  .spiel-field { transition: none; }
+  .wf-bubble { animation: none; display: none; }
+  .wf-field { transition: none; }
 }

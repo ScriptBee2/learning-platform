@@ -1,0 +1,70 @@
+<!-- Wörter-Fangen: Templates des Spiels. Texte über data-t (Schlüssel in data/i18n), Inhalte aus der Spieldatei setzt wortfangen.js.
+     Leerraum nur zwischen Block-/Flex-Elementen; in Zeilen mit Text steht alles bewusst ohne Umbruch. -->
+
+<template data-vorlage="fenster">
+  <div class="overlay spiel-wortfangen" id="spielGame" hidden>
+    <div class="dialog spiel-dialog spiel-dialog--fest" id="spielDialog" role="dialog" aria-modal="true" aria-labelledby="spielTitel">
+      <button type="button" class="close" id="spielClose" data-action="close" data-t-attr="aria-label:common.close" hidden>&times;</button>
+      <div class="spiel-hud">
+        <div class="spiel-hud__target" id="spielTitel"></div>
+        <button type="button" class="btn btn--sm" id="spielAbbr" data-action="cancel" data-t="spiele.cancel" hidden></button>
+      </div>
+      <div class="wf-field" id="spielField">
+        <div class="wf-bubbles" id="spielBubbles"></div>
+        <!-- Leiste im Feld: Ziel und Punkte. Start-, Intro- und Auswertungsschirm liegen darüber – dann ist sie weg. -->
+        <div class="wf-fieldbar spiel-hud" id="spielHudRight" hidden>
+          <div class="spiel-hud__target" id="spielTarget"></div>
+          <span class="spiel-hud__score"><span data-t="spiele.scoreLabel"></span> <b id="spielScore">0</b></span>
+        </div>
+        <div class="wf-timebar" id="spielTimebar"></div>
+        <div class="wf-overlay spiel-screen" id="spielOv"></div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Startschirm -->
+<template data-vorlage="start">
+  <div class="spiel-mascot" id="spielMascot"></div>
+  <h2 data-ref="titel"></h2>
+  <p data-ref="untertitel"></p>
+  <button type="button" class="btn btn--primary" id="spielStart" data-action="start" data-t="spiele.startCta"></button>
+</template>
+
+<!-- kurze Erinnerung an die Wortart vor der Runde -->
+<template data-vorlage="intro">
+  <p class="eyebrow" data-t="spiele.roundEyebrow"></p>
+  <h2 class="wf-intro__art" data-ref="art"></h2>
+  <p class="wf-intro__hint" data-ref="hint"></p>
+</template>
+
+<!-- Ziel der Runde in der Leiste: „Fang alle <b>Nomen</b>!" – Satz aus spiele.catchAll, Wortart fett -->
+<template data-vorlage="ziel">
+  <span data-ref="vor"></span><b data-ref="art"></b><span data-ref="nach"></span>
+</template>
+
+<!-- aufsteigende Deko-Blase; Größe, Platz und Tempo als CSS-Variablen -->
+<template data-vorlage="blase">
+  <div class="wf-bubble"></div>
+</template>
+
+<!-- fliegendes Wort = Knopf (barrierefrei) -->
+<template data-vorlage="wort">
+  <button type="button" class="wf-word" data-action="fang"></button>
+</template>
+
+<template data-vorlage="ergebnis">
+  <div class="spiel-mascot" id="spielMascotEnd"></div>
+  <h2 data-ref="titel"></h2>
+</template>
+
+<template data-vorlage="abbruch">
+  <div class="spiel-mascot spiel-mascot--bare" id="spielMascotEnd"></div>
+</template>
+
+<template data-vorlage="knoepfe">
+  <div class="btn-row">
+    <button type="button" class="btn btn--primary" id="spielAgain" data-action="again" data-t="spiele.again"></button>
+    <button type="button" class="btn" id="spielStop" data-action="stop" data-t="spiele.stop"></button>
+  </div>
+</template>

@@ -1,0 +1,67 @@
+<!-- Forscher-Labor: Templates des Spiels. Texte über data-t (Schlüssel in data/i18n), Inhalte aus der Spieldatei setzt forscherlabor.js.
+     Die Versuche selbst zeichnet forscherlabor-versuche.js in die Bühne (#laborStage).
+     Leerraum nur zwischen Block-/Flex-Elementen; in Zeilen mit Text steht alles bewusst ohne Umbruch. -->
+
+<template data-vorlage="fenster">
+  <div class="overlay spiel-forscherlabor" id="spielLabor" hidden>
+    <div class="dialog spiel-dialog spiel-dialog--fest" role="dialog" aria-modal="true" aria-labelledby="laborTitel">
+      <button type="button" class="close" id="laborClose" data-action="close" data-t-attr="aria-label:common.close" hidden>&times;</button>
+      <div class="spiel-hud">
+        <div class="spiel-hud__target" id="laborTitel"></div>
+        <div class="spiel-hud__right" id="laborHudRight" hidden>
+          <span class="spiel-hud__score"><span data-t="spiele.scoreLabel"></span> <b id="laborScore">0</b></span>
+          <button type="button" class="btn btn--sm" id="laborAbbr" data-action="cancel" data-t="spiele.cancel"></button>
+        </div>
+      </div>
+      <div class="spiel-flaeche">
+        <div class="labor-play" id="laborPlay" hidden>
+          <div class="labor-scene"><svg id="laborStage" viewBox="0 0 600 300" role="img" data-t-attr="aria-label:spiele.labor.stage"></svg></div>
+          <div class="labor-ask" id="laborAsk">
+            <div class="labor-ask__mascot" id="laborMascot"></div>
+            <div class="labor-ask__main">
+              <p class="labor-q" id="laborQ"></p>
+              <div class="spiel-race-opts" id="laborOpts"></div>
+            </div>
+          </div>
+        </div>
+        <div class="spiel-screen labor-screen" id="laborOv" hidden></div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<template data-vorlage="start">
+  <div class="spiel-mascot" id="lStartMascot"></div>
+  <h2 data-ref="titel"></h2>
+  <p data-ref="hinweis"></p>
+  <button type="button" class="btn btn--primary" id="lStartBtn" data-action="start" data-t="spiele.startCta"></button>
+</template>
+
+<!-- Antwortknopf; der richtige trägt data-richtig -->
+<template data-vorlage="antwort">
+  <button type="button" class="spiel-race-opt" data-action="antwort"></button>
+</template>
+
+<!-- Auswertung; die knifflige Liste (Chips) nimmt das Spiel heraus, wenn alles richtig war -->
+<template data-vorlage="ergebnis">
+  <div class="spiel-mascot" id="lEndMascot"></div>
+  <h2 data-ref="titel"></h2>
+  <p data-ref="zeile"></p>
+  <p class="spiel-chips__title" data-ref="knifflig" data-t="spiele.labor.tricky"></p>
+  <div class="spiel-chips" data-ref="chips"></div>
+</template>
+
+<template data-vorlage="chip">
+  <span class="spiel-chip"></span>
+</template>
+
+<template data-vorlage="abbruch">
+  <div class="spiel-mascot spiel-mascot--bare" id="lAbbrMascot"></div>
+</template>
+
+<template data-vorlage="knoepfe">
+  <div class="btn-row">
+    <button type="button" class="btn btn--primary" id="lAgain" data-action="again" data-t="spiele.again"></button>
+    <button type="button" class="btn" id="lStop" data-action="stop" data-t="spiele.stop"></button>
+  </div>
+</template>

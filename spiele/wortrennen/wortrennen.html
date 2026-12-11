@@ -1,0 +1,94 @@
+<!-- Wörter-Rennen: Templates des Spiels. Texte über data-t (Schlüssel in data/i18n), Inhalte aus der Spieldatei setzt wortrennen.js.
+     Bildpfade relativ zu diesem Ordner. Leerraum nur zwischen Block-/Flex-Elementen; in Zeilen mit Text steht alles bewusst ohne Umbruch. -->
+
+<template data-vorlage="fenster">
+  <div class="overlay spiel-wortrennen" id="spielRennen" hidden>
+    <div class="dialog spiel-dialog spiel-dialog--fest accent-amber" id="rennenDialog" role="dialog" aria-modal="true" aria-labelledby="rennenTitel">
+      <button type="button" class="close" id="rennenClose" data-action="close" data-t-attr="aria-label:common.close" hidden>&times;</button>
+      <div class="spiel-hud">
+        <div class="spiel-hud__target" id="rennenTitel"></div>
+        <div class="spiel-hud__right" id="rennenHudRight" hidden>
+          <button type="button" class="btn btn--sm" id="rennenAbbr" data-action="cancel" data-t="spiele.cancel"></button>
+        </div>
+      </div>
+      <div class="spiel-flaeche">
+        <div class="wr-spiel">
+          <div class="wr-scene" id="rennenScene">
+            <img class="wr-cloud wr-cloud--1" src="bilder/wolke1.svg" alt="">
+            <img class="wr-cloud wr-cloud--2" src="bilder/wolke2.svg" alt="">
+            <div class="wr-layer wr-kulisse"></div>
+            <div class="wr-layer wr-bahn" id="rennenBahn"></div>
+            <div class="wr-hud" id="rennenHud" hidden>
+              <span class="wr-hud__item"><span class="eyebrow" data-t="spiele.rennen.hurdleLabel"></span><span class="wr-hud__val" id="rennenNo"></span></span>
+              <span class="wr-hud__item"><span class="eyebrow" data-t="spiele.rennen.timeLabel"></span><span class="wr-hud__val" id="rennenClock">0:00</span></span>
+            </div>
+            <div class="wr-runner" id="rennenRunner"><div class="wr-runner__fig" id="rennenFig"></div></div>
+            <!-- Hürde = ein Wort. Farben über --wr-hurdle-* in wortrennen.css -->
+            <div class="wr-hurdle" id="rennenHurdle" hidden>
+              <svg class="wr-hurdle__svg" viewBox="0 0 320 340" aria-hidden="true">
+                <circle class="wr-hurdle__bubble" cx="176" cy="122" r="4.5" stroke-width="3"/>
+                <circle class="wr-hurdle__bubble" cx="182" cy="104" r="7" stroke-width="3"/>
+                <rect class="wr-hurdle__bubble" x="52" y="14" width="216" height="82" rx="41" stroke-width="4"/>
+                <text class="wr-hurdle__word" id="rennenWord" x="160" y="67" font-size="36" font-weight="800" text-anchor="middle"></text>
+                <ellipse class="wr-hurdle__shadow" cx="168" cy="285" rx="18" ry="6"/>
+                <ellipse class="wr-hurdle__shadow" cx="232" cy="247" rx="18" ry="6"/>
+                <g class="wr-hurdle__frame" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path class="wr-hurdle__shade" d="M 226 212 L 226 242 C 226 247, 238 247, 238 242 L 238 212 Z"/>
+                  <path class="wr-hurdle__paper" d="M 224 155 L 224 212 C 224 218, 240 218, 240 212 L 240 155 Z"/>
+                  <path class="wr-hurdle__shade" d="M 162 248 L 162 280 C 162 285, 174 285, 174 280 L 174 248 Z"/>
+                  <path class="wr-hurdle__paper" d="M 160 190 L 160 248 C 160 254, 176 254, 176 248 L 176 190 Z"/>
+                  <path class="wr-hurdle__paper" d="M 151 172 L 236 122 C 240 120, 243 121, 246 122 L 248 124 L 248 148 C 248 151, 246 153, 243 155 L 162 203 C 159 205, 156 205, 152 204 L 149 203 C 147 202, 147 199, 147 196 L 147 177 C 147 174, 149 173, 151 172 Z"/>
+                  <path class="wr-hurdle__band" d="M 171 170 L 185 162 L 185 189 L 171 197 Z"/>
+                  <path class="wr-hurdle__band-light" d="M 160 167 L 174 159 L 185 162 L 171 170 Z"/>
+                  <path class="wr-hurdle__band" d="M 222 140 L 236 132 L 236 159 L 222 167 Z"/>
+                  <path class="wr-hurdle__band-light" d="M 211 137 L 225 129 L 236 132 L 222 140 Z"/>
+                  <path class="wr-hurdle__line" d="M 158 178 L 158 203"/>
+                  <path class="wr-hurdle__line" d="M 158 178 L 246 126"/>
+                  <path class="wr-hurdle__line" d="M 149 175 L 156 177"/>
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="wr-ask" id="rennenAsk" hidden>
+            <p class="eyebrow wr-ask__lead" id="rennenAskLead" data-t="spiele.rennen.ask"></p>
+            <div class="spiel-race-opts" id="rennenOpts"></div>
+          </div>
+        </div>
+        <div class="spiel-screen wr-screen" id="rennenOv" hidden></div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- Startschirm; der Hinweis nennt die Bestzeit, wenn es schon eine gibt -->
+<template data-vorlage="start">
+  <div class="spiel-mascot" id="rStartMascot"></div>
+  <h2 data-ref="titel"></h2>
+  <p data-ref="hinweis"></p>
+  <button type="button" class="btn btn--primary" id="rStartBtn" data-action="start" data-t="spiele.startCta"></button>
+</template>
+
+<!-- Antwortknopf: Farbe des Spiels, nicht der Wortart -->
+<template data-vorlage="antwort">
+  <button type="button" class="spiel-race-opt" data-action="antwort"></button>
+</template>
+
+<!-- Auswertung: Zeit groß (alles sauber) oder klein (stark); nicht gebrauchte Zeilen nimmt das Spiel heraus -->
+<template data-vorlage="ergebnis">
+  <div class="spiel-mascot" id="rEndMascot"></div>
+  <h2 data-ref="titel"></h2>
+  <p class="wr-time-big" data-ref="zeitGross"></p>
+  <p class="wr-time-small" data-ref="zeitKlein"></p>
+  <p data-ref="zeile"></p>
+</template>
+
+<template data-vorlage="abbruch">
+  <div class="spiel-mascot spiel-mascot--bare" id="rAbbrMascot"></div>
+</template>
+
+<template data-vorlage="knoepfe">
+  <div class="btn-row">
+    <button type="button" class="btn btn--primary" id="rAgain" data-action="again" data-t="spiele.again"></button>
+    <button type="button" class="btn" id="rStop" data-action="stop" data-t="spiele.stop"></button>
+  </div>
+</template>
