@@ -59,7 +59,8 @@
   --z-back:    5;
   --z-sidebar: 8;
   --z-float:   9;    /* Tipp-Hamster, Bindungs-Banner */
-  --z-overlay: 10;
+  --z-leiste:  10;   /* untere Leiste auf dem Handy: über dem Maskottchen, das dahinter hervorschaut */
+  --z-overlay: 11;
   --z-tooltip: 20;
 
   /* Layout */
@@ -598,7 +599,7 @@ strong { color: var(--text-strong); font-weight: 700; }
 
   /* Untere Leiste */
   .leiste {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-float);
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: var(--z-leiste);
     display: grid; grid-template-columns: repeat(var(--spalten), 1fr); padding: 6px 6px calc(8px + env(safe-area-inset-bottom));
     background: var(--surface); border-top: 1px solid var(--sidebar-edge); box-shadow: var(--shadow-leiste);
   }
