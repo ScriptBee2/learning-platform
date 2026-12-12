@@ -102,6 +102,7 @@
         {
           "label": "Elektronen wandern",
           "cardText": "Metall gibt ab\nNichtmetall nimmt auf",
+          "bild": "assets/bilder/chemie/elektronen-wandern.svg",
           "merksatz": "Das <b>Metall</b> gibt seine Außenelektronen ab, das <b>Nichtmetall</b> nimmt sie auf. Danach haben beide außen 8 Elektronen.",
           "examples": [
             {
@@ -122,6 +123,7 @@
         {
           "label": "Kation und Anion",
           "cardText": "abgegeben → positiv (Kation)\naufgenommen → negativ (Anion)",
+          "bild": "assets/bilder/chemie/kation-anion.svg",
           "merksatz": "Wer Elektronen <b>abgibt</b>, wird <b>positiv</b>: ein <b>Kation</b>. Wer Elektronen <b>aufnimmt</b>, wird <b>negativ</b>: ein <b>Anion</b>. Plus und Minus ziehen sich an.",
           "examples": [
             {
@@ -142,6 +144,7 @@
         {
           "label": "Ladung ablesen",
           "cardText": "Gruppe → Ladung\nI +1 · II +2 · III +3\nVI −2 · VII −1",
+          "bild": "assets/bilder/chemie/ladung.svg",
           "merksatz": "Metalle geben so viele Elektronen ab, wie sie außen haben. Nichtmetalle nehmen so viele auf, wie ihnen bis 8 fehlen.",
           "examples": [
             {
@@ -161,6 +164,7 @@
         {
           "label": "Verhältnisformel",
           "cardText": "Plus und Minus gleichen sich aus\nMg²⁺ + 2 Cl⁻ → MgCl₂",
+          "bild": "assets/bilder/chemie/verhaeltnisformel.svg",
           "merksatz": "Im Salz gleichen sich die Ladungen genau aus. Die kleinen Zahlen in der Formel sagen, in welchem <b>Verhältnis</b> die Ionen vorkommen.",
           "examples": [
             {
@@ -185,6 +189,7 @@
         {
           "label": "Ionengitter",
           "cardText": "Salz = Ionengitter\nhart, spröde, Schmelze leitet",
+          "bild": "assets/bilder/chemie/ionengitter.svg",
           "merksatz": "Die Ionen ordnen sich abwechselnd zu einem festen <b>Ionengitter</b>. Es gibt keine einzelnen Moleküle. Salze sind <b>hart und spröde</b> und schmelzen erst bei <b>hohen Temperaturen</b>. Als Schmelze oder in Wasser gelöst <b>leiten</b> sie den Strom.",
           "examples": [
             {

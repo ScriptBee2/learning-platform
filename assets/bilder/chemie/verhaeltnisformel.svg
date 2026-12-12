@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
+  <circle cx="80" cy="80" r="26" fill="#fb923c"/>
+  <text x="80" y="87.2" fill="#1e293b" font-size="20" font-weight="700">Mg</text>
+  <circle cx="260" cy="34" r="22" fill="#4ade80"/>
+  <text x="260" y="40.48" fill="#1e293b" font-size="18" font-weight="700">Cl</text>
+  <circle cx="260" cy="126" r="22" fill="#4ade80"/>
+  <text x="260" y="132.48" fill="#1e293b" font-size="18" font-weight="700">Cl</text>
+  <circle cx="118.0" cy="62.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="118.0" cy="98.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="130" y1="58" x2="228" y2="38" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#o)"/>
+  <line x1="130" y1="102" x2="228" y2="122" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#o)"/>
+  <text x="400" y="92" fill="#1e293b" font-size="34" font-weight="700">MgCl₂</text>
+</svg>

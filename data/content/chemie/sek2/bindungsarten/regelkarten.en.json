@@ -102,6 +102,7 @@
         {
           "label": "Electrons move over",
           "cardText": "metal gives away\nnon-metal takes",
+          "bild": "assets/bilder/chemie/elektronen-wandern.en.svg",
           "merksatz": "The <b>metal</b> gives away its outer electrons, the <b>non-metal</b> takes them. Afterwards both have 8 outer electrons.",
           "examples": [
             {
@@ -122,6 +123,7 @@
         {
           "label": "Cation and anion",
           "cardText": "given away → positive (cation)\ntaken → negative (anion)",
+          "bild": "assets/bilder/chemie/kation-anion.en.svg",
           "merksatz": "An atom that <b>gives away</b> electrons becomes <b>positive</b>: a <b>cation</b>. An atom that <b>takes</b> electrons becomes <b>negative</b>: an <b>anion</b>. Plus and minus attract each other.",
           "examples": [
             {
@@ -142,6 +144,7 @@
         {
           "label": "Reading the charge",
           "cardText": "group → charge\nI +1 · II +2 · III +3\nVI −2 · VII −1",
+          "bild": "assets/bilder/chemie/ladung.en.svg",
           "merksatz": "Metals give away as many electrons as they have on the outside. Non-metals take as many as they are missing up to 8.",
           "examples": [
             {
@@ -161,6 +164,7 @@
         {
           "label": "Formula of an ionic compound",
           "cardText": "plus and minus balance out\nMg²⁺ + 2 Cl⁻ → MgCl₂",
+          "bild": "assets/bilder/chemie/verhaeltnisformel.en.svg",
           "merksatz": "In a salt the charges balance out exactly. The small numbers in the formula tell you the <b>ratio</b> of the ions.",
           "examples": [
             {
@@ -185,6 +189,7 @@
         {
           "label": "Ionic lattice",
           "cardText": "salt = ionic lattice\nhard, brittle, melt conducts",
+          "bild": "assets/bilder/chemie/ionengitter.en.svg",
           "merksatz": "The ions line up alternately in a solid <b>ionic lattice</b>. There are no separate molecules. Salts are <b>hard and brittle</b> and only melt at <b>high temperatures</b>. Molten or dissolved in water they <b>conduct</b> electricity.",
           "examples": [
             {

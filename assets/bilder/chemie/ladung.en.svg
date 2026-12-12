@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
+  <text x="60" y="64.08" fill="#1e293b" font-size="28" font-weight="700">Mg</text>
+  <circle cx="60.0" cy="28.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="84.8" cy="54.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <line x1="110" y1="54" x2="160" y2="54" stroke="#64748b" stroke-width="2.5" marker-end="url(#p)"/>
+  <text x="220" y="66" fill="#b91c1c" font-size="34" font-weight="700">Mg²⁺</text>
+  <text x="60" y="138.08" fill="#1e293b" font-size="28" font-weight="700">O</text>
+  <circle cx="54.5" cy="102.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="65.5" cy="102.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="76.4" cy="122.5" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="76.4" cy="133.5" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="60.0" cy="154.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="43.6" cy="128.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <line x1="110" y1="128" x2="160" y2="128" stroke="#64748b" stroke-width="2.5" marker-end="url(#p)"/>
+  <text x="220" y="140" fill="#0e7490" font-size="34" font-weight="700">O²⁻</text>
+  <text x="300" y="66" fill="#3f6212" font-size="22" font-weight="700" text-anchor="start">gives away 2</text>
+  <text x="300" y="140" fill="#0e7490" font-size="22" font-weight="700" text-anchor="start">takes in 2</text>
+</svg>
