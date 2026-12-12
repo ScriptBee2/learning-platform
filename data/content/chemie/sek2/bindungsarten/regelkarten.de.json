@@ -217,6 +217,7 @@
         {
           "label": "Gemeinsames Elektronenpaar",
           "cardText": "je 1 Elektron teilen\n= 1 Strich",
+          "bild": "assets/bilder/chemie/elektronenpaar.svg",
           "merksatz": "Zwei <b>Nichtmetalle</b> geben keine Elektronen ab. Jedes steuert ein Elektron bei, und beide nutzen das Paar <b>gemeinsam</b>. Ein geteiltes Paar schreibt man als <b>Strich</b>.",
           "examples": [
             {
@@ -237,6 +238,7 @@
         {
           "label": "Wie viele Bindungen?",
           "cardText": "8 − Außenelektronen\n(Wasserstoff: 1)",
+          "bild": "assets/bilder/chemie/wie-viele-bindungen.svg",
           "merksatz": "Ein Nichtmetall bildet so viele Bindungen, wie ihm bis 8 Elektronen fehlen. Wasserstoff fehlt bis 2 nur eins.",
           "examples": [
             {
@@ -260,6 +262,7 @@
         {
           "label": "Einfach, doppelt, dreifach",
           "cardText": "H–H · O=O · N≡N",
+          "bild": "assets/bilder/chemie/mehrfachbindung.svg",
           "merksatz": "Fehlen einem Atom mehrere Elektronen, kann es mit demselben Partner auch <b>zwei</b> oder <b>drei</b> Paare teilen: Doppel- und Dreifachbindung.",
           "examples": [
             {
@@ -279,6 +282,7 @@
         {
           "label": "Polar oder unpolar",
           "cardText": "gleiche EN → unpolar\nungleiche EN → polar",
+          "bild": "assets/bilder/chemie/polar.svg",
           "merksatz": "Ziehen beide Atome gleich stark, liegt das Paar in der Mitte: <b>unpolar</b>. Zieht eins stärker (höhere EN), rutscht das Paar zu ihm: Es wird leicht negativ <b>δ−</b>, der Partner leicht positiv <b>δ+</b>. Das ist eine <b>polare</b> Atombindung.",
           "examples": [
             {
@@ -298,6 +302,7 @@
         {
           "label": "Moleküle",
           "cardText": "Atombindung → Moleküle\nmeist niedriger Siedepunkt",
+          "bild": "assets/bilder/chemie/molekuele.svg",
           "merksatz": "Bei der Atombindung entstehen einzelne <b>Moleküle</b>. Zwischen den Molekülen halten nur schwache Kräfte. Deshalb sind viele Molekülstoffe bei Raumtemperatur <b>Gase oder Flüssigkeiten</b>. Sie <b>leiten</b> den Strom <b>nicht</b>.",
           "examples": [
             {

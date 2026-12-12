@@ -217,6 +217,7 @@
         {
           "label": "Shared electron pair",
           "cardText": "share 1 electron each\n= 1 line",
+          "bild": "assets/bilder/chemie/elektronenpaar.en.svg",
           "merksatz": "Two <b>non-metals</b> do not give electrons away. Each one adds one electron and both use the pair <b>together</b>. A shared pair is written as a <b>line</b>.",
           "examples": [
             {
@@ -237,6 +238,7 @@
         {
           "label": "How many bonds?",
           "cardText": "8 − outer electrons\n(hydrogen: 1)",
+          "bild": "assets/bilder/chemie/wie-viele-bindungen.en.svg",
           "merksatz": "A non-metal forms as many bonds as it is missing up to 8 electrons. Hydrogen is only missing one up to 2.",
           "examples": [
             {
@@ -260,6 +262,7 @@
         {
           "label": "Single, double, triple",
           "cardText": "H–H · O=O · N≡N",
+          "bild": "assets/bilder/chemie/mehrfachbindung.en.svg",
           "merksatz": "If an atom is missing several electrons, it can also share <b>two</b> or <b>three</b> pairs with the same partner: double and triple bonds.",
           "examples": [
             {
@@ -279,6 +282,7 @@
         {
           "label": "Polar or non-polar",
           "cardText": "same EN → non-polar\ndifferent EN → polar",
+          "bild": "assets/bilder/chemie/polar.en.svg",
           "merksatz": "If both atoms pull equally hard, the pair sits in the middle: <b>non-polar</b>. If one pulls harder (higher EN), the pair slides towards it: it becomes slightly negative <b>δ−</b>, the partner slightly positive <b>δ+</b>. That is a <b>polar</b> covalent bond.",
           "examples": [
             {
@@ -298,6 +302,7 @@
         {
           "label": "Molecules",
           "cardText": "covalent bond → molecules\nusually low boiling point",
+          "bild": "assets/bilder/chemie/molekuele.en.svg",
           "merksatz": "Covalent bonds make separate <b>molecules</b>. Only weak forces hold the molecules together. That is why many molecular substances are <b>gases or liquids</b> at room temperature. They do <b>not conduct</b> electricity.",
           "examples": [
             {
