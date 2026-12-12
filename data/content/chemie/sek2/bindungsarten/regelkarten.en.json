@@ -8,6 +8,7 @@
         {
           "label": "Octet rule",
           "cardText": "8 outer electrons\n= like a noble gas",
+          "bild": "assets/bilder/chemie/oktett.en.svg",
           "merksatz": "Atoms form bonds until they have <b>8 outer electrons</b> – just like a <b>noble gas</b>. Hydrogen is already happy with <b>2</b>.",
           "examples": [
             {
@@ -32,6 +33,7 @@
         {
           "label": "Reading outer electrons",
           "cardText": "main group I–VIII\n= number of outer electrons",
+          "bild": "assets/bilder/chemie/aussenelektronen.en.svg",
           "merksatz": "For the <b>main groups</b> the periodic table tells you the number of outer electrons directly: group I has 1, group VII has 7.",
           "examples": [
             {
@@ -56,6 +58,7 @@
         {
           "label": "Metal or non-metal",
           "cardText": "left and bottom: metals\ntop right: non-metals",
+          "bild": "assets/bilder/chemie/metall-nichtmetall.en.svg",
           "merksatz": "Whether an element is a <b>metal</b> or a <b>non-metal</b> depends on its place in the periodic table. That decides which bond forms.",
           "examples": [
             {
@@ -76,6 +79,7 @@
         {
           "label": "Electronegativity",
           "cardText": "EN = how strongly an atom\npulls on electrons",
+          "bild": "assets/bilder/chemie/elektronegativitaet.en.svg",
           "merksatz": "<b>Electronegativity (EN)</b> tells you how strongly an atom pulls the electrons of a bond towards itself. It increases towards the <b>top right</b>. Fluorine has the highest value, 4.0.",
           "examples": [
             {

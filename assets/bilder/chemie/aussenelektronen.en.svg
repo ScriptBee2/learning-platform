@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 136" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
+  <text x="50" y="30" fill="#b45309" font-size="26" font-weight="700">I</text>
+  <text x="50" y="102.08" fill="#1e293b" font-size="28" font-weight="700">Na</text>
+  <circle cx="50.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <text x="150" y="30" fill="#b45309" font-size="26" font-weight="700">II</text>
+  <text x="150" y="102.08" fill="#1e293b" font-size="28" font-weight="700">Mg</text>
+  <circle cx="150.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="174.8" cy="92.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <text x="250" y="30" fill="#b45309" font-size="26" font-weight="700">VI</text>
+  <text x="250" y="102.08" fill="#1e293b" font-size="28" font-weight="700">O</text>
+  <circle cx="244.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="256.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="266.4" cy="86.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="266.4" cy="98.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="250.0" cy="118.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="233.6" cy="92.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <text x="350" y="30" fill="#b45309" font-size="26" font-weight="700">VII</text>
+  <text x="350" y="102.08" fill="#1e293b" font-size="28" font-weight="700">Cl</text>
+  <circle cx="344.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="356.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="374.8" cy="86.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="374.8" cy="98.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="344.0" cy="118.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="356.0" cy="118.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="325.2" cy="92.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+</svg>

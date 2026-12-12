@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 545 146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
+  <rect x="8" y="8" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="197" y="8" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="8" y="31" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="35" y="31" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="62" y="31" width="25" height="21" rx="3" fill="#cbd5e1"/>
+  <rect x="89" y="31" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="116" y="31" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="143" y="31" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="170" y="31" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="197" y="31" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="8" y="54" width="25" height="21" rx="3" fill="#a3e635" stroke="#1e293b" stroke-width="2.5"/>
+  <rect x="35" y="54" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="62" y="54" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="89" y="54" width="25" height="21" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="54" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="143" y="54" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="170" y="54" width="25" height="21" rx="3" fill="#22d3ee" stroke="#1e293b" stroke-width="2.5"/>
+  <rect x="197" y="54" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="8" y="77" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="35" y="77" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="62" y="77" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="89" y="77" width="25" height="21" rx="3" fill="#cbd5e1"/>
+  <rect x="116" y="77" width="25" height="21" rx="3" fill="#cbd5e1"/>
+  <rect x="143" y="77" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="170" y="77" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="197" y="77" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="8" y="100" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="35" y="100" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="62" y="100" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="89" y="100" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="116" y="100" width="25" height="21" rx="3" fill="#cbd5e1"/>
+  <rect x="143" y="100" width="25" height="21" rx="3" fill="#cbd5e1"/>
+  <rect x="170" y="100" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="197" y="100" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="8" y="123" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="35" y="123" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="62" y="123" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="89" y="123" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="116" y="123" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="143" y="123" width="25" height="21" rx="3" fill="#a3e635"/>
+  <rect x="170" y="123" width="25" height="21" rx="3" fill="#cbd5e1"/>
+  <rect x="197" y="123" width="25" height="21" rx="3" fill="#22d3ee"/>
+  <rect x="262" y="14" width="62" height="44" rx="6" fill="#a3e635"/>
+  <text x="293" y="44" fill="#1e293b" font-size="24" font-weight="700">Na</text>
+  <circle cx="338.0" cy="36.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="352" y1="36" x2="392" y2="36" stroke="#64748b" stroke-width="2.5" marker-end="url(#p)"/>
+  <text x="400" y="44" fill="#3f6212" font-size="24" font-weight="700" text-anchor="start">gives away</text>
+  <rect x="262" y="88" width="62" height="44" rx="6" fill="#22d3ee"/>
+  <text x="293" y="118" fill="#1e293b" font-size="24" font-weight="700">Cl</text>
+  <circle cx="338.0" cy="110.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="392" y1="110" x2="352" y2="110" stroke="#64748b" stroke-width="2.5" marker-end="url(#p)"/>
+  <text x="400" y="118" fill="#0e7490" font-size="24" font-weight="700" text-anchor="start">takes in</text>
+</svg>

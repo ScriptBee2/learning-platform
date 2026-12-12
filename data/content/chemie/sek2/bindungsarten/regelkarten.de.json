@@ -8,6 +8,7 @@
         {
           "label": "Oktettregel",
           "cardText": "außen 8 Elektronen\n= wie ein Edelgas",
+          "bild": "assets/bilder/chemie/oktett.svg",
           "merksatz": "Atome gehen Bindungen ein, bis sie außen <b>8 Elektronen</b> haben – so wie ein <b>Edelgas</b>. Wasserstoff ist schon mit <b>2</b> zufrieden.",
           "examples": [
             {
@@ -32,6 +33,7 @@
         {
           "label": "Außenelektronen ablesen",
           "cardText": "Hauptgruppe I–VIII\n= Zahl der Außenelektronen",
+          "bild": "assets/bilder/chemie/aussenelektronen.svg",
           "merksatz": "Bei den <b>Hauptgruppen</b> steht die Zahl der Außenelektronen direkt im Periodensystem: Gruppe I hat 1, Gruppe VII hat 7.",
           "examples": [
             {
@@ -56,6 +58,7 @@
         {
           "label": "Metall oder Nichtmetall",
           "cardText": "links und unten: Metalle\nrechts oben: Nichtmetalle",
+          "bild": "assets/bilder/chemie/metall-nichtmetall.svg",
           "merksatz": "Ob ein Element ein <b>Metall</b> oder ein <b>Nichtmetall</b> ist, siehst du an seinem Platz im Periodensystem. Das entscheidet, welche Bindung entsteht.",
           "examples": [
             {
@@ -76,6 +79,7 @@
         {
           "label": "Elektronegativität",
           "cardText": "EN = wie stark ein Atom\nElektronen anzieht",
+          "bild": "assets/bilder/chemie/elektronegativitaet.svg",
           "merksatz": "Die <b>Elektronegativität (EN)</b> sagt, wie stark ein Atom die Elektronen einer Bindung zu sich zieht. Sie steigt nach <b>rechts oben</b>. Fluor hat mit 4,0 den höchsten Wert.",
           "examples": [
             {
