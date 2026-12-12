@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 166" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
   <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
   <line x1="70" y1="32" x2="230" y2="32" stroke="#475569" stroke-width="2" opacity="0.4"/>
   <circle cx="70" cy="32" r="24" fill="#4ade80"/>
-  <text x="70" y="39.2" fill="#1e293b" font-size="20" font-weight="700" data-t="chemie.polar.1">Cl</text>
+  <text x="70.0" y="39.5" fill="#1e293b" font-size="20" font-weight="700" data-t="chemie.polar.1">Cl</text>
   <circle cx="230" cy="32" r="24" fill="#4ade80"/>
-  <text x="230" y="39.2" fill="#1e293b" font-size="20" font-weight="700" data-t="chemie.polar.2">Cl</text>
+  <text x="230.0" y="39.5" fill="#1e293b" font-size="20" font-weight="700" data-t="chemie.polar.2">Cl</text>
   <circle cx="143.0" cy="32.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
   <circle cx="157.0" cy="32.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
-  <text x="300" y="40" fill="#64748b" font-size="24" font-weight="700" text-anchor="start" data-t="chemie.polar.3">unpolar</text>
+  <text x="300.0" y="40.0" fill="#64748b" font-size="24" font-weight="700" text-anchor="start" data-t="chemie.polar.3">unpolar</text>
   <line x1="70" y1="108" x2="230" y2="108" stroke="#475569" stroke-width="2" opacity="0.4"/>
   <circle cx="70" cy="108" r="24" fill="#60a5fa"/>
-  <text x="70" y="115.2" fill="#1e293b" font-size="20" font-weight="700" data-t="chemie.polar.4">H</text>
+  <text x="69.9" y="115.5" fill="#1e293b" font-size="20" font-weight="700" data-t="chemie.polar.4">H</text>
   <circle cx="230" cy="108" r="24" fill="#4ade80"/>
-  <text x="230" y="115.2" fill="#1e293b" font-size="20" font-weight="700" data-t="chemie.polar.5">Cl</text>
+  <text x="230.0" y="115.5" fill="#1e293b" font-size="20" font-weight="700" data-t="chemie.polar.5">Cl</text>
   <circle cx="179.0" cy="108.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
   <circle cx="193.0" cy="108.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
-  <text x="70" y="158" fill="#b91c1c" font-size="22" font-weight="700" data-t="chemie.polar.6">δ+</text>
-  <text x="230" y="158" fill="#0e7490" font-size="22" font-weight="700" data-t="chemie.polar.7">δ−</text>
-  <text x="300" y="116" fill="#b91c1c" font-size="24" font-weight="700" text-anchor="start" data-t="chemie.polar.8">polar</text>
+  <text x="70.0" y="158.0" fill="#b91c1c" font-size="22" font-weight="700" data-t="chemie.polar.6">δ+</text>
+  <text x="230.0" y="158.0" fill="#0e7490" font-size="22" font-weight="700" data-t="chemie.polar.7">δ−</text>
+  <text x="300.0" y="116.0" fill="#b91c1c" font-size="24" font-weight="700" text-anchor="start" data-t="chemie.polar.8">polar</text>
 </svg>

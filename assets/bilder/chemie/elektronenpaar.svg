@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 162" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
   <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
   <circle cx="120" cy="70" r="50" fill="#dbeafe" fill-opacity="0.5" stroke="#475569" stroke-width="2"/>
   <circle cx="190" cy="70" r="50" fill="#dbeafe" fill-opacity="0.5" stroke="#475569" stroke-width="2"/>
   <circle cx="102" cy="70" r="16" fill="#60a5fa"/>
-  <text x="102" y="76.48" fill="#1e293b" font-size="18" font-weight="700" data-t="chemie.elektronenpaar.1">H</text>
+  <text x="102.1" y="76.5" fill="#1e293b" font-size="18" font-weight="700" data-t="chemie.elektronenpaar.1">H</text>
   <circle cx="208" cy="70" r="16" fill="#60a5fa"/>
-  <text x="208" y="76.48" fill="#1e293b" font-size="18" font-weight="700" data-t="chemie.elektronenpaar.2">H</text>
+  <text x="208.1" y="76.5" fill="#1e293b" font-size="18" font-weight="700" data-t="chemie.elektronenpaar.2">H</text>
   <circle cx="155.0" cy="58.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
   <circle cx="155.0" cy="82.0" r="5.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
-  <text x="155" y="152" fill="#047857" font-size="22" font-weight="700" data-t="chemie.elektronenpaar.3">jedes H zählt 2</text>
+  <text x="155.0" y="152.0" fill="#047857" font-size="22" font-weight="700" data-t="chemie.elektronenpaar.3">jedes H zählt 2</text>
   <line x1="262" y1="70" x2="302" y2="70" stroke="#64748b" stroke-width="2.5" marker-end="url(#p)"/>
-  <text x="370" y="82" fill="#1e293b" font-size="34" font-weight="700" data-t="chemie.elektronenpaar.4">H–H</text>
+  <text x="370.0" y="82.0" fill="#1e293b" font-size="34" font-weight="700" data-t="chemie.elektronenpaar.4">H–H</text>
 </svg>

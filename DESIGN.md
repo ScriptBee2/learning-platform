@@ -293,7 +293,7 @@ Jede Regel im Detail-Dialog hat dieselbe Reihenfolge (Felder siehe `docs/archite
 
 Begriffe werden beim ersten Auftreten erklärt (Basis, Exponent, Wurzelexponent, kgV, ggT, faktorisieren).
 
-**Kurze Rückseite (Physik, Chemie):** oben ein **Bild**, das den Grund zeigt (statt „Warum?“ als Text), dann Merksatz, Beispiele, typischer Fehler. Bilder: viewBox etwa 480 × 155, Schrift 22–24 (auf der Karte 110 px hoch, also gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte. Jedes Bild gibt es nur einmal: Jeder Text trägt `data-t="<fach>.<bild>.<n>"`, die Wörter stehen in `data/bilder/<sprache>.json` (siehe `docs/architektur.md`).
+**Kurze Rückseite (Physik, Chemie):** oben ein **Bild**, das den Grund zeigt (statt „Warum?“ als Text), dann Merksatz, Beispiele, typischer Fehler. Bilder: viewBox etwa 480 × 155, Schrift 22–24 (auf der Karte 110 px hoch, also gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte. Jedes Bild gibt es nur einmal: Jeder Text trägt `data-t="<fach>.<bild>.<n>"`, die Wörter stehen in `data/bilder/<sprache>.json` (siehe `docs/architektur.md`). Die Chemie-Bilder zeichnet `python3 tools/bilder/chemie.py` (nie von Hand ändern): Schrift der Seite („Lern Sans“), Symbole mittig nach ihrer echten Tinte (Buchstaben auf der Höhe der Großbuchstaben, damit „Mg“ und „Na“ auf einer Linie stehen), Elektronenpunkte immer mit demselben Abstand zum Buchstabenrand (`PUNKT_ABSTAND`). Die Tinte misst `tools/bilder/schrift.mjs` im Browser.
 
 Ausnahme: Die Sprechblase des Tipp-Hamsters zeigt reinen Text. Dort sind Unicode-Zeichen erlaubt (`(a − b)²`).
 

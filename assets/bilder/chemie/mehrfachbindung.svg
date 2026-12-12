@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 160" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
   <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
   <circle cx="60" cy="42" r="22" fill="#22d3ee"/>
-  <text x="60" y="49.92" fill="#1e293b" font-size="22" font-weight="700" data-t="chemie.mehrfachbindung.1">O</text>
+  <text x="59.7" y="50.0" fill="#1e293b" font-size="22" font-weight="700" data-t="chemie.mehrfachbindung.1">O</text>
   <circle cx="190" cy="42" r="22" fill="#22d3ee"/>
-  <text x="190" y="49.92" fill="#1e293b" font-size="22" font-weight="700" data-t="chemie.mehrfachbindung.2">O</text>
+  <text x="189.7" y="50.0" fill="#1e293b" font-size="22" font-weight="700" data-t="chemie.mehrfachbindung.2">O</text>
   <ellipse cx="125" cy="42" rx="26" ry="24" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 3"/>
   <circle cx="117.0" cy="35.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
   <circle cx="133.0" cy="35.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
   <circle cx="117.0" cy="48.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
   <circle cx="133.0" cy="48.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <text x="300" y="52" fill="#1e293b" font-size="30" font-weight="700" data-t="chemie.mehrfachbindung.3">O=O</text>
-  <text x="370" y="50" fill="#b45309" font-size="22" font-weight="700" text-anchor="start" data-t="chemie.mehrfachbindung.4">2 Paare</text>
+  <text x="300.0" y="52.0" fill="#1e293b" font-size="30" font-weight="700" data-t="chemie.mehrfachbindung.3">O=O</text>
+  <text x="370.0" y="50.0" fill="#b45309" font-size="22" font-weight="700" text-anchor="start" data-t="chemie.mehrfachbindung.4">2 Paare</text>
   <circle cx="60" cy="120" r="22" fill="#60a5fa"/>
-  <text x="60" y="127.92" fill="#1e293b" font-size="22" font-weight="700" data-t="chemie.mehrfachbindung.5">N</text>
+  <text x="59.7" y="128.0" fill="#1e293b" font-size="22" font-weight="700" data-t="chemie.mehrfachbindung.5">N</text>
   <circle cx="190" cy="120" r="22" fill="#60a5fa"/>
-  <text x="190" y="127.92" fill="#1e293b" font-size="22" font-weight="700" data-t="chemie.mehrfachbindung.6">N</text>
+  <text x="189.7" y="128.0" fill="#1e293b" font-size="22" font-weight="700" data-t="chemie.mehrfachbindung.6">N</text>
   <ellipse cx="125" cy="120" rx="26" ry="30" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 3"/>
   <circle cx="117.0" cy="107.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
   <circle cx="133.0" cy="107.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
@@ -22,6 +22,6 @@
   <circle cx="133.0" cy="120.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
   <circle cx="117.0" cy="133.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
   <circle cx="133.0" cy="133.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <text x="300" y="130" fill="#1e293b" font-size="30" font-weight="700" data-t="chemie.mehrfachbindung.7">N≡N</text>
-  <text x="370" y="128" fill="#b45309" font-size="22" font-weight="700" text-anchor="start" data-t="chemie.mehrfachbindung.8">3 Paare</text>
+  <text x="300.0" y="130.0" fill="#1e293b" font-size="30" font-weight="700" data-t="chemie.mehrfachbindung.7">N≡N</text>
+  <text x="370.0" y="128.0" fill="#b45309" font-size="22" font-weight="700" text-anchor="start" data-t="chemie.mehrfachbindung.8">3 Paare</text>
 </svg>

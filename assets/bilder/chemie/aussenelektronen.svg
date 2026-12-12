@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 136" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 136" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
   <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
-  <text x="50" y="30" fill="#b45309" font-size="26" font-weight="700" data-t="chemie.aussenelektronen.1">I</text>
-  <text x="50" y="102.08" fill="#1e293b" font-size="28" font-weight="700" data-t="chemie.aussenelektronen.2">Na</text>
-  <circle cx="50.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <text x="150" y="30" fill="#b45309" font-size="26" font-weight="700" data-t="chemie.aussenelektronen.3">II</text>
-  <text x="150" y="102.08" fill="#1e293b" font-size="28" font-weight="700" data-t="chemie.aussenelektronen.4">Mg</text>
-  <circle cx="150.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="174.8" cy="92.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <text x="250" y="30" fill="#b45309" font-size="26" font-weight="700" data-t="chemie.aussenelektronen.5">VI</text>
-  <text x="250" y="102.08" fill="#1e293b" font-size="28" font-weight="700" data-t="chemie.aussenelektronen.6">O</text>
-  <circle cx="244.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="256.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="266.4" cy="86.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="266.4" cy="98.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="250.0" cy="118.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="233.6" cy="92.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <text x="350" y="30" fill="#b45309" font-size="26" font-weight="700" data-t="chemie.aussenelektronen.7">VII</text>
-  <text x="350" y="102.08" fill="#1e293b" font-size="28" font-weight="700" data-t="chemie.aussenelektronen.8">Cl</text>
-  <circle cx="344.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="356.0" cy="66.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="374.8" cy="86.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="374.8" cy="98.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="344.0" cy="118.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="356.0" cy="118.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
-  <circle cx="325.2" cy="92.0" r="3.6" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <text x="50.0" y="30.0" fill="#b45309" font-size="26" font-weight="700" data-t="chemie.aussenelektronen.1">I</text>
+  <text x="49.9" y="101.5" fill="#1e293b" font-size="28" font-weight="700" data-t="chemie.aussenelektronen.2">Na</text>
+  <circle cx="50.0" cy="73.3" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <text x="150.0" y="30.0" fill="#b45309" font-size="26" font-weight="700" data-t="chemie.aussenelektronen.3">II</text>
+  <text x="149.2" y="101.5" fill="#1e293b" font-size="28" font-weight="700" data-t="chemie.aussenelektronen.4">Mg</text>
+  <circle cx="150.0" cy="73.3" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="179.4" cy="92.0" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <text x="250.0" y="30.0" fill="#b45309" font-size="26" font-weight="700" data-t="chemie.aussenelektronen.5">VI</text>
+  <text x="250.1" y="101.5" fill="#1e293b" font-size="28" font-weight="700" data-t="chemie.aussenelektronen.6">O</text>
+  <circle cx="244.0" cy="72.3" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="256.0" cy="72.3" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="269.2" cy="86.0" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="269.2" cy="98.0" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="250.0" cy="111.7" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="230.8" cy="92.0" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <text x="350.0" y="30.0" fill="#b45309" font-size="26" font-weight="700" data-t="chemie.aussenelektronen.7">VII</text>
+  <text x="350.1" y="101.5" fill="#1e293b" font-size="28" font-weight="700" data-t="chemie.aussenelektronen.8">Cl</text>
+  <circle cx="344.0" cy="72.3" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="356.0" cy="72.3" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="371.5" cy="86.0" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="371.5" cy="98.0" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="344.0" cy="111.7" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="356.0" cy="111.7" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
+  <circle cx="328.5" cy="92.0" r="4.2" fill="#fbbf24" stroke="#b45309" stroke-width="1.2"/>
 </svg>
