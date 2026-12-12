@@ -329,6 +329,7 @@
         {
           "label": "Elektronengas",
           "cardText": "Atomrümpfe (+)\n+ frei bewegliche Elektronen",
+          "bild": "assets/bilder/chemie/elektronengas.svg",
           "merksatz": "Metall-Atome geben ihre Außenelektronen in einen gemeinsamen Topf. Übrig bleiben positive <b>Atomrümpfe</b> im Gitter. Die Elektronen bewegen sich frei zwischen ihnen wie ein <b>Gas</b> und halten alles zusammen.",
           "examples": [
             {
@@ -349,6 +350,7 @@
         {
           "label": "Eigenschaften der Metalle",
           "cardText": "leiten Strom und Wärme\nverformbar · glänzen",
+          "bild": "assets/bilder/chemie/metall-eigenschaften.svg",
           "merksatz": "Die freien Elektronen machen Metalle zu guten <b>Leitern</b> für Strom und Wärme. Beim Biegen gleiten die Atomrümpfe aneinander vorbei, das Elektronengas hält sie trotzdem zusammen: Metalle sind <b>verformbar</b>.",
           "examples": [
             {
@@ -380,6 +382,7 @@
         {
           "label": "Nach den Elementen",
           "cardText": "Metall + Nichtmetall → Ionenbindung\nNichtmetall + Nichtmetall → Atombindung\nMetall + Metall → Metallbindung",
+          "bild": "assets/bilder/chemie/nach-elementen.svg",
           "merksatz": "Schau zuerst ins Periodensystem: Welche Elemente treffen aufeinander? Daraus folgt fast immer die Bindungsart.",
           "examples": [
             {
@@ -404,6 +407,7 @@
         {
           "label": "Nach der EN-Differenz",
           "cardText": "ΔEN < 0,4 → unpolar\nΔEN 0,4–1,7 → polar\nΔEN > 1,7 → Ionen",
+          "bild": "assets/bilder/chemie/en-differenz.svg",
           "merksatz": "Genauer geht es mit der <b>Differenz der Elektronegativitäten (ΔEN)</b>: großer Wert minus kleiner Wert. Je größer ΔEN, desto stärker zieht ein Partner die Elektronen zu sich – bis sie ganz hinüberwandern. Die Grenzen sind eine Faustregel.",
           "examples": [
             {

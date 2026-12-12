@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
+  <circle cx="80" cy="22" r="13" fill="#a3e635"/>
+  <text x="80" y="28.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="124" cy="22" r="13" fill="#a3e635"/>
+  <text x="124" y="28.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="168" cy="22" r="13" fill="#a3e635"/>
+  <text x="168" y="28.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="212" cy="22" r="13" fill="#a3e635"/>
+  <text x="212" y="28.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="256" cy="22" r="13" fill="#a3e635"/>
+  <text x="256" y="28.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="300" cy="22" r="13" fill="#a3e635"/>
+  <text x="300" y="28.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="80" cy="66" r="13" fill="#a3e635"/>
+  <text x="80" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="124" cy="66" r="13" fill="#a3e635"/>
+  <text x="124" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="168" cy="66" r="13" fill="#a3e635"/>
+  <text x="168" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="212" cy="66" r="13" fill="#a3e635"/>
+  <text x="212" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="256" cy="66" r="13" fill="#a3e635"/>
+  <text x="256" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="300" cy="66" r="13" fill="#a3e635"/>
+  <text x="300" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="80" cy="110" r="13" fill="#a3e635"/>
+  <text x="80" y="116.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="124" cy="110" r="13" fill="#a3e635"/>
+  <text x="124" y="116.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="168" cy="110" r="13" fill="#a3e635"/>
+  <text x="168" y="116.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="212" cy="110" r="13" fill="#a3e635"/>
+  <text x="212" y="116.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="256" cy="110" r="13" fill="#a3e635"/>
+  <text x="256" y="116.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="300" cy="110" r="13" fill="#a3e635"/>
+  <text x="300" y="116.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="97.0" cy="39.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="150.5" cy="39.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="186.0" cy="49.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="239.0" cy="48.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="278.5" cy="43.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="97.0" cy="83.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="150.5" cy="83.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="186.0" cy="93.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="239.0" cy="92.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="278.5" cy="87.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <text x="190" y="152" fill="#3f6212" font-size="22" font-weight="700">Rümpfe fest, Elektronen frei</text>
+</svg>

@@ -329,6 +329,7 @@
         {
           "label": "Electron gas",
           "cardText": "atomic cores (+)\n+ freely moving electrons",
+          "bild": "assets/bilder/chemie/elektronengas.en.svg",
           "merksatz": "Metal atoms put their outer electrons into a shared pool. What remains are positive <b>atomic cores</b> in a lattice. The electrons move freely between them like a <b>gas</b> and hold everything together.",
           "examples": [
             {
@@ -349,6 +350,7 @@
         {
           "label": "Properties of metals",
           "cardText": "conduct electricity and heat\nbendable · shiny",
+          "bild": "assets/bilder/chemie/metall-eigenschaften.en.svg",
           "merksatz": "The free electrons make metals good <b>conductors</b> of electricity and heat. When bent, the atomic cores slide past each other, but the electron gas still holds them together: metals are <b>bendable</b>.",
           "examples": [
             {
@@ -380,6 +382,7 @@
         {
           "label": "By the elements",
           "cardText": "metal + non-metal → ionic bond\nnon-metal + non-metal → covalent bond\nmetal + metal → metallic bond",
+          "bild": "assets/bilder/chemie/nach-elementen.en.svg",
           "merksatz": "First look at the periodic table: which elements meet? That almost always tells you the type of bond.",
           "examples": [
             {
@@ -404,6 +407,7 @@
         {
           "label": "By the EN difference",
           "cardText": "ΔEN < 0.4 → non-polar\nΔEN 0.4–1.7 → polar\nΔEN > 1.7 → ions",
+          "bild": "assets/bilder/chemie/en-differenz.en.svg",
           "merksatz": "To be more precise, use the <b>difference in electronegativity (ΔEN)</b>: larger value minus smaller value. The larger ΔEN, the more one partner pulls the electrons towards itself – until they move over completely. The limits are a rule of thumb.",
           "examples": [
             {

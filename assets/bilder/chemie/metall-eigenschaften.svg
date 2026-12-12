@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
+  <circle cx="26" cy="26" r="13" fill="#a3e635"/>
+  <text x="26" y="32.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="66" cy="26" r="13" fill="#a3e635"/>
+  <text x="66" y="32.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="106" cy="26" r="13" fill="#a3e635"/>
+  <text x="106" y="32.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="146" cy="26" r="13" fill="#a3e635"/>
+  <text x="146" y="32.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="26" cy="66" r="13" fill="#a3e635"/>
+  <text x="26" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="66" cy="66" r="13" fill="#a3e635"/>
+  <text x="66" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="106" cy="66" r="13" fill="#a3e635"/>
+  <text x="106" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="146" cy="66" r="13" fill="#a3e635"/>
+  <text x="146" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="26" cy="106" r="13" fill="#a3e635"/>
+  <text x="26" y="112.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="66" cy="106" r="13" fill="#a3e635"/>
+  <text x="66" y="112.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="106" cy="106" r="13" fill="#a3e635"/>
+  <text x="106" y="112.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="146" cy="106" r="13" fill="#a3e635"/>
+  <text x="146" y="112.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="41.0" cy="41.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="48" y1="41.5" x2="61" y2="41.5" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+  <circle cx="90.5" cy="41.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="97.5" y1="41" x2="110.5" y2="41" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+  <circle cx="122.0" cy="51.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="129" y1="51" x2="142" y2="51" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+  <circle cx="51.0" cy="90.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="58" y1="90" x2="71" y2="90" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+  <circle cx="86.5" cy="85.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="93.5" y1="85.5" x2="106.5" y2="85.5" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+  <circle cx="121.0" cy="81.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="128" y1="81.5" x2="141" y2="81.5" stroke="#b45309" stroke-width="2" marker-end="url(#o)"/>
+  <text x="86" y="150" fill="#b45309" font-size="24" font-weight="700">leitet</text>
+  <circle cx="256" cy="26" r="13" fill="#a3e635"/>
+  <text x="256" y="32.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="296" cy="26" r="13" fill="#a3e635"/>
+  <text x="296" y="32.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="336" cy="26" r="13" fill="#a3e635"/>
+  <text x="336" y="32.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="376" cy="26" r="13" fill="#a3e635"/>
+  <text x="376" y="32.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="236" cy="66" r="13" fill="#a3e635"/>
+  <text x="236" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="276" cy="66" r="13" fill="#a3e635"/>
+  <text x="276" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="316" cy="66" r="13" fill="#a3e635"/>
+  <text x="316" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="356" cy="66" r="13" fill="#a3e635"/>
+  <text x="356" y="72.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="236" cy="106" r="13" fill="#a3e635"/>
+  <text x="236" y="112.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="276" cy="106" r="13" fill="#a3e635"/>
+  <text x="276" y="112.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="316" cy="106" r="13" fill="#a3e635"/>
+  <text x="316" y="112.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="356" cy="106" r="13" fill="#a3e635"/>
+  <text x="356" y="112.48" fill="#1e293b" font-size="18" font-weight="700">+</text>
+  <circle cx="261.0" cy="41.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="310.5" cy="41.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="342.0" cy="51.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="261.0" cy="90.0" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="296.5" cy="85.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <circle cx="331.0" cy="81.5" r="4.5" fill="#fbbf24" stroke="#b45309" stroke-width="1.4"/>
+  <line x1="250" y1="4" x2="290" y2="4" stroke="#64748b" stroke-width="2.5" marker-end="url(#p)"/>
+  <text x="296" y="150" fill="#3f6212" font-size="24" font-weight="700">verformbar</text>
+</svg>
