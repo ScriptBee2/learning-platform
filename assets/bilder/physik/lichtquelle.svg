@@ -21,7 +21,7 @@
   <path d="M340 70 Q375 40 410 70 Q375 100 340 70 Z" fill="#fff" stroke="#1e293b" stroke-width="2.5"/>
   <circle cx="375" cy="70" r="11" fill="#3b82f6"/><circle cx="375" cy="70" r="5" fill="#1e293b"/>
   <!-- Beschriftung -->
-  <text x="60" y="152" fill="#1e293b">leuchtet selbst</text>
-  <text x="230" y="30" fill="#1e293b">wird beleuchtet</text>
-  <text x="375" y="125" fill="#1e293b">du siehst ihn</text>
+  <text x="60" y="152" fill="#1e293b" data-t="physik.lichtquelle.1">leuchtet selbst</text>
+  <text x="230" y="30" fill="#1e293b" data-t="physik.lichtquelle.2">wird beleuchtet</text>
+  <text x="375" y="125" fill="#1e293b" data-t="physik.lichtquelle.3">du siehst ihn</text>
 </svg>

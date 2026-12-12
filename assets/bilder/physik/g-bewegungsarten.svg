@@ -4,17 +4,17 @@
   <line x1="22" y1="85" x2="128" y2="85" stroke="#94a3b8" stroke-width="3" stroke-dasharray="7 6"/>
   <line x1="48" y1="85" x2="125" y2="85" stroke="#f59e0b" stroke-width="4" marker-end="url(#p)"/>
   <circle cx="34" cy="85" r="13" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
-  <text x="80" y="150" fill="#1e293b">geradeaus</text>
+  <text x="80" y="150" fill="#1e293b" data-t="physik.g-bewegungsarten.1">geradeaus</text>
   <!-- im Kreis -->
   <circle cx="240" cy="80" r="46" fill="none" stroke="#94a3b8" stroke-width="3" stroke-dasharray="7 6"/>
   <path d="M240 34 A46 46 0 0 1 286 80" fill="none" stroke="#f59e0b" stroke-width="4" marker-end="url(#p)"/>
   <circle cx="240" cy="80" r="4" fill="#64748b"/>
   <circle cx="240" cy="34" r="13" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
-  <text x="240" y="150" fill="#1e293b">im Kreis</text>
+  <text x="240" y="150" fill="#1e293b" data-t="physik.g-bewegungsarten.2">im Kreis</text>
   <!-- hin und her -->
   <line x1="375" y1="18" x2="425" y2="18" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
   <path d="M358 99 A85 85 0 0 0 442 99" fill="none" stroke="#f59e0b" stroke-width="4" marker-start="url(#p)" marker-end="url(#p)"/>
   <line x1="400" y1="18" x2="400" y2="94" stroke="#1e293b" stroke-width="2.5"/>
   <circle cx="400" cy="103" r="13" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
-  <text x="400" y="150" fill="#1e293b">hin und her</text>
+  <text x="400" y="150" fill="#1e293b" data-t="physik.g-bewegungsarten.3">hin und her</text>
 </svg>

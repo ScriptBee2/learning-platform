@@ -12,7 +12,7 @@
   <!-- gleich große Würfel -->
   <rect x="82" y="12" width="46" height="44" fill="#e7b77a" stroke="#92400e" stroke-width="2.5"/>
   <rect x="342" y="52" width="46" height="44" fill="#94a3b8" stroke="#334155" stroke-width="2.5"/>
-  <text x="105" y="112" fill="#92400e">Holz</text>
-  <text x="365" y="152" fill="#334155">Eisen</text>
-  <text x="235" y="40" fill="#64748b">gleich groß</text>
+  <text x="105" y="112" fill="#92400e" data-t="physik.g-dichte.1">Holz</text>
+  <text x="365" y="152" fill="#334155" data-t="physik.g-dichte.2">Eisen</text>
+  <text x="235" y="40" fill="#64748b" data-t="physik.g-dichte.3">gleich groß</text>
 </svg>

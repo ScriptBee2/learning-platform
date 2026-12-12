@@ -2,9 +2,9 @@
   <!-- Batterie -->
   <rect x="45" y="52" width="110" height="44" rx="8" fill="#22c55e" stroke="#15803d" stroke-width="2.5"/>
   <rect x="155" y="64" width="10" height="20" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
-  <text x="100" y="82" fill="#fff" font-weight="bold">1,5 V</text>
-  <text x="105" y="135" fill="#1e293b">Batterie</text>
-  <text x="105" y="166" fill="#15803d" font-weight="bold">ungefährlich</text>
+  <text x="100" y="82" fill="#fff" font-weight="bold" data-t="physik.g-gefahr.1">1,5 V</text>
+  <text x="105" y="135" fill="#1e293b" data-t="physik.g-gefahr.2">Batterie</text>
+  <text x="105" y="166" fill="#15803d" font-weight="bold" data-t="physik.g-gefahr.3">ungefährlich</text>
   <!-- Steckdose -->
   <rect x="268" y="30" width="90" height="90" rx="14" fill="#f8fafc" stroke="#64748b" stroke-width="2.5"/>
   <circle cx="313" cy="75" r="32" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
@@ -12,6 +12,6 @@
   <!-- Warnschild -->
   <path d="M410 30 L445 92 L375 92 Z" fill="#fbbf24" stroke="#1e293b" stroke-width="3" stroke-linejoin="round"/>
   <path d="M413 46 L399 70 L410 70 L404 86 L421 62 L410 62 L417 46 Z" fill="#1e293b"/>
-  <text x="355" y="150" fill="#1e293b">Steckdose 230 V</text>
-  <text x="355" y="176" fill="#b91c1c" font-weight="bold">Lebensgefahr!</text>
+  <text x="355" y="150" fill="#1e293b" data-t="physik.g-gefahr.4">Steckdose 230 V</text>
+  <text x="355" y="176" fill="#b91c1c" font-weight="bold" data-t="physik.g-gefahr.5">Lebensgefahr!</text>
 </svg>

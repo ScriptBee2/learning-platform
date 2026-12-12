@@ -6,7 +6,7 @@
 <line x1="200" y1="95" x2="128" y2="95" stroke="#94a3b8" stroke-width="2"/>
 <circle cx="200" cy="95" r="6" fill="#1e293b"/>
 <circle cx="128" cy="95" r="13" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
-<text x="200" y="126" fill="#1e293b">Mitte</text>
-<text x="375" y="90" fill="#1e293b">Kreisbahn</text>
-<text x="375" y="118" fill="#64748b" font-size="20">immer rundherum</text>
+<text x="200" y="126" fill="#1e293b" data-t="physik.b-kreis.1">Mitte</text>
+<text x="375" y="90" fill="#1e293b" data-t="physik.b-kreis.2">Kreisbahn</text>
+<text x="375" y="118" fill="#64748b" font-size="20" data-t="physik.b-kreis.3">immer rundherum</text>
 </svg>

@@ -242,3 +242,42 @@ test("every custom module provides page texts", () => {
     assert.ok(contentNames(modul).includes("texte"), modul.id);
   }
 });
+
+// SVG-Bilder: ein Bild für alle Sprachen (js/core/bilder.js). Texte über data-t, Wörter in data/bilder/<sprache>.json.
+const decodeXml = text => text.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+const svgFiles = () => fs.readdirSync(repoFile("assets/bilder"), { recursive: true }).filter(name => name.endsWith(".svg"));
+
+test("every text in an SVG picture has a key whose German text matches, and every language has all picture keys", () => {
+  const standard = readJson(`data/bilder/${catalog.standardSprache}.json`);
+  const used = new Set();
+  for (const file of svgFiles()) {
+    const source = fs.readFileSync(repoFile(path.join("assets/bilder", file)), "utf8");
+    for (const [, attrs, text] of source.matchAll(/<text\b([^>]*)>([^<]*)<\/text>/g)) {
+      const key = attrs.match(/data-t="([^"]+)"/)?.[1];
+      assert.ok(key, `${file}: text without data-t: ${text}`);
+      assert.equal(standard[key], decodeXml(text), `${file}: ${key}`);
+      used.add(key);
+    }
+    assert.doesNotMatch(source, /<(tspan|script)\b/, `${file}: no tspan or script (translation replaces the whole text)`);
+  }
+  assert.deepEqual(Object.keys(standard).filter(key => !used.has(key)), [], "unused picture keys");
+  for (const lang of catalog.sprachen) {
+    const strings = readJson(`data/bilder/${lang}.json`);
+    assert.deepEqual(Object.keys(strings).sort(), Object.keys(standard).sort(), lang);
+    for (const [key, text] of Object.entries(strings)) assert.ok(text.trim(), `${lang}: ${key} is empty`);
+  }
+});
+
+test("every picture named in content exists, one file for all languages", () => {
+  for (const modul of catalog.module) {
+    for (const lang of modul.sprachen) {
+      for (const name of contentNames(modul).filter(candidate => hasContent(modul, candidate, lang) && exists(contentPath(modul, candidate, lang)))) {
+        const source = fs.readFileSync(repoFile(contentPath(modul, name, lang)), "utf8");
+        for (const [, src] of source.matchAll(/"(?:bild|src)": "(assets\/bilder\/[^"]+)"/g)) {
+          assert.ok(exists(src), `${modul.id} ${name}.${lang}: ${src}`);
+          assert.doesNotMatch(src, /\.[a-z]{2}\.svg$/, `${modul.id}: ${src} (no per-language copies)`);
+        }
+      }
+    }
+  }
+});

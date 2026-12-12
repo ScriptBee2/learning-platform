@@ -124,7 +124,7 @@
 .rule-detail__derivation .katex-display > .katex { text-align: left; }
 
 .rule-detail__bild { display: flex; justify-content: center; }
-.rule-detail__bild img { width: auto; max-width: 100%; height: 110px; }
+.rule-detail__bild svg { width: auto; max-width: 100%; height: 110px; }
 
 .rule-detail__condition { margin-top: var(--sp-2); color: var(--text-muted); font-size: var(--fs-sm); font-weight: 400; }
 .rule-detail__words {

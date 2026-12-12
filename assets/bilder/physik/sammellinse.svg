@@ -4,6 +4,6 @@
   <!-- Sammellinse: in der Mitte dick, am Rand dünn -->
   <path d="M200 12 Q230 80 200 148 Q170 80 200 12 Z" fill="#bfdbfe" fill-opacity="0.8" stroke="#1d4ed8" stroke-width="2.5"/>
   <circle cx="330" cy="80" r="7" fill="#ef4444"/>
-  <text x="200" y="180" fill="#1d4ed8">Sammellinse</text>
-  <text x="340" y="180" fill="#b91c1c">Brennpunkt</text>
+  <text x="200" y="180" fill="#1d4ed8" data-t="physik.sammellinse.1">Sammellinse</text>
+  <text x="340" y="180" fill="#b91c1c" data-t="physik.sammellinse.2">Brennpunkt</text>
 </svg>

@@ -20,7 +20,7 @@
   <!-- Körper -->
   <circle cx="170" cy="66" r="18" fill="#3b82f6" stroke="#1e3a8a" stroke-width="2"/>
   <!-- Beschriftung -->
-  <text x="45" y="116" fill="#1e293b">Licht</text>
-  <text x="170" y="116" fill="#1e293b">Körper</text>
-  <text x="420" y="148" fill="#1e293b">Schatten</text>
+  <text x="45" y="116" fill="#1e293b" data-t="physik.schatten.1">Licht</text>
+  <text x="170" y="116" fill="#1e293b" data-t="physik.schatten.2">Körper</text>
+  <text x="420" y="148" fill="#1e293b" data-t="physik.schatten.3">Schatten</text>
 </svg>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
 <defs><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#1d4ed8"/></marker></defs>
 <line x1="20" y1="100" x2="455" y2="100" stroke="#94a3b8" stroke-width="3" marker-end="url(#g)"/>
-<circle cx="40" cy="100" r="9" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><text x="40" y="75" fill="#1e293b" font-size="20">0 s</text>
-<circle cx="84" cy="100" r="9" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><text x="84" y="75" fill="#1e293b" font-size="20">1 s</text>
-<circle cx="194" cy="100" r="9" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><text x="194" y="75" fill="#1e293b" font-size="20">2 s</text>
-<circle cx="370" cy="100" r="9" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><text x="370" y="75" fill="#1e293b" font-size="20">3 s</text>
-<g fill="#b91c1c" font-size="20"><text x="62" y="135">4 m</text><text x="139" y="135">10 m</text><text x="282" y="135">16 m</text></g><text x="235" y="166" fill="#64748b" font-size="20">jede Sekunde ein Stück weiter</text>
-<text x="235" y="30" fill="#1e293b">wird schneller</text>
+<circle cx="40" cy="100" r="9" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><text x="40" y="75" fill="#1e293b" font-size="20" data-t="physik.b-ungleichfoermig.1">0 s</text>
+<circle cx="84" cy="100" r="9" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><text x="84" y="75" fill="#1e293b" font-size="20" data-t="physik.b-ungleichfoermig.2">1 s</text>
+<circle cx="194" cy="100" r="9" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><text x="194" y="75" fill="#1e293b" font-size="20" data-t="physik.b-ungleichfoermig.3">2 s</text>
+<circle cx="370" cy="100" r="9" fill="#3b82f6" stroke="#1d4ed8" stroke-width="2"/><text x="370" y="75" fill="#1e293b" font-size="20" data-t="physik.b-ungleichfoermig.4">3 s</text>
+<g fill="#b91c1c" font-size="20"><text x="62" y="135" data-t="physik.b-ungleichfoermig.5">4 m</text><text x="139" y="135" data-t="physik.b-ungleichfoermig.6">10 m</text><text x="282" y="135" data-t="physik.b-ungleichfoermig.7">16 m</text></g><text x="235" y="166" fill="#64748b" font-size="20" data-t="physik.b-ungleichfoermig.8">jede Sekunde ein Stück weiter</text>
+<text x="235" y="30" fill="#1e293b" data-t="physik.b-ungleichfoermig.9">wird schneller</text>
 </svg>

@@ -8,7 +8,7 @@
         {
           "label": "Octet rule",
           "cardText": "8 outer electrons\n= like a noble gas",
-          "bild": "assets/bilder/chemie/oktett.en.svg",
+          "bild": "assets/bilder/chemie/oktett.svg",
           "merksatz": "Atoms form bonds until they have <b>8 outer electrons</b> – just like a <b>noble gas</b>. Hydrogen is already happy with <b>2</b>.",
           "examples": [
             {
@@ -33,7 +33,7 @@
         {
           "label": "Reading outer electrons",
           "cardText": "main group I–VIII\n= number of outer electrons",
-          "bild": "assets/bilder/chemie/aussenelektronen.en.svg",
+          "bild": "assets/bilder/chemie/aussenelektronen.svg",
           "merksatz": "For the <b>main groups</b> the periodic table tells you the number of outer electrons directly: group I has 1, group VII has 7.",
           "examples": [
             {
@@ -58,7 +58,7 @@
         {
           "label": "Metal or non-metal",
           "cardText": "left and bottom: metals\ntop right: non-metals",
-          "bild": "assets/bilder/chemie/metall-nichtmetall.en.svg",
+          "bild": "assets/bilder/chemie/metall-nichtmetall.svg",
           "merksatz": "Whether an element is a <b>metal</b> or a <b>non-metal</b> depends on its place in the periodic table. That decides which bond forms.",
           "examples": [
             {
@@ -79,7 +79,7 @@
         {
           "label": "Electronegativity",
           "cardText": "EN = how strongly an atom\npulls on electrons",
-          "bild": "assets/bilder/chemie/elektronegativitaet.en.svg",
+          "bild": "assets/bilder/chemie/elektronegativitaet.svg",
           "merksatz": "<b>Electronegativity (EN)</b> tells you how strongly an atom pulls the electrons of a bond towards itself. It increases towards the <b>top right</b>. Fluorine has the highest value, 4.0.",
           "examples": [
             {
@@ -102,7 +102,7 @@
         {
           "label": "Electrons move over",
           "cardText": "metal gives away\nnon-metal takes",
-          "bild": "assets/bilder/chemie/elektronen-wandern.en.svg",
+          "bild": "assets/bilder/chemie/elektronen-wandern.svg",
           "merksatz": "The <b>metal</b> gives away its outer electrons, the <b>non-metal</b> takes them. Afterwards both have 8 outer electrons.",
           "examples": [
             {
@@ -123,7 +123,7 @@
         {
           "label": "Cation and anion",
           "cardText": "given away → positive (cation)\ntaken → negative (anion)",
-          "bild": "assets/bilder/chemie/kation-anion.en.svg",
+          "bild": "assets/bilder/chemie/kation-anion.svg",
           "merksatz": "An atom that <b>gives away</b> electrons becomes <b>positive</b>: a <b>cation</b>. An atom that <b>takes</b> electrons becomes <b>negative</b>: an <b>anion</b>. Plus and minus attract each other.",
           "examples": [
             {
@@ -144,7 +144,7 @@
         {
           "label": "Reading the charge",
           "cardText": "group → charge\nI +1 · II +2 · III +3\nVI −2 · VII −1",
-          "bild": "assets/bilder/chemie/ladung.en.svg",
+          "bild": "assets/bilder/chemie/ladung.svg",
           "merksatz": "Metals give away as many electrons as they have on the outside. Non-metals take as many as they are missing up to 8.",
           "examples": [
             {
@@ -164,7 +164,7 @@
         {
           "label": "Formula of an ionic compound",
           "cardText": "plus and minus balance out\nMg²⁺ + 2 Cl⁻ → MgCl₂",
-          "bild": "assets/bilder/chemie/verhaeltnisformel.en.svg",
+          "bild": "assets/bilder/chemie/verhaeltnisformel.svg",
           "merksatz": "In a salt the charges balance out exactly. The small numbers in the formula tell you the <b>ratio</b> of the ions.",
           "examples": [
             {
@@ -189,7 +189,7 @@
         {
           "label": "Ionic lattice",
           "cardText": "salt = ionic lattice\nhard, brittle, melt conducts",
-          "bild": "assets/bilder/chemie/ionengitter.en.svg",
+          "bild": "assets/bilder/chemie/ionengitter.svg",
           "merksatz": "The ions line up alternately in a solid <b>ionic lattice</b>. There are no separate molecules. Salts are <b>hard and brittle</b> and only melt at <b>high temperatures</b>. Molten or dissolved in water they <b>conduct</b> electricity.",
           "examples": [
             {
@@ -217,7 +217,7 @@
         {
           "label": "Shared electron pair",
           "cardText": "share 1 electron each\n= 1 line",
-          "bild": "assets/bilder/chemie/elektronenpaar.en.svg",
+          "bild": "assets/bilder/chemie/elektronenpaar.svg",
           "merksatz": "Two <b>non-metals</b> do not give electrons away. Each one adds one electron and both use the pair <b>together</b>. A shared pair is written as a <b>line</b>.",
           "examples": [
             {
@@ -238,7 +238,7 @@
         {
           "label": "How many bonds?",
           "cardText": "8 − outer electrons\n(hydrogen: 1)",
-          "bild": "assets/bilder/chemie/wie-viele-bindungen.en.svg",
+          "bild": "assets/bilder/chemie/wie-viele-bindungen.svg",
           "merksatz": "A non-metal forms as many bonds as it is missing up to 8 electrons. Hydrogen is only missing one up to 2.",
           "examples": [
             {
@@ -262,7 +262,7 @@
         {
           "label": "Single, double, triple",
           "cardText": "H–H · O=O · N≡N",
-          "bild": "assets/bilder/chemie/mehrfachbindung.en.svg",
+          "bild": "assets/bilder/chemie/mehrfachbindung.svg",
           "merksatz": "If an atom is missing several electrons, it can also share <b>two</b> or <b>three</b> pairs with the same partner: double and triple bonds.",
           "examples": [
             {
@@ -282,7 +282,7 @@
         {
           "label": "Polar or non-polar",
           "cardText": "same EN → non-polar\ndifferent EN → polar",
-          "bild": "assets/bilder/chemie/polar.en.svg",
+          "bild": "assets/bilder/chemie/polar.svg",
           "merksatz": "If both atoms pull equally hard, the pair sits in the middle: <b>non-polar</b>. If one pulls harder (higher EN), the pair slides towards it: it becomes slightly negative <b>δ−</b>, the partner slightly positive <b>δ+</b>. That is a <b>polar</b> covalent bond.",
           "examples": [
             {
@@ -302,7 +302,7 @@
         {
           "label": "Molecules",
           "cardText": "covalent bond → molecules\nusually low boiling point",
-          "bild": "assets/bilder/chemie/molekuele.en.svg",
+          "bild": "assets/bilder/chemie/molekuele.svg",
           "merksatz": "Covalent bonds make separate <b>molecules</b>. Only weak forces hold the molecules together. That is why many molecular substances are <b>gases or liquids</b> at room temperature. They do <b>not conduct</b> electricity.",
           "examples": [
             {
@@ -329,7 +329,7 @@
         {
           "label": "Electron gas",
           "cardText": "atomic cores (+)\n+ freely moving electrons",
-          "bild": "assets/bilder/chemie/elektronengas.en.svg",
+          "bild": "assets/bilder/chemie/elektronengas.svg",
           "merksatz": "Metal atoms put their outer electrons into a shared pool. What remains are positive <b>atomic cores</b> in a lattice. The electrons move freely between them like a <b>gas</b> and hold everything together.",
           "examples": [
             {
@@ -350,7 +350,7 @@
         {
           "label": "Properties of metals",
           "cardText": "conduct electricity and heat\nbendable · shiny",
-          "bild": "assets/bilder/chemie/metall-eigenschaften.en.svg",
+          "bild": "assets/bilder/chemie/metall-eigenschaften.svg",
           "merksatz": "The free electrons make metals good <b>conductors</b> of electricity and heat. When bent, the atomic cores slide past each other, but the electron gas still holds them together: metals are <b>bendable</b>.",
           "examples": [
             {
@@ -382,7 +382,7 @@
         {
           "label": "By the elements",
           "cardText": "metal + non-metal → ionic bond\nnon-metal + non-metal → covalent bond\nmetal + metal → metallic bond",
-          "bild": "assets/bilder/chemie/nach-elementen.en.svg",
+          "bild": "assets/bilder/chemie/nach-elementen.svg",
           "merksatz": "First look at the periodic table: which elements meet? That almost always tells you the type of bond.",
           "examples": [
             {
@@ -407,7 +407,7 @@
         {
           "label": "By the EN difference",
           "cardText": "ΔEN < 0.4 → non-polar\nΔEN 0.4–1.7 → polar\nΔEN > 1.7 → ions",
-          "bild": "assets/bilder/chemie/en-differenz.en.svg",
+          "bild": "assets/bilder/chemie/en-differenz.svg",
           "merksatz": "To be more precise, use the <b>difference in electronegativity (ΔEN)</b>: larger value minus smaller value. The larger ΔEN, the more one partner pulls the electrons towards itself – until they move over completely. The limits are a rule of thumb.",
           "examples": [
             {

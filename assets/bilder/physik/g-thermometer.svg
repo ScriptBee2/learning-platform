@@ -15,8 +15,8 @@
 <line x1="380" y1="58" x2="380" y2="68"/>
 <line x1="410" y1="58" x2="410" y2="68"/></g>
   <g stroke="#1e293b" stroke-width="3"><line x1="110" y1="50" x2="110" y2="68"/><line x1="410" y1="50" x2="410" y2="68"/></g>
-  <text x="110" y="40" fill="#1d4ed8" font-weight="bold">0 °C</text>
-  <text x="410" y="40" fill="#b91c1c" font-weight="bold">100 °C</text>
-  <text x="110" y="124" fill="#1e293b">Wasser</text><text x="110" y="152" fill="#1e293b">gefriert</text>
-  <text x="410" y="124" fill="#1e293b">Wasser</text><text x="410" y="152" fill="#1e293b">kocht</text>
+  <text x="110" y="40" fill="#1d4ed8" font-weight="bold" data-t="physik.g-thermometer.1">0 °C</text>
+  <text x="410" y="40" fill="#b91c1c" font-weight="bold" data-t="physik.g-thermometer.2">100 °C</text>
+  <text x="110" y="124" fill="#1e293b" data-t="physik.g-thermometer.3">Wasser</text><text x="110" y="152" fill="#1e293b" data-t="physik.g-thermometer.4">gefriert</text>
+  <text x="410" y="124" fill="#1e293b" data-t="physik.g-thermometer.5">Wasser</text><text x="410" y="152" fill="#1e293b" data-t="physik.g-thermometer.6">kocht</text>
 </svg>

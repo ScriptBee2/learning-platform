@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" text-anchor="middle">
-  <text x="140" y="32" fill="#1d4ed8">10 km</text>
-  <text x="340" y="32" fill="#64748b">0 km</text>
+  <text x="140" y="32" fill="#1d4ed8" data-t="physik.g-durchschnitt.1">10 km</text>
+  <text x="340" y="32" fill="#64748b" data-t="physik.g-durchschnitt.2">0 km</text>
   <rect x="40" y="45" width="200" height="50" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2.5"/>
-  <text x="140" y="78" fill="#1e293b">fahren</text>
+  <text x="140" y="78" fill="#1e293b" data-t="physik.g-durchschnitt.3">fahren</text>
   <rect x="240" y="45" width="200" height="50" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2.5"/>
-  <text x="340" y="78" fill="#1e293b">Pause</text>
-  <text x="140" y="122" fill="#64748b">1 h</text>
-  <text x="340" y="122" fill="#64748b">1 h</text>
-  <text x="240" y="172" fill="#1e293b" font-weight="bold">zusammen: 10 km in 2 h → 5 km/h</text>
+  <text x="340" y="78" fill="#1e293b" data-t="physik.g-durchschnitt.4">Pause</text>
+  <text x="140" y="122" fill="#64748b" data-t="physik.g-durchschnitt.5">1 h</text>
+  <text x="340" y="122" fill="#64748b" data-t="physik.g-durchschnitt.6">1 h</text>
+  <text x="240" y="172" fill="#1e293b" font-weight="bold" data-t="physik.g-durchschnitt.7">zusammen: 10 km in 2 h → 5 km/h</text>
 </svg>

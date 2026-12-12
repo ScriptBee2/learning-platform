@@ -2,7 +2,7 @@
 // Gerüst: html/vorlagen/regelkarten.html. Inhalte (Formeln, Merksätze mit <b>) kommen aus den Daten und
 // gehen als HTML in die fertigen Teile; alles Feste (Rahmen, Überschriften, Zeichen) steht in den Vorlagen.
 import { closeOnBackdrop, closeOnEscape } from "../core/dom.js";
-import { siteUrl } from "../core/site.js";
+import { bildEinsetzen } from "../core/bilder.js";
 import { vorlage } from "../core/vorlagen.js";
 import { HANDY } from "../core/handy.js";
 
@@ -63,12 +63,13 @@ function beispiel(example, math) {
   return li;
 }
 
-// Kurze Rückseite (z. B. Physik): optional `bild` (SVG-Pfad), dann `merksatz`, `examples: [{ word, note? }]`, `mistake?` wie im Text-Modus.
+// Kurze Rückseite (z. B. Physik): optional `bild` (SVG-Pfad, direkt eingesetzt und übersetzt), dann `merksatz`,
+// `examples: [{ word, note? }]`, `mistake?` wie im Text-Modus.
 function shortDetail(rule, t) {
   const teile = [];
   if (rule.bild) {
     const bild = vorlage("rk-bild");
-    bild.querySelector("img").src = siteUrl(rule.bild).href;
+    bildEinsetzen(bild, rule.bild);
     teile.push(bild);
   }
   return [...teile, ...textDetail(rule, t)];

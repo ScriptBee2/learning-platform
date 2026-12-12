@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" text-anchor="middle">
   <!-- 1 Sekunde -->
   <rect x="10" y="40" width="150" height="80" rx="10" fill="#fde68a" stroke="#f59e0b" stroke-width="2.5"/>
-  <text x="85" y="72" fill="#1e293b">1 Sekunde</text>
-  <text x="85" y="104" fill="#1e293b" font-weight="bold">1 m</text>
+  <text x="85" y="72" fill="#1e293b" data-t="physik.g-kmh-ms.1">1 Sekunde</text>
+  <text x="85" y="104" fill="#1e293b" font-weight="bold" data-t="physik.g-kmh-ms.2">1 m</text>
   <!-- Pfeil -->
   <line x1="170" y1="80" x2="235" y2="80" stroke="#1d4ed8" stroke-width="3.5"/>
   <path d="M245 80 L231 72 L231 88 Z" fill="#1d4ed8"/>
-  <text x="205" y="64" fill="#1d4ed8" font-size="20">· 3600</text>
+  <text x="205" y="64" fill="#1d4ed8" font-size="20" data-t="physik.g-kmh-ms.3">· 3600</text>
   <!-- 1 Stunde -->
   <rect x="255" y="40" width="255" height="80" rx="10" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2.5"/>
-  <text x="382" y="72" fill="#1e293b">1 Stunde = 3600 s</text>
-  <text x="382" y="104" fill="#1e293b" font-weight="bold">3600 m = 3,6 km</text>
-  <text x="260" y="170" fill="#1e293b">darum: 1 m/s = 3,6 km/h</text>
+  <text x="382" y="72" fill="#1e293b" data-t="physik.g-kmh-ms.4">1 Stunde = 3600 s</text>
+  <text x="382" y="104" fill="#1e293b" font-weight="bold" data-t="physik.g-kmh-ms.5">3600 m = 3,6 km</text>
+  <text x="260" y="170" fill="#1e293b" data-t="physik.g-kmh-ms.6">darum: 1 m/s = 3,6 km/h</text>
 </svg>

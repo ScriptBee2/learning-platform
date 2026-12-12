@@ -12,8 +12,8 @@
   <!-- Schalter (offen) -->
   <line x1="372" y1="70" x2="395" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/><line x1="395" y1="70" x2="436" y2="44" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/><line x1="440" y1="70" x2="462" y2="70" stroke="#1e293b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
   <circle cx="395" cy="70" r="4" fill="#1e293b"/><circle cx="440" cy="70" r="4" fill="#1e293b"/>
-  <text x="60" y="145" fill="#1e293b">Leitung</text>
-  <text x="180" y="145" fill="#1e293b">Batterie</text>
-  <text x="300" y="145" fill="#1e293b">Lampe</text>
-  <text x="417" y="145" fill="#1e293b">Schalter</text>
+  <text x="60" y="145" fill="#1e293b" data-t="physik.g-schaltzeichen.1">Leitung</text>
+  <text x="180" y="145" fill="#1e293b" data-t="physik.g-schaltzeichen.2">Batterie</text>
+  <text x="300" y="145" fill="#1e293b" data-t="physik.g-schaltzeichen.3">Lampe</text>
+  <text x="417" y="145" fill="#1e293b" data-t="physik.g-schaltzeichen.4">Schalter</text>
 </svg>

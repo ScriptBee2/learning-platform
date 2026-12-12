@@ -2,12 +2,12 @@
   <defs><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbeafe"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
   <path d="M36 62 L434 62 Q420 178 235 178 Q50 178 36 62 Z" fill="url(#t)" stroke="#1d4ed8" stroke-width="2"/>
   <rect x="24" y="30" width="422" height="32" rx="6" fill="#f8fafc" stroke="#93c5fd" stroke-width="2.5"/>
-  <text x="235" y="54" fill="#1d4ed8" font-weight="bold">Eis</text>
-  <text x="100" y="92" fill="#1e293b">0 °C</text>
-  <text x="235" y="158" fill="#fff" font-weight="bold">4 °C</text>
+  <text x="235" y="54" fill="#1d4ed8" font-weight="bold" data-t="physik.g-see.1">Eis</text>
+  <text x="100" y="92" fill="#1e293b" data-t="physik.g-see.2">0 °C</text>
+  <text x="235" y="158" fill="#fff" font-weight="bold" data-t="physik.g-see.3">4 °C</text>
   <!-- Fisch -->
   <path d="M310 140 Q330 124 350 140 Q330 156 310 140 Z" fill="#f59e0b"/>
   <path d="M350 140 L364 130 L364 150 Z" fill="#f59e0b"/>
   <circle cx="320" cy="137" r="2.5" fill="#1e293b"/>
-  <text x="375" y="20" fill="#64748b" font-size="20">schwimmt oben</text>
+  <text x="375" y="20" fill="#64748b" font-size="20" data-t="physik.g-see.4">schwimmt oben</text>
 </svg>

@@ -122,6 +122,7 @@ button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
 a { color: inherit; }
 svg { display: block; }
+.svg-bild { display: contents; }   /* Platzhalter für eingesetzte SVG-Bilder (js/core/bilder.js): das SVG zählt im Layout */
 strong { color: var(--text-strong); font-weight: 700; }
 
 :focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }

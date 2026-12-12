@@ -18,8 +18,8 @@
   <line x1="220" y1="140" x2="320" y2="40" stroke="#f59e0b" stroke-width="3.5"/>
   <path d="M324 36 L309 41 L319 51 Z" fill="#f59e0b"/>
   <!-- Beschriftung -->
-  <text x="220" y="16" fill="#64748b">Lot</text>
-  <text x="85" y="125" fill="#b45309">Einfallswinkel</text>
-  <text x="365" y="125" fill="#1d4ed8">Reflexionswinkel</text>
-  <text x="220" y="180" fill="#1e293b">Spiegel</text>
+  <text x="220" y="16" fill="#64748b" data-t="physik.reflexion.1">Lot</text>
+  <text x="85" y="125" fill="#b45309" data-t="physik.reflexion.2">Einfallswinkel</text>
+  <text x="365" y="125" fill="#1d4ed8" data-t="physik.reflexion.3">Reflexionswinkel</text>
+  <text x="220" y="180" fill="#1e293b" data-t="physik.reflexion.4">Spiegel</text>
 </svg>

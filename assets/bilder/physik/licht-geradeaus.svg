@@ -9,6 +9,6 @@
   <circle cx="276" cy="55" r="3" fill="#ef4444"/>
   <line x1="292" y1="55" x2="420" y2="55" stroke="#ef4444" stroke-width="3"/>
   <path d="M428 55 L416 49 L416 61 Z" fill="#ef4444"/>
-  <text x="90" y="128" fill="#1e293b">Sonne: alle Richtungen</text>
-  <text x="330" y="128" fill="#1e293b">Laser: ein Strahl</text>
+  <text x="90" y="128" fill="#1e293b" data-t="physik.licht-geradeaus.1">Sonne: alle Richtungen</text>
+  <text x="330" y="128" fill="#1e293b" data-t="physik.licht-geradeaus.2">Laser: ein Strahl</text>
 </svg>

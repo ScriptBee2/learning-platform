@@ -1,6 +1,6 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
 import { panel } from "../core/panel.js";
-import { siteUrl } from "../core/site.js";
+import { bilderEinsetzen, platzhalterHtml } from "../core/bilder.js";
 
 export const PANEL = { key: "lernkarten", title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
 export const VORLAGEN = ["kern"];
@@ -57,6 +57,7 @@ export function createLernkarten(box, cards, { t, size }) {
     card.style?.(dialog);
     title.textContent = card.front;
     body.innerHTML = card.body;
+    bilderEinsetzen(body);
     overlay.hidden = false;
     closeButton.focus();
   }
@@ -90,7 +91,7 @@ function cardBodyHtml(card, t, math) {
   const pictures = card.pictures?.length
     ? '<div class="card-example card-example--bilder">' +
         card.pictures.map(picture =>
-          '<div class="card-example__item' + (picture.nurPc ? " card-example__item--nur-pc" : "") + '"><img src="' + siteUrl(picture.src).href + '" alt="">' +
+          '<div class="card-example__item' + (picture.nurPc ? " card-example__item--nur-pc" : "") + '">' + platzhalterHtml(picture.src) +
             (picture.caption ? '<span class="card-example__cap' + (picture.captionNurPc ? " card-example__cap--nur-pc" : "") + '">' + picture.caption + "</span>" : "") + "</div>"
         ).join("") +
       "</div>"

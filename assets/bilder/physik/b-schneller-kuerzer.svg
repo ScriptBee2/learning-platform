@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 185" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
-<text x="235" y="26" fill="#1e293b">immer 10 km</text>
-<text x="125" y="66" text-anchor="end" fill="#1e293b">5 km/h</text><rect x="140" y="44" width="240" height="30" rx="4" fill="#fbbf24"/><text x="390" y="66" text-anchor="start" fill="#1e293b">2 h</text>
-<text x="125" y="112" text-anchor="end" fill="#1e293b">10 km/h</text><rect x="140" y="90" width="120" height="30" rx="4" fill="#fbbf24"/><text x="270" y="112" text-anchor="start" fill="#1e293b">1 h</text>
-<text x="125" y="158" text-anchor="end" fill="#1e293b">20 km/h</text><rect x="140" y="136" width="60" height="30" rx="4" fill="#fbbf24"/><text x="210" y="158" text-anchor="start" fill="#1e293b">0,5 h</text>
+<text x="235" y="26" fill="#1e293b" data-t="physik.b-schneller-kuerzer.1">immer 10 km</text>
+<text x="125" y="66" text-anchor="end" fill="#1e293b" data-t="physik.b-schneller-kuerzer.2">5 km/h</text><rect x="140" y="44" width="240" height="30" rx="4" fill="#fbbf24"/><text x="390" y="66" text-anchor="start" fill="#1e293b" data-t="physik.b-schneller-kuerzer.3">2 h</text>
+<text x="125" y="112" text-anchor="end" fill="#1e293b" data-t="physik.b-schneller-kuerzer.4">10 km/h</text><rect x="140" y="90" width="120" height="30" rx="4" fill="#fbbf24"/><text x="270" y="112" text-anchor="start" fill="#1e293b" data-t="physik.b-schneller-kuerzer.5">1 h</text>
+<text x="125" y="158" text-anchor="end" fill="#1e293b" data-t="physik.b-schneller-kuerzer.6">20 km/h</text><rect x="140" y="136" width="60" height="30" rx="4" fill="#fbbf24"/><text x="210" y="158" text-anchor="start" fill="#1e293b" data-t="physik.b-schneller-kuerzer.7">0,5 h</text>
 </svg>
