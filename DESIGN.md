@@ -293,6 +293,8 @@ Jede Regel im Detail-Dialog hat dieselbe Reihenfolge (Felder siehe `docs/archite
 
 Begriffe werden beim ersten Auftreten erklärt (Basis, Exponent, Wurzelexponent, kgV, ggT, faktorisieren).
 
+**Kurze Rückseite (Physik, Chemie):** oben ein **Bild**, das den Grund zeigt (statt „Warum?“ als Text), dann Merksatz, Beispiele, typischer Fehler. Bilder: viewBox etwa 480 × 155, Schrift 22–24 (auf der Karte 110 px hoch, also gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte. Mit englischem Inhalt gibt es `<name>.en.svg`.
+
 Ausnahme: Die Sprechblase des Tipp-Hamsters zeigt reinen Text. Dort sind Unicode-Zeichen erlaubt (`(a − b)²`).
 
 ## 8. Chemie-Notation
