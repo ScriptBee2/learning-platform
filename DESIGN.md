@@ -116,7 +116,7 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 
 ### Abstände (4-px-Raster)
 
-`--sp-1` 4 · `--sp-2` 8 · `--sp-3` 12 · `--sp-4` 16 · `--sp-5` 20 · `--sp-6` 24 · `--sp-8` 32 · `--sp-10` 40 · `--sp-12` 48 px
+`--sp-1` 4 · `--sp-2` 8 · `--sp-3` 12 · `--sp-4` 16 · `--sp-5` 20 · `--sp-6` 24 · `--sp-8` 32 · `--sp-10` 40 · `--sp-12` 48 · `--sp-16` 64 px
 
 Faustregeln: innerhalb eines Bausteins `--sp-2` bis `--sp-4`, zwischen Bausteinen `--sp-4` bis `--sp-6`, zwischen Abschnitten `--sp-10`.
 
@@ -183,7 +183,7 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Lernkarten-Kasten | `.card-box` > `.card-box__cards` > `button.card-box__card` (+ `.card-box__front`), gebaut von `fillCardBox` | Farbe über `--accent` je Karte; Hover zieht die Karte heraus |
 | Overlay + Dialog | `.overlay[hidden]` > `.dialog` (Standard 480 px / `--lg` 680 px). Eigene Breite: nur `--fenster-breite` setzen; schmaler als der Bildschirm wird das Fenster von allein | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
 | Schließen | `button.close` oben rechts, auf farbigem Titel `.close--on-accent` | |
-| Lernkarte, Lochkarte | `.dialog.dialog--lg.bigcard` > `.bigcard__title` + `.bigcard__body.prose` (+ `.close`), gebaut von `createLernkarten` bzw. der Regelkarten-Engine | **immer `dialog--lg` (680 px), alle Fächer, keine andere Größe**; auf dem Handy über den ganzen Schirm |
+| Lernkarte, Lochkarte | `.dialog.dialog--lg.bigcard` > `.bigcard__title` + `.bigcard__body.prose` (+ `.close`), gebaut von `createLernkarten` bzw. der Regelkarten-Engine | **immer `dialog--lg` (680 px) und feste Höhe `calc(100vh - 2 * var(--sp-16))`, alle Fächer, keine andere Größe** (Desktop); auf dem Handy über den ganzen Schirm |
 | Lern-Fenster (Quiz, Übungen) | `.dialog.lern-fenster` > `.lern-fenster__kopf` (Fortschritt/Zähler + `.close`) + `.lern-fenster__inhalt` (scrollt, Innenabstand `--lf-rand`) > Startschirm `.start` oder Blatt `.paper` | feste Größe 560 px breit, oben verankert; Gerüste in `html/vorlagen/` |
 | Tooltip | `<span class="tip" data-tip="Erklärung">Begriff</span>` | rechts am Rand: `tip--end` |
 | Fließtext | `.prose` | Absätze und Listen mit einheitlichen Abständen |
