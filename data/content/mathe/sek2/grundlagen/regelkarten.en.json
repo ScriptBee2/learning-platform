@@ -11,7 +11,7 @@
           "bild": "assets/bilder/mathe/punkt-vor-strich.svg",
           "merksatz": "You do <b>times</b> and <b>divide</b> <b>before</b> plus and minus. Imagine an invisible bracket around the multiplication.",
           "examples": [
-            "\\begin{aligned} 3 + 4 \\cdot 2 &= 3 + 8 \\\\ &= 11 \\end{aligned}"
+            "\\begin{aligned} 3 + {}&\\underbrace{4 \\cdot 2} \\\\[6pt] 3 + {}&\\kern0.61em 8 = 11 \\end{aligned}"
           ]
         },
         {
