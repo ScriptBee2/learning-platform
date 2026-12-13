@@ -9,7 +9,7 @@
           "label": "Punkt vor Strich",
           "card": "a + b \\cdot c = a + (b \\cdot c)",
           "bild": "assets/bilder/mathe/punkt-vor-strich.svg",
-          "merksatz": "<b>Mal</b> und <b>Geteilt</b> rechnest du <b>vor</b> Plus und Minus. Denk dir eine unsichtbare Klammer um die Punktrechnung: $2 + (2 \\cdot 4)$.",
+          "merksatz": "<b>Mal</b> und <b>Geteilt</b> rechnest du <b>vor</b> Plus und Minus. Denk dir eine unsichtbare Klammer um die Punktrechnung.",
           "examples": [
             "3 + 4 \\cdot 2 = 3 + 8 = 11",
             "10 - 6 \\div 2 = 10 - 3 = 7"

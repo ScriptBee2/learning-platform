@@ -25,16 +25,16 @@ def viererpack(x, y):
 
 
 def punkt_vor_strich():
-    # 2 Äpfel + 2 Viererpacks Milch: 2 + 2 · 4. Das „2 · 4“ gehört zusammen (unsichtbare Klammer) → 8, dann + 2 → 10
+    # a + b · c: a Äpfel plus b Packungen mit je c Milchtüten. Die Packungen gehören zusammen (unsichtbare Klammer
+    # um b · c) und werden zuerst gezählt. Beschriftung nur mit den Buchstaben der Vorderseite, keine Zahlen.
     y = 62
     b = apfel(34, y) + apfel(72, y)
     b += zeichen(108, y, "+", TEXT, 30)
     b += f'  <rect x="128" y="22" width="262" height="82" rx="14" fill="none" stroke="{ORANGE_T}" stroke-width="2.5" stroke-dasharray="7 5"/>\n'
     b += viererpack(138, 31) + viererpack(264, 31)
-    b += zeichen(53, 128, "2", TEXT, 24)
-    b += zeichen(259, 128, "2 · 4 = 8", ORANGE_T, 24)
-    b += zeichen(440, y, "= 10", OK, 30)
-    Z.svg("punkt-vor-strich.svg", 480, 146, b)
+    b += text(53, 138, "a", TEXT, 30, 500, kursiv=True)
+    b += text(259, 138, "b · c", ORANGE_T, 30, 500, kursiv=True)
+    Z.svg("punkt-vor-strich.svg", 400, 146, b)
 
 
 if __name__ == "__main__":

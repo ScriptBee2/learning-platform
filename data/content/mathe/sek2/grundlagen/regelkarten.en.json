@@ -9,7 +9,7 @@
           "label": "Multiplication and division before addition and subtraction",
           "card": "3 + 4 \\cdot 2 = 11",
           "bild": "assets/bilder/mathe/punkt-vor-strich.svg",
-          "merksatz": "You do <b>times</b> and <b>divide</b> <b>before</b> plus and minus. Imagine an invisible bracket around the multiplication: $2 + (2 \\cdot 4)$.",
+          "merksatz": "You do <b>times</b> and <b>divide</b> <b>before</b> plus and minus. Imagine an invisible bracket around the multiplication.",
           "examples": [
             "3 + 4 \\cdot 2 = 3 + 8 = 11",
             "10 - 6 \\div 2 = 10 - 3 = 7"

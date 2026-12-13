@@ -46,10 +46,12 @@ def svg(name, w_, h, body, defs=""):
     bilder.setdefault(name[:-4], {})[LANG] = (teile[0::2], teile[1::2])
 
 
-def text(x, y, t, fill=TEXT, size=None, weight=None, anchor=None):
+def text(x, y, t, fill=TEXT, size=None, weight=None, anchor=None, kursiv=False):
+    """kursiv: Variablen (a, b, x …) wie in den Formeln der Seite."""
     if t == "":
         return ""
     a = f' font-size="{size}"' if size else ""
+    a += ' font-style="italic"' if kursiv else ""
     a += f' font-weight="{weight}"' if weight else ""
     a += f' text-anchor="{anchor}"' if anchor else ""
     return f'  <text x="{x:.1f}" y="{y:.1f}" fill="{fill}"{a} data-t="@">\x00{t}\x00</text>\n'
