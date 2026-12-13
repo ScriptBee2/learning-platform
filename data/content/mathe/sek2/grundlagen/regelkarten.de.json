@@ -11,15 +11,7 @@
           "bild": "assets/bilder/mathe/punkt-vor-strich.svg",
           "merksatz": "<b>Mal</b> und <b>Geteilt</b> rechnest du <b>vor</b> Plus und Minus. Denk dir eine unsichtbare Klammer um die Punktrechnung.",
           "examples": [
-            "3 + 4 \\cdot 2 = 3 + 8 = 11",
-            "10 - 6 \\div 2 = 10 - 3 = 7"
-          ],
-          "mistakes": [
-            {
-              "wrong": "2 + 2 \\cdot 4 = 4 \\cdot 4 = 16",
-              "right": "2 + 2 \\cdot 4 = 2 + 8 = 10",
-              "note": "Erst $2 + 2$ zu rechnen ergibt 16 Sachen – als kämen auch die Äpfel im Viererpack."
-            }
+            "\\begin{aligned} 3 + 4 \\cdot 2 &= 3 + 8 \\\\ &= 11 \\end{aligned}"
           ]
         },
         {
