@@ -11,7 +11,7 @@
           "bild": "assets/bilder/mathe/punkt-vor-strich.svg",
           "merksatz": "i18n:mathe.grundlagen.lochkarte.punkt-vor-strich.merksatz",
           "examples": [
-            "\\begin{aligned} 3 + {}&\\underbrace{4 \\cdot 2} \\\\[6pt] 3 + {}&\\kern0.61em 8 = 11 \\end{aligned}"
+            "3 + \\underbrace{\\,4 \\cdot 2\\,}_{8} = 11"
           ]
         },
         {
