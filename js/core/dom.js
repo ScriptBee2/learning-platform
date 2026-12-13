@@ -46,6 +46,20 @@ export function modal(overlay) {
   };
 }
 
+// Erklär-Tipps (.tip, css/base.css) antippbar machen: Antippen öffnet die Sprechblase, nochmal Antippen oder Tippen
+// daneben schließt sie. Mit Maus genügt Darüberfahren (CSS); Klicks mit der Maus ändern nichts. Gibt alleZu() zurück.
+export function tippsAntippbar(root) {
+  const alleZu = () => root.querySelectorAll(".tip.is-open").forEach(tip => tip.classList.remove("is-open"));
+  root.addEventListener("click", event => {
+    const tip = event.target.closest(".tip");
+    if (event.pointerType === "mouse") return;
+    const warOffen = tip?.classList.contains("is-open");
+    alleZu();
+    if (tip && !warOffen) tip.classList.add("is-open");
+  });
+  return alleZu;
+}
+
 export function closeOnBackdrop(overlay, close) {
   overlay.addEventListener("click", event => {
     if (event.target === overlay) close();

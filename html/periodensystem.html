@@ -81,9 +81,9 @@
 
       <div class="detail__head">
         <div class="tcell" id="tcell">
-          <span class="tcell__z tip" id="dNumber" data-t-attr="data-tip:detail.number.tip"></span>
-          <span class="tcell__mass tip tip--end" id="dMass" data-t-attr="data-tip:detail.mass.tip"></span>
-          <span class="tcell__en tip" id="dEN" data-t-attr="data-tip:detail.en.tip"></span>
+          <span class="tcell__z tip tip--unten" tabindex="0" id="dNumber" data-t-attr="data-tip:detail.number.tip"></span>
+          <span class="tcell__mass tip tip--end tip--unten" tabindex="0" id="dMass" data-t-attr="data-tip:detail.mass.tip"></span>
+          <span class="tcell__en tip tip--unten" tabindex="0" id="dEN" data-t-attr="data-tip:detail.en.tip"></span>
           <span class="tcell__sym" id="dSymbol"></span>
           <span class="tcell__name" id="dShortName"></span>
         </div>
@@ -95,10 +95,10 @@
 
       <div class="detail__body">
         <dl class="facts">
-          <div><dt class="tip" data-t="detail.mass" data-t-attr="data-tip:detail.mass.factTip"></dt><dd id="lMass"></dd></div>
-          <div><dt class="tip tip--end" data-t="detail.en" data-t-attr="data-tip:detail.en.factTip"></dt><dd id="lEN"></dd></div>
-          <div><dt class="tip" data-t="detail.group" data-t-attr="data-tip:detail.group.tip"></dt><dd id="lGroup"></dd></div>
-          <div><dt class="tip tip--end" data-t="detail.period" data-t-attr="data-tip:detail.period.tip"></dt><dd id="lPeriod"></dd></div>
+          <div class="tip" tabindex="0" data-t-attr="data-tip:detail.mass.factTip"><dt data-t="detail.mass"></dt><dd id="lMass"></dd></div>
+          <div class="tip tip--end" tabindex="0" data-t-attr="data-tip:detail.en.factTip"><dt data-t="detail.en"></dt><dd id="lEN"></dd></div>
+          <div class="tip" tabindex="0" data-t-attr="data-tip:detail.group.tip"><dt data-t="detail.group"></dt><dd id="lGroup"></dd></div>
+          <div class="tip tip--end" tabindex="0" data-t-attr="data-tip:detail.period.tip"><dt data-t="detail.period"></dt><dd id="lPeriod"></dd></div>
         </dl>
         <figure class="detail__shell">
           <figcaption data-t="detail.shell"></figcaption>

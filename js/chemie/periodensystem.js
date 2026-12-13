@@ -7,7 +7,7 @@ import { planBond, bondType, createBondFilm, isMain } from "./bindung.js";
 import { HANDY } from "../core/handy.js";
 import { ICONS } from "../core/panel.js";
 import { baueLeiste } from "../page/leiste.js";
-import { modal } from "../core/dom.js";
+import { modal, tippsAntippbar } from "../core/dom.js";
 
 async function startPeriodensystem({ session, modul, content, texts }) {
   const names = await loadElementNames(session.lang);
@@ -15,6 +15,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   const overlay = document.getElementById("overlay");
   const closeBtn = document.getElementById("closeBtn");
   const elementBlatt = modal(overlay);   // Periodensystem dahinter inert, Fokus zurück auf das Element
+  const tippsZu = tippsAntippbar(document.getElementById("detail"));   // Erklärungen im Blatt: ganzer Kasten antippbar
 
   const AXIS_ROWS = 2, AXIS_COLUMNS = 1;
   const F_BLOCK_FIRST_COLUMN = 4;
@@ -230,6 +231,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
         : "<small>" + next.z + "</small><b>" + next.sym + "</b>" + CHEVRON;
     });
 
+    tippsZu();
     elementBlatt.oeffnen(closeBtn);
   }
 

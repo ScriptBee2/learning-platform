@@ -140,8 +140,7 @@
   background: var(--accent, var(--text-muted));
   color: var(--on-accent);
 }
-.tcell .tip { text-decoration: none; }
-.tcell .tip::after { top: calc(100% + 6px); bottom: auto; }
+.tcell .tip { color: inherit; }
 .tcell__z    { grid-column: 1; grid-row: 1; font-size: 0.95rem; font-weight: 700; }
 .tcell__mass { grid-column: 2; grid-row: 1; font-size: 0.8rem; font-weight: 600; text-align: right; }
 .tcell__en   { grid-column: 1; grid-row: 1; margin-top: var(--sp-4); font-size: 0.7rem; font-weight: 600; opacity: 0.85; }
@@ -150,8 +149,11 @@
 
 .detail__body { display: grid; grid-template-columns: 1fr 1.25fr; align-items: center; gap: var(--sp-5); margin-top: var(--sp-5); }
 .facts { display: grid; grid-template-columns: 1fr; gap: var(--sp-2); }
-.facts > div { padding: var(--sp-2) var(--sp-3); border-radius: var(--r-md); background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--border); }
+.facts > div { padding: var(--sp-2) var(--sp-3); border-radius: var(--r-md); background: var(--surface); box-shadow: inset 0 0 0 1.5px var(--border); transition: box-shadow var(--t-fast); }
+.facts > .tip:is(:focus-visible, .is-open) { box-shadow: inset 0 0 0 2px var(--accent, var(--border-strong)); outline: none; }   /* der ganze Kasten zeigt seine Erklärung */
+@media (hover: hover) { .facts > .tip:hover { box-shadow: inset 0 0 0 2px var(--accent, var(--border-strong)); } }
 .facts dt { font-size: var(--fs-sm); color: var(--text-muted); }
+.facts > .tip dt::after { content: " ⓘ"; font-size: .85em; }   /* zeigt: hier gibt es eine Erklärung */
 .facts dd { margin-top: 2px; font-size: 1.05rem; font-weight: 700; }
 
 .detail__shell { margin: 0; text-align: center; }
