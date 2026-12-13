@@ -19,12 +19,7 @@
               "word": "Mond, Buch, Baum, du selbst",
               "note": "werden beleuchtet"
             }
-          ],
-          "mistake": {
-            "wrong": "Der Mond leuchtet.",
-            "right": "Der Mond wird von der Sonne beleuchtet.",
-            "note": "Ohne Sonnenlicht wäre der Mond dunkel."
-          }
+          ]
         },
         {
           "label": "Licht geht geradeaus",
@@ -44,12 +39,7 @@
               "word": "Laserpointer",
               "note": "ein einziger gerader Strahl"
             }
-          ],
-          "mistake": {
-            "wrong": "Licht geht um die Ecke.",
-            "right": "Licht geht geradeaus.",
-            "note": "Darum ist es hinter einem Hindernis dunkel: Schatten."
-          }
+          ]
         },
         {
           "label": "Schatten",
@@ -69,12 +59,7 @@
               "word": "du in der Sonne",
               "note": "dein Schatten zeigt von der Sonne weg"
             }
-          ],
-          "mistake": {
-            "wrong": "Der Schatten ist vor dem Körper.",
-            "right": "Der Schatten ist hinter dem Körper.",
-            "note": "Immer auf der Seite, die vom Licht weg zeigt."
-          }
+          ]
         },
         {
           "label": "Reflexion am Spiegel",
@@ -94,12 +79,7 @@
               "word": "glatter See",
               "note": "spiegelt wie ein Spiegel"
             }
-          ],
-          "mistake": {
-            "wrong": "Winkel zum Spiegel messen",
-            "right": "Winkel zum Lot messen",
-            "note": "Das Lot ist die Linie, die senkrecht auf dem Spiegel steht."
-          }
+          ]
         },
         {
           "label": "Brechung",
@@ -119,12 +99,7 @@
               "word": "Fisch im Teich",
               "note": "ist woanders, als er aussieht"
             }
-          ],
-          "mistake": {
-            "wrong": "Der Strohhalm ist geknickt.",
-            "right": "Nur das Licht knickt ab.",
-            "note": "Der Strohhalm selbst bleibt gerade."
-          }
+          ]
         },
         {
           "label": "Sammellinse",
@@ -144,12 +119,7 @@
               "word": "dein Auge",
               "note": "hat selbst eine Sammellinse"
             }
-          ],
-          "mistake": {
-            "wrong": "Sammellinse: am Rand dicker",
-            "right": "Sammellinse: in der Mitte dicker",
-            "note": "Am Rand dicker ist eine Zerstreuungslinse. Sie bündelt nicht."
-          }
+          ]
         },
         {
           "label": "Sonne, Erde, Mond",
@@ -169,12 +139,7 @@
               "word": "Mondphasen",
               "note": "wir sehen mal mehr, mal weniger vom beleuchteten Mond"
             }
-          ],
-          "mistake": {
-            "wrong": "Die Sonne kreist um die Erde.",
-            "right": "Die Erde kreist um die Sonne.",
-            "note": "Die Sonne geht nur scheinbar auf und unter, weil sich die Erde dreht."
-          }
+          ]
         }
       ]
     },
@@ -201,12 +166,7 @@
               "word": "Schaukel, Pendel einer Uhr",
               "note": "gehen hin und her"
             }
-          ],
-          "mistake": {
-            "wrong": "Die Schaukel bewegt sich im Kreis.",
-            "right": "Die Schaukel bewegt sich hin und her.",
-            "note": "Sie dreht keinen ganzen Kreis, sondern kommt immer wieder zurück."
-          }
+          ]
         },
         {
           "label": "Geschwindigkeit",
@@ -226,12 +186,7 @@
               "word": "zu Fuß zur Schule",
               "note": "etwa 5 km/h"
             }
-          ],
-          "mistake": {
-            "wrong": "30 Stundenkilometer",
-            "right": "30 Kilometer pro Stunde",
-            "note": "km/h heißt: so viele Kilometer in einer Stunde."
-          }
+          ]
         },
         {
           "label": "Strecke per Dreisatz",
@@ -251,12 +206,7 @@
               "word": "zu Fuß, 5 km/h, 30 min",
               "note": "30 min = ½ h → 2,5 km"
             }
-          ],
-          "mistake": {
-            "wrong": "20 min = 0,2 h",
-            "right": "20 min = ⅓ h",
-            "note": "Eine Stunde hat 60 Minuten, nicht 100."
-          }
+          ]
         },
         {
           "label": "km/h und m/s",
@@ -272,12 +222,7 @@
               "word": "36 km/h",
               "note": "36 : 3,6 = 10 m/s"
             }
-          ],
-          "mistake": {
-            "wrong": "10 m/s sind 10 : 3,6 km/h",
-            "right": "10 m/s sind 10 · 3,6 = 36 km/h",
-            "note": "Die Zahl in km/h ist immer die größere."
-          }
+          ]
         },
         {
           "label": "Durchschnitt",
@@ -293,12 +238,7 @@
               "word": "Bus: 20 km in 1 h, mit Haltestellen",
               "note": "im Schnitt 20 km/h, auch wenn er mal 50 fährt"
             }
-          ],
-          "mistake": {
-            "wrong": "Pause weglassen: 10 km in 1 h = 10 km/h",
-            "right": "Pause mitzählen: 10 km in 2 h = 5 km/h",
-            "note": "Die Uhr läuft in der Pause weiter."
-          }
+          ]
         }
       ]
     },
@@ -325,12 +265,7 @@
               "word": "3 Reihen nebeneinander, 2 Lagen hoch",
               "note": "4 · 3 · 2 = 24 Stück, also 24 cm³"
             }
-          ],
-          "mistake": {
-            "wrong": "4 cm · 3 cm · 2 cm = 24 cm",
-            "right": "4 cm · 3 cm · 2 cm = 24 cm³",
-            "note": "Es sind 24 kleine Würfel, also Kubikzentimeter."
-          }
+          ]
         },
         {
           "label": "Masse",
@@ -349,12 +284,7 @@
               "word": "Schulranzen",
               "note": "etwa 5 kg"
             }
-          ],
-          "mistake": {
-            "wrong": "Was groß ist, ist auch schwer.",
-            "right": "Groß heißt nur: viel Volumen.",
-            "note": "Ein Luftballon ist groß, aber sehr leicht."
-          }
+          ]
         },
         {
           "label": "Dichte",
@@ -374,12 +304,7 @@
               "word": "Styropor",
               "note": "sehr kleine Dichte, ganz leicht"
             }
-          ],
-          "mistake": {
-            "wrong": "1 kg Eisen ist schwerer als 1 kg Federn.",
-            "right": "Beide sind gleich schwer: 1 kg.",
-            "note": "Eisen hat nur die größere Dichte und braucht weniger Platz."
-          }
+          ]
         },
         {
           "label": "Dichte von Wasser",
@@ -399,12 +324,7 @@
               "word": "Eisen, Stein",
               "note": "Dichte größer als 1 g/cm³ → sinken"
             }
-          ],
-          "mistake": {
-            "wrong": "Schwere Dinge gehen unter.",
-            "right": "Dinge mit größerer Dichte als Wasser gehen unter.",
-            "note": "Ein dicker Baumstamm ist schwer und schwimmt trotzdem."
-          }
+          ]
         }
       ]
     },
@@ -431,12 +351,7 @@
               "word": "Frost im Winter",
               "note": "unter 0 °C, z. B. −5 °C"
             }
-          ],
-          "mistake": {
-            "wrong": "−10 °C ist wärmer als −2 °C.",
-            "right": "−2 °C ist wärmer als −10 °C.",
-            "note": "Je weiter unter null, desto kälter."
-          }
+          ]
         },
         {
           "label": "Teilchenmodell",
@@ -456,12 +371,7 @@
               "word": "Duft von Kuchen",
               "note": "verteilt sich in der ganzen Wohnung"
             }
-          ],
-          "mistake": {
-            "wrong": "In einem kalten Stein stehen die Teilchen still.",
-            "right": "Sie bewegen sich immer, nur langsamer.",
-            "note": "Auch im Eis zittern die Teilchen hin und her."
-          }
+          ]
         },
         {
           "label": "Aggregatzustände",
@@ -481,12 +391,7 @@
               "word": "Spiegel nach dem Duschen",
               "note": "beschlägt: Dampf wird wieder flüssig"
             }
-          ],
-          "mistake": {
-            "wrong": "Der weiße Nebel über dem Topf ist Wasserdampf.",
-            "right": "Der Nebel sind winzige Wassertröpfchen.",
-            "note": "Echter Wasserdampf ist unsichtbar."
-          }
+          ]
         },
         {
           "label": "Wärmeausdehnung",
@@ -506,12 +411,7 @@
               "word": "Glas mit festem Metalldeckel",
               "note": "Deckel unter warmes Wasser halten – geht leichter auf"
             }
-          ],
-          "mistake": {
-            "wrong": "Beim Erwärmen werden die Teilchen größer.",
-            "right": "Die Teilchen bewegen sich schneller und brauchen mehr Platz.",
-            "note": "Die Teilchen selbst bleiben gleich groß."
-          }
+          ]
         },
         {
           "label": "Wasser ist besonders",
@@ -531,12 +431,7 @@
               "word": "Fische im Winter",
               "note": "überleben am Grund bei 4 °C"
             }
-          ],
-          "mistake": {
-            "wrong": "Ein See friert von unten zu.",
-            "right": "Ein See friert von oben zu.",
-            "note": "Das Eis schwimmt oben, darunter bleibt flüssiges Wasser."
-          }
+          ]
         }
       ]
     },
@@ -563,12 +458,7 @@
               "word": "kaputtes Kabel",
               "note": "nicht anfassen, Erwachsenen Bescheid sagen"
             }
-          ],
-          "mistake": {
-            "wrong": "Oberleitung nur nicht anfassen, dann passiert nichts.",
-            "right": "Abstand halten!",
-            "note": "Der Strom kann schon aus der Nähe überspringen."
-          }
+          ]
         },
         {
           "label": "Leiter und Isolatoren",
@@ -588,12 +478,7 @@
               "word": "Nagel, Alufolie, Büroklammer",
               "note": "Lampe leuchtet: Leiter"
             }
-          ],
-          "mistake": {
-            "wrong": "Wasser leitet keinen Strom.",
-            "right": "Leitungswasser leitet Strom.",
-            "note": "Darum nie mit nassen Händen an Stecker oder Schalter."
-          }
+          ]
         },
         {
           "label": "Schaltzeichen",
@@ -613,12 +498,7 @@
               "word": "Schalter",
               "note": "offen: ein Strich steht schräg ab"
             }
-          ],
-          "mistake": {
-            "wrong": "Schalter offen: Lampe leuchtet.",
-            "right": "Schalter geschlossen: Lampe leuchtet.",
-            "note": "Nur in einem geschlossenen Stromkreis fließt Strom."
-          }
+          ]
         },
         {
           "label": "Einfach oder verzweigt",
@@ -638,12 +518,7 @@
               "word": "Mehrfachsteckdose",
               "note": "jedes Gerät hat seinen Zweig"
             }
-          ],
-          "mistake": {
-            "wrong": "Mehr Lampen hintereinander leuchten heller.",
-            "right": "Mehr Lampen hintereinander leuchten dunkler.",
-            "note": "Im verzweigten Kreis leuchtet jede Lampe gleich hell."
-          }
+          ]
         }
       ]
     }

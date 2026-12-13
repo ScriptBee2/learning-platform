@@ -17,22 +17,10 @@ function mitHtml(name, html) {
 }
 
 // Kasten mit Überschrift; inhalt: Knoten, die darunter kommen
-function kasten(titel, inhalt, fehler = false) {
+function kasten(titel, inhalt) {
   const node = vorlage("rk-kasten");
-  if (fehler) node.classList.add("rule-detail__box--mistake");
   node.querySelector("h3").textContent = titel;
   node.append(...inhalt);
-  return node;
-}
-
-// Falsch/Richtig-Zeilen und Hinweis (Mathe: als Listenpunkt, Sprachen: Zeilen direkt im Kasten).
-// Alles schon fertiges HTML aus den Daten; notiz null = kein Hinweis.
-function fehlerZeilen(t, falsch, richtig, notiz) {
-  const node = vorlage("rk-fehler", t);
-  const [zeileFalsch, zeileRichtig, hinweis] = node.children;
-  zeileFalsch.insertAdjacentHTML("beforeend", falsch);
-  zeileRichtig.insertAdjacentHTML("beforeend", richtig);
-  if (notiz === null) hinweis.remove(); else hinweis.innerHTML = notiz;
   return node;
 }
 
@@ -63,10 +51,10 @@ function beispiel(example, math) {
   return li;
 }
 
-// Kurze Rückseite (Physik, Chemie, Mathe Grundlagen): `merksatz` statt `formula`. Reihenfolge: Bild (`bild`, SVG,
-// direkt eingesetzt und übersetzt) → Merksatz → Beispiele → typischer Fehler.
-// Beispiele als Wörter ({ word, note? }, `mistake`) wie im Text-Modus, oder als Formeln (Strings / { tex, … },
-// `mistakes`) wie im Formel-Modus; der Merksatz darf dann $…$ enthalten.
+// Kurze Rückseite (Physik, Chemie, Mathe Grundlagen): `merksatz` statt `formula`. Jede Lochkarte: Bild (`bild`, SVG,
+// direkt eingesetzt und übersetzt) → Merksatz → Beispiel(e). Keine typischen Fehler (die gehören ins Quiz).
+// Beispiele als Wörter ({ word, note? }) wie im Text-Modus, oder als Formeln (Strings / { tex, … }) wie im
+// Formel-Modus; der Merksatz darf dann $…$ enthalten.
 function shortDetail(rule, t, math) {
   const teile = [];
   if (rule.bild) {
@@ -77,7 +65,6 @@ function shortDetail(rule, t, math) {
   const formeln = rule.examples.some(example => typeof example === "string" || example.tex !== undefined);
   if (!formeln) return [...teile, ...textDetail(rule, t)];
   teile.push(mitHtml("rk-worte", math.html(rule.merksatz)), beispieleKasten(rule, t, math));
-  if (rule.mistakes) teile.push(fehlerKasten(rule, t, math));
   return teile;
 }
 
@@ -85,13 +72,6 @@ function beispieleKasten(rule, t, math) {
   const beispiele = vorlage("rk-beispiele");
   beispiele.append(...rule.examples.map(example => beispiel(example, math)));
   return kasten(t(rule.examples.length > 1 ? "regelkarten.examples" : "regelkarten.example"), [beispiele]);
-}
-
-function fehlerKasten(rule, t, math) {
-  const liste = vorlage("rk-fehler-liste");
-  liste.append(...rule.mistakes.map(mistake =>
-    fehlerZeilen(t, math.big(mistake.wrong), math.big(mistake.right), mistake.note ? math.html(mistake.note) : null)));
-  return kasten(t(rule.mistakes.length > 1 ? "regelkarten.mistakes" : "regelkarten.mistake"), [liste], true);
 }
 
 function mathDetail(rule, t, math) {
@@ -116,7 +96,6 @@ function mathDetail(rule, t, math) {
   if (rule.derivation) warum.push(mitHtml("rk-herleitung", math.tex(rule.derivation, true)));
   teile.push(kasten(rule.whyLabel || t("regelkarten.why"), warum));
   teile.push(beispieleKasten(rule, t, math));
-  if (rule.mistakes) teile.push(fehlerKasten(rule, t, math));
   return teile;
 }
 
@@ -159,16 +138,10 @@ function textDetail(rule, t) {
     if (e.note) li.append(" ", mitHtml("rk-text-beispiel-notiz", "— " + e.note));
     return li;
   }));
-  const teile = [
+  return [
     mitHtml("rk-worte", rule.merksatz),
     kasten(t(rule.examples.length > 1 ? "regelkarten.examples" : "regelkarten.example"), [liste])
   ];
-  if (rule.mistake) {
-    const { wrong, right, note } = rule.mistake;
-    const zeilen = fehlerZeilen(t, " " + wrong, " " + right, note ?? "");
-    teile.push(kasten(t("regelkarten.mistake"), [...zeilen.children], true));
-  }
-  return teile;
 }
 
 /* ============================================================

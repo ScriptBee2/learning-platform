@@ -227,8 +227,8 @@ Regeln: Daumen-Ziele mindestens 44 px hoch (Text-Links wie `.kopf-link` 40 px); 
 
 Deutsch/Englisch-Grammatikthemen sind **Regelkarten ohne Formeln** — dieselbe `regelkarten`-Engine wie Mathe, **keine eigene Engine**. Eine Section schaltet mit `"text": true` auf den Text-Modus:
 
-- **Formel-Modus** (Default, Mathe): `rule.card`/`formula`/`examples`/`mistakes` über KaTeX, Detail-Dialog `bigcard`.
-- **Text-Modus** (`section.text: true`, Sprachen): reiner Text/HTML (`<b>`), kein KaTeX. Vorderseite `label` + Beispielwort (`word`) + Kurzbegriff (`rule`); derselbe Detail-Dialog wie im Formel-Modus (`.bigcard`, Kästen `.rule-detail__box`, Merksatz `.rule-detail__words`, Fehler `.mistake__line`) mit Merksatz (`merksatz`), Beispielen (`examples: [{word,note}]`) und typischem Fehler (`mistake`). Eigene Klassen (`rk-…`) nur für das, was es im Formel-Modus nicht gibt (Wort-Chips, Legende, Beispielliste).
+- **Formel-Modus** (Default, Mathe): `rule.card`/`formula`/`examples` über KaTeX, Detail-Dialog `bigcard`.
+- **Text-Modus** (`section.text: true`, Sprachen): reiner Text/HTML (`<b>`), kein KaTeX. Vorderseite `label` + Beispielwort (`word`) + Kurzbegriff (`rule`); derselbe Detail-Dialog wie im Formel-Modus (`.bigcard`, Kästen `.rule-detail__box`, Merksatz `.rule-detail__words`) mit Merksatz (`merksatz`) und Beispielen (`examples: [{word,note}]`). Eigene Klassen (`rk-…`) nur für das, was es im Formel-Modus nicht gibt (Wort-Chips, Legende, Beispielliste).
 - **Satzbeispiel-Karte** (`art: "satz"`): vorne nur Kurztext, im Dialog der Satz groß (mehrfarbige Chips — einzige Stelle mit Farbe pro Wort) + Legende.
 - **Eine Akzentfarbe pro Section** (`accent-<color>` am `rule-section`), wie Mathe. „Wortarten" ist eine Section; weitere (Satzglieder, Fälle …) sind **weitere Sektionen im selben Content**, keine neue Engine.
 
@@ -238,13 +238,13 @@ Content: `data/content/<fach>/<stufe>/<thema>/regelkarten.<sprache>.json`:
 { "sections": [ { "id", "title", "accent", "text"?,
     "rules": [
       { "art", "label", "word", "rule", "merksatz",
-        "examples": [ { "word", "note" } ], "mistake"?: { "wrong", "right", "note" } },
+        "examples": [ { "word", "note" } ] },
       { "art": "satz", "label", "rule",
         "words": [ { "w", "color" } ], "legend": [ { "label", "color" } ] }
     ] } ] }
 ```
 
-`thema.js` zieht die Topic-Sektionen generisch aus dem `main`-Slot-Content (kein Engine-Hardcoding). Text-Klassen (`rk-*`) stehen in `regelkarten.css`. Neuer i18n-Key nur `regelkarten.colors` (Satz-Legende); `examples`/`mistake` sind dieselben wie Mathe.
+`thema.js` zieht die Topic-Sektionen generisch aus dem `main`-Slot-Content (kein Engine-Hardcoding). Text-Klassen (`rk-*`) stehen in `regelkarten.css`. Neuer i18n-Key nur `regelkarten.colors` (Satz-Legende); `examples` sind dieselben wie Mathe.
 
 ## 7. Mathe-Formeln (KaTeX)
 
@@ -282,18 +282,17 @@ Alle mathematischen Ausdrücke werden mit KaTeX gesetzt, über die Helfer in `js
 
 ### Aufbau einer Regel-Erklärung
 
-Jede Regel im Detail-Dialog hat dieselbe Reihenfolge (Felder siehe `docs/architektur.md`, Typ `regelkarten`):
+**Ziel für jede Lochkarte: Bild → Merksatz → Beispiel. Mehr nicht.** Typische Fehler stehen nicht auf den Lochkarten (sie werden später Fallen im Quiz; der Test verbietet `mistake`/`mistakes`). Bilder entstehen gemeinsam mit dem Nutzer, Karte für Karte. Bis dahin hat der Formel-Modus noch diese Reihenfolge (Felder siehe `docs/architektur.md`, Typ `regelkarten`):
 
 1. **Formel** als großer Block, darunter die **Bedingung**
 2. **In Worten**: die Regel in einem einfachen Satz (Pflicht)
 3. optional **Schritte** (nummeriert)
 4. **Warum?** bzw. **Wozu?** mit optionaler Herleitung. Erklärt den Grund, nicht nur das Vorgehen, am besten mit einem Bild aus dem Alltag oder einem Muster.
 5. **Beispiele**: vom Einfachen zum Schweren, Zwischenschritte zeigen, Proben mit ✓
-6. **Typischer Fehler**: ✗ falsch, ✓ richtig, ein Satz warum. Nur echte, häufige Fehler.
 
 Begriffe werden beim ersten Auftreten erklärt (Basis, Exponent, Wurzelexponent, kgV, ggT, faktorisieren).
 
-**Kurze Rückseite (Physik, Chemie, Mathe Grundlagen):** oben ein **Bild**, das den Grund zeigt (statt „Warum?“ als Text), dann Merksatz, Beispiele, typischer Fehler. Bilder: viewBox etwa 480 × 155, Schrift 22–24 (auf der Karte 110 px hoch, also gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte. Jedes Bild gibt es nur einmal: Jeder Text trägt `data-t="<fach>.<bild>.<n>"`, die Wörter stehen in `data/bilder/<sprache>.json` (siehe `docs/architektur.md`). Chemie- und Mathe-Bilder zeichnen `python3 tools/bilder/chemie.py` bzw. `mathe.py` mit dem gemeinsamen Werkzeugkasten `tools/bilder/zeichnen.py` (Palette mit fester Bedeutung, nie von Hand ändern): Schrift der Seite („Lern Sans“), Symbole mittig nach ihrer echten Tinte (Buchstaben auf der Höhe der Großbuchstaben, damit „Mg“ und „Na“ auf einer Linie stehen), Elektronenpunkte immer mit demselben Abstand zum Buchstabenrand (`PUNKT_ABSTAND`). Die Tinte misst `tools/bilder/schrift.mjs` im Browser.
+**Kurze Rückseite (Physik, Chemie, Mathe Grundlagen):** oben ein **Bild**, das den Grund zeigt (statt „Warum?“ als Text), dann Merksatz und Beispiel. Bilder: viewBox etwa 480 × 155, Schrift 22–24 (auf der Karte 110 px hoch, also gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte. Jedes Bild gibt es nur einmal: Jeder Text trägt `data-t="<fach>.<bild>.<n>"`, die Wörter stehen in `data/bilder/<sprache>.json` (siehe `docs/architektur.md`). Chemie- und Mathe-Bilder zeichnen `python3 tools/bilder/chemie.py` bzw. `mathe.py` mit dem gemeinsamen Werkzeugkasten `tools/bilder/zeichnen.py` (Palette mit fester Bedeutung, nie von Hand ändern): Schrift der Seite („Lern Sans“), Symbole mittig nach ihrer echten Tinte (Buchstaben auf der Höhe der Großbuchstaben, damit „Mg“ und „Na“ auf einer Linie stehen), Elektronenpunkte immer mit demselben Abstand zum Buchstabenrand (`PUNKT_ABSTAND`). Die Tinte misst `tools/bilder/schrift.mjs` im Browser.
 
 Ausnahme: Die Sprechblase des Tipp-Hamsters zeigt reinen Text. Dort sind Unicode-Zeichen erlaubt (`(a − b)²`).
 

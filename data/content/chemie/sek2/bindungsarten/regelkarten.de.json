@@ -23,12 +23,7 @@
               "word": "Wasserstoff",
               "note": "braucht 2 wie Helium"
             }
-          ],
-          "mistake": {
-            "wrong": "Jedes Atom will 8 Elektronen insgesamt.",
-            "right": "Jedes Atom will außen 8 Elektronen.",
-            "note": "Es zählt nur die äußerste Schale."
-          }
+          ]
         },
         {
           "label": "Außenelektronen ablesen",
@@ -48,12 +43,7 @@
               "word": "Cl (Gruppe VII)",
               "note": "7 Außenelektronen"
             }
-          ],
-          "mistake": {
-            "wrong": "Die Periode sagt die Außenelektronen.",
-            "right": "Die Hauptgruppe sagt die Außenelektronen.",
-            "note": "Die Periode sagt, wie viele Schalen es gibt."
-          }
+          ]
         },
         {
           "label": "Metall oder Nichtmetall",
@@ -69,12 +59,7 @@
               "word": "H, C, N, O, Cl",
               "note": "Nichtmetalle"
             }
-          ],
-          "mistake": {
-            "wrong": "Wasserstoff ist ein Metall, weil er links steht.",
-            "right": "Wasserstoff ist ein Nichtmetall.",
-            "note": "Er steht nur wegen seines einen Elektrons in Gruppe I."
-          }
+          ]
         },
         {
           "label": "Elektronegativität",
@@ -113,12 +98,7 @@
               "word": "Mg + O",
               "note": "2 Elektronen wandern von Mg zu O"
             }
-          ],
-          "mistake": {
-            "wrong": "Natrium und Chlor teilen sich ein Elektron.",
-            "right": "Natrium gibt ein Elektron an Chlor ab.",
-            "note": "Teilen gibt es nur bei der Atombindung."
-          }
+          ]
         },
         {
           "label": "Kation und Anion",
@@ -134,12 +114,7 @@
               "word": "Cl + e⁻ → Cl⁻",
               "note": "Anion"
             }
-          ],
-          "mistake": {
-            "wrong": "Na hat ein Elektron mehr, also Na⁺.",
-            "right": "Na hat ein Elektron weniger, also Na⁺.",
-            "note": "Elektronen sind negativ. Fehlt eins, bleibt ein Plus übrig."
-          }
+          ]
         },
         {
           "label": "Ladung ablesen",
@@ -179,12 +154,7 @@
               "word": "Al³⁺ und O²⁻",
               "note": "Al₂O₃ (2 : 3)"
             }
-          ],
-          "mistake": {
-            "wrong": "Magnesiumchlorid ist MgCl.",
-            "right": "Magnesiumchlorid ist MgCl₂.",
-            "note": "Mg gibt 2 Elektronen ab, jedes Cl nimmt nur 1 auf."
-          }
+          ]
         },
         {
           "label": "Ionengitter",
@@ -200,12 +170,7 @@
               "word": "Salzwasser",
               "note": "leitet den Strom"
             }
-          ],
-          "mistake": {
-            "wrong": "Festes Kochsalz leitet den Strom.",
-            "right": "Erst geschmolzen oder gelöst leitet Salz den Strom.",
-            "note": "Im festen Gitter können sich die Ionen nicht bewegen."
-          }
+          ]
         }
       ]
     },
@@ -228,12 +193,7 @@
               "word": "Cl–Cl",
               "note": "Chlor, 1 Paar"
             }
-          ],
-          "mistake": {
-            "wrong": "Ein Strich ist ein Elektron.",
-            "right": "Ein Strich ist ein Elektronenpaar.",
-            "note": "Also immer zwei Elektronen."
-          }
+          ]
         },
         {
           "label": "Wie viele Bindungen?",
@@ -340,12 +300,7 @@
               "word": "Messing, Stahl",
               "note": "Legierungen – auch Metallbindung"
             }
-          ],
-          "mistake": {
-            "wrong": "In Metallen gehören die Elektronen fest zu einem Atom.",
-            "right": "In Metallen sind die Außenelektronen frei beweglich.",
-            "note": "Darum leiten Metalle den Strom."
-          }
+          ]
         },
         {
           "label": "Eigenschaften der Metalle",
@@ -365,12 +320,7 @@
               "word": "Kochtopf",
               "note": "leitet Wärme"
             }
-          ],
-          "mistake": {
-            "wrong": "Metalle sind spröde wie Salz.",
-            "right": "Metalle sind verformbar.",
-            "note": "Im Salzgitter stoßen sich beim Verschieben gleiche Ladungen ab – im Metall nicht."
-          }
+          ]
         }
       ]
     },
@@ -397,12 +347,7 @@
               "word": "Cu, Fe, Messing",
               "note": "Metallbindung"
             }
-          ],
-          "mistake": {
-            "wrong": "H₂O ist eine Ionenbindung, weil Wasser polar ist.",
-            "right": "H₂O ist eine polare Atombindung.",
-            "note": "H und O sind beide Nichtmetalle."
-          }
+          ]
         },
         {
           "label": "Nach der EN-Differenz",

@@ -281,3 +281,13 @@ test("every picture named in content exists, one file for all languages", () => 
     }
   }
 });
+
+test("every rule card shows only picture, rule sentence and examples – no typical mistakes (those belong in the quiz)", () => {
+  for (const modul of catalog.module.filter(candidate => contentNames(candidate).includes("regelkarten"))) {
+    for (const lang of modul.sprachen.filter(lang => hasContent(modul, "regelkarten", lang) && exists(contentPath(modul, "regelkarten", lang)))) {
+      for (const section of readJson(contentPath(modul, "regelkarten", lang)).sections) {
+        for (const rule of section.rules) assert.ok(!("mistake" in rule || "mistakes" in rule), `${modul.id} ${lang}: ${rule.label}`);
+      }
+    }
+  }
+});

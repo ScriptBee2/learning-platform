@@ -23,12 +23,7 @@
               "word": "Bowlingkugel",
               "note": "rollt gerade auf die Kegel zu"
             }
-          ],
-          "mistake": {
-            "wrong": "Der Bus fährt durch die Kurve: geradlinig.",
-            "right": "In der Kurve fährt er nicht geradlinig.",
-            "note": "Geradlinig nur, solange die Richtung gleich bleibt."
-          }
+          ]
         },
         {
           "label": "Kreisbewegung",
@@ -48,12 +43,7 @@
               "word": "Minutenzeiger",
               "note": "eine Runde in 1 Stunde"
             }
-          ],
-          "mistake": {
-            "wrong": "Das Riesenrad bewegt sich nicht vom Fleck.",
-            "right": "Die Gondeln fahren im Kreis.",
-            "note": "Das Rad bleibt am Platz, die Gondeln bewegen sich trotzdem."
-          }
+          ]
         },
         {
           "label": "Schwingung",
@@ -73,12 +63,7 @@
               "word": "Gitarrensaite",
               "note": "schwingt so schnell, dass man einen Ton hört"
             }
-          ],
-          "mistake": {
-            "wrong": "Schaukel = Kreisbewegung",
-            "right": "Schaukel = Schwingung",
-            "note": "Sie macht keine ganze Runde, sie geht hin und zurück."
-          }
+          ]
         },
         {
           "label": "Gleichförmig",
@@ -98,12 +83,7 @@
               "word": "Förderband an der Kasse",
               "note": "läuft immer gleich schnell"
             }
-          ],
-          "mistake": {
-            "wrong": "Gleichförmig heißt geradeaus.",
-            "right": "Gleichförmig heißt gleich schnell.",
-            "note": "Auch ein Karussell kann sich gleichförmig drehen."
-          }
+          ]
         },
         {
           "label": "Ungleichförmig",
@@ -123,12 +103,7 @@
               "word": "Fahrrad am Berg",
               "note": "bergauf langsam, bergab schnell"
             }
-          ],
-          "mistake": {
-            "wrong": "Der Stadtbus fährt 20 km/h, also gleichförmig.",
-            "right": "20 km/h ist nur sein Durchschnitt.",
-            "note": "Mal steht er, mal fährt er 50 km/h."
-          }
+          ]
         }
       ]
     },
@@ -151,12 +126,7 @@
               "word": "Fußgänger mit 5 km/h",
               "note": "schafft in 1 Stunde 5 km"
             }
-          ],
-          "mistake": {
-            "wrong": "40 km gefahren – das war schnell.",
-            "right": "Schnell oder langsam hängt auch von der Zeit ab.",
-            "note": "40 km in 1 h ist schnell, 40 km in 8 h ist langsam."
-          }
+          ]
         },
         {
           "label": "Einheiten",
@@ -175,12 +145,7 @@
               "word": "Tacho im Auto",
               "note": "zeigt km/h"
             }
-          ],
-          "mistake": {
-            "wrong": "Stundenkilometer",
-            "right": "Kilometer pro Stunde",
-            "note": "Gemeint ist: so viele Kilometer in einer Stunde."
-          }
+          ]
         },
         {
           "label": "Wie schnell ist …?",
@@ -200,12 +165,7 @@
               "word": "Flugzeug",
               "note": "etwa 900 km/h"
             }
-          ],
-          "mistake": {
-            "wrong": "Fußgänger: 5 m/s",
-            "right": "Fußgänger: 5 km/h",
-            "note": "5 m/s wären schon 18 km/h. So schnell rennt man nur kurz."
-          }
+          ]
         },
         {
           "label": "Je länger, desto weiter",
@@ -225,12 +185,7 @@
               "word": "Bus mit 20 km/h, 0,5 h",
               "note": "10 km"
             }
-          ],
-          "mistake": {
-            "wrong": "1 h zu Fuß: 5 km. Also 10 h: 50 km.",
-            "right": "Das stimmt nur, wenn das Tempo gleich bleibt.",
-            "note": "Nach Stunden wird man müde und macht Pausen."
-          }
+          ]
         },
         {
           "label": "m/s und km/h umrechnen",
@@ -249,12 +204,7 @@
               "word": "Schall: 340 m/s",
               "note": "340 · 3,6 = 1 224 km/h"
             }
-          ],
-          "mistake": {
-            "wrong": "mal 60 rechnen",
-            "right": "mal 3,6 rechnen",
-            "note": "1 m/s sind 3 600 m in 1 Stunde, also 3,6 km/h."
-          }
+          ]
         }
       ]
     },
@@ -280,12 +230,7 @@
               "word": "Antwortsatz",
               "note": "Der Bus fuhr 15 km/h schnell."
             }
-          ],
-          "mistake": {
-            "wrong": "Ergebnis: 15",
-            "right": "Ergebnis: 15 km/h",
-            "note": "Ohne Einheit weiß niemand, was gemeint ist."
-          }
+          ]
         },
         {
           "label": "Dreisatz-Tabelle",
@@ -305,12 +250,7 @@
               "word": "Bus: 0,5 h → 10 km",
               "note": "1 h → 20 km (beide Seiten · 2)"
             }
-          ],
-          "mistake": {
-            "wrong": "links : 2, rechts · 2",
-            "right": "links : 2, rechts auch : 2",
-            "note": "Beide Seiten immer gleich rechnen."
-          }
+          ]
         },
         {
           "label": "Minuten in Stunden",
@@ -330,12 +270,7 @@
               "word": "2 h 15 min",
               "note": "2,25 h"
             }
-          ],
-          "mistake": {
-            "wrong": "45 min = 0,45 h",
-            "right": "45 min = 0,75 h",
-            "note": "Eine Dreiviertelstunde: 45 : 60 = 0,75."
-          }
+          ]
         },
         {
           "label": "Formel für die Strecke",
@@ -354,12 +289,7 @@
               "word": "Auto: 100 km/h, 1,5 h",
               "note": "s = 100 · 1,5 = 150 km"
             }
-          ],
-          "mistake": {
-            "wrong": "60 km/h · 15 min = 900 km",
-            "right": "60 km/h · 0,25 h = 15 km",
-            "note": "Erst die Minuten in Stunden umrechnen."
-          }
+          ]
         },
         {
           "label": "Passt das Ergebnis?",
@@ -378,12 +308,7 @@
               "word": "Radfahrer: 1 km/h",
               "note": "viel zu langsam – Fehler suchen"
             }
-          ],
-          "mistake": {
-            "wrong": "Bus: 2 000 km/h – wird schon stimmen.",
-            "right": "Bus: etwa 20 bis 80 km/h",
-            "note": "2 000 km/h wäre schneller als ein Flugzeug."
-          }
+          ]
         }
       ]
     },
@@ -409,12 +334,7 @@
               "word": "Schulweg: 3 km zu Fuß mit 5 km/h",
               "note": "3 : 5 = 0,6 h = 36 min"
             }
-          ],
-          "mistake": {
-            "wrong": "0,6 h = 60 min",
-            "right": "0,6 h = 36 min",
-            "note": "0,6 · 60 min = 36 min."
-          }
+          ]
         },
         {
           "label": "Geschwindigkeit berechnen",
@@ -434,12 +354,7 @@
               "word": "Zug: 320 km in 2 h",
               "note": "320 : 2 = 160 km/h"
             }
-          ],
-          "mistake": {
-            "wrong": "9 km in 30 min: 9 : 30 = 0,3 km/h",
-            "right": "30 min = 0,5 h, also 9 : 0,5 = 18 km/h",
-            "note": "Für km/h muss die Zeit in Stunden sein."
-          }
+          ]
         },
         {
           "label": "Je schneller, desto kürzer",
@@ -459,12 +374,7 @@
               "word": "10 km mit 20 km/h",
               "note": "0,5 h"
             }
-          ],
-          "mistake": {
-            "wrong": "doppelt so schnell → doppelte Zeit",
-            "right": "doppelt so schnell → halbe Zeit",
-            "note": "Wer schneller ist, ist früher da."
-          }
+          ]
         },
         {
           "label": "Durchschnittstempo",
@@ -479,12 +389,7 @@
               "word": "Radtour: 30 km, 2 h fahren, 1 h Pause",
               "note": "30 : 3 = 10 km/h im Schnitt"
             }
-          ],
-          "mistake": {
-            "wrong": "Pause weglassen: 30 : 2 = 15 km/h",
-            "right": "Pause mitzählen: 30 : 3 = 10 km/h",
-            "note": "Gesamtzeit heißt: von Start bis Ziel."
-          }
+          ]
         }
       ]
     },
@@ -507,12 +412,7 @@
               "word": "gerade Linie ab null",
               "note": "gleichförmige Bewegung"
             }
-          ],
-          "mistake": {
-            "wrong": "Zeit nach oben, Weg nach rechts",
-            "right": "Zeit nach rechts, Weg nach oben",
-            "note": "Die Zeit steht immer auf der waagerechten Achse."
-          }
+          ]
         },
         {
           "label": "Steile Linie",
@@ -528,12 +428,7 @@
               "word": "Rad mit 15 km/h",
               "note": "flache Linie: nach 1 h bei 15 km"
             }
-          ],
-          "mistake": {
-            "wrong": "Die längere Linie ist schneller.",
-            "right": "Die steilere Linie ist schneller.",
-            "note": "Es kommt auf die Steigung an, nicht auf die Länge."
-          }
+          ]
         },
         {
           "label": "Waagerechte Linie",
@@ -553,12 +448,7 @@
               "word": "Pause bei der Radtour",
               "note": "langes waagerechtes Stück"
             }
-          ],
-          "mistake": {
-            "wrong": "Waagerecht = fährt gleichmäßig weiter",
-            "right": "Waagerecht = steht still",
-            "note": "Es kommt kein Weg dazu."
-          }
+          ]
         }
       ]
     },
@@ -584,12 +474,7 @@
               "word": "12 min",
               "note": "0,2 h"
             }
-          ],
-          "mistake": {
-            "wrong": "1 h 30 min = 1,3 h",
-            "right": "1 h 30 min = 1,5 h",
-            "note": "30 min sind eine halbe Stunde."
-          }
+          ]
         },
         {
           "label": "Formel falsch herum",
@@ -605,12 +490,7 @@
               "word": "Schulweg: 2 km mit dem Rad, 12 km/h",
               "note": "2 : 12 = ⅙ h = 10 min"
             }
-          ],
-          "mistake": {
-            "wrong": "t = 5 : 10 = 0,5 h",
-            "right": "t = 10 : 5 = 2 h",
-            "note": "10 km zu Fuß dauern 2 Stunden, nicht eine halbe."
-          }
+          ]
         },
         {
           "label": "3,6 falsch herum",
@@ -625,12 +505,7 @@
               "word": "50 km/h",
               "note": "etwa 14 m/s"
             }
-          ],
-          "mistake": {
-            "wrong": "10 m/s = 10 : 3,6 ≈ 2,8 km/h",
-            "right": "10 m/s = 10 · 3,6 = 36 km/h",
-            "note": "2,8 km/h wäre langsamer als Gehen. Das kann nicht sein."
-          }
+          ]
         },
         {
           "label": "Tempo nicht mitteln",
@@ -650,12 +525,7 @@
               "word": "zusammen: 40 km in 3 h",
               "note": "40 : 3 ≈ 13,3 km/h"
             }
-          ],
-          "mistake": {
-            "wrong": "(10 + 20) : 2 = 15 km/h",
-            "right": "40 km : 3 h ≈ 13,3 km/h",
-            "note": "Mitteln geht nur, wenn beide Teile gleich lange dauern."
-          }
+          ]
         }
       ]
     }

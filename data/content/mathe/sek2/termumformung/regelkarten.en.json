@@ -31,13 +31,6 @@
               "tex": "x(x+1) + 3(x+1) = (x+1)(x+3)",
               "note": "the common factor is the bracket $(x+1)$"
             }
-          ],
-          "mistakes": [
-            {
-              "wrong": "6x^2 + 4x = 2x(3x + 4x)",
-              "right": "6x^2 + 4x = 2x(3x + 2)",
-              "note": "There must be no $x$ left in the bracket – it has already been factored out."
-            }
           ]
         },
         {
@@ -59,13 +52,6 @@
             {
               "tex": "b - a = -(a - b)",
               "note": "the sign of every term flips"
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "-x^2 + 3x = -x(x + 3)",
-              "right": "-x^2 + 3x = -x(x - 3)",
-              "note": "Every sign flips: $+3x \\div (-x) = -3$."
             }
           ]
         },
@@ -119,18 +105,6 @@
               "tex": "2x^2(3x - 1) = 6x^3 - 2x^2",
               "note": "use the law of powers when multiplying"
             }
-          ],
-          "mistakes": [
-            {
-              "wrong": "3(x + 2) = 3x + 2",
-              "right": "3(x + 2) = 3x + 6",
-              "note": "Every term in the bracket is multiplied by 3, so the 2 is too."
-            },
-            {
-              "wrong": "-(x - 4) = -x - 4",
-              "right": "-(x - 4) = -x + 4",
-              "note": "The minus flips all signs: $-(x - 4) = -x + 4$."
-            }
           ]
         },
         {
@@ -159,13 +133,6 @@
             {
               "tex": "(2a - b)(3a + 2b) = 6a^2 + 4ab - 3ab - 2b^2 = 6a^2 + ab - 2b^2",
               "note": "don't forget the coefficients"
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "(x + 2)^2 = x^2 + 4",
-              "right": "(x + 2)^2 = x^2 + 4x + 4",
-              "note": "Squaring a sum gives a middle term. Use the binomial formula!"
             }
           ]
         },
@@ -254,13 +221,6 @@
               "tex": "0.\\overline{4}\\,m^4y^2 - \\tfrac{4}{3}m^2y + 1 = \\left(\\tfrac{2}{\\sqrt{3}}m^2y - 1\\right)^2",
               "note": "Recognise the decimal as a fraction: $0.\\overline{4} = \\frac{4}{9}$"
             }
-          ],
-          "mistakes": [
-            {
-              "wrong": "x^2 + 9 = (x+3)(x+3)",
-              "right": "x^2 + 9 \\text{ cannot be factorised}",
-              "note": "A sum of two squares ($a^2 + b^2$) cannot be factorised over the real numbers."
-            }
           ]
         },
         {
@@ -315,18 +275,6 @@
             {
               "tex": "\\frac{3x^3 - 6x^2 + 3x}{0.\\overline{3}\\,x^2 - \\tfrac{2x}{3} + 0.\\overline{3}} = \\frac{3x(x-1)^2}{\\tfrac{1}{3}(x-1)^2} = 9x",
               "note": "recognise the decimals as fractions, then simplify"
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "\\frac{x^2 + x}{x} = x^2 + 1",
-              "right": "\\frac{x^2 + x}{x} = x + 1",
-              "note": "Don't forget to factor out: $\\frac{x(x+1)}{x} = x+1$."
-            },
-            {
-              "wrong": "\\frac{x + 2}{x} = \\frac{2}{1} = 2",
-              "right": "\\frac{x + 2}{x} \\text{ cannot be simplified further}",
-              "note": "$x+2$ is a sum, not a product. Only $\\frac{x \\cdot 2}{x \\cdot 1}$ could be simplified."
             }
           ]
         },
@@ -411,13 +359,6 @@
               "tex": "\\sqrt{x^5} = \\sqrt{x^4 \\cdot x} = x^2\\sqrt{x}",
               "note": "odd power: leave one factor under the root"
             }
-          ],
-          "mistakes": [
-            {
-              "wrong": "\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}",
-              "right": "\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}",
-              "note": "The product rule only works for products, not for sums under the root."
-            }
           ]
         },
         {
@@ -500,13 +441,6 @@
               "tex": "a = b \\cdot x \\quad | : b \\;\\Rightarrow\\; x = \\frac{a}{b}",
               "note": "general case, $b \\neq 0$"
             }
-          ],
-          "mistakes": [
-            {
-              "wrong": "3x = 12 \\;\\Rightarrow\\; x = 12 - 3",
-              "right": "3x = 12 \\;\\Rightarrow\\; x = \\frac{12}{3} = 4",
-              "note": "You remove a factor by dividing, not by subtracting."
-            }
           ]
         },
         {
@@ -532,13 +466,6 @@
               "tex": "\\text{Method 2: } y = \\frac{a+1}{x} \\;\\Rightarrow\\; \\frac{1}{y} = \\frac{x}{a+1} \\quad | \\cdot (a+1) \\;\\Rightarrow\\; x = \\frac{a+1}{y}",
               "note": "take the reciprocal (flip both fractions), then multiply by $(a+1)$"
             }
-          ],
-          "mistakes": [
-            {
-              "wrong": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = a \\cdot y",
-              "right": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}",
-              "note": "When you multiply up, you divide by $y$, you don't multiply by $y$."
-            }
           ]
         },
         {
@@ -563,13 +490,6 @@
             {
               "tex": "ax + c = bx \\;\\Rightarrow\\; c = bx - ax = x(b-a) \\;\\Rightarrow\\; x = \\frac{c}{b-a}",
               "note": "first bring all $x$ terms to one side"
-            }
-          ],
-          "mistakes": [
-            {
-              "wrong": "p = 3x - kx \\;\\Rightarrow\\; x = \\frac{p}{3} - \\frac{p}{k}",
-              "right": "p = 3x - kx \\;\\Rightarrow\\; x = \\frac{p}{3-k}",
-              "note": "Factor out first, then divide – don't divide term by term."
             }
           ]
         }

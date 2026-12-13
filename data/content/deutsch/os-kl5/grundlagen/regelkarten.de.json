@@ -17,8 +17,7 @@
             { "word": "die <b>Schule</b>", "note": "ein Ort" },
             { "word": "das <b>Glück</b>", "note": "ein Gefühl" },
             { "word": "die <b>Kinder</b>", "note": "Mehrzahl von „das Kind“" }
-          ],
-          "mistake": { "wrong": "der hund", "right": "der Hund", "note": "Nomen schreibt man immer groß." }
+          ]
         },
         {
           "art": "verb",
@@ -31,8 +30,7 @@
             { "word": "<b>regnen</b>", "note": "etwas passiert" },
             { "word": "<b>lachen</b>", "note": "" },
             { "word": "<b>schlafen</b>", "note": "" }
-          ],
-          "mistake": { "wrong": "ich spielen", "right": "ich spiele", "note": "Das Verb passt sich der Person an." }
+          ]
         },
         {
           "art": "adj",
@@ -45,8 +43,7 @@
             { "word": "<b>schnell</b>", "note": "" },
             { "word": "<b>bunt</b>", "note": "" },
             { "word": "<b>müde</b>", "note": "" }
-          ],
-          "mistake": { "wrong": "gut – guter – am gutesten", "right": "gut – besser – am besten", "note": "Manche Adjektive steigert man unregelmäßig." }
+          ]
         },
         {
           "art": "artikel",
@@ -59,8 +56,7 @@
             { "word": "<b>eine</b> Katze", "note": "unbestimmt" },
             { "word": "<b>das</b> Haus", "note": "" },
             { "word": "<b>die</b> Blume", "note": "" }
-          ],
-          "mistake": { "wrong": "Hund bellt laut", "right": "Der Hund bellt laut", "note": "Vor dem Nomen steht meist ein Artikel." }
+          ]
         },
         {
           "art": "pron",
@@ -98,8 +94,7 @@
             { "word": "<b>hier</b>", "note": "wo?" },
             { "word": "<b>gern</b>", "note": "wie?" },
             { "word": "<b>oft</b>", "note": "wie oft?" }
-          ],
-          "mistake": { "wrong": "Das Auto ist schnell.", "right": "Das Auto fährt schnell.", "note": "Beim Nomen ist „schnell“ ein Adjektiv – beim Verb (wie fährt es?) ein Adverb." }
+          ]
         },
         {
           "art": "satz",
@@ -190,8 +185,7 @@
             { "word": "B<b>äu</b>me ← B<b>au</b>m", "note": "au → äu" },
             { "word": "Verk<b>äu</b>fer ← verk<b>au</b>fen", "note": "au → äu" },
             { "word": "H<b>ä</b>nde ← H<b>a</b>nd", "note": "a → ä" }
-          ],
-          "mistake": { "wrong": "Beume", "right": "Bäume", "note": "Verwandt mit Baum (au) – also mit äu." }
+          ]
         },
         {
           "art": "freunde",
@@ -202,8 +196,7 @@
           "examples": [
             { "word": "<b>Wald</b> – <b>Gewalt</b>", "note": "keine Familie" },
             { "word": "<b>Tier</b> – <b>Tür</b>", "note": "keine Familie" }
-          ],
-          "mistake": { "wrong": "Tür gehört zu Tier", "right": "Tür und Tier sind nicht verwandt", "note": "Gleicher Klang heißt nicht gleiche Wortfamilie." }
+          ]
         }
       ]
     }
