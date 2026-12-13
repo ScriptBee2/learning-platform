@@ -371,8 +371,9 @@
   }
   .ptable[data-modus="haupt"] :is(.element--neben, .axis--span, .axis--corner, .axis--sub) { display: none; }
   .ptable[data-modus="haupt"] > .element { min-height: 0; overflow: hidden; }
-  .ptable[data-modus="haupt"] .element__sym { font-size: 1.3rem; }
-  .ptable[data-modus="haupt"] .element__name { display: block; max-width: 100%; overflow: hidden; font-size: 0.56rem; text-overflow: ellipsis; white-space: nowrap; }
+  /* Ohne Namen (abgeschnitten halfen sie nicht; der Name steht im Element-Blatt), dafür Symbol und Zahl größer */
+  .ptable[data-modus="haupt"] .element__sym { font-size: 1.45rem; }
+  .ptable[data-modus="haupt"] .element__z { font-size: 0.78rem; }
   .ptable[data-modus="haupt"] .ptable__luecke { display: block; justify-self: center; width: 0; border-left: 2px dashed var(--border-strong); }
   .ptable[data-modus="haupt"] + .ps-hinweis { display: block; margin-top: var(--sp-3); }
 
@@ -436,7 +437,7 @@
   .ps-modus button { min-height: 32px; }
   .catbox__chips { gap: 5px; }
   .catchip { min-height: 26px; font-size: 0.75rem; }
-  .ptable[data-modus="haupt"] .element__sym { font-size: 1.1rem; }
+  .ptable[data-modus="haupt"] .element__sym { font-size: 1.35rem; }
   .ptable[data-modus="haupt"] + .ps-hinweis { margin-top: var(--sp-1); }
   .overlay > .detail { padding-top: calc(var(--sp-3) + env(safe-area-inset-top)); padding-bottom: calc(var(--sp-2) + env(safe-area-inset-bottom)); }
   .tcell__sym { font-size: 1.7rem; }
