@@ -420,7 +420,7 @@ strong { color: var(--text-strong); font-weight: 700; }
   box-shadow: var(--shadow-lg);
   animation: pop 0.18s ease;
 }
-.dialog--lg { --fenster-breite: 680px; }   /* alle Lern- und Lochkarten */
+.dialog--lg { --fenster-breite: 680px; }
 
 @keyframes pop {
   from { transform: scale(0.94); opacity: 0; }

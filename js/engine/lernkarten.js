@@ -26,10 +26,10 @@ export function fillCardBox(box, cards, t) {
   }
 }
 
-// Lern- und Lochkarten haben immer dieselbe Größe: dialog--lg (DESIGN.md, Bausteine)
+// Lern- und Lochkarten haben immer dieselbe Größe: die Standardgröße von .dialog (DESIGN.md, Bausteine)
 function cardDialogHtml(t) {
   return '<div class="overlay" id="cardOverlay" hidden>' +
-    '<div class="dialog dialog--lg bigcard" id="bigcard" role="dialog" aria-modal="true" aria-labelledby="cardTitle">' +
+    '<div class="dialog bigcard" id="bigcard" role="dialog" aria-modal="true" aria-labelledby="cardTitle">' +
       '<button type="button" class="close close--on-accent" id="cardClose" aria-label="' + t("common.close") + '">&times;</button>' +
       '<div class="bigcard__title" id="cardTitle"></div>' +
       '<div class="bigcard__body prose" id="cardBody"></div>' +

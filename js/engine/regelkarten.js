@@ -221,7 +221,7 @@ export function mount(slot, data, ctx) {
   function open(sectionIndex, ruleIndex) {
     const section = data.sections[sectionIndex];
     const rule = section.rules[ruleIndex];
-    card.className = "dialog dialog--lg bigcard accent-" + section.accent;
+    card.className = "dialog bigcard accent-" + section.accent;
     title.textContent = rule.title || rule.label;
     body.replaceChildren(...(isText ? textDetail(rule, t) : mathDetail(rule, t, math)));
     body.scrollTop = 0;
