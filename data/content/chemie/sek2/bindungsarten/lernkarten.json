@@ -1,0 +1,133 @@
+{
+  "cards": [
+    {
+      "front": "i18n:chemie.bindungsarten.lernkarte.oktettregel.titel",
+      "section": "grundlagen",
+      "merksatz": "i18n:chemie.bindungsarten.lernkarte.oktettregel.merksatz",
+      "points": [
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.oktettregel.punkt-1.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.oktettregel.punkt-1.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.oktettregel.punkt-2.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.oktettregel.punkt-2.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.oktettregel.punkt-3.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.oktettregel.punkt-3.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.oktettregel.punkt-4.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.oktettregel.punkt-4.text"
+        }
+      ],
+      "explainBtn": "oktettregel"
+    },
+    {
+      "front": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.titel",
+      "section": "ion",
+      "merksatz": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.merksatz",
+      "points": [
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-1.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-1.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-2.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-2.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-3.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-3.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-4.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-4.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-5.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.ionenbindung.punkt-5.text"
+        }
+      ]
+    },
+    {
+      "front": "i18n:chemie.bindungsarten.lernkarte.atombindung.titel",
+      "section": "atom",
+      "merksatz": "i18n:chemie.bindungsarten.lernkarte.atombindung.merksatz",
+      "points": [
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-1.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-1.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-2.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-2.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-3.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-3.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-4.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-4.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-5.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.atombindung.punkt-5.text"
+        }
+      ],
+      "explainBtn": "oktettregel"
+    },
+    {
+      "front": "i18n:chemie.bindungsarten.lernkarte.metallbindung.titel",
+      "section": "metall",
+      "merksatz": "i18n:chemie.bindungsarten.lernkarte.metallbindung.merksatz",
+      "points": [
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.metallbindung.punkt-1.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.metallbindung.punkt-1.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.metallbindung.punkt-2.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.metallbindung.punkt-2.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.metallbindung.punkt-3.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.metallbindung.punkt-3.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.metallbindung.punkt-4.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.metallbindung.punkt-4.text"
+        }
+      ]
+    },
+    {
+      "front": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.titel",
+      "section": "welche",
+      "merksatz": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.merksatz",
+      "points": [
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-1.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-1.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-2.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-2.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-3.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-3.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-4.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-4.text"
+        },
+        {
+          "term": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-5.begriff",
+          "text": "i18n:chemie.bindungsarten.lernkarte.welche-bindung.punkt-5.text"
+        }
+      ]
+    }
+  ]
+}

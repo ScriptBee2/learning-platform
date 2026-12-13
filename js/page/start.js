@@ -2,7 +2,8 @@ import "../core/device.js";
 import { startSession } from "../core/session.js";
 import { isVisible } from "../core/profile.js";
 import { hubLink } from "../core/navigation.js";
-import { fetchJson, siteUrl } from "../core/site.js";
+import { siteUrl } from "../core/site.js";
+import { loadResolved } from "../core/i18n.js";
 import { choiceCardHtml } from "./cards.js";
 import { showWelcome } from "./messages.js";
 import { runPage } from "./startup.js";
@@ -31,7 +32,7 @@ function renderStart(session) {
 async function showStartTips(session) {
   const { catalog, lang, mascot } = session;
   const tipsLang = catalog.start.sprachen.includes(lang) ? lang : catalog.standardSprache;
-  const { tips } = await fetchJson(`data/content/start/tipps.${tipsLang}.json`);
+  const { tips } = await loadResolved("data/content/start/tipps.json", tipsLang);
   mascot.showTips(tips);
 }
 

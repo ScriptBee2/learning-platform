@@ -4,13 +4,13 @@
      Leerraum nur zwischen Block-/Flex-Elementen; in Zeilen mit Text steht alles bewusst ohne Umbruch. -->
 
 <template data-vorlage="uebungen-panel">
-  <button type="button" class="btn btn--primary btn--block" id="uebBtn" data-t="uebungen.start"></button>
+  <button type="button" class="btn btn--primary btn--block" id="uebBtn" data-i18n="uebungen.start"></button>
 </template>
 
 <template data-vorlage="uebungen-fenster">
   <div class="overlay" id="uebOverlay" hidden>
     <div class="dialog lern-fenster ueb" id="uebBox" role="dialog" aria-modal="true" aria-labelledby="uebLead">
-      <div class="lern-fenster__kopf"><p class="ueb-counter" id="uebCounter"></p><div class="lern-punkte ueb-punkte" aria-hidden="true"></div><button type="button" class="close" id="uebClose" data-t-attr="aria-label:common.close">&times;</button></div>
+      <div class="lern-fenster__kopf"><p class="ueb-counter" id="uebCounter"></p><div class="lern-punkte ueb-punkte" aria-hidden="true"></div><button type="button" class="close" id="uebClose" data-i18n-attr="aria-label:common.close">&times;</button></div>
       <div class="lern-fenster__inhalt">
         <div id="uebIntro"></div>
         <!-- Aufgabe. Unten auf dem Blatt: ein Hauptknopf (erst Ergebnis, dann Lösungsweg), darunter Tipp links und Weiter rechts -->
@@ -21,10 +21,10 @@
           <p class="ueb-tipp__body" id="uebTippBody" hidden></p>
           <div class="ueb-tipp__body ueb-tipp__body--result" id="uebResultBody" hidden></div>
           <div class="ueb-actions">
-            <button type="button" class="btn btn--primary btn--block ueb-main" id="uebResultBtn" data-t="uebungen.showResult"></button>
-            <button type="button" class="btn btn--primary btn--block ueb-main" id="uebSolutionBtn" data-t="uebungen.showSolution"></button>
+            <button type="button" class="btn btn--primary btn--block ueb-main" id="uebResultBtn" data-i18n="uebungen.showResult"></button>
+            <button type="button" class="btn btn--primary btn--block ueb-main" id="uebSolutionBtn" data-i18n="uebungen.showSolution"></button>
             <div class="ueb-actions__row">
-              <button type="button" class="ueb-link ueb-link--tip" id="uebTippBtn" aria-expanded="false" data-t-vor="&#128161; " data-t="uebungen.hint"></button>
+              <button type="button" class="ueb-link ueb-link--tip" id="uebTippBtn" aria-expanded="false" data-i18n-vor="&#128161; " data-i18n="uebungen.hint"></button>
               <button type="button" class="ueb-link ueb-link--next" id="uebNext"></button>
             </div>
           </div>
@@ -45,15 +45,15 @@
               <button type="button" class="btn btn--primary" id="uebStepNext">&#8594;</button>
             </div>
           </div>
-          <button type="button" class="btn btn--block ueb-back" id="uebBackBtn" data-t-vor="&#8592; " data-t="uebungen.backToTask"></button>
+          <button type="button" class="btn btn--block ueb-back" id="uebBackBtn" data-i18n-vor="&#8592; " data-i18n="uebungen.backToTask"></button>
         </div>
         <div class="ueb-result" id="uebResult" hidden>
           <div id="uebMascotResult"></div>
           <p class="ueb-score" id="uebScore"></p>
-          <button type="button" class="lern-knopf lern-knopf--haupt lern-ende" id="uebEnde" data-t="common.beenden"></button>
+          <button type="button" class="lern-knopf lern-knopf--haupt lern-ende" id="uebEnde" data-i18n="common.beenden"></button>
           <div class="ueb-result-btns">
-            <button type="button" class="btn" id="uebAgain" data-t="common.again"></button>
-            <button type="button" class="btn btn--primary" id="uebFinish" data-t="common.finish"></button>
+            <button type="button" class="btn" id="uebAgain" data-i18n="common.again"></button>
+            <button type="button" class="btn btn--primary" id="uebFinish" data-i18n="common.finish"></button>
           </div>
         </div>
       </div>

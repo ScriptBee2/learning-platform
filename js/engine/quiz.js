@@ -1,5 +1,5 @@
 // Engine „quiz": Multiple-Choice-Quiz mit Stufenwahl. Erkennen statt Rechnen – gerechnet wird in den Übungen.
-// Daten (quiz.<lang>.json):
+// Daten (quiz.json, Texte über i18n/):
 //   { "fragen": [{ "topic": "<id>", "level": "easy|medium|hard", "q": "…", "term": "TeX", "opts": ["richtig", "falsch", …],
 //                  "tip": "…" }] }                          term und tip optional
 //   Das Thema wird nicht angezeigt (wäre ein Lösungshinweis), es sorgt nur für gute Mischung.

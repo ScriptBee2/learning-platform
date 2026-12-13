@@ -9,6 +9,7 @@ import { ENGINES } from "../engine/registry.js";
 import { ladeVorlagen } from "../core/vorlagen.js";
 import { bildSprache } from "../core/bilder.js";
 import { createMath } from "../core/math.js";
+import { loadTranslator } from "../core/i18n.js";
 import { showUnavailable } from "./messages.js";
 import { baueLeiste } from "./leiste.js";
 
@@ -52,7 +53,7 @@ export async function renderThema(session, modulId) {
   bildSprache(lang);   // Texte in den SVG-Bildern in der Sprache des Inhalts
   // Gerüste der Bausteine (html/vorlagen/): jede Engine nennt ihre Dateien in VORLAGEN
   const vorlagen = modul.typen.flatMap(entry => ENGINES[entry.typ].VORLAGEN ?? []);
-  const [content] = await Promise.all([loadModulContent(modul, lang), loadExplanations(modul.explain, lang), ladeVorlagen(vorlagen)]);
+  const [content, , , contentT] = await Promise.all([loadModulContent(modul, lang), loadExplanations(modul.explain, lang), ladeVorlagen(vorlagen), loadTranslator(lang)]);
   const withSidebar = modul.typen.some(entry => entry.slot === "aside");
   const fach = catalog.findFach(modul.fach);
   const mainTyp = modul.typen.find(entry => entry.slot === "main")?.typ;
@@ -61,7 +62,7 @@ export async function renderThema(session, modulId) {
   initExplainer(t, session.mascot, closeDialogs);
 
   const sections = content[mainTyp]?.sections ?? [];
-  const math = createMath(lang);
+  const math = createMath(contentT);   // Formeln in der Sprache des Inhalts
   // Seitenleiste in fester Reihenfolge des Lernwegs (PANEL.rank), Hauptfläche wie im Katalog
   const rank = entry => (entry.slot === "aside" ? ENGINES[entry.typ].PANEL?.rank ?? 99 : 0);
   const ordered = [...modul.typen].sort((a, b) => rank(a) - rank(b));

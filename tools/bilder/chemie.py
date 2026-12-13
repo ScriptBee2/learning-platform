@@ -1,5 +1,6 @@
-# Zeichnet die Warum-Bilder der Chemie-Lochkarten: assets/bilder/chemie/*.svg (ein Bild für alle Sprachen) und die
-# Texte chemie.<bild>.<n> in data/bilder/<sprache>.json.   Aufruf: python3 tools/bilder/chemie.py
+# Zeichnet die Warum-Bilder der Chemie-Lochkarten: assets/bilder/chemie/*.svg (ein Bild für alle Sprachen). Wörter
+# kommen aus i18n/<sprache>.json (chemie.bild.wort.*), Zeichen bekommen chemie.bild.<bild>.<n>.
+# Aufruf: python3 tools/bilder/chemie.py
 #
 # Regeln (DESIGN.md, „Kurze Rückseite“):
 #   - Schrift der Seite („Lern Sans“); das Bild steht direkt in der Seite (js/core/bilder.js).
@@ -18,23 +19,9 @@ PUNKT_R = 4.2          # Elektron im Lewis-Symbol
 PUNKT_ABSTAND = 5      # Buchstabenrand → Punktrand
 PAAR = 6               # halber Abstand der zwei Punkte eines Paares
 
-W = {
-    "de": {"voll": "voll: stabil", "fehlt1": "1 fehlt", "gibt": "gibt ab", "nimmt": "nimmt auf", "protonen": "mehr Protonen →", "naeher": "Kern näher", "zieht": "zieht stark",
-           "beide": "danach: beide voll", "fest": "fest: kein Strom", "fluessig": "flüssig: Strom", "gibt2": "gibt 2 ab", "nimmt2": "nimmt 2 auf",
-           "jeder2": "jedes H zählt 2", "bindungen": "Bindungen", "paare2": "2 Paare", "paare3": "3 Paare", "unpolar": "unpolar", "polar": "polar",
-           "stark": "stark", "schwach": "schwach",
-           "gas": "Rümpfe fest, Elektronen frei", "leitet": "leitet", "verformbar": "verformbar",
-           "gebnehm": "geben – nehmen", "teilen": "teilen", "topf": "ein Topf für alle", "ionen": "Ionen", "komma": ","},
-    "en": {"voll": "full: stable", "fehlt1": "1 missing", "gibt": "gives away", "nimmt": "takes in", "protonen": "more protons →", "naeher": "nucleus closer", "zieht": "pulls hard",
-           "beide": "then: both full", "fest": "solid: no current", "fluessig": "molten: current", "gibt2": "gives away 2", "nimmt2": "takes in 2",
-           "jeder2": "each H counts 2", "bindungen": "bonds", "paare2": "2 pairs", "paare3": "3 pairs", "unpolar": "non-polar", "polar": "polar",
-           "stark": "strong", "schwach": "weak",
-           "gas": "cores fixed, electrons free", "leitet": "conducts", "verformbar": "bendable",
-           "gebnehm": "give – take", "teilen": "share", "topf": "one pool for all", "ionen": "ions", "komma": "."},
-}
-
 def w(k):
-    return W[Z.LANG][k]
+    """Wort aus i18n/<sprache>.json (Schlüssel chemie.bild.wort.<k>)"""
+    return Z.wort("chemie.bild.wort." + k)
 
 
 def svg(name, w_, h, body):
@@ -160,7 +147,7 @@ def grundlagen():
     svg("metall-nichtmetall.svg", 545, 146, b)
 
     # Elektronegativität: nach rechts mehr Protonen, nach oben Kern näher → Fluor (rechts oben) zieht am stärksten
-    b = text(8, 24, "↑ " + w("naeher"), ORANGE_T, 22, 700, "start")
+    b = text(8, 24, w("naeher"), ORANGE_T, 22, 700, "start")
     b += raster(30, 36, 26, 13, lambda c, r: BLUE if (c, r) == (6, 1) else LEER)
     b += text(30 + 6 * 28 + 13, 36 + 15 + 12, "F", "#fff", 12, 700)
     b += arrow(14, 122, 14, 40, color=ORANGE_T, width=3, marker="o")
@@ -351,7 +338,6 @@ def welche():
     svg("nach-elementen.svg", 420, 152, b)
 
     # Nach der ΔEN: das Paar rutscht immer weiter, bis es ganz hinüberwandert
-    k = w("komma")
     b = ""
     # drei gleich breite Abschnitte (nicht maßstäblich), darüber je ein Beispiel: das Paar wandert nach rechts
     teile = [(HALB, w("unpolar"), "Cl", "Cl", 0, GREEN), (E_FILL, w("polar"), "H", "Cl", 10, BLUE), (ROSE, w("ionen"), "Na⁺", "Cl⁻", 22, ROSE)]
@@ -365,8 +351,8 @@ def welche():
         b += ion_kreis(cx - 42, 46, l, fl, 18, 14 if len(l) > 1 else 16)
         b += ion_kreis(cx + 42, 46, r_, GREEN, 18, 14)
         b += e(cx - 5 + schub, 46, 4.5) + e(cx + 5 + schub, 46, 4.5)
-    for i, v in enumerate(("0.4", "1.7")):
-        b += text(170 + i * 150, 86, v.replace(".", k), MUTED, 18)
+    for i, v in enumerate(("zahl-0-4", "zahl-1-7")):
+        b += text(170 + i * 150, 86, w(v), MUTED, 18)
     svg("en-differenz.svg", 490, 150, b)
 
 

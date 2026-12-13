@@ -1,0 +1,46 @@
+{
+  "title": "i18n:physik.erklaerung.licht-brechung.titel",
+  "short": "i18n:physik.erklaerung.licht-brechung.kurz",
+  "subtitle": "i18n:physik.erklaerung.licht-brechung.untertitel",
+  "scenes": [
+    {
+      "title": "i18n:physik.erklaerung.licht-brechung.szene-1.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-brechung.szene-1.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-brechung.szene-2.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-brechung.szene-2.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-brechung.szene-3.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-brechung.szene-3.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-brechung.szene-4.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-brechung.szene-4.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-brechung.szene-5.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-brechung.szene-5.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-brechung.szene-6.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-brechung.szene-6.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-brechung.szene-7.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-brechung.szene-7.text"
+    }
+  ],
+  "labels": {
+    "air": "i18n:physik.erklaerung.licht-brechung.beschriftung.air",
+    "water": "i18n:physik.erklaerung.licht-brechung.beschriftung.water",
+    "normal": "i18n:physik.erklaerung.licht-brechung.beschriftung.normal",
+    "looksBent": "i18n:physik.erklaerung.licht-brechung.beschriftung.looksBent",
+    "road": "i18n:physik.erklaerung.licht-brechung.beschriftung.road",
+    "sand": "i18n:physik.erklaerung.licht-brechung.beschriftung.sand",
+    "seenHere": "i18n:physik.erklaerung.licht-brechung.beschriftung.seenHere",
+    "reallyHere": "i18n:physik.erklaerung.licht-brechung.beschriftung.reallyHere",
+    "towardsNormal": "i18n:physik.erklaerung.licht-brechung.beschriftung.towardsNormal"
+  }
+}

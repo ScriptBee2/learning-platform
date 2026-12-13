@@ -1,4 +1,5 @@
 import { fetchJson } from "./site.js";
+import { loadResolved } from "./i18n.js";
 
 export const CUSTOM_TYP = "custom";
 
@@ -10,8 +11,9 @@ export function contentLanguage(modul, lang) {
   return modul.sprachen.includes(lang) ? lang : modul.sprachen[0];
 }
 
-export function contentPath(modul, name, lang) {
-  return `data/content/${modul.fach}/${modul.stufe}/${modul.thema}/${name}.${lang}.json`;
+// Eine Datei je Inhalt für alle Sprachen; die Texte stehen in i18n/<sprache>.json
+export function contentPath(modul, name) {
+  return `data/content/${modul.fach}/${modul.stufe}/${modul.thema}/${name}.json`;
 }
 
 export function customTyp(modul) {
@@ -24,7 +26,7 @@ export function contentNames(modul) {
 
 export async function loadModulContent(modul, lang) {
   const names = contentNames(modul);
-  const files = await Promise.all(names.map(name => fetchJson(contentPath(modul, name, lang))));
+  const files = await Promise.all(names.map(name => loadResolved(contentPath(modul, name), lang)));
   return Object.fromEntries(names.map((name, i) => [name, files[i]]));
 }
 

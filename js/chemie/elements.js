@@ -1,4 +1,4 @@
-import { fetchJson } from "../core/site.js";
+import { loadResolved } from "../core/i18n.js";
 
 export const CATEGORY_KEYS = ["alkali", "erdalkali", "uebergang", "metall", "halbmetall", "nichtmetall", "halogen", "edelgas", "lanthan", "actinoid"];
 
@@ -126,6 +126,6 @@ export const ELEMENTS = [
 const namesByLanguage = {};
 
 export function loadElementNames(lang) {
-  namesByLanguage[lang] ??= fetchJson(`data/chemie/elemente.${lang}.json`);
+  namesByLanguage[lang] ??= loadResolved("data/chemie/elemente.json", lang);   // Namen in i18n/<sprache>.json
   return namesByLanguage[lang];
 }

@@ -1,0 +1,141 @@
+{
+  "cards": [
+    {
+      "front": "i18n:mathe.termumformung.lernkarte.ausklammern.titel",
+      "section": "ausklammern",
+      "items": [
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausklammern.formel-1.titel",
+          "tex": "ab + ac = a(b + c)"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausklammern.formel-2.titel",
+          "tex": "6x^3 + 4x^2 = 2x^2(3x + 2)"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausklammern.formel-3.titel",
+          "tex": "-a^2 + 2a = -a(a - 2)"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausklammern.formel-4.titel",
+          "tex": "x(a+b) + y(a+b) = (a+b)(x+y)"
+        }
+      ]
+    },
+    {
+      "front": "i18n:mathe.termumformung.lernkarte.ausmultiplizieren.titel",
+      "section": "ausmultiplizieren",
+      "items": [
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausmultiplizieren.formel-1.titel",
+          "tex": "a(b + c) = ab + ac"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausmultiplizieren.formel-2.titel",
+          "tex": "(a+b)(c+d) = ac+ad+bc+bd"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausmultiplizieren.formel-3.titel",
+          "tex": "(a+b)^2 = a^2+2ab+b^2"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausmultiplizieren.formel-4.titel",
+          "tex": "(a-b)^2 = a^2-2ab+b^2"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.ausmultiplizieren.formel-5.titel",
+          "tex": "(a+b)(a-b) = a^2-b^2"
+        }
+      ]
+    },
+    {
+      "front": "i18n:mathe.termumformung.lernkarte.faktorisieren.titel",
+      "section": "faktorisieren",
+      "items": [
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.faktorisieren.formel-1.titel",
+          "tex": "15x^3 - 5x = 5x(3x^2-1)"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.faktorisieren.formel-2.titel",
+          "tex": "a^2 - b^2 = (a+b)(a-b)"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.faktorisieren.formel-3.titel",
+          "tex": "a^2+2ab+b^2 = (a+b)^2"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.faktorisieren.formel-4.titel",
+          "tex": "a^2-2ab+b^2 = (a-b)^2"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.faktorisieren.formel-5.titel",
+          "tex": "2x^3-8x = 2x(x+2)(x-2)"
+        }
+      ]
+    },
+    {
+      "front": "i18n:mathe.termumformung.lernkarte.bruchterme.titel",
+      "section": "bruchterme",
+      "items": [
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.bruchterme.formel-1.titel",
+          "tex": "\\frac{x(x+2)}{x(x-1)} = \\frac{x+2}{x-1}"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.bruchterme.formel-2.titel",
+          "tex": "\\frac{x^2-4}{x^2-2x} = \\frac{(x+2)(x-2)}{x(x-2)} = \\frac{x+2}{x}"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.bruchterme.formel-3.titel",
+          "text": "i18n:mathe.termumformung.lernkarte.bruchterme.formel-3.text"
+        }
+      ]
+    },
+    {
+      "front": "i18n:mathe.termumformung.lernkarte.wurzeln-vereinfachen.titel",
+      "section": "wurzeln-vereinfachen",
+      "items": [
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.wurzeln-vereinfachen.formel-1.titel",
+          "tex": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.wurzeln-vereinfachen.formel-2.titel",
+          "tex": "\\sqrt{48p^{18}} = 4p^9\\sqrt{3}"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.wurzeln-vereinfachen.formel-3.titel",
+          "tex": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.wurzeln-vereinfachen.formel-4.titel",
+          "tex": "\\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}"
+        }
+      ]
+    },
+    {
+      "front": "i18n:mathe.termumformung.lernkarte.formel-umstellen.titel",
+      "section": "formel-umstellen",
+      "explainBtn": "formel-umstellen",
+      "items": [
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.formel-umstellen.formel-1.titel",
+          "tex": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.formel-umstellen.formel-2.titel",
+          "tex": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.formel-umstellen.formel-3.titel",
+          "tex": "y = \\frac{a}{x} \\;\\Rightarrow\\; \\frac{1}{y} = \\frac{x}{a}"
+        },
+        {
+          "label": "i18n:mathe.termumformung.lernkarte.formel-umstellen.formel-4.titel",
+          "tex": "p = ax - bx = x(a-b) \\;\\Rightarrow\\; x = \\frac{p}{a-b}"
+        }
+      ]
+    }
+  ]
+}

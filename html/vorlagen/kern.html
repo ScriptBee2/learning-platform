@@ -11,9 +11,9 @@
   <div class="start">
     <h2 class="start__title"></h2>
     <p class="start__sub" data-ref="sub"></p>
-    <p class="start__label" data-themen data-t="start.topic"></p>
-    <div class="start__topics" role="group" data-themen data-ref="themen" data-t-attr="aria-label:start.topic"></div>
-    <p class="start__label" data-themen data-t="start.level"></p>
+    <p class="start__label" data-themen data-i18n="start.topic"></p>
+    <div class="start__topics" role="group" data-themen data-ref="themen" data-i18n-attr="aria-label:start.topic"></div>
+    <p class="start__label" data-themen data-i18n="start.level"></p>
     <div class="start__levels" data-ref="stufen"></div>
   </div>
 </template>
@@ -33,7 +33,7 @@
 </template>
 
 <template data-vorlage="lern-beenden">
-  <button type="button" class="lern-beenden kopf-link" data-t="common.beenden"></button>
+  <button type="button" class="lern-beenden kopf-link" data-i18n="common.beenden"></button>
 </template>
 
 <template data-vorlage="lern-rueckfrage">
@@ -42,7 +42,7 @@
       <p class="lern-rueckfrage__frage" data-ref="frage"></p>
       <p class="lern-rueckfrage__text" data-ref="text"></p>
       <button type="button" class="lern-knopf lern-knopf--haupt" data-ref="bleiben"></button>
-      <button type="button" class="lern-knopf" data-ref="beenden" data-t="common.beenden"></button>
+      <button type="button" class="lern-knopf" data-ref="beenden" data-i18n="common.beenden"></button>
     </div>
   </div>
 </template>

@@ -1,6 +1,6 @@
 import { loadCatalog } from "./catalog.js";
 import { parseProfileId, loadProfile } from "./profile.js";
-import { resolveLanguage, loadTranslator, localized } from "./i18n.js";
+import { resolveLanguage, loadTranslator, resolveTexts } from "./i18n.js";
 import { loadFigure, createMascot } from "./mascot.js";
 
 async function applyLanguage(catalog, profile, figureLoad, lang) {
@@ -9,7 +9,7 @@ async function applyLanguage(catalog, profile, figureLoad, lang) {
   return {
     lang,
     t,
-    text: value => localized(value, lang, catalog.standardSprache),
+    text: value => resolveTexts(value, t),   // Katalogtexte: „i18n:<schlüssel>“
     mascot: figure ? createMascot(figure, profile.maskottchen, t) : null
   };
 }

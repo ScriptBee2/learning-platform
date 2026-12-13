@@ -73,13 +73,13 @@ export function closeOnEscape(overlay, close) {
 }
 
 export function translateDom(root, t) {
-  for (const node of root.querySelectorAll("[data-t]")) {
-    node.textContent = (node.dataset.tVor ?? "") + t(node.dataset.t);   // data-t-vor: Zeichen davor, z. B. „← “
+  for (const node of root.querySelectorAll("[data-i18n]")) {
+    node.textContent = (node.dataset.i18nVor ?? "") + t(node.dataset.i18n);   // data-i18n-vor: Zeichen davor, z. B. „← “
     if (node.dataset.icon) node.insertAdjacentHTML("afterbegin", ICONS[node.dataset.icon]);   // Panel-Titel fester Seiten
   }
-  for (const node of root.querySelectorAll("[data-t-html]")) node.innerHTML = t(node.dataset.tHtml);
-  for (const node of root.querySelectorAll("[data-t-attr]")) {
-    for (const pair of node.dataset.tAttr.split(";")) {
+  for (const node of root.querySelectorAll("[data-i18n-html]")) node.innerHTML = t(node.dataset.i18nHtml);
+  for (const node of root.querySelectorAll("[data-i18n-attr]")) {
+    for (const pair of node.dataset.i18nAttr.split(";")) {
       const [attribute, key] = pair.split(":");
       node.setAttribute(attribute, t(key));
     }

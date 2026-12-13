@@ -1,0 +1,526 @@
+{
+  "sections": [
+    {
+      "id": "licht",
+      "title": "i18n:physik.grundlagen.lochkarte.kapitel-licht.ueberschrift",
+      "accent": "yellow",
+      "rules": [
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.lichtquelle-oder-beleuchtet.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.lichtquelle-oder-beleuchtet.karte",
+          "bild": "assets/bilder/physik/lichtquelle.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.lichtquelle-oder-beleuchtet.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.lichtquelle-oder-beleuchtet.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.lichtquelle-oder-beleuchtet.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.lichtquelle-oder-beleuchtet.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.lichtquelle-oder-beleuchtet.beispiel-2.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.karte",
+          "bild": "assets/bilder/physik/licht-geradeaus.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.licht-geht-geradeaus.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.schatten.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.schatten.karte",
+          "bild": "assets/bilder/physik/schatten.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.schatten.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.schatten.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.schatten.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.schatten.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.schatten.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.schatten.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.schatten.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.karte",
+          "bild": "assets/bilder/physik/reflexion.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.reflexion-am-spiegel.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.brechung.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.brechung.karte",
+          "bild": "assets/bilder/physik/brechung.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.brechung.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.brechung.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.brechung.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.brechung.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.brechung.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.brechung.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.brechung.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.sammellinse.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.sammellinse.karte",
+          "bild": "assets/bilder/physik/sammellinse.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.sammellinse.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.sammellinse.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.sammellinse.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.sammellinse.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.sammellinse.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.sammellinse.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.sammellinse.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.karte",
+          "bild": "assets/bilder/physik/sonne-erde-mond.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.sonne-erde-mond.beispiel-3.notiz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bewegung",
+      "title": "i18n:physik.grundlagen.lochkarte.kapitel-bewegung.ueberschrift",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.bewegungsarten.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.bewegungsarten.karte",
+          "bild": "assets/bilder/physik/g-bewegungsarten.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.bewegungsarten.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.bewegungsarten.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.bewegungsarten.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.bewegungsarten.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.bewegungsarten.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.bewegungsarten.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.bewegungsarten.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.geschwindigkeit.titel",
+          "card": "v = s \\,:\\, t",
+          "bild": "assets/bilder/physik/g-geschwindigkeit.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.geschwindigkeit.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.geschwindigkeit.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.geschwindigkeit.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.geschwindigkeit.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.geschwindigkeit.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.geschwindigkeit.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.geschwindigkeit.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.strecke-per-dreisatz.titel",
+          "card": "1\\,\\text{h} \\to 15\\,\\text{km}",
+          "bild": "assets/bilder/physik/g-dreisatz.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.strecke-per-dreisatz.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.strecke-per-dreisatz.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.strecke-per-dreisatz.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.strecke-per-dreisatz.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.strecke-per-dreisatz.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.strecke-per-dreisatz.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.strecke-per-dreisatz.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.km-h-und-m-s.titel",
+          "card": "1\\,\\text{m/s} = 3\\komma 6\\,\\text{km/h}",
+          "bild": "assets/bilder/physik/g-kmh-ms.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.km-h-und-m-s.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.km-h-und-m-s.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.km-h-und-m-s.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.km-h-und-m-s.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.km-h-und-m-s.beispiel-2.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.durchschnitt.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.durchschnitt.karte",
+          "bild": "assets/bilder/physik/g-durchschnitt.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.durchschnitt.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.durchschnitt.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.durchschnitt.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.durchschnitt.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.durchschnitt.beispiel-2.notiz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dichte",
+      "title": "i18n:physik.grundlagen.lochkarte.kapitel-dichte.ueberschrift",
+      "accent": "purple",
+      "rules": [
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.volumen-eines-quaders.titel",
+          "card": "V = a \\cdot b \\cdot c",
+          "bild": "assets/bilder/physik/g-quader.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.volumen-eines-quaders.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.volumen-eines-quaders.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.volumen-eines-quaders.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.volumen-eines-quaders.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.volumen-eines-quaders.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.volumen-eines-quaders.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.volumen-eines-quaders.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.masse.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.masse.karte",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.masse.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.masse.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.masse.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.masse.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.masse.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.masse.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.masse.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.dichte.titel",
+          "card": "\\rho = m \\,:\\, V",
+          "bild": "assets/bilder/physik/g-dichte.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.dichte.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.dichte.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.dichte.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.dichte.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.dichte.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.dichte.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.dichte.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.dichte-von-wasser.titel",
+          "card": "\\rho = 1\\,\\htmlData{i18n=physik.grundlagen.lochkarte.dichte-von-wasser.karte.wort-1}{}^3",
+          "bild": "assets/bilder/physik/g-schwimmen.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.dichte-von-wasser.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.dichte-von-wasser.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.dichte-von-wasser.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.dichte-von-wasser.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.dichte-von-wasser.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.dichte-von-wasser.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.dichte-von-wasser.beispiel-3.notiz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temperatur",
+      "title": "i18n:physik.grundlagen.lochkarte.kapitel-temperatur.ueberschrift",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.karte",
+          "bild": "assets/bilder/physik/g-thermometer.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.thermometer-celsius.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.teilchenmodell.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.teilchenmodell.karte",
+          "bild": "assets/bilder/physik/g-teilchen.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.teilchenmodell.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.teilchenmodell.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.teilchenmodell.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.teilchenmodell.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.teilchenmodell.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.teilchenmodell.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.teilchenmodell.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.karte",
+          "bild": "assets/bilder/physik/g-aggregat.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.aggregatzustaende.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.karte",
+          "bild": "assets/bilder/physik/g-ausdehnung.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.waermeausdehnung.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.karte",
+          "bild": "assets/bilder/physik/g-see.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.wasser-ist-besonders.beispiel-3.notiz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strom",
+      "title": "i18n:physik.grundlagen.lochkarte.kapitel-strom.ueberschrift",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.karte",
+          "bild": "assets/bilder/physik/g-gefahr.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.vorsicht-strom.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.karte",
+          "bild": "assets/bilder/physik/g-kabel.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.leiter-und-isolatoren.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.schaltzeichen.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.schaltzeichen.karte",
+          "bild": "assets/bilder/physik/g-schaltzeichen.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.schaltzeichen.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.schaltzeichen.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.schaltzeichen.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.schaltzeichen.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.schaltzeichen.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.schaltzeichen.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.schaltzeichen.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.titel",
+          "cardText": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.karte",
+          "bild": "assets/bilder/physik/g-stromkreise.svg",
+          "merksatz": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.merksatz",
+          "examples": [
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.beispiel-1.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.beispiel-2.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.beispiel-3.wort",
+              "note": "i18n:physik.grundlagen.lochkarte.einfach-oder-verzweigt.beispiel-3.notiz"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
