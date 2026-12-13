@@ -181,9 +181,9 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Chip | `button.chip[aria-pressed]` | zum Antippen, an/aus (z. B. Themenwahl im Startschirm) |
 | Marke | `.marke`, fett darin `<b>` in `--accent-text` | nur Anzeige, z. B. Wörter in der Auswertung, Beispiele auf dem Merkzettel |
 | Lernkarten-Kasten | `.card-box` > `.card-box__cards` > `button.card-box__card` (+ `.card-box__front`), gebaut von `fillCardBox` | Farbe über `--accent` je Karte; Hover zieht die Karte heraus |
-| Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px). Eigene Breite: nur `--fenster-breite` setzen; schmaler als der Bildschirm wird das Fenster von allein | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
+| Overlay + Dialog | `.overlay[hidden]` > `.dialog` (Standard 480 px / `--lg` 680 px). Eigene Breite: nur `--fenster-breite` setzen; schmaler als der Bildschirm wird das Fenster von allein | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
 | Schließen | `button.close` oben rechts, auf farbigem Titel `.close--on-accent` | |
-| Lernkarte | `.dialog.bigcard` > `.bigcard__title` + `.bigcard__body.prose` (+ `.close`), gebaut von `createLernkarten` | auf dem Handy über den ganzen Schirm |
+| Lernkarte, Lochkarte | `.dialog.dialog--lg.bigcard` > `.bigcard__title` + `.bigcard__body.prose` (+ `.close`), gebaut von `createLernkarten` bzw. der Regelkarten-Engine | **immer `dialog--lg` (680 px), alle Fächer, keine andere Größe**; auf dem Handy über den ganzen Schirm |
 | Lern-Fenster (Quiz, Übungen) | `.dialog.lern-fenster` > `.lern-fenster__kopf` (Fortschritt/Zähler + `.close`) + `.lern-fenster__inhalt` (scrollt, Innenabstand `--lf-rand`) > Startschirm `.start` oder Blatt `.paper` | feste Größe 560 px breit, oben verankert; Gerüste in `html/vorlagen/` |
 | Tooltip | `<span class="tip" data-tip="Erklärung">Begriff</span>` | rechts am Rand: `tip--end` |
 | Fließtext | `.prose` | Absätze und Listen mit einheitlichen Abständen |

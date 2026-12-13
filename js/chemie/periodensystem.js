@@ -450,7 +450,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
 
   // Lernkarten: gemeinsame Engine; die Rückseiten baut die Seite selbst (Legende, Lewis-Formeln)
   const cards = createLernkarten(document.getElementById("cards"),
-    FLASHCARDS.map(c => ({ front: c.front, body: c.back, style: element => { element.dataset.cat = c.cat; } })), { t: session.t, size: "sm" });
+    FLASHCARDS.map(c => ({ front: c.front, body: c.back, style: element => { element.dataset.cat = c.cat; } })), { t: session.t });
 
   // Bindung bauen: 1–2 Elemente anklicken (nichts ausgegraut), „Los“ startet einen Film nach der Oktettregel
   let bondMode = false;

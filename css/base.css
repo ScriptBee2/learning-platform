@@ -419,8 +419,7 @@ strong { color: var(--text-strong); font-weight: 700; }
   box-shadow: var(--shadow-lg);
   animation: pop 0.18s ease;
 }
-.dialog--sm { --fenster-breite: 420px; }   /* Klasse entsteht im JS: createLernkarten(…, { size: "sm" }) im Periodensystem */
-.dialog--lg { --fenster-breite: 680px; }
+.dialog--lg { --fenster-breite: 680px; }   /* alle Lern- und Lochkarten */
 
 @keyframes pop {
   from { transform: scale(0.94); opacity: 0; }
