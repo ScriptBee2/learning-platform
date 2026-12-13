@@ -358,8 +358,74 @@ def negativer_exponent():
                                      T_GLEICH, t_faktorbruch([t_zahl("1")], faktoren(["rot"] * 2), tiefe=44)], hoehe=160)
 
 
+# Wurzeln: quadratische Steine (QUADRAT), ohne Lücke zu Blöcken gefügt. Hier sind Steine Anzahlen: 2 × 2-Block = 4
+# (ein Quadrat), 2 Steine in einer Reihe = 2 (seine Seite). Die Wurzel sucht die Seite des Quadrats.
+QUADRAT = 40
+
+
+def quadratblock(x, spalten, reihen, farbe="rot"):
+    """Block aus quadratischen Steinen, mittig auf MITTE; Noppen nur auf der obersten Reihe."""
+    flaeche, noppe, rand = STEINE[farbe]
+    y0 = MITTE - reihen * QUADRAT / 2
+    s = ""
+    for c in range(spalten):
+        for k in (0.27, 0.73):
+            s += f'  <rect x="{x + c * QUADRAT + QUADRAT * k - 6}" y="{y0 - 7}" width="12" height="9" rx="2" fill="{noppe}" stroke="{rand}" stroke-width="{RAND}"/>\n'
+    for r in range(reihen):
+        for c in range(spalten):
+            s += f'  <rect x="{x + c * QUADRAT}" y="{y0 + r * QUADRAT}" width="{QUADRAT}" height="{QUADRAT}" rx="4" fill="{flaeche}" stroke="{rand}" stroke-width="{RAND}"/>\n'
+    return s
+
+
+def t_block(spalten, reihen, farbe="rot"):
+    return (spalten * QUADRAT, lambda x: quadratblock(x, spalten, reihen, farbe))
+
+
+def t_block_hoch(spalten, reihen, n):
+    """Block mit Hochzahl rechts oben (wie t_hoch)."""
+    l, r, a, _ = Z.tinte(n, HOCH, GEWICHT)
+    w = spalten * QUADRAT
+    return (w + 3 + l + r, lambda x: quadratblock(x, spalten, reihen)
+            + text(x + w + 3 + l, MITTE - reihen * QUADRAT / 2 - 10 + a, n, TEXT, HOCH, GEWICHT))
+
+
+def t_wurzel(spalten, reihen, farbe="rot"):
+    """Wurzelzeichen um einen Block."""
+    return t_wurzel_ueber([t_block(spalten, reihen, farbe)], reihen * QUADRAT)
+
+
+def t_wurzel_ueber(teile, h):
+    """Wurzelzeichen (gezeichnet, weil es sich über den Inhalt strecken muss; Strich so dünn wie die Schrift) über
+    Teilen einer Zeile (Abstand LUECKE); h: Höhe des Inhalts."""
+    innen = sum(w for w, _ in teile) + LUECKE * (len(teile) - 1)
+    haken = 34
+    def zeichne(x):
+        oben, unten = MITTE - h / 2 - 18, MITTE + h / 2 + 4
+        s = (f'  <path d="M {x} {MITTE + 4} L {x + 10} {MITTE - 2} L {x + 22} {unten} L {x + haken} {oben} '
+             f'L {x + haken + 8 + innen + 8} {oben}" fill="none" stroke="{TEXT}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>\n')
+        xx = x + haken + 8
+        for w, z in teile:
+            s += z(xx)
+            xx += w + LUECKE
+        return s
+    return (haken + 8 + innen + 8, zeichne)
+
+
+def wurzel():
+    # √(2 × 2-Block) = 2 Steine ⇔ (2 Steine)² = 2 × 2-Block: die Wurzel ist die Seite des Quadrats.
+    zeile("wurzel.svg", [t_wurzel(2, 2), T_GLEICH, t_block(2, 1), t_zeichen("⇔"), t_block_hoch(2, 1, "2"), T_GLEICH,
+                         t_block(2, 2)], hoehe=130)
+
+
+def wurzel_mal():
+    # √(rot 2×2) · √(gelb 2×2) = √(rot 2×2 · gelb 2×2): zwei Wurzeln malnehmen heißt eine Wurzel aus dem Produkt.
+    zeile("wurzel-mal.svg", [t_wurzel(2, 2), T_MAL, t_wurzel(2, 2, "gelb"), T_GLEICH,
+                             t_wurzel_ueber([t_block(2, 2), T_MAL, t_block(2, 2, "gelb")], 2 * QUADRAT)], hoehe=130)
+
+
 if __name__ == "__main__":
     Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0, erweitern, addieren,
                             multiplizieren, dividieren, potenz, potenz_produkt, potenz_quotient, exponent_0,
                             potenz_potenz, gleicher_exponent,
-                            negativer_exponent])
+                            negativer_exponent, wurzel,
+                            wurzel_mal])

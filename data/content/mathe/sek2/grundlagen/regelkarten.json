@@ -174,51 +174,22 @@
         {
           "label": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.titel",
           "card": "\\sqrt{a} = b \\;\\Leftrightarrow\\; b^2 = a",
-          "title": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.ueberschrift",
-          "formula": "\\sqrt{a} = b \\quad\\htmlData{i18n=mathe.grundlagen.lochkarte.was-ist-eine-wurzel.formel.wort-1}{}\\quad b^2 = a \\;\\htmlData{i18n=mathe.grundlagen.lochkarte.was-ist-eine-wurzel.formel.wort-2}{}\\; b \\geq 0",
-          "condition": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.bedingung",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.in-worten",
-          "whyLabel": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.warum-titel",
-          "why": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.warum",
+          "bild": "assets/bilder/mathe/wurzel.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.merksatz",
           "examples": [
             {
               "tex": "\\sqrt{9} = 3",
               "note": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.beispiel-1.notiz"
-            },
-            {
-              "tex": "\\sqrt{144} = 12",
-              "note": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.beispiel-2.notiz"
-            },
-            {
-              "tex": "\\sqrt{0} = 0",
-              "note": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.beispiel-3.notiz"
-            },
-            {
-              "tex": "\\sqrt[3]{8} = 2",
-              "note": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-wurzel.beispiel-4.notiz"
             }
           ]
         },
         {
           "label": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.titel",
           "card": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}",
-          "title": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.ueberschrift",
-          "formula": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}",
-          "condition": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.bedingung",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.in-worten",
-          "whyLabel": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.warum-titel",
-          "why": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.warum",
+          "bild": "assets/bilder/mathe/wurzel-mal.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.merksatz",
           "examples": [
-            "\\sqrt{2} \\cdot \\sqrt{8} = \\sqrt{16} = 4",
-            {
-              "tex": "\\sqrt{12} = \\sqrt{4 \\cdot 3} = \\sqrt{4} \\cdot \\sqrt{3} = 2\\sqrt{3}",
-              "note": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.beispiel-2.notiz"
-            },
-            {
-              "tex": "\\sqrt{50} = \\sqrt{25 \\cdot 2} = 5\\sqrt{2}",
-              "note": "i18n:mathe.grundlagen.lochkarte.multiplizieren-2.beispiel-3.notiz"
-            },
-            "\\sqrt[3]{4} \\cdot \\sqrt[3]{2} = \\sqrt[3]{8} = 2"
+            "\\sqrt{4} \\cdot \\sqrt{9} = \\sqrt{4 \\cdot 9} = \\sqrt{36} = 6"
           ]
         },
         {
