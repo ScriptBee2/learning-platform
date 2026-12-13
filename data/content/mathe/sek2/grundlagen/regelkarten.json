@@ -104,111 +104,64 @@
         {
           "label": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.titel",
           "card": "a^n = \\underbrace{a \\cdot a \\cdot \\ldots \\cdot a}_{n\\ \\htmlData{i18n=mathe.grundlagen.lochkarte.was-ist-eine-potenz.karte.wort-1}{}}",
-          "title": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.ueberschrift",
-          "formula": "a^n = \\underbrace{a \\cdot a \\cdot \\ldots \\cdot a}_{n\\ \\htmlData{i18n=mathe.grundlagen.lochkarte.was-ist-eine-potenz.formel.wort-1}{}}",
-          "condition": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.bedingung",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.in-worten",
-          "whyLabel": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.warum-titel",
-          "why": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.warum",
+          "bild": "assets/bilder/mathe/potenz.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.merksatz",
           "examples": [
-            "2^3 = 2 \\cdot 2 \\cdot 2 = 8",
-            {
-              "tex": "5^2 = 5 \\cdot 5 = 25",
-              "note": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.beispiel-2.notiz"
-            },
-            {
-              "tex": "10^4 = 10\\,000",
-              "note": "i18n:mathe.grundlagen.lochkarte.was-ist-eine-potenz.beispiel-3.notiz"
-            },
-            "(-2)^3 = (-2) \\cdot (-2) \\cdot (-2) = -8"
+            "2^3 = 2 \\cdot 2 \\cdot 2 = 8"
           ]
         },
         {
           "label": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-produkt.titel",
           "card": "a^m \\cdot a^n = a^{m+n}",
-          "formula": "a^m \\cdot a^n = a^{m+n}",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-produkt.in-worten",
-          "why": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-produkt.warum",
-          "derivation": "2^3 \\cdot 2^2 = \\underbrace{(2 \\cdot 2 \\cdot 2)}_{3} \\cdot \\underbrace{(2 \\cdot 2)}_{2} = 2^5",
+          "bild": "assets/bilder/mathe/potenz-produkt.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-produkt.merksatz",
           "examples": [
-            "2^3 \\cdot 2^2 = 2^{3+2} = 2^5 = 32",
-            "x^4 \\cdot x^3 = x^7",
-            {
-              "tex": "a \\cdot a^2 = a^1 \\cdot a^2 = a^3",
-              "note": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-produkt.beispiel-3.notiz"
-            }
+            "2^3 \\cdot 2^2 = 2^{3+2} = 2^5 = 32"
           ]
         },
         {
           "label": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-quotient.titel",
           "card": "a^m \\div a^n = a^{m-n}",
-          "formula": "a^m \\div a^n = a^{m-n}",
-          "condition": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-quotient.bedingung",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-quotient.in-worten",
-          "why": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-quotient.warum",
-          "derivation": "3^5 \\div 3^2 = \\frac{3 \\cdot 3 \\cdot 3 \\cdot \\cancel{3} \\cdot \\cancel{3}}{\\cancel{3} \\cdot \\cancel{3}} = 3^3",
+          "bild": "assets/bilder/mathe/potenz-quotient.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-quotient.merksatz",
           "examples": [
-            "3^5 \\div 3^2 = 3^{5-2} = 3^3 = 27",
-            "x^7 \\div x^3 = x^4",
-            {
-              "tex": "2^2 \\div 2^5 = 2^{2-5} = 2^{-3}",
-              "note": "i18n:mathe.grundlagen.lochkarte.gleiche-basis-quotient.beispiel-3.notiz"
-            }
+            "3^5 \\div 3^2 = 3^{5-2} = 3^3 = 27"
           ]
         },
         {
           "label": "i18n:mathe.grundlagen.lochkarte.potenz-einer-potenz.titel",
           "card": "(a^m)^n = a^{m \\cdot n}",
-          "formula": "(a^m)^n = a^{m \\cdot n}",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.potenz-einer-potenz.in-worten",
-          "why": "i18n:mathe.grundlagen.lochkarte.potenz-einer-potenz.warum",
-          "derivation": "(2^3)^2 = 2^3 \\cdot 2^3 = 2^{3+3} = 2^6",
+          "bild": "assets/bilder/mathe/potenz-potenz.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.potenz-einer-potenz.merksatz",
           "examples": [
-            "(2^3)^2 = 2^{3 \\cdot 2} = 2^6 = 64",
-            "(x^2)^5 = x^{10}"
+            "(2^2)^3 = 2^{2 \\cdot 3} = 2^6 = 64"
           ]
         },
         {
           "label": "i18n:mathe.grundlagen.lochkarte.negativer-exponent.titel",
           "card": "a^{-n} = \\frac{1}{a^n}",
-          "formula": "a^{-n} = \\frac{1}{a^n}",
-          "condition": "i18n:mathe.grundlagen.lochkarte.negativer-exponent.bedingung",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.negativer-exponent.in-worten",
-          "why": "i18n:mathe.grundlagen.lochkarte.negativer-exponent.warum",
-          "derivation": "\\begin{array}{c|c|c|c|c|c} 2^3 & 2^2 & 2^1 & 2^0 & 2^{-1} & 2^{-2} \\\\ \\hline 8 & 4 & 2 & 1 & \\dfrac{1}{2} & \\dfrac{1}{4} \\end{array}",
+          "bild": "assets/bilder/mathe/negativer-exponent.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.negativer-exponent.merksatz",
           "examples": [
-            "2^{-3} = \\frac{1}{2^3} = \\frac{1}{8} = 0\\komma 125",
-            "10^{-2} = \\frac{1}{10^2} = 0\\komma 01",
-            {
-              "tex": "\\left(\\frac{2}{3}\\right)^{-1} = \\frac{3}{2}",
-              "note": "i18n:mathe.grundlagen.lochkarte.negativer-exponent.beispiel-3.notiz"
-            }
+            "2^{-2} = \\frac{1}{2^2} = \\frac{1}{2 \\cdot 2} = \\frac{1}{4}"
           ]
         },
         {
           "label": "i18n:mathe.grundlagen.lochkarte.exponent-0.titel",
           "card": "a^0 = 1",
-          "formula": "a^0 = 1",
-          "condition": "i18n:mathe.grundlagen.lochkarte.exponent-0.bedingung",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.exponent-0.in-worten",
-          "why": "i18n:mathe.grundlagen.lochkarte.exponent-0.warum",
+          "bild": "assets/bilder/mathe/exponent-0.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.exponent-0.merksatz",
           "examples": [
-            "7^0 = 1",
-            "(-3)^0 = 1",
-            "100^0 = 1"
+            "7^0 = 1"
           ]
         },
         {
           "label": "i18n:mathe.grundlagen.lochkarte.gleicher-exponent.titel",
           "card": "a^n \\cdot b^n = (a \\cdot b)^n",
-          "formula": "a^n \\cdot b^n = (a \\cdot b)^n",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.gleicher-exponent.in-worten",
-          "why": "i18n:mathe.grundlagen.lochkarte.gleicher-exponent.warum",
-          "derivation": "\\begin{aligned} 2^3 \\cdot 3^3 &= 2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 3 \\\\ &= (2 \\cdot 3) \\cdot (2 \\cdot 3) \\cdot (2 \\cdot 3) \\\\ &= 6^3 \\end{aligned}",
+          "bild": "assets/bilder/mathe/gleicher-exponent.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.gleicher-exponent.merksatz",
           "examples": [
-            "2^3 \\cdot 3^3 = (2 \\cdot 3)^3 = 6^3 = 216",
-            "4^2 \\cdot 5^2 = (4 \\cdot 5)^2 = 20^2 = 400",
-            "10^3 \\div 5^3 = (10 \\div 5)^3 = 2^3 = 8"
+            "2^3 \\cdot 3^3 = (2 \\cdot 3)^3 = 6^3 = 216"
           ]
         }
       ]

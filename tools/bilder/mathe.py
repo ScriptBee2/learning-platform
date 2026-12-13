@@ -110,6 +110,8 @@ def zeile(name, teile, breite=600, hoehe=150):
     """Setzt die Teile mit gleichem Abstand LUECKE nebeneinander, die ganze Zeile mittig im Bild."""
     global MITTE
     MITTE = hoehe // 2
+    gesamt = sum(w for w, _ in teile) + LUECKE * (len(teile) - 1)
+    breite = max(breite, round(gesamt) + 2 * 24)              # lange Zeilen: Bild breiter statt abgeschnitten
     Z.svg(name, breite, hoehe, _setzen(teile, breite))
 
 
@@ -244,6 +246,120 @@ def addieren():
                            t_bruch(["rot", "blau"], ["gelb"])], hoehe=136)
 
 
+# Potenzen: Steine nebeneinander mit · heißt malnehmen (übereinander hieße addieren). Rechnungen mit vielen Faktoren
+# brauchen kleinere Steine (KLEIN), damit die Zeile passt. Durchgestrichen (blass, roter Strich) heißt gekürzt.
+KLEIN = (48, 26)
+HOCH = 28                                                     # Schriftgröße der Hochzahl
+
+
+def baustein(x, farbe, w, h, weg=False):
+    """Stein beliebiger Größe, mittig auf MITTE. weg: gekürzt (blass und durchgestrichen)."""
+    flaeche, noppe, rand = STEINE[farbe]
+    y, nw = MITTE - h / 2, round(w * 0.22)
+    s = "".join(f'  <rect x="{x + w * (2 * k + 1) / 4 - nw / 2}" y="{y - 7}" width="{nw}" height="9" rx="2" fill="{noppe}" stroke="{rand}" stroke-width="{RAND}"/>\n' for k in range(2))
+    s += f'  <rect x="{x}" y="{y}" width="{w}" height="{h}" rx="4" fill="{flaeche}" stroke="{rand}" stroke-width="{RAND}"/>\n'
+    if weg:
+        s = (f'  <g opacity="0.45">\n{s}  </g>\n'
+             f'  <line x1="{x - 4}" y1="{MITTE + h / 2 + 6}" x2="{x + w + 4}" y2="{MITTE - h / 2 - 10}" stroke="{VERBOT}" stroke-width="4" stroke-linecap="round"/>\n')
+    return s
+
+
+def t_klein(farbe, weg=False):
+    return (KLEIN[0], lambda x: baustein(x, farbe, *KLEIN, weg))
+
+
+def t_hoch(farbe, n):
+    """Kleiner Stein mit Hochzahl rechts oben (Tinte der Zahl beginnt 3 nach dem Stein, Oberkante über dem Stein)."""
+    l, r, a, _ = Z.tinte(n, HOCH, GEWICHT)
+    w, h = KLEIN
+    def zeichne(x):
+        return baustein(x, farbe, w, h) + text(x + w + 3 + l, MITTE - h / 2 - 10 + a, n, TEXT, HOCH, GEWICHT)
+    return (w + 3 + l + r, zeichne)
+
+
+def faktoren(farben, weg=0):
+    """Stein · Stein · …; die ersten weg Steine sind gekürzt."""
+    teile = []
+    for i, farbe in enumerate(farben):
+        teile += ([T_MAL] if i else []) + [t_klein(farbe, i < weg)]
+    return teile
+
+
+def t_faktorbruch(oben, unten, tiefe=34):
+    """Bruch mit Faktoren-Reihen oben und unten (Teile wie in einer Zeile), Bruchstrich auf MITTE. tiefe: Mitte der
+    unteren Reihe unter dem Strich (mehr, wenn unten eine Hochzahl steht)."""
+    breite_o = sum(w for w, _ in oben) + LUECKE * (len(oben) - 1)
+    breite_u = sum(w for w, _ in unten) + LUECKE * (len(unten) - 1)
+    breite = max(breite_o, breite_u) + 20
+    def reihe(teile, x, mitte):
+        global MITTE
+        alt, MITTE = MITTE, mitte
+        s = ""
+        for w, zeichne in teile:
+            s += zeichne(x)
+            x += w + LUECKE
+        MITTE = alt
+        return s
+    def zeichne(x):
+        s = f'  <line x1="{x}" y1="{MITTE}" x2="{x + breite}" y2="{MITTE}" stroke="{TEXT}" stroke-width="5" stroke-linecap="round"/>\n'
+        return (s + reihe(oben, x + (breite - breite_o) / 2, MITTE - 30)
+                + reihe(unten, x + (breite - breite_u) / 2, MITTE + tiefe))
+    return (breite, zeichne)
+
+
+def potenz():
+    # rot hoch 3 = rot · rot · rot: die Hochzahl sagt, wie viele Steine malgenommen werden.
+    zeile("potenz.svg", [t_hoch("rot", "3"), T_GLEICH] + faktoren(["rot"] * 3), hoehe=110)
+
+
+def potenz_produkt():
+    # rot² · rot³ = (rot · rot) · (rot · rot · rot): 2 Steine und 3 Steine sind 5 Steine (ohne „= rot⁵“, sonst zu klein).
+    zeile("potenz-produkt.svg", [t_hoch("rot", "2"), T_MAL, t_hoch("rot", "3"), T_GLEICH, T_AUF] + faktoren(["rot"] * 2)
+          + [T_ZU, T_MAL, T_AUF] + faktoren(["rot"] * 3) + [T_ZU], hoehe=110)
+
+
+def potenz_quotient():
+    # 5 Steine durch 2 Steine: zwei Paare kürzen sich, 3 Steine bleiben.
+    zeile("potenz-quotient.svg", [t_faktorbruch(faktoren(["rot"] * 5, weg=2), faktoren(["rot"] * 2, weg=2)), T_GLEICH]
+          + faktoren(["rot"] * 3), hoehe=150)
+
+
+def exponent_0():
+    # 3 Steine durch 3 Steine: alles kürzt sich, es bleibt 1.
+    zeile("exponent-0.svg", [t_faktorbruch(faktoren(["rot"] * 3, weg=3), faktoren(["rot"] * 3, weg=3)), T_GLEICH,
+                             t_zahl("1")], hoehe=150)
+
+
+def t_hochzahl(n):
+    """Hochzahl allein (z. B. nach einer Klammer), auf derselben Höhe wie bei t_hoch."""
+    l, r, a, _ = Z.tinte(n, HOCH, GEWICHT)
+    return (l + r, lambda x: text(x + l, MITTE - KLEIN[1] / 2 - 10 + a, n, TEXT, HOCH, GEWICHT))
+
+
+def potenz_potenz():
+    # (rot²)³ = (rot · rot) · (rot · rot) · (rot · rot): dreimal je 2 Steine, also 6 Steine.
+    rechts = []
+    for i in range(3):
+        rechts += ([T_MAL] if i else []) + [T_AUF] + faktoren(["rot"] * 2) + [T_ZU]
+    zeile("potenz-potenz.svg", [T_AUF, t_hoch("rot", "2"), T_ZU, t_hochzahl("3"), T_GLEICH] + rechts, hoehe=110)
+
+
+def gleicher_exponent():
+    # rot³ · blau³ = (rot · blau) · (rot · blau) · (rot · blau): je ein roter und ein blauer Stein bilden ein Paar.
+    rechts = []
+    for i in range(3):
+        rechts += ([T_MAL] if i else []) + [T_AUF] + faktoren(["rot", "blau"]) + [T_ZU]
+    zeile("gleicher-exponent.svg", [t_hoch("rot", "3"), T_MAL, t_hoch("blau", "3"), T_GLEICH] + rechts, hoehe=110)
+
+
+def negativer_exponent():
+    # rot hoch −2 = 1 / rot² = 1 / (rot · rot): das Minus schickt die Steine in den Nenner.
+    zeile("negativer-exponent.svg", [t_hoch("rot", "−2"), T_GLEICH, t_faktorbruch([t_zahl("1")], [t_hoch("rot", "2")], tiefe=44),
+                                     T_GLEICH, t_faktorbruch([t_zahl("1")], faktoren(["rot"] * 2), tiefe=44)], hoehe=160)
+
+
 if __name__ == "__main__":
     Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0, erweitern, addieren,
-                            multiplizieren, dividieren])
+                            multiplizieren, dividieren, potenz, potenz_produkt, potenz_quotient, exponent_0,
+                            potenz_potenz, gleicher_exponent,
+                            negativer_exponent])

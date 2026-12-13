@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <rect x="79.02995300292969" y="60.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="103.02995300292969" y="60.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="72.52995300292969" y="67.0" width="48" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <text x="142.2" y="77.0" fill="#1e293b" font-size="28" font-weight="800" data-i18n="mathe.bild.negativer-exponent.1"></text>
+  <text x="192.4" y="90.5" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.negativer-exponent.2"></text>
+  <line x1="224.4700469970703" y1="80" x2="308.4700469970703" y2="80" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+  <text x="266.5" y="65.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.negativer-exponent.3"></text>
+  <rect x="240.9700469970703" y="104.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="264.9700469970703" y="104.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="234.4700469970703" y="111.0" width="48" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <text x="292.2" y="121.0" fill="#1e293b" font-size="28" font-weight="800" data-i18n="mathe.bild.negativer-exponent.4"></text>
+  <text x="340.4" y="90.5" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.negativer-exponent.5"></text>
+  <line x1="372.4700469970703" y1="80" x2="527.4700469970703" y2="80" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+  <text x="450.0" y="65.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.negativer-exponent.6"></text>
+  <rect x="388.9700469970703" y="104.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="412.9700469970703" y="104.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="382.4700469970703" y="111.0" width="48" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <text x="450.2" y="135.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.negativer-exponent.7"></text>
+  <rect x="475.9700469970703" y="104.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="499.9700469970703" y="104.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="469.4700469970703" y="111.0" width="48" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+</svg>
