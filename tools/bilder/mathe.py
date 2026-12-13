@@ -3,20 +3,24 @@
 # Aufruf: python3 tools/bilder/mathe.py   (Regeln und Werkzeuge: tools/bilder/zeichnen.py)
 #
 # Bildsprache Rechenreihenfolge: Klemmbausteine. Die Rechnung steht als Bild in einer Zeile (Zahl, Rechenzeichen,
-# Steine), rechts vom = das Ergebnis als Stapel. Rechenzeichen sind gezeichnet (kein Text), nur Zahlen sind Text.
+# Steine), rechts vom = das Ergebnis als Stapel. Zahlen, Rechenzeichen und Klammern sind normale Schriftzeichen in
+# einer Größe (GROESSE), nicht gezeichnet und nicht künstlich vergrößert. Gezeichnet sind nur Steine, Bruchstriche und
+# Pfeile.
 import zeichnen as Z
 from zeichnen import text, TEXT
 
 # Farben aus der Palette der Seite (css/theme.css): Stein = Palettenfarbe aufgehellt, Rahmen = dunkle Stufe (--…-text)
 STEINE = {"rot": ("#fcbcbc", "#f87171", "#991b1b"),          # (Fläche, Noppen, Rahmen): --red, --red-text
           "gelb": ("#fde2a0", "#fbbf24", "#854d0e"),         # --yellow, --yellow-text
-          "blau": ("#bfdbfe", "#60a5fa", "#1d4ed8")}         # --blue, --blue-text
+          "blau": ("#bfdbfe", "#60a5fa", "#1d4ed8"),         # --blue, --blue-text
+          "lila": ("#e9d5ff", "#c084fc", "#7e22ce")}         # --purple, --purple-text (vierte Farbe bei Brüchen)
 GRAU = "#94a3b8"                                              # leerer Platz
 VERBOT = "#b91c1c"                                            # „geht nicht“ (Bilder-Palette: NO)
 # Vorzeichen-Steine: Minus rot, Plus blau (nicht grün: Grün heißt in den Bildern „richtig“)
 RAND = 2.5
 MITTE = 75                                                    # Mitte der Rechenzeile
-LUECKE = 16                                                   # gleicher Abstand zwischen allen Teilen
+LUECKE = 16                                                   # gleicher Abstand zwischen allen Teilen (Tinte zu Tinte)
+GROESSE, GEWICHT = 42, 800                                    # Schrift für Zahlen und Rechenzeichen
 
 
 def stein(x, farbe, zeichen=None):
@@ -47,19 +51,17 @@ def stapel(x, farben):
     return s
 
 
-# Teile der Rechenzeile: (Breite, zeichne(x_links))
-def t_zahl(t, groesse=50, gewicht=800):
-    l, r, a, d = Z.tinte(t, groesse, gewicht)
-    return (l + r, lambda x: text(x + l, MITTE + a / 2, t, TEXT, groesse, gewicht))
+# Teile der Rechenzeile: (Breite, zeichne(x_links)). Breite = Tinte, so ist der Abstand LUECKE überall gleich.
+def t_zeichen(t, groesse=GROESSE):
+    """Zahl, Rechenzeichen oder Klammer als Schriftzeichen, mittig auf MITTE (Zahlen nach Großbuchstabenhöhe,
+    Zeichen nach ihrer Tinte, siehe Z.grundlinie)."""
+    l, r, _, _ = Z.tinte(t, groesse, GEWICHT)
+    return (l + r, lambda x: text(x + l, Z.grundlinie(MITTE, t, groesse, GEWICHT), t, TEXT, groesse, GEWICHT))
 
 
-T_MAL = (11, lambda x: f'  <circle cx="{x + 5.5}" cy="{MITTE}" r="5.5" fill="{TEXT}"/>\n')
-T_PLUS = (28, lambda x: f'  <g stroke="{TEXT}" stroke-width="5" stroke-linecap="round"><line x1="{x + 14}" y1="{MITTE - 12}" x2="{x + 14}" y2="{MITTE + 12}"/><line x1="{x + 2}" y1="{MITTE}" x2="{x + 26}" y2="{MITTE}"/></g>\n')
-T_GLEICH = (32, lambda x: f'  <g stroke="{TEXT}" stroke-width="5" stroke-linecap="round"><line x1="{x + 2}" y1="{MITTE - 8}" x2="{x + 30}" y2="{MITTE - 8}"/><line x1="{x + 2}" y1="{MITTE + 8}" x2="{x + 30}" y2="{MITTE + 8}"/></g>\n')
-# Klammer: wölbt sich in der Mitte 9 nach außen. Als Breite zählt die Mitte bis zu den Enden halb, damit der Abstand
-# zum Stein so wirkt wie die anderen Abstände.
-T_AUF = (8, lambda x: f'  <path d="M {x + 11} {MITTE - 40} Q {x - 7} {MITTE} {x + 11} {MITTE + 40}" fill="none" stroke="{TEXT}" stroke-width="6" stroke-linecap="round"/>\n')
-T_ZU = (8, lambda x: f'  <path d="M {x - 3} {MITTE - 40} Q {x + 15} {MITTE} {x - 3} {MITTE + 40}" fill="none" stroke="{TEXT}" stroke-width="6" stroke-linecap="round"/>\n')
+t_zahl = t_zeichen
+T_MAL, T_PLUS, T_GLEICH = t_zeichen("·"), t_zeichen("+"), t_zeichen("=")
+T_AUF, T_ZU = t_zeichen("("), t_zeichen(")")
 
 
 def t_stein(farbe, zeichen=None):
@@ -70,10 +72,11 @@ MINUS, PLUS = t_stein("rot", "-"), t_stein("blau", "+")
 
 
 def t_geteilt():
-    """Geteilt-Zeichen je Sprache (Deutsch „:“, Englisch „÷“) aus i18n/ (mathe.bild.wort.geteilt). Feste Breite und
-    Grundlinie, damit die Lage nicht von der Sprache abhängt; beide Zeichen sitzen auf der Rechenachse."""
-    # Platz 24, Größe 42: der Doppelpunkt ist schmal, das ÷ breiter; so wirken die Abstände in beiden Sprachen ähnlich
-    return (24, lambda x: text(x + 12, MITTE + 14, Z.wort("mathe.bild.wort.geteilt"), TEXT, 42, 800))
+    """Geteilt-Zeichen je Sprache (Deutsch „:“, Englisch „÷“) aus i18n/ (mathe.bild.wort.geteilt). Breite und
+    Grundlinie nach dem breiteren ÷, damit die Lage nicht von der Sprache abhängt; beide sitzen auf der Rechenachse."""
+    l, r, _, _ = Z.tinte("÷", GROESSE, GEWICHT)
+    return (l + r, lambda x: text(x + (l + r) / 2, Z.grundlinie(MITTE, "÷", GROESSE, GEWICHT),   # MITTE erst beim Zeichnen
+                                  Z.wort("mathe.bild.wort.geteilt"), TEXT, GROESSE, GEWICHT))
 
 
 def t_unmoeglich():
@@ -181,13 +184,14 @@ def bogenpfeil(x1, x2, y, hoehe):
             f'  <path d="M{x2 - 14} {y - v * 4} L{x2} {y} L{x2 - 4} {y - v * 14}" fill="none" stroke="{TEXT}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>\n')
 
 
-def mal_zahl(cx, grundlinie, t):
-    """„· 2“ als Beschriftung eines Pfeils, mittig auf cx."""
-    l, r, a, d = Z.tinte(t, 30, 800)
-    breite = 9 + 8 + l + r
-    x = cx - breite / 2
-    return (f'  <circle cx="{x + 4.5}" cy="{grundlinie - a / 2}" r="4.5" fill="{TEXT}"/>\n'
-            + text(x + 17 + l, grundlinie, t, TEXT, 30, 800))
+def mal_zahl(cx, mitte, t, groesse=30):
+    """„· 2“ als Beschriftung eines Pfeils (Schriftzeichen), mittig auf (cx, mitte)."""
+    pl, pr, _, _ = Z.tinte("·", groesse, GEWICHT)
+    l, r, _, _ = Z.tinte(t, groesse, GEWICHT)
+    abstand = 6
+    x = cx - (pl + pr + abstand + l + r) / 2
+    return (text(x + pl, Z.grundlinie(mitte, "·", groesse, GEWICHT), "·", TEXT, groesse, GEWICHT)
+            + text(x + pl + pr + abstand + l, Z.grundlinie(mitte, t, groesse, GEWICHT), t, TEXT, groesse, GEWICHT))
 
 
 def erweitern():
@@ -197,10 +201,40 @@ def erweitern():
     links = 300 - (84 + luecke + 32 + luecke + 84) / 2 + 42
     rechts = links + 84 + 2 * luecke + 32
     b = bruch(links, strich, ("rot", 1), ("gelb", 1)) + bruch(rechts, strich, ("rot", 2), ("gelb", 2))
-    b += f'  <g stroke="{TEXT}" stroke-width="5" stroke-linecap="round"><line x1="{300 - 15}" y1="{strich - 8}" x2="{300 + 15}" y2="{strich - 8}"/><line x1="{300 - 15}" y1="{strich + 8}" x2="{300 + 15}" y2="{strich + 8}"/></g>\n'
-    b += bogenpfeil(links + 42, rechts - 42, strich - 62, 32) + mal_zahl(300, strich - 106, "2")
-    b += bogenpfeil(links + 42, rechts - 42, strich + 72, -32) + mal_zahl(300, strich + 136, "2")
-    Z.svg("erweitern.svg", 600, 270, b)
+    b += Z.zeichen(300, strich, "=", TEXT, GROESSE, GEWICHT)
+    b += bogenpfeil(links + 42, rechts - 42, strich - 62, 32) + mal_zahl(300, strich - 116, "2")
+    b += bogenpfeil(links + 42, rechts - 42, strich + 72, -32) + mal_zahl(300, strich + 126, "2")
+    # Höher als die anderen Bilder (Pfeile oben und unten): volle Breite statt fester Höhe, sonst wären Steine und
+    # Schrift viel kleiner als auf den anderen Karten
+    Z.svg("erweitern.svg", 600, 270, b, attr='data-breite="voll"')
+
+
+def t_produkt(zaehler, nenner):
+    """Ein Bruch, oben und unten je ein Produkt aus zwei Steinen (Stein · Stein), ein durchgezogener Bruchstrich."""
+    pl, pr, _, _ = Z.tinte("·", GROESSE, GEWICHT)
+    innen = 64 + LUECKE + pl + pr + LUECKE                   # Stein, Abstand, Malpunkt, Abstand
+    breite = 10 + innen + 64 + 10
+    def zeichne(x):
+        s = f'  <line x1="{x}" y1="{MITTE}" x2="{x + breite}" y2="{MITTE}" stroke="{TEXT}" stroke-width="5" stroke-linecap="round"/>\n'
+        for farben, unten, mitte in ((zaehler, MITTE - 12, MITTE - 26), (nenner, MITTE + 50, MITTE + 36)):
+            for i, farbe in enumerate(farben):
+                s += turm_ab(x + 10 + i * innen, unten, [farbe])
+            s += text(x + 10 + 64 + LUECKE + pl, Z.grundlinie(mitte, "·", GROESSE, GEWICHT), "·", TEXT, GROESSE, GEWICHT)
+        return s
+    return (breite, zeichne)
+
+
+def multiplizieren():
+    # Vier Farben, damit nichts nach gemeinsamem Nenner aussieht: Zähler mal Zähler (rot · blau), Nenner mal Nenner
+    # (gelb · lila).
+    zeile("multiplizieren.svg", [t_bruch(["rot"], ["gelb"]), T_MAL, t_bruch(["blau"], ["lila"]), T_GLEICH,
+                                 t_produkt(["rot", "blau"], ["gelb", "lila"])], hoehe=136)
+
+
+def dividieren():
+    # Geteilt durch blau/lila heißt mal lila/blau: der zweite Bruch steht kopf (Kehrwert).
+    zeile("dividieren.svg", [t_bruch(["rot"], ["gelb"]), t_geteilt(), t_bruch(["blau"], ["lila"]), T_GLEICH,
+                             t_produkt(["rot", "lila"], ["gelb", "blau"])], hoehe=136)
 
 
 def addieren():
@@ -211,4 +245,5 @@ def addieren():
 
 
 if __name__ == "__main__":
-    Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0, erweitern, addieren])
+    Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0, erweitern, addieren,
+                            multiplizieren, dividieren])

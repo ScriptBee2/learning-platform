@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 136" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <line x1="71.0" y1="68" x2="155.0" y2="68" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+  <rect x="92.0" y="20.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="120.0" y="20.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="81.0" y="28.0" width="64" height="28" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="92.0" y="82.0" width="14" height="10" rx="2" fill="#fbbf24" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="120.0" y="82.0" width="14" height="10" rx="2" fill="#fbbf24" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="81.0" y="90.0" width="64" height="28" rx="4" fill="#fde2a0" stroke="#854d0e" stroke-width="2.5"/>
+  <text x="174.7" y="79.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.multiplizieren.1"></text>
+  <line x1="194.0" y1="68" x2="278.0" y2="68" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+  <rect x="215.0" y="20.0" width="14" height="10" rx="2" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2.5"/>
+  <rect x="243.0" y="20.0" width="14" height="10" rx="2" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2.5"/>
+  <rect x="204.0" y="28.0" width="64" height="28" rx="4" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <rect x="215.0" y="82.0" width="14" height="10" rx="2" fill="#c084fc" stroke="#7e22ce" stroke-width="2.5"/>
+  <rect x="243.0" y="82.0" width="14" height="10" rx="2" fill="#c084fc" stroke="#7e22ce" stroke-width="2.5"/>
+  <rect x="204.0" y="90.0" width="64" height="28" rx="4" fill="#e9d5ff" stroke="#7e22ce" stroke-width="2.5"/>
+  <text x="310.0" y="78.5" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.multiplizieren.2"></text>
+  <line x1="342.0" y1="68" x2="529.0" y2="68" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+  <rect x="363.0" y="20.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="391.0" y="20.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="352.0" y="28.0" width="64" height="28" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="466.0" y="20.0" width="14" height="10" rx="2" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2.5"/>
+  <rect x="494.0" y="20.0" width="14" height="10" rx="2" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2.5"/>
+  <rect x="455.0" y="28.0" width="64" height="28" rx="4" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="435.7" y="53.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.multiplizieren.3"></text>
+  <rect x="363.0" y="82.0" width="14" height="10" rx="2" fill="#fbbf24" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="391.0" y="82.0" width="14" height="10" rx="2" fill="#fbbf24" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="352.0" y="90.0" width="64" height="28" rx="4" fill="#fde2a0" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="466.0" y="82.0" width="14" height="10" rx="2" fill="#c084fc" stroke="#7e22ce" stroke-width="2.5"/>
+  <rect x="494.0" y="82.0" width="14" height="10" rx="2" fill="#c084fc" stroke="#7e22ce" stroke-width="2.5"/>
+  <rect x="455.0" y="90.0" width="64" height="28" rx="4" fill="#e9d5ff" stroke="#7e22ce" stroke-width="2.5"/>
+  <text x="435.7" y="115.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.multiplizieren.4"></text>
+</svg>

@@ -60,8 +60,9 @@ def tinte(t, size, weight=700):
     return m["l"], m["r"], m["a"], m["d"]
 
 
-def svg(name, w_, h, body, defs=""):
-    s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w_} {h}" '
+def svg(name, w_, h, body, defs="", attr=""):
+    """attr: zusätzliche Attribute am <svg> (z. B. data-breite="voll", siehe css/engine/regelkarten.css)."""
+    s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w_} {h}"{" " + attr if attr else ""} '
          f'font-family="{FONT}" font-size="22" text-anchor="middle">\n' + (f"  <defs>{defs}</defs>\n" if defs else "") + body + '</svg>\n')
     teile = s.split("\x00")           # text() markiert Texte mit \x00…\x00
     bilder.setdefault(name[:-4], {})[LANG] = (teile[0::2], teile[1::2])

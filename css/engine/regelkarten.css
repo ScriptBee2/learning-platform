@@ -125,6 +125,8 @@
 
 .rule-detail__bild { display: flex; justify-content: center; }
 .rule-detail__bild svg { width: auto; max-width: 100%; height: 110px; }
+/* Ein hohes Bild (z. B. Mathe „Erweitern“): volle Breite, Höhe aus der viewBox, damit Steine und Schrift so groß sind wie auf den anderen Karten */
+.rule-detail__bild svg[data-breite="voll"] { width: 100%; height: auto; }
 
 .rule-detail__condition { margin-top: var(--sp-2); color: var(--text-muted); font-size: var(--fs-sm); font-weight: 400; }
 .rule-detail__words {
