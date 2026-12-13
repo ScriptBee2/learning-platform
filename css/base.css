@@ -346,6 +346,9 @@ strong { color: var(--text-strong); font-weight: 700; }
   transition: transform var(--t-base);
 }
 .sidebar--collapsed { transform: translateX(100%); box-shadow: none; }
+/* Zugeklappt: Inhalt auch für Tastatur und Screenreader weg (sonst landet der Fokus in unsichtbaren Knöpfen).
+   Erst nach dem Hinausgleiten ausblenden; beim Aufklappen sofort sichtbar. */
+.sidebar--collapsed .sidebar__content { visibility: hidden; transition: visibility 0s var(--t-base); }
 .sidebar__toggle {
   position: absolute;
   top: 50%;
@@ -631,7 +634,7 @@ strong { color: var(--text-strong); font-weight: 700; }
     transform: none; visibility: visible; border-left: 0; box-shadow: none; background: var(--bg);
   }
   [data-ansicht="lernkarten"] .page--thema .sidebar .panel:not([data-baustein="lernkarten"]) { display: none; }
-  [data-ansicht="lernkarten"] .page--thema .sidebar__content { padding: var(--sp-5) var(--sp-4); }
+  [data-ansicht="lernkarten"] .page--thema .sidebar__content { padding: var(--sp-5) var(--sp-4); visibility: visible; }
 }
 
 @media (prefers-reduced-motion: reduce) {
