@@ -147,13 +147,23 @@ def division_durch_0():
     zeile("division-durch-0.svg", [t_stapel(["rot", "gelb", "rot"]), t_geteilt(), t_zahl("0"), T_GLEICH, t_unmoeglich()])
 
 
-def turm_ab(x, unten, farbe, n):
-    """n Steine übereinander, Unterkante bei unten (für Zähler und Nenner eines Bruchs)."""
+def turm_ab(x, unten, farbe, n=1):
+    """Steine übereinander, Unterkante bei unten (für Zähler und Nenner eines Bruchs). farbe: eine Farbe (n Steine)
+    oder eine Liste von Farben (von oben nach unten)."""
     global MITTE
-    alt, MITTE = MITTE, unten - n * 14                       # stapel() setzt den Turm mittig auf MITTE
-    s = stapel(x, [farbe] * n)
+    farben = farbe if isinstance(farbe, list) else [farbe] * n
+    alt, MITTE = MITTE, unten - len(farben) * 14             # stapel() setzt den Turm mittig auf MITTE
+    s = stapel(x, farben)
     MITTE = alt
     return s
+
+
+def t_bruch(zaehler, nenner):
+    """Bruch aus Steinen als Teil einer Rechenzeile, Bruchstrich auf MITTE; zaehler/nenner: Listen von Farben."""
+    def zeichne(x):
+        s = f'  <line x1="{x}" y1="{MITTE}" x2="{x + 84}" y2="{MITTE}" stroke="{TEXT}" stroke-width="5" stroke-linecap="round"/>\n'
+        return s + turm_ab(x + 10, MITTE - 12, zaehler) + turm_ab(x + 10, MITTE + 22 + len(nenner) * 28, nenner)
+    return (84, zeichne)
 
 
 def bruch(cx, strich, zaehler, nenner):
@@ -193,5 +203,12 @@ def erweitern():
     Z.svg("erweitern.svg", 600, 270, b)
 
 
+def addieren():
+    # a/c + b/c = (a + b)/c: rot und blau sind die Zähler, gelb der gemeinsame Nenner. Oben kommen rot und blau
+    # zusammen, unten bleibt der gelbe Stein.
+    zeile("addieren.svg", [t_bruch(["rot"], ["gelb"]), T_PLUS, t_bruch(["blau"], ["gelb"]), T_GLEICH,
+                           t_bruch(["rot", "blau"], ["gelb"])], hoehe=136)
+
+
 if __name__ == "__main__":
-    Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0, erweitern])
+    Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0, erweitern, addieren])
