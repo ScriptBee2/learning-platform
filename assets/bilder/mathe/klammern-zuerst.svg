@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <text x="96.7" y="93.0" fill="#1e293b" font-size="50" font-weight="800" data-i18n="mathe.bild.klammern-zuerst.1"></text>
+  <circle cx="129.5" cy="75" r="5.5" fill="#1e293b"/>
+  <path d="M 162.0 35 Q 144.0 75 162.0 115" fill="none" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+  <rect x="186.0" y="50" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="214.0" y="50" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="175.0" y="58" width="64" height="34" rx="5" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <g stroke="#1e293b" stroke-width="5" stroke-linecap="round"><line x1="269.0" y1="63" x2="269.0" y2="87"/><line x1="257.0" y1="75" x2="281.0" y2="75"/></g>
+  <rect x="310.0" y="50" width="14" height="10" rx="2" fill="#fbbf24" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="338.0" y="50" width="14" height="10" rx="2" fill="#fbbf24" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="299.0" y="58" width="64" height="34" rx="5" fill="#fde2a0" stroke="#854d0e" stroke-width="2.5"/>
+  <path d="M 376.0 35 Q 394.0 75 376.0 115" fill="none" stroke="#1e293b" stroke-width="6" stroke-linecap="round"/>
+  <g stroke="#1e293b" stroke-width="5" stroke-linecap="round"><line x1="405.0" y1="67" x2="433.0" y2="67"/><line x1="405.0" y1="83" x2="433.0" y2="83"/></g>
+  <rect x="462.0" y="11.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="490.0" y="11.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="451.0" y="19.0" width="64" height="28" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="451.0" y="47.0" width="64" height="28" rx="4" fill="#fde2a0" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="451.0" y="75.0" width="64" height="28" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="451.0" y="103.0" width="64" height="28" rx="4" fill="#fde2a0" stroke="#854d0e" stroke-width="2.5"/>
+</svg>

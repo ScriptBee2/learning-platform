@@ -11,23 +11,16 @@
           "bild": "assets/bilder/mathe/punkt-vor-strich.svg",
           "merksatz": "i18n:mathe.grundlagen.lochkarte.punkt-vor-strich.merksatz",
           "examples": [
-            "3 + \\underbrace{\\,4 \\cdot 2\\,}_{8} = 11"
+            "3 + \\underbrace{4 \\cdot 2}_{8} = 11"
           ]
         },
         {
           "label": "i18n:mathe.grundlagen.lochkarte.klammern-zuerst.titel",
           "card": "(a + b) \\cdot c \\neq a + b \\cdot c",
-          "title": "i18n:mathe.grundlagen.lochkarte.klammern-zuerst.ueberschrift",
-          "formula": "\\htmlData{i18n=mathe.grundlagen.lochkarte.klammern-zuerst.formel.wort-1}{} \\;\\to\\; \\htmlData{i18n=mathe.grundlagen.lochkarte.klammern-zuerst.formel.wort-2}{} \\;\\to\\; \\cdot,\\ \\div \\;\\to\\; +,\\ -",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.klammern-zuerst.in-worten",
-          "why": "i18n:mathe.grundlagen.lochkarte.klammern-zuerst.warum",
+          "bild": "assets/bilder/mathe/klammern-zuerst.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.klammern-zuerst.merksatz",
           "examples": [
-            "(3 + 4) \\cdot 2 = 7 \\cdot 2 = 14",
-            "2 \\cdot (5 - 3)^2 = 2 \\cdot 2^2 = 2 \\cdot 4 = 8",
-            {
-              "tex": "12 \\div 4 \\cdot 3 = 3 \\cdot 3 = 9",
-              "note": "i18n:mathe.grundlagen.lochkarte.klammern-zuerst.beispiel-3.notiz"
-            }
+            "\\underbrace{(3 + 4)}_{7} \\cdot 2 = 14"
           ]
         },
         {

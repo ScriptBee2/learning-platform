@@ -1,20 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 146" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
-  <circle cx="34" cy="62" r="15" fill="#fb7185"/>
-  <path d="M34 49 Q36 41 41 39" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/>
-  <circle cx="72" cy="62" r="15" fill="#fb7185"/>
-  <path d="M72 49 Q74 41 79 39" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="108.3" y="70.0" fill="#1e293b" font-size="30" font-weight="700" data-i18n="mathe.bild.punkt-vor-strich.1"></text>
-  <rect x="128" y="22" width="262" height="82" rx="14" fill="none" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 5"/>
-  <rect x="138" y="31" width="116" height="62" rx="10" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
-  <path d="M149 51 L159.0 43 L169 51 V83 H149 Z" fill="#60a5fa"/>
-  <path d="M174 51 L184.0 43 L194 51 V83 H174 Z" fill="#60a5fa"/>
-  <path d="M199 51 L209.0 43 L219 51 V83 H199 Z" fill="#60a5fa"/>
-  <path d="M224 51 L234.0 43 L244 51 V83 H224 Z" fill="#60a5fa"/>
-  <rect x="264" y="31" width="116" height="62" rx="10" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
-  <path d="M275 51 L285.0 43 L295 51 V83 H275 Z" fill="#60a5fa"/>
-  <path d="M300 51 L310.0 43 L320 51 V83 H300 Z" fill="#60a5fa"/>
-  <path d="M325 51 L335.0 43 L345 51 V83 H325 Z" fill="#60a5fa"/>
-  <path d="M350 51 L360.0 43 L370 51 V83 H350 Z" fill="#60a5fa"/>
-  <text x="53.0" y="138.0" fill="#1e293b" font-size="30" font-style="italic" font-weight="500" data-i18n="mathe.bild.punkt-vor-strich.2"></text>
-  <text x="259.0" y="138.0" fill="#b45309" font-size="30" font-style="italic" font-weight="500" data-i18n="mathe.bild.punkt-vor-strich.3"></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <text x="120.7" y="93.0" fill="#1e293b" font-size="50" font-weight="800" data-i18n="mathe.bild.punkt-vor-strich.1"></text>
+  <circle cx="153.5" cy="75" r="5.5" fill="#1e293b"/>
+  <rect x="186.0" y="50" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="214.0" y="50" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="175.0" y="58" width="64" height="34" rx="5" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <g stroke="#1e293b" stroke-width="5" stroke-linecap="round"><line x1="269.0" y1="63" x2="269.0" y2="87"/><line x1="257.0" y1="75" x2="281.0" y2="75"/></g>
+  <rect x="310.0" y="50" width="14" height="10" rx="2" fill="#fbbf24" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="338.0" y="50" width="14" height="10" rx="2" fill="#fbbf24" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="299.0" y="58" width="64" height="34" rx="5" fill="#fde2a0" stroke="#854d0e" stroke-width="2.5"/>
+  <g stroke="#1e293b" stroke-width="5" stroke-linecap="round"><line x1="381.0" y1="67" x2="409.0" y2="67"/><line x1="381.0" y1="83" x2="409.0" y2="83"/></g>
+  <rect x="438.0" y="25.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="466.0" y="25.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="427.0" y="33.0" width="64" height="28" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="427.0" y="61.0" width="64" height="28" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="427.0" y="89.0" width="64" height="28" rx="4" fill="#fde2a0" stroke="#854d0e" stroke-width="2.5"/>
 </svg>
