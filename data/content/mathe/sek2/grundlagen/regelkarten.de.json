@@ -8,18 +8,17 @@
         {
           "label": "Punkt vor Strich",
           "card": "a + b \\cdot c = a + (b \\cdot c)",
-          "formula": "\\cdot \\;\\text{und}\\; \\div \\quad\\text{vor}\\quad + \\;\\text{und}\\; -",
-          "inWords": "Mal und Geteilt rechnest du vor Plus und Minus.",
-          "why": "Mal und Geteilt heißen Punktrechnung (wegen der Zeichen $\\cdot$ und $\\div$), Plus und Minus heißen Strichrechnung. Die Punktrechnung bindet stärker. Stell dir eine unsichtbare Klammer um $4 \\cdot 2$ vor: $3 + (4 \\cdot 2)$.",
+          "bild": "assets/bilder/mathe/punkt-vor-strich.svg",
+          "merksatz": "<b>Mal</b> und <b>Geteilt</b> rechnest du <b>vor</b> Plus und Minus. Denk dir eine unsichtbare Klammer um die Punktrechnung: $2 + (2 \\cdot 4)$.",
           "examples": [
             "3 + 4 \\cdot 2 = 3 + 8 = 11",
             "10 - 6 \\div 2 = 10 - 3 = 7"
           ],
           "mistakes": [
             {
-              "wrong": "3 + 4 \\cdot 2 = 7 \\cdot 2 = 14",
-              "right": "3 + 4 \\cdot 2 = 3 + 8 = 11",
-              "note": "Nicht einfach von links nach rechts rechnen."
+              "wrong": "2 + 2 \\cdot 4 = 4 \\cdot 4 = 16",
+              "right": "2 + 2 \\cdot 4 = 2 + 8 = 10",
+              "note": "Erst $2 + 2$ zu rechnen ergibt 16 Sachen – als kämen auch die Äpfel im Viererpack."
             }
           ]
         },

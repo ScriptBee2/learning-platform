@@ -7,27 +7,17 @@
 #   - Elektronenpunkte um ein Lewis-Symbol: immer PUNKT_ABSTAND zwischen Buchstabenrand und Punkt, auf allen Seiten.
 # Die Tinte misst tools/bilder/schrift.mjs im Browser; die Werte liegen in tools/bilder/schrift-masse.json und werden
 # bei neuen Texten automatisch nachgemessen.
-import json, math, os, subprocess, sys
-from html import escape
+import math
+import zeichnen as Z
+from zeichnen import text, zeichen
 
-REPO = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-OUT = os.path.join(REPO, "assets/bilder/chemie/")
-MASSE = os.path.join(REPO, "tools/bilder/schrift-masse.json")
-SPRACHEN = ("de", "en")
-FONT = "Lern Sans, Segoe UI, Helvetica, Arial, sans-serif"
-
-TEXT = "#1e293b"; MUTED = "#64748b"; RING = "#475569"
-E_FILL = "#fbbf24"; E_STROKE = "#b45309"
-ROSE = "#fb7185"; GREEN = "#4ade80"; PURPLE = "#c084fc"; CYAN = "#22d3ee"; BLUE = "#60a5fa"
-METALL = "#a3e635"; HALB = "#cbd5e1"; LEER = "#e2e8f0"
-OK = "#047857"; NO = "#b91c1c"; CYAN_T = "#0e7490"; METALL_T = "#3f6212"; ORANGE_T = "#b45309"
+from zeichnen import TEXT, MUTED, RING, E_FILL, E_STROKE, ROSE, GREEN, PURPLE, CYAN, BLUE, METALL, HALB, LEER, OK, NO, CYAN_T, METALL_T, ORANGE_T
 MG = "#fb923c"
 
 PUNKT_R = 4.2          # Elektron im Lewis-Symbol
 PUNKT_ABSTAND = 5      # Buchstabenrand → Punktrand
 PAAR = 6               # halber Abstand der zwei Punkte eines Paares
 
-LANG = "de"
 W = {
     "de": {"voll": "voll: stabil", "fehlt1": "1 fehlt", "gibt": "gibt ab", "nimmt": "nimmt auf", "protonen": "mehr Protonen →", "naeher": "Kern näher", "zieht": "zieht stark",
            "beide": "danach: beide voll", "fest": "fest: kein Strom", "fluessig": "flüssig: Strom", "gibt2": "gibt 2 ab", "nimmt2": "nimmt 2 auf",
@@ -43,63 +33,15 @@ W = {
            "gebnehm": "give – take", "teilen": "share", "topf": "one pool for all", "ionen": "ions", "komma": "."},
 }
 
-masse = json.load(open(MASSE)) if os.path.exists(MASSE) else {}
-fehlend = set()
-bilder = {}            # name → {lang: (svg ohne Texte, [Texte])}
-
-
 def w(k):
-    return W[LANG][k]
-
-
-def tinte(t, size, weight=700):
-    """Tintenkasten (l, r, a, d) relativ zu Anker (Mitte) und Grundlinie."""
-    key = f"{t}|{size:g}|{weight}"
-    if key not in masse:
-        fehlend.add((t, size, weight))
-        return size * 0.3 * len(t), size * 0.3 * len(t), size * 0.7, 0
-    m = masse[key]
-    return m["l"], m["r"], m["a"], m["d"]
+    return W[Z.LANG][k]
 
 
 def svg(name, w_, h, body):
-    s = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w_} {h}" '
-         f'font-family="{FONT}" font-size="22" text-anchor="middle">\n'
-         '  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto">'
-         f'<path d="M0 0 L10 5 L0 10 Z" fill="{MUTED}"/></marker>'
-         '<marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto">'
-         f'<path d="M0 0 L10 5 L0 10 Z" fill="{ORANGE_T}"/></marker></defs>\n' + body + '</svg>\n')
-    texte = []
-    teile = s.split("\x00")           # text() markiert Texte mit \x00…\x00
-    gerippe = teile[0::2]
-    texte = teile[1::2]
-    bilder.setdefault(name[:-4], {})[LANG] = (gerippe, texte)
-
-
-def text(x, y, t, fill=TEXT, size=None, weight=None, anchor=None):
-    if t == "":
-        return ""
-    a = f' font-size="{size}"' if size else ""
-    a += f' font-weight="{weight}"' if weight else ""
-    a += f' text-anchor="{anchor}"' if anchor else ""
-    return f'  <text x="{x:.1f}" y="{y:.1f}" fill="{fill}"{a} data-t="@">\x00{t}\x00</text>\n'
-
-
-def grundlinie(cy, t, size, weight=700):
-    """Grundlinie, damit das Symbol mittig auf cy steht: Buchstaben nach der Höhe der Großbuchstaben (so stehen
-    „Mg“ und „Na“ auf einer Linie, Unterlängen zählen nicht), Zeichen ohne Buchstaben (+, −) nach ihrer Tinte."""
-    if any(c.isalpha() for c in t):
-        return cy + tinte("H", size, weight)[2] / 2
-    _, _, a, d = tinte(t, size, weight)
-    return cy + (a - d) / 2
-
-
-def zeichen(cx, cy, t, fill=TEXT, size=20, weight=700):
-    """Symbol mittig auf (cx, cy): waagrecht nach seiner Tinte, senkrecht siehe grundlinie()."""
-    if t == "":
-        return ""
-    l, r, _, _ = tinte(t, size, weight)
-    return text(cx - (r - l) / 2, grundlinie(cy, t, size, weight), t, fill, size, weight)
+    Z.svg(name, w_, h, body, defs='<marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto">'
+          f'<path d="M0 0 L10 5 L0 10 Z" fill="{MUTED}"/></marker>'
+          '<marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto">'
+          f'<path d="M0 0 L10 5 L0 10 Z" fill="{ORANGE_T}"/></marker>')
 
 
 def e(x, y, r=5.5, faint=False):
@@ -139,8 +81,8 @@ def punkt(x, y, rot=False, r=PUNKT_R):
 def lewis(cx, cy, sym, n, size=28, fill=TEXT, rot_einzeln=False, **_):
     """Lewis-Symbol, Mitte der Tinte auf (cx, cy): erst je ein Punkt oben, rechts, unten, links, dann Paare.
     Jeder Punkt hat PUNKT_ABSTAND zum Buchstabenrand. rot_einzeln: ungepaarte Elektronen rot umrandet."""
-    l, r, a, d = tinte(sym, size)
-    y0 = grundlinie(cy, sym, size)
+    l, r, a, d = Z.tinte(sym, size)
+    y0 = Z.grundlinie(cy, sym, size)
     halb_b = (l + r) / 2
     abstand = PUNKT_ABSTAND + PUNKT_R
     rand = {(0, -1): y0 - a - abstand, (0, 1): y0 + d + abstand, (1, 0): cx + halb_b + abstand, (-1, 0): cx - halb_b - abstand}
@@ -429,53 +371,5 @@ def welche():
 
 
 
-KAPITEL = (grundlagen, ionen, atombindung, metall, welche)
-
-
-def zeichne():
-    global LANG
-    bilder.clear()
-    for LANG in SPRACHEN:
-        for kapitel in KAPITEL:
-            kapitel()
-
-
-def messen():
-    wuensche = [[t, s, wt] for t, s, wt in sorted(fehlend)]
-    out = subprocess.run(["node", os.path.join(REPO, "tools/bilder/schrift.mjs"), json.dumps(wuensche)],
-                         check=True, capture_output=True, text=True).stdout
-    masse.update(json.loads(out))
-    with open(MASSE, "w") as f:
-        json.dump(dict(sorted(masse.items())), f, ensure_ascii=False, indent=1)
-        f.write("\n")
-
-
 if __name__ == "__main__":
-    zeichne()
-    if fehlend:
-        messen()
-        fehlend.clear()
-        zeichne()
-        assert not fehlend, fehlend
-    woerter = {lang: {} for lang in SPRACHEN}
-    for name, je_sprache in sorted(bilder.items()):
-        gerippe, _ = je_sprache["de"]
-        for lang in SPRACHEN:
-            assert je_sprache[lang][0] == gerippe, f"{name}: Lage hängt von der Sprache ab ({lang})"
-        teile = [gerippe[0]]
-        for n, rest in enumerate(gerippe[1:], 1):
-            for lang in SPRACHEN:
-                woerter[lang][f"chemie.{name}.{n}"] = je_sprache[lang][1][n - 1]
-            teile += [escape(je_sprache["de"][1][n - 1], quote=False), rest]
-        stuecke = "".join(teile).split('data-t="@"')
-        svg_text = stuecke[0] + "".join(f'data-t="chemie.{name}.{i}"' + t for i, t in enumerate(stuecke[1:], 1))
-        with open(OUT + name + ".svg", "w") as f:
-            f.write(svg_text)
-    for lang in SPRACHEN:
-        pfad = os.path.join(REPO, f"data/bilder/{lang}.json")
-        alt = json.load(open(pfad))
-        neu = {k: v for k, v in alt.items() if not k.startswith("chemie.")} | woerter[lang]
-        with open(pfad, "w") as f:
-            json.dump(dict(sorted(neu.items())), f, ensure_ascii=False, indent=2)
-            f.write("\n")
-    print(len(bilder), "Bilder,", len(woerter["de"]), "Texte")
+    Z.ausfuehren("chemie", (grundlagen, ionen, atombindung, metall, welche))

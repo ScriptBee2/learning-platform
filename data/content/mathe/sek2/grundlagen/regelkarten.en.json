@@ -8,18 +8,17 @@
         {
           "label": "Multiplication and division before addition and subtraction",
           "card": "3 + 4 \\cdot 2 = 11",
-          "formula": "\\cdot \\;\\text{and}\\; \\div \\quad\\text{before}\\quad + \\;\\text{and}\\; -",
-          "inWords": "You do times and divide before plus and minus.",
-          "why": "Times and divide (the signs $\\cdot$ and $\\div$) are called multiplication and division. Plus and minus are called addition and subtraction. Multiplication and division bind more strongly. Imagine an invisible bracket around $4 \\cdot 2$: $3 + (4 \\cdot 2)$.",
+          "bild": "assets/bilder/mathe/punkt-vor-strich.svg",
+          "merksatz": "You do <b>times</b> and <b>divide</b> <b>before</b> plus and minus. Imagine an invisible bracket around the multiplication: $2 + (2 \\cdot 4)$.",
           "examples": [
             "3 + 4 \\cdot 2 = 3 + 8 = 11",
             "10 - 6 \\div 2 = 10 - 3 = 7"
           ],
           "mistakes": [
             {
-              "wrong": "3 + 4 \\cdot 2 = 7 \\cdot 2 = 14",
-              "right": "3 + 4 \\cdot 2 = 3 + 8 = 11",
-              "note": "Don't just work from left to right."
+              "wrong": "2 + 2 \\cdot 4 = 4 \\cdot 4 = 16",
+              "right": "2 + 2 \\cdot 4 = 2 + 8 = 10",
+              "note": "Adding $2 + 2$ first gives 16 things – as if the apples came in packs of four too."
             }
           ]
         },
