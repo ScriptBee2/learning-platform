@@ -9,19 +9,28 @@ from zeichnen import text, TEXT
 
 # Farben aus der Palette der Seite (css/theme.css): Stein = Palettenfarbe aufgehellt, Rahmen = dunkle Stufe (--…-text)
 STEINE = {"rot": ("#fcbcbc", "#f87171", "#991b1b"),          # (Fläche, Noppen, Rahmen): --red, --red-text
-          "gelb": ("#fde2a0", "#fbbf24", "#854d0e")}         # --yellow, --yellow-text
+          "gelb": ("#fde2a0", "#fbbf24", "#854d0e"),         # --yellow, --yellow-text
+          "blau": ("#bfdbfe", "#60a5fa", "#1d4ed8")}         # --blue, --blue-text
+GRAU = "#94a3b8"                                              # leerer Platz
+VERBOT = "#b91c1c"                                            # „geht nicht“ (Bilder-Palette: NO)
+# Vorzeichen-Steine: Minus rot, Plus blau (nicht grün: Grün heißt in den Bildern „richtig“)
 RAND = 2.5
 MITTE = 75                                                    # Mitte der Rechenzeile
 LUECKE = 16                                                   # gleicher Abstand zwischen allen Teilen
 
 
-def stein(x, farbe):
-    """Klemmbaustein, 64 breit, Körper 34 hoch, mittig auf MITTE; links bei x."""
+def stein(x, farbe, zeichen=None):
+    """Klemmbaustein, 64 breit, Körper 34 hoch, mittig auf MITTE; links bei x. zeichen: "+" oder "-" auf dem Stein."""
     flaeche, noppe, rand = STEINE[farbe]
     y = MITTE - 17
+    auf = ""
+    if zeichen:
+        cx, cy = x + 32, MITTE + 1
+        auf = f'  <g stroke="{rand}" stroke-width="5" stroke-linecap="round"><line x1="{cx - 11}" y1="{cy}" x2="{cx + 11}" y2="{cy}"/>'
+        auf += (f'<line x1="{cx}" y1="{cy - 11}" x2="{cx}" y2="{cy + 11}"/>' if zeichen == "+" else "") + "</g>\n"
     return (f'  <rect x="{x + 11}" y="{y - 8}" width="14" height="10" rx="2" fill="{noppe}" stroke="{rand}" stroke-width="{RAND}"/>\n'
             f'  <rect x="{x + 39}" y="{y - 8}" width="14" height="10" rx="2" fill="{noppe}" stroke="{rand}" stroke-width="{RAND}"/>\n'
-            f'  <rect x="{x}" y="{y}" width="64" height="34" rx="5" fill="{flaeche}" stroke="{rand}" stroke-width="{RAND}"/>\n')
+            f'  <rect x="{x}" y="{y}" width="64" height="34" rx="5" fill="{flaeche}" stroke="{rand}" stroke-width="{RAND}"/>\n' + auf)
 
 
 def stapel(x, farben):
@@ -53,23 +62,66 @@ T_AUF = (8, lambda x: f'  <path d="M {x + 11} {MITTE - 40} Q {x - 7} {MITTE} {x 
 T_ZU = (8, lambda x: f'  <path d="M {x - 3} {MITTE - 40} Q {x + 15} {MITTE} {x - 3} {MITTE + 40}" fill="none" stroke="{TEXT}" stroke-width="6" stroke-linecap="round"/>\n')
 
 
-def t_stein(farbe):
-    return (64, lambda x: stein(x, farbe))
+def t_stein(farbe, zeichen=None):
+    return (64, lambda x: stein(x, farbe, zeichen))
+
+
+MINUS, PLUS = t_stein("rot", "-"), t_stein("blau", "+")
+
+
+def t_geteilt():
+    """Geteilt-Zeichen je Sprache (Deutsch „:“, Englisch „÷“) aus i18n/ (mathe.bild.wort.geteilt). Feste Breite und
+    Grundlinie, damit die Lage nicht von der Sprache abhängt; beide Zeichen sitzen auf der Rechenachse."""
+    # Platz 24, Größe 42: der Doppelpunkt ist schmal, das ÷ breiter; so wirken die Abstände in beiden Sprachen ähnlich
+    return (24, lambda x: text(x + 12, MITTE + 14, Z.wort("mathe.bild.wort.geteilt"), TEXT, 42, 800))
+
+
+def t_unmoeglich():
+    """Leerer Platz (kleiner gestrichelter Stein) in einem Verbotszeichen: kein Ergebnis. 78 breit."""
+    def zeichne(x):
+        cx = x + 39
+        s = f'  <g fill="none" stroke="{GRAU}" stroke-width="2.5">'
+        s += f'<rect x="{cx - 14}" y="{MITTE - 18}" width="10" height="8" rx="2" stroke-dasharray="3 3"/><rect x="{cx + 4}" y="{MITTE - 18}" width="10" height="8" rx="2" stroke-dasharray="3 3"/>'
+        s += f'<rect x="{cx - 22}" y="{MITTE - 11}" width="44" height="24" rx="4" stroke-dasharray="4 4"/></g>\n'
+        s += f'  <circle cx="{cx}" cy="{MITTE}" r="36" fill="none" stroke="{VERBOT}" stroke-width="6"/>\n'
+        s += f'  <line x1="{cx - 25}" y1="{MITTE + 25}" x2="{cx + 25}" y2="{MITTE - 25}" stroke="{VERBOT}" stroke-width="6" stroke-linecap="round"/>\n'
+        return s
+    return (78, zeichne)
 
 
 def t_stapel(farben):
     return (64, lambda x: stapel(x, farben))
 
 
-def zeile(name, teile, breite=600, hoehe=150):
-    """Setzt die Teile mit gleichem Abstand LUECKE nebeneinander, die ganze Zeile mittig im Bild."""
+def _setzen(teile, breite):
     gesamt = sum(w for w, _ in teile) + LUECKE * (len(teile) - 1)
     x = (breite - gesamt) / 2
     b = ""
     for w, zeichne in teile:
         b += zeichne(x)
         x += w + LUECKE
-    Z.svg(name, breite, hoehe, b)
+    return b
+
+
+def zeile(name, teile, breite=600, hoehe=150):
+    """Setzt die Teile mit gleichem Abstand LUECKE nebeneinander, die ganze Zeile mittig im Bild."""
+    global MITTE
+    MITTE = hoehe // 2
+    Z.svg(name, breite, hoehe, _setzen(teile, breite))
+
+
+def zeilen(name, reihen, breite=600, abstand=80, oben=48):
+    """Mehrere Rechenzeilen untereinander (gleich gebaut, damit sie genau untereinander stehen), dazwischen eine
+    dünne Linie."""
+    global MITTE
+    b = ""
+    for i, teile in enumerate(reihen):
+        MITTE = oben + i * abstand
+        if i:
+            y = MITTE - abstand / 2
+            b += f'  <line x1="60" y1="{y}" x2="{breite - 60}" y2="{y}" stroke="#e2ddd2" stroke-width="2"/>\n'
+        b += _setzen(teile, breite)
+    Z.svg(name, breite, oben * 2 + abstand * (len(reihen) - 1), b)
 
 
 def punkt_vor_strich():
@@ -84,5 +136,16 @@ def klammern_zuerst():
                                   t_stapel(["rot", "gelb", "rot", "gelb"])])
 
 
+def vorzeichen():
+    # Minus mal Minus gibt Plus, Minus mal Plus gibt Minus: gleiche Vorzeichen → Plus, verschiedene → Minus.
+    zeilen("vorzeichen.svg", [[MINUS, T_MAL, MINUS, T_GLEICH, PLUS],
+                              [MINUS, T_MAL, PLUS, T_GLEICH, MINUS]])
+
+
+def division_durch_0():
+    # Turm geteilt durch 0 = nichts: es gibt kein Ergebnis.
+    zeile("division-durch-0.svg", [t_stapel(["rot", "gelb", "rot"]), t_geteilt(), t_zahl("0"), T_GLEICH, t_unmoeglich()])
+
+
 if __name__ == "__main__":
-    Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst])
+    Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0])

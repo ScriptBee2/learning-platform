@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <rect x="168.0" y="25.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="196.0" y="25.0" width="14" height="10" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="157.0" y="33.0" width="64" height="28" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="157.0" y="61.0" width="64" height="28" rx="4" fill="#fde2a0" stroke="#854d0e" stroke-width="2.5"/>
+  <rect x="157.0" y="89.0" width="64" height="28" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <text x="249.0" y="89.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.wort.geteilt"></text>
+  <text x="288.7" y="93.0" fill="#1e293b" font-size="50" font-weight="800" data-i18n="mathe.bild.division-durch-0.1"></text>
+  <g stroke="#1e293b" stroke-width="5" stroke-linecap="round"><line x1="319.0" y1="67" x2="347.0" y2="67"/><line x1="319.0" y1="83" x2="347.0" y2="83"/></g>
+  <g fill="none" stroke="#94a3b8" stroke-width="2.5"><rect x="390.0" y="57" width="10" height="8" rx="2" stroke-dasharray="3 3"/><rect x="408.0" y="57" width="10" height="8" rx="2" stroke-dasharray="3 3"/><rect x="382.0" y="64" width="44" height="24" rx="4" stroke-dasharray="4 4"/></g>
+  <circle cx="404.0" cy="75" r="36" fill="none" stroke="#b91c1c" stroke-width="6"/>
+  <line x1="379.0" y1="100" x2="429.0" y2="50" stroke="#b91c1c" stroke-width="6" stroke-linecap="round"/>
+</svg>
