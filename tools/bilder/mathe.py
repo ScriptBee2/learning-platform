@@ -147,5 +147,51 @@ def division_durch_0():
     zeile("division-durch-0.svg", [t_stapel(["rot", "gelb", "rot"]), t_geteilt(), t_zahl("0"), T_GLEICH, t_unmoeglich()])
 
 
+def turm_ab(x, unten, farbe, n):
+    """n Steine übereinander, Unterkante bei unten (für Zähler und Nenner eines Bruchs)."""
+    global MITTE
+    alt, MITTE = MITTE, unten - n * 14                       # stapel() setzt den Turm mittig auf MITTE
+    s = stapel(x, [farbe] * n)
+    MITTE = alt
+    return s
+
+
+def bruch(cx, strich, zaehler, nenner):
+    """Bruch aus Steinen: Zähler als Turm über dem Bruchstrich, Nenner darunter. zaehler/nenner = (Farbe, Anzahl)."""
+    s = f'  <line x1="{cx - 42}" y1="{strich}" x2="{cx + 42}" y2="{strich}" stroke="{TEXT}" stroke-width="5" stroke-linecap="round"/>\n'
+    s += turm_ab(cx - 32, strich - 12, *zaehler)
+    s += turm_ab(cx - 32, strich + 22 + nenner[1] * 28, *nenner)
+    return s
+
+
+def bogenpfeil(x1, x2, y, hoehe):
+    """Bogen von x1 nach x2 (hoehe > 0: nach oben gewölbt), Pfeilspitze bei x2."""
+    v = 1 if hoehe > 0 else -1
+    return (f'  <path d="M{x1} {y} Q{(x1 + x2) / 2} {y - 2 * hoehe} {x2} {y}" fill="none" stroke="{TEXT}" stroke-width="3.5" stroke-linecap="round"/>\n'
+            f'  <path d="M{x2 - 14} {y - v * 4} L{x2} {y} L{x2 - 4} {y - v * 14}" fill="none" stroke="{TEXT}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>\n')
+
+
+def mal_zahl(cx, grundlinie, t):
+    """„· 2“ als Beschriftung eines Pfeils, mittig auf cx."""
+    l, r, a, d = Z.tinte(t, 30, 800)
+    breite = 9 + 8 + l + r
+    x = cx - breite / 2
+    return (f'  <circle cx="{x + 4.5}" cy="{grundlinie - a / 2}" r="4.5" fill="{TEXT}"/>\n'
+            + text(x + 17 + l, grundlinie, t, TEXT, 30, 800))
+
+
+def erweitern():
+    # Bruch aus Steinen: rot (Zähler) auf gelb (Nenner). Erweitern mit 2 wie im Schulheft: Bogenpfeil oben am Zähler,
+    # unten am Nenner, beide · 2. Rechts doppelt so viele Steine, aber dasselbe Verhältnis Rot zu Gelb.
+    strich, luecke = 135, 56
+    links = 300 - (84 + luecke + 32 + luecke + 84) / 2 + 42
+    rechts = links + 84 + 2 * luecke + 32
+    b = bruch(links, strich, ("rot", 1), ("gelb", 1)) + bruch(rechts, strich, ("rot", 2), ("gelb", 2))
+    b += f'  <g stroke="{TEXT}" stroke-width="5" stroke-linecap="round"><line x1="{300 - 15}" y1="{strich - 8}" x2="{300 + 15}" y2="{strich - 8}"/><line x1="{300 - 15}" y1="{strich + 8}" x2="{300 + 15}" y2="{strich + 8}"/></g>\n'
+    b += bogenpfeil(links + 42, rechts - 42, strich - 62, 32) + mal_zahl(300, strich - 106, "2")
+    b += bogenpfeil(links + 42, rechts - 42, strich + 72, -32) + mal_zahl(300, strich + 136, "2")
+    Z.svg("erweitern.svg", 600, 270, b)
+
+
 if __name__ == "__main__":
-    Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0])
+    Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0, erweitern])

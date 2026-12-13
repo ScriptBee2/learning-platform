@@ -294,6 +294,8 @@ Begriffe werden beim ersten Auftreten erklärt (Basis, Exponent, Wurzelexponent,
 
 **Kurze Rückseite (Physik, Chemie, Mathe Grundlagen):** oben ein **Bild**, das den Grund zeigt (statt „Warum?“ als Text), dann Merksatz und Beispiel. Bilder: viewBox etwa 480 × 155, Schrift 22–24 (auf der Karte 110 px hoch, also gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte. Jedes Bild gibt es nur einmal: Jeder Text im SVG ist leer und trägt `data-i18n="<fach>.bild.<bild>.<n>"` (Wörter: `<fach>.bild.wort.<name>`, im Skript über `Z.wort(…)`), die Texte stehen nur in `i18n/<sprache>.json` (siehe 10a). Chemie- und Mathe-Bilder zeichnen `python3 tools/bilder/chemie.py` bzw. `mathe.py` mit dem gemeinsamen Werkzeugkasten `tools/bilder/zeichnen.py` (Palette mit fester Bedeutung, nie von Hand ändern): Schrift der Seite („Lern Sans“), Symbole mittig nach ihrer echten Tinte (Buchstaben auf der Höhe der Großbuchstaben, damit „Mg“ und „Na“ auf einer Linie stehen), Elektronenpunkte immer mit demselben Abstand zum Buchstabenrand (`PUNKT_ABSTAND`). Die Tinte misst `tools/bilder/schrift.mjs` im Browser.
 
+**Grundsatz für alle SVG-Bilder: Abstände konsistent.** Zwischen Teilen, die nebeneinander stehen (Zeichen, Symbole, Figuren), liegt überall derselbe Abstand. Er wird im Bild-Skript berechnet, nicht von Hand geschätzt (Beispiel: `zeile()` und `LUECKE` in `tools/bilder/mathe.py`). Was gewölbt oder schmal ist (Klammer, Doppelpunkt), wird so gesetzt, dass der Abstand gleich **wirkt**. Mehrere Zeilen stehen genau untereinander. Vor dem Abgeben im Browser nachsehen, in jeder Sprache.
+
 Ausnahme: Die Sprechblase des Tipp-Hamsters zeigt reinen Text. Dort sind Unicode-Zeichen erlaubt (`(a − b)²`).
 
 ## 8. Chemie-Notation

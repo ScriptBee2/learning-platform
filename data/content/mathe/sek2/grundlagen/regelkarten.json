@@ -55,23 +55,12 @@
         {
           "label": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.titel",
           "card": "\\frac{a}{b} = \\frac{a \\cdot k}{b \\cdot k}",
-          "title": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.ueberschrift",
-          "formula": "\\frac{a}{b} = \\frac{a \\cdot k}{b \\cdot k}",
-          "condition": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.bedingung",
-          "inWords": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.in-worten",
-          "why": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.warum",
+          "bild": "assets/bilder/mathe/erweitern.svg",
+          "merksatz": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.merksatz",
           "examples": [
             {
               "tex": "\\frac{3}{4} = \\frac{3 \\cdot 5}{4 \\cdot 5} = \\frac{15}{20}",
               "note": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.beispiel-1.notiz"
-            },
-            {
-              "tex": "\\frac{12}{18} = \\frac{12 \\div 6}{18 \\div 6} = \\frac{2}{3}",
-              "note": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.beispiel-2.notiz"
-            },
-            {
-              "tex": "\\frac{12}{18} = \\frac{6}{9} = \\frac{2}{3}",
-              "note": "i18n:mathe.grundlagen.lochkarte.erweitern-und-kuerzen.beispiel-3.notiz"
             }
           ]
         },
