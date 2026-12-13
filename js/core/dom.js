@@ -21,6 +21,31 @@ export function setAccent(element, color) {
   element.style.setProperty("--accent-text", "var(--" + name + "-text)");
 }
 
+// Echter modaler Dialog: solange overlay offen ist, ist alles andere auf der Seite inert (kein Tab-Fokus, kein
+// Screenreader). Beim Schließen wieder frei, der Fokus kehrt zum Auslöser zurück. Gibt { oeffnen, schliessen } zurück.
+export function modal(overlay) {
+  let ausloeser = null;
+  let inert = [];
+  return {
+    oeffnen(fokus) {
+      if (!overlay.hidden) return;
+      ausloeser = document.activeElement;
+      inert = [...document.body.children].filter(node => node !== overlay && !node.inert);
+      inert.forEach(node => { node.inert = true; });
+      overlay.hidden = false;
+      fokus?.focus();
+    },
+    schliessen() {
+      if (overlay.hidden) return;
+      overlay.hidden = true;
+      inert.forEach(node => { node.inert = false; });
+      inert = [];
+      if (ausloeser?.isConnected) ausloeser.focus();
+      ausloeser = null;
+    }
+  };
+}
+
 export function closeOnBackdrop(overlay, close) {
   overlay.addEventListener("click", event => {
     if (event.target === overlay) close();

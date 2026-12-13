@@ -7,12 +7,14 @@ import { planBond, bondType, createBondFilm, isMain } from "./bindung.js";
 import { HANDY } from "../core/handy.js";
 import { ICONS } from "../core/panel.js";
 import { baueLeiste } from "../page/leiste.js";
+import { modal } from "../core/dom.js";
 
 async function startPeriodensystem({ session, modul, content, texts }) {
   const names = await loadElementNames(session.lang);
   const table = document.getElementById("ptable");
   const overlay = document.getElementById("overlay");
   const closeBtn = document.getElementById("closeBtn");
+  const elementBlatt = modal(overlay);   // Periodensystem dahinter inert, Fokus zurück auf das Element
 
   const AXIS_ROWS = 2, AXIS_COLUMNS = 1;
   const F_BLOCK_FIRST_COLUMN = 4;
@@ -228,10 +230,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
         : "<small>" + next.z + "</small><b>" + next.sym + "</b>" + CHEVRON;
     });
 
-    if (overlay.hidden) {
-      overlay.hidden = false;
-      closeBtn.focus();
-    }
+    elementBlatt.oeffnen(closeBtn);
   }
 
   function stepDetail(d) {
@@ -247,7 +246,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   });
 
   function closeDetail() {
-    overlay.hidden = true;
+    elementBlatt.schliessen();
   }
 
   const ELEMENT_CELLS = [];
