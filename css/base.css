@@ -27,6 +27,7 @@
   --sp-8: 32px;
   --sp-10: 40px;
   --sp-12: 48px;
+  --sp-16: 64px;
 
   /* Schrift */
   --font: "Lern Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
@@ -419,7 +420,6 @@ strong { color: var(--text-strong); font-weight: 700; }
   box-shadow: var(--shadow-lg);
   animation: pop 0.18s ease;
 }
-.dialog--sm { --fenster-breite: 420px; }   /* Klasse entsteht im JS: createLernkarten(…, { size: "sm" }) im Periodensystem */
 .dialog--lg { --fenster-breite: 680px; }
 
 @keyframes pop {
@@ -427,8 +427,8 @@ strong { color: var(--text-strong); font-weight: 700; }
   to   { transform: none; opacity: 1; }
 }
 
-/* Lernkarte: farbiger Titel und Inhalt */
-.bigcard { display: flex; flex-direction: column; overflow: hidden; }
+/* Lern- und Lochkarte: farbiger Titel und Inhalt. Feste Höhe am Desktop (Handy: ganzer Schirm, siehe unten) */
+.bigcard { display: flex; flex-direction: column; overflow: hidden; height: calc(100vh - 2 * var(--sp-16)); }
 .bigcard__title {
   padding: var(--sp-5) calc(var(--sp-6) + 36px) var(--sp-5) var(--sp-6);
   background: var(--accent);

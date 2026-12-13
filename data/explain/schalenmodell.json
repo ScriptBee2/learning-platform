@@ -1,0 +1,38 @@
+{
+  "title": "i18n:chemie.erklaerung.schalenmodell.titel",
+  "short": "i18n:chemie.erklaerung.schalenmodell.kurz",
+  "subtitle": "i18n:chemie.erklaerung.schalenmodell.untertitel",
+  "scenes": [
+    {
+      "title": "i18n:chemie.erklaerung.schalenmodell.szene-1.ueberschrift",
+      "text": "i18n:chemie.erklaerung.schalenmodell.szene-1.text"
+    },
+    {
+      "title": "i18n:chemie.erklaerung.schalenmodell.szene-2.ueberschrift",
+      "text": "i18n:chemie.erklaerung.schalenmodell.szene-2.text"
+    },
+    {
+      "title": "i18n:chemie.erklaerung.schalenmodell.szene-3.ueberschrift",
+      "text": "i18n:chemie.erklaerung.schalenmodell.szene-3.text"
+    },
+    {
+      "title": "i18n:chemie.erklaerung.schalenmodell.szene-4.ueberschrift",
+      "text": "i18n:chemie.erklaerung.schalenmodell.szene-4.text"
+    },
+    {
+      "title": "i18n:chemie.erklaerung.schalenmodell.szene-5.ueberschrift",
+      "text": "i18n:chemie.erklaerung.schalenmodell.szene-5.text"
+    },
+    {
+      "title": "i18n:chemie.erklaerung.schalenmodell.szene-6.ueberschrift",
+      "text": "i18n:chemie.erklaerung.schalenmodell.szene-6.text"
+    }
+  ],
+  "labels": {
+    "atomicNumber": "i18n:chemie.erklaerung.schalenmodell.beschriftung.atomicNumber",
+    "electrons": "i18n:chemie.erklaerung.schalenmodell.beschriftung.electrons",
+    "shellFull": "i18n:chemie.erklaerung.schalenmodell.beschriftung.shellFull",
+    "periodShells": "i18n:chemie.erklaerung.schalenmodell.beschriftung.periodShells",
+    "mainGroupOuter": "i18n:chemie.erklaerung.schalenmodell.beschriftung.mainGroupOuter"
+  }
+}

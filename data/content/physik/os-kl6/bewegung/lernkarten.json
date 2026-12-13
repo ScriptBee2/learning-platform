@@ -1,0 +1,34 @@
+{
+  "cards": [
+    {
+      "front": "i18n:physik.bewegung.lernkarte.bewegungen.titel",
+      "section": "bewegungen",
+      "items": []
+    },
+    {
+      "front": "i18n:physik.bewegung.lernkarte.geschwindigkeit.titel",
+      "section": "geschwindigkeit",
+      "items": []
+    },
+    {
+      "front": "i18n:physik.bewegung.lernkarte.strecke-berechnen.titel",
+      "section": "strecke",
+      "items": []
+    },
+    {
+      "front": "i18n:physik.bewegung.lernkarte.zeit-tempo.titel",
+      "section": "zeit-geschwindigkeit",
+      "items": []
+    },
+    {
+      "front": "i18n:physik.bewegung.lernkarte.diagramme.titel",
+      "section": "diagramme",
+      "items": []
+    },
+    {
+      "front": "i18n:physik.bewegung.lernkarte.typische-fehler.titel",
+      "section": "fehler",
+      "items": []
+    }
+  ]
+}

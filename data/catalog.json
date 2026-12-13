@@ -1,40 +1,48 @@
 {
-  "sprachen": ["de", "en"],
+  "sprachen": [
+    "de",
+    "en"
+  ],
   "standardSprache": "de",
-  "start": { "sprachen": ["de", "en"] },
+  "start": {
+    "sprachen": [
+      "de",
+      "en"
+    ]
+  },
   "faecher": [
     {
       "id": "mathe",
-      "titel": { "de": "Mathe", "en": "Maths" },
-      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
+      "titel": "i18n:mathe.fach.titel",
+      "text": "i18n:mathe.fach.text",
       "accent": "mathe",
       "icon": "assets/icons/mathe.svg"
     },
     {
       "id": "chemie",
-      "titel": { "de": "Chemie", "en": "Chemistry" },
-      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
+      "titel": "i18n:chemie.fach.titel",
+      "text": "i18n:chemie.fach.text",
       "accent": "chemie",
       "icon": "assets/icons/chemie.svg"
     },
     {
       "id": "deutsch",
-      "titel": { "de": "Deutsch", "en": "German" },
-      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
+      "titel": "i18n:deutsch.fach.titel",
+      "text": "i18n:deutsch.fach.text",
       "accent": "deutsch",
       "icon": "assets/icons/deutsch.svg"
     },
     {
       "id": "englisch",
-      "titel": { "de": "Englisch", "en": "English" },
-      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
+      "titel": "i18n:englisch.fach.titel",
+      "text": "i18n:englisch.fach.text",
       "accent": "englisch",
       "icon": "assets/icons/englisch.svg"
     },
     {
       "id": "physik",
-      "titel": { "de": "Physik", "en": "Physics" },
-      "text": { "de": "Regeln, Lernkarten & Übungen", "en": "Rules, flashcards & exercises" },
+      "titel": "i18n:physik.fach.titel",
+      "text": "i18n:physik.fach.text",
       "accent": "physik",
       "icon": "assets/icons/physik.svg"
     }
@@ -42,141 +50,291 @@
   "module": [
     {
       "id": "mathe-sek2-grundlagen",
-      "fach": "mathe", "stufe": "sek2", "thema": "grundlagen",
-      "titel": { "de": "Grundlagen", "en": "Basics" },
-      "seitentitel": { "de": "Mathematik Grundlagen", "en": "Mathematics Basics" },
-      "text": { "de": "Rechenregeln, Brüche, Potenzen, Wurzeln & binomische Formeln", "en": "Arithmetic rules, fractions, powers, roots & binomial formulas" },
+      "fach": "mathe",
+      "stufe": "sek2",
+      "thema": "grundlagen",
+      "titel": "i18n:mathe.grundlagen.modul.titel",
+      "seitentitel": "i18n:mathe.grundlagen.modul.seitentitel",
+      "text": "i18n:mathe.grundlagen.modul.text",
       "accent": "green",
       "icon": "assets/icons/mathe-grundlagen.svg",
       "draft": false,
-      "sprachen": ["de", "en"],
-      "typen": [
-        { "typ": "regelkarten", "slot": "main" },
-        { "typ": "lernkarten", "slot": "aside" },
-        { "typ": "uebungen", "slot": "aside" },
-        { "typ": "quiz", "slot": "aside" },
-        { "typ": "tipps" }
+      "sprachen": [
+        "de",
+        "en"
       ],
-      "explain": ["binomische-formeln"]
+      "typen": [
+        {
+          "typ": "regelkarten",
+          "slot": "main"
+        },
+        {
+          "typ": "lernkarten",
+          "slot": "aside"
+        },
+        {
+          "typ": "uebungen",
+          "slot": "aside"
+        },
+        {
+          "typ": "quiz",
+          "slot": "aside"
+        },
+        {
+          "typ": "tipps"
+        }
+      ],
+      "explain": [
+        "binomische-formeln"
+      ]
     },
     {
       "id": "mathe-sek2-termumformung",
-      "fach": "mathe", "stufe": "sek2", "thema": "termumformung",
-      "titel": { "de": "Termumformung", "en": "Algebraic manipulation" },
-      "seitentitel": { "de": "Mathematik Termumformung", "en": "Mathematics Algebraic manipulation" },
-      "text": { "de": "Ausklammern, Ausmultiplizieren, Faktorisieren, Bruchterme & Wurzeln", "en": "Factoring out, expanding, factorising, rational expressions & roots" },
+      "fach": "mathe",
+      "stufe": "sek2",
+      "thema": "termumformung",
+      "titel": "i18n:mathe.termumformung.modul.titel",
+      "seitentitel": "i18n:mathe.termumformung.modul.seitentitel",
+      "text": "i18n:mathe.termumformung.modul.text",
       "accent": "amber",
       "icon": "assets/icons/mathe-termumformung.svg",
       "draft": false,
-      "sprachen": ["de", "en"],
-      "typen": [
-        { "typ": "regelkarten", "slot": "main" },
-        { "typ": "lernkarten", "slot": "aside" },
-        { "typ": "uebungen", "slot": "aside" },
-        { "typ": "quiz", "slot": "aside" },
-        { "typ": "tipps" }
+      "sprachen": [
+        "de",
+        "en"
       ],
-      "explain": ["formel-umstellen"]
+      "typen": [
+        {
+          "typ": "regelkarten",
+          "slot": "main"
+        },
+        {
+          "typ": "lernkarten",
+          "slot": "aside"
+        },
+        {
+          "typ": "uebungen",
+          "slot": "aside"
+        },
+        {
+          "typ": "quiz",
+          "slot": "aside"
+        },
+        {
+          "typ": "tipps"
+        }
+      ],
+      "explain": [
+        "formel-umstellen"
+      ]
     },
     {
       "id": "chemie-sek2-periodensystem",
-      "fach": "chemie", "stufe": "sek2", "thema": "periodensystem",
-      "titel": { "de": "Periodensystem", "en": "Periodic table" },
-      "text": { "de": "Elemente, Lewis-Formeln & Oktettregel", "en": "Elements, Lewis structures & octet rule" },
+      "fach": "chemie",
+      "stufe": "sek2",
+      "thema": "periodensystem",
+      "titel": "i18n:chemie.periodensystem.modul.titel",
+      "text": "i18n:chemie.periodensystem.modul.text",
       "accent": "green",
       "icon": "assets/icons/chemie-periodensystem.svg",
       "draft": false,
-      "sprachen": ["de", "en"],
-      "typen": [
-        { "typ": "custom", "href": "html/periodensystem.html", "inhalte": ["texte", "quiz", "tipps"] }
+      "sprachen": [
+        "de",
+        "en"
       ],
-      "explain": ["schalenmodell", "perioden", "lewis", "oktettregel"]
+      "typen": [
+        {
+          "typ": "custom",
+          "href": "html/periodensystem.html",
+          "inhalte": [
+            "texte",
+            "quiz",
+            "tipps"
+          ]
+        }
+      ],
+      "explain": [
+        "schalenmodell",
+        "perioden",
+        "lewis",
+        "oktettregel"
+      ]
     },
     {
       "id": "chemie-sek2-bindungsarten",
-      "fach": "chemie", "stufe": "sek2", "thema": "bindungsarten",
-      "titel": { "de": "Bindungsarten", "en": "Types of bonds" },
-      "seitentitel": { "de": "Chemie Bindungsarten", "en": "Chemistry Types of bonds" },
-      "text": { "de": "Ionen-, Atom- & Metallbindung im Vergleich", "en": "Ionic, covalent & metallic bonds compared" },
+      "fach": "chemie",
+      "stufe": "sek2",
+      "thema": "bindungsarten",
+      "titel": "i18n:chemie.bindungsarten.modul.titel",
+      "seitentitel": "i18n:chemie.bindungsarten.modul.seitentitel",
+      "text": "i18n:chemie.bindungsarten.modul.text",
       "accent": "indigo",
       "icon": "assets/icons/chemie-bindungsarten.svg",
       "draft": false,
-      "sprachen": ["de", "en"],
-      "typen": [
-        { "typ": "regelkarten", "slot": "main" },
-        { "typ": "lernkarten", "slot": "aside" },
-        { "typ": "quiz", "slot": "aside" },
-        { "typ": "tipps" }
+      "sprachen": [
+        "de",
+        "en"
       ],
-      "explain": ["oktettregel"]
+      "typen": [
+        {
+          "typ": "regelkarten",
+          "slot": "main"
+        },
+        {
+          "typ": "lernkarten",
+          "slot": "aside"
+        },
+        {
+          "typ": "quiz",
+          "slot": "aside"
+        },
+        {
+          "typ": "tipps"
+        }
+      ],
+      "explain": [
+        "oktettregel"
+      ]
     },
     {
       "id": "deutsch-os-kl5-grundlagen",
-      "fach": "deutsch", "stufe": "os-kl5", "thema": "grundlagen",
-      "titel": { "de": "Grundlagen", "en": "Basics" },
-      "seitentitel": { "de": "Deutsch Grundlagen", "en": "German Basics" },
-      "text": { "de": "Wortarten – und mehr Grundlagen für die Oberschule, Klasse 5", "en": "Parts of speech and more basics for secondary school, year 5" },
+      "fach": "deutsch",
+      "stufe": "os-kl5",
+      "thema": "grundlagen",
+      "titel": "i18n:deutsch.grundlagen.modul.titel",
+      "seitentitel": "i18n:deutsch.grundlagen.modul.seitentitel",
+      "text": "i18n:deutsch.grundlagen.modul.text",
       "accent": "red",
       "icon": "assets/icons/deutsch.svg",
       "draft": false,
-      "sprachen": ["de"],
+      "sprachen": [
+        "de"
+      ],
       "typen": [
-        { "typ": "regelkarten", "slot": "main" },
-        { "typ": "uebungen", "slot": "aside" },
-        { "typ": "quiz", "slot": "aside" },
-        { "typ": "spiele", "slot": "aside" },
-        { "typ": "tipps" }
+        {
+          "typ": "regelkarten",
+          "slot": "main"
+        },
+        {
+          "typ": "uebungen",
+          "slot": "aside"
+        },
+        {
+          "typ": "quiz",
+          "slot": "aside"
+        },
+        {
+          "typ": "spiele",
+          "slot": "aside"
+        },
+        {
+          "typ": "tipps"
+        }
       ],
       "explain": []
     },
     {
       "id": "englisch-os-kl5-grundlagen",
-      "fach": "englisch", "stufe": "os-kl5", "thema": "grundlagen",
-      "titel": { "de": "Grundlagen", "en": "Basics" },
-      "text": { "de": "Grundlagen Englisch für die Oberschule, Klasse 5", "en": "English basics for secondary school, year 5" },
+      "fach": "englisch",
+      "stufe": "os-kl5",
+      "thema": "grundlagen",
+      "titel": "i18n:englisch.grundlagen.modul.titel",
+      "text": "i18n:englisch.grundlagen.modul.text",
       "accent": "blue",
       "icon": "assets/icons/englisch.svg",
       "draft": true,
-      "sprachen": ["de"],
+      "sprachen": [
+        "de"
+      ],
       "typen": [
-        { "typ": "regelkarten", "slot": "main" },
-        { "typ": "lernkarten", "slot": "aside" },
-        { "typ": "uebungen", "slot": "aside" },
-        { "typ": "tipps" }
+        {
+          "typ": "regelkarten",
+          "slot": "main"
+        },
+        {
+          "typ": "lernkarten",
+          "slot": "aside"
+        },
+        {
+          "typ": "uebungen",
+          "slot": "aside"
+        },
+        {
+          "typ": "tipps"
+        }
       ],
       "explain": []
     },
     {
       "id": "physik-os-kl6-grundlagen",
-      "fach": "physik", "stufe": "os-kl6", "thema": "grundlagen",
-      "titel": { "de": "Grundlagen", "en": "Basics" },
-      "seitentitel": { "de": "Physik Grundlagen", "en": "Physics Basics" },
-      "text": { "de": "Alles auf einen Blick: Licht, Bewegung, Dichte, Temperatur & Strom", "en": "Everything at a glance: light, motion, density, temperature & electricity" },
+      "fach": "physik",
+      "stufe": "os-kl6",
+      "thema": "grundlagen",
+      "titel": "i18n:physik.grundlagen.modul.titel",
+      "seitentitel": "i18n:physik.grundlagen.modul.seitentitel",
+      "text": "i18n:physik.grundlagen.modul.text",
       "accent": "purple",
       "icon": "assets/icons/physik.svg",
-      "sprachen": ["de"],
-      "typen": [
-        { "typ": "regelkarten", "slot": "main" },
-        { "typ": "lernkarten", "slot": "aside" },
-        { "typ": "quiz", "slot": "aside" },
-        { "typ": "spiele", "slot": "aside" },
-        { "typ": "tipps" }
+      "sprachen": [
+        "de"
       ],
-      "explain": ["licht-schatten", "licht-spiegel", "licht-brechung", "licht-linse", "geschwindigkeit", "dichte", "teilchen", "stromkreis"]
+      "typen": [
+        {
+          "typ": "regelkarten",
+          "slot": "main"
+        },
+        {
+          "typ": "lernkarten",
+          "slot": "aside"
+        },
+        {
+          "typ": "quiz",
+          "slot": "aside"
+        },
+        {
+          "typ": "spiele",
+          "slot": "aside"
+        },
+        {
+          "typ": "tipps"
+        }
+      ],
+      "explain": [
+        "licht-schatten",
+        "licht-spiegel",
+        "licht-brechung",
+        "licht-linse",
+        "geschwindigkeit",
+        "dichte",
+        "teilchen",
+        "stromkreis"
+      ]
     },
     {
       "id": "physik-os-kl6-bewegung",
-      "fach": "physik", "stufe": "os-kl6", "thema": "bewegung",
-      "titel": { "de": "Bewegung", "en": "Motion" },
-      "seitentitel": { "de": "Physik Bewegung", "en": "Physics Motion" },
-      "text": { "de": "Geschwindigkeit, Strecke & Zeit berechnen, Diagramme", "en": "Speed, calculating distance & time, graphs" },
+      "fach": "physik",
+      "stufe": "os-kl6",
+      "thema": "bewegung",
+      "titel": "i18n:physik.bewegung.modul.titel",
+      "seitentitel": "i18n:physik.bewegung.modul.seitentitel",
+      "text": "i18n:physik.bewegung.modul.text",
       "accent": "blue",
       "icon": "assets/icons/physik-bewegung.svg",
-      "sprachen": ["de"],
+      "sprachen": [
+        "de"
+      ],
       "typen": [
-        { "typ": "regelkarten", "slot": "main" },
-        { "typ": "lernkarten", "slot": "aside" },
-        { "typ": "tipps" }
+        {
+          "typ": "regelkarten",
+          "slot": "main"
+        },
+        {
+          "typ": "lernkarten",
+          "slot": "aside"
+        },
+        {
+          "typ": "tipps"
+        }
       ],
       "explain": []
     }

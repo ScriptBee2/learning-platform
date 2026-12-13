@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { resolveLanguage, localized, createTranslator } from "../../js/core/i18n.js";
+import { resolveLanguage, resolveTexts, createTranslator } from "../../js/core/i18n.js";
 
 const supported = ["de", "en"];
 
@@ -17,10 +17,16 @@ test("without a usable language the fallback is used", () => {
   assert.equal(resolveLanguage({ requested: "fr", preferred: undefined, supported, fallback: "de" }), "de");
 });
 
-test("localized values pick the language, fall back, or pass plain strings through", () => {
-  assert.equal(localized({ de: "Mathe", en: "Maths" }, "en", "de"), "Maths");
-  assert.equal(localized({ de: "Mathe" }, "en", "de"), "Mathe");
-  assert.equal(localized("Mathe", "en", "de"), "Mathe");
+test("data values i18n:<key> are replaced by their text, everything else stays", () => {
+  const t = createTranslator({ "mathe.fach.titel": "Maths" }, { "mathe.fach.titel": "Mathe", "mathe.x.merksatz": "Deutsch {n}" });
+  const data = { titel: "i18n:mathe.fach.titel", liste: ["i18n:mathe.x.merksatz", "3 + 4"], zahl: 2, tex: "\\frac{1}{2}" };
+  assert.deepEqual(resolveTexts(data, t), { titel: "Maths", liste: ["Deutsch {n}", "3 + 4"], zahl: 2, tex: "\\frac{1}{2}" });
+});
+
+test("texts from data keep their braces: placeholders and TeX are filled later, not on loading", () => {
+  const t = createTranslator({ "k": "$\\frac{1}{2}$ und {n}" });
+  assert.equal(t.roh("k"), "$\\frac{1}{2}$ und {n}");
+  assert.equal(resolveTexts("i18n:k", t), "$\\frac{1}{2}$ und {n}");
 });
 
 test("the translator fills parameters and falls back to the default language", () => {

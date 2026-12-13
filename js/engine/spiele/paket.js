@@ -26,7 +26,7 @@ export function ladePaket(ordner, id) {
   });
 }
 
-// Klont ein Template (<template data-vorlage="name">) und übersetzt seine data-t-Texte
+// Klont ein Template (<template data-vorlage="name">) und übersetzt seine data-i18n-Texte
 export function vorlage(vorlagen, name, t) {
   const node = vorlagen.querySelector('template[data-vorlage="' + name + '"]').content.cloneNode(true);
   translateDom(node, t);

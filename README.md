@@ -23,7 +23,7 @@ Live: https://scriptbee2.github.io/learning-platform/?&lt;student-id&gt;
 
 - `data/catalog.json` lists every subject and module and which content types (rule cards, flashcards, exercises, games, tips) each module has.
 - `profiles/<id>.json` lists the modules one student sees, their language and their mascot's name. The profile `"*"` is the teacher view and also shows drafts.
-- Content lives as JSON in `data/content/<subject>/<level>/<topic>/<type>.<lang>.json`; interface texts in `data/i18n/<lang>.json` (German and English).
+- Content lives as language-neutral JSON in `data/content/<subject>/<level>/<topic>/<type>.json`. **Every text of the site** (interface, content, explanations, picture labels) lives once per language in `i18n/de.json` and `i18n/en.json`; data files and SVGs only hold keys like `"i18n:mathe.grundlagen.lochkarte.punkt-vor-strich.merksatz"`.
 - `html/page.html` renders hubs and topics from the catalog with small engine modules in `js/engine/`. The two chemistry pages are bespoke and sit behind the same profile check.
 
 Details: [`docs/architektur.md`](docs/architektur.md). Design and writing rules: [`DESIGN.md`](DESIGN.md).
@@ -67,4 +67,4 @@ npm run new-profile -- --module mathe-sek2-grundlagen,chemie-sek2-bindungsarten 
 - **New rule card, flashcard, exercise or tip** → edit the JSON file of the module in `data/content/`. Schemas: `docs/architektur.md`.
 - **New game** → a package folder `spiele/<id>/` with `<id>.html` (templates), `<id>.css` and `<id>.js`, registered in `GAMES` in `js/engine/spiele.js`. The package loads its own HTML and CSS. Details: `docs/architektur.md`.
 - **New topic** → add a module to `data/catalog.json` (start with `"draft": true`), add its content files, run `npm test`, check it with the teacher profile, then remove `draft` and add it to student profiles. A draft may still lack content files, and it may already be in a student profile: students only see it once `draft` is gone.
-- **New language** → add it to `sprachen` in the catalog, add `data/i18n/<lang>.json` with every key, then add a translation next to every `*.de.json` file (content, `data/explain/`, `data/chemie/`). `npm test` checks that each translation has the same structure as the German file.
+- **New language** → add it to `sprachen` in the catalog, copy `i18n/de.json` to `i18n/<lang>.json` and translate that one file. No other file needs a copy. `npm test` checks that every key exists and placeholders match.

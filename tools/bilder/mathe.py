@@ -1,5 +1,5 @@
 # Zeichnet die Bilder der Mathe-Lochkarten (kurze Rückseite: Bild → Merksatz → Beispiele → Fehler):
-# assets/bilder/mathe/*.svg und die Texte mathe.<bild>.<n> in data/bilder/<sprache>.json.
+# assets/bilder/mathe/*.svg, Texte mathe.bild.<bild>.<n> in i18n/<sprache>.json.
 # Aufruf: python3 tools/bilder/mathe.py   (Regeln und Werkzeuge: tools/bilder/zeichnen.py)
 import zeichnen as Z
 from zeichnen import text, zeichen, TEXT, ROSE, BLUE, BLUE_HELL, OK, ORANGE_T

@@ -1,7 +1,7 @@
 // Feste HTML-Gerüste der Bausteine (Panel, Startschirm, Quiz, Übungen, Regelkarten) liegen als <template> in
 // html/vorlagen/<datei>.html. Die Seite lädt sie einmal vor dem Aufbau (ladeVorlagen); danach klont vorlage() sie
 // ohne Warten. JS füllt nur noch Inhalte ein (textContent; innerHTML nur für Inhalte mit HTML/KaTeX aus den Daten).
-// Texte: data-t / data-t-attr wie auf den festen Seiten (translateDom).
+// Texte: data-i18n / data-i18n-attr wie auf den festen Seiten (translateDom).
 import { siteUrl } from "./site.js";
 import { translateDom } from "./dom.js";
 

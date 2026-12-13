@@ -1,6 +1,6 @@
 import { appendHtml } from "../core/dom.js";
-import { siteUrl, fetchJson } from "../core/site.js";
-import { createTranslator } from "../core/i18n.js";
+import { siteUrl } from "../core/site.js";
+import { createTranslator, loadResolved } from "../core/i18n.js";
 import { HANDY } from "../core/handy.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
@@ -236,7 +236,7 @@ export async function loadExplanations(names, lang) {
   await Promise.all(names.map(async name => {
     const [, texts] = await Promise.all([
       import(siteUrl(`js/explain/${name}.js`).href),
-      fetchJson(`data/explain/${name}.${lang}.json`)
+      loadResolved(`data/explain/${name}.json`, lang)
     ]);
     addTexts(name, texts, await explanations[name].prepare?.(lang));
   }));

@@ -1,0 +1,42 @@
+{
+  "title": "i18n:physik.erklaerung.geschwindigkeit.titel",
+  "short": "i18n:physik.erklaerung.geschwindigkeit.kurz",
+  "subtitle": "i18n:physik.erklaerung.geschwindigkeit.untertitel",
+  "scenes": [
+    {
+      "title": "i18n:physik.erklaerung.geschwindigkeit.szene-1.ueberschrift",
+      "text": "i18n:physik.erklaerung.geschwindigkeit.szene-1.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.geschwindigkeit.szene-2.ueberschrift",
+      "text": "i18n:physik.erklaerung.geschwindigkeit.szene-2.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.geschwindigkeit.szene-3.ueberschrift",
+      "text": "i18n:physik.erklaerung.geschwindigkeit.szene-3.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.geschwindigkeit.szene-4.ueberschrift",
+      "text": "i18n:physik.erklaerung.geschwindigkeit.szene-4.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.geschwindigkeit.szene-5.ueberschrift",
+      "text": "i18n:physik.erklaerung.geschwindigkeit.szene-5.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.geschwindigkeit.szene-6.ueberschrift",
+      "text": "i18n:physik.erklaerung.geschwindigkeit.szene-6.text"
+    }
+  ],
+  "labels": {
+    "a": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.a",
+    "b": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.b",
+    "km": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.km",
+    "kmh": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.kmh",
+    "h": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.h",
+    "min": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.min",
+    "car": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.car",
+    "bus": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.bus",
+    "pause": "i18n:physik.erklaerung.geschwindigkeit.beschriftung.pause"
+  }
+}

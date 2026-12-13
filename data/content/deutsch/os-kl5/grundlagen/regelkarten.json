@@ -1,0 +1,378 @@
+{
+  "sections": [
+    {
+      "id": "wortarten",
+      "title": "i18n:deutsch.grundlagen.lochkarte.kapitel-wortarten.ueberschrift",
+      "accent": "blue",
+      "text": true,
+      "rules": [
+        {
+          "art": "nomen",
+          "label": "i18n:deutsch.grundlagen.lochkarte.nomen.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.nomen.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.nomen.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.nomen.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.nomen.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.nomen.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.nomen.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.nomen.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.nomen.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.nomen.beispiel-3.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.nomen.beispiel-4.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.nomen.beispiel-4.notiz"
+            }
+          ]
+        },
+        {
+          "art": "verb",
+          "label": "i18n:deutsch.grundlagen.lochkarte.verb.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.verb.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.verb.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.verb.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.verb.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.verb.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.verb.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.verb.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.verb.beispiel-3.wort",
+              "note": ""
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.verb.beispiel-4.wort",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "art": "adj",
+          "label": "i18n:deutsch.grundlagen.lochkarte.adjektiv.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.adjektiv.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.adjektiv.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.adjektiv.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.adjektiv.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.adjektiv.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.adjektiv.beispiel-2.wort",
+              "note": ""
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.adjektiv.beispiel-3.wort",
+              "note": ""
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.adjektiv.beispiel-4.wort",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "art": "artikel",
+          "label": "i18n:deutsch.grundlagen.lochkarte.artikel.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.artikel.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.artikel.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.artikel.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.artikel.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.artikel.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.artikel.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.artikel.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.artikel.beispiel-3.wort",
+              "note": ""
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.artikel.beispiel-4.wort",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "art": "pron",
+          "label": "i18n:deutsch.grundlagen.lochkarte.pronomen.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.pronomen.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.pronomen.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.pronomen.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.pronomen.beispiel-1.wort",
+              "note": ""
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.pronomen.beispiel-2.wort",
+              "note": ""
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.pronomen.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.pronomen.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "art": "prep",
+          "label": "i18n:deutsch.grundlagen.lochkarte.praeposition.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.praeposition.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.praeposition.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.praeposition.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.praeposition.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.praeposition.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.praeposition.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.praeposition.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.praeposition.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.praeposition.beispiel-3.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.praeposition.beispiel-4.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.praeposition.beispiel-4.notiz"
+            }
+          ]
+        },
+        {
+          "art": "adverb",
+          "label": "i18n:deutsch.grundlagen.lochkarte.adverb.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.adverb.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.adverb.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.adverb.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.adverb.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.adverb.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.adverb.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.adverb.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.adverb.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.adverb.beispiel-3.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.adverb.beispiel-4.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.adverb.beispiel-4.notiz"
+            }
+          ]
+        },
+        {
+          "art": "satz",
+          "label": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.titel",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.regel",
+          "words": [
+            {
+              "w": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.wort-1.wort",
+              "color": "amber"
+            },
+            {
+              "w": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.wort-2.wort",
+              "color": "green"
+            },
+            {
+              "w": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.wort-3.wort",
+              "color": "blue"
+            },
+            {
+              "w": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.wort-4.wort",
+              "color": "red"
+            },
+            {
+              "w": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.wort-5.wort",
+              "color": "green"
+            },
+            {
+              "w": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.wort-6.wort",
+              "color": "cyan"
+            },
+            {
+              "w": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.wort-7.wort",
+              "color": "amber"
+            },
+            {
+              "w": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.wort-8.wort",
+              "color": "blue"
+            }
+          ],
+          "legend": [
+            {
+              "label": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.legende-1.titel",
+              "color": "blue"
+            },
+            {
+              "label": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.legende-2.titel",
+              "color": "red"
+            },
+            {
+              "label": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.legende-3.titel",
+              "color": "green"
+            },
+            {
+              "label": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.legende-4.titel",
+              "color": "amber"
+            },
+            {
+              "label": "i18n:deutsch.grundlagen.lochkarte.satzbeispiel.legende-5.titel",
+              "color": "cyan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wortfamilie",
+      "title": "i18n:deutsch.grundlagen.lochkarte.kapitel-wortfamilie.ueberschrift",
+      "accent": "green",
+      "text": true,
+      "rules": [
+        {
+          "art": "stamm",
+          "label": "i18n:deutsch.grundlagen.lochkarte.wortstamm.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.wortstamm.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.wortstamm.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.wortstamm.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortstamm.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortstamm.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortstamm.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortstamm.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortstamm.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortstamm.beispiel-3.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortstamm.beispiel-4.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortstamm.beispiel-4.notiz"
+            }
+          ]
+        },
+        {
+          "art": "familie",
+          "label": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortfamilie.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "art": "bausteine",
+          "label": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.wortbausteine.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "art": "vokal",
+          "label": "i18n:deutsch.grundlagen.lochkarte.stammvokal.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.stammvokal.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.stammvokal.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.stammvokal.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.stammvokal.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.stammvokal.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.stammvokal.beispiel-2.wort",
+              "note": ""
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.stammvokal.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.stammvokal.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "art": "ableiten",
+          "label": "i18n:deutsch.grundlagen.lochkarte.ableiten.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.ableiten.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.ableiten.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.ableiten.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.ableiten.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.ableiten.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.ableiten.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.ableiten.beispiel-2.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.ableiten.beispiel-3.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.ableiten.beispiel-3.notiz"
+            }
+          ]
+        },
+        {
+          "art": "freunde",
+          "label": "i18n:deutsch.grundlagen.lochkarte.falsche-freunde.titel",
+          "word": "i18n:deutsch.grundlagen.lochkarte.falsche-freunde.wort",
+          "rule": "i18n:deutsch.grundlagen.lochkarte.falsche-freunde.regel",
+          "merksatz": "i18n:deutsch.grundlagen.lochkarte.falsche-freunde.merksatz",
+          "examples": [
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.falsche-freunde.beispiel-1.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.falsche-freunde.beispiel-1.notiz"
+            },
+            {
+              "word": "i18n:deutsch.grundlagen.lochkarte.falsche-freunde.beispiel-2.wort",
+              "note": "i18n:deutsch.grundlagen.lochkarte.falsche-freunde.beispiel-2.notiz"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

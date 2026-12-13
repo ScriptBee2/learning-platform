@@ -1,0 +1,49 @@
+{
+  "title": "i18n:physik.erklaerung.licht-linse.titel",
+  "short": "i18n:physik.erklaerung.licht-linse.kurz",
+  "subtitle": "i18n:physik.erklaerung.licht-linse.untertitel",
+  "scenes": [
+    {
+      "title": "i18n:physik.erklaerung.licht-linse.szene-1.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-linse.szene-1.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-linse.szene-2.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-linse.szene-2.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-linse.szene-3.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-linse.szene-3.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-linse.szene-4.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-linse.szene-4.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-linse.szene-5.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-linse.szene-5.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-linse.szene-6.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-linse.szene-6.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.licht-linse.szene-7.ueberschrift",
+      "text": "i18n:physik.erklaerung.licht-linse.szene-7.text"
+    }
+  ],
+  "labels": {
+    "lens": "i18n:physik.erklaerung.licht-linse.beschriftung.lens",
+    "thick": "i18n:physik.erklaerung.licht-linse.beschriftung.thick",
+    "thin": "i18n:physik.erklaerung.licht-linse.beschriftung.thin",
+    "bendIn": "i18n:physik.erklaerung.licht-linse.beschriftung.bendIn",
+    "bendOut": "i18n:physik.erklaerung.licht-linse.beschriftung.bendOut",
+    "focus": "i18n:physik.erklaerung.licht-linse.beschriftung.focus",
+    "focalLength": "i18n:physik.erklaerung.licht-linse.beschriftung.focalLength",
+    "magnifier": "i18n:physik.erklaerung.licht-linse.beschriftung.magnifier",
+    "paper": "i18n:physik.erklaerung.licht-linse.beschriftung.paper",
+    "hot": "i18n:physik.erklaerung.licht-linse.beschriftung.hot",
+    "small": "i18n:physik.erklaerung.licht-linse.beschriftung.small",
+    "bigSeen": "i18n:physik.erklaerung.licht-linse.beschriftung.bigSeen"
+  }
+}

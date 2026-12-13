@@ -1,0 +1,453 @@
+{
+  "fragen": [
+    {
+      "topic": "welche",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-001.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-001.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-001.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-001.antwort-3"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-002.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-002.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-002.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-002.antwort-3"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-003.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-003.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-003.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-003.antwort-3"
+      ],
+      "a": 2,
+      "fixed": true
+    },
+    {
+      "topic": "grundlagen",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.grundlagen-001.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.grundlagen-001.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-001.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-001.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-001.antwort-4"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.grundlagen-002.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.grundlagen-002.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-002.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-002.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-002.antwort-4"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.grundlagen-003.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.grundlagen-003.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-003.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-003.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-003.antwort-4"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-001.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-001.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-001.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-001.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.ion-001.antwort-4"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-002.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-002.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-002.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-002.antwort-3"
+      ],
+      "fixed": true
+    },
+    {
+      "topic": "ion",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-003.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-003.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-003.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-003.antwort-3"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "atom",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.atom-001.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.atom-001.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.atom-001.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.atom-001.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.atom-001.antwort-4"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.atom-002.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.atom-002.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.atom-002.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.atom-002.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.atom-002.antwort-4"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.metall-001.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.metall-001.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.metall-001.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.metall-001.antwort-3"
+      ],
+      "a": 2,
+      "fixed": true
+    },
+    {
+      "topic": "metall",
+      "level": "easy",
+      "q": "i18n:chemie.bindungsarten.quiz.metall-002.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.metall-002.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.metall-002.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.metall-002.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.metall-002.antwort-4"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-004.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-004.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-004.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-004.antwort-3"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-005.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-005.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-005.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-005.antwort-3"
+      ],
+      "a": 2,
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-006.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-006.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-006.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-006.antwort-3"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-004.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-004.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-004.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-004.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.ion-004.antwort-4"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-005.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-005.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-005.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-005.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.ion-005.antwort-4"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-006.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-006.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-006.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-006.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.ion-006.antwort-4"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-007.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-007.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-007.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-007.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.ion-007.antwort-4"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.atom-003.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.atom-003.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.atom-003.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.atom-003.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.atom-003.antwort-4"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.atom-004.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.atom-004.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.atom-004.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.atom-004.antwort-3"
+      ],
+      "fixed": true
+    },
+    {
+      "topic": "atom",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.atom-005.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.atom-005.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.atom-005.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.atom-005.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.atom-005.antwort-4"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.metall-003.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.metall-003.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.metall-003.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.metall-003.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.metall-003.antwort-4"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.metall-004.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.metall-004.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.metall-004.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.metall-004.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.metall-004.antwort-4"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.grundlagen-004.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.grundlagen-004.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-004.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-004.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-004.antwort-4"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "medium",
+      "q": "i18n:chemie.bindungsarten.quiz.grundlagen-005.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.grundlagen-005.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-005.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-005.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-005.antwort-4"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-007.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-007.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-007.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-007.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.welche-007.antwort-4"
+      ],
+      "fixed": true
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-008.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-008.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-008.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-008.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.welche-008.antwort-4"
+      ]
+    },
+    {
+      "topic": "welche",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.welche-009.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.welche-009.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.welche-009.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.welche-009.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.welche-009.antwort-4"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.atom-006.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.atom-006.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.atom-006.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.atom-006.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.atom-006.antwort-4"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.atom-007.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.atom-007.antwort-1",
+        "5 − 2 = 3",
+        "i18n:chemie.bindungsarten.quiz.atom-007.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.atom-007.antwort-4"
+      ]
+    },
+    {
+      "topic": "atom",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.atom-008.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.atom-008.antwort-1",
+        "8",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-008.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-008.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-008.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-008.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.ion-008.antwort-4"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-009.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-009.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-009.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-009.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.ion-009.antwort-4"
+      ]
+    },
+    {
+      "topic": "ion",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.ion-010.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.ion-010.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.ion-010.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.ion-010.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.ion-010.antwort-4"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.metall-005.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.metall-005.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.metall-005.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.metall-005.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.metall-005.antwort-4"
+      ]
+    },
+    {
+      "topic": "metall",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.metall-006.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.metall-006.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.metall-006.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.metall-006.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.metall-006.antwort-4"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.grundlagen-006.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.grundlagen-006.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-006.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-006.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-006.antwort-4"
+      ]
+    },
+    {
+      "topic": "grundlagen",
+      "level": "hard",
+      "q": "i18n:chemie.bindungsarten.quiz.grundlagen-007.frage",
+      "opts": [
+        "i18n:chemie.bindungsarten.quiz.grundlagen-007.antwort-1",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-007.antwort-2",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-007.antwort-3",
+        "i18n:chemie.bindungsarten.quiz.grundlagen-007.antwort-4"
+      ]
+    }
+  ]
+}

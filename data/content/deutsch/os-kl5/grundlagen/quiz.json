@@ -1,0 +1,1395 @@
+{
+  "fragen": [
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-001.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-001.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-001.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-001.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-001.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-002.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-002.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-002.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-002.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-002.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-003.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-003.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-003.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-003.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-003.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-004.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-004.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-004.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-004.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-004.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-005.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-005.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-005.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-005.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-005.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-006.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-006.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-006.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-006.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-006.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-007.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-007.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-007.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-007.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-007.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-008.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-008.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-008.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-008.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-008.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-009.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-009.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-009.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-009.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-009.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-010.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-010.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-010.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-010.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-010.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-011.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-011.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-011.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-011.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-011.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-012.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-012.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-012.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-012.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-012.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-013.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-013.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-013.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-013.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-013.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-014.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-014.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-014.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-014.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-014.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-015.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-015.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-015.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-015.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-015.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-016.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-016.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-016.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-016.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-016.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-017.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-017.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-017.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-017.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-017.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-018.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-018.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-018.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-018.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-018.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-019.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-019.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-019.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-019.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-019.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-020.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-020.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-020.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-020.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-020.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-021.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-021.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-021.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-021.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-021.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-022.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-022.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-022.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-022.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-022.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-023.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-023.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-023.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-023.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-023.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-024.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-024.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-024.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-024.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-024.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-025.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-025.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-025.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-025.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-025.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-026.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-026.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-026.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-026.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-026.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-027.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-027.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-027.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-027.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-027.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-028.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-028.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-028.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-028.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-028.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-029.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-029.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-029.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-029.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-029.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-030.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-030.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-030.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-030.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-030.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-031.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-031.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-031.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-031.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-031.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-032.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-032.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-032.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-032.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-032.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-033.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-033.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-033.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-033.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-033.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-034.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-034.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-034.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-034.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-034.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-035.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-035.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-035.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-035.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-035.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-036.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-036.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-036.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-036.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-036.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-037.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-037.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-037.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-037.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-037.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-038.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-038.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-038.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-038.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-038.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-039.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-039.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-039.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-039.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-039.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-040.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-040.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-040.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-040.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-040.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-041.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-041.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-041.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-041.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-041.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-042.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-042.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-042.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-042.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-042.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-043.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-043.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-043.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-043.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-043.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-044.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-044.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-044.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-044.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-044.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-045.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-045.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-045.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-045.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-045.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-046.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-046.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-046.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-046.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-046.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-047.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-047.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-047.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-047.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-047.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-048.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-048.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-048.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-048.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-048.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-049.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-049.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-049.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-049.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-049.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-050.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-050.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-050.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-050.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-050.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-051.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-051.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-051.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-051.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-051.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-052.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-052.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-052.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-052.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-052.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-053.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-053.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-053.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-053.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-053.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-054.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-054.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-054.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-054.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-054.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-055.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-055.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-055.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-055.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-055.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-056.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-056.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-056.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-056.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-056.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-057.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-057.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-057.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-057.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-057.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-058.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-058.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-058.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-058.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-058.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-059.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-059.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-059.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-059.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-059.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-060.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-060.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-060.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-060.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-060.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-061.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-061.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-061.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-061.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-061.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortarten-062.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortarten-062.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortarten-062.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortarten-062.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortarten-062.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-001.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-001.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-001.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-001.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-001.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-002.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-002.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-002.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-002.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-002.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-003.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-003.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-003.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-003.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-003.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-004.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-004.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-004.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-004.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-004.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-005.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-005.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-005.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-005.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-005.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-006.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-006.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-006.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-006.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-006.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-007.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-007.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-007.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-007.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-007.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-008.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-008.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-008.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-008.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-008.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-009.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-009.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-009.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-009.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-009.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-010.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-010.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-010.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-010.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-010.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-011.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-011.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-011.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-011.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-011.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-012.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-012.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-012.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-012.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-012.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-013.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-013.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-013.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-013.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-013.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-014.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-014.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-014.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-014.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-014.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-015.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-015.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-015.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-015.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-015.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-016.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-016.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-016.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-016.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-016.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-017.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-017.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-017.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-017.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-017.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-018.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-018.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-018.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-018.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-018.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-019.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-019.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-019.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-019.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-019.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-020.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-020.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-020.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-020.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-020.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-021.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-021.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-021.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-021.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-021.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-022.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-022.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-022.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-022.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-022.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-023.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-023.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-023.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-023.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-023.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-024.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-024.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-024.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-024.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-024.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-025.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-025.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-025.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-025.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-025.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-026.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-026.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-026.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-026.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-026.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-027.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-027.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-027.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-027.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-027.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-028.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-028.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-028.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-028.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-028.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-029.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-029.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-029.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-029.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-029.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-030.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-030.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-030.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-030.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-030.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-031.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-031.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-031.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-031.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-031.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-032.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-032.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-032.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-032.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-032.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-033.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-033.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-033.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-033.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-033.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-034.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-034.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-034.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-034.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-034.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-035.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-035.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-035.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-035.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-035.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-036.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-036.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-036.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-036.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-036.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-037.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-037.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-037.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-037.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-037.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-038.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-038.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-038.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-038.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-038.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-039.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-039.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-039.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-039.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-039.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-040.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-040.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-040.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-040.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-040.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-041.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-041.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-041.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-041.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-041.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-042.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-042.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-042.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-042.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-042.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-043.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-043.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-043.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-043.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-043.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-044.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-044.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-044.antwort-2",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-044.antwort-3",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-044.antwort-4"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-045.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-045.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-045.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-046.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-046.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-046.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-047.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-047.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-047.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-048.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-048.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-048.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-049.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-049.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-049.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-050.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-050.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-050.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-051.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-051.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-051.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-052.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-052.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-052.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-053.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-053.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-053.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-054.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-054.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-054.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "easy",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-055.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-055.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-055.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-056.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-056.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-056.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "medium",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-057.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-057.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-057.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-058.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-058.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-058.antwort-2"
+      ]
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-059.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-059.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-059.antwort-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-060.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-060.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-060.antwort-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-061.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-061.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-061.antwort-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-062.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-062.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-062.antwort-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-063.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-063.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-063.antwort-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-064.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-064.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-064.antwort-2"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-065.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-065.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-065.antwort-2"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-066.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-066.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-066.antwort-2"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "topic": "wortfamilie",
+      "level": "hard",
+      "q": "i18n:deutsch.grundlagen.quiz.wortfamilie-067.frage",
+      "opts": [
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-067.antwort-1",
+        "i18n:deutsch.grundlagen.quiz.wortfamilie-067.antwort-2"
+      ],
+      "a": 0,
+      "fixed": true
+    }
+  ]
+}

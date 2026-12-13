@@ -7,7 +7,7 @@ Die Umsetzung steht in `css/theme.css` (Farben) und `css/base.css` (Maße und ge
 
 1. **Statisch, ohne Build-Schritt.** Die Seite läuft auf GitHub Pages, lokal mit `npm run serve` (Python-Server auf Port 8087). `file://` wird nicht unterstützt: Inhalte kommen per `fetch()`, Code ist in ES-Modulen. Keine npm-Abhängigkeiten.
 2. **Eine Quelle für Design.** Farben (auch Schatten) stehen nur als Variablen in `css/theme.css`; Abstände, Schriftgrößen, Formen und Bausteine, die überall vorkommen, in `css/base.css`. Was nur ein Teil braucht, steht in seiner Datei (`seiten.css`, `lernfenster.css`, `css/engine/<engine>.css`, `spiele/<id>/`). Eigene Farbwerte nur in gezeichneten Bühnen und Figuren, dann als Variablen oben in der Datei. Kein `!important`, keine ID-Selektoren, um Regeln zu gewinnen.
-3. **Inhalt getrennt von Logik.** Texte, Formeln und Quizfragen stehen als JSON in `data/content/`, Oberflächentexte in `data/i18n/`, das Verhalten in `js/`. Was es gibt und wer es sieht, regeln `data/catalog.json` und `profiles/` (siehe `docs/architektur.md`).
+3. **Inhalt getrennt von Logik.** Formeln, Aufbau und Quizfragen stehen als JSON in `data/content/`, **alle Texte zentral in `i18n/`** (siehe 10a), das Verhalten in `js/`. Was es gibt und wer es sieht, regeln `data/catalog.json` und `profiles/` (siehe `docs/architektur.md`).
 4. **Formeln immer mit KaTeX.** Keine selbstgebauten Brüche, keine Unicode-Hochzahlen in Mathe-Formeln (siehe Abschnitt 7).
 5. **Helles Papier-Design, ruhige Flächen, eine Akzentfarbe pro Baustein.**
 
@@ -31,8 +31,8 @@ js/page/                 Seitenaufbau: Start, Übersicht, Thema, Meldungen, Zuga
 js/explain/<id>.js       Schritt-für-Schritt-Erklärungen
 js/chemie/               eigene Chemie-Seiten und Elementdaten
 data/catalog.json        alle Fächer und Module
-data/content/            Inhalte: <fach>/<stufe>/<thema>/<typ>.<sprache>.json
-data/i18n/<sprache>.json Oberflächentexte
+data/content/            Inhalte: <fach>/<stufe>/<thema>/<typ>.json (sprachneutral)
+i18n/de.json, i18n/en.json  alle Texte der Seite, je Sprache genau eine Datei
 profiles/<id>.json       ein Profil pro Schüler
 lib/katex/               KaTeX (Fremdbibliothek, nicht ändern)
 lib/hamster/             Hamster-Maskottchen (eigenes Modul, nicht hier ändern, siehe lib/hamster/README.md)
@@ -116,7 +116,7 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 
 ### Abstände (4-px-Raster)
 
-`--sp-1` 4 · `--sp-2` 8 · `--sp-3` 12 · `--sp-4` 16 · `--sp-5` 20 · `--sp-6` 24 · `--sp-8` 32 · `--sp-10` 40 · `--sp-12` 48 px
+`--sp-1` 4 · `--sp-2` 8 · `--sp-3` 12 · `--sp-4` 16 · `--sp-5` 20 · `--sp-6` 24 · `--sp-8` 32 · `--sp-10` 40 · `--sp-12` 48 · `--sp-16` 64 px
 
 Faustregeln: innerhalb eines Bausteins `--sp-2` bis `--sp-4`, zwischen Bausteinen `--sp-4` bis `--sp-6`, zwischen Abschnitten `--sp-10`.
 
@@ -181,9 +181,9 @@ Namen folgen BEM: `block`, `block__teil`, `block--variante`. Zustände per Modif
 | Chip | `button.chip[aria-pressed]` | zum Antippen, an/aus (z. B. Themenwahl im Startschirm) |
 | Marke | `.marke`, fett darin `<b>` in `--accent-text` | nur Anzeige, z. B. Wörter in der Auswertung, Beispiele auf dem Merkzettel |
 | Lernkarten-Kasten | `.card-box` > `.card-box__cards` > `button.card-box__card` (+ `.card-box__front`), gebaut von `fillCardBox` | Farbe über `--accent` je Karte; Hover zieht die Karte heraus |
-| Overlay + Dialog | `.overlay[hidden]` > `.dialog` (+ `--sm` 420 px / Standard 480 px / `--lg` 680 px). Eigene Breite: nur `--fenster-breite` setzen; schmaler als der Bildschirm wird das Fenster von allein | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
+| Overlay + Dialog | `.overlay[hidden]` > `.dialog` (Standard 480 px / `--lg` 680 px). Eigene Breite: nur `--fenster-breite` setzen; schmaler als der Bildschirm wird das Fenster von allein | Dialog bekommt `role="dialog" aria-modal="true"` und einen Titel. Schließen per ✕, Klick daneben und Escape |
 | Schließen | `button.close` oben rechts, auf farbigem Titel `.close--on-accent` | |
-| Lernkarte | `.dialog.bigcard` > `.bigcard__title` + `.bigcard__body.prose` (+ `.close`), gebaut von `createLernkarten` | auf dem Handy über den ganzen Schirm |
+| Lernkarte, Lochkarte | `.dialog.bigcard` > `.bigcard__title` + `.bigcard__body.prose` (+ `.close`), gebaut von `createLernkarten` bzw. der Regelkarten-Engine | **immer `.dialog` (480 px, keine Größen-Klasse) und feste Höhe `calc(100vh - 2 * var(--sp-16))`, alle Fächer, keine andere Größe** (Desktop); auf dem Handy über den ganzen Schirm |
 | Lern-Fenster (Quiz, Übungen) | `.dialog.lern-fenster` > `.lern-fenster__kopf` (Fortschritt/Zähler + `.close`) + `.lern-fenster__inhalt` (scrollt, Innenabstand `--lf-rand`) > Startschirm `.start` oder Blatt `.paper` | feste Größe 560 px breit, oben verankert; Gerüste in `html/vorlagen/` |
 | Tooltip | `<span class="tip" data-tip="Erklärung">Begriff</span>` | rechts am Rand: `tip--end` |
 | Fließtext | `.prose` | Absätze und Listen mit einheitlichen Abständen |
@@ -213,7 +213,7 @@ Regeln: Daumen-Ziele mindestens 44 px hoch (Text-Links wie `.kopf-link` 40 px); 
 ### Schritt-für-Schritt-Erklärungen (Erklär-Player)
 
 - **Player:** `js/engine/explainer.js` + `css/engine/explainer.css` (Dialog, Navigation, Erzähler-Hamster, Deep-Links). Der Player legt `#explOverlay` selbst an. Welche Erklärungen eine Seite lädt, steht im Katalog (`explain: [...]`).
-- **Eine Erklärung = eine Datei** in `js/explain/<id>.js`, die sich mit `register(id, { accent, next, werkzeug, prepare, scenes: [{ run }] })` anmeldet. Alle Texte (Titel, Szenen, Beschriftungen) stehen in `data/explain/<id>.<sprache>.json`, im Code nur `D.t("key")`. `accent` färbt den Dialog. `werkzeug` erweitert den Werkzeugkasten, z. B. `chemieWerkzeug` aus `js/chemie/zeichnen.js` (Schalenmodell, Lewis, Mini-Periodensystem). `next` verweist auf die nächste Erklärung im Lernweg (am Ende erscheint „Weiter mit …“).
+- **Eine Erklärung = eine Datei** in `js/explain/<id>.js`, die sich mit `register(id, { accent, next, werkzeug, prepare, scenes: [{ run }] })` anmeldet. Alle Texte (Titel, Szenen, Beschriftungen) stehen in `i18n/<sprache>.json` unter `<fach>.erklaerung.<id>.…`; `data/explain/<id>.json` verweist nur darauf, im Code nur `D.t("key")`. `accent` färbt den Dialog. `werkzeug` erweitert den Werkzeugkasten, z. B. `chemieWerkzeug` aus `js/chemie/zeichnen.js` (Schalenmodell, Lewis, Mini-Periodensystem). `next` verweist auf die nächste Erklärung im Lernweg (am Ende erscheint „Weiter mit …“).
 - **Szene:** im Code `{ run: async function (D) { … } }`, in der Textdatei `{ title, text }`. `text` ist kurzes HTML (2–4 Absätze, Wichtiges in `<b>`, Merkhilfe als `<p class="hint">`). `run` zeichnet in das SVG (`viewBox 0 0 600 340`) mit dem Werkzeugkasten `D`: `el`, `txt`, `tween`, `wait`, `fadeIn`, `makeAtom`/`buildAtom`/`showAll`/`markOuter` (Schalenmodell), `miniTable` (Mini-Periodensystem, beides aus `chemieWerkzeug` mit `mark(fn, "row"|"col"|"on"|"hot"|"dim")`), `sparkle`, `cheer`/`calm` (Hamster), `t` (Beschriftungen aus `labels`).
 - Alle Animationen über `D.tween`/`D.wait`, damit der Player sie beim Blättern abbrechen kann.
 - **Handy-Fassung im Hochformat:** jede Erklärung hat zusätzlich `handy: { viewBox: "0 0 260 270", scenes }` (gleich viele Szenen wie am PC). Auf dem Handy setzt der Player diese viewBox und die Klasse `expl-stage--hoch`; durch die schmale Bühne erscheint die Schrift ohne eigene Größen etwa 16 px groß. Die Szenen werden einmal geschrieben (`szenen(M)`), Lage und Größe kommen aus einem **Maßblatt** je Bühne (`PC` mit den bisherigen Werten, `HANDY`). Regeln: Schrift nie verkleinern, stattdessen umstellen (untereinander statt nebeneinander, Beschriftung unter statt neben das Bild, lange Sätze zweizeilig); Zeichnungen dürfen kleiner werden (z. B. Atome verkleinert, Name in voller Größe). Größen, die nur die Handy-Bühne braucht, stehen in `explainer.css` unter `.expl-stage.expl-stage--hoch …` (Rechnung 20 px, Formel 18 px, Strahlen dünner). Der PC bleibt pixelgleich.
@@ -232,7 +232,7 @@ Deutsch/Englisch-Grammatikthemen sind **Regelkarten ohne Formeln** — dieselbe 
 - **Satzbeispiel-Karte** (`art: "satz"`): vorne nur Kurztext, im Dialog der Satz groß (mehrfarbige Chips — einzige Stelle mit Farbe pro Wort) + Legende.
 - **Eine Akzentfarbe pro Section** (`accent-<color>` am `rule-section`), wie Mathe. „Wortarten" ist eine Section; weitere (Satzglieder, Fälle …) sind **weitere Sektionen im selben Content**, keine neue Engine.
 
-Content: `data/content/<fach>/<stufe>/<thema>/regelkarten.<sprache>.json`:
+Content: `data/content/<fach>/<stufe>/<thema>/regelkarten.json` (Texte als `i18n:`-Schlüssel):
 
 ```
 { "sections": [ { "id", "title", "accent", "text"?,
@@ -259,12 +259,12 @@ Alle mathematischen Ausdrücke werden mit KaTeX gesetzt, über die Helfer in `js
 
 ### Schreibregeln
 
-- **Malpunkt** `\cdot`, nie `*` oder `×`. **Geteilt** wird nach deutscher Schreibweise als **`:`** gesetzt. In den Daten steht dafür `\div`, ein Makro in `math.js` macht daraus `12 : 4`. Kein `÷` im Text.
+- **Malpunkt** `\cdot`, nie `*` oder `×`. **Geteilt** steht in den Daten immer als `\div`; das Makro aus `math.js` setzt es je Sprache (`mathe.formel.geteilt`: Deutsch `12 : 4`, Englisch `12 ÷ 4`). Kein `:` und kein `÷` direkt in den Daten.
 - **Minus** in Formeln einfach `-` (KaTeX setzt das echte Minuszeichen).
 - **Brüche** immer `\frac{a}{b}`. Die Größe bestimmt der Helfer, also kein `\dfrac` in den Daten.
-- **Dezimalkomma** `0{,}5`, damit kein Leerraum nach dem Komma entsteht. Tausender: `100\,000`.
-- **Text in Formeln** mit `\text{…}`, nie nackte Wörter (sonst kursiv und ohne Leerzeichen).
-- **kgV und ggT** in Formeln als `\kgV(3, 6)` und `\ggT(12, 18)` (Makros aus `math.js`). Alleinstehend im Fließtext normal schreiben: „kgV“.
+- **Dezimalzahlen** `0\komma5`; das Makro setzt je Sprache `0{,}5` bzw. `0.5` (`mathe.formel.komma`). Tausender: `100\,000`.
+- **Wörter in Formeln** nie direkt (weder nackt noch in `\text{…}`), sondern als `\htmlData{i18n=<schlüssel>}{}`; das Wort steht in `i18n/` (siehe 10a). `\text{…}` nur für Zeichen ohne Sprache.
+- **kgV und ggT** in Formeln als `\kgV(3, 6)` und `\ggT(12, 18)` (Makros aus `math.js`, Englisch LCM/HCF). Alleinstehend im Fließtext normal schreiben: „kgV“.
 - **Klammern um hohe Ausdrücke** mit `\left( … \right)`.
 - **Herleitungen** über mehrere Zeilen mit `\begin{aligned} … &= … \\ &= … \end{aligned}`.
 - **Fragezeichen** im Quiz: `= {?}`.
@@ -292,7 +292,7 @@ Alle mathematischen Ausdrücke werden mit KaTeX gesetzt, über die Helfer in `js
 
 Begriffe werden beim ersten Auftreten erklärt (Basis, Exponent, Wurzelexponent, kgV, ggT, faktorisieren).
 
-**Kurze Rückseite (Physik, Chemie, Mathe Grundlagen):** oben ein **Bild**, das den Grund zeigt (statt „Warum?“ als Text), dann Merksatz und Beispiel. Bilder: viewBox etwa 480 × 155, Schrift 22–24 (auf der Karte 110 px hoch, also gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte. Jedes Bild gibt es nur einmal: Jeder Text trägt `data-t="<fach>.<bild>.<n>"`, die Wörter stehen in `data/bilder/<sprache>.json` (siehe `docs/architektur.md`). Chemie- und Mathe-Bilder zeichnen `python3 tools/bilder/chemie.py` bzw. `mathe.py` mit dem gemeinsamen Werkzeugkasten `tools/bilder/zeichnen.py` (Palette mit fester Bedeutung, nie von Hand ändern): Schrift der Seite („Lern Sans“), Symbole mittig nach ihrer echten Tinte (Buchstaben auf der Höhe der Großbuchstaben, damit „Mg“ und „Na“ auf einer Linie stehen), Elektronenpunkte immer mit demselben Abstand zum Buchstabenrand (`PUNKT_ABSTAND`). Die Tinte misst `tools/bilder/schrift.mjs` im Browser.
+**Kurze Rückseite (Physik, Chemie, Mathe Grundlagen):** oben ein **Bild**, das den Grund zeigt (statt „Warum?“ als Text), dann Merksatz und Beispiel. Bilder: viewBox etwa 480 × 155, Schrift 22–24 (auf der Karte 110 px hoch, also gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte. Jedes Bild gibt es nur einmal: Jeder Text im SVG ist leer und trägt `data-i18n="<fach>.bild.<bild>.<n>"` (Wörter: `<fach>.bild.wort.<name>`, im Skript über `Z.wort(…)`), die Texte stehen nur in `i18n/<sprache>.json` (siehe 10a). Chemie- und Mathe-Bilder zeichnen `python3 tools/bilder/chemie.py` bzw. `mathe.py` mit dem gemeinsamen Werkzeugkasten `tools/bilder/zeichnen.py` (Palette mit fester Bedeutung, nie von Hand ändern): Schrift der Seite („Lern Sans“), Symbole mittig nach ihrer echten Tinte (Buchstaben auf der Höhe der Großbuchstaben, damit „Mg“ und „Na“ auf einer Linie stehen), Elektronenpunkte immer mit demselben Abstand zum Buchstabenrand (`PUNKT_ABSTAND`). Die Tinte misst `tools/bilder/schrift.mjs` im Browser.
 
 Ausnahme: Die Sprechblase des Tipp-Hamsters zeigt reinen Text. Dort sind Unicode-Zeichen erlaubt (`(a − b)²`).
 
@@ -307,7 +307,7 @@ Ausnahme: Die Sprechblase des Tipp-Hamsters zeigt reinen Text. Dort sind Unicode
 
 Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hamster/` (unverändert, Änderungen passieren im Modul-Projekt) und die Katze Nacho in `lib/nacho/` (gleiche Engine, eigene Figur mit Schwanz; Vorschau: `lib/nacho/dev/animationen.html`). Welche Figur erscheint, bestimmt `maskottchen.typ` im Profil; `js/core/mascot.js` lädt sie bei Bedarf. Generierte Bilder dienen nur als Vorlage, nie als Grafik.
 
-- **Tipp-Hamster** auf jeder Lernseite: Typ `tipps` im Katalog (`tipps.<sprache>.json`), eigene Seiten rufen `session.mascot.showTips(…)`. Name aus dem Profil. 4–7 kurze Tipps zum Thema, in Du-Form, je höchstens zwei Sätze. Die Begrüßung kommt automatisch einmal pro Sitzung.
+- **Tipp-Hamster** auf jeder Lernseite: Typ `tipps` im Katalog (`tipps.json`, Texte in `i18n/`), eigene Seiten rufen `session.mascot.showTips(…)`. Name aus dem Profil. 4–7 kurze Tipps zum Thema, in Du-Form, je höchstens zwei Sätze. Die Begrüßung kommt automatisch einmal pro Sitzung.
 - **Ergebnis** nach jedem Quiz: `session.mascot.showResult(container, punkte, gesamt)`. Die Stimmung richtet sich nach dem Prozentwert (ab 80 % „Super“, ab 50 % „Schon gut“).
 - **Erzähler** in Schritt-für-Schritt-Erklärungen: übernimmt der Erklär-Player automatisch (`D.cheer()` für einen Freudensprung).
 - Größen und Ebene kommen aus `base.css`: `--mascot-size`, `--mascot-tip-size`, `--mascot-z`; die Schriftfarbe `--mascot-label-color` aus `theme.css`. Sie gelten für jedes Maskottchen; wer eine Größe ändern will, setzt nur `--mascot-size` am Container (der Hamster bekommt sie in `base.css` auf seine eigenen `--hamster-…`-Variablen übertragen).
@@ -323,6 +323,19 @@ Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hams
 - **Quiz-Hinweise: zeigen statt erklären.** `hint` ist die Regel als Überschrift in wenigen Worten („Gleiche Basis: Exponenten addieren.“). `hintShow` zeigt sie als Formel, **bevorzugt mit Variablen** ($a^m \cdot a^n = a^{m+n}$). Zahlenbeispiele nur, wo es mit Variablen nicht geht. Den entscheidenden Teil mit `\hl{…}` gelb hervorheben. Kein Fließtext, kein Ergebnis der eigentlichen Frage.
 - **Hinweis = Lösungsweg der Aufgabe.** Soll eine Aufgabe mit einer bestimmten Regel gelöst werden (z. B. binomische Formel), zeigt der Hinweis genau diese Regel, keinen anderen Weg. Bei binomischen Formeln: die Formel plus was $a$ und $b$ hier sind. Fragt die Aufgabe nach der Formel selbst, zeigt der Hinweis sie mit einer Lücke (`\hl{?}`).
 
+### 10a. Sprachen: alle Texte zentral in `i18n/`
+
+**Jeder Text der Seite steht genau einmal je Sprache, in `i18n/de.json` bzw. `i18n/en.json`.** Wer `de.json` übersetzt, hat die ganze Seite übersetzt, ohne eine andere Datei anzufassen. Das gilt für alles: Oberfläche, Katalog, Lochkarten, Lernkarten, Quiz, Übungen, Tipps, Spiele, Erklärungen („Schritt für Schritt“), Bildtexte, Elementnamen.
+
+- **Keine Sprachkopien.** Es gibt keine `*.de.json`/`*.en.json` und keine `.de.svg`/`.en.svg`. Jede Daten-Datei und jedes Bild gibt es einmal, sprachneutral.
+- **Daten verweisen nur.** Wo in einer Daten-Datei Text steht, steht `"i18n:<schlüssel>"`.
+- **Lesbare Schlüssel** mit Fach und Thema: `<fach>.<thema>.<bereich>.<eintrag>.<feld>`, z. B. `mathe.grundlagen.lochkarte.punkt-vor-strich.merksatz`. Bereiche: `lochkarte`, `lernkarte`, `quiz`, `uebung`, `tipp`, `spiel`, `text`. Was mehrere Themen teilen, hängt am Fach: `<fach>.erklaerung.<id>.…`, `<fach>.bild.<bild>.<n>`, `chemie.element.<Symbol>`.
+- **Bilder (SVG):** ein Bild für alle Sprachen. Jeder `<text>` ist **leer** und trägt `data-i18n="<fach>.bild.…"`; das Wort setzt die Seite ein. Nie ein Wort direkt ins SVG schreiben.
+- **HTML (Vorlagen, Spiele, eigene Seiten):** `data-i18n="schlüssel"`, `data-i18n-html` (mit Markup), `data-i18n-attr="aria-label:key"`.
+- **Formeln werden nicht übersetzt.** Eine Formel gilt für alle Sprachen. Nur die Schreibweise wechselt über Makros (`\komma`, `\div`, `\kgV`, `\ggT`, siehe Abschnitt 7). Steht ein **Wort in einer Formel**, dann als `\htmlData{i18n=<schlüssel>}{}`, das Wort selbst in `i18n/` (Schlüssel `….formel.wort-<n>`).
+- **Neue Texte** zuerst in `i18n/de.json` eintragen, dann in `i18n/en.json`. Fehlt ein englischer Inhaltstext, zeigt die Seite den deutschen. Oberflächentexte braucht jede Sprache vollständig.
+- `npm test` prüft: keine Sprachkopien, jeder benutzte Schlüssel existiert, kein Inhaltsschlüssel ist ungenutzt, SVG-Texte sind leer, Platzhalter `{name}` gleich in jeder Sprache.
+
 ## 11. Barrierefreiheit
 
 - Alles Klickbare ist ein `<button>` oder `<a>`, nie ein `<div>` mit Klick-Handler.
@@ -334,7 +347,7 @@ Zwei animierte SVG-Figuren mit derselben Schnittstelle: der Hamster in `lib/hams
 ## 12. Checkliste für ein neues Thema
 
 1. Modul in `data/catalog.json` eintragen: `id` = `<fach>-<stufe>-<thema>`, `typen` mit Slot, `sprachen`, neu angelegt mit `"draft": true`. Ein Entwurf darf noch ohne Inhaltsdateien sein und schon in Schüler-Profilen stehen; Schüler sehen ihn erst, wenn `draft` weg ist.
-2. Inhalte nach `data/content/<fach>/<stufe>/<thema>/<typ>.<sprache>.json` (Schemas in `docs/architektur.md`). Neue Oberflächentexte in **jede** Datei unter `data/i18n/`.
+2. Inhalte nach `data/content/<fach>/<stufe>/<thema>/<typ>.json` (Schemas in `docs/architektur.md`), jeder Text als `"i18n:<schlüssel>"`. Die Texte selbst in `i18n/de.json` und `i18n/en.json` (siehe 10a).
 3. Passt keine Engine: neue Engine in `js/engine/` mit `mount(slot, data, ctx)`, eigener CSS-Datei und ihrem Gerüst als `<template>` in `html/vorlagen/` (`VORLAGEN` exportieren), oder eine eigene Seite (Typ `custom`, Vorlage Abschnitt 3).
 4. Nur Bausteine aus `base.css` (und den gemeinsamen Dateien) verwenden, Farben nur aus `theme.css`. Formeln nach Abschnitt 7, Chemie nach Abschnitt 8.
 5. Tipp-Hamster mit Tipps zum Thema, Ergebnis-Hamster am Quiz-Ende.

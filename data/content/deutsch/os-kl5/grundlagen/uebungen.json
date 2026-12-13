@@ -1,0 +1,220 @@
+{
+  "tasks": [
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-001.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-001.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-001.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-001.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-001.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-002.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-002.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-002.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-002.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-002.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-003.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-003.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-003.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-003.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-003.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-004.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-004.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-004.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-004.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-004.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-005.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-005.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-005.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-005.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-005.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-006.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-006.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-006.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-006.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-006.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-007.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-007.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-007.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-007.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-007.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-008.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-008.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-008.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-008.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-008.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-009.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-009.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-009.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-009.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-009.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-010.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-010.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-010.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-010.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-010.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-011.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-011.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-011.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-011.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-011.loesung-1.text"
+        },
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-011.loesung-2.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-011.loesung-2.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-012.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-012.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-012.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-012.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-012.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-013.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-013.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-013.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-013.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-013.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "easy",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-014.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-014.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-014.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-014.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-014.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "medium",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-015.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-015.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-015.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-015.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-015.loesung-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "wortarten",
+      "level": "hard",
+      "qHtml": "i18n:deutsch.grundlagen.uebung.wortarten-016.aufgabe",
+      "note": "i18n:deutsch.grundlagen.uebung.wortarten-016.notiz",
+      "ergebnisHtml": "i18n:deutsch.grundlagen.uebung.wortarten-016.ergebnis",
+      "solution": [
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-016.loesung-1.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-016.loesung-1.text"
+        },
+        {
+          "title": "i18n:deutsch.grundlagen.uebung.wortarten-016.loesung-2.ueberschrift",
+          "text": "i18n:deutsch.grundlagen.uebung.wortarten-016.loesung-2.text"
+        }
+      ]
+    }
+  ]
+}

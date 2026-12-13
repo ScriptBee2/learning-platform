@@ -4,6 +4,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { startStaticServer, REPO_ROOT } from "../harness/static-server.js";
 import { launchBrowser } from "../harness/browser.js";
+import { createTranslator, resolveTexts } from "../../js/core/i18n.js";
 
 const TEACHER = "aaaaaa";
 const STUDENT = "bbbbbb";
@@ -18,9 +19,16 @@ const PAGE_SHOWN = "document.body.hidden === false";
 
 let server, browser, page, catalog, uiTexts;
 
+// Sprachneutrale Datei mit den Texten einer Sprache (Fehlendes aus Deutsch), wie die Seite sie lädt
+async function resolvedFile(relative, lang) {
+  const read = async file => JSON.parse(await fs.readFile(path.join(REPO_ROOT, file), "utf8"));
+  const t = createTranslator(await read(`i18n/${lang}.json`), await read("i18n/de.json"));
+  return resolveTexts(await read(relative), t);
+}
+
 before(async () => {
   catalog = JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/catalog.json"), "utf8"));
-  uiTexts = { en: JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/i18n/en.json"), "utf8")) };
+  uiTexts = { en: JSON.parse(await fs.readFile(path.join(REPO_ROOT, "i18n/en.json"), "utf8")) };
   const draftModul = catalog.module.find(modul => modul.id === DRAFT_MODUL);
   draftModul.draft = true;
   draftModul.sprachen = ["de"];
@@ -83,7 +91,8 @@ test("an unknown profile ID gets the same welcome page, and its 404 is the only 
 });
 
 test("the teacher sees every subject and module of the catalog, drafts marked as draft", async () => {
-  const german = value => value[catalog.standardSprache];
+  const strings = JSON.parse(await fs.readFile(path.join(REPO_ROOT, `i18n/${catalog.standardSprache}.json`), "utf8"));
+  const german = value => resolveTexts(value, createTranslator(strings));
   const faecher = catalog.faecher.filter(fach => catalog.module.some(modul => modul.fach === fach.id));
   assert.ok(catalog.module.some(modul => modul.draft), "the catalog under test has a draft module");
 
@@ -230,7 +239,7 @@ test("custom pages and their explanations render completely in English", async (
   // tragen Beschriftungen im SVG; verglichen wird nur der Fragetext.
   const plain = html => { const node = document.createElement("div"); node.innerHTML = html; node.querySelectorAll(".qz-fig").forEach(f => f.remove()); return node.textContent.trim(); };
   const shown = await page.evaluate(`(${plain})(document.querySelector('.qz-q').innerHTML)`);
-  const english = JSON.parse(await fs.readFile(path.join(REPO_ROOT, "data/content/chemie/sek2/periodensystem/quiz.en.json"), "utf8"));
+  const english = await resolvedFile("data/content/chemie/sek2/periodensystem/quiz.json", "en");
   const englishTexts = await page.evaluate(`${JSON.stringify(english.fragen.map(frage => frage.q))}.map(${plain})`);
   assert.ok(englishTexts.includes(shown), `not an English question: ${shown}`);
   assertNoErrors();
@@ -433,7 +442,8 @@ test("the sorting belt scores a drop into the right box and explains a wrong one
   await page.click("#sbStartBtn");
   // Teil per Zeiger-Ereignissen in eine Kiste ziehen: erst die richtige (aus den Spieldaten), dann eine falsche
   const dragInto = pickRight => page.evaluate(`(async () => {
-    const data = await (await fetch("../data/content/physik/os-kl6/grundlagen/spiele.de.json")).json();
+    const { loadResolved } = await import("../js/core/i18n.js");
+    const data = await loadResolved("data/content/physik/os-kl6/grundlagen/spiele.json", "de");
     const item = document.querySelector("#sortierHall .sb-item:not(.is-in):not(.is-falling)");
     const name = item.querySelector(".sb-item__name").textContent;
     const thema = data.sortierband.find(th => th.kisten.some(k => k.dinge.some(d => d.name === name)) &&

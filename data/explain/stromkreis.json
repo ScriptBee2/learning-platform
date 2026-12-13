@@ -1,0 +1,57 @@
+{
+  "title": "i18n:physik.erklaerung.stromkreis.titel",
+  "short": "i18n:physik.erklaerung.stromkreis.kurz",
+  "subtitle": "i18n:physik.erklaerung.stromkreis.untertitel",
+  "scenes": [
+    {
+      "title": "i18n:physik.erklaerung.stromkreis.szene-1.ueberschrift",
+      "text": "i18n:physik.erklaerung.stromkreis.szene-1.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.stromkreis.szene-2.ueberschrift",
+      "text": "i18n:physik.erklaerung.stromkreis.szene-2.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.stromkreis.szene-3.ueberschrift",
+      "text": "i18n:physik.erklaerung.stromkreis.szene-3.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.stromkreis.szene-4.ueberschrift",
+      "text": "i18n:physik.erklaerung.stromkreis.szene-4.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.stromkreis.szene-5.ueberschrift",
+      "text": "i18n:physik.erklaerung.stromkreis.szene-5.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.stromkreis.szene-6.ueberschrift",
+      "text": "i18n:physik.erklaerung.stromkreis.szene-6.text"
+    },
+    {
+      "title": "i18n:physik.erklaerung.stromkreis.szene-7.ueberschrift",
+      "text": "i18n:physik.erklaerung.stromkreis.szene-7.text"
+    }
+  ],
+  "labels": {
+    "battery": "i18n:physik.erklaerung.stromkreis.beschriftung.battery",
+    "lamp": "i18n:physik.erklaerung.stromkreis.beschriftung.lamp",
+    "wire": "i18n:physik.erklaerung.stromkreis.beschriftung.wire",
+    "switch": "i18n:physik.erklaerung.stromkreis.beschriftung.switch",
+    "openOff": "i18n:physik.erklaerung.stromkreis.beschriftung.openOff",
+    "closedOn": "i18n:physik.erklaerung.stromkreis.beschriftung.closedOn",
+    "nail": "i18n:physik.erklaerung.stromkreis.beschriftung.nail",
+    "wood": "i18n:physik.erklaerung.stromkreis.beschriftung.wood",
+    "paperclip": "i18n:physik.erklaerung.stromkreis.beschriftung.paperclip",
+    "eraser": "i18n:physik.erklaerung.stromkreis.beschriftung.eraser",
+    "conductor": "i18n:physik.erklaerung.stromkreis.beschriftung.conductor",
+    "insulator": "i18n:physik.erklaerung.stromkreis.beschriftung.insulator",
+    "lampSign": "i18n:physik.erklaerung.stromkreis.beschriftung.lampSign",
+    "batterySign": "i18n:physik.erklaerung.stromkreis.beschriftung.batterySign",
+    "switchSign": "i18n:physik.erklaerung.stromkreis.beschriftung.switchSign",
+    "ruler": "i18n:physik.erklaerung.stromkreis.beschriftung.ruler",
+    "series": "i18n:physik.erklaerung.stromkreis.beschriftung.series",
+    "allOff": "i18n:physik.erklaerung.stromkreis.beschriftung.allOff",
+    "parallel": "i18n:physik.erklaerung.stromkreis.beschriftung.parallel",
+    "otherOn": "i18n:physik.erklaerung.stromkreis.beschriftung.otherOn"
+  }
+}

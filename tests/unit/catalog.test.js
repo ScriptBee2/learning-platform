@@ -15,8 +15,8 @@ test("the module ID is derived from fach, stufe and thema", () => {
   assert.equal(modulId(grundlagen), "mathe-sek2-grundlagen");
 });
 
-test("content paths follow fach/stufe/thema/typ.lang.json", () => {
-  assert.equal(contentPath(grundlagen, "uebungen", "en"), "data/content/mathe/sek2/grundlagen/uebungen.en.json");
+test("content paths follow fach/stufe/thema/typ.json, one file for all languages", () => {
+  assert.equal(contentPath(grundlagen, "uebungen"), "data/content/mathe/sek2/grundlagen/uebungen.json");
 });
 
 test("a missing content language falls back to the module's first language", () => {

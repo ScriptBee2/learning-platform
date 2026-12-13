@@ -1,0 +1,35 @@
+{
+  "title": "i18n:mathe.erklaerung.binomische-formeln.titel",
+  "short": "i18n:mathe.erklaerung.binomische-formeln.kurz",
+  "subtitle": "i18n:mathe.erklaerung.binomische-formeln.untertitel",
+  "scenes": [
+    {
+      "title": "i18n:mathe.erklaerung.binomische-formeln.szene-1.ueberschrift",
+      "text": "i18n:mathe.erklaerung.binomische-formeln.szene-1.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.binomische-formeln.szene-2.ueberschrift",
+      "text": "i18n:mathe.erklaerung.binomische-formeln.szene-2.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.binomische-formeln.szene-3.ueberschrift",
+      "text": "i18n:mathe.erklaerung.binomische-formeln.szene-3.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.binomische-formeln.szene-4.ueberschrift",
+      "text": "i18n:mathe.erklaerung.binomische-formeln.szene-4.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.binomische-formeln.szene-5.ueberschrift",
+      "text": "i18n:mathe.erklaerung.binomische-formeln.szene-5.text"
+    }
+  ],
+  "labels": {
+    "tagExpand": "i18n:mathe.erklaerung.binomische-formeln.beschriftung.tagExpand",
+    "tagMinus": "i18n:mathe.erklaerung.binomische-formeln.beschriftung.tagMinus",
+    "tagFactorise": "i18n:mathe.erklaerung.binomische-formeln.beschriftung.tagFactorise",
+    "directly": "i18n:mathe.erklaerung.binomische-formeln.beschriftung.directly",
+    "withFormula": "i18n:mathe.erklaerung.binomische-formeln.beschriftung.withFormula",
+    "bothWays": "i18n:mathe.erklaerung.binomische-formeln.beschriftung.bothWays"
+  }
+}

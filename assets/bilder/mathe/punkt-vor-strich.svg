@@ -3,7 +3,7 @@
   <path d="M34 49 Q36 41 41 39" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/>
   <circle cx="72" cy="62" r="15" fill="#fb7185"/>
   <path d="M72 49 Q74 41 79 39" fill="none" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="108.3" y="70.0" fill="#1e293b" font-size="30" font-weight="700" data-t="mathe.punkt-vor-strich.1">+</text>
+  <text x="108.3" y="70.0" fill="#1e293b" font-size="30" font-weight="700" data-i18n="mathe.bild.punkt-vor-strich.1"></text>
   <rect x="128" y="22" width="262" height="82" rx="14" fill="none" stroke="#b45309" stroke-width="2.5" stroke-dasharray="7 5"/>
   <rect x="138" y="31" width="116" height="62" rx="10" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
   <path d="M149 51 L159.0 43 L169 51 V83 H149 Z" fill="#60a5fa"/>
@@ -15,6 +15,6 @@
   <path d="M300 51 L310.0 43 L320 51 V83 H300 Z" fill="#60a5fa"/>
   <path d="M325 51 L335.0 43 L345 51 V83 H325 Z" fill="#60a5fa"/>
   <path d="M350 51 L360.0 43 L370 51 V83 H350 Z" fill="#60a5fa"/>
-  <text x="53.0" y="138.0" fill="#1e293b" font-size="30" font-style="italic" font-weight="500" data-t="mathe.punkt-vor-strich.2">a</text>
-  <text x="259.0" y="138.0" fill="#b45309" font-size="30" font-style="italic" font-weight="500" data-t="mathe.punkt-vor-strich.3">b · c</text>
+  <text x="53.0" y="138.0" fill="#1e293b" font-size="30" font-style="italic" font-weight="500" data-i18n="mathe.bild.punkt-vor-strich.2"></text>
+  <text x="259.0" y="138.0" fill="#b45309" font-size="30" font-style="italic" font-weight="500" data-i18n="mathe.bild.punkt-vor-strich.3"></text>
 </svg>

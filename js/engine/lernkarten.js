@@ -26,9 +26,10 @@ export function fillCardBox(box, cards, t) {
   }
 }
 
-function cardDialogHtml(t, size) {
+// Lern- und Lochkarten haben immer dieselbe Größe: die Standardgröße von .dialog (DESIGN.md, Bausteine)
+function cardDialogHtml(t) {
   return '<div class="overlay" id="cardOverlay" hidden>' +
-    '<div class="dialog' + (size ? " dialog--" + size : "") + ' bigcard" id="bigcard" role="dialog" aria-modal="true" aria-labelledby="cardTitle">' +
+    '<div class="dialog bigcard" id="bigcard" role="dialog" aria-modal="true" aria-labelledby="cardTitle">' +
       '<button type="button" class="close close--on-accent" id="cardClose" aria-label="' + t("common.close") + '">&times;</button>' +
       '<div class="bigcard__title" id="cardTitle"></div>' +
       '<div class="bigcard__body prose" id="cardBody"></div>' +
@@ -40,10 +41,10 @@ function cardDialogHtml(t, size) {
 // cards: [{ front, body, color?, style? }]
 //   body   HTML der Rückseite (fertig gebaut: aus JSON, aus Formeln oder von der Seite erzeugt)
 //   color  Akzentfarbe für setAccent, oder style(element) färbt Reiter und Dialog selbst (z. B. data-cat)
-// ctx: { t, size? }  size: Dialoggröße ("sm", "lg"), sonst Standard
+// ctx: { t }
 // Gibt { open(index), close } zurück; close schließt die offene Karte (für Seiten, die alle Dialoge schließen).
-export function createLernkarten(box, cards, { t, size }) {
-  const overlay = appendHtml(document.body, cardDialogHtml(t, size));
+export function createLernkarten(box, cards, { t }) {
+  const overlay = appendHtml(document.body, cardDialogHtml(t));
   const dialog = overlay.querySelector("#bigcard");
   const title = overlay.querySelector("#cardTitle");
   const body = overlay.querySelector("#cardBody");

@@ -1,6 +1,6 @@
 // Bindung bauen: Plan nach der Oktettregel (nur Hauptgruppen) und ein Film, der von selbst abläuft.
 // Atome mit Gesicht wie in der Erklärung „Oktettregel“; geteilte Paare werden am Ende zu Strichen.
-// tx(key, params) liefert die Texte der Seite (texte.<lang>.json, Schlüssel film.*), name(sym) den Elementnamen.
+// tx(key, params) liefert die Texte der Seite (texte.json → i18n/, Schlüssel film.*), name(sym) den Elementnamen.
 
 const NS = "http://www.w3.org/2000/svg";
 const SUB = "₀₁₂₃₄₅₆₇₈₉", SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
