@@ -130,6 +130,7 @@
   overflow-y: auto;
   display: grid;
   grid-template-rows: 1fr;   /* Szene füllt das Textfeld, damit der Merkkasten unten steht */
+  padding-top: 0.3em;   /* Hochzahlen in der ersten Zeile nicht abschneiden (overflow) */
   font-size: 0.97rem;
 }
 .expl-steps > section { grid-area: 1 / 1; visibility: hidden; display: flex; flex-direction: column; }

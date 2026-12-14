@@ -472,7 +472,7 @@
           "label": "i18n:mathe.termumformung.lochkarte.zwei-oder-mehr-terme.titel",
           "card": "\\begin{aligned} &p = ax - bx \\\\ &\\Rightarrow\\; x = \\frac{p}{a - b} \\end{aligned}",
           "title": "i18n:mathe.termumformung.lochkarte.zwei-oder-mehr-terme.ueberschrift",
-          "formula": "p = ax - bx \\;\\Rightarrow\\; p = x(a-b) \\;\\Rightarrow\\; x = \\frac{p}{a-b}",
+          "formula": "\\begin{aligned} p &= ax - bx \\\\ \\Rightarrow\\; p &= x(a-b) \\\\ \\Rightarrow\\; x &= \\frac{p}{a-b} \\end{aligned}",
           "condition": "i18n:mathe.termumformung.lochkarte.zwei-oder-mehr-terme.bedingung",
           "inWords": "i18n:mathe.termumformung.lochkarte.zwei-oder-mehr-terme.in-worten",
           "steps": [

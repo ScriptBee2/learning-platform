@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test",
+    "test": "node --test \"tests/**/*.test.js\"",
     "serve": "python3 -m http.server 8087 --bind 0.0.0.0",
     "new-profile": "node tools/new-profile.js"
   }

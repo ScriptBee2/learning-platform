@@ -121,6 +121,10 @@ function createPage(client) {
       if (!width) return client.send("Emulation.clearDeviceMetricsOverride");
       return client.send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 2, mobile: true });
     },
+    // Bildausschnitt als PNG (base64); clip in Seitenkoordinaten { x, y, width, height }
+    async screenshot(clip) {
+      return (await client.send("Page.captureScreenshot", { format: "png", optimizeForSpeed: true, clip: { ...clip, scale: 1 } })).data;
+    },
     pressKey(key) {
       return evaluate(`document.dispatchEvent(new KeyboardEvent("keydown", { key: ${JSON.stringify(key)}, bubbles: true }))`);
     }

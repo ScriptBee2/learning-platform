@@ -1,0 +1,10 @@
+#!/bin/sh
+# Vor jedem Commit und Push laufen alle Tests (auch der Formeltest: nichts darf abgeschnitten sein).
+# Eingerichtet mit: git config core.hooksPath .githooks
+echo "Tests laufen (npm test) …"
+npm test --silent > /tmp/learning-platform-test.log 2>&1 || {
+  grep -E "^not ok|^    [0-9]+: " /tmp/learning-platform-test.log
+  echo "Tests fehlgeschlagen, vollständige Ausgabe: /tmp/learning-platform-test.log"
+  exit 1
+}
+echo "Tests ok."
