@@ -7,16 +7,16 @@ const CL = { sym: "Cl", tone: "green", z: 17, shells: [2, 8, 7] };
 // Ein Maßblatt je Bühne: PC quer (600 × 340), Handy hoch (260 × 270), wie bei Licht-Schatten.
 // Das Atom bleibt gleich groß; auf dem Handy rücken die wartenden Elektronen enger zusammen.
 const PC = {
-  cx: 300, poolY: 34, atomY: 188, gapNa: 24, gapCl: 22,
+  cx: 300, poolY: 30, atomY: 178, gapNa: 24, gapCl: 22, k: 1.5,   // k: Atom vergrößert
   intro: { tile: [255, 40], number: 158, poolY: 220, gap: 30, count: 262 },
-  pair: { x: [160, 440], y: 130, lines: [266, 290], split: false }
+  pair: { x: [165, 435], y: 118, k: 1.5, lines: [304, 332], split: false }
 };
 const HANDY = {
   viewBox: "0 0 260 270",
-  cx: 130, poolY: 30, atomY: 150, gapNa: 18, gapCl: 14,
+  cx: 130, poolY: 30, atomY: 150, gapNa: 18, gapCl: 14, k: 1,
   intro: { tile: [84, 12], number: 132, poolY: 170, gap: 20, count: 212 },
   // zwei Atome nebeneinander, die Sätze darunter zweizeilig (nach dem „→“)
-  pair: { x: [66, 194], y: 88, lines: [214, 246], split: true }
+  pair: { x: [66, 194], y: 88, k: 1, lines: [214, 246], split: true }
 };
 let M = PC;   // aktuelles Maßblatt, gesetzt von szenen()
 
@@ -35,8 +35,8 @@ function satz(D, text, attrs) {
   return node;
 }
 
-function makeAtom(D, a, x, y, label) {
-  return D.makeAtom(x, y, { sym: label || D.atomLabel(a.sym), tone: a.tone, shells: a.shells.map(n => ({ n })) });
+function makeAtom(D, a, x, y, label, k) {
+  return D.makeAtom(x, y, { sym: label || D.atomLabel(a.sym), tone: a.tone, shells: a.shells.map(n => ({ n })), k: k || M.k });
 }
 
 const belegung = (shells, upto) => shells.slice(0, upto).join(" · ");
@@ -57,7 +57,7 @@ function before(D, a, i) {
 
 async function fly(D, A, from, target, ms) {
   const x0 = +from.getAttribute("cx"), y0 = +from.getAttribute("cy");
-  const x1 = A.x + +target.getAttribute("cx"), y1 = A.y + +target.getAttribute("cy");
+  const x1 = A.x + A.k * target.getAttribute("cx"), y1 = A.y + A.k * target.getAttribute("cy");
   await D.tween(ms, t => {
     from.setAttribute("cx", x0 + (x1 - x0) * t);
     from.setAttribute("cy", y0 + (y1 - y0) * t - Math.sin(Math.PI * t) * 30);
@@ -120,7 +120,7 @@ const SCENES = [
       await fill(D, A, pool, 2, 650);
       D.markOuter(A, 2);
       A.setCount(belegung(NA.shells, 3), true);
-      D.sparkle(A.x, A.y, 70);
+      D.sparkle(A.x, A.y, 70 * A.k);
       D.cheer();
     }
   },
@@ -141,7 +141,7 @@ const SCENES = [
     run: async function (D) {
       const P = M.pair;
       const atoms = [[NA, P.x[0], "I"], [CL, P.x[1], "VII"]].map(([a, x, group]) => {
-        const A = makeAtom(D, a, x, P.y, a.sym);
+        const A = makeAtom(D, a, x, P.y, a.sym, P.k);
         D.showAll(A);
         D.markOuter(A, 2);
         A.setCount(belegung(a.shells, 3), true);
@@ -161,8 +161,16 @@ const SCENES = [
 const szenen = blatt => SCENES.map(scene => ({ run: D => { M = blatt; return scene.run(D); } }));
 
 register("schalenmodell", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "113 0 375 307",
+    "94 11 412 337",
+    "94 11 412 337",
+    "94 11 412 337",
+    "94 11 412 337",
+    "41 -36 528 432"
+  ],
   accent: "cyan",
-  breit: true,   // kleine Beschriftungen (Periodensystem, Schalen): Dialog bleibt 1180px
   werkzeug: chemieWerkzeug,
   prepare: prepareChemie,
   scenes: szenen(PC),

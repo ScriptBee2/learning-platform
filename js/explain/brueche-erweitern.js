@@ -18,4 +18,8 @@ bruchErklaerung("brueche-erweitern", [
     ]);
     R.cheer();
   }
+], [
+  "113 21 375 307",
+  "113 17 375 307",
+  "113 17 375 307"
 ]);

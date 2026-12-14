@@ -6,12 +6,16 @@ import { physikWerkzeug } from "../physik/zeichnen.js";
 // dadurch wird die Schrift dort von selbst groß genug.
 const PC = {
   wallX: 540, top: 20, bottom: 320, mid: 170, lampX: 80,
+  box: "45 12 535 335",                       // Ausschnitt von der Lampe bis zur Wand, alles etwas größer
   rays: { fan: [-18, 18, 4.5], ball: [-18, 18, 3] },
   ball: { x: 300, r: 35 }, ballTo: 220,
-  twoLamps: { dy: 30, ball: { x: 330, r: 40 }, up: [-14, 20, 4], down: [-20, 14, 4] },
+  // Namen als Legende unter dem Bild, linksbündig, nicht auf den Strahlen
+  twoLamps: { dy: 30, ball: { x: 330, r: 40 }, up: [-14, 20, 4], down: [-20, 14, 4], legende: { y: 338, x: [60, 220] } },
   shadowLabel: { x: -50, cls: "note" }, bigLabel: { x: -70, cls: "note" },
-  halfLabel: { x: -56, cls: "note small", core: "note" },
-  sum: (D, mid) => [[D.t("sumLight"), 120, mid + 5], ["+", 215, mid + 5], [D.t("sumBody"), 310, mid + 5], ["=", 400, mid + 5], [D.t("shadow"), 480, mid + 5]]
+  // das Wichtigste als Bildgleichung: Lampe mit Strahlen + Ball = Wand mit Schatten, Namen darunter
+  bild: { box: "28 50 480 272", lamp: { x: 70, y: 150 }, rayTo: 150, plus: [195, 158], ball: { x: 270, y: 150, r: 34 }, gleich: [355, 158],
+    wall: { x: 450, top: 80, bottom: 220, shade: [118, 182] },
+    namen: [[D => D.t("sumLight"), 95, 270, "note"], [D => D.t("sumBody"), 270, 270, "note"], [D => D.t("shadow"), 461, 270, "note"]] }
 };
 const HANDY = {
   viewBox: "0 0 260 270",
@@ -24,10 +28,14 @@ const HANDY = {
   // Beschriftungen enden vor der Wand; „großer Schatten“ zweizeilig
   shadowLabel: { x: -6, cls: "note small text-end" }, bigLabel: { x: -6, cls: "note small text-end", zweizeilig: true },
 
-  sum: (D, mid) => [[D.t("sumLight"), 130, mid - 40], ["+ " + D.t("sumBody"), 130, mid + 5], ["= " + D.t("shadow"), 130, mid + 50]]
+  // untereinander: Bild links, Name rechts daneben
+  bild: { lamp: { x: 50, y: 42 }, rayTo: 110, plus: [70, 96], ball: { x: 70, y: 138, r: 22 }, gleich: [70, 184],
+    wall: { x: 59, top: 200, bottom: 262, shade: [216, 246] },
+    namen: [[D => D.t("sumLight"), 135, 48, "note small text-start"], [D => D.t("sumBody"), 135, 144, "note small text-start"], [D => D.t("shadow"), 135, 237, "note small text-start"]] }
 };
 
 function room(D, M, lampText = D.t("lamp")) {
+  if (M.box) D.svg.setAttribute("viewBox", M.box);
   D.wall(M.wallX, M.top, M.bottom, D.t("wall"));
   return D.lamp(M.lampX, M.mid, lampText);
 }
@@ -102,6 +110,7 @@ function szenen(M) {
       // zwei Lampen: Kern- und Halbschatten
       run: async function (D) {
         const T = M.twoLamps;
+        if (M.box) D.svg.setAttribute("viewBox", M.box);
         D.wall(M.wallX, M.top, M.bottom, D.t("wall"));
         const l1 = D.lamp(M.lampX, M.mid - T.dy), l2 = D.lamp(M.lampX, M.mid + T.dy);
         const ball = { x: T.ball.x, y: M.mid, r: T.ball.r };
@@ -114,29 +123,40 @@ function szenen(M) {
         half.setAttribute("opacity", 0); dark.setAttribute("opacity", 0);
         await D.wait(900);
         D.fadeIn(half, 600); await D.fadeIn(dark, 600);
-        if (T.legende) {
-          // Kästchen in der Farbe des Schattens + Name, nebeneinander unter dem Bild
-          for (const [k, [art, name]] of [["core", D.t("coreShadow")], ["half", D.t("halfShadow")]].entries()) {
-            const g = D.el("g", { opacity: 0 }), x = T.legende.x[k];
-            D.el("rect", { x, y: T.legende.y - 11, width: 12, height: 12, class: "shadow shadow--" + art }, g);
-            D.txt(name, { class: "note small text-start", x: x + 17, y: T.legende.y }, g);
-            await D.fadeIn(g, 350);
-          }
-        } else {
-          const x = M.wallX + M.halfLabel.x;
-          const labels = [
-            label(D, D.t("halfShadow"), x, outer[0] + 14, M.halfLabel.cls),
-            label(D, D.t("coreShadow"), x, M.mid + 5, M.halfLabel.core),
-            label(D, D.t("halfShadow"), x, outer[1] - 4, M.halfLabel.cls)
-          ];
-          for (const lbl of labels) await D.fadeIn(lbl, 350);
+        // Kästchen in der Farbe des Schattens + Name, nebeneinander unter dem Bild
+        for (const [k, [art, name]] of [["core", D.t("coreShadow")], ["half", D.t("halfShadow")]].entries()) {
+          const g = D.el("g", { opacity: 0 }), x = T.legende.x[k];
+          D.el("rect", { x, y: T.legende.y - 11, width: 12, height: 12, class: "shadow shadow--" + art }, g);
+          D.txt(name, { class: "note small text-start", x: x + 17, y: T.legende.y }, g);
+          await D.fadeIn(g, 350);
         }
       }
     },
     {
       // das Wichtigste
       run: async function (D) {
-        for (const [text, x, y] of M.sum(D, M.mid)) await D.fadeIn(label(D, text, x, y, "note"), 350);
+        const B = M.bild;
+        if (B.box) D.svg.setAttribute("viewBox", B.box);
+        // was eine Zeichenfunktion anlegt, in eine Gruppe holen, damit es zusammen einblendet
+        const gruppe = zeichnen => {
+          const vorher = new Set(D.svg.children);
+          zeichnen();
+          const g = D.el("g", { opacity: 0 });
+          for (const n of [...D.svg.children]) if (!vorher.has(n) && n !== g) g.append(n);
+          return g;
+        };
+        const teile = [
+          gruppe(() => { const l = D.lamp(B.lamp.x, B.lamp.y); D.rays(l, -16, 16, 16, B.rayTo, [], 0); }),
+          gruppe(() => D.txt("+", { class: "note note--big", x: B.plus[0], y: B.plus[1] })),
+          gruppe(() => D.ball(B.ball.x, B.ball.y, B.ball.r)),
+          gruppe(() => D.txt("=", { class: "note note--big", x: B.gleich[0], y: B.gleich[1] })),
+          gruppe(() => { D.wall(B.wall.x, B.wall.top, B.wall.bottom); D.shade(B.wall.x, B.wall.shade, "core"); })
+        ];
+        const namen = B.namen.map(([text, x, y, cls]) => label(D, text(D), x, y, cls));
+        for (const [k, teil] of teile.entries()) {
+          await D.fadeIn(teil, 350);
+          if (k % 2 === 0) await D.fadeIn(namen[k / 2], 250);
+        }
         D.cheer();
       }
     }

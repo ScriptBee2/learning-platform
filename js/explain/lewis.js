@@ -71,7 +71,7 @@ function glowPulse(D, dots, times) {
   let p = Promise.resolve();
   for (let i = 0; i < (times || 2); i++) {
     p = p.then(function () {
-      return D.tween(600, function (t) { dots.forEach(function (c) { c.setAttribute("r", 5 + 2.5 * Math.sin(Math.PI * t)); }); });
+      return D.tween(600, function (t) { dots.forEach(function (c) { c._r0 = c._r0 || +c.getAttribute("r"); c.setAttribute("r", c._r0 + 2.5 * Math.sin(Math.PI * t)); }); });
     });
   }
   return p;
@@ -81,28 +81,29 @@ function glowPulse(D, dots, times) {
 // Lewis-Zeichen bleiben gleich groß; auf dem Handy stehen sie enger bzw. in zwei Reihen, lange Sätze umbrochen.
 const PC = {
   cx: 300, wrap: 0,
-  shell: { atom: 150, inner: 34 },                      // Schalenmodell → Außenelektronen
-  dots: { atom: 160, sides: 74, sideY: 165, note: 300 }, // N wird zum Lewis-Zeichen
-  row: { big: [172, 44, 10, 58], name: [250, "sym"], count: 272,   // Periode 2 Punkt für Punkt
-         mini: { x0: 90, pitch: 60, y: 40, R: 15, d: 4, size: 17, dot: 2.6, perRow: 8, rowGap: 0 } },
-  hands: { pos: [[90, 140], [230, 140], [370, 140], [510, 140]], R: 32, d: 8, size: 42, count: 74, note: 96, free: 300 },
+  shell: { atom: 168, inner: 30, k: 1.6, wrap: 30 },   // Schalenmodell → Außenelektronen; Atom vergrößert, Satz zweizeilig
+  dots: { atom: 150, R: 62, d: 14, size: 84, dot: 7, gap: 12, half: 10, note: 290 },   // N wird zum Lewis-Zeichen, groß; gap = Abstand Text–Punkt, half = halbe Texthöhe
+  row: { big: [212, 60, 13, 64, 7], name: [312, "sym"], count: 340,   // Periode 2 Punkt für Punkt; big: y, R, d, Größe, Punkt
+         mini: { x0: 180, pitch: 80, y: 30, R: 24, d: 5, size: 19, dot: 3.5, perRow: 4, rowGap: 58 } },   // kleine Reihe in zwei Reihen
+  // zwei Reihen statt vier nebeneinander: Symbole größer; der Satz unten zweizeilig (am „·“)
+  hands: { pos: [[190, 60], [410, 60], [190, 242], [410, 242]], R: 46, d: 10, size: 54, dot: 6, count: 76, note: 99, free: 400, freeSplit: true },
   pair: {                                               // H₂ und Cl₂
     h: { y: 92, from: [150, 450], to: [270, 330] }, shared: 138,
     cl: { y: 238, from: [130, 470], to: [252, 348] }, octet: 320
   },
-  cl2: { y: [100, 256], x: [252, 348], title: 40, middle: 196, bondLabel: 26, end: 320 },
+  cl2: { y: [100, 256], x: [232, 368], title: 40, middle: 196, bondLabel: 26, end: 320 },   // weiter auseinander: „Bindung“ passt zwischen die Symbole
   nh3: { n: [300, 140], h: { right: [480, 376], left: [120, 224], bottom: [300, 216], bottomFrom: 300 }, name: 290, count: 316 }
 };
 const HANDY = {
   viewBox: "0 0 260 270",
   cx: 130, wrap: 32,
-  shell: { atom: 140, inner: 22 },
-  dots: { atom: 140, sides: 74, sideY: 145, note: 252 },
+  shell: { atom: 140, inner: 22, k: 1, wrap: 32 },
+  dots: { atom: 140, R: 42, d: 10, size: 56, dot: 5, gap: 12, half: 7, note: 252 },
   // kleine Reihe oben in zwei Zeilen zu je 4
-  row: { big: [166, 44, 10, 58], name: [234, "note text-bold"], count: 256,
-         mini: { x0: 40, pitch: 60, y: 24, R: 15, d: 4, size: 17, dot: 2.6, perRow: 4, rowGap: 46 } },
+  row: { big: [166, 44, 10, 58, 5], name: [234, "note text-bold"], count: 256,
+         mini: { x0: 40, pitch: 60, y: 24, R: 20, d: 4, size: 16, dot: 2.6, perRow: 4, rowGap: 54 } },
   // N, O, F, Ne in zwei Reihen
-  hands: { pos: [[65, 40], [195, 40], [65, 148], [195, 148]], R: 26, d: 7, size: 34, count: 44, note: 62, free: 250 },
+  hands: { pos: [[65, 40], [195, 40], [65, 148], [195, 148]], R: 26, d: 7, size: 34, dot: 5, count: 44, note: 62, free: 250, freeSplit: false },
   pair: {
     h: { y: 60, from: [30, 230], to: [100, 160] }, shared: 104,
     cl: { y: 170, from: [40, 220], to: [82, 178] }, octet: 248
@@ -112,6 +113,13 @@ const HANDY = {
 };
 
 // Satz in Zeilen zu höchstens max Zeichen; zuerst am „·“, sonst an Wortgrenzen; max 0: eine Zeile
+function zeilenListe(D, lines, attrs) {
+  const node = D.txt("", attrs);
+  lines.forEach(function (line, n) {
+    D.el("tspan", { x: attrs.x, dy: n ? "1.2em" : (-(lines.length - 1) * 0.6) + "em" }, node).textContent = line;
+  });
+  return node;
+}
 function zeilen(D, text, attrs, max) {
   if (!max || text.length <= max) return D.txt(text, attrs);
   let lines = text.split(" · ");
@@ -147,6 +155,15 @@ function szenen(M) {
     run: async function (D) {
       const A = D.makeAtom(CX, M.shell.atom, { sym: D.atomLabel("N"), tone: "nichtmetall",
         shells: [{ n: 2 }, { n: 5, angles: SLOTS.slice(0, 5) }] });
+      const k = M.shell.k;
+      if (k !== 1) {                                          // Atom größer, Name und Zählzeile bleiben normal groß
+        const r = A.rings[A.rings.length - 1].r + 10;
+        A.g.setAttribute("transform", "translate(" + A.x + " " + A.y + ") scale(" + k + ")");
+        [[A.sym, 28], [A.count, 52]].forEach(function ([node, dy]) {
+          node.setAttribute("transform", "scale(" + 1 / k + ")");
+          node.setAttribute("y", r * k + dy);
+        });
+      }
       await D.buildAtom(A);
       D.markOuter(A, 1);
       A.setCount(D.t("outerElectrons", { n: 5 }), true);
@@ -156,7 +173,7 @@ function szenen(M) {
         A.rings[0].el.setAttribute("opacity", op);
         A.es[0].forEach(function (e) { e.setAttribute("opacity", op); });
       });
-      D.fadeIn(say(D, D.t("innerNotInvolved"), { class: "note small", x: CX, y: M.shell.inner, opacity: 0 }));
+      D.fadeIn(zeilen(D, D.t("innerNotInvolved"), { class: "note small", x: CX, y: M.shell.inner, opacity: 0 }, M.shell.wrap));
       D.calm();
     }
   },
@@ -170,9 +187,9 @@ function szenen(M) {
       A.rings[0].el.setAttribute("opacity", 0.2);
       A.es[0].forEach(function (e) { e.setAttribute("opacity", 0.2); });
       await D.wait(800);
-      const S = D.txt("N", { class: "lsym", x: CX, y: Y, "font-size": 56, opacity: 0 });
+      const S = D.txt("N", { class: "lsym", x: CX, y: Y, "font-size": M.dots.size, opacity: 0 });
       const outer = A.es[1];
-      const R = 42, d = 10;
+      const R = M.dots.R, d = M.dots.d, r0 = +outer[0].getAttribute("r");
       const from = outer.map(function (e) { return [+e.getAttribute("cx"), +e.getAttribute("cy")]; });
       const to = outer.map(function (e, i) { return D.lewisPos(i, 5, R, d); });
       await D.tween(1400, function (t) {
@@ -184,12 +201,21 @@ function szenen(M) {
         outer.forEach(function (e, i) {
           e.setAttribute("cx", from[i][0] + (to[i][0] - from[i][0]) * t);
           e.setAttribute("cy", from[i][1] + (to[i][1] - from[i][1]) * t);
+          e.setAttribute("r", r0 + (M.dots.dot - r0) * t);
         });
       });
+      // Beschriftungen: überall derselbe Abstand vom Punktrand (gap); oben/unten mittig, rechts/links bündig zum Punkt
       const sides = [D.t("top"), D.t("right"), D.t("bottom"), D.t("left")];
+      const G = M.dots.gap, H = M.dots.half, aussen = R + M.dots.dot + G;
+      const lage = [
+        { x: CX, y: Y - aussen - H, cls: "" },
+        { x: CX + aussen, y: Y, cls: " text-start" },
+        { x: CX, y: Y + aussen + H, cls: "" },
+        { x: CX - aussen, y: Y, cls: " text-end" }
+      ];
       for (let i = 0; i < 4; i++) {
-        const p = D.lewisPos(i, 5, M.dots.sides, 0);
-        D.fadeIn(D.txt(sides[i], { class: "note small", x: CX + p[0], y: M.dots.sideY + p[1], opacity: 0 }), 300);
+        D.fadeIn(D.txt(sides[i], { class: "note small" + lage[i].cls, x: lage[i].x, y: lage[i].y,
+          "dominant-baseline": "central", opacity: 0 }), 300);
         await D.wait(250);
       }
       D.fadeIn(say(D, D.t("nitrogenLewis"), { class: "note", x: CX, y: M.dots.note, opacity: 0 }));
@@ -198,9 +224,9 @@ function szenen(M) {
   },
   {
     run: async function (D) {
-      const W = M.row, [by, bR, bd, bsize] = W.big, mini = W.mini;
+      const W = M.row, [by, bR, bd, bsize, bdot] = W.big, mini = W.mini;
       const row = ELEMENTS.filter(function (e) { return e.period === 2; }).sort(function (a, b) { return a.z - b.z; });
-      const L = D.lewis(CX, by, "Li", 0, { R: bR, d: bd, size: bsize });
+      const L = D.lewis(CX, by, "Li", 0, { R: bR, d: bd, size: bsize, dot: bdot });
       const name = D.txt("", { class: W.name[1], x: CX, y: W.name[0] });
       const count = D.txt("", { class: "count", x: CX, y: W.count });
       for (let k = 1; k <= 8; k++) {
@@ -220,7 +246,7 @@ function szenen(M) {
     run: async function (D) {
       const H = M.hands;
       const list = [["N", 5], ["O", 6], ["F", 7], ["Ne", 8]];
-      const syms = list.map(function (it, i) { return D.lewis(H.pos[i][0], H.pos[i][1], it[0], it[1], { R: H.R, d: H.d, size: H.size }); });
+      const syms = list.map(function (it, i) { return D.lewis(H.pos[i][0], H.pos[i][1], it[0], it[1], { R: H.R, d: H.d, size: H.size, dot: H.dot }); });
       await D.wait(600);
       for (let i = 0; i < list.length; i++) {
         const n = list[i][1], [x, y] = H.pos[i];
@@ -229,9 +255,12 @@ function szenen(M) {
         D.fadeIn(D.txt(k === 1 ? D.t("singleOne") : D.t("singleMany", { n: k }), { class: "count" + (k ? " full" : ""), x: x, y: y + H.count, opacity: 0 }), 300);
         D.fadeIn(D.txt(k === 0 ? D.t("noBond") : k === 1 ? D.t("bondOne") : D.t("bondMany", { n: k }), { class: "note small", x: x, y: y + H.note, opacity: 0 }), 300);
         if (k) await glowPulse(D, singles, 2); else await D.wait(900);
-        singles.forEach(function (c) { c.setAttribute("r", 5); });
+        singles.forEach(function (c) { c.setAttribute("r", H.dot); });
       }
-      D.fadeIn(say(D, D.t("freeHand"), { class: "note", x: CX, y: H.free, opacity: 0 }));
+      const frei = D.t("freeHand"), mitte = frei.indexOf(" · ");
+      D.fadeIn(H.freeSplit && mitte > 0
+        ? zeilenListe(D, [frei.slice(0, mitte), frei.slice(mitte + 3)], { class: "note", x: CX, y: H.free, opacity: 0 })
+        : say(D, frei, { class: "note", x: CX, y: H.free, opacity: 0 }));
       D.calm();
     }
   },
@@ -326,8 +355,17 @@ function szenen(M) {
 }
 
 register("lewis", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "96 -14 409 335",
+    "113 18 375 307",
+    "72 -11 455 372",
+    "32 -6 536 438",
+    "81 2 438 358",
+    "98 8 405 331",
+    "70 20 460 376"
+  ],
   accent: "cyan",
-  breit: true,   // kleine Beschriftungen (Periodensystem, Schalen): Dialog bleibt 1180px
   werkzeug: chemieWerkzeug,
   prepare: prepareChemie,
   scenes: szenen(PC),

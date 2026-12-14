@@ -39,6 +39,7 @@
     "alkaliMetals": "i18n:chemie.erklaerung.perioden.beschriftung.alkaliMetals",
     "mainGroup": "i18n:chemie.erklaerung.perioden.beschriftung.mainGroup",
     "periodShells": "i18n:chemie.erklaerung.perioden.beschriftung.periodShells",
-    "mainGroupOuter": "i18n:chemie.erklaerung.perioden.beschriftung.mainGroupOuter"
+    "mainGroupOuter": "i18n:chemie.erklaerung.perioden.beschriftung.mainGroupOuter",
+    "nebengruppen": "i18n:chemie.erklaerung.perioden.beschriftung.nebengruppen"
   }
 }

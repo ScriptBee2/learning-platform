@@ -1,57 +1,25 @@
 import { register } from "../engine/explainer.js";
+import { katexRechnung } from "./katex-rechnung.js";
 // Rechenreihenfolge mit eingefärbten Zahlen: jede Stufe hat eine Farbe (Klammer, Potenz, Punkt, Strich). Was eine
 // Zeile gerade rechnet, und ihr Ergebnis, trägt die Farbe dieser Stufe. Jede Zeile rechnet nur eine Stufe.
 // Ein Maßblatt je Bühne: PC quer (600 × 340), Handy hoch (260 × 270).
 const PC = {
   cx: 300, mitte: 170,
-  zeile: { abstand: 62, abstandLang: 50 },
   // Treppe: vier Stufen nebeneinander, jede tiefer
   treppe: { x0: 30, dx: 138, breite: 130, y0: 60, dy: 55, boden: 300, beschriftung: 34, quer: false }
 };
 const HANDY = {
   viewBox: "0 0 260 270",
   cx: 130, mitte: 135,
-  zeile: { abstand: 46, abstandLang: 40 },
   // Treppe quer: vier Balken untereinander, jeder weiter rechts, Beschriftung im Balken
   treppe: { x0: 10, dx: 30, breite: 150, y0: 30, dy: 56, hoehe: 46, quer: true }
 };
 let M = PC;   // aktuelles Maßblatt, gesetzt von szenen()
 
-const STUFE = { k: "st-k", p: "st-p", m: "st-m", s: "st-s" };
+const STUFE = { k: "st-k", p: "st-p", m: "st-m", s: "st-s" };   // Treppe (Szene 5)
 
-// Rechenzeile aus Stücken: ["= 3 + ", ["m", "4 · 2"]] – farbige Stücke als tspan mit der Klasse ihrer Stufe.
-// Ein führendes "= " wird abgetrennt: das Gleichheitszeichen steht rechtsbündig in einer eigenen Spalte,
-// der Term linksbündig daneben. So stehen alle Gleichheitszeichen und alle Terme untereinander.
-function zeile(D, g, y, stuecke, lang) {
-  const node = D.el("g", { opacity: 0 }, g);
-  const klasse = "rechnung" + (lang ? " rechnung--lang" : "");
-  const teile = stuecke.slice();
-  if (typeof teile[0] === "string" && teile[0].startsWith("= ")) {
-    D.txt("=", { x: 0, y, class: klasse + " rechnung--gleich" }, node);
-    teile[0] = teile[0].slice(2);
-  }
-  const term = D.txt("", { x: 0, y, class: klasse + " rechnung--term" }, node);
-  for (const stueck of teile) {
-    if (typeof stueck === "string") D.el("tspan", {}, term).textContent = stueck;
-    else D.el("tspan", { class: STUFE[stueck[0]] }, term).textContent = stueck[1];
-  }
-  return node;
-}
-
-// Zeilen untereinander, eine nach der anderen. Der ganze Block steht mittig auf der Bühne:
-// alle Zeilen werden unsichtbar angelegt und vermessen, dann wird der Block verschoben.
-async function rechnung(D, zeilen, lang) {
-  const abstand = lang ? M.zeile.abstandLang : M.zeile.abstand;
-  const y0 = M.mitte - abstand * (zeilen.length - 1) / 2;
-  const g = D.el("g", {});
-  const knoten = zeilen.map((z, i) => zeile(D, g, y0 + i * abstand, z, lang));
-  const box = g.getBBox();
-  g.setAttribute("transform", "translate(" + (M.cx - box.x - box.width / 2) + " 0)");
-  for (const k of knoten) {
-    await D.fadeIn(k, 420);
-    await D.wait(450);
-  }
-}
+// Rechnung mit KaTeX: Zeilen aus Stücken, z. B. ["= 3 + ", ["m", "4 · 2"]] (siehe katex-rechnung.js)
+const rechnung = (D, zeilen, lang) => katexRechnung(D, { breite: 2 * M.cx, hoehe: 2 * M.mitte }, zeilen, { lang });
 
 async function scene1(D) {
   await rechnung(D, [["3 + ", ["m", "4 · 2"]], ["= 3", ["s", " + "], ["m", "8"]], ["= ", ["s", "11"]]]);
@@ -102,6 +70,14 @@ function szenen(blatt) {
 }
 
 register("rechenreihenfolge", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "113 17 375 307",
+    "113 17 375 307",
+    "113 17 375 307",
+    "113 17 375 307",
+    null
+  ],
   accent: "blue",
   scenes: szenen(PC),
   handy: { viewBox: HANDY.viewBox, scenes: szenen(HANDY) }

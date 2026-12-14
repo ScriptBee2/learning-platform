@@ -13,6 +13,8 @@ let currentId = null, current = null, sceneIndex = 0, token = 0, narrator = null
 
 // definition.handy (optional): { viewBox, scenes: [{ run }] } – eigene Fassung im Hochformat fürs Handy,
 // gleich viele Szenen wie scenes (die Texte gelten für beide). Ohne sie zeigt auch das Handy die PC-Bühne.
+// definition.ausschnitte (optional): je PC-Szene eine viewBox oder null. Die PC-Bühne ist fast quadratisch
+// (460 × 376 px), die Zeichnungen flach (600 × 340); der Ausschnitt zeigt nur den genutzten Teil, alles wird größer.
 export function register(id, definition) {
   explanations[id] = definition;
 }
@@ -140,7 +142,7 @@ function show(i) {
   ui.next.classList.toggle("is-done", last);
   if (narrator) narrator.talk();
   const handy = HANDY.matches && current.handy;
-  ui.svg.setAttribute("viewBox", handy ? current.handy.viewBox : PC_BUEHNE);
+  ui.svg.setAttribute("viewBox", handy ? current.handy.viewBox : (current.ausschnitte?.[sceneIndex] || PC_BUEHNE));
   ui.stage.classList.toggle("expl-stage--hoch", Boolean(handy));
   (handy ? current.handy.scenes[sceneIndex] : scene).run(toolbox());
 }

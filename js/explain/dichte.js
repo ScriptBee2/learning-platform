@@ -188,6 +188,15 @@ function szenen(M) {
 }
 
 register("dichte", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "58 13 375 307",
+    "34 -44 532 435",
+    "45 -46 542 443",
+    "100 11 400 327",
+    "46 -48 508 415",
+    "96 19 428 350"
+  ],
   accent: "purple",
   werkzeug: physikWerkzeug,
   scenes: szenen(PC),

@@ -129,6 +129,7 @@
 .prose { line-height: var(--lh-relaxed); }
 .prose > * + * { margin-top: var(--sp-3); }
 .prose ul, .prose ol, .card-list { padding-left: var(--sp-5); }
+.prose ul.sfs-zeilen { padding-left: 0; }   /* Erklär-Zeilen: gleicher Abstand links wie rechts */
 .card-list { line-height: var(--lh-relaxed); }
 .prose li + li, .card-list li + li { margin-top: var(--sp-2); }
 

@@ -12,6 +12,12 @@ export function physikWerkzeug({ el, txt, tween }) {
 
   function lamp(x, y, text) {
     const g = el("g", { class: "lamp" });
+    if (!document.getElementById("lampGlow")) {                // weicher Lichtschein, Farben über Klassen (explainer.css)
+      const verlauf = el("radialGradient", { id: "lampGlow" }, el("defs", {}));
+      el("stop", { offset: "0%", class: "lamp-schein__innen" }, verlauf);
+      el("stop", { offset: "100%", class: "lamp-schein__aussen" }, verlauf);
+    }
+    el("circle", { cx: x, cy: y, r: LAMP_R + 14, fill: "url(#lampGlow)" }, g);
     el("circle", { cx: x, cy: y, r: LAMP_R, class: "lamp__glass" }, g);
     el("circle", { cx: x, cy: y, r: 9, class: "lamp__core" }, g);
     label(text, x, y + LAMP_R + 22);
@@ -178,11 +184,16 @@ export function physikWerkzeug({ el, txt, tween }) {
   }
 
   // Auge bei pos, schaut in Richtung target
+  // Auge: Umriss bleibt waagerecht, Iris mit Pupille und Glanzpunkten schaut zum Ziel
   function eye(pos, target, parent) {
-    const deg = Math.atan2(target.y - pos.y, target.x - pos.x) * 180 / Math.PI + 180;
-    const g = el("g", { transform: `translate(${pos.x} ${pos.y}) rotate(${deg})` }, parent);
-    el("path", { d: "M-22 0 Q0 -16 22 0 Q0 16 -22 0 Z", class: "eye" }, g);
-    el("circle", { r: 6, class: "eye__pupil" }, g);
+    const a = Math.atan2(target.y - pos.y, target.x - pos.x);
+    const g = el("g", { transform: `translate(${pos.x} ${pos.y})` }, parent);
+    el("path", { d: "M-22 0 Q0 -21 22 0 Q0 16 -22 0 Z", class: "eye" }, g);
+    const blick = el("g", { transform: `translate(${(Math.cos(a) * 5).toFixed(1)} ${(Math.sin(a) * 1.5).toFixed(1)})` }, g);
+    el("circle", { cy: -1.3, r: 8.8, class: "eye__iris" }, blick);
+    el("circle", { cy: -1.3, r: 4.2, class: "eye__pupil" }, blick);
+    el("circle", { cx: 3.1, cy: -4.7, r: 2.1, class: "eye__glanz" }, blick);
+    el("circle", { cx: -3.1, cy: 1.3, r: 0.9, class: "eye__glanz" }, blick);
     return g;
   }
 

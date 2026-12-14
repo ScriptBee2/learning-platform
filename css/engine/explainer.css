@@ -67,8 +67,8 @@
 .expl-stage .note.text-start { text-anchor: start; }
 .expl-stage .note.text-end   { text-anchor: end; }
 .expl-stage .note.text-bold  { font-weight: 700; }
-.expl-stage .note.text-row   { fill: var(--pt-row); }
-.expl-stage .note.text-col   { fill: var(--pt-col); }
+.expl-stage .note.text-row   { fill: color-mix(in srgb, var(--pt-row) 65%, #000); }   /* Schrift dunkler als die Kästchen, sonst zu hell */
+.expl-stage .note.text-col   { fill: color-mix(in srgb, var(--pt-col) 75%, #000); }
 .expl-stage .charge     { fill: var(--tone); font-family: var(--font); font-size: 22px; font-weight: 900; text-anchor: middle; }
 /* Atomkern mit Gesicht; Farbe über eine tone-Klasse am Atom */
 .expl-stage .atom-core  { fill: var(--tone, var(--text-muted)); }
@@ -106,9 +106,13 @@
 .expl-stage .pt.hot rect { fill: var(--pt-hot); }
 .expl-stage .pt.on .pt-sym, .expl-stage .pt.row .pt-sym, .expl-stage .pt.col .pt-sym, .expl-stage .pt.hot .pt-sym { fill: var(--on-accent); }
 .expl-stage .pt-sym--lg { font-size: 16px; }
+.expl-stage .pt-table--kompakt .pt-sym { font-size: 15px; }   /* große Kästchen: nur Hauptgruppen */
+.expl-stage .pt-neben  { fill: #e2e8f0; stroke: #cbd5e1; stroke-dasharray: 3 3; }
+.expl-stage .pt-neben__text { fill: #64748b; font-family: var(--font); font-size: 11.5px; text-anchor: middle; dominant-baseline: central; }
 .expl-stage .pt.on .pt-label { fill: var(--on-accent); }
 .expl-stage .pt.dim rect { opacity: 0.35; }
 .expl-stage .pt-label  { fill: var(--text-muted); font-family: var(--font); font-size: 12px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+.expl-stage:not(.expl-stage--hoch) .pt-label--zeile { font-size: 18px; fill: #000; }   /* Hauptgruppen-Nummern unter der Element-Reihe */
 
 .expl-card {
   container-type: inline-size;  min-height: 0;
@@ -184,11 +188,6 @@
   .expl-stage.expl-stage--hoch .calc--formula { font-size: 30px; }
   .expl-stage.expl-stage--hoch .formula { font-size: 18px; }       /* Formel über die ganze Breite */
   .expl-stage.expl-stage--hoch .col-head { font-size: 12px; }      /* zwei Spalten nebeneinander */
-  .expl-stage.expl-stage--hoch .rechnung { font-size: 24px; }       /* Rechenreihenfolge: Zeile über die ganze Breite */
-  .expl-stage.expl-stage--hoch .rechnung--lang { font-size: 20px; }
-  .expl-stage.expl-stage--hoch .bruch { font-size: 20px; }
-  .expl-stage.expl-stage--hoch .bruch.rechnung--lang { font-size: 18px; }
-  .expl-stage.expl-stage--hoch .bruchstrich { stroke-width: 2; }
   .expl-dialog__head .muted { display: none; }
 }
 @media (max-width: 420px) {
@@ -251,10 +250,12 @@
 .step-arrow, .step-arrow svg { display: block; width: 100%; height: 100%; }
 
 /* Physik (Licht): Lampe, Strahlen, Wand, Körper, Schatten – js/physik/zeichnen.js */
-.expl-stage .lamp__glass  { fill: #fde68a; stroke: #f59e0b; stroke-width: 3; }
-.expl-stage .lamp__core   { fill: #fbbf24; }
+.expl-stage .lamp__glass  { fill: #fef08a; stroke: #eab308; stroke-width: 2; }
+.expl-stage .lamp-schein__innen  { stop-color: #fde047; stop-opacity: 0.55; }
+.expl-stage .lamp-schein__aussen { stop-color: #fde047; stop-opacity: 0; }
+.expl-stage .lamp__core   { fill: #fff; }
 .expl-stage .ray          { stroke: #f59e0b; stroke-width: var(--strahl-breite, 2.5); stroke-linecap: round; }
-.expl-stage .wall         { fill: #fffdf5; stroke: var(--neutral, #94a3b8); stroke-width: 2; }
+.expl-stage .wall         { fill: #fff; stroke: #cbd5e1; stroke-width: 2; }
 .expl-stage .body circle  { fill: #93c5fd; stroke: #1d4ed8; stroke-width: 3; }
 .expl-stage .shadow--core { fill: #334155; }
 .expl-stage .shadow--half { fill: #94a3b8; }
@@ -285,8 +286,10 @@
 .expl-stage .pencil       { stroke: #f59e0b; stroke-width: 10; stroke-linecap: round; }
 .expl-stage .pencil--seen { opacity: 0.45; }
 .expl-stage .sight-line   { stroke: #64748b; stroke-width: 2; stroke-dasharray: 5 6; }
-.expl-stage .eye          { fill: #fff; stroke: #1e293b; stroke-width: 2.5; }
-.expl-stage .eye__pupil   { fill: #1d4ed8; }
+.expl-stage .eye          { fill: #fff; stroke: #334155; stroke-width: 2; stroke-linejoin: round; }
+.expl-stage .eye__iris    { fill: #38bdf8; }
+.expl-stage .eye__pupil   { fill: #1e293b; }
+.expl-stage .eye__glanz   { fill: #fff; }
 .expl-stage .road         { fill: #cbd5e1; }
 .expl-stage .sand         { fill: #fde68a; }
 .expl-stage .sand-edge    { stroke: #a16207; stroke-width: 3; }
@@ -299,6 +302,7 @@
 .expl-stage .optic-axis    { stroke: #94a3b8; stroke-width: 1.5; stroke-dasharray: 8 6; }
 .expl-stage polyline.ray   { fill: none; }
 .expl-stage .focus         { fill: #dc2626; }
+.expl-stage .knick         { fill: none; stroke: #dc2626; stroke-width: 2.5; vector-effect: non-scaling-stroke; }   /* Knickstellen an der Linse */
 .expl-stage .dimension     { stroke: #475569; stroke-width: 2; }
 .expl-stage .sun__disc     { fill: #fbbf24; stroke: #f59e0b; stroke-width: 3; }
 .expl-stage .sun__ray      { stroke: #f59e0b; stroke-width: 3; stroke-linecap: round; }
@@ -390,22 +394,22 @@
 .expl-stage .note.verdict--yes { fill: var(--success-text); font-weight: 700; }
 .expl-stage .note.verdict--no  { fill: #dc2626; font-weight: 700; }
 /* Rechenreihenfolge: eingefärbte Zahlen, jede Stufe eine Farbe (Klammer rot, Potenz lila, Punkt blau, Strich gelb) */
-.expl-stage .rechnung        { fill: var(--text); font-family: var(--font); font-size: 36px; font-weight: 800; text-anchor: middle; dominant-baseline: central; white-space: pre; }
-.expl-stage .rechnung--lang  { font-size: 30px; }
-.expl-stage .rechnung--gleich { text-anchor: end; transform: translateX(-0.3em); }   /* Spalte der Gleichheitszeichen links vom Term */
-.expl-stage .rechnung--term   { text-anchor: start; }
+/* Rechnungen mit KaTeX (Rechenreihenfolge, Brüche): Spalte „=“ rechtsbündig, Term linksbündig; bewusst nicht zu groß */
+.expl-rechnung { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--text); font-size: 24px; }
+.expl-rechnung--lang { font-size: 21px; }
+.expl-rechnung__raster { display: grid; grid-template-columns: auto auto auto; column-gap: 0.35em; row-gap: 0.75em; align-items: center; }
+.expl-rechnung__links { text-align: right; }
+.expl-rechnung__gleich { text-align: center; }
+.expl-rechnung__term { text-align: left; }
+.expl-rechnung .katex { font-size: 1em; }
+.expl-stage--hoch .expl-rechnung { font-size: 23px; }
+.expl-stage--hoch .expl-rechnung--lang { font-size: 19px; }
 /* Brüche: Zähler und Nenner mittig über und unter dem Bruchstrich, etwas kleiner als die Rechenzeile */
-.expl-stage .bruch          { fill: var(--text); font-family: var(--font); font-size: 30px; font-weight: 800; text-anchor: middle; dominant-baseline: central; white-space: pre; }
-.expl-stage .bruch.rechnung--lang { font-size: 26px; }
-.expl-stage .bruchstrich    { stroke: var(--text); stroke-width: 2.5; stroke-linecap: round; }
 .expl-stage .st-k { fill: var(--st-k); }
 .expl-stage .st-p { fill: var(--st-p); }
 .expl-stage .st-m { fill: var(--st-m); }
 .expl-stage .st-s { fill: var(--st-s); }
 .expl-stage .st-y { fill: var(--st-y); }
-.expl-stage .aus  { fill: color-mix(in srgb, var(--text-muted) 55%, transparent); }              /* Brüche: was in dieser Zeile nicht interessiert */
-.expl-stage .bruchstrich.aus { stroke: color-mix(in srgb, var(--text-muted) 55%, transparent); }
-.expl-stage .st-d { fill: var(--text); }
 .expl-bild__rahmen { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
 .expl-bild svg { display: block; width: 100%; height: auto; }
 .expl-stage .stufe           { stroke-width: 2.5; }
@@ -434,7 +438,6 @@
   width: 1.4em; height: 1.4em; border-radius: 50%; display: grid; place-items: center;
   font-size: 0.85em; font-weight: 700; border: solid thin var(--line-soft); color: var(--text); }
 
-/* Beschriftungen auf der Bühne: schwarz und 20px (PC). Nicht bei Chemie (expl-dialog--breit, kleine Kästchen
-   und feste Zeilenabstände) und nicht auf dem Handy (expl-stage--hoch, eigene viewBox). Farbige Beschriftungen behalten ihre Farbe, Flächen-Texte (area-text) ihre Größe. */
-.expl-dialog:not(.expl-dialog--breit) .expl-stage:not(.expl-stage--hoch) :is(.note:not(.area-text), .count, .formula-tag, .col-head, .clock__text, .hour-piece__time, .hour-piece__km, .pause-label, .num-done) { font-size: 20px; }
-.expl-dialog:not(.expl-dialog--breit) .expl-stage:not(.expl-stage--hoch) :is(.note:not(.water-label, .hot-label, .verdict--yes, .verdict--no, .text-row, .text-col), .count:not(.full), .formula-tag, .col-head) { fill: #000; }
+/* Beschriftungen auf der Bühne: schwarz und 20px (PC), alle Fächer. Nicht auf dem Handy (expl-stage--hoch, eigene viewBox). Farbige Beschriftungen behalten ihre Farbe, Flächen-Texte (area-text) ihre Größe. */
+.expl-stage:not(.expl-stage--hoch) :is(.note:not(.area-text), .count, .formula-tag, .col-head, .clock__text, .hour-piece__time, .hour-piece__km, .pause-label, .num-done) { font-size: 20px; }
+.expl-stage:not(.expl-stage--hoch) :is(.note:not(.water-label, .hot-label, .verdict--yes, .verdict--no, .text-row, .text-col), .count:not(.full), .formula-tag, .col-head) { fill: #000; }

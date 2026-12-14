@@ -202,6 +202,16 @@ function szenen(M) {
 }
 
 register("stromkreis", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "100 6 400 327",
+    "102 21 396 324",
+    "102 7 396 324",
+    "100 6 400 327",
+    "102 -10 396 324",
+    "101 -11 398 325",
+    "102 7 396 324"
+  ],
   accent: "green",
   werkzeug: physikWerkzeug,
   scenes: szenen(PC),

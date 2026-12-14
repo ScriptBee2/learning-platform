@@ -29,4 +29,9 @@ bruchErklaerung("brueche-dividieren", [
     ], true);
     R.cheer();
   }
+], [
+  "61 -22 478 391",
+  "113 17 375 307",
+  "108 6 384 314",
+  "99 6 401 328"
 ]);

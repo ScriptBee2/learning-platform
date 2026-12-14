@@ -133,6 +133,15 @@ function szenen(M) {
 }
 
 register("geschwindigkeit", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    null,
+    null,
+    "26 -44 548 448",
+    null,
+    null,
+    "26 -48 548 448"
+  ],
   accent: "blue",
   werkzeug: physikWerkzeug,
   scenes: szenen(PC),

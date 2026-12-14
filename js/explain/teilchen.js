@@ -272,6 +272,17 @@ function szenen(M) {
 }
 
 register("teilchen", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "46 6 394 322",
+    "109 32 382 312",
+    "62 -38 501 410",
+    null,
+    "143 18 429 351",
+    "114 -7 398 325",
+    null,
+    "72 -15 456 373"
+  ],
   accent: "red",
   werkzeug: physikWerkzeug,
   scenes: szenen(PC),

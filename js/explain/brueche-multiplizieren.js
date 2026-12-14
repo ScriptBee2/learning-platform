@@ -31,4 +31,9 @@ bruchErklaerung("brueche-multiplizieren", [
     ], true);
     R.cheer();
   }
+], [
+  "72 -13 456 373",
+  "113 17 375 307",
+  "99 6 401 328",
+  "77 -12 445 364"
 ]);

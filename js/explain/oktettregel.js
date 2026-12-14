@@ -4,29 +4,30 @@ import { chemieWerkzeug, prepareChemie } from "../chemie/zeichnen.js";
 // Ein Maßblatt je Bühne: PC quer (600 × 340), Handy hoch (260 × 270), wie bei Licht-Schatten.
 // Auf dem Handy sind zwei Atome nebeneinander verkleinert (k), Namen und Zählzeilen bleiben voll groß.
 const PC = {
-  cx: 300, single: 150,
-  ion: { x: [160, 440], y: 150, k: 1, step: 55, attract: 320, split: false },
-  share: { cy: 160, gap: { Cl: 200, H: 150 }, k: { Cl: 1, H: 1 }, split: false },
+  cx: 300, single: 150, singleK: 1.5,                   // einzelnes Atom vergrößert
+  ion: { x: [150, 450], y: 150, k: 1.3, step: 40, attract: 330, split: true },
+  share: { cy: 160, gap: { Cl: 172, H: 150 }, k: { Cl: 1.4, H: 1.5 }, split: false },
   sum: { eight: 150, satisfied: 190, cols: true, a: 250, b: 274 }
 };
 const HANDY = {
   viewBox: "0 0 260 270",
-  cx: 130, single: 140,
+  cx: 130, single: 140, singleK: 1,
   ion: { x: [58, 202], y: 128, k: 0.7, step: 8, attract: 244, split: true },   // rücken nur ein Stück zusammen
   share: { cy: 120, gap: { Cl: 78, H: 80 }, k: { Cl: 0.75, H: 1 }, split: true },
   // die drei Wege untereinander: Wort rechtsbündig, Beispiel daneben
   sum: { eight: 100, satisfied: 136, cols: false, rows: [182, 214, 246], a: 118, b: 134 }
 };
 
-// Atom um k verkleinern; Name und Zählzeile bleiben in voller Schriftgröße unter dem kleineren Atom
+// Atom um k verkleinern oder vergrößern; Name und Zählzeile bleiben in voller Schriftgröße darunter
+// (beim Vergrößern 10 Einheiten mehr Abstand, damit der Name unter dem Leuchtring steht)
 function verkleinern(A, k) {
   if (k === 1) return;
-  const labelR = A.rings[A.rings.length - 1].r;
+  const labelR = A.rings[A.rings.length - 1].r + (k > 1 ? 10 / k : 0);
   const place = () => A.g.setAttribute("transform", "translate(" + A.x + " " + A.y + ") scale(" + k + ")");
   const move = A.moveTo;
   A.moveTo = (nx, ny) => { move(nx, ny); place(); };
   place();
-  [[A.sym, 28], [A.count, 47]].forEach(([node, dy]) => {
+  [[A.sym, 28], [A.count, 52]].forEach(([node, dy]) => {
     node.setAttribute("transform", "scale(" + 1 / k + ")");
     node.setAttribute("y", labelR * k + dy);
   });
@@ -59,7 +60,7 @@ function szenen(M) {
     D.markOuter(L, top); D.markOuter(Rt, top);
     L.face("sad"); Rt.face("sad");
     L.setCount(D.t("outer", { n: o.own + 1, cap: o.cap })); Rt.setCount(D.t("outer", { n: o.own + 1, cap: o.cap }));
-    const yCount = cy + rk + 47;
+    const yCount = cy + rk + (k > 1 ? 10 : 0) + 66;   // mit Luft unter den Namen
     await D.wait(1100);
     const half = rk * Math.cos(Math.PI / 4);
     const l0 = L.x, r0 = Rt.x;
@@ -69,7 +70,7 @@ function szenen(M) {
     const pair = D.el("ellipse", { cx: CX, cy: cy, rx: 12 * k, ry: half + 10 * k, class: "pair", opacity: 0 });
     D.svg.insertBefore(pair, D.svg.firstChild);
     await D.fadeIn(pair);
-    const lbl = D.txt(D.t("sharedPair"), { class: "note small", x: CX, y: cy - rk - 16, opacity: 0 });
+    const lbl = D.txt(D.t("sharedPair"), { class: "note small", x: CX, y: cy - rk - 28, opacity: 0 });   // Abstand zum Ring
     D.fadeIn(lbl);
     L.face("happy"); Rt.face("happy");
     L.setCount(""); Rt.setCount("");
@@ -88,6 +89,7 @@ function szenen(M) {
       run: async function (D) {
         const cl = D.makeAtom(CX, M.single, { sym: D.atomLabel("Cl"), tone: "green",
           shells: [{ n: 2 }, { n: 8 }, { n: 7, angles: [-90, -45, 0, 45, 90, 135, 225] }], seats: [180] });
+        verkleinern(cl, M.singleK);
         cl.face("neutral");
         await D.buildAtom(cl);
         D.markOuter(cl, 2);
@@ -100,11 +102,12 @@ function szenen(M) {
     {
       run: async function (D) {
         const ne = D.makeAtom(CX, M.single, { sym: D.atomLabel("Ne"), tone: "purple", shells: [{ n: 2 }, { n: 8 }] });
+        verkleinern(ne, M.singleK);
         await D.buildAtom(ne);
         D.markOuter(ne, 1);
         ne.face("happy");
         ne.setCount(D.t("outerShellFull"), true);
-        D.sparkle(CX, M.single, 70);
+        D.sparkle(CX, M.single, 70 * M.singleK);
         D.cheer();
       }
     },
@@ -185,8 +188,16 @@ function szenen(M) {
 }
 
 register("oktettregel", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "113 26 375 307",
+    "113 4 375 307",
+    "56 10 490 401",
+    "32 -41 536 438",
+    "70 -10 460 376",
+    "59 -33 470 384"
+  ],
   accent: "cyan",
-  breit: true,   // kleine Beschriftungen (Periodensystem, Schalen): Dialog bleibt 1180px
   werkzeug: chemieWerkzeug,
   prepare: prepareChemie,
   scenes: szenen(PC),

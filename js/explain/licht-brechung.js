@@ -210,6 +210,16 @@ function szenen(M) {
 }
 
 register("licht-brechung", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "178 6 414 338",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
   accent: "yellow",
   werkzeug: physikWerkzeug,
   scenes: szenen(PC),

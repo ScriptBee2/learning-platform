@@ -7,12 +7,12 @@ const SLOTS = [-90, 0, 90, 180, -45, 45, 135, 225];
 // Ein Maßblatt je Bühne: PC quer (600 × 340), Handy hoch (260 × 270), wie bei Licht-Schatten.
 // Auf dem Handy: Periodensystem kleiner (ohne Symbole), Atome verkleinert (k), Namen in voller Größe.
 const PC = {
-  cx: 300, table: { y: 52 }, note: 312, wrap: 0, staggerGroups: false,
-  alkali: { x: [110, 300, 490], y: 140, k: 1, tag: 30, fullName: true, countBelow: null },
-  row: { w: 48, gap: 8, y0: 18, atom: [300, 172] },
+  cx: 300, table: { kompakt: true, cell: 32, gap: 3, y: 36 }, note: 322, noteSplit: true, wrap: 0, staggerGroups: false,   // nur Hauptgruppen, große Kästchen mit Symbol
+  alkali: { x: [118, 300, 482], y: 140, k: 1.2, note: 340, tag: 30, fullName: true, countBelow: null },
+  row: { w: 52, gap: 8, y0: 18, atom: [300, 196], k: 1.6 },   // Atom vergrößert, Namen bleiben normal groß
   find: {                                    // Periode und Hauptgruppe ablesen (Chlor)
-    table: { cell: 14, gap: 2, y: 26 }, periodAt: "left", groupY: 14,
-    atom: [170, 232], k: 1, lines: { x: 268, y: [218, 252] }, split: false
+    table: { kompakt: true, cell: 18, gap: 2, y: 26 }, periodAt: "left", groupY: 14,
+    atom: [170, 252], k: 1, lines: { x: 262, y: [216, 282] }, split: true   // zweizeilig, sonst läuft die lange Zeile rechts hinaus
   }
 };
 const HANDY = {
@@ -21,7 +21,7 @@ const HANDY = {
   staggerGroups: true,                       // Hauptgruppen-Nummern abwechselnd in zwei Höhen: sonst zu eng
   // Li, Na, K verkleinert nebeneinander, nur das Symbol darunter
   alkali: { x: [36, 118, 212], y: 112, k: 0.55, tag: 30, fullName: false, countBelow: [214, 244] },
-  row: { w: 28, gap: 3, y0: 14, atom: [130, 136] },
+  row: { w: 28, gap: 3, y0: 14, atom: [130, 136], k: 1 },
   find: {
     table: { cell: 11, gap: 2, x: 8, y: 26, symbols: false }, periodAt: "below", groupY: 16,
     atom: [62, 188], k: 0.7, lines: { x: 124, y: [168, 220] }, split: true
@@ -38,13 +38,20 @@ const ALKALI = [
 function verkleinern(A, k, labelR) {
   if (k === 1) return;
   A.g.setAttribute("transform", "translate(" + A.x + " " + A.y + ") scale(" + k + ")");
-  [[A.sym, 28], [A.count, 47]].forEach(function ([node, dy]) {
+  [[A.sym, 28], [A.count, 52]].forEach(function ([node, dy]) {
     node.setAttribute("transform", "scale(" + 1 / k + ")");
     node.setAttribute("y", labelR * k + dy);
   });
 }
 
 // Text in Zeilen zu höchstens max Zeichen (an Wortgrenzen); max 0: eine Zeile
+function zeilenListe(D, lines, attrs) {
+  const node = D.txt("", attrs);
+  lines.forEach(function (line, n) {
+    D.el("tspan", { x: attrs.x, dy: n ? "1.2em" : (-(lines.length - 1) * 0.6) + "em" }, node).textContent = line;
+  });
+  return node;
+}
 function zeilen(D, text, attrs, max) {
   if (!max || text.length <= max) return D.txt(text, attrs);
   const node = D.txt("", attrs), lines = [];
@@ -73,14 +80,14 @@ function szenen(M) {
   function makeAlkali(D, i) {
     const a = ALKALI[i];
     const A = D.makeAtom(AL.x[i], AL.y, { sym: AL.fullName ? D.atomLabel(a.sym) : a.sym, tone: "alkali", shells: a.shells, labelR: 76 });
-    verkleinern(A, AL.k, 76);
+    verkleinern(A, AL.k, AL.k > 1 ? 76 + 10 / AL.k : 76);   // größer: Namen unter dem Leuchtring
     return A;
   }
 
   return [
     {
       run: async function (D) {
-        const T = D.miniTable(M.table);
+        const T = D.miniTable({ ...M.table, nebenText: D.t("nebengruppen") });
         const labels = T.rowLabels();
         for (let p = 1; p <= 7; p++) {
           T.mark(function (c) { return c.period === p; }, "row");
@@ -88,7 +95,10 @@ function szenen(M) {
           await D.wait(650);
         }
         T.mark(function () { return false; }, "row");
-        D.fadeIn(zeilen(D, D.t("readLikeBook"), { class: "note", x: M.cx, y: M.note, opacity: 0 }, M.wrap));
+        const buch = D.t("readLikeBook"), am = buch.indexOf(": ");
+        D.fadeIn(M.noteSplit && am > 0                         // PC: zweizeilig, Umbruch nach dem Doppelpunkt
+          ? zeilenListe(D, [buch.slice(0, am + 1), buch.slice(am + 2)], { class: "note", x: M.cx, y: M.note, opacity: 0 })
+          : zeilen(D, buch, { class: "note", x: M.cx, y: M.note, opacity: 0 }, M.wrap));
         D.calm();
       }
     },
@@ -107,7 +117,7 @@ function szenen(M) {
     },
     {
       run: async function (D) {
-        const T = D.miniTable(M.table);
+        const T = D.miniTable({ ...M.table, nebenText: D.t("nebengruppen") });
         const labels = T.groupLabels();
         if (M.staggerGroups) labels.forEach(function (label, i) { if (i > 1 && i % 2) label.setAttribute("y", T.y0 - 22); });
         T.mark(function (c) { return !c.main; }, "dim");
@@ -117,7 +127,10 @@ function szenen(M) {
           D.fadeIn(labels[i], 300);
           await D.wait(450);
         }
-        D.fadeIn(zeilen(D, D.t("mainGroupsNote"), { class: "note", x: M.cx, y: M.note, opacity: 0 }, M.wrap));
+        const gruppen = D.t("mainGroupsNote"), punkt = gruppen.indexOf(" · ");
+        D.fadeIn(M.noteSplit && punkt > 0                      // PC: zweizeilig, Umbruch am Mittelpunkt
+          ? zeilenListe(D, [gruppen.slice(0, punkt), gruppen.slice(punkt + 3)], { class: "note", x: M.cx, y: M.note, opacity: 0 })
+          : zeilen(D, gruppen, { class: "note", x: M.cx, y: M.note, opacity: 0 }, M.wrap));
         D.calm();
       }
     },
@@ -131,7 +144,7 @@ function szenen(M) {
           const g = D.el("g", { class: "pt", "data-cat": e.cat, transform: "translate(" + (x0 + i * (w + gap)) + " " + y0 + ")" });
           D.el("rect", { width: w, height: w, rx: 7 }, g);
           D.txt(e.sym, { x: w / 2, y: w / 2 + 1, class: "pt-sym pt-sym--lg" }, g);
-          D.txt(ROM[i], { x: w / 2, y: w + 14, class: "pt-label" }, g);
+          D.txt(ROM[i], { x: w / 2, y: w + 16, class: "pt-label pt-label--zeile" }, g);
           return g;
         });
         let A = null;
@@ -141,6 +154,7 @@ function szenen(M) {
           if (A) A.g.remove();
           A = D.makeAtom(ax, ay, { sym: D.atomLabel(e.sym), tone: e.cat,
             shells: [{ n: 2 }, { n: k, angles: SLOTS.slice(0, k) }] });
+          verkleinern(A, R.k, A.rings[A.rings.length - 1].r + 10);   // +10: Name unter dem Leuchtring, nicht darauf
           if (k === 1) await D.buildAtom(A, true);
           else {
             D.showAll(A);
@@ -150,7 +164,7 @@ function szenen(M) {
           }
           D.markOuter(A, 1);
           A.setCount(k === 1 ? D.t("mainGroupOuterOne", { group: ROM[k - 1] }) : D.t("mainGroupOuterMany", { group: ROM[k - 1], n: k }), k === 8);
-          if (k === 8) { A.face("happy"); D.sparkle(ax, ay, 52); D.cheer(); }
+          if (k === 8) { A.face("happy"); D.sparkle(ax, ay, 52 * R.k); D.cheer(); }
           await D.wait(k === 1 ? 1300 : 1050);
         }
       }
@@ -169,7 +183,7 @@ function szenen(M) {
           D.fadeIn(D.txt(D.t("oneOuterElectron"), { class: "note text-bold count full", x: M.cx, y: AL.countBelow[0], opacity: 0 }));
           D.fadeIn(zeilen(D, D.t("alkaliMetals"), { class: "note", x: M.cx, y: AL.countBelow[1], opacity: 0 }, M.wrap));
         } else {
-          D.fadeIn(D.txt(D.t("alkaliMetals"), { class: "note", x: M.cx, y: M.note, opacity: 0 }));
+          D.fadeIn(D.txt(D.t("alkaliMetals"), { class: "note", x: M.cx, y: AL.note || M.note, opacity: 0 }));
         }
         await D.wait(500);
         for (let i = 0; i < 3; i++) {
@@ -185,7 +199,7 @@ function szenen(M) {
     {
       run: async function (D) {
         const F = M.find;
-        const T = D.miniTable({ ...F.table, symbols: false });
+        const T = D.miniTable({ ...F.table, symbols: false, nebenText: F.table.kompakt && F.table.cell >= 24 ? D.t("nebengruppen") : "" });
         const cl = T.cellAt("Cl");
         const rowY = T.y0 + 2 * T.pitch + T.cell / 2 + 1;
         const colX = cl.x + T.cell / 2;
@@ -217,8 +231,16 @@ function szenen(M) {
 }
 
 register("perioden", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "89 20 409 334",
+    "49 -66 544 445",
+    "87 4 427 349",
+    "50 -29 500 409",
+    "29 -35 568 464",
+    "46 -18 461 377"
+  ],
   accent: "cyan",
-  breit: true,   // kleine Beschriftungen (Periodensystem, Schalen): Dialog bleibt 1180px
   werkzeug: chemieWerkzeug,
   prepare: prepareChemie,
   scenes: szenen(PC),

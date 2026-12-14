@@ -11,8 +11,10 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
   const back = ease.back;
 
   function makeAtom(x, y, o) {
-    const g = el("g", { class: "tone-" + o.tone, transform: "translate(" + x + " " + y + ")" });
-    const A = { g, x, y, rings: [], es: [], seats: [] };
+    // o.k: Atom vergrößern/verkleinern; Name und Zählzeile bleiben in normaler Schriftgröße
+    const k = o.k || 1, lage = (nx, ny) => "translate(" + nx + " " + ny + ")" + (k === 1 ? "" : " scale(" + k + ")");
+    const g = el("g", { class: "tone-" + o.tone, transform: lage(x, y) });
+    const A = { g, x, y, k, rings: [], es: [], seats: [] };
     o.shells.forEach((s, i) => {
       const r = s.r || SHELL_RADII[i + 1];
       const dim = o.dimInner && i < o.shells.length - 1;
@@ -41,9 +43,10 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
     el("circle", { cx: 4.5, cy: -3, r: 1.8, class: "atom-eye" }, core);
     A.mouth = el("path", { d: "M-4 5 L4 5", class: "atom-mouth" }, core);
     A.core = core;
-    const labelRadius = o.labelR || A.rings[A.rings.length - 1].r;
-    A.sym = txt(o.sym, { class: "sym", y: labelRadius + 28, opacity: 0 }, g);
-    A.count = txt("", { class: "count", y: labelRadius + 47 }, g);
+    const labelRadius = (o.labelR || A.rings[A.rings.length - 1].r) * k + (k > 1 ? 10 : 0);   // größer: unter dem Leuchtring
+    const gegen = k === 1 ? {} : { transform: "scale(" + 1 / k + ")" };
+    A.sym = txt(o.sym, { class: "sym", y: labelRadius + 28, opacity: 0, ...gegen }, g);
+    A.count = txt("", { class: "count", y: labelRadius + 52, ...gegen }, g);   // Abstand reicht auch für 20 px
     A.face = mood => {
       A.mouth.setAttribute("d", mood === "happy" ? "M-5 3 Q0 9 5 3" : mood === "sad" ? "M-5 7 Q0 1 5 7" : "M-4 5 L4 5");
     };
@@ -54,7 +57,7 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
     A.moveTo = (nx, ny) => {
       A.x = nx;
       A.y = ny;
-      g.setAttribute("transform", "translate(" + nx + " " + ny + ")");
+      g.setAttribute("transform", lage(nx, ny));
     };
     A.setAngle = (e, a) => {
       const p = pol(e._r, a);
@@ -96,14 +99,23 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
   }
 
   function miniTable(o = {}) {
+    // kompakt: nur die Hauptgruppen (I, II | III bis VIII), dazwischen ein gestrichelter Platzhalter „Nebengruppen“
     const cell = o.cell || 28, gap = o.gap == null ? 3 : o.gap, pitch = cell + gap;
-    const x0 = o.x == null ? (600 - 18 * pitch + gap) / 2 : o.x;
+    const LUECKE = 2.6, spalten = o.kompakt ? 8 + LUECKE : 18;
+    const spalte = group => !o.kompakt ? group : group <= 2 ? group : group - 10 + LUECKE;
+    const x0 = o.x == null ? (600 - spalten * pitch + gap) / 2 : o.x;
     const y0 = o.y == null ? 40 : o.y;
-    const g = el("g", { class: "pt-table" });
+    const g = el("g", { class: "pt-table" + (o.kompakt ? " pt-table--kompakt" : "") });
     const cells = [];
+    if (o.kompakt) {
+      const nx = x0 + 2 * pitch, nw = (LUECKE - 0.2) * pitch - gap, ny = y0 + 3 * pitch, nh = 4 * pitch - gap;
+      el("rect", { x: nx + 0.1 * pitch, y: ny, width: nw, height: nh, rx: 5, class: "pt-neben" }, g);
+      if (o.nebenText) txt(o.nebenText, { x: nx + 0.1 * pitch + nw / 2, y: ny + nh / 2, class: "pt-neben__text" }, g);
+    }
     ELEMENTS.forEach(e => {
       let col, row;
-      if (e.group > 0) { col = e.group; row = e.period; }
+      if (o.kompakt && !(e.group > 0 && (e.group <= 2 || e.group >= 13))) return;
+      if (e.group > 0) { col = spalte(e.group); row = e.period; }
       else if (o.fBlock) { col = 3 + (e.z - (e.cat === "lanthan" ? 57 : 89)); row = e.cat === "lanthan" ? 8.4 : 9.4; }
       else return;
       const x = x0 + (col - 1) * pitch, y = y0 + (row - 1) * pitch;
@@ -119,7 +131,7 @@ export function chemieWerkzeug({ el, txt, tween, wait, pol, ease, names }) {
     T.rowLabels = () => [1, 2, 3, 4, 5, 6, 7].map(p =>
       txt(String(p), { class: "pt-label", x: x0 - 10, y: y0 + (p - 1) * pitch + cell / 2 + 1, opacity: 0 }, g));
     T.groupLabels = () => [1, 2, 13, 14, 15, 16, 17, 18].map(group =>
-      txt(ROMAN[group], { class: "pt-label", x: x0 + (group - 1) * pitch + cell / 2, y: y0 - 10, opacity: 0 }, g));
+      txt(ROMAN[group], { class: "pt-label", x: x0 + (spalte(group) - 1) * pitch + cell / 2, y: y0 - 10, opacity: 0 }, g));
     return T;
   }
 

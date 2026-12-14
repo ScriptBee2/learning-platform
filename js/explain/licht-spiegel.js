@@ -191,6 +191,16 @@ function szenen(M) {
 }
 
 register("licht-spiegel", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "76 -23 509 416",
+    "74 -30 513 419",
+    "74 -59 513 419",
+    "74 -59 513 419",
+    null,
+    null,
+    "74 -39 513 419"
+  ],
   accent: "yellow",
   werkzeug: physikWerkzeug,
   scenes: szenen(PC),

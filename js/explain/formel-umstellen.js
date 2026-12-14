@@ -214,6 +214,14 @@ function szenen(blatt) {
 }
 
 register("formel-umstellen", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "78 -35 527 431",
+    "195 26 375 307",
+    "185 13 387 316",
+    "168 4 422 345",
+    "166 4 428 350"
+  ],
   accent: "indigo",
   scenes: szenen(PC),
   handy: { viewBox: HANDY.viewBox, scenes: szenen(HANDY) }

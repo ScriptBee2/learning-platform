@@ -270,6 +270,14 @@ function szenen(M) {
 }
 
 register("binomische-formeln", {
+  // Ausschnitt je PC-Szene (null = ganze Bühne), gemessen am genutzten Bereich
+  ausschnitte: [
+    "9 12 375 307",
+    "96 5 393 321",
+    "90 13 375 307",
+    "48 5 389 318",
+    "53 -35 485 396"
+  ],
   accent: "red",
   scenes: szenen(PC),
   handy: { viewBox: HANDY.viewBox, scenes: szenen(HANDY) }
