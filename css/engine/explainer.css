@@ -9,14 +9,16 @@
   --line-soft: var(--neutral);  --area-orange: #f97316;  --label-light: var(--shine);
   /* Rechenreihenfolge: Stufenfarben, kräftig und gut unterscheidbar (Klammer, Potenz, Punkt, Strich) */
   --st-k: #dc2626;  --st-p: #9333ea;  --st-m: #2563eb;  --st-s: #03bc03;
+  --st-y: #ca8a04;   /* Brüche: Kehrwert */
 }
 
 .expl-dialog {
   display: flex;
   flex-direction: column;
-  --fenster-breite: 1180px;
+  --fenster-breite: 900px;
   padding: var(--sp-5) var(--sp-6) var(--sp-6);
   overflow: hidden;}
+.expl-dialog--breit { --fenster-breite: 1180px; }   /* Chemie: register(…, { breit: true }) */
 .expl-dialog__head {
   flex: none;
   display: flex;
@@ -184,6 +186,9 @@
   .expl-stage.expl-stage--hoch .col-head { font-size: 12px; }      /* zwei Spalten nebeneinander */
   .expl-stage.expl-stage--hoch .rechnung { font-size: 24px; }       /* Rechenreihenfolge: Zeile über die ganze Breite */
   .expl-stage.expl-stage--hoch .rechnung--lang { font-size: 20px; }
+  .expl-stage.expl-stage--hoch .bruch { font-size: 20px; }
+  .expl-stage.expl-stage--hoch .bruch.rechnung--lang { font-size: 18px; }
+  .expl-stage.expl-stage--hoch .bruchstrich { stroke-width: 2; }
   .expl-dialog__head .muted { display: none; }
 }
 @media (max-width: 420px) {
@@ -389,10 +394,20 @@
 .expl-stage .rechnung--lang  { font-size: 30px; }
 .expl-stage .rechnung--gleich { text-anchor: end; transform: translateX(-0.3em); }   /* Spalte der Gleichheitszeichen links vom Term */
 .expl-stage .rechnung--term   { text-anchor: start; }
+/* Brüche: Zähler und Nenner mittig über und unter dem Bruchstrich, etwas kleiner als die Rechenzeile */
+.expl-stage .bruch          { fill: var(--text); font-family: var(--font); font-size: 30px; font-weight: 800; text-anchor: middle; dominant-baseline: central; white-space: pre; }
+.expl-stage .bruch.rechnung--lang { font-size: 26px; }
+.expl-stage .bruchstrich    { stroke: var(--text); stroke-width: 2.5; stroke-linecap: round; }
 .expl-stage .st-k { fill: var(--st-k); }
 .expl-stage .st-p { fill: var(--st-p); }
 .expl-stage .st-m { fill: var(--st-m); }
 .expl-stage .st-s { fill: var(--st-s); }
+.expl-stage .st-y { fill: var(--st-y); }
+.expl-stage .aus  { fill: color-mix(in srgb, var(--text-muted) 55%, transparent); }              /* Brüche: was in dieser Zeile nicht interessiert */
+.expl-stage .bruchstrich.aus { stroke: color-mix(in srgb, var(--text-muted) 55%, transparent); }
+.expl-stage .st-d { fill: var(--text); }
+.expl-bild__rahmen { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.expl-bild svg { display: block; width: 100%; height: auto; }
 .expl-stage .stufe           { stroke-width: 2.5; }
 .expl-stage .stufe--k        { fill: color-mix(in srgb, var(--st-k) 18%, transparent); stroke: var(--st-k); }
 .expl-stage .stufe--p        { fill: color-mix(in srgb, var(--st-p) 18%, transparent); stroke: var(--st-p); }
@@ -403,3 +418,23 @@
 .expl-steps .st-p { color: var(--st-p); }
 .expl-steps .st-m { color: var(--st-m); }
 .expl-steps .st-s { color: var(--st-s); }
+.expl-steps .st-y { color: var(--st-y); }
+.expl-steps ol.schritte { margin: 0; padding-left: 1.3em; display: grid; gap: var(--sp-2); }
+/* Schritte als Kärtchen: dünner Rahmen, Nummer im runden Punkt */
+.expl-steps ol.schritte--karten { list-style: none; padding: 0; counter-reset: schritt; }
+.expl-steps ol.schritte--karten li { counter-increment: schritt; position: relative; color: #000;
+  padding: var(--sp-2) var(--sp-3) var(--sp-2) 2.6em; border: 1px solid var(--line-soft); border-radius: 10px; background: var(--surface); }
+.expl-steps ol.schritte--karten li::before { content: counter(schritt); position: absolute; left: 0.7em; top: 50%; transform: translateY(-50%);
+  width: 1.4em; height: 1.4em; border-radius: 50%; display: grid; place-items: center;
+  font-size: 0.85em; font-weight: 700; border: solid thin var(--line-soft); color: var(--text); }
+/* Merksatz unter den Kärtchen: ebenso eingerahmt, statt der Nummer ein ! im gleichen runden Punkt */
+.expl-steps ol.schritte--karten ~ .hint { position: relative; color: #000; background: var(--surface);
+  border: 1px solid var(--line-soft); border-radius: 10px; padding: var(--sp-2) var(--sp-3) var(--sp-2) 2.6em; }
+.expl-steps ol.schritte--karten ~ .hint::before { content: "!"; position: absolute; left: 0.7em; top: 50%; transform: translateY(-50%);
+  width: 1.4em; height: 1.4em; border-radius: 50%; display: grid; place-items: center;
+  font-size: 0.85em; font-weight: 700; border: solid thin var(--line-soft); color: var(--text); }
+
+/* Beschriftungen auf der Bühne: schwarz und 20px (PC). Nicht bei Chemie (expl-dialog--breit, kleine Kästchen
+   und feste Zeilenabstände) und nicht auf dem Handy (expl-stage--hoch, eigene viewBox). Farbige Beschriftungen behalten ihre Farbe, Flächen-Texte (area-text) ihre Größe. */
+.expl-dialog:not(.expl-dialog--breit) .expl-stage:not(.expl-stage--hoch) :is(.note:not(.area-text), .count, .formula-tag, .col-head, .clock__text, .hour-piece__time, .hour-piece__km, .pause-label, .num-done) { font-size: 20px; }
+.expl-dialog:not(.expl-dialog--breit) .expl-stage:not(.expl-stage--hoch) :is(.note:not(.water-label, .hot-label, .verdict--yes, .verdict--no, .text-row, .text-col), .count:not(.full), .formula-tag, .col-head) { fill: #000; }

@@ -113,6 +113,7 @@ function build() {
   if (accentClass) ui.dialog.classList.remove(accentClass);
   accentClass = "accent-" + current.accent;
   ui.dialog.classList.add(accentClass);
+  ui.dialog.classList.toggle("expl-dialog--breit", Boolean(current.breit));
 }
 
 function clearStage() {

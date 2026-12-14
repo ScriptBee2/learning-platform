@@ -271,6 +271,32 @@ strong { color: var(--text-strong); font-weight: 700; }
 .btn--sm { padding: var(--sp-1) var(--sp-3); border-radius: var(--r-pill); font-size: var(--fs-sm); color: var(--text-muted); }
 .btn--sm:hover { color: var(--text); }
 
+/* Schritt-für-Schritt-Knöpfe (js/core/explain-knopf.js): runder Play-Punkt wie die Nummern in den Erklärungen */
+.sfs-punkt { flex: none; display: grid; place-items: center; border-radius: 50%; }
+.sfs-punkt svg { width: 42%; height: 42%; margin-left: 8%; fill: currentColor; }
+/* ein Knopf: zweizeilig, gefüllt wie .btn--primary */
+.sfs-knopf {
+  display: flex; align-items: center; gap: var(--sp-3); width: 100%; margin-top: var(--sp-4);
+  padding: var(--sp-2) var(--sp-4) var(--sp-2) var(--sp-3); text-align: left;
+  border: 1px solid color-mix(in srgb, var(--accent-text) 40%, transparent); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--accent) 30%, var(--surface)); color: var(--accent-text);
+  transition: background var(--t-fast), border-color var(--t-fast);
+}
+.sfs-knopf:hover { background: color-mix(in srgb, var(--accent) 36%, var(--surface)); border-color: color-mix(in srgb, var(--accent-text) 60%, transparent); }
+.sfs-knopf .sfs-punkt { width: 36px; height: 36px; background: var(--accent-text); color: var(--surface); }
+.sfs-knopf__text b { display: block; font-size: var(--fs-md); line-height: 1.2; }
+.sfs-knopf__text small { display: block; font-size: var(--fs-sm); opacity: 0.85; }
+/* mehrere Erklärungen: je Thema eine Zeile mit dünnem Rahmen, die ganze Zeile ist der Knopf */
+.sfs-zeilen { list-style: none; margin: var(--sp-2) 0 0; padding: 0; display: grid; gap: var(--sp-2); }
+.sfs-zeile {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); width: 100%;
+  padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-4); text-align: left;
+  border: 1px solid var(--neutral); border-radius: var(--r-md); background: var(--surface); color: var(--text-strong); font-weight: 600;
+  transition: background var(--t-fast), border-color var(--t-fast);
+}
+.sfs-zeile:hover { border-color: color-mix(in srgb, var(--accent-text) 50%, transparent); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.sfs-zeile .sfs-punkt { width: 34px; height: 34px; background: color-mix(in srgb, var(--accent) 35%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent-text) 40%, transparent); color: var(--accent-text); }
+
 .btn-row { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 .btn-stack { display: flex; flex-direction: column; gap: var(--sp-2); }
 

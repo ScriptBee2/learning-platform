@@ -161,5 +161,4 @@ ol.formula-list { counter-reset: fl; }
 ol.formula-list li { counter-increment: fl; }
 ol.formula-list .formula-list__label::before { content: counter(fl) ". "; color: var(--accent-text); }
 .formula-list__math { color: var(--text-strong); font-size: var(--fs-lg); overflow-x: auto; overflow-y: hidden; padding: 0.25em 2px; }   /* Luft rundum, sonst schneidet overflow Hochzahlen, Brüche und schräge Buchstaben am Rand ab */
-.lernkarte__explain { margin-top: var(--sp-4); }
 .prose .formula-list li + li { margin-top: 0; }

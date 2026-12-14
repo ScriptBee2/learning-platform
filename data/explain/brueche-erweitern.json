@@ -1,0 +1,20 @@
+{
+  "title": "i18n:mathe.erklaerung.brueche-erweitern.titel",
+  "short": "i18n:mathe.erklaerung.brueche-erweitern.kurz",
+  "subtitle": "i18n:mathe.erklaerung.brueche-erweitern.untertitel",
+  "scenes": [
+    {
+      "title": "i18n:mathe.erklaerung.brueche-erweitern.szene-1.ueberschrift",
+      "text": "i18n:mathe.erklaerung.brueche-erweitern.szene-1.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.brueche-erweitern.szene-2.ueberschrift",
+      "text": "i18n:mathe.erklaerung.brueche-erweitern.szene-2.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.brueche-erweitern.szene-3.ueberschrift",
+      "text": "i18n:mathe.erklaerung.brueche-erweitern.szene-3.text"
+    }
+  ],
+  "labels": {}
+}

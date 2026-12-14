@@ -86,6 +86,11 @@
       ],
       "explain": [
         "rechenreihenfolge",
+        "brueche-erweitern",
+        "brueche-addieren",
+        "brueche-multiplizieren",
+        "brueche-dividieren",
+        "brueche-zusammen",
         "binomische-formeln"
       ]
     },

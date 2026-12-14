@@ -327,6 +327,7 @@ function szenen(M) {
 
 register("lewis", {
   accent: "cyan",
+  breit: true,   // kleine Beschriftungen (Periodensystem, Schalen): Dialog bleibt 1180px
   werkzeug: chemieWerkzeug,
   prepare: prepareChemie,
   scenes: szenen(PC),

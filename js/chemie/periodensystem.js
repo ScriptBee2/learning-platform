@@ -6,6 +6,7 @@ import { ELEMENTS, loadElementNames } from "./elements.js";
 import { planBond, bondType, createBondFilm, isMain } from "./bindung.js";
 import { HANDY } from "../core/handy.js";
 import { ICONS } from "../core/panel.js";
+import { explainKnopf } from "../core/explain-knopf.js";
 import { baueLeiste } from "../page/leiste.js";
 import { modal, tippsAntippbar } from "../core/dom.js";
 
@@ -368,7 +369,7 @@ async function startPeriodensystem({ session, modul, content, texts }) {
   });
 
   function explainButton(explainId) {
-    return '<button type="button" class="btn btn--primary btn--block" data-explain="' + explainId + '">' + session.t("lernkarten.explain") + "</button>";
+    return explainKnopf(explainId, session.t);
   }
 
   function exampleItem(svg, captionKey) {

@@ -12,7 +12,7 @@ const PC = {
   sun: { x: 40, r: 18, rayX: 70 }, paperLabel: 92, hotLabel: 60,
   magnifier: {                               // die Lupe vergrößert
     lensX: 260, near: 80, size: 40, eye: { x: 555, y: 240 }, end: 560,
-    bigSeen: { x: null, dy: 24, cls: "note small" }   // x null: unter dem gesehenen Pfeil
+    bigSeen: { x: 20, dy: 50, cls: "note small text-start" }   // eine Zeile unter „Ameise“, links bündig
   }
 };
 const HANDY = {

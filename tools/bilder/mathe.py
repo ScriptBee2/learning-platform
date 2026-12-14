@@ -243,7 +243,7 @@ def addieren():
     # a/c + b/c = (a + b)/c: rot und blau sind die Zähler, gelb der gemeinsame Nenner. Oben kommen rot und blau
     # zusammen, unten bleibt der gelbe Stein.
     zeile("addieren.svg", [t_bruch(["rot"], ["gelb"]), T_PLUS, t_bruch(["blau"], ["gelb"]), T_GLEICH,
-                           t_bruch(["rot", "blau"], ["gelb"])], hoehe=136)
+                           t_bruch(["rot", "blau"], ["gelb"])], hoehe=164)   # 164: Platz für die Noppen des Zweierturms
 
 
 # Potenzen: Steine nebeneinander mit · heißt malnehmen (übereinander hieße addieren). Rechnungen mit vielen Faktoren

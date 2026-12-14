@@ -162,6 +162,7 @@ const szenen = blatt => SCENES.map(scene => ({ run: D => { M = blatt; return sce
 
 register("schalenmodell", {
   accent: "cyan",
+  breit: true,   // kleine Beschriftungen (Periodensystem, Schalen): Dialog bleibt 1180px
   werkzeug: chemieWerkzeug,
   prepare: prepareChemie,
   scenes: szenen(PC),

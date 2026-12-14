@@ -15,22 +15,26 @@
     {
       "front": "i18n:mathe.grundlagen.lernkarte.brueche.titel",
       "section": "brueche",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:mathe.grundlagen.lernkarte.brueche.formel-1.titel",
-          "tex": "\\frac{12}{18} = \\frac{2}{3}"
+          "label": "i18n:mathe.grundlagen.lernkarte.brueche.erweitern",
+          "explainBtn": "brueche-erweitern"
         },
         {
-          "label": "i18n:mathe.grundlagen.lernkarte.brueche.formel-2.titel",
-          "tex": "\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{1}{2}"
+          "label": "i18n:mathe.grundlagen.lernkarte.brueche.addieren",
+          "explainBtn": "brueche-addieren"
         },
         {
-          "label": "i18n:mathe.grundlagen.lernkarte.brueche.formel-3.titel",
-          "tex": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}"
+          "label": "i18n:mathe.grundlagen.lernkarte.brueche.multiplizieren",
+          "explainBtn": "brueche-multiplizieren"
         },
         {
-          "label": "i18n:mathe.grundlagen.lernkarte.brueche.formel-4.titel",
-          "tex": "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3} = 2"
+          "label": "i18n:mathe.grundlagen.lernkarte.brueche.dividieren",
+          "explainBtn": "brueche-dividieren"
+        },
+        {
+          "label": "i18n:mathe.grundlagen.lernkarte.brueche.zusammen",
+          "explainBtn": "brueche-zusammen"
         }
       ]
     },

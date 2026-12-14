@@ -1,5 +1,6 @@
 import { appendHtml, closeOnBackdrop, closeOnEscape, setAccent } from "../core/dom.js";
 import { panel } from "../core/panel.js";
+import { explainKnopf, explainZeilen } from "../core/explain-knopf.js";
 import { bilderEinsetzen, platzhalterHtml } from "../core/bilder.js";
 
 export const PANEL = { key: "lernkarten", title: "lernkarten.title", icon: "karten", rank: 1 };   // Reiter tragen die Themenfarben
@@ -73,7 +74,9 @@ export function createLernkarten(box, cards, { t }) {
   return { open, close };
 }
 
-// Rückseite aus JSON: merksatz?, intro?, items? (Formel-Liste, itemsInRow: nebeneinander), points? (Stichpunkte), Schritt-für-Schritt-Knopf, pictures?
+// Rückseite aus JSON: merksatz?, intro?, items? (Formel-Liste, itemsInRow: nebeneinander), points? (Stichpunkte), Schritt-für-Schritt-Knopf,
+// explains? (mehrere Schritt-für-Schritt-Knöpfe, jeder mit eigener Überschrift), pictures?
+
 function cardBodyHtml(card, t, math) {
   const listTag = card.ordered ? "ol" : "ul";
   const formulas = card.items?.length
@@ -101,9 +104,8 @@ function cardBodyHtml(card, t, math) {
     (card.intro ? "<p>" + card.intro + "</p>" : "") +
     formulas +
     points +
-    (card.explainBtn
-      ? '<button type="button" class="btn btn--primary btn--block lernkarte__explain" data-explain="' + card.explainBtn + '">&#9654; ' + t("lernkarten.explain") + "</button>"
-      : "") +
+    (card.explainBtn ? explainKnopf(card.explainBtn, t) : "") +
+    (card.explains?.length ? explainZeilen(card.explains.map(e => ({ id: e.explainBtn, label: e.label }))) : "") +
     pictures;
 }
 
