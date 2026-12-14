@@ -431,13 +431,15 @@ strong { color: var(--text-strong); font-weight: 700; }
 .bigcard { display: flex; flex-direction: column; overflow: hidden; height: calc(100vh - 2 * var(--sp-16)); }
 .bigcard__title {
   padding: var(--sp-5) calc(var(--sp-6) + 36px) var(--sp-5) var(--sp-6);
-  background: var(--accent);
-  color: var(--on-accent);
+  background: color-mix(in srgb, var(--accent) 30%, var(--surface));   /* sanft wie .btn--primary */
+  color: var(--accent-text);
   font-size: var(--fs-2xl);
   font-weight: 800;
   line-height: var(--lh-tight);
 }
 .bigcard__body { flex: 1 1 auto; overflow-y: auto; padding: var(--sp-6); }
+.bigcard .close--on-accent { color: var(--accent-text); }
+.bigcard .close--on-accent:hover { color: var(--accent-text); background: color-mix(in srgb, var(--accent) 25%, transparent); }
 
 /* ---------- 9. Blatt ---------- */
 /* Kariertes Blatt für Quiz, Übungen und den Merkzettel der Spiele: Farbband oben, roter Rand, Kästchen */

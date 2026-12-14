@@ -7,6 +7,8 @@
   --magnet:   #9ca3af;  --magnet-n: #ef4444;  --magnet-s: #3b82f6;
   --plate:    #d4dae3;  --plate-shine: #eef2f7;
   --line-soft: var(--neutral);  --area-orange: #f97316;  --label-light: var(--shine);
+  /* Rechenreihenfolge: Stufenfarben, kräftig und gut unterscheidbar (Klammer, Potenz, Punkt, Strich) */
+  --st-k: #dc2626;  --st-p: #9333ea;  --st-m: #2563eb;  --st-s: #03bc03;
 }
 
 .expl-dialog {
@@ -127,14 +129,16 @@
   min-height: 0;
   overflow-y: auto;
   display: grid;
-  align-content: start;
+  grid-template-rows: 1fr;   /* Szene füllt das Textfeld, damit der Merkkasten unten steht */
   font-size: 0.97rem;
 }
-.expl-steps > section { grid-area: 1 / 1; visibility: hidden; }
+.expl-steps > section { grid-area: 1 / 1; visibility: hidden; display: flex; flex-direction: column; }
 .expl-steps > section.on { visibility: visible; }
 .expl-steps p { line-height: 1.55; }
 .expl-steps p + p { margin-top: var(--sp-2); }
-.expl-steps .hint { color: var(--text-muted); font-size: var(--fs-sm); }
+/* Merkhilfe als heller Kasten, unten im Textfeld (steht immer am Ende einer Szene), Abstand zur Erklärung */
+.expl-steps .hint { margin-top: auto; padding: var(--sp-2) var(--sp-3); border-radius: var(--r-md); background: var(--surface); font-weight: 600; }
+.expl-steps p:has(+ .hint) { margin-bottom: var(--sp-5); }
 .expl-steps b { color: var(--mark); }
 
 .expl-nav {
@@ -177,6 +181,8 @@
   .expl-stage.expl-stage--hoch .calc--formula { font-size: 30px; }
   .expl-stage.expl-stage--hoch .formula { font-size: 18px; }       /* Formel über die ganze Breite */
   .expl-stage.expl-stage--hoch .col-head { font-size: 12px; }      /* zwei Spalten nebeneinander */
+  .expl-stage.expl-stage--hoch .rechnung { font-size: 24px; }       /* Rechenreihenfolge: Zeile über die ganze Breite */
+  .expl-stage.expl-stage--hoch .rechnung--lang { font-size: 20px; }
   .expl-dialog__head .muted { display: none; }
 }
 @media (max-width: 420px) {
@@ -377,3 +383,22 @@
 .expl-stage .test-thing--eraser    { fill: #f9a8d4; stroke: #be185d; stroke-width: 1.5; }
 .expl-stage .note.verdict--yes { fill: var(--success-text); font-weight: 700; }
 .expl-stage .note.verdict--no  { fill: #dc2626; font-weight: 700; }
+/* Rechenreihenfolge: eingefärbte Zahlen, jede Stufe eine Farbe (Klammer rot, Potenz lila, Punkt blau, Strich gelb) */
+.expl-stage .rechnung        { fill: var(--text); font-family: var(--font); font-size: 36px; font-weight: 800; text-anchor: middle; dominant-baseline: central; white-space: pre; }
+.expl-stage .rechnung--lang  { font-size: 30px; }
+.expl-stage .rechnung--gleich { text-anchor: end; transform: translateX(-0.3em); }   /* Spalte der Gleichheitszeichen links vom Term */
+.expl-stage .rechnung--term   { text-anchor: start; }
+.expl-stage .st-k { fill: var(--st-k); }
+.expl-stage .st-p { fill: var(--st-p); }
+.expl-stage .st-m { fill: var(--st-m); }
+.expl-stage .st-s { fill: var(--st-s); }
+.expl-stage .stufe           { stroke-width: 2.5; }
+.expl-stage .stufe--k        { fill: color-mix(in srgb, var(--st-k) 18%, transparent); stroke: var(--st-k); }
+.expl-stage .stufe--p        { fill: color-mix(in srgb, var(--st-p) 18%, transparent); stroke: var(--st-p); }
+.expl-stage .stufe--m        { fill: color-mix(in srgb, var(--st-m) 18%, transparent); stroke: var(--st-m); }
+.expl-stage .stufe--s        { fill: color-mix(in srgb, var(--st-s) 18%, transparent); stroke: var(--st-s); }
+.expl-stage .stufe-name      { font-family: var(--font); font-size: 18px; font-weight: 800; text-anchor: middle; dominant-baseline: central; }
+.expl-steps .st-k { color: var(--st-k); }
+.expl-steps .st-p { color: var(--st-p); }
+.expl-steps .st-m { color: var(--st-m); }
+.expl-steps .st-s { color: var(--st-s); }

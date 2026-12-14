@@ -3,49 +3,14 @@
     {
       "front": "i18n:mathe.grundlagen.lernkarte.rechenregeln.titel",
       "section": "rechenregeln",
-      "intro": "i18n:mathe.grundlagen.lernkarte.rechenregeln.einleitung",
+      "merksatz": "i18n:mathe.grundlagen.lernkarte.rechenregeln.merksatz",
       "items": [
         {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-1.titel",
-          "tex": "(3 + 4) \\cdot 2 = 14"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-2.titel",
-          "tex": "2 + 3^2 = 2 + 9 = 11"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-3.titel",
-          "tex": "3 + 4 \\cdot 2 = 11"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-4.titel",
-          "tex": "12 \\div 4 \\cdot 3 = 9"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-5.titel",
-          "tex": "(-3) \\cdot (-4) = +12"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-6.titel",
-          "tex": "(-5) \\cdot 3 = -15"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-7.titel",
-          "tex": "(-12) \\div (-3) = +4"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-8.titel",
-          "tex": "-(-a) = +a"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-9.titel",
-          "tex": "-3^2 = -9 \\qquad (-3)^2 = 9"
-        },
-        {
-          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-10.titel",
-          "text": "i18n:mathe.grundlagen.lernkarte.rechenregeln.formel-10.text"
+          "label": "i18n:mathe.grundlagen.lernkarte.rechenregeln.beispiel",
+          "tex": "\\begin{aligned} (2 + 1) \\cdot 3^2 - 4 &= 3 \\cdot 9 - 4 \\\\ &= 27 - 4 \\\\ &= 23 \\end{aligned}"
         }
-      ]
+      ],
+      "explainBtn": "rechenreihenfolge"
     },
     {
       "front": "i18n:mathe.grundlagen.lernkarte.brueche.titel",

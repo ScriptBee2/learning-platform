@@ -1,0 +1,33 @@
+{
+  "title": "i18n:mathe.erklaerung.rechenreihenfolge.titel",
+  "short": "i18n:mathe.erklaerung.rechenreihenfolge.kurz",
+  "subtitle": "i18n:mathe.erklaerung.rechenreihenfolge.untertitel",
+  "scenes": [
+    {
+      "title": "i18n:mathe.erklaerung.rechenreihenfolge.szene-1.ueberschrift",
+      "text": "i18n:mathe.erklaerung.rechenreihenfolge.szene-1.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.rechenreihenfolge.szene-2.ueberschrift",
+      "text": "i18n:mathe.erklaerung.rechenreihenfolge.szene-2.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.rechenreihenfolge.szene-3.ueberschrift",
+      "text": "i18n:mathe.erklaerung.rechenreihenfolge.szene-3.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.rechenreihenfolge.szene-4.ueberschrift",
+      "text": "i18n:mathe.erklaerung.rechenreihenfolge.szene-4.text"
+    },
+    {
+      "title": "i18n:mathe.erklaerung.rechenreihenfolge.szene-5.ueberschrift",
+      "text": "i18n:mathe.erklaerung.rechenreihenfolge.szene-5.text"
+    }
+  ],
+  "labels": {
+    "klammern": "i18n:mathe.erklaerung.rechenreihenfolge.beschriftung.klammern",
+    "potenzen": "i18n:mathe.erklaerung.rechenreihenfolge.beschriftung.potenzen",
+    "punkt": "i18n:mathe.erklaerung.rechenreihenfolge.beschriftung.punkt",
+    "strich": "i18n:mathe.erklaerung.rechenreihenfolge.beschriftung.strich"
+  }
+}
