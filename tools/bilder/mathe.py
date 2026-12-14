@@ -106,13 +106,13 @@ def _setzen(teile, breite):
     return b
 
 
-def zeile(name, teile, breite=600, hoehe=150):
+def zeile(name, teile, breite=600, hoehe=150, attr=""):
     """Setzt die Teile mit gleichem Abstand LUECKE nebeneinander, die ganze Zeile mittig im Bild."""
     global MITTE
     MITTE = hoehe // 2
     gesamt = sum(w for w, _ in teile) + LUECKE * (len(teile) - 1)
     breite = max(breite, round(gesamt) + 2 * 24)              # lange Zeilen: Bild breiter statt abgeschnitten
-    Z.svg(name, breite, hoehe, _setzen(teile, breite))
+    Z.svg(name, breite, hoehe, _setzen(teile, breite), attr=attr)
 
 
 def zeilen(name, reihen, breite=600, abstand=80, oben=48):
@@ -268,12 +268,12 @@ def t_klein(farbe, weg=False):
     return (KLEIN[0], lambda x: baustein(x, farbe, *KLEIN, weg))
 
 
-def t_hoch(farbe, n):
+def t_hoch(farbe, n, n_farbe=TEXT):
     """Kleiner Stein mit Hochzahl rechts oben (Tinte der Zahl beginnt 3 nach dem Stein, Oberkante über dem Stein)."""
     l, r, a, _ = Z.tinte(n, HOCH, GEWICHT)
     w, h = KLEIN
     def zeichne(x):
-        return baustein(x, farbe, w, h) + text(x + w + 3 + l, MITTE - h / 2 - 10 + a, n, TEXT, HOCH, GEWICHT)
+        return baustein(x, farbe, w, h) + text(x + w + 3 + l, MITTE - h / 2 - 10 + a, n, n_farbe, HOCH, GEWICHT)
     return (w + 3 + l + r, zeichne)
 
 
@@ -363,22 +363,33 @@ def negativer_exponent():
 QUADRAT = 40
 
 
-def quadratblock(x, spalten, reihen, farbe="rot"):
-    """Block aus quadratischen Steinen, mittig auf MITTE; Noppen nur auf der obersten Reihe."""
-    flaeche, noppe, rand = STEINE[farbe]
+def quadratblock(x, spalten, reihen, farbe="rot", q=None, weg=None):
+    """Block aus quadratischen Steinen, mittig auf MITTE; Noppen nur auf der obersten Reihe. q: Kantenlänge.
+    farbe: Name oder Funktion (reihe, spalte) -> Name, für bunte Blöcke (binomische Formeln).
+    weg: Funktion (reihe, spalte) -> True = weggenommen (blass, Strich in der Rahmenfarbe des Steins)."""
+    weg = weg or (lambda r, c: False)
+    blass = lambda r, c: ' opacity="0.4"' if weg(r, c) else ""
+    QUADRAT = q or globals()["QUADRAT"]
+    f = farbe if callable(farbe) else (lambda r, c: farbe)
     y0 = MITTE - reihen * QUADRAT / 2
     s = ""
     for c in range(spalten):
-        for k in (0.27, 0.73):
-            s += f'  <rect x="{x + c * QUADRAT + QUADRAT * k - 6}" y="{y0 - 7}" width="12" height="9" rx="2" fill="{noppe}" stroke="{rand}" stroke-width="{RAND}"/>\n'
+        _, noppe, rand = STEINE[f(0, c)]
+        for k in (0.27, 0.73):                                # Noppen wachsen mit der Kantenlänge (bei 40: 12 × 9)
+            nw, nh = (round(v) if abs(v - round(v)) < 1e-9 else round(v, 1) for v in (0.3 * QUADRAT, 0.225 * QUADRAT))
+            s += f'  <rect x="{x + c * QUADRAT + QUADRAT * k - nw / 2}" y="{y0 - 7 * QUADRAT / 40}" width="{nw}" height="{nh}" rx="2" fill="{noppe}" stroke="{rand}" stroke-width="{RAND}"{blass(0, c)}/>\n'
     for r in range(reihen):
         for c in range(spalten):
-            s += f'  <rect x="{x + c * QUADRAT}" y="{y0 + r * QUADRAT}" width="{QUADRAT}" height="{QUADRAT}" rx="4" fill="{flaeche}" stroke="{rand}" stroke-width="{RAND}"/>\n'
+            flaeche, _, rand = STEINE[f(r, c)]
+            s += f'  <rect x="{x + c * QUADRAT}" y="{y0 + r * QUADRAT}" width="{QUADRAT}" height="{QUADRAT}" rx="4" fill="{flaeche}" stroke="{rand}" stroke-width="{RAND}"{blass(r, c)}/>\n'
+            if weg(r, c):
+                x1, y1 = x + c * QUADRAT, y0 + r * QUADRAT
+                s += f'  <line x1="{x1 + 6}" y1="{y1 + QUADRAT - 6}" x2="{x1 + QUADRAT - 6}" y2="{y1 + 6}" stroke="{rand}" stroke-width="4" stroke-linecap="round"/>\n'
     return s
 
 
-def t_block(spalten, reihen, farbe="rot"):
-    return (spalten * QUADRAT, lambda x: quadratblock(x, spalten, reihen, farbe))
+def t_block(spalten, reihen, farbe="rot", q=None, weg=None):
+    return (spalten * (q or QUADRAT), lambda x: quadratblock(x, spalten, reihen, farbe, q, weg))
 
 
 def t_block_hoch(spalten, reihen, n):
@@ -394,14 +405,21 @@ def t_wurzel(spalten, reihen, farbe="rot"):
     return t_wurzel_ueber([t_block(spalten, reihen, farbe)], reihen * QUADRAT)
 
 
-def t_wurzel_ueber(teile, h):
+def t_wurzel_ueber(teile, h, auf=None, ab=None, index=None, index_farbe=TEXT):
     """Wurzelzeichen (gezeichnet, weil es sich über den Inhalt strecken muss; Strich so dünn wie die Schrift) über
-    Teilen einer Zeile (Abstand LUECKE); h: Höhe des Inhalts."""
+    Teilen einer Zeile (Abstand LUECKE); h: Höhe des Inhalts (mittig auf MITTE). Ist der Inhalt nicht mittig: auf/ab =
+    wie weit er über/unter MITTE reicht. index: Wurzelexponent (klein links über dem Haken)."""
     innen = sum(w for w, _ in teile) + LUECKE * (len(teile) - 1)
     haken = 34
+    auf = h / 2 if auf is None else auf
+    ab = h / 2 if ab is None else ab
     def zeichne(x):
-        oben, unten = MITTE - h / 2 - 18, MITTE + h / 2 + 4
-        s = (f'  <path d="M {x} {MITTE + 4} L {x + 10} {MITTE - 2} L {x + 22} {unten} L {x + haken} {oben} '
+        oben, unten = MITTE - auf - 18, MITTE + ab + 4
+        s = ""
+        if index:
+            l, r, a, _ = Z.tinte(index, HOCH, GEWICHT)
+            s += text(x + 14 - (l + r) / 2 + l, MITTE - 10, index, index_farbe, HOCH, GEWICHT)
+        s += (f'  <path d="M {x} {MITTE + 4} L {x + 10} {MITTE - 2} L {x + 22} {unten} L {x + haken} {oben} '
              f'L {x + haken + 8 + innen + 8} {oben}" fill="none" stroke="{TEXT}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>\n')
         xx = x + haken + 8
         for w, z in teile:
@@ -423,9 +441,131 @@ def wurzel_mal():
                              t_wurzel_ueber([t_block(2, 2), T_MAL, t_block(2, 2, "gelb")], 2 * QUADRAT)], hoehe=130)
 
 
+
+def t_mitte(teil, dy):
+    """Teil um dy unter MITTE versetzt zeichnen (dy < 0: darüber)."""
+    w, z = teil
+    def zeichne(x):
+        global MITTE
+        alt, MITTE = MITTE, MITTE + dy
+        s = z(x)
+        MITTE = alt
+        return s
+    return (w, zeichne)
+
+
+def t_stapelbruch(oben, unten, auf, ab):
+    """Bruch aus zwei Teilen: oben mit Mitte auf hoehe MITTE - auf, unten auf MITTE + ab, Bruchstrich auf MITTE."""
+    breite = max(oben[0], unten[0]) + 20
+    def zeichne(x):
+        return (f'  <line x1="{x}" y1="{MITTE}" x2="{x + breite}" y2="{MITTE}" stroke="{TEXT}" stroke-width="5" stroke-linecap="round"/>\n'
+                + t_mitte(oben, -auf)[1](x + (breite - oben[0]) / 2) + t_mitte(unten, ab)[1](x + (breite - unten[0]) / 2))
+    return (breite, zeichne)
+
+
+def wurzel_geteilt():
+    # √rot / √gelb = √(rot / gelb): wie „Multiplizieren“, nur als Bruch. Unter dem Strich mehr Platz, weil der
+    # Wurzelstrich der unteren Wurzel über dem Block liegt.
+    q = QUADRAT
+    links = t_stapelbruch(t_wurzel(2, 2), t_wurzel(2, 2, "gelb"), q + 14, q + 18 + 22)
+    rechts = t_wurzel_ueber([t_stapelbruch(t_block(2, 2), t_block(2, 2, "gelb"), q + 12, q + 20)], 0,
+                            auf=2 * q + 12, ab=2 * q + 20)
+    # Hoch wie „Erweitern“: volle Kartenbreite, sonst wären Steine und Schrift viel kleiner als auf den anderen Karten
+    zeile("wurzel-geteilt.svg", [links, T_GLEICH, rechts], breite=520, hoehe=300, attr='data-breite="voll"')
+
+
+def t_hochzahl_auf(n, oben):
+    """Hochzahl, Oberkante der Tinte oben über MITTE."""
+    l, r, a, _ = Z.tinte(n, HOCH, GEWICHT)
+    return (l + r, lambda x: text(x + l, MITTE - oben + a, n, TEXT, HOCH, GEWICHT))
+
+
+def wurzel_potenz():
+    # (√▦)² = √▦ · √▦ = √(▦ · ▦): hoch 2 heißt mal sich selbst, dann die Regel vom Multiplizieren.
+    zeile("wurzel-potenz.svg", [T_AUF, t_wurzel(2, 2), T_ZU, t_hochzahl_auf("2", 34), T_GLEICH,
+                                t_wurzel(2, 2), T_MAL, t_wurzel(2, 2), T_GLEICH,
+                                t_wurzel_ueber([t_block(2, 2), T_MAL, t_block(2, 2)], 2 * QUADRAT)], hoehe=130)
+
+
+def wurzel_wurzel():
+    # √(√16) = ⁴√16: zweimal die Quadratwurzel ist die 4. Wurzel. 16 Steine als 4 × 4-Block (kleinere Steine).
+    q = 26
+    innen = t_wurzel_ueber([t_block(4, 4, q=q)], 4 * q)
+    zeile("wurzel-wurzel.svg", [t_wurzel_ueber([innen], 0, auf=2 * q + 18, ab=2 * q + 4), T_GLEICH,
+                                t_wurzel_ueber([t_block(4, 4, q=q)], 4 * q, index="4")], hoehe=200)
+
+
+def t_hochbruch(z, n, z_farbe=TEXT, n_farbe=TEXT, groesse=24):
+    """Kleiner Bruch als Hochzahl, Strich auf Höhe der Steinoberkante (KLEIN)."""
+    lz, rz, az, _ = Z.tinte(z, groesse, GEWICHT)
+    ln, rn, an, _ = Z.tinte(n, groesse, GEWICHT)
+    b = max(lz + rz, ln + rn) + 6
+    def zeichne(x):
+        y = MITTE - KLEIN[1] / 2 - 6
+        return (text(x + (b - lz - rz) / 2 + lz, y - 5, z, z_farbe, groesse, GEWICHT)
+                + f'  <line x1="{x}" y1="{y}" x2="{x + b}" y2="{y}" stroke="{TEXT}" stroke-width="2.5" stroke-linecap="round"/>\n'
+                + text(x + (b - ln - rn) / 2 + ln, y + 5 + an, n, n_farbe, groesse, GEWICHT))
+    return (b, zeichne)
+
+
+def t_stein_hochbruch(farbe, z, n, z_farbe=TEXT, n_farbe=TEXT):
+    w, zb = t_hochbruch(z, n, z_farbe, n_farbe)
+    return (KLEIN[0] + 5 + w, lambda x: baustein(x, farbe, *KLEIN) + zb(x + KLEIN[0] + 5))
+
+
+def wurzel_als_potenz():
+    # Links √▬ = ▬^½, rechts ³√(▬²) = ▬^(2/3): der Exponent (rot) geht in den Zähler, der Wurzelexponent (blau) in
+    # den Nenner. Hier ist der Stein die Basis (flach, wie bei Potenzen), keine Anzahl.
+    rot, blau = STEINE["rot"][2], STEINE["blau"][2]
+    trenner = (2, lambda x: f'  <line x1="{x + 1}" y1="{MITTE - 50}" x2="{x + 1}" y2="{MITTE + 50}" stroke="#e2ddd2" stroke-width="2"/>\n')
+    zeile("wurzel-als-potenz.svg", [t_wurzel_ueber([t_klein("rot")], KLEIN[1]), T_GLEICH, t_stein_hochbruch("rot", "1", "2"),
+                                    (8, lambda x: ""), trenner, (8, lambda x: ""),
+                                    t_wurzel_ueber([t_hoch("rot", "2", rot)], KLEIN[1], index="3", index_farbe=blau), T_GLEICH,
+                                    t_stein_hochbruch("rot", "2", "3", rot, blau)], hoehe=120)
+
+
+
+# Binomische Formeln: dieselben quadratischen Steine als Fläche. a = rote Reihe, b = gelber Stein; im Quadrat
+# a² = rotes Quadrat, ab = blaue Streifen, b² = gelbe Ecke.
+def binom_farben(n):
+    return lambda r, c: "rot" if r < n and c < n else ("gelb" if r >= n and c >= n else "blau")
+
+
+def binom_1():
+    # (▬▬ + ▪)² = 3 × 3-Block: rotes Quadrat a², zwei blaue Streifen ab, gelbe Ecke b².
+    zeile("binom-1.svg", [T_AUF, t_block(2, 1), T_PLUS, t_block(1, 1, "gelb"), T_ZU, t_hochzahl_auf("2", 34), T_GLEICH,
+                          t_block(3, 3, binom_farben(2))], hoehe=150)
+
+
+
+def binom_2():
+    # (▬▬▬ − ▪)² = 3 × 3-Block, blaue Streifen und gelbe Ecke weggenommen: übrig bleibt das rote Quadrat (a − b)².
+    zeile("binom-2.svg", [T_AUF, t_block(3, 1), t_zeichen("−"), t_block(1, 1, "gelb"), T_ZU, t_hochzahl_auf("2", 34),
+                          T_GLEICH, t_block(3, 3, binom_farben(2), weg=lambda r, c: r == 2 or c == 2)], hoehe=150)
+
+
+
+def binom_3():
+    # (▬▬▬ + ▪) · (▬▬▬ − ▪) = 3 × 3-Block ohne die gelbe Ecke b². Farben wie in Schritt für Schritt: links rot
+    # (a − b) · a, rechts oben blau b · (a − b); das blaue Stück wird dort umgelegt zum Rechteck (a + b) · (a − b).
+    ecke = lambda r, c: r == 2 and c == 2
+    farbe = lambda r, c: "gelb" if ecke(r, c) else ("blau" if c == 2 else "rot")
+    zeile("binom-3.svg", [T_AUF, t_block(3, 1), T_PLUS, t_block(1, 1, "gelb"), T_ZU, T_MAL, T_AUF, t_block(3, 1),
+                          t_zeichen("−"), t_block(1, 1, "gelb"), T_ZU, T_GLEICH, t_block(3, 3, farbe, weg=ecke)], hoehe=150)
+
+
+def binom_umkehrung():
+    # Rückwärts: rotes Quadrat + zwei blaue Streifen + gelbe Ecke = bunter 3 × 3-Block = (▬▬ + ▪)², die 1. Formel.
+    zeile("binom-umkehrung.svg", [t_block(2, 2), T_PLUS, t_block(1, 2, "blau"), T_PLUS, t_block(2, 1, "blau"), T_PLUS,
+                                  t_block(1, 1, "gelb"), T_GLEICH, t_block(3, 3, binom_farben(2)), T_GLEICH,
+                                  T_AUF, t_block(2, 1), T_PLUS, t_block(1, 1, "gelb"), T_ZU, t_hochzahl_auf("2", 34)],
+          hoehe=150)
+
+
 if __name__ == "__main__":
     Z.ausfuehren("mathe", [punkt_vor_strich, klammern_zuerst, vorzeichen, division_durch_0, erweitern, addieren,
                             multiplizieren, dividieren, potenz, potenz_produkt, potenz_quotient, exponent_0,
                             potenz_potenz, gleicher_exponent,
                             negativer_exponent, wurzel,
-                            wurzel_mal])
+                            wurzel_mal, wurzel_geteilt, wurzel_potenz, wurzel_wurzel, wurzel_als_potenz,
+                            binom_1, binom_2, binom_3, binom_umkehrung])

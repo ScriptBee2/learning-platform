@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <path d="M 89.0 104 L 99.0 98 L 111.0 160 L 123.0 12 L 293.0 12" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 131.0 104 L 141.0 98 L 153.0 156.0 L 165.0 30.0 L 285.0 30.0" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="176.12" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="188.07999999999998" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="202.12" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="214.07999999999998" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="228.12" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="240.07999999999998" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="254.11999999999998" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="266.08000000000004" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="173.0" y="48.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="199.0" y="48.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="225.0" y="48.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="251.0" y="48.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="173.0" y="74.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="199.0" y="74.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="225.0" y="74.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="251.0" y="74.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="173.0" y="100.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="199.0" y="100.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="225.0" y="100.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="251.0" y="100.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="173.0" y="126.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="199.0" y="126.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="225.0" y="126.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="251.0" y="126.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <text x="325.0" y="110.5" fill="#1e293b" font-size="42" font-weight="800" data-i18n="mathe.bild.wurzel-wurzel.1"></text>
+  <text x="371.2" y="90.0" fill="#1e293b" font-size="28" font-weight="800" data-i18n="mathe.bild.wurzel-wurzel.2"></text>
+  <path d="M 357.0 104 L 367.0 98 L 379.0 156.0 L 391.0 30.0 L 511.0 30.0" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="402.12" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="414.08000000000004" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="428.12" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="440.08000000000004" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="454.12" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="466.08000000000004" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="480.12" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="492.08000000000004" y="43.45" width="7.8" height="5.9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="399.0" y="48.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="425.0" y="48.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="451.0" y="48.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="477.0" y="48.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="399.0" y="74.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="425.0" y="74.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="451.0" y="74.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="477.0" y="74.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="399.0" y="100.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="425.0" y="100.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="451.0" y="100.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="477.0" y="100.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="399.0" y="126.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="425.0" y="126.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="451.0" y="126.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="477.0" y="126.0" width="26" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+</svg>
