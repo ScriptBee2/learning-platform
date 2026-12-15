@@ -38,7 +38,9 @@ function glieder(tex) {
   return teile;
 }
 
-const formelHtml = (tex, math) => glieder(tex).map(teil => '<span class="ueb-glied">' + math.big(teil) + "</span>").join(" ");
+// „⇒ …“ (Folgerung beim Umstellen) steht immer in einer eigenen Zeile, „= …“ nur, wenn der Platz nicht reicht
+const formelHtml = (tex, math) => glieder(tex).map(teil =>
+  '<span class="ueb-glied' + (teil.startsWith("\\;\\Rightarrow") ? " ueb-glied--folge" : "") + '">' + math.big(teil) + "</span>").join(" ");
 
 // Ein Schritt des Lösungswegs (auch vom Formel-Test genutzt): oben der Satz, was jetzt passiert, dann die Regel,
 // dann die Rechnung. Ab Schritt 2 steht darin zuerst grau die Zeile des vorigen Schritts, direkt darunter die neue.
@@ -48,13 +50,24 @@ export function schritt(step, math, vorher) {
   const [alt, formel] = rechnung.children;
   if (step.text) text.innerHTML = math.html(step.text); else text.remove();
   if (step.rule) regel.innerHTML = math.big(step.rule); else regel.remove();
-  if (vorher && step.tex) alt.innerHTML = formelHtml(vorher, math); else alt.remove();
+  // Grau nur, wenn der neue Schritt nicht ohnehin mit derselben Gleichung beginnt (Umstellen: „Gleichung | … ⇒ …“)
+  const ohneLeer = tex => tex.replace(/\s+/g, "");
+  if (vorher && step.tex && !ohneLeer(step.tex).startsWith(ohneLeer(vorher))) alt.innerHTML = formelHtml(vorher, math); else alt.remove();
   if (step.tex) formel.innerHTML = formelHtml(step.tex, math); else rechnung.remove();
   return node;
 }
 
-// Formel des letzten vorigen Schritts, der eine hat
-export const vorigeFormel = (solution, i) => solution.slice(0, i).reverse().find(step => step.tex)?.tex;
+// Wo die Rechnung des vorigen Schritts aufgehört hat (grau über dem neuen Schritt): bei Gleichungen die letzte
+// Gleichung nach „⇒“, bei Rechenketten mit mehreren „=“ nur das letzte Glied, sonst die ganze Formel
+export function vorigeFormel(solution, i) {
+  const tex = solution.slice(0, i).reverse().find(step => step.tex)?.tex;
+  if (!tex) return tex;
+  const teile = glieder(tex);
+  const letzte = teile[teile.length - 1];
+  if (letzte.startsWith("\\;\\Rightarrow")) return letzte.replace(/^\\;\\Rightarrow\\;\s*/, "");
+  if (teile.length >= 3) return letzte.replace(/^=\s*/, "");
+  return tex;
+}
 
 export function mount(slot, data, ctx) {
   const { t, sections, math, mascot } = ctx;

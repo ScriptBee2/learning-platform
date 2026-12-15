@@ -91,7 +91,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-005.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-005.loesung-1.text",
-          "tex": "-(-8) = +8"
+          "tex": "-(-8) = (-1) \\cdot (-8)"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-005.loesung-2.ueberschrift",
@@ -131,12 +131,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-001.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-001.loesung-1.text",
-          "tex": "\\frac{3}{4} - \\frac{1}{4} = \\frac{2}{4}"
+          "tex": "\\frac{3}{4} - \\frac{1}{4} = \\frac{3 - 1}{4} = \\frac{2}{4}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-001.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-001.loesung-2.text",
-          "tex": "= \\frac{1}{2}"
+          "tex": "= \\frac{2 \\div 2}{4 \\div 2} = \\frac{1}{2}"
         }
       ]
     },
@@ -151,12 +151,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-002.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-002.loesung-1.text",
-          "tex": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12}"
+          "tex": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{2 \\cdot 3}{3 \\cdot 4} = \\frac{6}{12}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-002.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-002.loesung-2.text",
-          "tex": "= \\frac{1}{2}"
+          "tex": "= \\frac{6 \\div 6}{12 \\div 6} = \\frac{1}{2}"
         }
       ]
     },
@@ -170,12 +170,13 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-003.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.brueche-003.loesung-1.text"
+          "text": "i18n:mathe.grundlagen.uebung.brueche-003.loesung-1.text",
+          "tex": "\\frac{12}{18} = \\frac{2 \\cdot 6}{3 \\cdot 6}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-003.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-003.loesung-2.text",
-          "tex": "\\frac{12}{18} = \\frac{12 \\div 6}{18 \\div 6} = \\frac{2}{3}"
+          "tex": "= \\frac{2}{3}"
         }
       ]
     },
@@ -230,12 +231,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-006.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-006.loesung-1.text",
-          "tex": "\\frac{5}{6} \\cdot \\frac{3}{10} = \\frac{15}{60}"
+          "tex": "\\frac{5}{6} \\cdot \\frac{3}{10} = \\frac{5 \\cdot 3}{6 \\cdot 10} = \\frac{15}{60}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-006.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-006.loesung-2.text",
-          "tex": "= \\frac{1}{4}"
+          "tex": "= \\frac{15 \\div 15}{60 \\div 15} = \\frac{1}{4}"
         }
       ]
     },
@@ -255,7 +256,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-001.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-001.loesung-2.text",
-          "tex": "= 8"
+          "tex": "= 4 \\cdot 2 = 8"
         }
       ]
     },
@@ -270,7 +271,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-002.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-002.loesung-1.text",
-          "tex": "5^0 = 1"
+          "tex": "5^0 = 5^1 \\div 5 = 5 \\div 5 = 1"
         }
       ]
     },
@@ -280,7 +281,7 @@
       "type": "i18n:mathe.grundlagen.uebung.art.berechne",
       "q": "2^3 \\cdot 2^2",
       "note": "i18n:mathe.grundlagen.uebung.potenzen-003.notiz",
-      "ergebnis": "2^5 = 32",
+      "ergebnis": "32",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-003.loesung-1.ueberschrift",
@@ -290,7 +291,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-003.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-003.loesung-2.text",
-          "tex": "= 32"
+          "tex": "= 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32"
         }
       ]
     },
@@ -300,7 +301,7 @@
       "type": "i18n:mathe.grundlagen.uebung.art.berechne",
       "q": "10^2 \\cdot 10^3",
       "note": "i18n:mathe.grundlagen.uebung.potenzen-004.notiz",
-      "ergebnis": "10^5 = 100\\,000",
+      "ergebnis": "100\\,000",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-004.loesung-1.ueberschrift",
@@ -310,7 +311,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-004.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-004.loesung-2.text",
-          "tex": "= 100\\,000"
+          "tex": "= 10 \\cdot 10 \\cdot 10 \\cdot 10 \\cdot 10 = 100\\,000"
         }
       ]
     },
@@ -320,18 +321,17 @@
       "type": "i18n:mathe.grundlagen.uebung.art.berechne",
       "q": "3^5 \\div 3^2",
       "note": "i18n:mathe.grundlagen.uebung.potenzen-005.notiz",
-      "ergebnis": "3^3 = 27",
+      "ergebnis": "27",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-005.loesung-1.ueberschrift",
-          "rule": "a^m \\div a^n = a^{m-n}",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-005.loesung-1.text",
           "tex": "3^5 \\div 3^2 = 3^{5-2} = 3^3"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-005.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-005.loesung-2.text",
-          "tex": "= 27"
+          "tex": "= 3 \\cdot 3 \\cdot 3 = 27"
         }
       ]
     },
@@ -341,18 +341,17 @@
       "type": "i18n:mathe.grundlagen.uebung.art.berechne",
       "q": "(2^3)^2",
       "note": "i18n:mathe.grundlagen.uebung.potenzen-006.notiz",
-      "ergebnis": "2^6 = 64",
+      "ergebnis": "64",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-006.loesung-1.ueberschrift",
-          "rule": "\\left(a^m\\right)^n = a^{m \\cdot n}",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-006.loesung-1.text",
           "tex": "(2^3)^2 = 2^{3 \\cdot 2} = 2^6"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-006.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-006.loesung-2.text",
-          "tex": "= 64"
+          "tex": "= 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 64"
         }
       ]
     },
@@ -366,11 +365,7 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-001.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.wurzeln-001.loesung-1.text"
-        },
-        {
-          "title": "i18n:mathe.grundlagen.uebung.wurzeln-001.loesung-2.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.wurzeln-001.loesung-2.text",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-001.loesung-1.text",
           "tex": "\\sqrt{9} = 3 \\quad {(3 \\cdot 3 = 9)}"
         }
       ]
@@ -385,7 +380,6 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-002.loesung-1.ueberschrift",
-          "rule": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-002.loesung-1.text",
           "tex": "\\sqrt{\\frac{9}{4}} = \\frac{\\sqrt{9}}{\\sqrt{4}}"
         },
@@ -406,11 +400,7 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-003.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.wurzeln-003.loesung-1.text"
-        },
-        {
-          "title": "i18n:mathe.grundlagen.uebung.wurzeln-003.loesung-2.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.wurzeln-003.loesung-2.text",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-003.loesung-1.text",
           "tex": "\\sqrt[3]{8} = 2 \\quad {(2 \\cdot 2 \\cdot 2 = 8)}"
         }
       ]
@@ -461,7 +451,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-006.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-006.loesung-1.text",
-          "tex": "\\sqrt{2} \\cdot \\sqrt{8} = \\sqrt{16}"
+          "tex": "\\sqrt{2} \\cdot \\sqrt{8} = \\sqrt{2 \\cdot 8} = \\sqrt{16}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-006.loesung-2.ueberschrift",
@@ -601,7 +591,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-007.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-007.loesung-1.text",
-          "tex": "12 \\div 4 \\cdot 3 = 3 \\cdot 3"
+          "tex": "\\mathbf{12 \\div 4} \\cdot 3 = 3 \\cdot 3"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-007.loesung-2.ueberschrift",
@@ -621,7 +611,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-008.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-008.loesung-1.text",
-          "tex": "2 + 3^2 = 2 + 9"
+          "tex": "2 + 3^2 = 2 + 3 \\cdot 3 = 2 + 9"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-008.loesung-2.ueberschrift",
@@ -689,7 +679,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-011.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-011.loesung-2.text",
-          "tex": "= 8 + 2 = 10"
+          "tex": "= 8 + 2"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.rechenregeln-011.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.rechenregeln-011.loesung-3.text",
+          "tex": "= 10"
         }
       ]
     },
@@ -709,7 +704,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-012.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-012.loesung-2.text",
-          "tex": "= 4 \\cdot (-2) = -8"
+          "tex": "= 4 \\cdot (-2)"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.rechenregeln-012.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.rechenregeln-012.loesung-3.text",
+          "tex": "= -8"
         }
       ]
     },
@@ -724,11 +724,16 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-007.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-007.loesung-1.text",
-          "tex": "\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6}"
+          "tex": "\\frac{1}{2} + \\frac{1}{3} = \\frac{1 \\cdot 3}{2 \\cdot 3} + \\frac{1 \\cdot 2}{3 \\cdot 2}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-007.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-007.loesung-2.text",
+          "tex": "= \\frac{3}{6} + \\frac{2}{6}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-007.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-007.loesung-3.text",
           "tex": "= \\frac{5}{6}"
         }
       ]
@@ -744,11 +749,16 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-008.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-008.loesung-1.text",
-          "tex": "\\frac{2}{3} + \\frac{1}{6} = \\frac{4}{6} + \\frac{1}{6}"
+          "tex": "\\frac{2}{3} + \\frac{1}{6} = \\frac{2 \\cdot 2}{3 \\cdot 2} + \\frac{1}{6}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-008.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-008.loesung-2.text",
+          "tex": "= \\frac{4}{6} + \\frac{1}{6}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-008.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-008.loesung-3.text",
           "tex": "= \\frac{5}{6}"
         }
       ]
@@ -769,7 +779,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-009.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-009.loesung-2.text",
-          "tex": "= \\frac{24}{12} = 2"
+          "tex": "= \\frac{3 \\cdot 8}{4 \\cdot 3} = \\frac{24}{12}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-009.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-009.loesung-3.text",
+          "tex": "= 24 \\div 12 = 2"
         }
       ]
     },
@@ -784,12 +799,17 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-010.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-010.loesung-1.text",
-          "tex": "\\frac{1}{4} \\div \\frac{1}{2} = \\frac{1}{4} \\cdot 2"
+          "tex": "\\frac{1}{4} \\div \\frac{1}{2} = \\frac{1}{4} \\cdot \\frac{2}{1}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-010.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-010.loesung-2.text",
-          "tex": "= \\frac{2}{4} = \\frac{1}{2}"
+          "tex": "= \\frac{1 \\cdot 2}{4 \\cdot 1} = \\frac{2}{4}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-010.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-010.loesung-3.text",
+          "tex": "= \\frac{2 \\div 2}{4 \\div 2} = \\frac{1}{2}"
         }
       ]
     },
@@ -804,12 +824,17 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-011.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-011.loesung-1.text",
-          "tex": "\\frac{2}{3} \\div 4 = \\frac{2}{3} \\cdot \\frac{1}{4}"
+          "tex": "\\frac{2}{3} \\div 4 = \\frac{2}{3} \\div \\frac{4}{1} = \\frac{2}{3} \\cdot \\frac{1}{4}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-011.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-011.loesung-2.text",
-          "tex": "= \\frac{2}{12} = \\frac{1}{6}"
+          "tex": "= \\frac{2 \\cdot 1}{3 \\cdot 4} = \\frac{2}{12}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-011.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-011.loesung-3.text",
+          "tex": "= \\frac{2 \\div 2}{12 \\div 2} = \\frac{1}{6}"
         }
       ]
     },
@@ -824,11 +849,16 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-012.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-012.loesung-1.text",
-          "tex": "\\frac{5}{6} - \\frac{3}{4} = \\frac{10}{12} - \\frac{9}{12}"
+          "tex": "\\frac{5}{6} - \\frac{3}{4} = \\frac{5 \\cdot 2}{6 \\cdot 2} - \\frac{3 \\cdot 3}{4 \\cdot 3}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-012.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-012.loesung-2.text",
+          "tex": "= \\frac{10}{12} - \\frac{9}{12}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-012.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-012.loesung-3.text",
           "tex": "= \\frac{1}{12}"
         }
       ]
@@ -864,7 +894,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-008.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-008.loesung-1.text",
-          "tex": "\\left(\\frac{2}{3}\\right)^{-1} = \\frac{3}{2}"
+          "tex": "\\left(\\frac{2}{3}\\right)^{-1} = 1 \\div \\frac{2}{3}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-008.loesung-2.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-008.loesung-2.text",
+          "tex": "= 1 \\cdot \\frac{3}{2} = \\frac{3}{2}"
         }
       ]
     },
@@ -878,14 +913,13 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-009.loesung-1.ueberschrift",
-          "rule": "a^{-n} = \\frac{1}{a^n}",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-009.loesung-1.text",
           "tex": "2^{-3} = \\frac{1}{2^3}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-009.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-009.loesung-2.text",
-          "tex": "= \\frac{1}{8}"
+          "tex": "= \\frac{1}{2 \\cdot 2 \\cdot 2} = \\frac{1}{8}"
         }
       ]
     },
@@ -895,18 +929,17 @@
       "type": "i18n:mathe.grundlagen.uebung.art.berechne",
       "q": "2^3 \\cdot 3^3",
       "note": "i18n:mathe.grundlagen.uebung.potenzen-010.notiz",
-      "ergebnis": "6^3 = 216",
+      "ergebnis": "216",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-010.loesung-1.ueberschrift",
-          "rule": "a^n \\cdot b^n = (a \\cdot b)^n",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-010.loesung-1.text",
           "tex": "2^3 \\cdot 3^3 = (2 \\cdot 3)^3 = 6^3"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-010.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-010.loesung-2.text",
-          "tex": "= 216"
+          "tex": "= 6 \\cdot 6 \\cdot 6 = 216"
         }
       ]
     },
@@ -921,7 +954,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-011.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-011.loesung-1.text",
-          "tex": "x^4 \\cdot x^{-2} = x^{4 + (-2)} = x^2"
+          "tex": "x^4 \\cdot x^{-2} = x^{4 + (-2)}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-011.loesung-2.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-011.loesung-2.text",
+          "tex": "= x^{4 - 2} = x^2"
         }
       ]
     },
@@ -936,11 +974,21 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-012.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-012.loesung-1.text",
-          "tex": "(2a)^3 = 2^3 \\cdot a^3"
+          "tex": "(2a)^3 = 2a \\cdot 2a \\cdot 2a"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-012.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-012.loesung-2.text",
+          "tex": "= 2 \\cdot 2 \\cdot 2 \\cdot a \\cdot a \\cdot a"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-012.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-012.loesung-3.text",
+          "tex": "= 2^3 \\cdot a^3"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-012.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-012.loesung-4.text",
           "tex": "= 8a^3"
         }
       ]
@@ -961,7 +1009,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-007.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-007.loesung-2.text",
-          "tex": "= 3"
+          "tex": "= 3 \\quad {(3 \\cdot 3 = 9)}"
         }
       ]
     },
@@ -976,7 +1024,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-008.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-008.loesung-1.text",
-          "tex": "\\sqrt{a} = a^{\\frac{1}{2}}"
+          "tex": "\\sqrt{a} = \\sqrt[2]{a^1}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.wurzeln-008.loesung-2.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-008.loesung-2.text",
+          "tex": "= a^{\\frac{1}{2}}"
         }
       ]
     },
@@ -1011,7 +1064,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-010.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-010.loesung-2.text",
-          "tex": "= 5"
+          "tex": "= 5 \\quad {(5 \\cdot 5 = 25)}"
         }
       ]
     },
@@ -1031,7 +1084,7 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-011.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-011.loesung-2.text",
-          "tex": "= 5"
+          "tex": "= 5 \\quad {(5 \\cdot 5 = 25)}"
         }
       ]
     },
@@ -1105,13 +1158,13 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-009.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-009.loesung-1.text"
+          "text": "i18n:mathe.grundlagen.uebung.binom-009.loesung-1.text",
+          "tex": "x^2 + 6x + 9 = x^2 + 6x + 3^2"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-009.loesung-2.ueberschrift",
-          "rule": "a^2 + 2ab + b^2 = (a+b)^2",
           "text": "i18n:mathe.grundlagen.uebung.binom-009.loesung-2.text",
-          "tex": "= (x + 3)^2"
+          "tex": "= x^2 + 2 \\cdot x \\cdot 3 + 3^2 = (x + 3)^2"
         }
       ]
     },
@@ -1130,7 +1183,6 @@
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-010.loesung-2.ueberschrift",
-          "rule": "a^2 - b^2 = (a+b)(a-b)",
           "text": "i18n:mathe.grundlagen.uebung.binom-010.loesung-2.text",
           "tex": "= (x + 4)(x - 4)"
         }
@@ -1146,13 +1198,13 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-011.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-011.loesung-1.text"
+          "text": "i18n:mathe.grundlagen.uebung.binom-011.loesung-1.text",
+          "tex": "x^2 - 10x + 25 = x^2 - 10x + 5^2"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-011.loesung-2.ueberschrift",
-          "rule": "a^2 - 2ab + b^2 = (a-b)^2",
           "text": "i18n:mathe.grundlagen.uebung.binom-011.loesung-2.text",
-          "tex": "= (x - 5)^2"
+          "tex": "= x^2 - 2 \\cdot x \\cdot 5 + 5^2 = (x - 5)^2"
         }
       ]
     },
@@ -1166,12 +1218,33 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-012.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-012.loesung-1.text"
+          "text": "i18n:mathe.grundlagen.uebung.binom-012.loesung-1.text",
+          "tex": "y^2 + 2y + 1 = y^2 + 2y + 1^2"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-012.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.binom-012.loesung-2.text",
-          "tex": "y^2 + 2y + 1 = (y + 1)^2"
+          "tex": "= y^2 + 2 \\cdot y \\cdot 1 + 1^2 = (y + 1)^2"
+        }
+      ]
+    },
+    {
+      "topic": "binom",
+      "level": "medium",
+      "type": "i18n:mathe.grundlagen.uebung.art.multipliziere-aus",
+      "q": "(5 - 2y)(5 + 2y)",
+      "note": "i18n:mathe.grundlagen.uebung.binom-013.notiz",
+      "ergebnis": "25 - 4y^2",
+      "solution": [
+        {
+          "title": "i18n:mathe.grundlagen.uebung.binom-013.loesung-1.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-013.loesung-1.text",
+          "tex": "(5 - 2y)(5 + 2y) = 5^2 - (2y)^2"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.binom-013.loesung-2.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-013.loesung-2.text",
+          "tex": "= 25 - 4y^2"
         }
       ]
     },
@@ -1191,11 +1264,16 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-013.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-013.loesung-2.text",
-          "tex": "= 2 + 3 \\cdot 4 = 2 + 12"
+          "tex": "= 2 + 3 \\cdot 4"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-013.loesung-3.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-013.loesung-3.text",
+          "tex": "= 2 + 12"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.rechenregeln-013.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.rechenregeln-013.loesung-4.text",
           "tex": "= 14"
         }
       ]
@@ -1211,12 +1289,17 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-014.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-014.loesung-1.text",
-          "tex": "(-2)^3 = -8, \\qquad (-3)^2 = +9"
+          "tex": "(-2)^3 + (-3)^2 = -8 + (-3)^2"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-014.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-014.loesung-2.text",
-          "tex": "-8 + 9 = 1"
+          "tex": "= -8 + 9"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.rechenregeln-014.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.rechenregeln-014.loesung-3.text",
+          "tex": "= 1"
         }
       ]
     },
@@ -1231,16 +1314,21 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-015.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-015.loesung-1.text",
-          "tex": "12 \\div (-2) - (-3) \\cdot 4 = -6 - (-12)"
+          "tex": "12 \\div (-2) - (-3) \\cdot 4 = -6 - (-3) \\cdot 4"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-015.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-015.loesung-2.text",
-          "tex": "= -6 + 12"
+          "tex": "= -6 - (-12)"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-015.loesung-3.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-015.loesung-3.text",
+          "tex": "= -6 + 12"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.rechenregeln-015.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.rechenregeln-015.loesung-4.text",
           "tex": "= 6"
         }
       ]
@@ -1255,12 +1343,13 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-016.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.rechenregeln-016.loesung-1.text"
+          "text": "i18n:mathe.grundlagen.uebung.rechenregeln-016.loesung-1.text",
+          "tex": "-2^2 + (-2)^2 = -4 + (-2)^2"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-016.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-016.loesung-2.text",
-          "tex": "-2^2 + (-2)^2 = -4 + 4"
+          "tex": "= -4 + 4"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-016.loesung-3.ueberschrift",
@@ -1305,11 +1394,16 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-018.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-018.loesung-1.text",
-          "tex": "(-1)^5 \\cdot (-3)^2 = (-1) \\cdot 9"
+          "tex": "(-1)^5 \\cdot (-3)^2 = (-1) \\cdot (-3)^2"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.rechenregeln-018.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.rechenregeln-018.loesung-2.text",
+          "tex": "= (-1) \\cdot 9"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.rechenregeln-018.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.rechenregeln-018.loesung-3.text",
           "tex": "= -9"
         }
       ]
@@ -1325,12 +1419,27 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-1.text",
-          "tex": "\\frac{2}{3} + \\frac{1}{4} \\cdot \\frac{2}{3} = \\frac{2}{3} + \\frac{1}{6}"
+          "tex": "\\frac{2}{3} + \\frac{1}{4} \\cdot \\frac{2}{3} = \\frac{2}{3} + \\frac{1 \\cdot 2}{4 \\cdot 3}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-2.text",
-          "tex": "= \\frac{4}{6} + \\frac{1}{6} = \\frac{5}{6}"
+          "tex": "= \\frac{2}{3} + \\frac{2}{12}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-3.text",
+          "tex": "= \\frac{2}{3} + \\frac{2 \\div 2}{12 \\div 2} = \\frac{2}{3} + \\frac{1}{6}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-4.text",
+          "tex": "= \\frac{2 \\cdot 2}{3 \\cdot 2} + \\frac{1}{6} = \\frac{4}{6} + \\frac{1}{6}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-5.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-013.loesung-5.text",
+          "tex": "= \\frac{5}{6}"
         }
       ]
     },
@@ -1345,11 +1454,16 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-014.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-014.loesung-1.text",
-          "tex": "\\frac{3}{4} - \\frac{1}{2} \\div \\frac{2}{3} = \\frac{3}{4} - \\frac{3}{4}"
+          "tex": "\\frac{3}{4} - \\frac{1}{2} \\div \\frac{2}{3} = \\frac{3}{4} - \\frac{1}{2} \\cdot \\frac{3}{2}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-014.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-014.loesung-2.text",
+          "tex": "= \\frac{3}{4} - \\frac{1 \\cdot 3}{2 \\cdot 2} = \\frac{3}{4} - \\frac{3}{4}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-014.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-014.loesung-3.text",
           "tex": "= 0"
         }
       ]
@@ -1365,12 +1479,22 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-015.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-015.loesung-1.text",
-          "tex": "\\frac{\\frac{1}{2}}{\\frac{3}{4}} = \\frac{1}{2} \\cdot \\frac{4}{3}"
+          "tex": "\\frac{\\frac{1}{2}}{\\frac{3}{4}} = \\frac{1}{2} \\div \\frac{3}{4}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-015.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-015.loesung-2.text",
-          "tex": "= \\frac{4}{6} = \\frac{2}{3}"
+          "tex": "= \\frac{1}{2} \\cdot \\frac{4}{3}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-015.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-015.loesung-3.text",
+          "tex": "= \\frac{1 \\cdot 4}{2 \\cdot 3} = \\frac{4}{6}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-015.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-015.loesung-4.text",
+          "tex": "= \\frac{4 \\div 2}{6 \\div 2} = \\frac{2}{3}"
         }
       ]
     },
@@ -1385,12 +1509,22 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-016.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-016.loesung-1.text",
-          "tex": "\\left(\\frac{2}{3} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5} = \\frac{5}{6} \\cdot \\frac{2}{5}"
+          "tex": "\\left(\\frac{2}{3} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5} = \\left(\\frac{2 \\cdot 2}{3 \\cdot 2} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5} = \\left(\\frac{4}{6} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-016.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-016.loesung-2.text",
-          "tex": "= \\frac{10}{30} = \\frac{1}{3}"
+          "tex": "= \\frac{5}{6} \\cdot \\frac{2}{5}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-016.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-016.loesung-3.text",
+          "tex": "= \\frac{5 \\cdot 2}{6 \\cdot 5} = \\frac{10}{30}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-016.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-016.loesung-4.text",
+          "tex": "= \\frac{10 \\div 10}{30 \\div 10} = \\frac{1}{3}"
         }
       ]
     },
@@ -1405,12 +1539,22 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-017.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-017.loesung-1.text",
-          "tex": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{6}{12} = \\frac{1}{2}"
+          "tex": "1 - \\frac{2}{3} \\cdot \\frac{3}{4} = 1 - \\frac{2 \\cdot 3}{3 \\cdot 4} = 1 - \\frac{6}{12}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-017.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-017.loesung-2.text",
-          "tex": "1 - \\frac{1}{2} = \\frac{2}{2} - \\frac{1}{2} = \\frac{1}{2}"
+          "tex": "= 1 - \\frac{6 \\div 6}{12 \\div 6} = 1 - \\frac{1}{2}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-017.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-017.loesung-3.text",
+          "tex": "= \\frac{2}{2} - \\frac{1}{2}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-017.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-017.loesung-4.text",
+          "tex": "= \\frac{1}{2}"
         }
       ]
     },
@@ -1425,12 +1569,32 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-1.text",
-          "tex": "\\frac{1}{2} + \\frac{1}{4} = \\frac{2}{4} + \\frac{1}{4} = \\frac{3}{4}"
+          "tex": "\\frac{\\;\\frac{1}{2} + \\frac{1}{4}\\;}{\\frac{3}{8}} = \\frac{\\;\\frac{1 \\cdot 2}{2 \\cdot 2} + \\frac{1}{4}\\;}{\\frac{3}{8}} = \\frac{\\;\\frac{2}{4} + \\frac{1}{4}\\;}{\\frac{3}{8}}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-2.text",
-          "tex": "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3} = 2"
+          "tex": "= \\frac{\\frac{3}{4}}{\\frac{3}{8}}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-3.text",
+          "tex": "= \\frac{3}{4} \\div \\frac{3}{8}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-4.text",
+          "tex": "= \\frac{3}{4} \\cdot \\frac{8}{3}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-5.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-5.text",
+          "tex": "= \\frac{3 \\cdot 8}{4 \\cdot 3} = \\frac{24}{12}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-6.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.brueche-018.loesung-6.text",
+          "tex": "= 24 \\div 12 = 2"
         }
       ]
     },
@@ -1440,17 +1604,22 @@
       "type": "i18n:mathe.grundlagen.uebung.art.berechne",
       "q": "\\frac{2^5 \\cdot 2^3}{2^6}",
       "note": "i18n:mathe.grundlagen.uebung.potenzen-013.notiz",
-      "ergebnis": "2^2 = 4",
+      "ergebnis": "4",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-013.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-013.loesung-1.text",
-          "tex": "\\frac{2^5 \\cdot 2^3}{2^6} = \\frac{2^8}{2^6}"
+          "tex": "\\frac{2^5 \\cdot 2^3}{2^6} = \\frac{2^{5+3}}{2^6} = \\frac{2^8}{2^6}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-013.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-013.loesung-2.text",
-          "tex": "= 2^{8-6} = 2^2 = 4"
+          "tex": "= 2^{8-6} = 2^2"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-013.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-013.loesung-3.text",
+          "tex": "= 2 \\cdot 2 = 4"
         }
       ]
     },
@@ -1470,7 +1639,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-014.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-014.loesung-2.text",
-          "tex": "= 3^{4-3} = 3^1 = 3"
+          "tex": "= 3^{4-3} = 3^1"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-014.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-014.loesung-3.text",
+          "tex": "= 3"
         }
       ]
     },
@@ -1484,14 +1658,13 @@
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-015.loesung-1.ueberschrift",
-          "rule": "\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^{n}",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-015.loesung-1.text",
           "tex": "\\left(\\frac{2}{3}\\right)^{-2} = \\left(\\frac{3}{2}\\right)^{2}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-015.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-015.loesung-2.text",
-          "tex": "= \\frac{9}{4}"
+          "tex": "= \\frac{3^2}{2^2} = \\frac{9}{4}"
         }
       ]
     },
@@ -1501,16 +1674,21 @@
       "type": "i18n:mathe.grundlagen.uebung.art.vereinfache",
       "q": "\\frac{a^5 \\cdot a}{a^3}",
       "note": "i18n:mathe.grundlagen.uebung.potenzen-016.notiz",
-      "ergebnis": "a^2",
+      "ergebnis": "a^3",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-016.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-016.loesung-1.text",
-          "tex": "\\frac{a^5 \\cdot a}{a^3} = \\frac{a^5 \\cdot a^1}{a^3} = \\frac{a^6}{a^3}"
+          "tex": "\\frac{a^5 \\cdot a}{a^3} = \\frac{a^5 \\cdot a^1}{a^3}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-016.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-016.loesung-2.text",
+          "tex": "= \\frac{a^{5+1}}{a^3} = \\frac{a^6}{a^3}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-016.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-016.loesung-3.text",
           "tex": "= a^{6-3} = a^3"
         }
       ]
@@ -1526,12 +1704,17 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-017.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-017.loesung-1.text",
-          "tex": "(x^2)^3 = x^6"
+          "tex": "(x^2)^3 \\cdot x^{-4} = x^{2 \\cdot 3} \\cdot x^{-4} = x^6 \\cdot x^{-4}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-017.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-017.loesung-2.text",
-          "tex": "x^6 \\cdot x^{-4} = x^{6 - 4} = x^2"
+          "tex": "= x^{6 + (-4)}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-017.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-017.loesung-3.text",
+          "tex": "= x^{6 - 4} = x^2"
         }
       ]
     },
@@ -1546,12 +1729,22 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-018.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-018.loesung-1.text",
-          "tex": "2^{-2} + 2^{-1} = \\frac{1}{4} + \\frac{1}{2}"
+          "tex": "2^{-2} + 2^{-1} = \\frac{1}{2^2} + \\frac{1}{2^1}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.potenzen-018.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.potenzen-018.loesung-2.text",
-          "tex": "= \\frac{1}{4} + \\frac{2}{4} = \\frac{3}{4}"
+          "tex": "= \\frac{1}{4} + \\frac{1}{2}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-018.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-018.loesung-3.text",
+          "tex": "= \\frac{1}{4} + \\frac{1 \\cdot 2}{2 \\cdot 2} = \\frac{1}{4} + \\frac{2}{4}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.potenzen-018.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.potenzen-018.loesung-4.text",
+          "tex": "= \\frac{3}{4}"
         }
       ]
     },
@@ -1566,12 +1759,17 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-013.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-013.loesung-1.text",
-          "tex": "3\\sqrt{2} \\cdot \\sqrt{8} = 3\\sqrt{16}"
+          "tex": "3\\sqrt{2} \\cdot \\sqrt{8} = 3 \\cdot \\sqrt{2 \\cdot 8} = 3 \\cdot \\sqrt{16}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-013.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-013.loesung-2.text",
-          "tex": "= 3 \\cdot 4 = 12"
+          "tex": "= 3 \\cdot 4"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.wurzeln-013.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-013.loesung-3.text",
+          "tex": "= 12"
         }
       ]
     },
@@ -1579,18 +1777,28 @@
       "topic": "wurzeln",
       "level": "hard",
       "type": "i18n:mathe.grundlagen.uebung.art.vereinfache",
-      "q": "\\sqrt{x} \\cdot \\sqrt{x^3} \\quad (x \\geq 0)",
+      "q": "\\sqrt{x} \\cdot \\sqrt{x^3}",
       "note": "i18n:mathe.grundlagen.uebung.wurzeln-014.notiz",
       "ergebnis": "x^2",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-014.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-014.loesung-1.text",
-          "tex": "\\sqrt{x} \\cdot \\sqrt{x^3} = \\sqrt{x^4}"
+          "tex": "\\sqrt{x} \\cdot \\sqrt{x^3} = \\sqrt{x \\cdot x^3}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-014.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-014.loesung-2.text",
+          "tex": "= \\sqrt{x^1 \\cdot x^3}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.wurzeln-014.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-014.loesung-3.text",
+          "tex": "= \\sqrt{x^4}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.wurzeln-014.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-014.loesung-4.text",
           "tex": "= x^2 \\quad {(x^2 \\cdot x^2 = x^4)}"
         }
       ]
@@ -1611,7 +1819,12 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-015.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-015.loesung-2.text",
-          "tex": "= 2^2 = 4"
+          "tex": "= \\sqrt[3]{64}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.wurzeln-015.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-015.loesung-3.text",
+          "tex": "= 4 \\quad {(4 \\cdot 4 \\cdot 4 = 64)}"
         }
       ]
     },
@@ -1619,19 +1832,19 @@
       "topic": "wurzeln",
       "level": "hard",
       "type": "i18n:mathe.grundlagen.uebung.art.vereinfache",
-      "q": "\\sqrt{\\sqrt{16x^4}} \\quad (x \\geq 0)",
+      "q": "\\sqrt{\\sqrt{16x^4}}",
       "note": "i18n:mathe.grundlagen.uebung.wurzeln-016.notiz",
       "ergebnis": "2x",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-016.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-016.loesung-1.text",
-          "tex": "\\sqrt{\\sqrt{16x^4}} = \\sqrt{4x^2}"
+          "tex": "\\sqrt{\\sqrt{16x^4}} = \\sqrt{\\sqrt{16} \\cdot \\sqrt{x^4}} = \\sqrt{4x^2}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-016.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-016.loesung-2.text",
-          "tex": "= 2x"
+          "tex": "= \\sqrt{4} \\cdot \\sqrt{x^2} = 2x"
         }
       ]
     },
@@ -1646,11 +1859,16 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-017.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-017.loesung-1.text",
-          "tex": "x^{\\frac{1}{2}} \\cdot x^{\\frac{3}{2}} = x^{\\frac{1}{2} + \\frac{3}{2}} = x^{\\frac{4}{2}}"
+          "tex": "x^{\\frac{1}{2}} \\cdot x^{\\frac{3}{2}} = x^{\\frac{1}{2} + \\frac{3}{2}}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-017.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-017.loesung-2.text",
+          "tex": "= x^{\\frac{4}{2}}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.wurzeln-017.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-017.loesung-3.text",
           "tex": "= x^2"
         }
       ]
@@ -1666,12 +1884,17 @@
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-018.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-018.loesung-1.text",
-          "tex": "\\sqrt{3} \\cdot \\sqrt{12} = \\sqrt{36} = 6"
+          "tex": "\\frac{\\sqrt{3} \\cdot \\sqrt{12}}{\\sqrt{4}} = \\frac{\\sqrt{3 \\cdot 12}}{\\sqrt{4}} = \\frac{\\sqrt{36}}{\\sqrt{4}}"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.wurzeln-018.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.wurzeln-018.loesung-2.text",
-          "tex": "\\frac{6}{2} = 3"
+          "tex": "= \\frac{6}{2}"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.wurzeln-018.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.wurzeln-018.loesung-3.text",
+          "tex": "= 3"
         }
       ]
     },
@@ -1680,17 +1903,18 @@
       "level": "hard",
       "type": "i18n:mathe.grundlagen.uebung.art.faktorisiere",
       "q": "4x^2 - 12x + 9",
-      "note": "i18n:mathe.grundlagen.uebung.binom-013.notiz",
+      "note": "i18n:mathe.grundlagen.uebung.binom-014.notiz",
       "ergebnis": "(2x - 3)^2",
       "solution": [
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-013.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-013.loesung-1.text"
+          "title": "i18n:mathe.grundlagen.uebung.binom-014.loesung-1.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-014.loesung-1.text",
+          "tex": "4x^2 - 12x + 9 = (2x)^2 - 12x + 3^2"
         },
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-013.loesung-2.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-013.loesung-2.text",
-          "tex": "= (2x - 3)^2"
+          "title": "i18n:mathe.grundlagen.uebung.binom-014.loesung-2.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-014.loesung-2.text",
+          "tex": "= (2x)^2 - 2 \\cdot 2x \\cdot 3 + 3^2 = (2x - 3)^2"
         }
       ]
     },
@@ -1699,18 +1923,17 @@
       "level": "hard",
       "type": "i18n:mathe.grundlagen.uebung.art.faktorisiere",
       "q": "9x^2 - 25",
-      "note": "i18n:mathe.grundlagen.uebung.binom-014.notiz",
+      "note": "i18n:mathe.grundlagen.uebung.binom-015.notiz",
       "ergebnis": "(3x + 5)(3x - 5)",
       "solution": [
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-014.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-014.loesung-1.text",
+          "title": "i18n:mathe.grundlagen.uebung.binom-015.loesung-1.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-015.loesung-1.text",
           "tex": "9x^2 - 25 = (3x)^2 - 5^2"
         },
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-014.loesung-2.ueberschrift",
-          "rule": "a^2 - b^2 = (a+b)(a-b)",
-          "text": "i18n:mathe.grundlagen.uebung.binom-014.loesung-2.text",
+          "title": "i18n:mathe.grundlagen.uebung.binom-015.loesung-2.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-015.loesung-2.text",
           "tex": "= (3x + 5)(3x - 5)"
         }
       ]
@@ -1720,22 +1943,27 @@
       "level": "hard",
       "type": "i18n:mathe.grundlagen.uebung.art.multipliziere-zusammen",
       "q": "(x + 2)^2 - (x - 2)^2",
-      "note": "i18n:mathe.grundlagen.uebung.binom-015.notiz",
+      "note": "i18n:mathe.grundlagen.uebung.binom-016.notiz",
       "ergebnis": "8x",
       "solution": [
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-015.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-015.loesung-1.text",
-          "tex": "(x + 2)^2 - (x - 2)^2 = (x^2 + 4x + 4) - (x^2 - 4x + 4)"
+          "title": "i18n:mathe.grundlagen.uebung.binom-016.loesung-1.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-016.loesung-1.text",
+          "tex": "(x + 2)^2 - (x - 2)^2 = (x^2 + 2 \\cdot x \\cdot 2 + 2^2) - (x - 2)^2 = (x^2 + 4x + 4) - (x - 2)^2"
         },
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-015.loesung-2.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-015.loesung-2.text",
+          "title": "i18n:mathe.grundlagen.uebung.binom-016.loesung-2.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-016.loesung-2.text",
+          "tex": "= (x^2 + 4x + 4) - (x^2 - 2 \\cdot x \\cdot 2 + 2^2) = (x^2 + 4x + 4) - (x^2 - 4x + 4)"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.binom-016.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-016.loesung-3.text",
           "tex": "= x^2 + 4x + 4 - x^2 + 4x - 4"
         },
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-015.loesung-3.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-015.loesung-3.text",
+          "title": "i18n:mathe.grundlagen.uebung.binom-016.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-016.loesung-4.text",
           "tex": "= 8x"
         }
       ]
@@ -1745,17 +1973,27 @@
       "level": "hard",
       "type": "i18n:mathe.grundlagen.uebung.art.multipliziere-aus",
       "q": "(-x - 3)^2",
-      "note": "i18n:mathe.grundlagen.uebung.binom-016.notiz",
+      "note": "i18n:mathe.grundlagen.uebung.binom-017.notiz",
       "ergebnis": "x^2 + 6x + 9",
       "solution": [
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-016.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-016.loesung-1.text",
-          "tex": "(-x - 3)^2 = \\left(-(x + 3)\\right)^2 = (x + 3)^2"
+          "title": "i18n:mathe.grundlagen.uebung.binom-017.loesung-1.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-017.loesung-1.text",
+          "tex": "(-x - 3)^2 = \\left(-(x + 3)\\right)^2"
         },
         {
-          "title": "i18n:mathe.grundlagen.uebung.binom-016.loesung-2.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-016.loesung-2.text",
+          "title": "i18n:mathe.grundlagen.uebung.binom-017.loesung-2.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-017.loesung-2.text",
+          "tex": "= (-1)^2 \\cdot (x + 3)^2 = (x + 3)^2"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.binom-017.loesung-3.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-017.loesung-3.text",
+          "tex": "= x^2 + 2 \\cdot x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "i18n:mathe.grundlagen.uebung.binom-017.loesung-4.ueberschrift",
+          "text": "i18n:mathe.grundlagen.uebung.binom-017.loesung-4.text",
           "tex": "= x^2 + 6x + 9"
         }
       ]
@@ -1765,37 +2003,18 @@
       "level": "hard",
       "type": "i18n:mathe.grundlagen.uebung.art.faktorisiere",
       "q": "x^2 + x + \\tfrac{1}{4}",
-      "note": "i18n:mathe.grundlagen.uebung.binom-017.notiz",
-      "ergebnis": "\\left(x + \\tfrac{1}{2}\\right)^2",
-      "solution": [
-        {
-          "title": "i18n:mathe.grundlagen.uebung.binom-017.loesung-1.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-017.loesung-1.text"
-        },
-        {
-          "title": "i18n:mathe.grundlagen.uebung.binom-017.loesung-2.ueberschrift",
-          "text": "i18n:mathe.grundlagen.uebung.binom-017.loesung-2.text",
-          "tex": "x^2 + x + \\tfrac{1}{4} = \\left(x + \\tfrac{1}{2}\\right)^2"
-        }
-      ]
-    },
-    {
-      "topic": "binom",
-      "level": "hard",
-      "type": "i18n:mathe.grundlagen.uebung.art.multipliziere-aus",
-      "q": "(5 - 2y)(5 + 2y)",
       "note": "i18n:mathe.grundlagen.uebung.binom-018.notiz",
-      "ergebnis": "25 - 4y^2",
+      "ergebnis": "\\left(x + \\tfrac{1}{2}\\right)^2",
       "solution": [
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-018.loesung-1.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.binom-018.loesung-1.text",
-          "tex": "(5 - 2y)(5 + 2y) = 5^2 - (2y)^2"
+          "tex": "x^2 + x + \\tfrac{1}{4} = x^2 + x + \\left(\\tfrac{1}{2}\\right)^2"
         },
         {
           "title": "i18n:mathe.grundlagen.uebung.binom-018.loesung-2.ueberschrift",
           "text": "i18n:mathe.grundlagen.uebung.binom-018.loesung-2.text",
-          "tex": "= 25 - 4y^2"
+          "tex": "= x^2 + 2 \\cdot x \\cdot \\tfrac{1}{2} + \\left(\\tfrac{1}{2}\\right)^2 = \\left(x + \\tfrac{1}{2}\\right)^2"
         }
       ]
     }

@@ -45,11 +45,23 @@ function roundRobin(fragen) {
   return out;
 }
 
+// Wirkt wie eine Wiederholung: dieselbe Frage mit derselben richtigen Antwort (nur andere Zahlen) oder derselbe Term
+const musterOf = frage => frage.q + "|" + frage.opts[0];
+const termOf = frage => (frage.term ?? "").replace(/\s+/g, "");
+
 export function pickSet(pool, seen, size = SET_SIZE) {
   const fresh = roundRobin(pool.filter(frage => !seen.has(keyOf(frage))));
-  if (fresh.length >= size) return fresh.slice(0, size);
   const rest = roundRobin(pool.filter(frage => seen.has(keyOf(frage))));
-  return [...fresh, ...rest].slice(0, size);
+  const set = [], muster = new Set(), terme = new Set();
+  // erst nur Fragen, deren Muster und Term in der Runde noch nicht vorkommen; reicht das nicht, auffüllen
+  for (const frage of [...fresh, ...rest]) {
+    if (set.length >= size) break;
+    const term = termOf(frage);
+    if (muster.has(musterOf(frage)) || (term && terme.has(term))) continue;
+    set.push(frage); muster.add(musterOf(frage)); if (term) terme.add(term);
+  }
+  for (const frage of [...fresh, ...rest]) if (set.length < size && !set.includes(frage)) set.push(frage);
+  return set;
 }
 
 // --- Dialog ------------------------------------------------------------------------------------
