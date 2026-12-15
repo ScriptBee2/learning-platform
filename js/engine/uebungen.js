@@ -5,7 +5,6 @@ import { panel } from "../core/panel.js";
 import { startSchirm, bindStart, LEVELS } from "../core/start.js";
 import { vorlage } from "../core/vorlagen.js";
 import { lernRunde } from "../core/lernrunde.js";
-import { HANDY } from "../core/handy.js";
 
 export const PANEL = { key: "uebungen", title: "uebungen.title", icon: "stift", accent: "blue", rank: 2 };
 export const VORLAGEN = ["kern", "uebungen"];
@@ -13,15 +12,49 @@ export const VORLAGEN = ["kern", "uebungen"];
 const LEVEL_ACCENT = { easy: "blue", medium: "amber", hard: "red" };
 const SET_SIZE = 8;
 
-// Ein Schritt des Lösungswegs; Regel, Erklärung und Formel kommen aus den Daten (KaTeX/HTML)
-function schritt(step, math) {
+// Lange Rechenketten brechen nur vor „=“ oder „⇒“ um, nie mitten im Term: Teile auf oberster Ebene
+// (außerhalb von {…}, \left…\right und \begin…\end)
+function glieder(tex) {
+  const teile = [];
+  let tiefe = 0, start = 0;
+  const schnitt = bis => { if (tex.slice(start, bis).trim()) { teile.push(tex.slice(start, bis)); start = bis; } };
+  for (let i = 0; i < tex.length; i++) {
+    const zeichen = tex[i];
+    if (zeichen === "\\") {
+      const befehl = /^\\([a-zA-Z]+|.)/.exec(tex.slice(i))[1];
+      if (befehl === "left" || befehl === "begin") tiefe++;
+      else if (befehl === "right" || befehl === "end") tiefe--;
+      else if (befehl === ";" && tiefe === 0 && tex.startsWith("\\;\\Rightarrow", i)) schnitt(i);
+      i += befehl.length;
+    } else if (zeichen === "{") tiefe++;
+    else if (zeichen === "}") tiefe--;
+    else if (zeichen === "=" && tiefe === 0) schnitt(i);
+  }
+  teile.push(tex.slice(start));
+  // Steht ein „⇒“ darin, sind das Gleichungen: dann nur vor dem Pfeil trennen, nicht mitten in einer Gleichung
+  if (teile.some(teil => teil.startsWith("\\;\\Rightarrow"))) {
+    return teile.reduce((neu, teil) => (teil.startsWith("\\;\\Rightarrow") || !neu.length ? neu.push(teil) : (neu[neu.length - 1] += teil), neu), []);
+  }
+  return teile;
+}
+
+const formelHtml = (tex, math) => glieder(tex).map(teil => '<span class="ueb-glied">' + math.big(teil) + "</span>").join(" ");
+
+// Ein Schritt des Lösungswegs (auch vom Formel-Test genutzt): oben der Satz, was jetzt passiert, dann die Regel,
+// dann die Rechnung. Ab Schritt 2 steht darin zuerst grau die Zeile des vorigen Schritts, direkt darunter die neue.
+export function schritt(step, math, vorher) {
   const node = vorlage("uebungen-schritt");
-  const [regel, text, formel] = node.children;
-  if (step.rule) regel.innerHTML = math.big(step.rule); else regel.remove();
+  const [text, regel, rechnung] = node.children;
+  const [alt, formel] = rechnung.children;
   if (step.text) text.innerHTML = math.html(step.text); else text.remove();
-  if (step.tex) formel.innerHTML = math.big(step.tex); else formel.remove();
+  if (step.rule) regel.innerHTML = math.big(step.rule); else regel.remove();
+  if (vorher && step.tex) alt.innerHTML = formelHtml(vorher, math); else alt.remove();
+  if (step.tex) formel.innerHTML = formelHtml(step.tex, math); else rechnung.remove();
   return node;
 }
+
+// Formel des letzten vorigen Schritts, der eine hat
+export const vorigeFormel = (solution, i) => solution.slice(0, i).reverse().find(step => step.tex)?.tex;
 
 export function mount(slot, data, ctx) {
   const { t, sections, math, mascot } = ctx;
@@ -38,7 +71,7 @@ export function mount(slot, data, ctx) {
   const stage = $("uebStage"), solutionStage = $("uebSolutionStage"), narratorEl = $("uebNarrator");
   const stepNoEl = $("uebStepNo"), stepTitleEl = $("uebStepTitle"), stepContent = $("uebStepContent");
   const stepPromptEl = $("uebStepPrompt"), stepDots = $("uebStepDots");
-  const stepPrevBtn = $("uebStepPrev"), stepNextBtn = $("uebStepNext"), backBtn = $("uebBackBtn");
+  const stepPrevBtn = $("uebStepPrev"), stepNextBtn = $("uebStepNext");
   const resultEl = $("uebResult"), scoreEl = $("uebScore"), punkte = overlay.querySelector(".ueb-punkte");
 
   let taskSet = [], taskIndex = 0, stepIndex = 0;
@@ -127,7 +160,7 @@ export function mount(slot, data, ctx) {
     resultBody.hidden = true;
     setMainButton(task.ergebnisHtml != null || task.ergebnis != null);
 
-    stepContent.replaceChildren(...task.solution.map(step => schritt(step, math)));
+    stepContent.replaceChildren(...task.solution.map((step, i) => schritt(step, math, vorigeFormel(task.solution, i))));
     stepDots.replaceChildren(...task.solution.map((_, i) => {
       const dot = document.createElement("span");
       if (i === 0) dot.className = "on";
@@ -145,7 +178,8 @@ export function mount(slot, data, ctx) {
     stepTitleEl.textContent = task.solution[stepIndex].title || "";
     Array.from(stepContent.children).forEach((section, k) => section.classList.toggle("on", k === stepIndex));
     Array.from(stepDots.children).forEach((dot, k) => dot.classList.toggle("on", k === stepIndex));
-    stepPrevBtn.disabled = stepIndex === 0 && !HANDY.matches;   // auf dem Handy schließt ‹ im ersten Schritt den Lösungsweg
+    // Im ersten Schritt führt ← zurück zur Aufgabe (eigener Knopf dafür ist nicht nötig)
+    stepPrevBtn.title = stepIndex === 0 ? t("uebungen.backToTask") : "";
 
     const isLast = stepIndex === stepCount - 1;
     stepNextBtn.textContent = isLast ? t("common.done") : "→";
@@ -213,7 +247,6 @@ export function mount(slot, data, ctx) {
   }
 
   solutionBtn.addEventListener("click", openSolution);
-  backBtn.addEventListener("click", closeSolution);
   stepPrevBtn.addEventListener("click", () => {
     if (stepIndex > 0) showStep(stepIndex - 1);
     else closeSolution();

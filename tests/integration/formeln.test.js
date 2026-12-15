@@ -199,7 +199,7 @@ for (const [ansichtName, breite, hoehe] of ANSICHTEN) {
       if (!tasks?.some(task => JSON.stringify(task).includes("\\") || /[\^_]/.test(JSON.stringify(task)))) continue;
       await themaSeite(modul);
       // Übung echt öffnen (Aufgabe und Lösung), dann jede Aufgabe des Moduls in dieselben Kästen setzen.
-      // Formeln und Schritte zeichnen dieselben Funktionen wie die Übung (createMath, Vorlage), mit den deutschen Texten.
+      // Formeln und Schritte zeichnen dieselben Funktionen wie die Übung (createMath, schritt), mit den deutschen Texten.
       await page.click("#uebBtn");
       await page.click("#uebIntro .level-card");
       await page.waitFor("!document.querySelector('#uebStage').hidden");
@@ -208,7 +208,7 @@ for (const [ansichtName, breite, hoehe] of ANSICHTEN) {
         const { createTranslator, resolveTexts } = await import('/js/core/i18n.js');
         const t = createTranslator(await (await fetch('/i18n/de.json')).json());
         window.__math = createMath(t);
-        window.__vorlage = (await import('/js/core/vorlagen.js')).vorlage;
+        window.__ueb = await import('/js/engine/uebungen.js');
         window.__tasks = resolveTexts(${JSON.stringify(tasks)}, t);
         return true;
       })()`);
@@ -232,16 +232,15 @@ for (const [ansichtName, breite, hoehe] of ANSICHTEN) {
             document.querySelector('#uebBox').classList.add('is-loesung');
             document.querySelector('#uebSolutionStage').hidden = false;
             document.querySelector('#uebStepPrompt').innerHTML = m.big(task.q);
-            const knoten = window.__vorlage('uebungen-schritt');
-            const [regel, text, formel] = knoten.children;
-            if (step.rule) regel.innerHTML = m.big(step.rule); else regel.remove();
-            if (step.text) text.innerHTML = m.html(step.text); else text.remove();
-            if (step.tex) formel.innerHTML = m.big(step.tex); else formel.remove();
+            const knoten = window.__ueb.schritt(step, m, window.__ueb.vorigeFormel(task.solution, ${s}));
             knoten.classList.add('on');
             const inhalt = document.querySelector('#uebStepContent');
             inhalt.replaceChildren(knoten);
           })()`);
           for (const fund of await abgeschnitten()) funde.push(`${modul.id} · Aufgabe ${i + 1}, Schritt ${s + 1}: ${fund}`);
+          // Kein Scrollbalken im Lösungsweg: nichts darin darf breiter sein als sein Platz
+          const breit = await page.evaluate(`[...document.querySelectorAll('#uebStepContent *, #uebStepPrompt')].filter(e => e.scrollWidth > e.clientWidth + 1 && ['auto', 'scroll'].includes(getComputedStyle(e).overflowX)).map(e => e.className).join(', ')`);
+          if (breit) funde.push(`${modul.id} · Aufgabe ${i + 1}, Schritt ${s + 1}: Scrollbalken in ${breit}`);
         }
       }
       await page.pressKey("Escape");

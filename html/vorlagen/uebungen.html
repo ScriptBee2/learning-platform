@@ -40,12 +40,11 @@
             <div class="ueb-step-prompt" id="uebStepPrompt"></div>
             <div class="expl-steps" id="uebStepContent"></div>
             <div class="expl-nav">
-              <button type="button" class="btn" id="uebStepPrev" disabled>&#8592;</button>
+              <button type="button" class="btn" id="uebStepPrev">&#8592;</button>
               <div class="expl-dots" id="uebStepDots" aria-hidden="true"></div>
               <button type="button" class="btn btn--primary" id="uebStepNext">&#8594;</button>
             </div>
           </div>
-          <button type="button" class="btn btn--block ueb-back" id="uebBackBtn" data-i18n-vor="&#8592; " data-i18n="uebungen.backToTask"></button>
         </div>
         <div class="ueb-result" id="uebResult" hidden>
           <div id="uebMascotResult"></div>
@@ -61,7 +60,8 @@
   </div>
 </template>
 
-<!-- Ein Schritt des Lösungswegs: Regel, Erklärung, Formel – was der Schritt nicht hat, fällt weg -->
+<!-- Ein Schritt des Lösungswegs: Satz (was jetzt passiert), Regel, Rechnung (graue Zeile vom vorigen Schritt, darunter die neue).
+     Was der Schritt nicht hat, fällt weg -->
 <template data-vorlage="uebungen-schritt">
-  <section><div class="ueb-rule-box"></div><div class="ueb-step-explain"></div><div class="ueb-step-formula"></div></section>
+  <section><div class="ueb-step-explain"></div><div class="ueb-rule-box"></div><div class="ueb-rechnung"><div class="ueb-step-formula ueb-step-vorher"></div><div class="ueb-step-formula"></div></div></section>
 </template>
