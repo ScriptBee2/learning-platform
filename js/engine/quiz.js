@@ -25,7 +25,7 @@ const AUTO_NEXT_HANDY_MS = 1300;   // auf dem Handy steht die richtige Antwort e
 const SEEN_KEY = "lernzentrum-quiz-gesehen:";
 
 // --- Auswahl: ungesehene zuerst, Themen reihum, Rest zufällig ---------------------------------
-const keyOf = frage => frage.topic + "|" + frage.q;
+const keyOf = frage => [frage.topic, frage.q, frage.term ?? ""].join("|");   // gleiche Frage, anderer Term = andere Aufgabe
 
 function loadSeen(storeKey) {
   try { return new Set(JSON.parse(localStorage.getItem(SEEN_KEY + storeKey)) ?? []); } catch { return new Set(); }

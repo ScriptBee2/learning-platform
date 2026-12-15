@@ -3,184 +3,305 @@
     {
       "topic": "ausklammern",
       "level": "easy",
-      "term": "3x + 3y",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-001.frage",
+      "term": "6x^3 + 4x^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
       "opts": [
+        "$2x^2$",
+        "$2x$",
+        "$x^3$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "12a^2b - 8ab^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$4ab$",
+        "$4a^2b^2$",
+        "$2ab$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "15x^3 - 10x^2 + 5x",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$5x$",
+        "$5$",
+        "$5x^2$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "9a^2 + 6a",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$3a$",
         "$3$",
+        "$9a$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "4x^2y + 8xy^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$4xy$",
+        "$4x^2y^2$",
+        "$2xy$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "14x^4 - 21x^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$7x^2$",
+        "$7x^4$",
+        "$7x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "easy",
+      "term": "x(x + 1) + 3(x + 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$(x + 1)$",
         "$x$",
-        "$3x$"
+        "$3$"
       ]
     },
     {
       "topic": "ausklammern",
       "level": "easy",
-      "term": "5a + 10",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-002.frage",
+      "term": "x(a - b) - y(a - b)",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
       "opts": [
-        "$5$",
-        "$a$",
-        "$10$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "easy",
-      "term": "ab + ac",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-003.frage",
-      "opts": [
-        "$a$",
-        "$b$",
-        "$c$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "easy",
-      "term": "-x - y",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-004.frage",
-      "opts": [
-        "$-1$",
+        "$(a - b)$",
         "$x$",
         "$y$"
       ]
     },
     {
-      "topic": "ausklammern",
+      "topic": "ausmultiplizieren",
       "level": "easy",
-      "term": "x(a + b) + y(a + b)",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-005.frage",
+      "term": "(3x + 2)^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "$(a + b)$",
-        "$x$",
-        "$y$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "easy",
-      "term": "6x^2 + 9x",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-006.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.ausklammern-006.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausklammern-006.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausklammern-006.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-3"
       ]
     },
     {
       "topic": "ausmultiplizieren",
       "level": "easy",
-      "term": "4(2x - 5)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-001.frage",
+      "term": "(5a + 1)^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-001.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-001.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-001.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-2"
       ]
     },
     {
       "topic": "ausmultiplizieren",
       "level": "easy",
-      "term": "3(x + 4)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-002.frage",
+      "term": "(2a - 5)^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-002.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-002.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-002.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-3"
       ]
     },
     {
       "topic": "ausmultiplizieren",
       "level": "easy",
-      "term": "(a + 3)(b - 4)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-003.frage",
+      "term": "(4x - 3)(4x + 3)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-003.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-003.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-003.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2"
       ]
     },
     {
       "topic": "ausmultiplizieren",
       "level": "easy",
-      "term": "(x + 2)(y + 3)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-004.frage",
+      "term": "(x + 5)(x + 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-004.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-004.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-004.antwort-3"
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-3"
       ]
     },
     {
       "topic": "ausmultiplizieren",
       "level": "easy",
-      "term": "(x + 5)^2",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-005.frage",
+      "term": "(x - 1)(x + 4)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-005.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-005.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-005.antwort-3"
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-2"
       ]
     },
     {
       "topic": "ausmultiplizieren",
       "level": "easy",
-      "term": "(x - 7)(x + 7)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-006.frage",
+      "term": "-(x^2 - 4x + 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-006.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-006.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-006.antwort-3"
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.keins"
       ]
     },
     {
       "topic": "ausmultiplizieren",
       "level": "easy",
-      "term": "7x - (3x - 8)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-007.frage",
+      "term": "a - (b + c)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-007.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-007.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-007.antwort-3"
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "7 - (x - 2)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "5 + (2x - 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.keins",
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "easy",
+      "term": "x + (3 - y)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.keins",
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes"
       ]
     },
     {
       "topic": "faktorisieren",
       "level": "easy",
-      "term": "x^2 + 2x + 1",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-001.frage",
+      "term": "4x^2 - 25",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-001.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-001.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-001.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern"
       ]
     },
     {
       "topic": "faktorisieren",
       "level": "easy",
-      "term": "x^2 - 9",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-002.frage",
+      "term": "36 - a^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-002.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-002.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-002.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "9a^2 - 6a + 1",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "25x^2 - 20x + 4",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "x^2 + 14x + 49",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "16y^2 + 8y + 1",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "8a^2b + 12ab^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "easy",
+      "term": "3x^3 - 6x",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "easy",
-      "term": "\\frac{5}{x}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-001.frage",
-      "opts": [
-        "$0$",
-        "$5$",
-        "$1$"
-      ]
-    },
-    {
-      "topic": "bruchterme",
-      "level": "easy",
-      "term": "\\frac{1}{x - 3}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-002.frage",
+      "term": "\\frac{3}{x - 3}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
       "opts": [
         "$3$",
         "$0$",
@@ -190,804 +311,2008 @@
     {
       "topic": "bruchterme",
       "level": "easy",
-      "term": "\\frac{2x + 4}{2}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-003.frage",
+      "term": "\\frac{5}{x + 4}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
       "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-003.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-003.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-003.antwort-3"
+        "$-4$",
+        "$4$",
+        "$0$"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "easy",
-      "term": "\\frac{5x}{10}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-004.frage",
+      "term": "\\frac{2x}{x - 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
       "opts": [
-        "$5$",
-        "$5x$",
-        "$10$"
+        "$1$",
+        "$0$",
+        "$-1$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{x + 1}{x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
+      "opts": [
+        "$0$",
+        "$-1$",
+        "$1$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{7}{2x - 4}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
+      "opts": [
+        "$2$",
+        "$4$",
+        "$-2$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{3x + 6}{x + 2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{5x - 10}{x - 2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{x^2 - 4}{x - 2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{x^2 - 9}{x + 3}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{3(x + 1)}{x + 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{x(x - 1)}{x - 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{x + 2}{x - 2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "easy",
+      "term": "\\frac{x + 2}{x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.ausklammern"
       ]
     },
     {
       "topic": "wurzeln-vereinfachen",
       "level": "easy",
-      "term": "\\sqrt{12}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-001.frage",
+      "term": "\\sqrt{48}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
       "opts": [
-        "$4 \\cdot 3$",
-        "$6 \\cdot 2$",
-        "$10 + 2$"
+        "$16 \\cdot 3$",
+        "$8 \\cdot 6$",
+        "$40 + 8$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{72}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
+      "opts": [
+        "$36 \\cdot 2$",
+        "$8 \\cdot 9$",
+        "$70 + 2$"
       ]
     },
     {
       "topic": "wurzeln-vereinfachen",
       "level": "easy",
       "term": "\\sqrt{50}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-002.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
       "opts": [
         "$25 \\cdot 2$",
         "$5 \\cdot 10$",
-        "$49 + 1$"
+        "$40 + 10$"
       ]
     },
     {
       "topic": "wurzeln-vereinfachen",
       "level": "easy",
-      "term": "\\sqrt{25x^2}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-003.frage",
+      "term": "\\sqrt{75}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
       "opts": [
-        "$5x$",
-        "$25x$",
-        "$5x^2$"
+        "$25 \\cdot 3$",
+        "$5 \\cdot 15$",
+        "$70 + 5$"
       ]
     },
     {
       "topic": "wurzeln-vereinfachen",
       "level": "easy",
-      "term": "\\sqrt{\\frac{4}{9}}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-004.frage",
+      "term": "\\sqrt{98}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
       "opts": [
-        "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-004.antwort-1",
-        "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-004.antwort-2",
-        "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-004.antwort-3"
+        "$49 \\cdot 2$",
+        "$7 \\cdot 14$",
+        "$90 + 8$"
       ]
     },
     {
       "topic": "wurzeln-vereinfachen",
       "level": "easy",
-      "term": "\\frac{1}{\\sqrt{2}}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-005.frage",
+      "term": "\\sqrt{12}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
       "opts": [
-        "$\\sqrt{2}$",
-        "$2$",
-        "$\\frac{1}{2}$"
+        "$4 \\cdot 3$",
+        "$2 \\cdot 6$",
+        "$10 + 2$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\frac{3}{\\sqrt{5}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\frac{1}{\\sqrt{7}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\frac{6}{\\sqrt{3}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{x^5}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{8x^2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{a^3}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{15}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "easy",
+      "term": "\\sqrt{2x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren"
       ]
     },
     {
       "topic": "formel-umstellen",
       "level": "easy",
       "term": "A = g \\cdot h",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-001.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-h",
       "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-001.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-001.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-001.antwort-3"
-      ]
-    },
-    {
-      "topic": "formel-umstellen",
-      "level": "easy",
-      "term": "U = 2\\pi r",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-002.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-002.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-002.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-002.antwort-3"
+        "$|\\div g$",
+        "$|\\cdot g$",
+        "$|-g$"
       ]
     },
     {
       "topic": "formel-umstellen",
       "level": "easy",
       "term": "v = \\frac{s}{t}",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-003.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-s",
       "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-003.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-003.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-003.antwort-3"
+        "$|\\cdot t$",
+        "$|\\div t$",
+        "$|+t$"
       ]
     },
     {
       "topic": "formel-umstellen",
       "level": "easy",
-      "term": "y = x + 5",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-004.frage",
+      "term": "U = 2\\pi r",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-r",
       "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-004.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-004.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-004.antwort-3"
+        "$|\\div 2\\pi$",
+        "$|-2\\pi$",
+        "$|\\cdot 2\\pi$"
       ]
     },
     {
-      "topic": "ausklammern",
+      "topic": "formel-umstellen",
       "level": "easy",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-007.frage",
+      "term": "F = m \\cdot a",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-a",
       "opts": [
-        "$6x + 9$",
-        "$x + y$",
-        "$2x + 3y$",
-        "$x^2 + 1$"
+        "$|\\div m$",
+        "$|-m$",
+        "$|\\cdot m$"
       ]
     },
     {
-      "topic": "ausmultiplizieren",
+      "topic": "formel-umstellen",
       "level": "easy",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-008.frage",
+      "term": "y = \\frac{a}{x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
       "opts": [
-        "$(a + b)(c + d)$",
-        "$a(c + d)$",
-        "$(a + b) + (c + d)$"
+        "$|\\cdot x$",
+        "$|\\div a$",
+        "$|-a$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "y = x + b",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
+      "opts": [
+        "$|-b$",
+        "$|\\div b$",
+        "$|+b$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "easy",
+      "term": "s = v \\cdot t",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-t",
+      "opts": [
+        "$|\\div v$",
+        "$|-v$",
+        "$|\\cdot v$"
       ]
     },
     {
       "topic": "ausklammern",
-      "level": "medium",
-      "term": "4x^2 + 6x",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-008.frage",
-      "opts": [
-        "$2x$",
-        "$2$",
-        "$x$",
-        "$4x$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "medium",
-      "term": "-2x - 8",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-009.frage",
-      "opts": [
-        "$-2$",
-        "$2$",
-        "$x$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "medium",
-      "term": "3(x - y) + z(x - y)",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-010.frage",
-      "opts": [
-        "$(x - y)$",
-        "$3$",
-        "$z$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "medium",
-      "term": "x(a - 2) - 3(a - 2)",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-011.frage",
-      "opts": [
-        "$(a - 2)$",
-        "$x$",
-        "$3$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "medium",
-      "term": "5x^2 - 2x + 3x^2",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-012.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.ausklammern-012.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausklammern-012.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausklammern-012.antwort-3"
-      ]
-    },
-    {
-      "topic": "ausmultiplizieren",
-      "level": "medium",
-      "term": "-2(x - 5)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-009.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-009.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-009.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-009.antwort-3"
-      ]
-    },
-    {
-      "topic": "ausmultiplizieren",
-      "level": "medium",
-      "term": "(a + 1)(a + 4)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-010.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-010.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-010.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-010.antwort-3"
-      ]
-    },
-    {
-      "topic": "ausmultiplizieren",
-      "level": "medium",
-      "term": "(2a - 3)^2",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-011.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-011.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-011.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-011.antwort-3"
-      ]
-    },
-    {
-      "topic": "ausmultiplizieren",
-      "level": "medium",
-      "term": "(3a + 4b)^2",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-012.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-012.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-012.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-012.antwort-3"
-      ]
-    },
-    {
-      "topic": "faktorisieren",
-      "level": "medium",
-      "term": "a^2 - 8a + 16",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-003.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-003.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-003.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-003.antwort-3"
-      ]
-    },
-    {
-      "topic": "faktorisieren",
-      "level": "medium",
-      "term": "4a^2 - 25",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-004.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-004.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-004.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-004.antwort-3"
-      ]
-    },
-    {
-      "topic": "faktorisieren",
-      "level": "medium",
-      "term": "x^2 - 12x + 36",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-005.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-005.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-005.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-005.antwort-3"
-      ]
-    },
-    {
-      "topic": "faktorisieren",
-      "level": "medium",
-      "term": "2x^2 - 8",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-006.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-006.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-006.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-006.antwort-3"
-      ]
-    },
-    {
-      "topic": "bruchterme",
-      "level": "medium",
-      "term": "\\frac{x^2 - 25}{x - 5}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-005.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-005.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-005.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-005.antwort-3"
-      ]
-    },
-    {
-      "topic": "bruchterme",
-      "level": "medium",
-      "term": "\\frac{3x + 6}{x + 2}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-006.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-006.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-006.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-006.antwort-3"
-      ]
-    },
-    {
-      "topic": "bruchterme",
-      "level": "medium",
-      "term": "\\frac{4x + 12}{x^2 + 3x}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-007.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-007.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-007.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-007.antwort-3"
-      ]
-    },
-    {
-      "topic": "bruchterme",
-      "level": "medium",
-      "term": "\\frac{x}{x^2 - 4}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-008.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-008.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-008.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-008.antwort-3"
-      ]
-    },
-    {
-      "topic": "bruchterme",
-      "level": "medium",
-      "term": "\\frac{1}{x} + \\frac{2}{x + 1}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-009.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-009.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-009.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-009.antwort-3"
-      ]
-    },
-    {
-      "topic": "bruchterme",
       "level": "medium",
       "term": "x^5 + x^3",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-010.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
       "opts": [
         "$x^3$",
         "$x^5$",
-        "$x^8$"
-      ]
-    },
-    {
-      "topic": "bruchterme",
-      "level": "medium",
-      "term": "y^4 - y^2",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-011.frage",
-      "opts": [
-        "$y^2$",
-        "$y^4$",
-        "$y^6$"
-      ]
-    },
-    {
-      "topic": "wurzeln-vereinfachen",
-      "level": "medium",
-      "term": "\\sqrt{18x^2}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-006.frage",
-      "opts": [
-        "$3x$",
-        "$9x$",
-        "$18x$"
-      ]
-    },
-    {
-      "topic": "wurzeln-vereinfachen",
-      "level": "medium",
-      "term": "\\sqrt{\\frac{x^2}{25}}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-007.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-007.antwort-1",
-        "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-007.antwort-2",
-        "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-007.antwort-3"
-      ]
-    },
-    {
-      "topic": "wurzeln-vereinfachen",
-      "level": "medium",
-      "term": "\\frac{6}{\\sqrt{3}}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-008.frage",
-      "opts": [
-        "$\\sqrt{3}$",
-        "$3$",
-        "$6$"
-      ]
-    },
-    {
-      "topic": "wurzeln-vereinfachen",
-      "level": "medium",
-      "term": "\\frac{5}{2\\sqrt{5}}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-009.frage",
-      "opts": [
-        "$\\sqrt{5}$",
-        "$2$",
-        "$5$"
-      ]
-    },
-    {
-      "topic": "formel-umstellen",
-      "level": "medium",
-      "term": "F = m \\cdot a",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-005.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-005.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-005.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-005.antwort-3"
-      ]
-    },
-    {
-      "topic": "formel-umstellen",
-      "level": "medium",
-      "term": "R = \\frac{U}{I}",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-006.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-006.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-006.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-006.antwort-3"
-      ]
-    },
-    {
-      "topic": "formel-umstellen",
-      "level": "medium",
-      "term": "p = ax - bx",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-007.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-007.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-007.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-007.antwort-3"
-      ]
-    },
-    {
-      "topic": "formel-umstellen",
-      "level": "medium",
-      "term": "y = kx + 2x",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-008.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-008.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-008.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-008.antwort-3"
-      ]
-    },
-    {
-      "topic": "faktorisieren",
-      "level": "medium",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-007.frage",
-      "opts": [
-        "$x^2 + 1$",
-        "$x^2 - 1$",
-        "$x^2 + x$",
-        "$x^2 + 2x + 1$"
-      ]
-    },
-    {
-      "topic": "wurzeln-vereinfachen",
-      "level": "medium",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-010.frage",
-      "opts": [
-        "$\\sqrt{20}$",
-        "$\\sqrt{15}$",
-        "$\\sqrt{21}$",
-        "$\\sqrt{7}$"
+        "$x^8$",
+        "$x^2$"
       ]
     },
     {
       "topic": "ausklammern",
-      "level": "hard",
-      "term": "6a^2b - 9ab^2",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-013.frage",
-      "opts": [
-        "$3ab$",
-        "$3a^2b^2$",
-        "$ab$",
-        "$9ab$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "hard",
-      "term": "3(x + 2)^2 - 5(x + 2)",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-014.frage",
-      "opts": [
-        "i18n:mathe.termumformung.quiz.ausklammern-014.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausklammern-014.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausklammern-014.antwort-3"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "hard",
-      "term": "(x + 1)^2 + 3(x + 1)",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-015.frage",
-      "opts": [
-        "$(x + 1)$",
-        "$3$",
-        "$x$"
-      ]
-    },
-    {
-      "topic": "ausklammern",
-      "level": "hard",
+      "level": "medium",
       "term": "-3a^2 - 6a",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-016.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
       "opts": [
         "$-3a$",
+        "$-3$",
         "$3a^2$",
         "$-6a$"
       ]
     },
     {
       "topic": "ausklammern",
-      "level": "hard",
-      "term": "ax + ay + bx + by",
-      "q": "i18n:mathe.termumformung.quiz.ausklammern-017.frage",
+      "level": "medium",
+      "term": "2(x - 1) + x(x - 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausklammern-017.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausklammern-017.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausklammern-017.antwort-3"
+        "$(x - 1)$",
+        "$x$",
+        "$2$",
+        "$2x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "x(x - 2) - (x - 2)",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$(x - 2)$",
+        "$x$",
+        "$-1$",
+        "$(x - 1)$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "18x^2y^3 - 12x^3y^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$6x^2y^2$",
+        "$6x^3y^3$",
+        "$2x^2y^2$",
+        "$6xy$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "a^2b + ab^2 - ab",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$ab$",
+        "$a^2b^2$",
+        "$a$",
+        "$b$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "8x^4 - 4x^3 + 12x^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$4x^2$",
+        "$4x^4$",
+        "$2x^2$",
+        "$4x$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "medium",
+      "term": "-x^2 - x",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$-x$",
+        "$x$",
+        "$-x^2$",
+        "$-1$"
       ]
     },
     {
       "topic": "ausmultiplizieren",
-      "level": "hard",
-      "term": "(x + y)(x^2 - 1)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-013.frage",
+      "level": "medium",
+      "term": "(5a - 1)^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-013.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-013.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-013.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.kein-binom"
       ]
     },
     {
       "topic": "ausmultiplizieren",
-      "level": "hard",
-      "term": "-(a - b + c)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-014.frage",
+      "level": "medium",
+      "term": "(\\tfrac{1}{2}x + 2)^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-014.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-014.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-014.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(x^2 + 3)^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(3x + 4y)(3x - 4y)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(x^2 - 1)(x^2 + 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(2x - y)(y + 2x)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(a + 2)(2 + a)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(2a - b)(a + 3b)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "(x + 3)(x - 2)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "-2(x - 5)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "x - (3 - x)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "-(-a + b)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "a + (-b + c)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.keins",
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "medium",
+      "term": "4 + (-x - 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.keins",
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "2x^3 - 8x",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "5x^2 - 20",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "x^3 - x",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "3a^2 - 12a + 12",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "2x^2 + 12x + 18",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "x^4 - 10x^2 + 25",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "x^2 - 2xy + y^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "4a^2 - 25b^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "a^2b^2 - 4",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "2x(x^2 - 9)",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "medium",
+      "term": "3(a^2 + 4a + 4)",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x + 1}{x^2 - 4}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.bruchterme-006.antwort-1",
+        "$2$",
+        "i18n:mathe.termumformung.quiz.bruchterme-006.antwort-3",
+        "$-1$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{2}{x^2 + x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.bruchterme-007.antwort-1",
+        "$0$",
+        "i18n:mathe.termumformung.quiz.bruchterme-007.antwort-3",
+        "i18n:mathe.termumformung.quiz.bruchterme-007.antwort-4"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{1}{x^2 - 9}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.bruchterme-008.antwort-1",
+        "$3$",
+        "i18n:mathe.termumformung.quiz.bruchterme-008.antwort-3",
+        "$9$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x}{x^2 - 5x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.bruchterme-009.antwort-1",
+        "$5$",
+        "i18n:mathe.termumformung.quiz.bruchterme-009.antwort-3",
+        "$0$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{3}{2x - 6}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
+      "opts": [
+        "$3$",
+        "$6$",
+        "$-3$",
+        "$2$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{4x + 12}{x^2 + 3x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x^2 + x}{x + 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x^2 + 2x + 1}{x + 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x^2 - 6x + 9}{x - 3}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{2(x + 1)}{x^2 - 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{(x + 1)^2}{x^2 - 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{a - b}{b - a}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.minus-ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x - 3}{3 - x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.minus-ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{4(x + 3)}{x(x + 3)}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.minus-ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "medium",
+      "term": "\\frac{x + 5}{x - 5}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.minus-ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{200}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
+      "opts": [
+        "$100 \\cdot 2$",
+        "$4 \\cdot 50$",
+        "$10 \\cdot 20$",
+        "$190 + 10$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{180}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
+      "opts": [
+        "$36 \\cdot 5$",
+        "$4 \\cdot 45$",
+        "$9 \\cdot 20$",
+        "$18 \\cdot 10$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{288}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
+      "opts": [
+        "$144 \\cdot 2$",
+        "$16 \\cdot 18$",
+        "$4 \\cdot 72$",
+        "$9 \\cdot 32$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{128}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
+      "opts": [
+        "$64 \\cdot 2$",
+        "$16 \\cdot 8$",
+        "$4 \\cdot 32$",
+        "$120 + 8$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{162}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
+      "opts": [
+        "$81 \\cdot 2$",
+        "$9 \\cdot 18$",
+        "$27 \\cdot 6$",
+        "$160 + 2$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{300}",
+      "q": "i18n:mathe.termumformung.quiz.frage.zerlegen",
+      "opts": [
+        "$100 \\cdot 3$",
+        "$10 \\cdot 30$",
+        "$25 \\cdot 12$",
+        "$4 \\cdot 75$"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\frac{5}{2\\sqrt{5}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\frac{a}{\\sqrt{a}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\frac{x}{\\sqrt{2x}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{18x^2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{12x^3}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{50a^4}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{\\frac{20}{45}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{\\frac{8}{18}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "medium",
+      "term": "\\sqrt{21}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "p = ax - bx",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "$|\\div a$",
+        "$|\\div x$",
+        "$|\\div b$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "s = vt + at",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-t",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "$|\\div v$",
+        "$|\\div t$",
+        "$|-v$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "R = \\frac{U}{I}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-I",
+      "opts": [
+        "$|\\cdot I$",
+        "$|\\cdot R$",
+        "$|\\div U$",
+        "$|-U$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "E = \\tfrac{1}{2} m v^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-m",
+      "opts": [
+        "$|\\cdot 2$",
+        "$|-\\tfrac{1}{2}$",
+        "$|-v^2$",
+        "$|\\cdot \\tfrac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "y = \\frac{a + 1}{x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
+      "opts": [
+        "$|\\cdot x$",
+        "$|-1$",
+        "$|\\div a$",
+        "$|\\cdot (a + 1)$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "y = 3x - 5",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
+      "opts": [
+        "$|+5$",
+        "$|-5$",
+        "$|-3$",
+        "$|\\cdot 3$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "y = 2(x + 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
+      "opts": [
+        "$|\\div 2$",
+        "$|-1$",
+        "$|-2$",
+        "$|+1$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "medium",
+      "term": "A = \\tfrac{1}{2} g h",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-g",
+      "opts": [
+        "$|\\cdot 2$",
+        "$|-\\tfrac{1}{2}$",
+        "$|\\div g$",
+        "$|-h$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "2^{n+1} + 2^n",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$2^n$",
+        "$2^{n+1}$",
+        "$2$",
+        "$n$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "x^{p+2} + x^p",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$x^p$",
+        "$x^{p+2}$",
+        "$x^2$",
+        "$x^{2p}$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "3(x + 2)^2 - 5(x + 2)",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$(x + 2)$",
+        "$(x + 2)^2$",
+        "$3$",
+        "$5$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "x^2y^3 - x^3y^2 + x^2y^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$x^2y^2$",
+        "$xy$",
+        "$x^3y^3$",
+        "$x^2y^3$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "a^{n+3} - a^{n+1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$a^{n+1}$",
+        "$a^{n+3}$",
+        "$a^2$",
+        "$a^n$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "5^{k+2} + 5^k",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$5^k$",
+        "$5^{k+2}$",
+        "$5$",
+        "$k$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "(a + b)^2 + (a + b)",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$(a + b)$",
+        "$(a + b)^2$",
+        "$a$",
+        "$b$"
+      ]
+    },
+    {
+      "topic": "ausklammern",
+      "level": "hard",
+      "term": "x^{n+1} - x^n",
+      "q": "i18n:mathe.termumformung.quiz.frage.ausklammern",
+      "opts": [
+        "$x^n$",
+        "$x^{n+1}$",
+        "$x$",
+        "$n$"
       ]
     },
     {
       "topic": "ausmultiplizieren",
       "level": "hard",
       "term": "x(x + 1)(x - 1)",
-      "q": "i18n:mathe.termumformung.quiz.ausmultiplizieren-015.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-015.antwort-1",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-015.antwort-2",
-        "i18n:mathe.termumformung.quiz.ausmultiplizieren-015.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.kein-binom"
       ]
     },
     {
-      "topic": "faktorisieren",
+      "topic": "ausmultiplizieren",
       "level": "hard",
-      "term": "3x^2 - 3y^2",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-008.frage",
+      "term": "(x^2 + 4)(x + 2)(x - 2)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-008.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-008.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-008.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.kein-binom"
       ]
     },
     {
-      "topic": "faktorisieren",
+      "topic": "ausmultiplizieren",
       "level": "hard",
-      "term": "3a^2 - 12a + 12",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-009.frage",
+      "term": "(-a - b)(a - b)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
       "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-009.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-009.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-009.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "(3 - x)(x + 3)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "(2x + 3)(3 + 2x)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "(-x - 2)^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "(2 - x)^2",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "(x + y)(x^2 - 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-1",
+        "i18n:mathe.termumformung.quiz.binom-2"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "(x - 2)(2x + 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.binom",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-3",
+        "i18n:mathe.termumformung.quiz.binom-2",
+        "i18n:mathe.termumformung.quiz.binom-1"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "3 - 2(x - 4)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "x - (-y - z)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "2x - (x^2 - 3x + 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "5 - 3(2 - x)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-erstes",
+        "i18n:mathe.termumformung.quiz.nur-letztes",
+        "i18n:mathe.termumformung.quiz.keins"
+      ]
+    },
+    {
+      "topic": "ausmultiplizieren",
+      "level": "hard",
+      "term": "2x + 3(x - 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.klammer-weg",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.keins",
+        "i18n:mathe.termumformung.quiz.alle-drehen",
+        "i18n:mathe.termumformung.quiz.nur-letztes",
+        "i18n:mathe.termumformung.quiz.nur-erstes"
       ]
     },
     {
       "topic": "faktorisieren",
       "level": "hard",
       "term": "x^4 - 16",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-010.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-010.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-010.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-010.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kein-binom"
       ]
     },
     {
       "topic": "faktorisieren",
       "level": "hard",
-      "term": "5x^3 - 5x",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-011.frage",
+      "term": "x^{2p} - 1",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-011.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-011.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-011.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "3x^4 - 48",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "18x^2 - 2",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "-x^2 + 6x - 9",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "\\tfrac{1}{4}x^2 - x + 1",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "a^4 - 2a^2b^2 + b^4",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "x^4 - 8x^2 + 16",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "5x(x^2 - 2x + 1)",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "3(x^2 + 4)(x^2 - 4)",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.kein-binom"
       ]
     },
     {
       "topic": "faktorisieren",
       "level": "hard",
       "term": "x^2 + 9",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-012.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-012.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-012.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-012.antwort-3"
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern"
       ]
     },
     {
       "topic": "faktorisieren",
       "level": "hard",
-      "term": "x^2 - 2xy + y^2",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-013.frage",
+      "term": "x^2 + 6x + 8",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.faktorisieren-013.antwort-1",
-        "i18n:mathe.termumformung.quiz.faktorisieren-013.antwort-2",
-        "i18n:mathe.termumformung.quiz.faktorisieren-013.antwort-3"
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "faktorisieren",
+      "level": "hard",
+      "term": "2x(x^2 + 4)",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.kein-binom",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.ausklammern"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "hard",
-      "term": "\\frac{x^2 - 9}{x + 3}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-012.frage",
+      "term": "\\frac{x}{x^2 + 4}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
       "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-012.antwort-1",
+        "i18n:mathe.termumformung.quiz.keine-zahl",
+        "i18n:mathe.termumformung.quiz.bruchterme-011.antwort-2",
+        "$0$",
+        "$-4$"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{1}{x^2 + 2x + 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
+      "opts": [
+        "$-1$",
         "i18n:mathe.termumformung.quiz.bruchterme-012.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-012.antwort-3"
+        "$1$",
+        "i18n:mathe.termumformung.quiz.keine-zahl"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "hard",
-      "term": "\\frac{x + 2}{x}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-013.frage",
+      "term": "\\frac{x - 2}{x^2 - 4}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
       "opts": [
         "i18n:mathe.termumformung.quiz.bruchterme-013.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-013.antwort-2"
+        "$-2$",
+        "$2$",
+        "i18n:mathe.termumformung.quiz.keine-zahl"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "hard",
-      "term": "\\frac{a - b}{b - a}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-014.frage",
+      "term": "\\frac{1}{x^3 - x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
       "opts": [
         "i18n:mathe.termumformung.quiz.bruchterme-014.antwort-1",
         "i18n:mathe.termumformung.quiz.bruchterme-014.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-014.antwort-3"
+        "$0$",
+        "i18n:mathe.termumformung.quiz.bruchterme-014.antwort-4"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "hard",
-      "term": "\\frac{a^2 + 2a + 1}{a^2 - 1}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-015.frage",
+      "term": "\\frac{5}{x^2 + 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nicht-einsetzen",
       "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-015.antwort-1",
+        "i18n:mathe.termumformung.quiz.keine-zahl",
         "i18n:mathe.termumformung.quiz.bruchterme-015.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-015.antwort-3"
+        "$-1$",
+        "$1$"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "hard",
-      "term": "\\frac{x^2 - 3x}{x}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-016.frage",
+      "term": "\\frac{x^3 - 4x}{x^2 + 2x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-016.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-016.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-016.antwort-3"
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "hard",
-      "term": "\\frac{2}{x^2 + x}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-017.frage",
+      "term": "\\frac{2x(x^2 - 4)}{x + 2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-017.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-017.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-017.antwort-3"
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.ausklammern"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "hard",
-      "term": "2^{n+1} + 2^n",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-018.frage",
+      "term": "\\frac{x(x + 2)(x - 2)}{x(x + 2)}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "$2^n$",
-        "$2^{n+1}$",
-        "$n$"
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.ausklammern"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{2(x - 3)}{(3 + x)(3 - x)}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.minus-ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck"
       ]
     },
     {
       "topic": "bruchterme",
       "level": "hard",
       "term": "\\frac{a^{n+2} - a^n}{a^n}",
-      "q": "i18n:mathe.termumformung.quiz.bruchterme-019.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "i18n:mathe.termumformung.quiz.bruchterme-019.antwort-1",
-        "i18n:mathe.termumformung.quiz.bruchterme-019.antwort-2",
-        "i18n:mathe.termumformung.quiz.bruchterme-019.antwort-3"
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x^{2p} - 1}{x^p + 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x^{p+3} + x^{p+1}}{x^{p+1}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x^2 + 4}{x + 2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck"
+      ]
+    },
+    {
+      "topic": "bruchterme",
+      "level": "hard",
+      "term": "\\frac{x^2 + 2x}{(x + 2)^2}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.ausklammern",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.kuerzen",
+        "i18n:mathe.termumformung.quiz.nicht-kuerzbar"
       ]
     },
     {
       "topic": "wurzeln-vereinfachen",
       "level": "hard",
       "term": "\\sqrt{72a^3}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-011.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "$6a$",
-        "$36a$",
-        "$8a^2$"
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.jeder-summand"
       ]
     },
     {
       "topic": "wurzeln-vereinfachen",
       "level": "hard",
-      "term": "\\frac{a}{\\sqrt{a}}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-012.frage",
+      "term": "\\sqrt{48p^{18}b^9}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "$\\sqrt{a}$",
-        "$a$",
-        "$\\frac{1}{a}$"
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.jeder-summand"
       ]
     },
     {
       "topic": "wurzeln-vereinfachen",
       "level": "hard",
-      "term": "\\frac{4}{3 + \\sqrt{2}}",
-      "q": "i18n:mathe.termumformung.quiz.wurzeln-vereinfachen-013.frage",
+      "term": "\\sqrt{a^2b}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
       "opts": [
-        "$3 - \\sqrt{2}$",
-        "$\\sqrt{2}$",
-        "$3 + \\sqrt{2}$"
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.jeder-summand"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\sqrt{\\frac{60x^5}{120x^9}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.unter-wurzel-kuerzen",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\sqrt{x^2 + 2x + 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.jeder-summand",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\sqrt{4x^2 + 4x + 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.jeder-summand",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\sqrt{x^2 - 6x + 9}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.binom-2-rueck",
+        "i18n:mathe.termumformung.quiz.jeder-summand",
+        "i18n:mathe.termumformung.quiz.binom-3-rueck",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\sqrt{x^2 + 9}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar",
+        "i18n:mathe.termumformung.quiz.jeder-summand",
+        "i18n:mathe.termumformung.quiz.binom-1-rueck",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel"
+      ]
+    },
+    {
+      "topic": "wurzeln-vereinfachen",
+      "level": "hard",
+      "term": "\\frac{2}{\\sqrt{x + 1}}",
+      "q": "i18n:mathe.termumformung.quiz.frage.was-tust-du",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.rationalisieren",
+        "i18n:mathe.termumformung.quiz.teilweise-wurzel",
+        "i18n:mathe.termumformung.quiz.jeder-summand",
+        "i18n:mathe.termumformung.quiz.nicht-vereinfachbar"
       ]
     },
     {
       "topic": "formel-umstellen",
       "level": "hard",
-      "term": "E = \\frac{1}{2} m v^2",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-009.frage",
+      "term": "ax + c = bx",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
       "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-009.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-009.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-009.antwort-3"
+        "i18n:mathe.termumformung.quiz.variable-eine-seite",
+        "$|\\div a$",
+        "$|\\div x$",
+        "$|\\div b$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "2x + a = 5x - b",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.variable-eine-seite",
+        "$|\\div 2$",
+        "$|\\div x$",
+        "$|\\cdot 5$"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "ax = b - cx",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
+      "opts": [
+        "i18n:mathe.termumformung.quiz.variable-eine-seite",
+        "$|\\div a$",
+        "$|\\div c$",
+        "$|-b$"
       ]
     },
     {
       "topic": "formel-umstellen",
       "level": "hard",
       "term": "y = \\frac{3}{x - 1}",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-010.frage",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
       "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-010.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-010.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-010.antwort-3"
+        "$|\\cdot (x - 1)$",
+        "$|+1$",
+        "$|\\div 3$",
+        "$|-3$"
       ]
     },
     {
       "topic": "formel-umstellen",
       "level": "hard",
-      "term": "s = vt + at",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-011.frage",
+      "term": "y = \\frac{x + 2}{x - 1}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
       "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-011.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-011.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-011.antwort-3"
+        "$|\\cdot (x - 1)$",
+        "$|-2$",
+        "$|+1$",
+        "$|\\div y$"
       ]
     },
     {
       "topic": "formel-umstellen",
       "level": "hard",
-      "term": "ax + b = cx",
-      "q": "i18n:mathe.termumformung.quiz.formel-umstellen-012.frage",
+      "term": "\\frac{1}{f} = \\frac{1}{g} + \\frac{1}{b}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-g",
       "opts": [
-        "i18n:mathe.termumformung.quiz.formel-umstellen-012.antwort-1",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-012.antwort-2",
-        "i18n:mathe.termumformung.quiz.formel-umstellen-012.antwort-3"
+        "$|-\\frac{1}{b}$",
+        "i18n:mathe.termumformung.quiz.kehrwert-jedes-bruchs",
+        "$|-f$",
+        "$|-b$"
       ]
     },
     {
-      "topic": "faktorisieren",
+      "topic": "formel-umstellen",
       "level": "hard",
-      "q": "i18n:mathe.termumformung.quiz.faktorisieren-014.frage",
+      "term": "k = \\frac{a - x}{x}",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
       "opts": [
-        "$2x^2 - 18$",
-        "$x^2 + 18$",
-        "$x^2 - 9$",
-        "$x^2 + 6x + 9$"
+        "$|\\cdot x$",
+        "$|-a$",
+        "$|\\div k$",
+        "i18n:mathe.termumformung.quiz.kuerzen"
+      ]
+    },
+    {
+      "topic": "formel-umstellen",
+      "level": "hard",
+      "term": "3p = 3x \\cdot p \\cdot z \\cdot k",
+      "q": "i18n:mathe.termumformung.quiz.frage.nach-x",
+      "opts": [
+        "$|\\div 3pzk$",
+        "$|\\div 3$",
+        "$|-3p$",
+        "$|\\div p$"
       ]
     }
   ]
