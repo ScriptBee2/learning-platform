@@ -1,0 +1,453 @@
+/* Bond film (design/periodic-table.md, „Bindungsfilm“). Frame (overlay, dialog) comes from the app;
+   this file holds the film's own values (top) and rules (below). The stage reuses the player stage classes
+   (.expl-stage …, css/engine/explainer.css) and sets the stage variables itself, because it is not inside .expl-dialog. */
+
+/* ---------- Values: film ---------- */
+.dialog.bond-film {
+  --window-width: 840px;
+  /* layout switch: padding of the dialog (PC 0, phone view padding) */
+  --bond-film-inner: 0;
+}
+.bond-film {
+  --bond-film-overflow: hidden;
+  --bond-film-close-display: flex;
+}
+.bond-film__head {
+  --bond-film-head-fill: var(--cyan);
+  --bond-film-head-font: var(--on-accent);
+  /* layout switch: padding of the title bar (PC: below like above) */
+  --bond-film-head-inner: var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-6);
+}
+.bond-film__title {
+  --bond-film-title-size: 1.3rem;
+  --bond-film-icon-display: none;
+}
+.bond-film__chip {
+  --bond-film-chip-fill: color-mix(in srgb, var(--shine) 45%, transparent);
+  --bond-film-chip-font: inherit;
+  --bond-film-chip-size: 1rem;
+}
+.bond-film__quit {
+  --bond-film-quit-display: none;
+}
+.bond-film__body, .bond-film__stop {
+  --bond-film-sheet-fill: var(--checks), var(--paper);
+  --bond-film-sheet-band: none;
+  --bond-film-sheet-radius: 0;
+  --bond-film-sheet-shadow: none;
+  /* layout switch: growth */
+  --bond-film-sheet-flex: 0 1 auto;
+}
+.bond-film__body {
+  --bond-film-body-display: grid;
+  --bond-film-body-columns: 1fr 280px;
+  /* layout switch: cells vertically centred (PC) · stretched column (phone) */
+  --bond-film-body-align: center;
+  --bond-film-body-inner: var(--sp-4) var(--sp-6) var(--sp-5);
+  /* layout switch: stage ↔ side */
+  --bond-film-body-gutter: var(--sp-5);
+}
+/* doubled class: wins over the player's .expl-stage values whatever the load order */
+.expl-stage.bond-film__stage {
+  --bond-film-stage-ratio: 420 / 380;
+  /* layout switch: fills the rest on the phone */
+  --bond-film-stage-flex: 0 1 auto;
+  /* stage without fill, border, shadow and inner padding */
+  --stage-fill: none;
+  --stage-border: 0;
+  --stage-shadow: none;
+  --pad-stage: 0;
+  /* GAP: not in the design table; the player limits the svg on narrow screens (--stage-height 34dvh), the film fills its stage */
+  --stage-height: none;
+}
+.bond-film__side {
+  /* layout switch: height from the content on the phone */
+  --bond-film-side-flex: 0 1 auto;
+  /* layout switch: sentence → result */
+  --bond-film-side-gutter: var(--sp-5);
+}
+.bond-film__caption {
+  --bond-film-caption-rows: 5;
+  --bond-film-caption-size: var(--fs-md);
+  --bond-film-caption-row: 1.5;
+  --bond-film-caption-fill: var(--surface);
+  --bond-film-caption-radius: var(--r-md);
+  --bond-film-caption-line: inset 0 0 0 1.5px var(--border);
+  --bond-film-caption-entrance: bond-film-fade 0.4s ease-out;
+  /* layout switch: padding (top/bottom · sides) */
+  --bond-film-caption-inner-vertical: var(--sp-3);
+  --bond-film-caption-inner-side: var(--sp-4);
+}
+.bond-film__end {
+  --bond-film-end-visibility: hidden;
+  --bond-film-end-pale: 0;
+  --bond-film-end-speed: opacity 0.5s ease;
+  /* layout switch: formula → name → type → buttons */
+  --bond-film-end-gutter: var(--sp-2);
+}
+.bond-film__end.is-shown {
+  --bond-film-end-visibility: visible;
+  --bond-film-end-pale: 1;
+}
+.bond-film__formula {
+  --bond-film-formula-size: 2.6rem;
+  --bond-film-formula-font: var(--text-strong);
+  /* fixed in the table („line-height 1.1“) */
+  --bond-film-formula-row: 1.1;
+}
+.bond-film__name {
+  --bond-film-name-size: 1.1rem;
+  /* fixed in the tree („Mindesthöhe eine Zeile (1.5em)“) */
+  --bond-film-name-min: 1.5em;
+}
+.bond-film__type {
+  --bond-film-type-fill: color-mix(in srgb, var(--cyan) 22%, var(--surface));
+  --bond-film-type-font: var(--cyan-text);
+  --bond-film-type-size: var(--fs-sm);
+}
+.bond-film__buttons {
+  --bond-film-buttons-columns: 1fr;
+  /* layout switch: extra space above the buttons */
+  --bond-film-buttons-gap: var(--sp-3);
+}
+.bond-film__stop {
+  /* layout switch: top/bottom (no relation fits) · sides; vertical centring on the phone */
+  --bond-film-stop-inner-vertical: var(--sp-10);
+  --bond-film-stop-inner-side: var(--pad-dialog);
+  --bond-film-stop-justify: flex-start;
+}
+.bond-film__stop-title {
+  --bond-film-stop-title-size: 1.3rem;
+}
+.bond-film__stop p {
+  --bond-film-stop-measure: 46ch;
+}
+
+/* ---------- Values: stage colours (design „Bühne: Farben und Klassen“) ---------- */
+.bond-film__stage {
+  --electron: var(--yellow);
+  --electron-stroke: var(--amber-text);
+  --ring: var(--draw-slate-600);
+  --spark: var(--draw-yellow-300);
+  --atom-green: var(--draw-green-400);
+  --atom-rose: var(--draw-rose-400);
+}
+.bond-film__stage .atom-bg {
+  --atom-bg-fill: var(--paper);
+}
+/* doubled class: wins over the player's .expl-stage .ring.outer whatever the load order */
+.expl-stage.bond-film__stage .ring.outer {
+  --ring-stroke: var(--border-strong);
+  --ring-line: 2.5;
+  --ring-glow: none;
+}
+.expl-stage.bond-film__stage .ring.outer.ok {
+  --ring-stroke: var(--green);
+  --ring-line: 3.5;
+}
+.bond-film__stage .gas {
+  --gas-fill: color-mix(in srgb, var(--yellow) 16%, transparent);
+  --gas-stroke: color-mix(in srgb, var(--yellow) 60%, transparent);
+  --gas-line: 2;
+  --gas-dash: 6 5;
+}
+.bond-film__stage .bond {
+  --bond-stroke: var(--text-strong);
+  --bond-line: 4;
+}
+.bond-film__stage .sym {
+  --sym-halo: var(--paper);
+  --sym-halo-line: 6px;
+}
+.bond-film__stage .pull {
+  --pull-stroke: var(--text-muted);
+  --pull-line: 2.5;
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 600px) {
+  .dialog.bond-film {
+    --window-width: 100%;
+    --bond-film-inner: var(--sp-2) var(--sp-4) var(--sp-3);
+  }
+  .bond-film {
+    --bond-film-overflow: clip;
+    --bond-film-close-display: none;
+  }
+  .bond-film__head {
+    --bond-film-head-fill: none;
+    --bond-film-head-font: var(--text-strong);
+    --bond-film-head-inner: 2px 0 var(--sp-3);
+  }
+  .bond-film__title {
+    --bond-film-title-size: 1.15rem;
+    --bond-film-icon-display: block;
+    --bond-film-icon-size: 22px;
+    --bond-film-icon-font: var(--cyan-text);
+  }
+  .bond-film__chip {
+    --bond-film-chip-fill: color-mix(in srgb, var(--cyan) 22%, var(--surface));
+    --bond-film-chip-font: var(--cyan-text);
+    --bond-film-chip-size: 0.85rem;
+  }
+  .bond-film__quit {
+    --bond-film-quit-display: flex;
+  }
+  .bond-film__body, .bond-film__stop {
+    --bond-film-sheet-band: 14px solid var(--cyan);
+    --bond-film-sheet-radius: var(--r-lg);
+    --bond-film-sheet-shadow: var(--shadow-sm);
+    --bond-film-sheet-flex: 1 1 0;
+  }
+  .bond-film__body {
+    --bond-film-body-display: flex;
+    --bond-film-body-align: stretch;
+    --bond-film-body-inner: var(--sp-3);
+    --bond-film-body-gutter: var(--sp-3);
+  }
+  .expl-stage.bond-film__stage {
+    --bond-film-stage-ratio: auto;
+    --bond-film-stage-flex: 1 1 0;
+  }
+  .bond-film__side {
+    --bond-film-side-flex: none;
+    --bond-film-side-gutter: var(--sp-3);
+  }
+  .bond-film__caption {
+    --bond-film-caption-rows: 3;
+    --bond-film-caption-size: 0.98rem;
+    --bond-film-caption-row: 1.45;
+    --bond-film-caption-inner-vertical: 10px;
+    --bond-film-caption-inner-side: 12px;
+  }
+  .bond-film__formula {
+    --bond-film-formula-size: 2.2rem;
+  }
+  .bond-film__buttons {
+    --bond-film-buttons-columns: 1fr 1fr;
+    --bond-film-buttons-gap: var(--sp-1);
+  }
+  .bond-film__stop {
+    --bond-film-stop-inner-vertical: var(--sp-6);
+    --bond-film-stop-inner-side: var(--sp-4);
+    --bond-film-stop-justify: center;
+  }
+}
+
+/* ---------- Low phone ---------- */
+@media (max-width: 600px) and (max-height: 760px) {
+  .bond-film__head {
+    --bond-film-head-inner: 2px 0 var(--sp-2);
+  }
+  .bond-film__body {
+    --bond-film-body-inner: var(--sp-2) var(--sp-3);
+    --bond-film-body-gutter: var(--sp-2);
+  }
+  .bond-film__side {
+    --bond-film-side-gutter: var(--sp-2);
+  }
+  .bond-film__caption {
+    --bond-film-caption-size: 0.88rem;
+    --bond-film-caption-row: 1.4;
+    --bond-film-caption-inner-vertical: 7px;
+    --bond-film-caption-inner-side: 10px;
+  }
+  .bond-film__end {
+    --bond-film-end-gutter: 4px;
+  }
+  .bond-film__buttons {
+    --bond-film-buttons-gap: 0px;
+  }
+  .bond-film__formula {
+    --bond-film-formula-size: 1.7rem;
+  }
+  .bond-film__name {
+    --bond-film-name-size: 0.95rem;
+  }
+  .bond-film__buttons .btn {
+    --btn-height: 40px;
+  }
+}
+
+/* ---------- Rules: film ---------- */
+.dialog.bond-film {
+  display: flex;
+  flex-direction: column;
+  padding: var(--bond-film-inner);
+  overflow: var(--bond-film-overflow);
+}
+.bond-film .close {
+  display: var(--bond-film-close-display);
+}
+.bond-film__head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-beside);
+  padding: var(--bond-film-head-inner);
+  background: var(--bond-film-head-fill);
+  color: var(--bond-film-head-font);
+}
+.bond-film__title {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+  font-size: var(--bond-film-title-size);
+  font-weight: var(--weight-heading);
+}
+.bond-film__title > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--gap-beside);
+}
+.bond-film__title .panel__icon {
+  display: var(--bond-film-icon-display);
+  width: var(--bond-film-icon-size);
+  height: var(--bond-film-icon-size);
+  color: var(--bond-film-icon-font);
+}
+.bond-film__chip {
+  padding: var(--pad-pill-vertical) var(--pad-pill-side);
+  border-radius: var(--r-pill);
+  background: var(--bond-film-chip-fill);
+  color: var(--bond-film-chip-font);
+  font-size: var(--bond-film-chip-size);
+}
+.head-link.bond-film__quit {
+  display: var(--bond-film-quit-display);
+  margin-left: auto;
+}
+.bond-film__body, .bond-film__stop {
+  flex: var(--bond-film-sheet-flex);
+  min-height: 0;
+  background: var(--bond-film-sheet-fill);
+  border-top: var(--bond-film-sheet-band);
+  border-radius: var(--bond-film-sheet-radius);
+  box-shadow: var(--bond-film-sheet-shadow);
+}
+.bond-film__body {
+  display: var(--bond-film-body-display);
+  flex-direction: column;
+  grid-template-columns: var(--bond-film-body-columns);
+  align-items: var(--bond-film-body-align);
+  gap: var(--bond-film-body-gutter);
+  padding: var(--bond-film-body-inner);
+}
+.bond-film__stage {
+  flex: var(--bond-film-stage-flex);
+  min-height: 0;
+  aspect-ratio: var(--bond-film-stage-ratio);
+  box-shadow: var(--stage-shadow);
+}
+.expl-stage.bond-film__stage svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.bond-film__side {
+  display: flex;
+  flex: var(--bond-film-side-flex);
+  flex-direction: column;
+  gap: var(--bond-film-side-gutter);
+}
+.bond-film__caption {
+  height: calc(var(--bond-film-caption-rows) * var(--bond-film-caption-row) * 1em + 2 * var(--bond-film-caption-inner-vertical));
+  margin: 0;
+  padding: var(--bond-film-caption-inner-vertical) var(--bond-film-caption-inner-side);
+  overflow: hidden;
+  background: var(--bond-film-caption-fill);
+  border-radius: var(--bond-film-caption-radius);
+  box-shadow: var(--bond-film-caption-line);
+  font-size: var(--bond-film-caption-size);
+  line-height: var(--bond-film-caption-row);
+}
+.bond-film__caption.is-in {
+  animation: var(--bond-film-caption-entrance);
+}
+@keyframes bond-film-fade {
+  from { opacity: 0; transform: translateY(4px); }
+}
+.bond-film__end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--bond-film-end-gutter);
+  text-align: center;
+  visibility: var(--bond-film-end-visibility);
+  opacity: var(--bond-film-end-pale);
+  transition: var(--bond-film-end-speed);
+}
+.bond-film__formula {
+  color: var(--bond-film-formula-font);
+  font-size: var(--bond-film-formula-size);
+  font-weight: var(--weight-heading);
+  line-height: var(--bond-film-formula-row);
+}
+.bond-film__name {
+  min-height: var(--bond-film-name-min);
+  font-size: var(--bond-film-name-size);
+  font-weight: var(--weight-bold);
+}
+.bond-film__type {
+  padding: var(--pad-pill-vertical) var(--pad-pill-side);
+  border-radius: var(--r-pill);
+  background: var(--bond-film-type-fill);
+  color: var(--bond-film-type-font);
+  font-size: var(--bond-film-type-size);
+  font-weight: var(--weight-bold);
+}
+.bond-film__buttons {
+  display: grid;
+  grid-template-columns: var(--bond-film-buttons-columns);
+  gap: var(--sp-2);
+  width: 100%;
+  margin-top: var(--bond-film-buttons-gap);
+}
+.bond-film__stop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: var(--bond-film-stop-justify);
+  padding: var(--bond-film-stop-inner-vertical) var(--bond-film-stop-inner-side);
+  text-align: center;
+}
+.bond-film__stop-title {
+  font-size: var(--bond-film-stop-title-size);
+}
+.bond-film__stop p {
+  max-width: var(--bond-film-stop-measure);
+  margin: var(--gap-title-content) auto 0;
+}
+.bond-film__stop .btn {
+  margin-top: var(--gap-buttons-bottom);
+}
+
+/* ---------- Rules: stage drawings of the film ---------- */
+.bond-film__stage .atom-bg {
+  fill: var(--atom-bg-fill);
+}
+.bond-film__stage .gas {
+  fill: var(--gas-fill);
+  stroke: var(--gas-stroke);
+  stroke-width: var(--gas-line);
+  stroke-dasharray: var(--gas-dash);
+}
+.bond-film__stage .bond {
+  stroke: var(--bond-stroke);
+  stroke-width: var(--bond-line);
+  stroke-linecap: round;
+}
+.bond-film__stage .sym {
+  paint-order: stroke;
+  stroke: var(--sym-halo);
+  stroke-width: var(--sym-halo-line);
+  stroke-linejoin: round;
+}
+.bond-film__stage .pull {
+  fill: none;
+  stroke: var(--pull-stroke);
+  stroke-width: var(--pull-line);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

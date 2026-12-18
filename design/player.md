@@ -1,11 +1,12 @@
 # Erklär-Player
 
-Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [grundbausteine.md](grundbausteine.md), [schritte.md](schritte.md).
+Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [steps.md](steps.md).
 Beschreibt: `css/engine/explainer.css`.
-**Inhalte:** Schritte und Titel in `data/explain/<id>.json`, Texte unter `<fach>.erklaerung.<id>.…`; die Bühne (was gezeichnet wird und wie es sich bewegt) ist Code in `js/explain/<id>.js`. Welche Erklärung zu welchem Modul gehört: `data/catalog.json` (`explain`). Aufbau: `docs/architektur.md`, „Sprachen“.
+**Werte:** `css/values/player.css`.
+**Inhalte:** Schritte und Titel in `data/explain/<id>.json`, Texte unter `<subject>.explanation.<id>.…`; die Bühne (was gezeichnet wird und wie es sich bewegt) ist Code in `js/explain/<id>.js`. Welche Erklärung zu welchem Modul gehört: `data/catalog.json` (`explain`). Aufbau: [data.md](data.md#erklärungen).
 
-- **Player:** `js/engine/explainer.js` + `css/engine/explainer.css` (Dialog, Navigation, Erzähler, Deep-Links). Er legt `#explOverlay` selbst an. Welche Erklärungen eine Seite lädt, steht im Katalog (`explain: [...]`). Geöffnet wird er über `.sfs-knopf`, `.sfs-zeile` oder `data-explain`.
-- **Dialog** `.dialog.expl-dialog.accent-<x>`: 900 px (mit `breit: true` 1180 px, Klasse `expl-dialog--breit`, zurzeit die vier aus Chemie).
+- **Player:** `js/engine/explainer.js` + `css/engine/explainer.css` (Dialog, Navigation, Erzähler, Deep-Links). Er legt `#explOverlay` selbst an. Welche Erklärungen eine Seite lädt, steht im Katalog (`explain: [...]`). Geöffnet wird er über `.sbs-button`, `.sbs-row` oder `data-explain`.
+- **Dialog** `.dialog.expl-dialog.accent-<x>`: 900 px (mit `breit: true` 1180 px, Klasse `expl-dialog--wide`, zurzeit die vier aus Chemie).
 
 **PC**
 ```
@@ -46,44 +47,126 @@ Beschreibt: `css/engine/explainer.css`.
 ```
 div.dialog.expl-dialog                   Spalte
   header.expl-dialog__head               Zeile    ← Titelzeile
-    div.expl-dialog__titel               Zeile mit Umbruch, Grundlinie, füllt den Rest
+    div.expl-dialog__title               Zeile mit Umbruch, Grundlinie, füllt den Rest
       h2.expl-dialog__title
       span.muted  (Untertitel)           fällt weg im schmalen Player (eigene Grenze, auch 601–860 px Hochformat)
     button.close                         rechts außen
   div.expl                               Raster (Spalten Bühne 1.35 Teile | Textkarte 1 Teil, mindestens 300 px; eine Zeile `minmax(0, 1fr)`; Bühne und Textkarte `min-height: 0`)
-                                         breit: `flex: 1 1 auto` (der Dialog hat keine feste Höhe; die höhere Spalte gibt sie vor, Bühne oder Textkarte, höchstens bis `--fenster-hoehe`) · schmal: füllt den Rest
+                                         breit: `flex: 1 1 auto` (der Dialog hat keine feste Höhe; die höhere Spalte gibt sie vor, Bühne oder Textkarte, höchstens bis `--window-height`) · schmal: füllt den Rest
                                          Player schmal: Raster (eine Spalte; Zeilen auto 1fr: Bühne oben, Textkarte darunter)
     div.expl-stage                       Zeile, mittig
       svg                                volle Breite; Höhe aus dem Seitenverhältnis seiner `viewBox` (meist 600 × 340)
-    div.expl-card                        Textkarte: Aufbau und Werte in [Schritte](schritte.md)
+    div.expl-card                        Textkarte: Aufbau und Werte in [Schritte](steps.md)
 ```
 Im Player heißen die Spalten „breit“ und „schmal“: Er schaltet nach seinen eigenen Grenzen um, nicht bei 600 px.
 
 | Klasse | Variable | wirkt auf | breit | schmal (eigene Grenzen des Players, unten) |
 |---|---|---|---|---|
-| `.expl-dialog__title` | `--player-titel` | font-size (Gewicht 800) | `--fs-2xl` | wie breit |
-| `.expl-dialog__head .muted` | `--player-unter` | font-size | `--fs-sm` | – |
-| `.expl-dialog__head .muted` | `--player-unter-farbe` | color | `--text-muted` | – |
-| `.expl` | `--spalten` | grid-template-columns | 1.35fr minmax(300px, 1fr) (bis 1100 px: 1fr minmax(300px, 1fr)) | 1fr |
-| `.expl-stage` | `--buehne-flaeche` | background | `--surface-sunken` | wie breit |
-| `.expl-stage` | `--buehne-rand` | border | 1px solid `--border` | wie breit |
-| `.expl-stage` | `--buehne-radius` | border-radius | `--r-lg` | wie breit |
-| `.expl-stage` | `--buehne-hoehe` | max-height des SVG | none | 34dvh; Hochformat-Bühne (`.expl-stage--hoch`) 44dvh; niedriges Handy mit Hochformat-Bühne 38dvh |
+| `.expl-dialog__title` | `--player-title` | font-size (Gewicht 800) | `--fs-2xl` | wie breit |
+| `.expl-dialog__head .muted` | `--player-below` | font-size | `--fs-sm` | – |
+| `.expl-dialog__head .muted` | `--player-below-color` | color | `--text-muted` | – |
+| `.expl` | `--columns` | grid-template-columns | 1.35fr minmax(300px, 1fr) (bis 1100 px: 1fr minmax(300px, 1fr)) | 1fr |
+| `.expl-stage` | `--stage-fill` | background | `--surface-sunken` | wie breit |
+| `.expl-stage` | `--stage-border` | border | 1px solid `--border` | wie breit |
+| `.expl-stage` | `--stage-radius` | border-radius | `--r-lg` | wie breit |
+| `.expl-stage` | `--stage-height` | max-height des SVG | none | 34dvh; Hochformat-Bühne (`.expl-stage--tall`) 44dvh; niedriges Handy mit Hochformat-Bühne 38dvh |
 | `.expl-dialog` | `--mark` | Farbe für `<b>` im Erklärtext (Variable der Bühnen-Farben) | #a14a07 | wie breit |
-| `.expl-dialog` | `--dialog-hoehe` | height | auto | 100dvh − 2 × Rand Overlay |
+| `.expl-dialog` | `--dialog-height` | height | auto | 100dvh − 2 × Rand Overlay |
 
-Bühne und Textkarte sind gleich hoch. Ist die Textkarte höher als die Bühne, wird der Player so hoch wie die Textkarte; erst wenn er an `--fenster-hoehe` stößt, scrollt `.expl-steps`. Ist die Textkarte schmaler als 400 px, fallen nur die Punkte weg und die Knöpfe werden seitlich schmaler; die Beschriftung bleibt.
+Bühne und Textkarte sind gleich hoch. Ist die Textkarte höher als die Bühne, wird der Player so hoch wie die Textkarte; erst wenn er an `--window-height` stößt, scrollt `.expl-steps`. Ist die Textkarte schmaler als 400 px, fallen nur die Punkte weg und die Knöpfe werden seitlich schmaler; die Beschriftung bleibt.
 
 - **Grenzen** (eigene, nur im Player):
   - `(max-width: 1100px)`: Spalten `1fr minmax(300px, 1fr)` (gleich breit, die Textspalte mindestens 300 px).
   - `(max-width: 860px) and (orientation: portrait), (max-width: 560px)`: eine Spalte (Bühne oben, höchstens 34 % der Bildschirmhöhe, Hochformat-Bühne 44 %), Dialog volle Breite und Bildschirmhöhe minus Overlay-Rand, Rand: Dialog (Handy), Untertitel aus.
   - `(max-width: 600px) and (max-height: 760px)`: Hochformat-Bühne 38 %.
   - `@container (max-width: 400px)` auf der Textkarte, nur im Player (`.expl-dialog .expl-nav`, nicht im Lösungsweg): Punkte aus, Knöpfe seitlich schmaler, Beschriftung bleibt.
-- **Eine Erklärung = eine Datei** `js/explain/<id>.js`: `register(id, { accent, next, werkzeug, breit, prepare, scenes: [{ run }] })`. Texte in `i18n/<sprache>.json` unter `<fach>.erklaerung.<id>.…`; `data/explain/<id>.json` verweist nur darauf, im Code nur `D.t("key")`. `werkzeug` erweitert den Werkzeugkasten (z. B. `chemieWerkzeug` aus `js/chemie/zeichnen.js`).
-- **Szene:** im Code `{ run: async function (D) { … } }`, in der Textdatei `{ title, text }`. `text` ist kurzes HTML (2–4 Absätze, Merkhilfe als `<p class="hint">`). Schritte als Kärtchen: `<ol class="schritte schritte--karten"><li>…</li></ol>`, Merkhilfe als `<p class="hint">` (Aufbau und Aussehen: [Schritte](schritte.md)). Fett ohne Farbe mit `<strong>`; Wörter in der Farbe einer Rechnung mit `<b class="st-…">`.
+- **Eine Erklärung = eine Datei** `js/explain/<id>.js` (die ID ist der Dateiname): `export default { accent, scenes: [{ run }], phone, viewBoxes, tools, wide, prepare }`. Laden, Handy-Fassung wählen und beim Blättern abbrechen macht `js/engine/stage.js` (`loadStage(id, ctx)` → `{ count, play(svg, n), stop() }`); der Player hängt die Bühne über `onShow` des stepPlayer an. Texte in `i18n/<lang>.json` unter `<subject>.explanation.<id>.…`; `data/explain/<id>.json` verweist nur darauf, im Code nur `D.t("key")`. `tools` erweitert den Werkzeugkasten (z. B. `chemistryTools` aus `js/engine/molecule.js`).
+- **Szene:** im Code `{ run: async function (D) { … } }`, in der Textdatei `{ title, text }`. `text` ist kurzes HTML (2–4 Absätze, Merkhilfe als `<p class="hint">`). Schritte als Kärtchen: `<ol class="steps steps--cards"><li>…</li></ol>`, Merkhilfe als `<p class="hint">` (Aufbau und Aussehen: [Schritte](steps.md)). Fett ohne Farbe mit `<strong>`; Wörter in der Farbe einer Rechnung mit `<b class="st-…">`.
 - `run` zeichnet in das SVG (`viewBox 0 0 600 340`) mit dem Werkzeugkasten `D`: `el`, `txt`, `tween`, `wait`, `fadeIn`, `makeAtom`/`buildAtom`/`showAll`/`markOuter`, `miniTable` (`mark(fn, "row"|"col"|"on"|"hot"|"dim")`), `sparkle`, `cheer`/`calm`, `t`. Alle Animationen über `D.tween`/`D.wait`, damit der Player sie beim Blättern abbrechen kann.
-- **Handy-Fassung im Hochformat:** jede Erklärung hat `handy: { viewBox: "0 0 260 270", scenes }` (gleich viele Szenen). Auf dem Handy (bis 600 px, `HANDY` aus `js/core/handy.js`, nicht die eigene Grenze des Players) setzt der Player diese viewBox und `expl-stage--hoch`. Die Szenen werden einmal geschrieben (`szenen(M)`), Lage und Größe kommen aus einem **Maßblatt** je Bühne (`PC`, `HANDY`). Schrift nie verkleinern, sondern umstellen (untereinander statt nebeneinander, Beschriftung unter das Bild, lange Sätze zweizeilig); Zeichnungen dürfen kleiner werden. Größen nur für die Handy-Bühne stehen in `explainer.css` unter `.expl-stage.expl-stage--hoch …`. Der PC bleibt pixelgleich.
-- **Beschriftungen auf der PC-Bühne** (`.note`, `.count`, `.formula-tag`, `.col-head`, Uhr/Strecke): schwarz und 20 px. Ausgenommen: farbige Beschriftungen mit Bedeutung, Flächentexte `.area-text`, `breit`-Erklärungen und die Handy-Bühne.
-- **Brüche** (`js/explain/bruch-rechnung.js`): Rechnungen als Zeilen aus `br(zähler, nenner)`, ausgerichtet am ersten „=“. Ab Zeile 2 ist alles grau (`.aus`), nur das Wichtige farbig: grün Zähler, lila Nenner/Hauptnenner, blau Erweitern/Kürzen, gelb Kehrwert bzw. „irgendein“ Wert, rot Klammer (Farben `--st-…` im Player). Nie lila und blau im selben Bruch.
+- **Handy-Fassung im Hochformat:** jede Erklärung hat `phone: { viewBox: "0 0 260 270", scenes }` (gleich viele Szenen). Auf dem Handy (bis 600 px, `PHONE` aus `js/core/phone.js`; nur `stage.js` fragt das ab, nie ein Skript) setzt `stage.js` diese viewBox und `expl-stage--tall`. Die Szenen werden einmal geschrieben (`scenes(M)`), Lage und Größe kommen aus einem **Maßblatt** je Bühne (`PC`, `PHONE`). Schrift nie verkleinern, sondern umstellen (untereinander statt nebeneinander, Beschriftung unter das Bild, lange Sätze zweizeilig); Zeichnungen dürfen kleiner werden. Größen nur für die Handy-Bühne stehen in `explainer.css` unter `.expl-stage.expl-stage--tall …`. Der PC bleibt pixelgleich.
+- **Beschriftungen auf der PC-Bühne** (`.note`, `.count`, `.formula-tag`, `.col-head`, Uhr/Strecke): schwarz und 20 px. Ausgenommen: farbige Beschriftungen mit Bedeutung, Flächentexte `.area-text`, `wide`-Erklärungen und die Handy-Bühne.
+- **Brüche** (`js/explain/fraction-calculation.js`): Rechnungen als Zeilen aus `fr(numerator, denominator)`, ausgerichtet am ersten „=“. Ab Zeile 2 ist alles grau (`.off`), nur das Wichtige farbig: grün Zähler, lila Nenner/Hauptnenner, blau Erweitern/Kürzen, gelb Kehrwert bzw. „irgendein“ Wert, rot Klammer (Farben `--st-…` im Player). Nie lila und blau im selben Bruch. Erlaubte Farbwörter in den Rechenzeilen sind nur `red`, `purple`, `blue`, `green`, `yellow`, `dark`; ein anderes Wort zeichnet die Stelle ohne Farbe und gibt eine Warnung (`console.warn`). Die Farben selbst stehen nur in der CSS (`--st-…`, dazu `--expl-lines-dark: var(--text)` und `--expl-lines-faded: var(--draw-faded)` auf `.expl-dialog`); der Code liest sie zur Laufzeit und hat keine eigenen Farbwerte. Weil KaTeX nur Hex-Farben annimmt, sind diese Tokens Hex-Werte, nie `color-mix`.
 - **Keine Farben im Zeichencode.** Füllungen und Linien kommen aus Klassen in `explainer.css` (`.frame`, `.guide`, `.area-a2`, …), Farben als Variablen oben im `.expl-dialog`-Block. Atome färbt `makeAtom(x, y, { tone })` (Stoffgruppe oder `green`/`rose`/`purple`/`blue` → Klasse `tone-…`). `text-anchor` setzen die Klassen; andere Ausrichtung über `.text-start`/`.text-end`. Zur Laufzeit berechnete Schriftgrößen: `--fs` bei `.num-step`/`.num-result`, sonst das Attribut `font-size`.
 - Lernweg auf der Periodensystem-Seite: Stoffgruppen → Periodensystem lesen → Lewis-Schreibweise → Oktettregel.
+
+## Bühne: Farben, Werte, Regeln (`css/engine/explainer.css`)
+
+Die Zeichnungen der Szenen bekommen ihr Aussehen nur aus Klassen. Drei Dateien, streng getrennt:
+
+| Datei | enthält | enthält nie |
+|---|---|---|
+| `css/theme.css` | jede Farbe der Bühne als Token (Tabelle unten), Gruppe „Bühne“ | Klassen |
+| `css/values/player.css` | je Bühnen-Klasse ihre Variablen (Farbe als `var(--<token>)`, Strichbreite, Schriftgröße, Deckkraft, Strichmuster) | Farbwerte (`#…`, `rgb…`) |
+| `css/engine/explainer.css` | die Regeln: jede Eigenschaft liest eine Variable | Zahlen und Farben, außer CSS-Mechanik (Grundsatz 4) |
+
+**Farb-Tokens der Bühne (`css/theme.css`).** Jeder Farbwert der Bühne ist genau eines dieser Tokens. Wo der Wert schon ein Token der Palette ist, gilt dieses (kein neues). Rollen-Tokens wie `--text-strong` werden für Zeichnungen nicht benutzt, auch bei gleichem Wert.
+
+| Wert | Token |
+|---|---|
+| `#000` | `--black` |
+| `#fff`, `#ffffff` | `--shine` |
+| `#fffdf5` | `--paper` |
+| `#94a3b8` | `--neutral` |
+| `#f59e0b` | `--amber` |
+| `#fbbf24` | `--yellow` |
+| `#92400e` | `--amber-text` |
+| `#1d4ed8` | `--blue-text` |
+| `#991b1b` | `--red-text` |
+| `#9a3412` | `--orange-text` |
+| `#f8fafc` · `#e2e8f0` · `#cbd5e1` · `#64748b` · `#475569` · `#334155` · `#1e293b` · `#0f172a` | `--draw-slate-50` · `-200` · `-300` · `-500` · `-600` · `-700` · `-800` · `-900` |
+| `#9ca3af` | `--draw-gray-400` |
+| `#bfdbfe` · `#93c5fd` · `#3b82f6` · `#2563eb` · `#1e40af` · `#1e3a8a` | `--draw-blue-200` · `-300` · `-500` · `-600` · `-800` · `-900` |
+| `#e0f2fe` · `#38bdf8` | `--draw-sky-100` · `-400` |
+| `#ecfeff` · `#67e8f9` · `#0e7490` | `--draw-cyan-50` · `-300` · `-700` |
+| `#4ade80` · `#16a34a` | `--draw-green-400` · `-600` |
+| `#03bc03` | `--draw-green-vivid` |
+| `#fef08a` · `#fde047` · `#facc15` · `#eab308` · `#ca8a04` · `#a16207` | `--draw-yellow-200` · `-300` · `-400` · `-500` · `-600` · `-700` |
+| `#fde68a` · `#d97706` · `#b45309` | `--draw-amber-200` · `-600` · `-700` |
+| `#a14a07` | `--draw-mark` |
+| `#56637a8c` (grau ab Zeile 2 der Rechnungen) | `--draw-faded` |
+| `#f97316` | `--draw-orange-500` |
+| `#ef4444` · `#dc2626` | `--draw-red-500` · `-600` |
+| `#fb7185` | `--draw-rose-400` |
+| `#f9a8d4` · `#be185d` | `--draw-pink-300` · `-700` |
+| `#9333ea` | `--draw-purple-600` |
+| `#d6a26a` · `#e8c094` · `#b98048` · `#c08a54` | `--draw-wood-front` · `--draw-wood-top` · `--draw-wood-side` · `--draw-wood` |
+| `#e7d9c3` · `#d6c7ad` · `#a8916f` | `--draw-earth-light` · `--draw-earth` · `--draw-earth-dark` |
+| `#d4dae3` · `#eef2f7` | `--draw-plate` · `--draw-plate-shine` |
+| `rgba(15, 23, 42, 0.35)` | `color-mix(in srgb, var(--draw-slate-900) 35%, transparent)` (in der Werte-Datei) |
+
+Stoffgruppen-Farben (gebraucht von `tone-…`) stehen ebenfalls in `css/theme.css`:
+
+| Stoffgruppe | Farbe | Schrift (`…-text`) |
+|---|---|---|
+| `--c-alkali` | `--red` | `--red-text` |
+| `--c-alkaline-earth` | `--orange` | `--orange-text` |
+| `--c-transition-metal` | `--yellow` | `--yellow-text` |
+| `--c-metal` | `#a3e635` | `#3f6212` |
+| `--c-metalloid` | `#34d399` | `--green-text` |
+| `--c-nonmetal` | `--cyan` | `--cyan-text` |
+| `--c-halogen` | `--blue` | `--blue-text` |
+| `--c-noble-gas` | `--purple` | `--purple-text` |
+| `--c-lanthanoid` | `#f472b6` | `#9d174d` |
+| `--c-actinoid` | `#e879f9` | `#86198f` |
+
+Weitere feste Farben in diesen Gruppen gibt es nicht.
+
+**Variablen der Werte-Datei (`css/values/player.css`), Namensregel ohne Ausnahme.** Die Werte-Datei setzt je Selektor Variablen, die Regel liest sie.
+- Name: `--<Klasse>-<Eigenschaft>`. `<Klasse>` = die letzte Klasse des Selektors ohne Punkt, `__` und `--` werden `-` (`.cubes--wood .cube__front` → `cube-front`; `.lamp-symbol.is-on` → `lamp-symbol`).
+- `<Eigenschaft>`: `fill` → `fill`, `stroke` → `stroke`, `stroke-width` → `line`, `stroke-dasharray` → `dash`, `font-size` → `size`, `font-weight` → `weight`, `opacity` → `opacity`, Dauer eines Übergangs (`transition`) → `time` (z. B. `.pt rect` → `--pt-time: 0.35s`, die Regel schreibt `transition: fill var(--pt-time) ease, opacity var(--pt-time) ease`), `fill-opacity` → `fill-opacity`, `stroke-opacity` → `stroke-opacity`, `stop-color` → `stop`, `stop-opacity` → `stop-opacity`, `filter` → `glow`, `font-style` → `style`, `color` → `color`, `column-gap` → `column-gap`, `row-gap` → `row-gap`.
+- Gewichte über `--weight-text`/`--weight-choice`/`--weight-bold`/`--weight-heading`; 900 bleibt als Zahl in der Werte-Datei.
+- Beispiel: Werte: `.cubes--wood .cube__front { --cube-front-fill: var(--draw-wood-front); --cube-front-stroke: var(--amber-text); }`, Regel: `.expl-stage .cube__front { fill: var(--cube-front-fill); stroke: var(--cube-front-stroke); }`.
+- Die gemeinsamen Variablen der Bühne stehen in der Werte-Datei auf `.expl-dialog`, mit Tokens: `--electron`, `--electron-stroke`, `--ring`, `--mark`, `--pt-row`, `--pt-col`, `--pt-cell`, `--pt-symbol`, `--pt-hot`, `--atom-green`, `--atom-rose`, `--spark`, `--magnet`, `--magnet-north`, `--magnet-south`, `--plate`, `--plate-shine`, `--line-soft`, `--area-orange`, `--label-light`, `--st-red`, `--st-purple`, `--st-blue`, `--st-green`, `--st-yellow`. Dazu zwei Laufzeit-Variablen, die nicht in die Werte-Datei gehören: `--tone` (setzen die `tone-…`-Klassen, lesen `.atom-core` und `.charge`) und `--heat` (0 bis 1, setzt das Skript am Teilchen; `.particle` mischt `fill: color-mix(in srgb, var(--particle-warm) calc(var(--heat) * 100%), var(--particle-cold))` mit `--particle-cold: var(--draw-blue-500)`, `--particle-warm: var(--draw-red-500)`). `--mark` ist dort `var(--draw-mark)`.
+- Größen der Handy-Bühne (`.expl-stage--tall …`, z. B. `.calc` 20px) sind Werte derselben Variablen im Handy-Block; die Strahlbreite heißt `--ray-line`, die Höchsthöhe der Bühne `--stage-height`.
+
+**Klassen statt Stil im Code:** `.note--accent` (Beschriftung in Akzentschrift, fett; Lewis), `kink` (Linse), `pt-transition` und `pt-transition__text` (Platzhalter der Nebengruppen), `item` und `item--nail` …. Die Textfarben `.expl-steps .st-…` (Wörter der Erklärtexte in Stufenfarbe) und `.step-arrow` (Farbe `--text-muted`, Pfeil in „Formel umstellen“, Icon `assets/icons/arrow-down.svg`) stehen ebenfalls in `css/engine/explainer.css`. Maße aus dem Maßblatt einer Szene, die ein HTML-Element braucht (Breite des Bildes in den Brüchen), setzt das Skript als Variable (`--expl-image-width`), die Regel liest sie. Zur Laufzeit berechnete Schriftgrößen (Linse: Schrift gegen den Zoom) setzt das Skript als `style`; das sind keine Design-Werte. Strichbreiten und Strichmuster, die ein Skript als SVG-Attribut für eine einzelne Zeichnung setzt, bleiben Inhalt des Skripts.
+
+**Elementdaten:** `data/chemistry/elements.json` hat je Symbol ein Objekt `{ name, number, mass, en, group, period, category }` (`name` ist ein i18n-Schlüssel, `category` einer der Schlüssel aus `categories`). Gelesen nur über `js/engine/elements.js`.
+
+**Akzent:** Die Erklärung bringt ihren Akzent mit (`accent`), er gilt im Player vor dem der Seite.
+
+**Bleibt fest in der Regel** (CSS-Mechanik der SVG-Zeichnung): `font-family: var(--font)`, `text-anchor`, `dominant-baseline`, `stroke-linecap`, `stroke-linejoin`, `pointer-events`, `vector-effect`, `fill: none`, `stroke: none`, Übergänge und `@keyframes expl-blink`.
+
+**Abgrenzung:** Zu den Bühnen-Regeln gehören nur die Zeichnungs-Klassen unter `.expl-stage` und `.expl-lines`/`.expl-image`. Textkarte ([Schritte](steps.md)) und Player-Rahmen (`.expl-dialog`, `.expl`, Fläche von `.expl-stage`, `.expl-card`, `.expl-nav`, `.expl-dots`) stehen oben.
+
+**Bilder auf der Bühne:** Ein Skript, das ein SVG-Bild zeigt (z. B. den Pfeil in „Formel umstellen“), holt es über `D.image(path)` (`inlineSvg` aus `js/core/dom.js`). Ein eigenes Custom Element gibt es nicht.

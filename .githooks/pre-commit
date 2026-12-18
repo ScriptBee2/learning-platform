@@ -1,10 +1,13 @@
 #!/bin/sh
-# Vor jedem Commit und Push laufen alle Tests (auch der Formeltest: nichts darf abgeschnitten sein).
+# Vor jedem Commit laufen die schnellen Tests (Logik, Daten, Design): npm run test:fast.
 # Eingerichtet mit: git config core.hooksPath .githooks
-echo "Tests laufen (npm test) …"
-npm test --silent > /tmp/learning-platform-test.log 2>&1 || {
-  grep -E "^not ok|^    [0-9]+: " /tmp/learning-platform-test.log
-  echo "Tests fehlgeschlagen, vollständige Ausgabe: /tmp/learning-platform-test.log"
+echo "Schnelle Tests laufen (npm run test:fast) …"
+# Eigene Log-Datei je Lauf (parallele Läufe überschreiben sich nicht), im Temp-Ordner des Systems
+log=$(mktemp "${TMPDIR:-/tmp}/learning-platform-test.XXXXXX") || exit 1
+npm run test:fast --silent > "$log" 2>&1 || {
+  grep -E "^not ok|^    [0-9]+: " "$log"
+  echo "Tests fehlgeschlagen, vollständige Ausgabe: $log"
   exit 1
 }
+rm -f "$log"
 echo "Tests ok."

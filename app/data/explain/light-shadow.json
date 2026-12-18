@@ -1,0 +1,41 @@
+{
+  "title": "i18n:physics.explanation.light-shadow.title",
+  "subtitle": "i18n:physics.explanation.light-shadow.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:physics.explanation.light-shadow.scene-1.heading",
+      "text": "i18n:physics.explanation.light-shadow.scene-1.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-shadow.scene-2.heading",
+      "text": "i18n:physics.explanation.light-shadow.scene-2.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-shadow.scene-3.heading",
+      "text": "i18n:physics.explanation.light-shadow.scene-3.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-shadow.scene-4.heading",
+      "text": "i18n:physics.explanation.light-shadow.scene-4.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-shadow.scene-5.heading",
+      "text": "i18n:physics.explanation.light-shadow.scene-5.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-shadow.scene-6.heading",
+      "text": "i18n:physics.explanation.light-shadow.scene-6.text"
+    }
+  ],
+  "labels": {
+    "lamp": "i18n:physics.explanation.light-shadow.caption.lamp",
+    "wall": "i18n:physics.explanation.light-shadow.caption.wall",
+    "ball": "i18n:physics.explanation.light-shadow.caption.ball",
+    "shadow": "i18n:physics.explanation.light-shadow.caption.shadow",
+    "bigShadow": "i18n:physics.explanation.light-shadow.caption.big-shadow",
+    "coreShadow": "i18n:physics.explanation.light-shadow.caption.core-shadow",
+    "halfShadow": "i18n:physics.explanation.light-shadow.caption.half-shadow",
+    "sumLight": "i18n:physics.explanation.light-shadow.caption.sum-light",
+    "sumBody": "i18n:physics.explanation.light-shadow.caption.sum-body"
+  }
+}

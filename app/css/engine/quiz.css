@@ -1,0 +1,77 @@
+/* Quiz (design/quiz.md). Only rules; values in css/values/quiz.css. */
+.qz-term {
+  text-align: center;
+  font-size: var(--term-size);
+  color: var(--term-color);
+}
+.qz-q {
+  margin-top: var(--gap-text-formula);
+  text-align: var(--question-text);
+  font-size: var(--question-size);
+  font-weight: var(--weight-choice);
+  line-height: var(--question-row);
+  color: var(--question-color);
+}
+.qz-opts {
+  margin-top: var(--gap-title-content);
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-grid);
+}
+.qz-opt {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+  padding: 0 var(--pad-card);
+  font-size: var(--answer-size);
+  font-weight: var(--weight-choice);
+  color: var(--answer-color);
+}
+.qz-opt__letter {
+  display: var(--qz-opt-letter-display);
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: var(--letter);
+  height: var(--letter);
+  background: var(--letter-fill);
+  border-radius: 50%;
+  color: var(--letter-font);
+  font-size: var(--fs-sm);
+  font-weight: var(--weight-heading);
+}
+.qz-opt__text { flex: 1 1 auto; }
+.qz-opt__mark {
+  flex: none;
+  width: var(--mark-size);
+  height: var(--mark-size);
+  color: var(--mark-color);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--mark-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.qz-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: var(--qz-foot-justify);
+  min-height: var(--foot-height);
+  margin-top: auto;
+  padding-top: var(--gap-buttons-bottom);
+}
+.qz-next {
+  width: var(--next-width);
+  height: auto;
+  min-height: var(--next-height);
+  padding: 0 var(--pad-button);
+  margin-left: var(--qz-next-outer);
+  background: var(--next-fill);
+  border: var(--next-border);
+  border-radius: var(--next-radius);
+  color: var(--next-font);
+  font-size: var(--next-size);
+  font-weight: var(--weight-bold);
+}
+.qz-next__text { display: var(--qz-next-text-display); }
+.qz-next .learn-round__ico { display: var(--learn-round-ico-display); }

@@ -1,0 +1,526 @@
+{
+  "sections": [
+    {
+      "id": "light",
+      "title": "i18n:physics.basics.punch-card.chapter-light.heading",
+      "accent": "yellow",
+      "rules": [
+        {
+          "label": "i18n:physics.basics.punch-card.light-source-or-lit.title",
+          "cardText": "i18n:physics.basics.punch-card.light-source-or-lit.card",
+          "image": "assets/images/physics/light-source.svg",
+          "keyFact": "i18n:physics.basics.punch-card.light-source-or-lit.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.light-source-or-lit.example-1.word",
+              "note": "i18n:physics.basics.punch-card.light-source-or-lit.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.light-source-or-lit.example-2.word",
+              "note": "i18n:physics.basics.punch-card.light-source-or-lit.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.light-goes-straight-on.title",
+          "cardText": "i18n:physics.basics.punch-card.light-goes-straight-on.card",
+          "image": "assets/images/physics/light-straight-on.svg",
+          "keyFact": "i18n:physics.basics.punch-card.light-goes-straight-on.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.light-goes-straight-on.example-1.word",
+              "note": "i18n:physics.basics.punch-card.light-goes-straight-on.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.light-goes-straight-on.example-2.word",
+              "note": "i18n:physics.basics.punch-card.light-goes-straight-on.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.light-goes-straight-on.example-3.word",
+              "note": "i18n:physics.basics.punch-card.light-goes-straight-on.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.shadow.title",
+          "cardText": "i18n:physics.basics.punch-card.shadow.card",
+          "image": "assets/images/physics/shadow.svg",
+          "keyFact": "i18n:physics.basics.punch-card.shadow.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.shadow.example-1.word",
+              "note": "i18n:physics.basics.punch-card.shadow.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.shadow.example-2.word",
+              "note": "i18n:physics.basics.punch-card.shadow.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.shadow.example-3.word",
+              "note": "i18n:physics.basics.punch-card.shadow.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.reflection-at-mirror.title",
+          "cardText": "i18n:physics.basics.punch-card.reflection-at-mirror.card",
+          "image": "assets/images/physics/reflection.svg",
+          "keyFact": "i18n:physics.basics.punch-card.reflection-at-mirror.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.reflection-at-mirror.example-1.word",
+              "note": "i18n:physics.basics.punch-card.reflection-at-mirror.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.reflection-at-mirror.example-2.word",
+              "note": "i18n:physics.basics.punch-card.reflection-at-mirror.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.reflection-at-mirror.example-3.word",
+              "note": "i18n:physics.basics.punch-card.reflection-at-mirror.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.refraction.title",
+          "cardText": "i18n:physics.basics.punch-card.refraction.card",
+          "image": "assets/images/physics/refraction.svg",
+          "keyFact": "i18n:physics.basics.punch-card.refraction.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.refraction.example-1.word",
+              "note": "i18n:physics.basics.punch-card.refraction.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.refraction.example-2.word",
+              "note": "i18n:physics.basics.punch-card.refraction.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.refraction.example-3.word",
+              "note": "i18n:physics.basics.punch-card.refraction.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.converging-lens.title",
+          "cardText": "i18n:physics.basics.punch-card.converging-lens.card",
+          "image": "assets/images/physics/converging-lens.svg",
+          "keyFact": "i18n:physics.basics.punch-card.converging-lens.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.converging-lens.example-1.word",
+              "note": "i18n:physics.basics.punch-card.converging-lens.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.converging-lens.example-2.word",
+              "note": "i18n:physics.basics.punch-card.converging-lens.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.converging-lens.example-3.word",
+              "note": "i18n:physics.basics.punch-card.converging-lens.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.sun-earth-moon.title",
+          "cardText": "i18n:physics.basics.punch-card.sun-earth-moon.card",
+          "image": "assets/images/physics/sun-earth-moon.svg",
+          "keyFact": "i18n:physics.basics.punch-card.sun-earth-moon.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.sun-earth-moon.example-1.word",
+              "note": "i18n:physics.basics.punch-card.sun-earth-moon.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.sun-earth-moon.example-2.word",
+              "note": "i18n:physics.basics.punch-card.sun-earth-moon.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.sun-earth-moon.example-3.word",
+              "note": "i18n:physics.basics.punch-card.sun-earth-moon.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "i18n:physics.basics.punch-card.chapter-motion.heading",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "i18n:physics.basics.punch-card.kinds-of-motion.title",
+          "cardText": "i18n:physics.basics.punch-card.kinds-of-motion.card",
+          "image": "assets/images/physics/basics-kinds-of-motion.svg",
+          "keyFact": "i18n:physics.basics.punch-card.kinds-of-motion.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.kinds-of-motion.example-1.word",
+              "note": "i18n:physics.basics.punch-card.kinds-of-motion.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.kinds-of-motion.example-2.word",
+              "note": "i18n:physics.basics.punch-card.kinds-of-motion.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.kinds-of-motion.example-3.word",
+              "note": "i18n:physics.basics.punch-card.kinds-of-motion.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.speed.title",
+          "card": "v = s \\,:\\, t",
+          "image": "assets/images/physics/basics-speed.svg",
+          "keyFact": "i18n:physics.basics.punch-card.speed.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.speed.example-1.word",
+              "note": "i18n:physics.basics.punch-card.speed.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.speed.example-2.word",
+              "note": "i18n:physics.basics.punch-card.speed.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.speed.example-3.word",
+              "note": "i18n:physics.basics.punch-card.speed.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.distance-by-rule-of-three.title",
+          "card": "1\\,\\text{h} \\to 15\\,\\text{km}",
+          "image": "assets/images/physics/basics-rule-of-three.svg",
+          "keyFact": "i18n:physics.basics.punch-card.distance-by-rule-of-three.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.distance-by-rule-of-three.example-1.word",
+              "note": "i18n:physics.basics.punch-card.distance-by-rule-of-three.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.distance-by-rule-of-three.example-2.word",
+              "note": "i18n:physics.basics.punch-card.distance-by-rule-of-three.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.distance-by-rule-of-three.example-3.word",
+              "note": "i18n:physics.basics.punch-card.distance-by-rule-of-three.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.km-h-and-m-s.title",
+          "card": "1\\,\\text{m/s} = 3\\komma 6\\,\\text{km/h}",
+          "image": "assets/images/physics/basics-kmh-ms.svg",
+          "keyFact": "i18n:physics.basics.punch-card.km-h-and-m-s.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.km-h-and-m-s.example-1.word",
+              "note": "i18n:physics.basics.punch-card.km-h-and-m-s.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.km-h-and-m-s.example-2.word",
+              "note": "i18n:physics.basics.punch-card.km-h-and-m-s.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.average.title",
+          "cardText": "i18n:physics.basics.punch-card.average.card",
+          "image": "assets/images/physics/basics-average.svg",
+          "keyFact": "i18n:physics.basics.punch-card.average.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.average.example-1.word",
+              "note": "i18n:physics.basics.punch-card.average.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.average.example-2.word",
+              "note": "i18n:physics.basics.punch-card.average.example-2.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "density",
+      "title": "i18n:physics.basics.punch-card.chapter-density.heading",
+      "accent": "purple",
+      "rules": [
+        {
+          "label": "i18n:physics.basics.punch-card.volume-of-a-cuboid.title",
+          "card": "V = a \\cdot b \\cdot c",
+          "image": "assets/images/physics/basics-cuboid.svg",
+          "keyFact": "i18n:physics.basics.punch-card.volume-of-a-cuboid.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.volume-of-a-cuboid.example-1.word",
+              "note": "i18n:physics.basics.punch-card.volume-of-a-cuboid.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.volume-of-a-cuboid.example-2.word",
+              "note": "i18n:physics.basics.punch-card.volume-of-a-cuboid.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.volume-of-a-cuboid.example-3.word",
+              "note": "i18n:physics.basics.punch-card.volume-of-a-cuboid.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.mass.title",
+          "cardText": "i18n:physics.basics.punch-card.mass.card",
+          "keyFact": "i18n:physics.basics.punch-card.mass.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.mass.example-1.word",
+              "note": "i18n:physics.basics.punch-card.mass.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.mass.example-2.word",
+              "note": "i18n:physics.basics.punch-card.mass.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.mass.example-3.word",
+              "note": "i18n:physics.basics.punch-card.mass.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.density.title",
+          "card": "\\rho = m \\,:\\, V",
+          "image": "assets/images/physics/basics-density.svg",
+          "keyFact": "i18n:physics.basics.punch-card.density.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.density.example-1.word",
+              "note": "i18n:physics.basics.punch-card.density.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.density.example-2.word",
+              "note": "i18n:physics.basics.punch-card.density.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.density.example-3.word",
+              "note": "i18n:physics.basics.punch-card.density.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.density-of-water.title",
+          "card": "\\rho = 1\\,\\htmlData{i18n=physics.basics.punch-card.density-of-water.card.word-1}{}^3",
+          "image": "assets/images/physics/basics-float.svg",
+          "keyFact": "i18n:physics.basics.punch-card.density-of-water.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.density-of-water.example-1.word",
+              "note": "i18n:physics.basics.punch-card.density-of-water.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.density-of-water.example-2.word",
+              "note": "i18n:physics.basics.punch-card.density-of-water.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.density-of-water.example-3.word",
+              "note": "i18n:physics.basics.punch-card.density-of-water.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "temperature",
+      "title": "i18n:physics.basics.punch-card.chapter-temperature.heading",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "i18n:physics.basics.punch-card.thermometer-celsius.title",
+          "cardText": "i18n:physics.basics.punch-card.thermometer-celsius.card",
+          "image": "assets/images/physics/basics-thermometer.svg",
+          "keyFact": "i18n:physics.basics.punch-card.thermometer-celsius.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.thermometer-celsius.example-1.word",
+              "note": "i18n:physics.basics.punch-card.thermometer-celsius.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.thermometer-celsius.example-2.word",
+              "note": "i18n:physics.basics.punch-card.thermometer-celsius.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.thermometer-celsius.example-3.word",
+              "note": "i18n:physics.basics.punch-card.thermometer-celsius.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.particle-model.title",
+          "cardText": "i18n:physics.basics.punch-card.particle-model.card",
+          "image": "assets/images/physics/basics-particles.svg",
+          "keyFact": "i18n:physics.basics.punch-card.particle-model.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.particle-model.example-1.word",
+              "note": "i18n:physics.basics.punch-card.particle-model.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.particle-model.example-2.word",
+              "note": "i18n:physics.basics.punch-card.particle-model.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.particle-model.example-3.word",
+              "note": "i18n:physics.basics.punch-card.particle-model.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.states-of-matter.title",
+          "cardText": "i18n:physics.basics.punch-card.states-of-matter.card",
+          "image": "assets/images/physics/basics-state-of-matter.svg",
+          "keyFact": "i18n:physics.basics.punch-card.states-of-matter.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.states-of-matter.example-1.word",
+              "note": "i18n:physics.basics.punch-card.states-of-matter.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.states-of-matter.example-2.word",
+              "note": "i18n:physics.basics.punch-card.states-of-matter.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.states-of-matter.example-3.word",
+              "note": "i18n:physics.basics.punch-card.states-of-matter.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.thermal-expansion.title",
+          "cardText": "i18n:physics.basics.punch-card.thermal-expansion.card",
+          "image": "assets/images/physics/basics-expansion.svg",
+          "keyFact": "i18n:physics.basics.punch-card.thermal-expansion.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.thermal-expansion.example-1.word",
+              "note": "i18n:physics.basics.punch-card.thermal-expansion.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.thermal-expansion.example-2.word",
+              "note": "i18n:physics.basics.punch-card.thermal-expansion.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.thermal-expansion.example-3.word",
+              "note": "i18n:physics.basics.punch-card.thermal-expansion.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.water-is-special.title",
+          "cardText": "i18n:physics.basics.punch-card.water-is-special.card",
+          "image": "assets/images/physics/basics-lake.svg",
+          "keyFact": "i18n:physics.basics.punch-card.water-is-special.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.water-is-special.example-1.word",
+              "note": "i18n:physics.basics.punch-card.water-is-special.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.water-is-special.example-2.word",
+              "note": "i18n:physics.basics.punch-card.water-is-special.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.water-is-special.example-3.word",
+              "note": "i18n:physics.basics.punch-card.water-is-special.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electricity",
+      "title": "i18n:physics.basics.punch-card.chapter-electricity.heading",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "i18n:physics.basics.punch-card.caution-electricity.title",
+          "cardText": "i18n:physics.basics.punch-card.caution-electricity.card",
+          "image": "assets/images/physics/basics-danger.svg",
+          "keyFact": "i18n:physics.basics.punch-card.caution-electricity.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.caution-electricity.example-1.word",
+              "note": "i18n:physics.basics.punch-card.caution-electricity.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.caution-electricity.example-2.word",
+              "note": "i18n:physics.basics.punch-card.caution-electricity.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.caution-electricity.example-3.word",
+              "note": "i18n:physics.basics.punch-card.caution-electricity.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.conductors-and-insulators.title",
+          "cardText": "i18n:physics.basics.punch-card.conductors-and-insulators.card",
+          "image": "assets/images/physics/basics-cable.svg",
+          "keyFact": "i18n:physics.basics.punch-card.conductors-and-insulators.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.conductors-and-insulators.example-1.word",
+              "note": "i18n:physics.basics.punch-card.conductors-and-insulators.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.conductors-and-insulators.example-2.word",
+              "note": "i18n:physics.basics.punch-card.conductors-and-insulators.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.conductors-and-insulators.example-3.word",
+              "note": "i18n:physics.basics.punch-card.conductors-and-insulators.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.circuit-symbols.title",
+          "cardText": "i18n:physics.basics.punch-card.circuit-symbols.card",
+          "image": "assets/images/physics/basics-circuit-symbols.svg",
+          "keyFact": "i18n:physics.basics.punch-card.circuit-symbols.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.circuit-symbols.example-1.word",
+              "note": "i18n:physics.basics.punch-card.circuit-symbols.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.circuit-symbols.example-2.word",
+              "note": "i18n:physics.basics.punch-card.circuit-symbols.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.circuit-symbols.example-3.word",
+              "note": "i18n:physics.basics.punch-card.circuit-symbols.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.basics.punch-card.single-or-branched.title",
+          "cardText": "i18n:physics.basics.punch-card.single-or-branched.card",
+          "image": "assets/images/physics/basics-circuits.svg",
+          "keyFact": "i18n:physics.basics.punch-card.single-or-branched.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.basics.punch-card.single-or-branched.example-1.word",
+              "note": "i18n:physics.basics.punch-card.single-or-branched.example-1.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.single-or-branched.example-2.word",
+              "note": "i18n:physics.basics.punch-card.single-or-branched.example-2.note"
+            },
+            {
+              "word": "i18n:physics.basics.punch-card.single-or-branched.example-3.word",
+              "note": "i18n:physics.basics.punch-card.single-or-branched.example-3.note"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

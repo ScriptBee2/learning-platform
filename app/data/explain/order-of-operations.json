@@ -1,0 +1,32 @@
+{
+  "title": "i18n:math.explanation.order-of-operations.title",
+  "subtitle": "i18n:math.explanation.order-of-operations.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.order-of-operations.scene-1.heading",
+      "text": "i18n:math.explanation.order-of-operations.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.order-of-operations.scene-2.heading",
+      "text": "i18n:math.explanation.order-of-operations.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.order-of-operations.scene-3.heading",
+      "text": "i18n:math.explanation.order-of-operations.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.order-of-operations.scene-4.heading",
+      "text": "i18n:math.explanation.order-of-operations.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.order-of-operations.scene-5.heading",
+      "text": "i18n:math.explanation.order-of-operations.scene-5.text"
+    }
+  ],
+  "labels": {
+    "brackets": "i18n:math.explanation.order-of-operations.caption.brackets",
+    "powers": "i18n:math.explanation.order-of-operations.caption.powers",
+    "point": "i18n:math.explanation.order-of-operations.caption.point",
+    "line": "i18n:math.explanation.order-of-operations.caption.line"
+  }
+}

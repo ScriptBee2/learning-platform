@@ -1,0 +1,186 @@
+/* Values from design/games.md: choice of games and game frame. Layout switches by the naming scheme of
+   DESIGN.md („Variablen-Tabellen“, Layout-Wechsel): the rest value is the PC, the phone only switches the variable. */
+
+/* ---------- Choice ---------- */
+.dialog.game-choose { --window-width: 560px; }
+.game-choose {
+  --game-choose-close-display: flex;
+  --game-choose-self-vertical: center;
+  --game-choose-head-inner: var(--gap-title-content) var(--pad-dialog) 0;
+}
+.game-choose__head h2 {
+  --game-choose-title: inherit;
+  --game-choose-line: none;
+  --game-choose-head-h2-justify: center;
+}
+.game-choose__head .panel__icon {
+  --game-choose-head-panel-icon-display: none;
+}
+.game-grid {
+  --game-grid-gutter: var(--sp-12);
+  --game-grid-direction: row;
+  --game-grid-wrap: wrap;
+  --game-grid-inner: var(--gap-section) var(--pad-dialog) var(--pad-dialog);
+}
+.game-postit {
+  --game-postit-width: 190px;
+  --game-postit-height: auto;
+  --game-postit-inner: var(--sp-8) var(--sp-4) var(--sp-5);
+  --game-postit-gutter: var(--sp-2);
+  --game-postit-fill: var(--surface);
+  --game-postit-border: 1px solid var(--border);
+  --game-postit-radius: var(--r-md);
+  --game-postit-shadow: var(--shadow-sm);
+  --game-postit-tilt: -1.6deg;
+  --game-postit-lift: 0 0;
+  --game-postit-direction: column;
+  --game-postit-justify: center;
+  --game-postit-text: center;
+}
+.game-postit:nth-child(even) { --game-postit-tilt: 1.6deg; }
+.game-postit:not(.game-postit--soon):hover {
+  --game-postit-tilt: 0deg;
+  --game-postit-lift: 0 -5px;
+  --game-postit-shadow: var(--shadow-md);
+}
+.game-postit__strip {
+  --game-strip-height: 14px;
+  --game-strip-fill: var(--accent);
+}
+.game-postit__icon { --game-postit-icon: 36px; }
+.game-postit__title {
+  --game-postit-title: var(--fs-lg);
+  --game-postit-title-color: var(--text-strong);
+}
+.game-postit--soon { --game-postit-pale: 0.7; }
+.game-postit__badge {
+  --game-badge-fill: color-mix(in srgb, var(--accent) 22%, var(--surface));
+  --game-badge-size: var(--fs-xs);
+}
+
+/* ---------- Frame ---------- */
+.dialog.game-dialog { --window-width: 790px; }
+.game-dialog {
+  --game-height: 560px;
+  --game-dialog-columns: 1fr auto;
+  --game-dialog-areas: "hud close" "fill fill";
+  --game-dialog-rows: auto 1fr;
+}
+.game-head { --game-head-display: none; }
+.game-hud {
+  --game-hud-display: flex;
+  --game-hud-area: hud;
+  --game-hud-gutter: 0px;
+  --game-hud-self-horizontal: stretch;
+  --game-hud-inner: var(--pad-title-bar-top) var(--gap-beside) 0 var(--pad-title-bar-left);
+  --game-hud-top: 0px;
+  --game-hud-right: 0px;
+}
+.game-hud__target {
+  --game-hud-title: var(--fs-xl);
+  --game-hud-title-color: var(--text-strong);
+  --game-hud-target-display: block;
+}
+.game-hud__right {
+  --game-hud-gutter: var(--sp-5);
+  --game-hud-size: var(--fs-lg);
+  --game-hud-right-btn-display: inline-flex;
+}
+.game-hud__score { --game-score-color: var(--text-muted); }
+/* the sign: points on the phone, and the goal there with .game-hud--goal */
+.game-hud__score, .game-hud__target {
+  --game-score-sign-inner: 0;
+  --game-score-sign-radius: 0;
+  --game-score-sign-fill: none;
+  --game-score-sign-shadow: none;
+  --game-score-size: inherit;
+}
+.game-dialog > .close { --game-dialog-close-display: flex; }
+.game-fill { --game-fill-inner: var(--gap-title-content) var(--pad-dialog) var(--pad-dialog); }
+.game-screen { --game-screen-gutter: var(--sp-3); }
+.game-screen h2 {
+  --game-screen-title: var(--fs-2xl);
+  --game-screen-title-color: var(--text-strong);
+}
+.game-screen p { --game-screen-text: var(--text-muted); }
+.game-mascot { --mascot-size: 120px; }
+
+@media (max-width: 600px) {
+  .dialog.game-choose { --window-width: 100%; }
+  .game-choose {
+    --game-choose-close-display: none;
+    --game-choose-self-vertical: flex-start;
+    --game-choose-head-inner: 0 var(--pad-view);
+  }
+  .game-choose__head h2 {
+    --game-choose-title: var(--fs-xl);
+    --game-choose-line: 1px solid var(--border);
+    --game-choose-head-h2-justify: flex-start;
+  }
+  .game-choose__head .panel__icon {
+    --game-choose-head-panel-icon-display: block;
+    --game-choose-icon: 1em;
+    --game-choose-icon-color: var(--accent-text);
+  }
+  .game-grid {
+    --game-grid-gutter: 20px;
+    --game-grid-direction: column;
+    --game-grid-wrap: nowrap;
+    --game-grid-inner: var(--gap-section) var(--pad-view) var(--pad-view);
+  }
+  .game-postit {
+    --game-postit-width: 100%;
+    --game-postit-height: 84px;
+    --game-postit-inner: 22px var(--sp-5) 10px;
+    --game-postit-gutter: var(--sp-4);
+    --game-postit-tilt: -0.6deg;
+    --game-postit-direction: row;
+    --game-postit-justify: flex-start;
+    --game-postit-text: left;
+  }
+  .game-postit:nth-child(even) { --game-postit-tilt: 0.6deg; }
+  .game-postit:not(.game-postit--soon):hover {
+    --game-postit-tilt: -0.6deg;
+    --game-postit-lift: 0 0;
+    --game-postit-shadow: var(--shadow-sm);
+  }
+  .game-postit:nth-child(even):not(.game-postit--soon):hover { --game-postit-tilt: 0.6deg; }
+  .game-postit__strip { --game-strip-height: 10px; }
+
+  .dialog.game-dialog { --window-width: 100%; }
+  .game-dialog {
+    --game-height: 100%;
+    --game-dialog-columns: 1fr;
+    --game-dialog-areas: "head" "fill";
+  }
+  .game-head {
+    --game-head-display: flex;
+    --game-head-line: 1px solid var(--border);
+  }
+  .game-head__name { --game-head-name: var(--fs-xl); }
+  .game-head__name .panel__icon { --game-head-icon-color: var(--green-text); }
+  .game-hud {
+    --game-hud-area: fill;
+  --game-hud-self-horizontal: end;
+    --game-hud-inner: 0;
+    --game-hud-top: var(--sp-2);
+    --game-hud-right: var(--sp-2);
+  }
+  .game-hud__target { --game-hud-target-display: none; }
+  /* goal during the round (word catch): next to the points, as a sign like them */
+  .game-hud--goal { --game-hud-gutter: var(--gap-beside); }
+  .game-hud--goal .game-hud__target {
+    --game-hud-target-display: block;
+    --game-hud-title: var(--fs-sm);
+  }
+  .game-hud__right { --game-hud-right-btn-display: none; }
+  .game-hud__score, .game-hud__target {
+    --game-score-sign-inner: 3px 10px;
+    --game-score-sign-radius: var(--r-pill);
+    --game-score-sign-fill: color-mix(in srgb, var(--surface) 92%, transparent);
+    --game-score-sign-shadow: var(--shadow-sm);
+    --game-score-size: var(--fs-sm);
+  }
+  .game-dialog > .close { --game-dialog-close-display: none; }
+  .game-fill { --game-fill-inner: var(--gap-title-content) var(--pad-view) var(--sp-3); }
+}

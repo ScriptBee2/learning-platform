@@ -1,0 +1,105 @@
+{
+  "cards": [
+    {
+      "front": "i18n:chemistry.periodic-table.flashcard.periods.front",
+      "points": [
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.periods.point-1.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.periods.point-1.text"
+        },
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.periods.point-2.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.periods.point-2.text"
+        }
+      ],
+      "explainBtn": "periods"
+    },
+    {
+      "front": "i18n:chemistry.periodic-table.flashcard.shell-model.front",
+      "keyFact": "i18n:chemistry.periodic-table.flashcard.shell-model.key-fact",
+      "points": [
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.shell-model.point-1.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.shell-model.point-1.text"
+        },
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.shell-model.point-2.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.shell-model.point-2.text"
+        },
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.shell-model.point-3.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.shell-model.point-3.text"
+        },
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.shell-model.point-4.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.shell-model.point-4.text"
+        }
+      ],
+      "explainBtn": "shell-model",
+      "pictures": [
+        {
+          "src": "assets/images/chemistry/shell-sodium.svg",
+          "caption": "i18n:chemistry.periodic-table.flashcard.shell-model.image-1.caption"
+        },
+        {
+          "src": "assets/images/chemistry/shell-chlorine.svg",
+          "caption": "i18n:chemistry.periodic-table.flashcard.shell-model.image-2.caption"
+        }
+      ]
+    },
+    {
+      "front": "i18n:chemistry.periodic-table.flashcard.lewis.front",
+      "keyFact": "i18n:chemistry.periodic-table.flashcard.lewis.key-fact",
+      "points": [
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.lewis.point-1.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.lewis.point-1.text"
+        },
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.lewis.point-2.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.lewis.point-2.text"
+        }
+      ],
+      "explainBtn": "lewis",
+      "pictures": [
+        {
+          "src": "assets/images/chemistry/lewis-nitrogen.svg",
+          "caption": "i18n:chemistry.periodic-table.flashcard.lewis.image-1.caption"
+        },
+        {
+          "src": "assets/images/chemistry/lewis-chlorine-molecule.svg",
+          "caption": "i18n:chemistry.periodic-table.flashcard.lewis.image-2.caption"
+        }
+      ]
+    },
+    {
+      "front": "i18n:chemistry.periodic-table.flashcard.octet-rule.front",
+      "keyFact": "i18n:chemistry.periodic-table.flashcard.octet-rule.key-fact",
+      "points": [
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.octet-rule.point-1.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.octet-rule.point-1.text"
+        },
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.octet-rule.point-2.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.octet-rule.point-2.text"
+        },
+        {
+          "term": "i18n:chemistry.periodic-table.flashcard.octet-rule.point-3.term",
+          "text": "i18n:chemistry.periodic-table.flashcard.octet-rule.point-3.text"
+        }
+      ],
+      "explainBtn": "octet-rule",
+      "pictures": [
+        {
+          "src": "assets/images/chemistry/molecule-oxygen.svg",
+          "caption": "i18n:chemistry.periodic-table.flashcard.octet-rule.image-1.caption"
+        },
+        {
+          "src": "assets/images/chemistry/molecule-nitrogen.svg",
+          "caption": "i18n:chemistry.periodic-table.flashcard.octet-rule.image-2.caption"
+        }
+      ]
+    }
+  ]
+}

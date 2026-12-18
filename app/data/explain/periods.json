@@ -1,0 +1,44 @@
+{
+  "title": "i18n:chemistry.explanation.periods.title",
+  "subtitle": "i18n:chemistry.explanation.periods.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:chemistry.explanation.periods.scene-1.heading",
+      "text": "i18n:chemistry.explanation.periods.scene-1.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.periods.scene-2.heading",
+      "text": "i18n:chemistry.explanation.periods.scene-2.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.periods.scene-3.heading",
+      "text": "i18n:chemistry.explanation.periods.scene-3.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.periods.scene-4.heading",
+      "text": "i18n:chemistry.explanation.periods.scene-4.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.periods.scene-5.heading",
+      "text": "i18n:chemistry.explanation.periods.scene-5.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.periods.scene-6.heading",
+      "text": "i18n:chemistry.explanation.periods.scene-6.text"
+    }
+  ],
+  "labels": {
+    "readLikeBook": "i18n:chemistry.explanation.periods.caption.read-like-book",
+    "period": "i18n:chemistry.explanation.periods.caption.period",
+    "shells": "i18n:chemistry.explanation.periods.caption.shells",
+    "mainGroupsNote": "i18n:chemistry.explanation.periods.caption.main-groups-note",
+    "mainGroupOuterOne": "i18n:chemistry.explanation.periods.caption.main-group-outer-one",
+    "mainGroupOuterMany": "i18n:chemistry.explanation.periods.caption.main-group-outer-many",
+    "oneOuterElectron": "i18n:chemistry.explanation.periods.caption.one-outer-electron",
+    "alkaliMetals": "i18n:chemistry.explanation.periods.caption.alkali-metals",
+    "mainGroup": "i18n:chemistry.explanation.periods.caption.main-group",
+    "periodShells": "i18n:chemistry.explanation.periods.caption.period-shells",
+    "mainGroupOuter": "i18n:chemistry.explanation.periods.caption.main-group-outer",
+    "transitionGroups": "i18n:chemistry.explanation.periods.caption.transition-groups"
+  }
+}

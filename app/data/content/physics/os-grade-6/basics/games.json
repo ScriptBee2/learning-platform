@@ -1,0 +1,542 @@
+{
+  "games": [
+    {
+      "id": "research-lab",
+      "title": "i18n:physics.basics.game.game-research-lab.title",
+      "subtitle": "i18n:physics.basics.game.game-research-lab.subtitle",
+      "icon": "🔬",
+      "accent": "purple"
+    },
+    {
+      "id": "conveyor",
+      "title": "i18n:physics.basics.game.game-conveyor.title",
+      "subtitle": "i18n:physics.basics.game.game-conveyor.subtitle",
+      "icon": "📦",
+      "accent": "blue"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "shadow",
+      "name": "i18n:physics.basics.game.experiment-shadow.name",
+      "question": "i18n:physics.basics.game.experiment-shadow.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-shadow.answer-1",
+        "i18n:physics.basics.game.experiment-shadow.answer-2",
+        "i18n:physics.basics.game.experiment-shadow.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-shadow.why",
+      "labels": {
+        "flashlight": "i18n:physics.basics.game.experiment-shadow.caption.flashlight",
+        "wall": "i18n:physics.basics.game.experiment-shadow.caption.wall"
+      }
+    },
+    {
+      "id": "iron",
+      "name": "i18n:physics.basics.game.experiment-iron.name",
+      "question": "i18n:physics.basics.game.experiment-iron.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-iron.answer-1",
+        "i18n:physics.basics.game.experiment-iron.answer-2",
+        "i18n:physics.basics.game.experiment-iron.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-iron.why",
+      "labels": {
+        "iron": "i18n:physics.basics.game.experiment-iron.caption.iron"
+      }
+    },
+    {
+      "id": "tree-trunk",
+      "name": "i18n:physics.basics.game.experiment-tree-trunk.name",
+      "question": "i18n:physics.basics.game.experiment-tree-trunk.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-tree-trunk.answer-1",
+        "i18n:physics.basics.game.experiment-tree-trunk.answer-2",
+        "i18n:physics.basics.game.experiment-tree-trunk.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-tree-trunk.why",
+      "labels": {
+        "heavy": "i18n:physics.basics.game.experiment-tree-trunk.caption.heavy"
+      }
+    },
+    {
+      "id": "series",
+      "name": "i18n:physics.basics.game.experiment-series.name",
+      "question": "i18n:physics.basics.game.experiment-series.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-series.answer-1",
+        "i18n:physics.basics.game.experiment-series.answer-2",
+        "i18n:physics.basics.game.experiment-series.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-series.why",
+      "labels": {
+        "broken": "i18n:physics.basics.game.experiment-series.caption.broken"
+      }
+    },
+    {
+      "id": "branched",
+      "name": "i18n:physics.basics.game.experiment-branched.name",
+      "question": "i18n:physics.basics.game.experiment-branched.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-branched.answer-1",
+        "i18n:physics.basics.game.experiment-branched.answer-2",
+        "i18n:physics.basics.game.experiment-branched.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-branched.why",
+      "labels": {
+        "broken": "i18n:physics.basics.game.experiment-branched.caption.broken",
+        "kitchen": "i18n:physics.basics.game.experiment-branched.caption.kitchen",
+        "livingRoom": "i18n:physics.basics.game.experiment-branched.caption.living-room"
+      }
+    },
+    {
+      "id": "bottle",
+      "name": "i18n:physics.basics.game.experiment-bottle.name",
+      "question": "i18n:physics.basics.game.experiment-bottle.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-bottle.answer-1",
+        "i18n:physics.basics.game.experiment-bottle.answer-2",
+        "i18n:physics.basics.game.experiment-bottle.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-bottle.why",
+      "labels": {
+        "water": "i18n:physics.basics.game.experiment-bottle.caption.water",
+        "ice": "i18n:physics.basics.game.experiment-bottle.caption.ice"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "i18n:physics.basics.game.experiment-ink.name",
+      "question": "i18n:physics.basics.game.experiment-ink.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-ink.answer-1",
+        "i18n:physics.basics.game.experiment-ink.answer-2",
+        "i18n:physics.basics.game.experiment-ink.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-ink.why",
+      "labels": {
+        "cold": "i18n:physics.basics.game.experiment-ink.caption.cold",
+        "warm": "i18n:physics.basics.game.experiment-ink.caption.warm"
+      }
+    },
+    {
+      "id": "refraction",
+      "name": "i18n:physics.basics.game.experiment-refraction.name",
+      "question": "i18n:physics.basics.game.experiment-refraction.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-refraction.answer-1",
+        "i18n:physics.basics.game.experiment-refraction.answer-2",
+        "i18n:physics.basics.game.experiment-refraction.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-refraction.why",
+      "labels": {
+        "normal": "i18n:physics.basics.game.experiment-refraction.caption.normal",
+        "straightOn": "i18n:physics.basics.game.experiment-refraction.caption.straight-on"
+      }
+    },
+    {
+      "id": "mirror",
+      "name": "i18n:physics.basics.game.experiment-mirror.name",
+      "question": "i18n:physics.basics.game.experiment-mirror.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-mirror.answer-1",
+        "i18n:physics.basics.game.experiment-mirror.answer-2",
+        "i18n:physics.basics.game.experiment-mirror.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-mirror.why",
+      "sorted": true,
+      "labels": {
+        "mirror": "i18n:physics.basics.game.experiment-mirror.caption.mirror"
+      }
+    },
+    {
+      "id": "cars",
+      "name": "i18n:physics.basics.game.experiment-cars.name",
+      "question": "i18n:physics.basics.game.experiment-cars.question",
+      "answers": [
+        "i18n:physics.basics.game.experiment-cars.answer-1",
+        "i18n:physics.basics.game.experiment-cars.answer-2",
+        "i18n:physics.basics.game.experiment-cars.answer-3"
+      ],
+      "why": "i18n:physics.basics.game.experiment-cars.why",
+      "labels": {
+        "blue": "i18n:physics.basics.game.experiment-cars.caption.blue",
+        "red": "i18n:physics.basics.game.experiment-cars.caption.red"
+      }
+    }
+  ],
+  "conveyor": [
+    {
+      "name": "i18n:physics.basics.game.conveyor-electricity.name",
+      "keyFact": "i18n:physics.basics.game.conveyor-electricity.key-fact",
+      "examples": [
+        "i18n:physics.basics.game.conveyor-electricity.example-1",
+        "i18n:physics.basics.game.conveyor-electricity.example-2"
+      ],
+      "bins": [
+        {
+          "name": "i18n:physics.basics.game.conveyor-electricity.bin-conductor.name",
+          "color": "#f59e0b",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-conductor.item-nail.name",
+              "icon": "🔩"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-conductor.item-paperclip.name",
+              "icon": "📎"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-conductor.item-coin.name",
+              "icon": "🪙"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-conductor.item-key.name",
+              "icon": "🔑"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-conductor.item-metal-spoon.name",
+              "icon": "🥄"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-conductor.item-chain.name",
+              "icon": "⛓️"
+            }
+          ]
+        },
+        {
+          "name": "i18n:physics.basics.game.conveyor-electricity.bin-insulator.name",
+          "color": "#64748b",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-insulator.item-wood.name",
+              "icon": "🪵"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-insulator.item-paper.name",
+              "icon": "📄"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-insulator.item-wool.name",
+              "icon": "🧶"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-insulator.item-plastic-ruler.name",
+              "icon": "📏"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-insulator.item-glass.name",
+              "icon": "🫙",
+              "why": "i18n:physics.basics.game.conveyor-electricity.bin-insulator.item-glass.why"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-electricity.bin-insulator.item-balloon.name",
+              "icon": "🎈"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "i18n:physics.basics.game.conveyor-density.name",
+      "keyFact": "i18n:physics.basics.game.conveyor-density.key-fact",
+      "examples": [
+        "i18n:physics.basics.game.conveyor-density.example-1",
+        "i18n:physics.basics.game.conveyor-density.example-2"
+      ],
+      "bins": [
+        {
+          "name": "i18n:physics.basics.game.conveyor-density.bin-floats.name",
+          "color": "#38bdf8",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-floats.item-wood-2.name",
+              "icon": "🪵"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-floats.item-cork.name",
+              "icon": "🍾"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-floats.item-ice-cube.name",
+              "icon": "🧊",
+              "why": "i18n:physics.basics.game.conveyor-density.bin-floats.item-ice-cube.why"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-floats.item-apple.name",
+              "icon": "🍎"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-floats.item-candle.name",
+              "icon": "🕯️",
+              "why": "i18n:physics.basics.game.conveyor-density.bin-floats.item-candle.why"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-floats.item-leaf.name",
+              "icon": "🍃"
+            }
+          ]
+        },
+        {
+          "name": "i18n:physics.basics.game.conveyor-density.bin-sinks.name",
+          "color": "#475569",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-sinks.item-stone.name",
+              "icon": "🪨"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-sinks.item-nail-2.name",
+              "icon": "🔩"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-sinks.item-coin-2.name",
+              "icon": "🪙",
+              "why": "i18n:physics.basics.game.conveyor-density.bin-sinks.item-coin-2.why"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-sinks.item-key-2.name",
+              "icon": "🔑"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-sinks.item-metal-spoon-2.name",
+              "icon": "🥄"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-density.bin-sinks.item-marble.name",
+              "icon": "🔮"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "i18n:physics.basics.game.conveyor-light.name",
+      "keyFact": "i18n:physics.basics.game.conveyor-light.key-fact",
+      "examples": [
+        "i18n:physics.basics.game.conveyor-light.example-1",
+        "i18n:physics.basics.game.conveyor-light.example-2"
+      ],
+      "bins": [
+        {
+          "name": "i18n:physics.basics.game.conveyor-light.bin-light-source.name",
+          "color": "#facc15",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-light-source.item-sun.name",
+              "icon": "☀️"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-light-source.item-candle-2.name",
+              "icon": "🕯️"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-light-source.item-flashlight.name",
+              "icon": "🔦"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-light-source.item-campfire.name",
+              "icon": "🔥"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-light-source.item-light-bulb.name",
+              "icon": "💡"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-light-source.item-star.name",
+              "icon": "⭐",
+              "why": "i18n:physics.basics.game.conveyor-light.bin-light-source.item-star.why"
+            }
+          ]
+        },
+        {
+          "name": "i18n:physics.basics.game.conveyor-light.bin-lit.name",
+          "color": "#94a3b8",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-lit.item-moon.name",
+              "icon": "🌙",
+              "why": "i18n:physics.basics.game.conveyor-light.bin-lit.item-moon.why"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-lit.item-book.name",
+              "icon": "📕"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-lit.item-mirror.name",
+              "icon": "🪞",
+              "why": "i18n:physics.basics.game.conveyor-light.bin-lit.item-mirror.why"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-lit.item-tree.name",
+              "icon": "🌳"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-lit.item-cloud.name",
+              "icon": "☁️"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-light.bin-lit.item-chair.name",
+              "icon": "🪑"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "i18n:physics.basics.game.conveyor-temperature.name",
+      "keyFact": "i18n:physics.basics.game.conveyor-temperature.key-fact",
+      "examples": [
+        "i18n:physics.basics.game.conveyor-temperature.example-1",
+        "i18n:physics.basics.game.conveyor-temperature.example-2",
+        "i18n:physics.basics.game.conveyor-temperature.example-3"
+      ],
+      "bins": [
+        {
+          "name": "i18n:physics.basics.game.conveyor-temperature.bin-solid.name",
+          "color": "#94a3b8",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-solid.item-ice-cube-2.name",
+              "icon": "🧊"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-solid.item-stone-2.name",
+              "icon": "🪨"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-solid.item-wood-3.name",
+              "icon": "🪵"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-solid.item-chocolate.name",
+              "icon": "🍫"
+            }
+          ]
+        },
+        {
+          "name": "i18n:physics.basics.game.conveyor-temperature.bin-liquid.name",
+          "color": "#38bdf8",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-liquid.item-milk.name",
+              "icon": "🥛"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-liquid.item-juice.name",
+              "icon": "🧃"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-liquid.item-rain.name",
+              "icon": "🌧️"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-liquid.item-oil.name",
+              "icon": "🫗"
+            }
+          ]
+        },
+        {
+          "name": "i18n:physics.basics.game.conveyor-temperature.bin-gaseous.name",
+          "color": "#e2e8f0",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-gaseous.item-steam.name",
+              "icon": "♨️",
+              "why": "i18n:physics.basics.game.conveyor-temperature.bin-gaseous.item-steam.why"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-gaseous.item-air.name",
+              "icon": "💨"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-gaseous.item-helium-in-balloon.name",
+              "icon": "🎈"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-temperature.bin-gaseous.item-breath.name",
+              "icon": "🌬️"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "i18n:physics.basics.game.conveyor-motion.name",
+      "keyFact": "i18n:physics.basics.game.conveyor-motion.key-fact",
+      "examples": [
+        "i18n:physics.basics.game.conveyor-motion.example-1",
+        "i18n:physics.basics.game.conveyor-motion.example-2",
+        "i18n:physics.basics.game.conveyor-motion.example-3"
+      ],
+      "bins": [
+        {
+          "name": "i18n:physics.basics.game.conveyor-motion.bin-straight-on.name",
+          "color": "#3b82f6",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-straight-on.item-train.name",
+              "icon": "🚆"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-straight-on.item-elevator.name",
+              "icon": "🛗"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-straight-on.item-rocket.name",
+              "icon": "🚀"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-straight-on.item-falling-apple.name",
+              "icon": "🍎"
+            }
+          ]
+        },
+        {
+          "name": "i18n:physics.basics.game.conveyor-motion.bin-in-circle.name",
+          "color": "#f97316",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-in-circle.item-carousel.name",
+              "icon": "🎠"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-in-circle.item-ferris-wheel.name",
+              "icon": "🎡"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-in-circle.item-clock-hand.name",
+              "icon": "🕐"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-in-circle.item-earth-around-the-sun.name",
+              "icon": "🌍"
+            }
+          ]
+        },
+        {
+          "name": "i18n:physics.basics.game.conveyor-motion.bin-forth-and-back.name",
+          "color": "#22c55e",
+          "things": [
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-forth-and-back.item-pendulum-clock.name",
+              "icon": "🕰️"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-forth-and-back.item-swing.name",
+              "icon": "🪢"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-forth-and-back.item-metronome.name",
+              "icon": "🎵"
+            },
+            {
+              "name": "i18n:physics.basics.game.conveyor-motion.bin-forth-and-back.item-seesaw.name",
+              "icon": "⚖️"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

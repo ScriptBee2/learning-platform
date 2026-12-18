@@ -1,0 +1,22 @@
+<!-- Flash card box (design/cards.md, „Lernkarten-Kasten“): cards one behind the other, front with brass label (PC). -->
+<template id="card-box">
+  <div class="card-box">
+    <div class="card-box__cards"></div>
+    <div class="card-box__front" aria-hidden="true">
+      <div class="card-box__label">
+        <i></i>
+        <span></span>
+        <i></i>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- one card: the card itself (head strip and lines), tab with the title, „Karte öffnen →“ (PC, hover/focus) -->
+<template id="card-box-card">
+  <button class="card-box__card" type="button">
+    <span class="card-box__sheet" aria-hidden="true"></span>
+    <span class="card-box__tab"></span>
+    <span class="card-box__peek" aria-hidden="true"></span>
+  </button>
+</template>

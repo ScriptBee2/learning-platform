@@ -1,0 +1,131 @@
+/* Game „Wörter-Rennen“: side scroller, words = hurdles.
+   Game package: loads itself (word-race.js). Shared parts (frame, HUD, screens, answer buttons) in css/engine/games.css
+   and lib/games/games.css. */
+
+/* scene colours (sky, hurdle) */
+.game-word-race {
+  --wr-sky-top:         #bfe3f5;
+  --wr-sky-mid:         #dff1f8;
+  --wr-sky-ground:      #eaf6ee;
+  --wr-hurdle-ink:      #102a38;
+  --wr-hurdle-paper:    var(--shine);
+  --wr-hurdle-shade:    var(--draw-slate-200);
+  --wr-hurdle-band:     #84cc16;
+  --wr-hurdle-band-light: #a3e635;
+}
+
+/* thinking time = approach of the hurdle in ms (read by word-race.js); more on narrow scenes (phone).
+   The window is the container: its content width is the scene width. */
+.game-word-race .game-dialog { container-type: inline-size; }
+.wr-scene { --think-time: 7000; }
+@container (max-width: 500px) { .wr-scene { --think-time: 10000; } }
+
+/* game in the play area: the scene fills what the question row leaves (more sky when the window is taller) */
+.wr-game { display: flex; flex-direction: column; }
+.wr-ask { flex: none; }
+
+/* side view scene */
+.wr-scene {
+  position: relative; overflow: hidden;
+  flex: 1; min-height: 200px; border: 1px solid var(--border-strong); border-radius: var(--r-lg);
+  box-shadow: var(--shadow-inset);
+  background: linear-gradient(180deg, var(--wr-sky-top) 0%, var(--wr-sky-mid) 55%, var(--wr-sky-ground) 100%);
+}
+.wr-layer { position: absolute; left: 0; right: 0; }
+
+/* drifting clouds */
+.wr-cloud { position: absolute; z-index: 0; pointer-events: none; height: auto; }
+.wr-cloud--1 { top: 14px; width: 118px; animation: wr-drift 46s linear infinite; }
+.wr-cloud--2 { top: 36px; width: 150px; animation: wr-drift 66s linear infinite; animation-delay: -24s; }
+@keyframes wr-drift { from { left: 106%; } to { left: -46%; } }
+
+/* scenery + track (tiled; the game sets --track-duration to match width and thinking time) */
+.wr-scenery {
+  bottom: 92px; height: 172px; z-index: 0;
+  background: url("images/scenery.svg") repeat-x bottom left;
+  background-size: 716px 172px;
+  animation: wr-scroll-scenery 22s linear infinite;
+}
+.wr-track {
+  bottom: 0; height: 110px; z-index: 0;
+  background: url("images/track.svg") repeat-x bottom left;
+  background-size: 900px 110px;
+  animation: wr-scroll-track var(--track-duration, 8.6s) linear infinite;
+}
+@keyframes wr-scroll-scenery { to { background-position-x: -716px; } }
+@keyframes wr-scroll-track   { to { background-position-x: -900px; } }
+
+/* runner (profile mascot, runs on the spot) */
+.wr-runner { position: absolute; left: 16%; bottom: 20px; width: 86px; z-index: 2; }
+.wr-runner__fig {
+  display: grid; place-items: center; --mascot-size: 86px;
+  animation: wr-run-bob .5s ease-in-out infinite;
+}
+@keyframes wr-run-bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-6px) rotate(2deg); } }
+.wr-runner--jump .wr-runner__fig { animation: wr-jump-up .62s ease; }
+@keyframes wr-jump-up { 0%,100% { transform: translateY(0); } 42% { transform: translateY(-78px); } }
+.wr-runner--trip .wr-runner__fig { animation: wr-trip .5s ease; }
+@keyframes wr-trip { 0%,100% { transform: translateY(0) rotate(0); } 30% { transform: translateY(2px) rotate(-12deg); } 60% { transform: rotate(8deg); } }
+
+/* hurdle = one word. The game sets the states: approach to the runner, stop (--hold = position), through under the jump,
+   knocked over and rolling away. --start, --runner, --jump, --approach come from word-race.js. */
+.wr-hurdle { position: absolute; bottom: 6px; left: var(--start, 106%); z-index: 1; transform-origin: bottom center; }
+.wr-hurdle.is-approaching { left: var(--runner); transition: left var(--approach) linear; }
+.wr-hurdle.is-held        { left: var(--hold); transition: none; }
+.wr-hurdle.is-under       { left: -24%; transition: left var(--jump) linear; }
+.wr-hurdle.is-gone        { left: -15%; transition: left .5s ease-in; }
+.wr-hurdle__svg { width: 128px; height: auto; display: block; }
+.wr-hurdle__bubble { fill: var(--wr-hurdle-paper); stroke: var(--wr-hurdle-ink); }
+.wr-hurdle__word { fill: var(--wr-hurdle-ink); font-family: var(--font); }
+.wr-hurdle__shadow { fill: var(--wr-hurdle-ink); opacity: .14; }
+.wr-hurdle__frame { stroke: var(--wr-hurdle-ink); }
+.wr-hurdle__paper { fill: var(--wr-hurdle-paper); }
+.wr-hurdle__shade { fill: var(--wr-hurdle-shade); }
+.wr-hurdle__band { fill: var(--wr-hurdle-band); }
+.wr-hurdle__band-light { fill: var(--wr-hurdle-band-light); }
+.wr-hurdle__line { fill: none; }
+.wr-hurdle--down { transform: rotate(72deg); }
+.wr-hurdle.is-held.wr-hurdle--down { transition: transform .35s ease; }   /* tips over on the spot */
+
+/* assign */
+.wr-ask { margin-top: var(--sp-5); text-align: center; }
+.wr-ask__lead { margin-bottom: var(--sp-3); font-size: var(--fs-sm); }
+
+/* HUD: hurdle counter + stopwatch */
+.wr-hud {
+  position: absolute; top: var(--sp-3); left: var(--sp-4); right: var(--sp-4); z-index: 3;
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-weight: 800; color: var(--text-strong);
+}
+.wr-hud__item { display: flex; align-items: baseline; gap: var(--sp-2); }
+.wr-hud .eyebrow { color: var(--text); }   /* lies on the light blue sky */
+.wr-hud__val { font-size: var(--fs-xl); font-variant-numeric: tabular-nums; }
+
+/* start/result screen: replaces the scene in the flow, the dialog grows with it */
+.wr-screen { padding: var(--sp-4) var(--sp-2); }
+.game-screen .wr-time-big {
+  font-size: var(--fs-hero); font-weight: 800; color: var(--accent-text);
+  font-variant-numeric: tabular-nums; line-height: 1;
+}
+.game-screen .wr-time-small { font-size: var(--fs-md); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  .wr-cloud, .wr-scenery, .wr-track, .wr-runner__fig,
+  .wr-runner--jump .wr-runner__fig, .wr-runner--trip .wr-runner__fig { animation: none; }
+  .wr-hurdle { transition: none; }
+}
+
+/* phone (game as a view, css/engine/games.css): scene at the top, the word classes of the round below each other (thumb) */
+@media (max-width: 600px) {
+  .overlay--view .wr-scene { flex: none; height: var(--wr-scene-height, 300px); }
+  .overlay--view .wr-ask { margin-top: auto; padding-top: var(--sp-3); }
+  .overlay--view .wr-ask .game-answers { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .overlay--view .wr-ask .game-answer { min-height: 58px; font-size: 1.15rem; }
+}
+@media (max-width: 600px) and (max-height: 760px) {
+  .overlay--view .wr-scene { --wr-scene-height: 245px; }
+  .overlay--view .wr-ask { padding-top: var(--sp-2); }
+  .overlay--view .wr-ask__lead { margin-bottom: var(--sp-2); }
+  .overlay--view .wr-ask .game-answers { gap: 8px; }
+  .overlay--view .wr-ask .game-answer { min-height: 48px; font-size: 1.05rem; }
+}

@@ -1,0 +1,220 @@
+{
+  "tasks": [
+    {
+      "topic": "word-classes",
+      "level": "easy",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-001.task",
+      "note": "i18n:german.basics.exercise.word-classes-001.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-001.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-001.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-001.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "easy",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-002.task",
+      "note": "i18n:german.basics.exercise.word-classes-002.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-002.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-002.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-002.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "easy",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-003.task",
+      "note": "i18n:german.basics.exercise.word-classes-003.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-003.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-003.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-003.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "easy",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-004.task",
+      "note": "i18n:german.basics.exercise.word-classes-004.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-004.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-004.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-004.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "easy",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-005.task",
+      "note": "i18n:german.basics.exercise.word-classes-005.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-005.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-005.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-005.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "easy",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-006.task",
+      "note": "i18n:german.basics.exercise.word-classes-006.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-006.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-006.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-006.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "medium",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-007.task",
+      "note": "i18n:german.basics.exercise.word-classes-007.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-007.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-007.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-007.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "medium",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-008.task",
+      "note": "i18n:german.basics.exercise.word-classes-008.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-008.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-008.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-008.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "medium",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-009.task",
+      "note": "i18n:german.basics.exercise.word-classes-009.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-009.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-009.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-009.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "medium",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-010.task",
+      "note": "i18n:german.basics.exercise.word-classes-010.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-010.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-010.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-010.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "hard",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-011.task",
+      "note": "i18n:german.basics.exercise.word-classes-011.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-011.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-011.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-011.solution-1.text"
+        },
+        {
+          "title": "i18n:german.basics.exercise.word-classes-011.solution-2.heading",
+          "text": "i18n:german.basics.exercise.word-classes-011.solution-2.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "hard",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-012.task",
+      "note": "i18n:german.basics.exercise.word-classes-012.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-012.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-012.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-012.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "hard",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-013.task",
+      "note": "i18n:german.basics.exercise.word-classes-013.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-013.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-013.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-013.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "easy",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-014.task",
+      "note": "i18n:german.basics.exercise.word-classes-014.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-014.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-014.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-014.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "medium",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-015.task",
+      "note": "i18n:german.basics.exercise.word-classes-015.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-015.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-015.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-015.solution-1.text"
+        }
+      ]
+    },
+    {
+      "topic": "word-classes",
+      "level": "hard",
+      "questionHtml": "i18n:german.basics.exercise.word-classes-016.task",
+      "note": "i18n:german.basics.exercise.word-classes-016.note",
+      "resultHtml": "i18n:german.basics.exercise.word-classes-016.result",
+      "solution": [
+        {
+          "title": "i18n:german.basics.exercise.word-classes-016.solution-1.heading",
+          "text": "i18n:german.basics.exercise.word-classes-016.solution-1.text"
+        },
+        {
+          "title": "i18n:german.basics.exercise.word-classes-016.solution-2.heading",
+          "text": "i18n:german.basics.exercise.word-classes-016.solution-2.text"
+        }
+      ]
+    }
+  ]
+}

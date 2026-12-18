@@ -1,0 +1,92 @@
+<!-- Word race: templates of the game. Texts via data-i18n (keys in i18n/<language>.json), content from the game file is set by word-race.js.
+     Image paths relative to this folder. Whitespace only between block/flex elements; in lines with text everything stays deliberately without line breaks. -->
+
+<template data-template="window">
+  <div class="dialog game-dialog game-dialog--fixed" id="raceDialog" role="dialog" aria-modal="true" aria-labelledby="raceTitle">
+    <button type="button" class="close" data-action="close" data-ref="close" data-i18n-attr="aria-label:common.close" hidden>&times;</button>
+    <div class="game-hud">
+      <div class="game-hud__target" id="raceTitle"></div>
+      <div class="game-hud__right" data-ref="hud-right" hidden>
+        <button type="button" class="btn btn--sm" data-action="cancel" data-ref="cancel" data-i18n="games.cancel" hidden></button>
+      </div>
+    </div>
+    <div class="game-fill">
+      <div class="wr-game">
+        <div class="wr-scene" data-ref="scene">
+          <img class="wr-cloud wr-cloud--1" src="images/cloud-1.svg" alt="">
+          <img class="wr-cloud wr-cloud--2" src="images/cloud-2.svg" alt="">
+          <div class="wr-layer wr-scenery"></div>
+          <div class="wr-layer wr-track" data-ref="track"></div>
+          <div class="wr-hud" data-ref="hud" hidden>
+            <span class="wr-hud__item"><span class="eyebrow" data-i18n="games.race.hurdle-label"></span><span class="wr-hud__val" data-ref="number"></span></span>
+            <span class="wr-hud__item"><span class="eyebrow" data-i18n="games.race.time-label"></span><span class="wr-hud__val" data-ref="clock">0:00</span></span>
+          </div>
+          <div class="wr-runner" data-ref="runner"><div class="wr-runner__fig" data-ref="figure"></div></div>
+          <!-- hurdle = one word. Colours via --wr-hurdle-* in word-race.css -->
+          <div class="wr-hurdle" data-ref="hurdle" hidden>
+            <svg class="wr-hurdle__svg" viewBox="0 0 320 340" aria-hidden="true">
+              <circle class="wr-hurdle__bubble" cx="176" cy="122" r="4.5" stroke-width="3"/>
+              <circle class="wr-hurdle__bubble" cx="182" cy="104" r="7" stroke-width="3"/>
+              <rect class="wr-hurdle__bubble" x="52" y="14" width="216" height="82" rx="41" stroke-width="4"/>
+              <text class="wr-hurdle__word" data-ref="word" x="160" y="67" font-size="36" font-weight="800" text-anchor="middle"></text>
+              <ellipse class="wr-hurdle__shadow" cx="168" cy="285" rx="18" ry="6"/>
+              <ellipse class="wr-hurdle__shadow" cx="232" cy="247" rx="18" ry="6"/>
+              <g class="wr-hurdle__frame" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+                <path class="wr-hurdle__shade" d="M 226 212 L 226 242 C 226 247, 238 247, 238 242 L 238 212 Z"/>
+                <path class="wr-hurdle__paper" d="M 224 155 L 224 212 C 224 218, 240 218, 240 212 L 240 155 Z"/>
+                <path class="wr-hurdle__shade" d="M 162 248 L 162 280 C 162 285, 174 285, 174 280 L 174 248 Z"/>
+                <path class="wr-hurdle__paper" d="M 160 190 L 160 248 C 160 254, 176 254, 176 248 L 176 190 Z"/>
+                <path class="wr-hurdle__paper" d="M 151 172 L 236 122 C 240 120, 243 121, 246 122 L 248 124 L 248 148 C 248 151, 246 153, 243 155 L 162 203 C 159 205, 156 205, 152 204 L 149 203 C 147 202, 147 199, 147 196 L 147 177 C 147 174, 149 173, 151 172 Z"/>
+                <path class="wr-hurdle__band" d="M 171 170 L 185 162 L 185 189 L 171 197 Z"/>
+                <path class="wr-hurdle__band-light" d="M 160 167 L 174 159 L 185 162 L 171 170 Z"/>
+                <path class="wr-hurdle__band" d="M 222 140 L 236 132 L 236 159 L 222 167 Z"/>
+                <path class="wr-hurdle__band-light" d="M 211 137 L 225 129 L 236 132 L 222 140 Z"/>
+                <path class="wr-hurdle__line" d="M 158 178 L 158 203"/>
+                <path class="wr-hurdle__line" d="M 158 178 L 246 126"/>
+                <path class="wr-hurdle__line" d="M 149 175 L 156 177"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="wr-ask" data-ref="ask" hidden>
+          <p class="eyebrow wr-ask__lead" data-i18n="games.race.ask"></p>
+          <div class="game-answers" data-ref="answers"></div>
+        </div>
+      </div>
+      <div class="game-screen wr-screen" data-ref="screen" hidden></div>
+    </div>
+  </div>
+</template>
+
+<!-- start screen; the hint names the best time once there is one -->
+<template data-template="start">
+  <div class="game-mascot" data-ref="mascot"></div>
+  <h2 data-ref="title"></h2>
+  <p data-ref="hint"></p>
+  <button type="button" class="btn btn--primary" data-action="start" data-i18n="games.start-cta"></button>
+</template>
+
+<!-- answer button: colour of the game, not of the word class -->
+<template data-template="answer">
+  <button type="button" class="game-answer" data-action="answer"></button>
+</template>
+
+<!-- result: time big (all clean) or small (strong); lines not needed are removed by the game -->
+<template data-template="result">
+  <div class="game-mascot" data-ref="mascot"></div>
+  <h2 data-ref="title"></h2>
+  <p class="wr-time-big" data-ref="time-big"></p>
+  <p class="wr-time-small" data-ref="time-small"></p>
+  <p data-ref="line"></p>
+</template>
+
+<template data-template="cancel">
+  <div class="game-mascot game-mascot--bare" data-ref="mascot"></div>
+</template>
+
+<template data-template="buttons">
+  <div class="btn-row">
+    <button type="button" class="btn btn--primary" data-action="again" data-i18n="games.again"></button>
+    <button type="button" class="btn" data-action="stop" data-i18n="games.stop"></button>
+  </div>
+</template>

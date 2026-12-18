@@ -1,0 +1,44 @@
+{
+  "title": "i18n:physics.explanation.density.title",
+  "subtitle": "i18n:physics.explanation.density.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:physics.explanation.density.scene-1.heading",
+      "text": "i18n:physics.explanation.density.scene-1.text"
+    },
+    {
+      "title": "i18n:physics.explanation.density.scene-2.heading",
+      "text": "i18n:physics.explanation.density.scene-2.text"
+    },
+    {
+      "title": "i18n:physics.explanation.density.scene-3.heading",
+      "text": "i18n:physics.explanation.density.scene-3.text"
+    },
+    {
+      "title": "i18n:physics.explanation.density.scene-4.heading",
+      "text": "i18n:physics.explanation.density.scene-4.text"
+    },
+    {
+      "title": "i18n:physics.explanation.density.scene-5.heading",
+      "text": "i18n:physics.explanation.density.scene-5.text"
+    },
+    {
+      "title": "i18n:physics.explanation.density.scene-6.heading",
+      "text": "i18n:physics.explanation.density.scene-6.text"
+    }
+  ],
+  "labels": {
+    "oneCube": "i18n:physics.explanation.density.caption.one-cube",
+    "cm3": "i18n:physics.explanation.density.caption.cm3",
+    "g": "i18n:physics.explanation.density.caption.g",
+    "gcm3": "i18n:physics.explanation.density.caption.gcm3",
+    "wood": "i18n:physics.explanation.density.caption.wood",
+    "iron": "i18n:physics.explanation.density.caption.iron",
+    "sameSize": "i18n:physics.explanation.density.caption.same-size",
+    "water": "i18n:physics.explanation.density.caption.water",
+    "floats": "i18n:physics.explanation.density.caption.floats",
+    "sinks": "i18n:physics.explanation.density.caption.sinks",
+    "light": "i18n:physics.explanation.density.caption.light",
+    "heavy": "i18n:physics.explanation.density.caption.heavy"
+  }
+}

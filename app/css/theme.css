@@ -1,0 +1,183 @@
+/* Colours, shadows and patterns (DESIGN.md: Farben, Abgeleitete Farben, Schatten, Muster) and accent classes. */
+:root {
+  /* surfaces and paper */
+  --bg: #e8e1d3;
+  --surface: #fdfaf4;
+  --surface-sunken: rgba(120, 100, 70, 0.10);
+  --paper: #fffdf5;
+  --paper-red: rgba(239, 68, 68, 0.5);
+  --paper-line: rgba(180, 160, 120, 0.15);
+  --paper-margin: rgba(220, 100, 80, 0.2);
+  --card-rule: rgba(96, 165, 250, 0.30);
+  --card-grid: rgba(96, 165, 250, 0.18);
+  --rule-card-fold: #e8e3d8;
+  --rule-card-fold-shade: #e6dfd3;
+
+  /* neutral, backdrop, ink, wood, brass */
+  --neutral: #94a3b8;
+  --backdrop: rgba(15, 23, 42, 0.72);
+  --backdrop-soft: rgba(20, 15, 10, 0.4);
+  --shine: #ffffff;
+  --ink: #1a1310;
+  --wood-face: #e5ddd1;
+  --wood-edge: #b8b0a2;
+  --wood-grain: #d7cfc2;
+  --wood-line: #c7beb0;
+  --brass: #e4d3a6;
+  --brass-dark: #b8964a;
+
+  /* text */
+  --text: #2c3440;
+  --text-muted: #56637a;
+  --text-strong: #1e293b;
+  --on-accent: #0f172a;
+
+  /* palette (light: surfaces, strips, icons) and its text steps */
+  --blue: #60a5fa;    --blue-text: #1d4ed8;
+  --cyan: #22d3ee;    --cyan-text: #155e75;
+  --green: #10b981;   --green-text: #065f46;
+  --amber: #f59e0b;   --amber-text: #92400e;
+  --yellow: #fbbf24;  --yellow-text: #854d0e;
+  --orange: #fb923c;  --orange-text: #9a3412;
+  --red: #f87171;     --red-text: #991b1b;
+  --purple: #c084fc;  --purple-text: #7e22ce;
+  --indigo: #6366f1;  --indigo-text: #4338ca;
+
+  --success: #6ee7b7;
+  --success-text: #065f46;
+  --danger: var(--red);
+  --danger-text: #b91c1c;
+
+  /* subjects */
+  --c-math: var(--blue);         --c-math-text: var(--blue-text);
+  --c-chemistry: var(--yellow);  --c-chemistry-text: var(--yellow-text);
+  --c-german: var(--red);        --c-german-text: var(--red-text);
+  --c-english: var(--green);     --c-english-text: var(--green-text);
+  --c-physics: var(--purple);    --c-physics-text: var(--purple-text);
+
+  /* stage drawings (design/player.md, Bühne: Farben, Werte, Regeln) */
+  --black: #000;
+  --draw-slate-50: #f8fafc;
+  --draw-slate-200: #e2e8f0;
+  --draw-slate-300: #cbd5e1;
+  --draw-slate-500: #64748b;
+  --draw-slate-600: #475569;
+  --draw-slate-700: #334155;
+  --draw-slate-800: #1e293b;
+  --draw-slate-900: #0f172a;
+  --draw-gray-400: #9ca3af;
+  --draw-blue-200: #bfdbfe;
+  --draw-blue-300: #93c5fd;
+  --draw-blue-500: #3b82f6;
+  --draw-blue-600: #2563eb;
+  --draw-blue-800: #1e40af;
+  --draw-blue-900: #1e3a8a;
+  --draw-sky-100: #e0f2fe;
+  --draw-sky-400: #38bdf8;
+  --draw-cyan-50: #ecfeff;
+  --draw-cyan-300: #67e8f9;
+  --draw-cyan-700: #0e7490;
+  --draw-green-400: #4ade80;
+  --draw-green-600: #16a34a;
+  --draw-green-vivid: #03bc03;
+  --draw-yellow-200: #fef08a;
+  --draw-yellow-300: #fde047;
+  --draw-yellow-400: #facc15;
+  --draw-yellow-500: #eab308;
+  --draw-yellow-600: #ca8a04;
+  --draw-yellow-700: #a16207;
+  --draw-amber-200: #fde68a;
+  --draw-amber-600: #d97706;
+  --draw-amber-700: #b45309;
+  --draw-mark: #a14a07;
+  --draw-orange-500: #f97316;
+  --draw-red-500: #ef4444;
+  --draw-red-600: #dc2626;
+  --draw-rose-400: #fb7185;
+  --draw-pink-300: #f9a8d4;
+  --draw-pink-700: #be185d;
+  --draw-purple-600: #9333ea;
+  --draw-wood-front: #d6a26a;
+  --draw-wood-top: #e8c094;
+  --draw-wood-side: #b98048;
+  --draw-wood: #c08a54;
+  --draw-earth-light: #e7d9c3;
+  --draw-earth: #d6c7ad;
+  --draw-earth-dark: #a8916f;
+  --draw-plate: #d4dae3;
+  --draw-plate-shine: #eef2f7;
+  --draw-faded: #56637a8c;
+
+  /* element groups (stage of chemistry explanations, tone-…) */
+  --c-alkali: var(--red);                 --c-alkali-text: var(--red-text);
+  --c-alkaline-earth: var(--orange);      --c-alkaline-earth-text: var(--orange-text);
+  --c-transition-metal: var(--yellow);    --c-transition-metal-text: var(--yellow-text);
+  --c-metal: #a3e635;                     --c-metal-text: #3f6212;
+  --c-metalloid: #34d399;                 --c-metalloid-text: var(--green-text);
+  --c-nonmetal: var(--cyan);              --c-nonmetal-text: var(--cyan-text);
+  --c-halogen: var(--blue);               --c-halogen-text: var(--blue-text);
+  --c-noble-gas: var(--purple);           --c-noble-gas-text: var(--purple-text);
+  --c-lanthanoid: #f472b6;                --c-lanthanoid-text: #9d174d;
+  --c-actinoid: #e879f9;                  --c-actinoid-text: #86198f;
+
+  /* periodic table: main and sub groups (axes, filter chips), axis text */
+  --c-main-group: #075985;
+  --c-main-group-light: #7dd3fc;
+  --c-sub-group-light: #fcd34d;
+  --table-axis-text: #4b5563;
+
+  /* derived colours */
+  --surface-hover: color-mix(in srgb, var(--neutral) 12%, transparent);
+  --border: color-mix(in srgb, var(--neutral) 20%, transparent);
+  --border-strong: color-mix(in srgb, var(--neutral) 40%, transparent);
+  --line-control: color-mix(in srgb, var(--neutral) 35%, var(--surface));
+  --sidebar-edge: color-mix(in srgb, var(--neutral) 55%, var(--bg));
+  --rule-card-edge: color-mix(in srgb, var(--neutral) 55%, var(--bg));
+
+  /* shadows */
+  --shadow-sm: 1px 3px 7px rgba(0, 0, 0, 0.11);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.18);
+  --shadow-lg: 0 25px 60px rgba(0, 0, 0, 0.55);
+  --shadow-inset: inset 0 2px 14px rgba(0, 0, 0, 0.08);
+  --shadow-bubble: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-sheet: 0 1px 2px rgba(0, 0, 0, 0.10);
+  --shadow-postit: 0 1px 1px rgba(0, 0, 0, 0.06), 0 12px 12px -10px rgba(0, 0, 0, 0.28);
+  --shadow-strip: 0 1px 1px rgba(0, 0, 0, 0.06), 0 8px 8px -8px rgba(0, 0, 0, 0.28);
+  --shadow-paper: 0 2px 3px rgba(0, 0, 0, 0.08), 0 12px 18px -10px rgba(0, 0, 0, 0.30);
+  --shadow-sidebar: -5px 0 16px rgba(0, 0, 0, 0.10);
+  --shadow-handle: -5px 0 10px rgba(0, 0, 0, 0.08);
+  --shadow-bottombar: 0 -4px 14px rgba(0, 0, 0, 0.06);
+  --shadow-tab: 0 -4px 10px rgba(0, 0, 0, 0.12);
+  --shadow-tab-calm: 0 -2px 6px rgba(0, 0, 0, 0.06);
+  --rule-card-fold-shadow: -2px 2px 4px rgba(0, 0, 0, 0.08);
+
+  /* patterns */
+  --checks-cross: repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px);
+  --checks-long: repeating-linear-gradient(90deg, transparent 0 13px, var(--card-grid) 13px 14px);
+  --checks: var(--checks-cross), var(--checks-long);
+  /* page background like an exercise book: red margin line, horizontal rules, --bg; stays fixed */
+  --page-pattern:
+    linear-gradient(90deg, transparent 44px, var(--paper-margin) 44px 46px, transparent 46px) fixed,
+    linear-gradient(var(--paper-line) 1px, transparent 1px) 0 0 / 100% 28px fixed,
+    var(--bg);
+
+  /* accent without class */
+  --accent: var(--cyan);
+  --accent-text: var(--cyan-text);
+}
+
+/* accent classes: always both variables */
+.accent-blue      { --accent: var(--blue);        --accent-text: var(--blue-text); }
+.accent-cyan      { --accent: var(--cyan);        --accent-text: var(--cyan-text); }
+.accent-green     { --accent: var(--green);       --accent-text: var(--green-text); }
+.accent-amber     { --accent: var(--amber);       --accent-text: var(--amber-text); }
+.accent-yellow    { --accent: var(--yellow);      --accent-text: var(--yellow-text); }
+.accent-orange    { --accent: var(--orange);      --accent-text: var(--orange-text); }
+.accent-red       { --accent: var(--red);         --accent-text: var(--red-text); }
+.accent-purple    { --accent: var(--purple);      --accent-text: var(--purple-text); }
+.accent-indigo    { --accent: var(--indigo);      --accent-text: var(--indigo-text); }
+.accent-math      { --accent: var(--c-math);      --accent-text: var(--c-math-text); }
+.accent-chemistry { --accent: var(--c-chemistry); --accent-text: var(--c-chemistry-text); }
+.accent-german    { --accent: var(--c-german);    --accent-text: var(--c-german-text); }
+.accent-english   { --accent: var(--c-english);   --accent-text: var(--c-english-text); }
+.accent-physics   { --accent: var(--c-physics);   --accent-text: var(--c-physics-text); }

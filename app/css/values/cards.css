@@ -1,0 +1,257 @@
+/* Values from design/cards.md: flash card box, card in the dialog, back of flash card and punch card. */
+
+/* ---------- Lernkarten-Kasten ---------- */
+.card-box {
+  --card-step: 32px;
+  --box-room: 20px;
+}
+.card-box__cards {
+  --box-height: calc((var(--n) - 1) * var(--card-step) + 66px);
+  --box-page: 4px;
+  --box-cut: inset(-60px -24px 12px -24px);
+  --box-runout: none;
+}
+.card-box__card {
+  --card-h: 120px;
+  --tab: color-mix(in srgb, var(--accent) 30%, var(--surface));
+  --card-out: none;
+}
+.card-box__card:is(:hover, :focus-visible) {
+  --tab: color-mix(in srgb, var(--accent) 60%, var(--surface));
+  --card-out: translateY(-26px);
+}
+.card-box__sheet {
+  --sheet-top: 24px;
+  --cb-fill:
+    linear-gradient(var(--tab) 0 7px, transparent 7px),
+    repeating-linear-gradient(var(--card-rule) 0 1px, transparent 1px 16px) 0 12px / 100% calc(100% - 12px) no-repeat,
+    var(--surface);
+  --cb-border: 1.5px solid var(--sidebar-edge);
+  --cb-radius: 4px 4px 0 0;
+  --cb-shadow: none;
+}
+.card-box__card:is(:hover, :focus-visible) .card-box__sheet { --cb-shadow: var(--shadow-tab); }
+.card-box__tab {
+  --tab-height: 27px;
+  --tab-inner: 3px 9px 0;
+  --tab-border: 1.5px solid var(--sidebar-edge);
+  --tab-radius: 8px 8px 0 0;
+  --tab-font: var(--fs-sm);
+  --tab-max: 94%;
+  --tab-into-strip: 3px;
+  --tab-side: 10px;
+}
+.card-box__peek {
+  --peek-font: var(--fs-sm);
+  --peek-left: 14px;
+  --peek-top: 34px;
+  --card-box-peek-display: block;
+}
+.card-box__front {
+  --card-box-front-display: flex;
+  --front-height: 46px;
+  --front-fill: var(--wood-face);
+  --front-border: 1.5px solid var(--sidebar-edge);
+  --front-radius: 4px 4px 10px 10px;
+  --front-overlap: -22px;
+}
+.card-box__label {
+  --tag-fill: var(--brass);
+  --tag-border: 1.5px solid var(--sidebar-edge);
+  --tag-radius: 4px;
+  --tag-inner: 3px 6px;
+  --tag-gutter: 6px;
+}
+.card-box__label span {
+  --tag-sign: var(--surface);
+  --tag-sign-inner: 0 12px;
+  --tag-sign-radius: 2px;
+  --tag-sign-size: var(--fs-sm);
+}
+.card-box__label i {
+  --rivet-fill: var(--brass-dark);
+  --rivet-size: 4px;
+}
+
+/* ---------- Karte im Dialog ---------- */
+.bigcard {
+  --bigcard-height: calc(100dvh - 2 * var(--sp-16));
+  --window-width: 480px;
+  --dialog-radius: var(--r-xl);
+}
+.bigcard__title {
+  --title-fill: color-mix(in srgb, var(--accent) 30%, var(--surface));
+  --title-size: var(--fs-2xl);
+  --title-font: var(--accent-text);
+  --title-weight: 800;
+  --title-top: 0px;
+}
+.key-fact {
+  --key-fact-fill: var(--surface-sunken);
+  --key-fact-line: 4px solid var(--accent);
+  --key-fact-size: var(--fs-lg);
+  --key-fact-weight: 600;
+  --key-fact-color: inherit;
+  --key-fact-radius: 0 var(--r-md) var(--r-md) 0;
+}
+.formula-list__label {
+  --label-size: var(--fs-sm);
+  --label-weight: 600;
+  --label-color: var(--text-muted);
+}
+.formula-list {
+  --formula-list-direction: column;
+  --formula-list-wrap: nowrap;
+  --formula-row-gap: var(--gap-formula-formula);
+}
+.formula-list--row {
+  --formula-list-direction: row;
+  --formula-list-wrap: wrap;
+  --formula-row-gap: var(--sp-8);
+}
+.card-list {
+  --list-indent: var(--indent-list);
+  --prose-row: var(--lh-relaxed);
+  --list-marker: disc;
+}
+.card-list li + li { --list-gap: var(--gap-text-text); }
+.card-list strong { --term-color: var(--text-strong); }
+.formula-list__math { --formula-size: var(--fs-lg); }
+.card-example--images {
+  --image-height: 80px;
+  --image-max: none;
+  --image-width: auto;
+  --images-line: 1px solid var(--border);
+  --images-direction: row;
+  --images-gutter: var(--gap-image);
+  --images-above: var(--gap-box);
+  --images-below-line: var(--sp-5);
+}
+.card-example__item { --item-gutter: var(--gap-below); }
+.card-example__item--pc-only { --pc-only-display: flex; }
+.card-example__cap--pc-only { --pc-only-display: inline; }
+.card-example__cap {
+  --cap-size: var(--fs-sm);
+  --cap-color: var(--text-muted);
+}
+
+/* ---------- Rückseite der Lochkarte ---------- */
+.rule-detail__image svg {
+  --image-height: 110px;
+  --image-width: auto;
+}
+.rule-detail__image svg[data-width="full"] {
+  --image-height: auto;
+  --image-width: 100%;
+}
+.rule-detail__words {
+  --words-line: 3px solid var(--accent);
+  --words-size: var(--fs-lg);
+  --prose-row: var(--lh-relaxed);
+}
+.math-lines__note {
+  --note-size: var(--fs-sm);
+  --note-color: var(--text-muted);
+}
+.math-lines__note--ok { --note-color: var(--success-text); }
+.math-lines__note--no { --note-color: var(--danger-text); }
+.rule-detail__box {
+  --box-fill: var(--surface-sunken);
+  --box-radius: var(--r-md);
+}
+.rule-detail__box .eyebrow { --eyebrow-gap: var(--gap-eyebrow); }
+.rule-detail__box p { --prose-row: var(--lh-relaxed); }
+
+/* ---------- Übergang: lange Rückseite ---------- */
+.rule-detail .math-block {
+  --block-fill: var(--surface-sunken);
+  --block-radius: var(--r-md);
+  --block-inner: var(--sp-5) var(--pad-box);
+  --block-size: var(--fs-xl);
+  --block-color: var(--text-strong);
+}
+.rule-detail__condition {
+  --condition-gap: var(--sp-2);
+  --condition-size: var(--fs-sm);
+  --condition-color: var(--text-muted);
+}
+.steps--lines li {
+  --line-inner: var(--sp-2);
+  --line-gutter: var(--sp-3);
+  --line-rule: 1px solid var(--border);
+}
+.steps--lines .steps__num {
+  --num-size: 1.5rem;
+  --num-fill: color-mix(in srgb, var(--accent) 25%, transparent);
+  --num-font: var(--fs-xs);
+  --num-color: var(--text-strong);
+  --num-border: none;
+}
+.rule-detail__derivation { --derivation-gap: var(--gap-text-formula); }
+.rule-detail__derivation .katex-display { --derivation-align: left; }
+
+/* ---------- Text-Modus der Regelkarten ---------- */
+.rc-word { --rc-word: var(--fs-lg); }
+.rc-rule { --rc-rule: var(--fs-sm); }
+.rc-ex { --rc-ex-gutter: var(--sp-2); }
+.rc-ex b { --rc-ex-word: var(--accent-text); }
+.rc-ex span { --rc-ex-note: var(--fs-sm); }
+.rc-sentence-big { --rc-sentence: var(--fs-xl); }
+.rc-chip {
+  --rc-chip-fill: var(--accent);
+  --rc-chip-side: 1px;
+  --rc-chip-inner: 2px 9px;
+  --rc-chip-radius: 7px;
+}
+.rc-legend { --rc-legend-gap: var(--sp-2) var(--sp-4); }
+.rc-leg {
+  --rc-leg-gap: var(--gap-beside);
+  --rc-leg-color: var(--text);
+}
+.rc-leg__dot {
+  --rc-dot: 14px;
+  --rc-dot-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .card-box {
+    --card-step: 56px;
+    --box-room: 8px;
+  }
+  .card-box__cards {
+    --box-height: calc((var(--n) - 1) * var(--card-step) + 150px);
+    --box-page: 0px;
+    --box-cut: none;
+    --box-runout: linear-gradient(to bottom, var(--black) calc(100% - 110px), transparent);
+  }
+  .card-box__card { --card-h: 220px; }
+  .card-box__card:is(:hover, :focus-visible) {
+    --tab: color-mix(in srgb, var(--accent) 30%, var(--surface));
+    --card-out: none;
+  }
+  .card-box__sheet {
+    --sheet-top: 35px;
+    --cb-shadow: var(--shadow-tab-calm);
+  }
+  .card-box__card:is(:hover, :focus-visible) .card-box__sheet { --cb-shadow: var(--shadow-tab-calm); }
+  .card-box__tab {
+    --tab-height: 38px;
+    --tab-inner: 7px 16px 0;
+    --tab-font: 1.02rem;
+  }
+  .card-box__peek { --card-box-peek-display: none; }
+  .card-box__front { --card-box-front-display: none; }
+  .bigcard {
+    --bigcard-height: 100dvh;
+    --window-width: 100%;
+    --dialog-radius: 0px;
+  }
+  .bigcard__title { --title-top: env(safe-area-inset-top); }
+  .card-example--images {
+    --image-height: auto;
+    --image-max: 190px;
+    --image-width: 100%;
+    --images-direction: column;
+  }
+  .card-example__item--pc-only, .card-example__cap--pc-only { --pc-only-display: none; }
+}

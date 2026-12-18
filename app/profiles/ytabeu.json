@@ -1,0 +1,13 @@
+{
+  "modules": [
+    "math-sec-2-basics",
+    "math-sec-2-term-transformation",
+    "chemistry-sec-2-periodic-table",
+    "chemistry-sec-2-bond-types"
+  ],
+  "language": "de",
+  "mascot": {
+    "type": "hamster",
+    "name": "Dr. Hermann"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "title": "i18n:chemistry.explanation.lewis.title",
+  "subtitle": "i18n:chemistry.explanation.lewis.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:chemistry.explanation.lewis.scene-1.heading",
+      "text": "i18n:chemistry.explanation.lewis.scene-1.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.lewis.scene-2.heading",
+      "text": "i18n:chemistry.explanation.lewis.scene-2.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.lewis.scene-3.heading",
+      "text": "i18n:chemistry.explanation.lewis.scene-3.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.lewis.scene-4.heading",
+      "text": "i18n:chemistry.explanation.lewis.scene-4.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.lewis.scene-5.heading",
+      "text": "i18n:chemistry.explanation.lewis.scene-5.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.lewis.scene-6.heading",
+      "text": "i18n:chemistry.explanation.lewis.scene-6.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.lewis.scene-7.heading",
+      "text": "i18n:chemistry.explanation.lewis.scene-7.text"
+    }
+  ],
+  "labels": {
+    "outerElectrons": "i18n:chemistry.explanation.lewis.caption.outer-electrons",
+    "innerNotInvolved": "i18n:chemistry.explanation.lewis.caption.inner-not-involved",
+    "top": "i18n:chemistry.explanation.lewis.caption.top",
+    "right": "i18n:chemistry.explanation.lewis.caption.right",
+    "bottom": "i18n:chemistry.explanation.lewis.caption.bottom",
+    "left": "i18n:chemistry.explanation.lewis.caption.left",
+    "nitrogenLewis": "i18n:chemistry.explanation.lewis.caption.nitrogen-lewis",
+    "elementMainGroup": "i18n:chemistry.explanation.lewis.caption.element-main-group",
+    "oneDot": "i18n:chemistry.explanation.lewis.caption.one-dot",
+    "dotsSingles": "i18n:chemistry.explanation.lewis.caption.dots-singles",
+    "dotsOnePair": "i18n:chemistry.explanation.lewis.caption.dots-one-pair",
+    "dotsPairs": "i18n:chemistry.explanation.lewis.caption.dots-pairs",
+    "dotsFull": "i18n:chemistry.explanation.lewis.caption.dots-full",
+    "singleOne": "i18n:chemistry.explanation.lewis.caption.single-one",
+    "singleMany": "i18n:chemistry.explanation.lewis.caption.single-many",
+    "noBond": "i18n:chemistry.explanation.lewis.caption.no-bond",
+    "bondOne": "i18n:chemistry.explanation.lewis.caption.bond-one",
+    "bondMany": "i18n:chemistry.explanation.lewis.caption.bond-many",
+    "freeHand": "i18n:chemistry.explanation.lewis.caption.free-hand",
+    "sharedPairBond": "i18n:chemistry.explanation.lewis.caption.shared-pair-bond",
+    "chlorineOctet": "i18n:chemistry.explanation.lewis.caption.chlorine-octet",
+    "lewisNotation": "i18n:chemistry.explanation.lewis.caption.lewis-notation",
+    "valenceFormula": "i18n:chemistry.explanation.lewis.caption.valence-formula",
+    "bond": "i18n:chemistry.explanation.lewis.caption.bond",
+    "pairBecomesLine": "i18n:chemistry.explanation.lewis.caption.pair-becomes-line",
+    "ammonia": "i18n:chemistry.explanation.lewis.caption.ammonia",
+    "ammoniaCount": "i18n:chemistry.explanation.lewis.caption.ammonia-count"
+  }
+}

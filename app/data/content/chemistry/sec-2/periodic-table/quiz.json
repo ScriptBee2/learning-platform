@@ -1,0 +1,424 @@
+{
+  "questions": [
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.period-001.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-001.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-001.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-001.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-001.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.period-002.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-002.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-002.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-002.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-002.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.period-003.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-003.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-003.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-003.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-003.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.period-004.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-004.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-004.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-004.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-004.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-001.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.shells-001.answer-1",
+        "i18n:chemistry.periodic-table.quiz.shells-001.answer-2",
+        "i18n:chemistry.periodic-table.quiz.shells-001.answer-3",
+        "i18n:chemistry.periodic-table.quiz.shells-001.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-002.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.shells-002.answer-1",
+        "i18n:chemistry.periodic-table.quiz.shells-002.answer-2",
+        "i18n:chemistry.periodic-table.quiz.shells-002.answer-3",
+        "i18n:chemistry.periodic-table.quiz.shells-002.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-003.question",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.lewis-001.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.lewis-001.answer-1",
+        "i18n:chemistry.periodic-table.quiz.lewis-001.answer-2",
+        "i18n:chemistry.periodic-table.quiz.lewis-001.answer-3",
+        "i18n:chemistry.periodic-table.quiz.lewis-001.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.lewis-002.question",
+      "options": [
+        "5",
+        "3",
+        "7",
+        "2"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-001.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-001.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-001.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-001.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-001.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-002.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-002.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-002.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-002.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-002.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-003.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-003.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-003.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-003.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-003.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-004.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-004.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-004.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-004.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-004.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-005.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-005.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-005.answer-2",
+        "1",
+        "4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.period-005.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-005.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-005.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-005.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-005.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.period-006.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-006.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-006.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-006.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-006.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.period-007.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-007.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-007.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-007.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-007.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.period-008.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-008.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-008.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-008.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-008.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.period-009.question",
+      "options": [
+        "8",
+        "6",
+        "2",
+        "16"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-004.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.shells-004.answer-1",
+        "i18n:chemistry.periodic-table.quiz.shells-004.answer-2",
+        "i18n:chemistry.periodic-table.quiz.shells-004.answer-3",
+        "i18n:chemistry.periodic-table.quiz.shells-004.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-005.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.shells-005.answer-1",
+        "i18n:chemistry.periodic-table.quiz.shells-005.answer-2",
+        "i18n:chemistry.periodic-table.quiz.shells-005.answer-3",
+        "i18n:chemistry.periodic-table.quiz.shells-005.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-006.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.shells-006.answer-1",
+        "i18n:chemistry.periodic-table.quiz.shells-006.answer-2",
+        "i18n:chemistry.periodic-table.quiz.shells-006.answer-3",
+        "i18n:chemistry.periodic-table.quiz.shells-006.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-007.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.shells-007.answer-1",
+        "i18n:chemistry.periodic-table.quiz.shells-007.answer-2",
+        "i18n:chemistry.periodic-table.quiz.shells-007.answer-3",
+        "i18n:chemistry.periodic-table.quiz.shells-007.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.lewis-003.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.lewis-003.answer-1",
+        "i18n:chemistry.periodic-table.quiz.lewis-003.answer-2",
+        "i18n:chemistry.periodic-table.quiz.lewis-003.answer-3",
+        "i18n:chemistry.periodic-table.quiz.lewis-003.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.lewis-004.question",
+      "options": [
+        "2",
+        "6",
+        "4",
+        "1"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.lewis-005.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.lewis-005.answer-1",
+        "i18n:chemistry.periodic-table.quiz.lewis-005.answer-2",
+        "i18n:chemistry.periodic-table.quiz.lewis-005.answer-3",
+        "i18n:chemistry.periodic-table.quiz.lewis-005.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-006.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-006.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-006.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-006.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-006.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-007.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-007.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-007.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-007.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-007.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-008.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-008.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-008.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-008.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-008.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-008.question",
+      "options": [
+        "2",
+        "8",
+        "5",
+        "15"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-009.question",
+      "options": [
+        "2",
+        "8",
+        "12",
+        "4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-010.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.shells-010.answer-1",
+        "i18n:chemistry.periodic-table.quiz.shells-010.answer-2",
+        "i18n:chemistry.periodic-table.quiz.shells-010.answer-3",
+        "i18n:chemistry.periodic-table.quiz.shells-010.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.shells-011.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.shells-011.answer-1",
+        "i18n:chemistry.periodic-table.quiz.shells-011.answer-2",
+        "i18n:chemistry.periodic-table.quiz.shells-011.answer-3",
+        "i18n:chemistry.periodic-table.quiz.shells-011.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.period-010.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-010.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-010.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-010.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-010.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.period-011.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-011.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-011.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-011.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-011.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.period-012.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.period-012.answer-1",
+        "i18n:chemistry.periodic-table.quiz.period-012.answer-2",
+        "i18n:chemistry.periodic-table.quiz.period-012.answer-3",
+        "i18n:chemistry.periodic-table.quiz.period-012.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.lewis-006.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.lewis-006.answer-1",
+        "i18n:chemistry.periodic-table.quiz.lewis-006.answer-2",
+        "i18n:chemistry.periodic-table.quiz.lewis-006.answer-3",
+        "i18n:chemistry.periodic-table.quiz.lewis-006.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.lewis-007.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.lewis-007.answer-1",
+        "i18n:chemistry.periodic-table.quiz.lewis-007.answer-2",
+        "i18n:chemistry.periodic-table.quiz.lewis-007.answer-3",
+        "i18n:chemistry.periodic-table.quiz.lewis-007.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.lewis-008.question",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-009.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-009.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-009.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-009.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-009.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-010.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-010.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-010.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-010.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-010.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:chemistry.periodic-table.quiz.octet-011.question",
+      "options": [
+        "i18n:chemistry.periodic-table.quiz.octet-011.answer-1",
+        "i18n:chemistry.periodic-table.quiz.octet-011.answer-2",
+        "i18n:chemistry.periodic-table.quiz.octet-011.answer-3",
+        "i18n:chemistry.periodic-table.quiz.octet-011.answer-4"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,10 @@
   <meta name="color-scheme" content="light">
   <meta name="supported-color-schemes" content="light">
   <title>NUBNUB</title>
-  <script>location.replace("index.html" + location.search + location.hash);</script>
+  <link rel="icon" href="app/assets/favicon/favicon.svg" type="image/svg+xml">
+  <!-- Die Seite liegt in app/. Profil (?id=…), Sprache und #… werden mitgenommen. -->
+  <script>location.replace("app/index.html" + location.search + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=app/index.html"></noscript>
 </head>
 <body></body>
 </html>

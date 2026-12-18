@@ -1,0 +1,48 @@
+{
+  "title": "i18n:physics.explanation.light-lens.title",
+  "subtitle": "i18n:physics.explanation.light-lens.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:physics.explanation.light-lens.scene-1.heading",
+      "text": "i18n:physics.explanation.light-lens.scene-1.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-lens.scene-2.heading",
+      "text": "i18n:physics.explanation.light-lens.scene-2.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-lens.scene-3.heading",
+      "text": "i18n:physics.explanation.light-lens.scene-3.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-lens.scene-4.heading",
+      "text": "i18n:physics.explanation.light-lens.scene-4.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-lens.scene-5.heading",
+      "text": "i18n:physics.explanation.light-lens.scene-5.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-lens.scene-6.heading",
+      "text": "i18n:physics.explanation.light-lens.scene-6.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-lens.scene-7.heading",
+      "text": "i18n:physics.explanation.light-lens.scene-7.text"
+    }
+  ],
+  "labels": {
+    "lens": "i18n:physics.explanation.light-lens.caption.lens",
+    "thick": "i18n:physics.explanation.light-lens.caption.thick",
+    "thin": "i18n:physics.explanation.light-lens.caption.thin",
+    "bendIn": "i18n:physics.explanation.light-lens.caption.bend-in",
+    "bendOut": "i18n:physics.explanation.light-lens.caption.bend-out",
+    "focus": "i18n:physics.explanation.light-lens.caption.focus",
+    "focalLength": "i18n:physics.explanation.light-lens.caption.focal-length",
+    "magnifier": "i18n:physics.explanation.light-lens.caption.magnifier",
+    "paper": "i18n:physics.explanation.light-lens.caption.paper",
+    "hot": "i18n:physics.explanation.light-lens.caption.hot",
+    "small": "i18n:physics.explanation.light-lens.caption.small",
+    "bigSeen": "i18n:physics.explanation.light-lens.caption.big-seen"
+  }
+}

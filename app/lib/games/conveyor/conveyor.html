@@ -1,0 +1,78 @@
+<!-- Conveyor: templates of the game. Texts via data-i18n (keys in i18n/<language>.json), content from the game file is set by conveyor.js.
+     Whitespace only between block/flex elements; in lines with text everything stays deliberately without a line break. -->
+
+<template data-template="window">
+  <div class="dialog game-dialog game-dialog--fixed" role="dialog" aria-modal="true" aria-labelledby="conveyorTitle">
+    <button type="button" class="close" id="conveyorClose" data-action="close" data-i18n-attr="aria-label:common.close" hidden>&times;</button>
+    <div class="game-hud">
+      <div class="game-hud__target" id="conveyorTitle"></div>
+      <div class="game-hud__right" id="conveyorHudRight" hidden>
+        <span class="game-hud__score"><span data-i18n="games.score-label"></span> <b id="conveyorScore">0</b></span>
+        <button type="button" class="btn btn--sm" id="conveyorCancel" data-action="cancel" data-i18n="games.cancel"></button>
+      </div>
+    </div>
+    <div class="game-fill">
+      <div class="cv-hall" id="conveyorHall" role="img" data-i18n-attr="aria-label:games.sort.hall" hidden>
+        <div class="cv-lamp cv-lamp--a"></div>
+        <div class="cv-lamp cv-lamp--b"></div>
+        <div class="cv-floor"></div>
+        <div class="cv-leg cv-leg--a"></div>
+        <div class="cv-leg cv-leg--b"></div>
+        <div class="cv-frame"></div>
+        <div class="cv-belt" id="conveyorBelt"></div>
+        <div class="cv-end"></div>
+        <div class="cv-chute" id="conveyorChute"></div>
+        <div class="cv-bins" id="conveyorBins"></div>
+        <div class="cv-note" id="conveyorNote" hidden><b data-ref="what"></b> <span data-ref="why"></span></div>
+      </div>
+      <div class="game-screen cv-screen" id="conveyorScreen" hidden></div>
+    </div>
+  </div>
+</template>
+
+<!-- Start screen: choose a topic -->
+<template data-template="start">
+  <div class="game-mascot" id="cvStartMascot"></div>
+  <h2 data-ref="title"></h2>
+  <p data-i18n="games.sort.start-hint"></p>
+  <div class="cv-topics" id="cvTopics"></div>
+  <p class="cv-topics__boxes" id="cvBoxes"></p>
+  <button type="button" class="btn btn--primary" id="cvStartButton" data-action="start" data-i18n="games.start-cta"></button>
+</template>
+
+<template data-template="topic">
+  <button type="button" class="game-answer" data-action="topic"></button>
+</template>
+
+<!-- Bin with a sign; the colour of the sign comes as --sign from the game file -->
+<template data-template="bin">
+  <div class="cv-bin"><div class="cv-sign"></div></div>
+</template>
+
+<!-- One item on the belt -->
+<template data-template="item">
+  <div class="cv-item"><span class="cv-item__icon" aria-hidden="true"></span><span class="cv-item__name"></span></div>
+</template>
+
+<template data-template="plus">
+  <div class="cv-plus">+1</div>
+</template>
+
+<!-- Result: head (mascot, result, topic); the game adds the note and the buttons -->
+<template data-template="result">
+  <div class="game-mascot" id="cvEndMascot"></div>
+  <h2 data-ref="title"></h2>
+  <p data-ref="topic"></p>
+</template>
+
+<!-- Cancelled: only the sad mascot -->
+<template data-template="cancelled">
+  <div class="game-mascot game-mascot--bare" id="cvCancelMascot"></div>
+</template>
+
+<template data-template="buttons">
+  <div class="btn-row">
+    <button type="button" class="btn btn--primary" id="cvAgain" data-action="again" data-i18n="games.again"></button>
+    <button type="button" class="btn" id="cvStop" data-action="stop" data-i18n="games.stop"></button>
+  </div>
+</template>

@@ -1,0 +1,68 @@
+<!-- Welcome page without a profile (design/start-and-subject-pages.md, „Willkommensseite“).
+     Nothing here is a link. Images resolve against the repository root (data-src, set by js/parts/welcome.js). -->
+<template id="welcome">
+  <div class="welcome">
+    <header class="welcome__head">
+      <h1 class="welcome__title">
+        <img class="welcome__logo" data-src="assets/logo/nubnub.svg" alt="">
+        <span class="sr-only" data-i18n="start.title"></span>
+      </h1>
+      <p class="welcome__sentence" data-i18n="welcome.text"></p>
+      <p class="wish-note">
+        <span class="wish-note__strip" aria-hidden="true"></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z"/>
+        </svg>
+        <span data-i18n="welcome.wish"></span>
+      </p>
+    </header>
+    <main class="sheet">
+      <span class="sheet__line" aria-hidden="true"></span>
+      <h2 class="sheet__title" data-i18n="welcome.title"></h2>
+      <ul class="sheet__list">
+        <li class="accent-blue">
+          <span class="sheet__image" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 5v14"/><circle cx="6" cy="9" r=".8"/><circle cx="6" cy="12" r=".8"/><circle cx="6" cy="15" r=".8"/><path d="M11 10h6M11 14h4"/>
+            </svg>
+          </span>
+          <b class="sheet__name" data-i18n="welcome.rules.title"></b>
+          <span class="sheet__text" data-i18n="welcome.rules.text"></span>
+        </li>
+        <li class="accent-yellow">
+          <span class="sheet__image" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="9" width="14" height="11" rx="1.5"/><path d="M7 9V6.5A1.5 1.5 0 0 1 8.5 5h11A1.5 1.5 0 0 1 21 6.5v8a1.5 1.5 0 0 1-1.5 1.5H17"/><path d="M6 13h8M6 16h5"/>
+            </svg>
+          </span>
+          <b class="sheet__name" data-i18n="welcome.cards.title"></b>
+          <span class="sheet__text" data-i18n="welcome.cards.text"></span>
+        </li>
+        <li class="accent-red">
+          <span class="sheet__image" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="7" width="18" height="11" rx="5.5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11" r=".9"/><circle cx="17.5" cy="14" r=".9"/>
+            </svg>
+          </span>
+          <b class="sheet__name" data-i18n="welcome.games.title"></b>
+          <span class="sheet__text" data-i18n="welcome.games.text"></span>
+        </li>
+        <li class="accent-green">
+          <span class="sheet__image" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="15" r="4.5"/><circle cx="6" cy="9.5" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="18" cy="9.5" r="2"/>
+            </svg>
+          </span>
+          <b class="sheet__name" data-i18n="welcome.mascot.title"></b>
+          <span class="sheet__text" data-i18n="welcome.mascot.text"></span>
+        </li>
+      </ul>
+      <div class="sheet__figures" aria-hidden="true">
+        <div data-figure="hamster"></div>
+        <div data-figure="nacho"></div>
+        <div data-figure="fish"></div>
+        <div data-figure="turtle"></div>
+      </div>
+    </main>
+  </div>
+</template>

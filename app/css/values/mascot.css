@@ -1,0 +1,36 @@
+/* Values from design/mascot.md: sizes and layer, position of tip mascot and bubble on the phone.
+   The modules in lib/ read --mascot-* (Nacho, Fisch, Schildkröte) or --hamster-* (Hamster). */
+
+:root {
+  --mascot-size: 150px;               /* result */
+  --mascot-tip-size: 120px;           /* tip mascot on the PC */
+  --mascot-z: var(--z-float);
+  --mascot-label-color: var(--text);
+  --mascot-tip-bottom: var(--bottombar-h);   /* phone: right above the bottom bar */
+}
+
+/* the hamster reads its own names; they are laid onto the general ones at the elements of the figure,
+   never at body or :root, so a --mascot-size set further down (narrator, welcome page) arrives */
+.hamster-wrap, .hamster-stage, .hamster-tip {
+  --hamster-size: var(--mascot-size);
+  --hamster-tip-size: var(--mascot-tip-size);
+  --hamster-z: var(--mascot-z);
+  --hamster-label-color: var(--mascot-label-color);
+}
+
+/* ---------- Handy ---------- */
+@media (max-width: 600px) {
+  :root {
+    --mascot-tip-size: 76px;
+    --mascot-tip-right: 6px;
+    --mascot-bubble-right: 4px;
+    --mascot-bubble-width: calc(100vw - 32px);
+    --mascot-bubble-radius: var(--r-lg);
+    --mascot-tail-right: 26px;
+    --mascot-tail-size: 10px;
+    --mascot-tail-bottom: calc(-1 * var(--mascot-tail-size));
+  }
+  .page--start { --mascot-tip-size: 96px; }
+  /* bubble above the figure: 0.98 × figure size (at body, so the start page size arrives) */
+  body { --mascot-bubble-bottom: calc(0.98 * var(--mascot-tip-size)); }
+}

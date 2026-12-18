@@ -1,0 +1,177 @@
+/* Values from design/exercise.md: exercise and solution. */
+.exercise-lead {
+  --lead-size: var(--fs-sm);
+  --lead-color: var(--text-muted);
+  --exercise-lead-display: block;
+}
+.exercise-type { --eyebrow-font: var(--accent-text); }
+.exercise-prompt {
+  --task-size: var(--fs-2xl);
+  --task-color: var(--text-strong);
+  --task-weight: var(--weight-bold);
+  --task-row: 1.35;
+  --exercise-prompt-text: center;
+}
+.exercise-prompt:has(b) { --task-weight: var(--weight-text); }
+.exercise-prompt b { --task-mark-weight: var(--weight-bold); }
+.exercise-tip__body {
+  --box-fill: color-mix(in srgb, var(--yellow) 10%, transparent);
+  --box-line: 3px solid var(--yellow);
+  --box-radius: 0 var(--r-sm) var(--r-sm) 0;
+  --box-size: var(--fs-sm);
+  --box-font: var(--text);
+  --prose-row: var(--lh-relaxed);
+}
+.exercise-tip__body--result {
+  --box-fill: color-mix(in srgb, var(--green) 10%, transparent);
+  --box-line: 3px solid var(--green);
+  --box-size: var(--fs-lg);
+  --box-font: var(--text-strong);
+}
+.exercise-main {
+  --btn-fill: color-mix(in srgb, var(--accent) 30%, var(--surface));
+  --btn-font: var(--accent-text);
+  --btn-radius: var(--r-pill);
+  --btn-border: 1px solid color-mix(in srgb, var(--accent-text) 40%, transparent);
+}
+/* solution: the first sheet only on the phone; on the PC the reminder in the card */
+.exercise-stage { --exercise-stage-display: flex; }
+.exercise.is-solution .exercise-stage { --exercise-stage-display: none; }
+.exercise-step-prompt { --exercise-step-prompt-display: block; }
+.exercise-solution .expl-narrator { --narrator: 64px; --mascot-size: var(--narrator); }
+.exercise-solution .expl-card__title {
+  --step-title: var(--fs-xl);
+  --step-title-weight: 400;
+}
+.exercise-solution .expl-card {
+  --divider-line: none;
+  --text-card-fill: none;
+  --text-card-border: none;
+  --text-card-radius: var(--r-lg);
+  --expl-card-inner: 0px;
+  --expl-card-inner-top: 0px;
+}
+.exercise-solution .expl-steps {
+  --expl-steps-flex: 1 1 0;
+}
+.exercise-step-prompt {
+  --box-fill: var(--surface);
+  --box-line: 3px solid var(--accent);
+  --box-radius: var(--r-sm);
+  --box-size: var(--fs-md);
+  --box-font: var(--text);
+}
+.exercise-step-explain {
+  --sentence-size: var(--fs-xl);
+  --prose-row: var(--lh-relaxed);
+}
+.exercise-step-explain b { --bold-color: var(--accent-text); }
+.exercise-step-formula.exercise-step-before {
+  --row-size: var(--fs-lg);
+  --row-color: var(--text-muted);
+  --row-pale: 0.7;
+}
+.exercise-step-formula {
+  --row-size: var(--fs-xl);
+  --row-color: inherit;
+  --row-pale: 1;
+}
+.exercise-solution .expl-dots { --dot-size: 9px; }
+.exercise-solution .expl-nav { --nav-line: 1px solid var(--border); }
+.exercise-solution .expl-nav .btn {
+  --btn-width: auto;
+  --btn-radius: var(--r-md);
+  --btn-border: 1px solid var(--neutral);
+  --btn-border-color: var(--neutral);
+  --btn-fill: transparent;
+  --btn-size: var(--fs-md);
+  --btn-text-display: inline;
+  --learn-round-ico-display: none;
+}
+.exercise-solution .expl-nav .btn--primary {
+  --btn-fill: color-mix(in srgb, var(--accent) 30%, var(--surface));
+  --btn-border: 1px solid color-mix(in srgb, var(--accent-text) 40%, transparent);
+  --btn-font: var(--accent-text);
+}
+.exercise-solution .expl-nav .is-done {
+  --btn-fill: color-mix(in srgb, var(--accent) 30%, var(--surface));
+}
+
+@media (max-width: 600px) {
+  .exercise-lead { --exercise-lead-display: none; }
+  .exercise-prompt {
+    --task-size: var(--fs-xl);
+    --task-row: 1.6;
+  }
+  .exercise-prompt:has(b) { --exercise-prompt-text: left; }
+  .exercise-tip__body {
+    --box-radius: var(--r-sm);
+    --box-size: var(--fs-md);
+  }
+  .exercise-tip__body--result { --box-size: 1.3rem; }
+  .exercise-main {
+    --btn-fill: var(--accent);
+    --btn-font: var(--on-accent);
+    --btn-border: none;
+    --btn-fill-hover: var(--accent);
+  }
+  .exercise.is-solution .exercise-prompt { --task-size: var(--fs-lg); }
+  .exercise.is-solution .exercise-stage {
+    --exercise-stage-display: flex;
+    --sheet-radius: 3px 3px 0 0;
+    --sheet-shadow: none;
+  }
+  .exercise.is-solution .exercise-solution {
+    --sheet-radius: 0 0 3px 3px;
+    --paper-content-inner-top: 0px;
+  }
+  .exercise.is-solution .exercise-solution :is(.paper__band, .paper__line) {
+    --paper-band-display: none;
+    --paper-line-display: none;
+  }
+  .exercise-step-prompt { --exercise-step-prompt-display: none; }
+  .exercise-solution .expl-narrator { --narrator: 40px; }
+  .exercise-solution .expl-card__title {
+    --step-title: var(--fs-lg);
+    --step-title-weight: 700;
+  }
+  .exercise-solution .expl-card {
+    --divider-line: 2px dashed color-mix(in srgb, var(--accent-text) 40%, transparent);
+    --expl-card-inner-top: var(--gap-title-content);
+  }
+  .exercise-solution .expl-steps {
+    --expl-steps-display: flex;
+  }
+  .exercise-solution .expl-steps section { --expl-steps-section-display: none; }
+  .exercise-solution .expl-steps section.on { --expl-steps-section-display: flex; }
+  .exercise-step-explain { --sentence-size: var(--fs-md); }
+  .exercise-step-formula.exercise-step-before { --row-size: var(--fs-md); }
+  .exercise-step-formula { --row-size: var(--fs-lg); }
+  .exercise-solution .expl-dots { --dot-size: 10px; }
+  .exercise-solution .expl-nav { --nav-line: none; --expl-nav-gap: 0px; }
+  .exercise-solution .expl-nav .btn {
+    --btn-width: var(--control-height);
+    --btn-radius: 50%;
+    --btn-border: 2px solid var(--line-control);
+    --btn-border-color: var(--line-control);
+    --btn-fill: var(--surface);
+    --round-symbol: var(--ico-back);
+    --round-symbol-size: 50%;
+    --round-symbol-color: currentColor;
+    --btn-size: 0px;
+    --pad-button: 0px;
+    --btn-text-display: none;
+    --learn-round-ico-display: block;
+  }
+  .exercise-solution .expl-nav .btn--primary {
+    --btn-fill: var(--accent);
+    --btn-border: none;
+    --btn-font: var(--on-accent);
+    --round-symbol: var(--ico-next);
+  }
+  .exercise-solution .expl-nav .is-done {
+    --btn-fill: var(--success);
+    --btn-font: var(--success-text);
+    --round-symbol: var(--ico-done);
+  }
+}

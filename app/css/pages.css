@@ -1,0 +1,408 @@
+/* Start page and welcome page (design/start-and-subject-pages.md).
+   Rules only: every value is a variable from css/values/ (start-and-subject-pages.css, core.css, mascot.css). */
+
+/* =====================================================================
+   Startseite (with profile)
+   ===================================================================== */
+
+.page--hub { min-height: var(--page-height); }
+
+.page--start {
+  display: flex;
+  flex-direction: column;
+  align-items: var(--page-start-align);
+  justify-content: var(--page-start-justify);
+  text-align: var(--page-start-text);
+}
+
+.hero { text-align: var(--hero-text); }
+.hero__title {
+  font-family: var(--title-family);
+  font-size: var(--hero-title);
+  font-weight: var(--weight-bold);
+  line-height: var(--title-row);
+  color: var(--title-color);
+}
+.hero__subtitle {
+  margin-top: var(--subtitle-top);
+  font-size: var(--subtitle-size);
+  color: var(--subtitle-color);
+}
+.hero__logo {
+  height: var(--logo-height);
+  margin-inline: auto;
+}
+
+.choices {
+  display: flex;
+  flex-direction: var(--choices-direction);
+  flex-wrap: wrap;
+  align-items: var(--choices-align);
+  justify-content: var(--choices-justify);
+  gap: var(--choices-gutter);
+  width: 100%;
+  max-width: var(--choices-width);
+  margin-inline: auto;
+  margin-top: var(--gap-page-title-hub);
+}
+
+/* stack: block in the flow, frame of the sheets, tilted */
+.stack {
+  position: relative;
+  rotate: calc(var(--tilt) * var(--tilt-factor));
+}
+.stack__sheet {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--stack-fill);
+  border-radius: var(--stack-radius);
+  box-shadow: var(--stack-shadow);
+  transform: var(--stack-position);
+  transition: transform var(--t-fast);
+}
+.stack:is(:hover, :focus-within) .stack__sheet { transform: var(--stack-position-hover); }
+
+/* post-it: column, in front of the sheets */
+.choice--postit {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: var(--postit-width);
+  height: var(--postit-height);
+  background: var(--postit-fill);
+  border-radius: var(--postit-radius);
+  box-shadow: var(--postit-shadow);
+  text-decoration: none;
+  transition: transform var(--t-fast);
+}
+.stack:is(:hover, :focus-within) .choice--postit { transform: var(--postit-lift); }
+
+/* tape strip: lies over, top, full width */
+.choice__strip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--strip-height);
+  background: var(--strip-fill);
+}
+
+/* content: carries the card padding, top counted from the lower edge of the strip */
+.choice__content {
+  display: flex;
+  flex-direction: var(--choice-content-direction);
+  justify-content: var(--choice-content-justify);
+  align-items: center;
+  flex: var(--choice-content-flex);
+  min-height: 0;
+  gap: var(--choice-content-gutter);
+  padding: calc(var(--strip-height) + var(--pad-card)) var(--pad-card) var(--pad-card);
+}
+.choice--postit .choice__content { text-align: var(--content-text); }
+
+.choice__icon { color: var(--icon-color); }
+.choice--postit .choice__icon svg {
+  width: var(--postit-icon);
+  height: var(--postit-icon);
+}
+
+.choice__title {
+  font-family: var(--title-family);
+  font-weight: var(--weight-bold);
+  line-height: var(--title-row);
+  color: var(--title-color);
+}
+.choice--postit .choice__title { font-size: var(--postit-title); }
+
+/* =====================================================================
+   Willkommensseite (without id)
+   ===================================================================== */
+
+.page--welcome {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: var(--pad-page-welcome-top) var(--pad-page-welcome-side) var(--pad-page-welcome-bottom);
+}
+
+.welcome {
+  display: grid;
+  grid-template-columns: var(--welcome-columns);
+  grid-template-areas: var(--welcome-areas);
+  align-items: center;
+  gap: var(--welcome-gutter);
+  width: 100%;
+  max-width: var(--welcome-max);
+}
+
+.welcome__head {
+  grid-area: head;
+  display: var(--welcome-head-display);
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.welcome__title { grid-area: title; }
+.welcome__logo {
+  height: var(--welcome-logo);
+  margin-inline: auto;
+}
+.welcome__sentence {
+  grid-area: sentence;
+  margin-top: var(--gap-welcome-logo);
+  font-family: var(--welcome-sentence-family);
+  font-weight: var(--weight-bold);
+  font-size: var(--welcome-sentence-size);
+  line-height: var(--welcome-sentence-row);
+  color: var(--welcome-sentence-color);
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* wish note: row, tilted */
+.wish-note {
+  grid-area: note;
+  justify-self: var(--wish-note-self-horizontal);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--gap-wish-symbol);
+  margin-top: var(--gap-welcome-note);
+  max-width: var(--wish-width);
+  padding: var(--pad-wish-note-top) var(--pad-wish-note-side) var(--pad-wish-note-bottom);
+  background: var(--wish-fill);
+  box-shadow: var(--wish-shadow);
+  rotate: var(--wish-rotation);
+  font-size: var(--wish-font);
+  font-weight: var(--weight-choice);
+  color: var(--wish-color);
+}
+.wish-note svg {
+  flex: none;
+  width: var(--wish-symbol);
+  height: var(--wish-symbol);
+  color: var(--wish-symbol-color);
+}
+/* tape strip: lies over, top centre, above the upper edge */
+.wish-note__strip {
+  position: absolute;
+  top: var(--wish-note-strip-top);
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  width: var(--strip-size-width);
+  height: var(--strip-size-height);
+  background: var(--strip-fill);
+  box-shadow: var(--strip-shadow);
+  rotate: var(--strip-rotation);
+}
+
+/* sheet: column, frame, tilted */
+.sheet {
+  grid-area: sheet;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--sheet-gap);
+  padding: var(--pad-sheet-top) var(--pad-sheet-right) var(--pad-sheet-bottom) var(--pad-sheet-left);
+  background: var(--sheet-fill);
+  border-radius: var(--sheet-radius);
+  box-shadow: var(--sheet-shadow);
+  rotate: var(--sheet-rotation);
+}
+.sheet__line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--sheet-border);
+  border-left: var(--sheet-line-width) solid var(--line-color);
+}
+.sheet__title {
+  font-family: var(--sheet-title-family);
+  font-weight: var(--weight-bold);
+  font-size: var(--sheet-title-size);
+  color: var(--sheet-title-color);
+}
+.sheet__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sheet-entry);
+  margin-top: var(--gap-sheet-title);
+  list-style: none;
+}
+.sheet__list li {
+  display: grid;
+  grid-template-columns: var(--sheet-list-li-columns);
+  align-items: center;
+  column-gap: var(--gap-sheet-image);
+  row-gap: var(--gap-text-text);   /* Name → Beschreibung */
+}
+.sheet__image {
+  grid-row: var(--sheet-image-rows);
+  display: grid;
+  place-items: center;
+  width: var(--image-size);
+  height: var(--image-size);
+  background: var(--image-fill);
+  border-radius: var(--image-radius);
+  color: var(--image-color);
+}
+.sheet__image svg {
+  width: var(--sheet-image-symbol);
+  height: var(--sheet-image-symbol);
+}
+.sheet__name {
+  font-family: var(--name-family);
+  font-weight: var(--weight-bold);
+  font-size: var(--name-size);
+  line-height: var(--name-row);
+  color: var(--name-color);
+}
+.sheet__text {
+  font-size: var(--text-size);
+  line-height: var(--text-row);
+  color: var(--text-color);
+}
+
+/* four figures on the lower edge of the sheet: lies over, row, evenly spread, bottom aligned */
+.sheet__figures {
+  position: absolute;
+  left: var(--sheet-border);
+  right: 0;
+  bottom: var(--sheet-figures-bottom);
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+}
+.sheet__figures > div {
+  width: var(--mascot-size);
+  height: var(--mascot-size);
+}
+
+/* =====================================================================
+   Fachseite (html/page.html?view=subject)
+   ===================================================================== */
+
+/* PC: Spalte, mittig · Handy: Raster (auto 1fr; "sign title" / "cards cards"), align-content start */
+.page--subject {
+  display: var(--page-subject-display);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: var(--page-subject-columns);
+  grid-template-areas: var(--page-subject-areas);
+  align-content: var(--page-subject-content-position);
+  gap: var(--page-subject-gutter);
+}
+.page--subject .nav-buttons { grid-area: sign; }
+.page--subject .hero { grid-area: title; }
+.page--subject .choices { grid-area: cards; }
+
+/* index card */
+.choice--card {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--choice-card-columns);
+  grid-template-rows: var(--choice-card-rows);
+  grid-template-areas: var(--choice-card-areas);
+  align-items: var(--choice-card-align);
+  justify-items: var(--choice-card-content-align);
+  align-content: var(--choice-card-content-position);
+  padding: var(--choice-card-inner);
+  width: var(--card-width);
+  min-height: var(--card-height);
+  border: var(--card-border);
+  border-radius: var(--card-radius);
+  overflow: var(--card-overhang);
+  background: var(--card-fill);
+  box-shadow: var(--card-shadow);
+  rotate: calc(var(--tilt) * var(--tilt-factor));
+  text-align: var(--choice-card-text);
+  text-decoration: none;
+  transition: transform var(--t-fast), box-shadow var(--t-fast);
+}
+.choice--card:is(:hover, :focus-visible) {
+  transform: var(--card-lift);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.choice__band {
+  position: var(--choice-band-position);
+  grid-area: var(--choice-band-area);
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: var(--choice-band-width);
+  align-self: stretch;
+  justify-self: stretch;
+  background: var(--band-fill);
+}
+.choice__line {
+  position: var(--choice-line-position);
+  grid-area: var(--choice-line-area);
+  top: 0;
+  bottom: 0;
+  left: var(--choice-line-left);
+  width: var(--choice-line-width);
+  align-self: stretch;
+  justify-self: stretch;
+  background: var(--line-fill);
+}
+
+.choice--card .choice__icon {
+  position: relative;
+  grid-area: var(--choice-icon-area);
+  justify-self: center;
+  align-self: var(--choice-icon-self-vertical);
+  margin-top: var(--choice-icon-gap);
+}
+.choice--card .choice__icon svg {
+  width: var(--card-icon);
+  height: var(--card-icon);
+}
+
+.choice--card .choice__title {
+  position: relative;
+  grid-area: var(--choice-title-area);
+  justify-self: var(--choice-title-self-horizontal);
+  align-self: var(--choice-title-self-vertical);
+  margin-left: var(--choice-title-gap-left);
+  margin-right: var(--choice-title-gap-right);
+  font-size: var(--card-title);
+}
+
+.choice__text {
+  grid-area: text;
+  margin-top: var(--choice-text-gap);
+  margin-left: var(--choice-text-gap-left);
+  margin-right: var(--choice-text-gap-right);
+  margin-bottom: var(--choice-text-gap-bottom);
+  color: var(--text-color);
+  font-size: var(--text-size);
+  line-height: var(--text-row);
+}
+
+.choice--card .badge {
+  grid-area: badge;
+  justify-self: var(--badge-self-horizontal);
+  margin-top: var(--choice-badge-gap);
+  margin-left: var(--choice-badge-gap-left);
+  margin-right: var(--choice-badge-gap-right);
+  margin-bottom: var(--choice-badge-gap-bottom);
+}
+
+/* =====================================================================
+   Fehleranzeige (every page that cannot load its data)
+   ===================================================================== */
+
+/* like the welcome page without images: centred on the paper background (also „not unlocked“) */
+.page:is([data-state="error"], [data-state="unavailable"]) {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

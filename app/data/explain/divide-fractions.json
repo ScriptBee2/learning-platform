@@ -1,0 +1,23 @@
+{
+  "title": "i18n:math.explanation.divide-fractions.title",
+  "subtitle": "i18n:math.explanation.divide-fractions.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.divide-fractions.scene-1.heading",
+      "text": "i18n:math.explanation.divide-fractions.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.divide-fractions.scene-2.heading",
+      "text": "i18n:math.explanation.divide-fractions.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.divide-fractions.scene-3.heading",
+      "text": "i18n:math.explanation.divide-fractions.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.divide-fractions.scene-4.heading",
+      "text": "i18n:math.explanation.divide-fractions.scene-4.text"
+    }
+  ],
+  "labels": {}
+}

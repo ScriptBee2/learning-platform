@@ -1,0 +1,61 @@
+<!-- Exercise and solution (design/exercise.md, design/learning-window.md, design/steps.md). -->
+
+<!-- „Aufgabe 1 von 8“ in the head, only PC, hidden on the start screen -->
+<template id="exercise-counter">
+  <p class="exercise-counter" hidden></p>
+</template>
+
+<!-- content of the task sheet: lead (PC), type, task, tip and result boxes (when open), buttons at the bottom -->
+<template id="exercise-stage">
+  <p class="exercise-lead"></p>
+  <p class="eyebrow exercise-type"></p>
+  <p class="exercise-prompt"></p>
+  <p class="exercise-tip__body" hidden></p>
+  <div class="exercise-tip__body exercise-tip__body--result" hidden></div>
+  <div class="exercise-actions">
+    <button class="btn btn--primary btn--block exercise-main" type="button"></button>
+    <div class="exercise-actions__row">
+      <button class="exercise-link exercise-link--tip" type="button" aria-expanded="false"></button>
+      <button class="exercise-link exercise-link--next" type="button"></button>
+    </div>
+  </div>
+</template>
+
+<!-- content of the solution sheet: text card with narrator, step and title, reminder (PC), steps, navigation -->
+<template id="exercise-solution">
+  <div class="expl-card">
+    <div class="expl-card__head">
+      <div class="expl-narrator" aria-hidden="true"></div>
+      <div>
+        <span class="eyebrow expl-card__step"></span>
+        <h3 class="expl-card__title"></h3>
+      </div>
+    </div>
+    <div class="exercise-step-prompt"></div>
+    <div class="expl-steps"></div>
+    <div class="expl-nav">
+      <button class="btn expl-back" type="button">
+        <span class="btn__text">←</span>
+        <span class="learn-round__ico" aria-hidden="true"></span>
+      </button>
+      <div class="expl-dots" aria-hidden="true"></div>
+      <button class="btn btn--primary expl-next" type="button">
+        <span class="btn__text"></span>
+        <span class="learn-round__ico" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</template>
+
+<!-- result without sheet: figure with mood, sentence, buttons (PC) or „Beenden“ (phone) -->
+<template id="exercise-result">
+  <div class="exercise-result">
+    <div class="exercise-result__figure"></div>
+    <p class="exercise-score"></p>
+    <div class="exercise-result-btns">
+      <button class="btn learn-again" type="button" data-i18n="common.again"></button>
+      <button class="btn btn--primary learn-finish" type="button" data-i18n="common.finish"></button>
+    </div>
+    <button class="learn-button learn-button--main learn-end" type="button" data-i18n="common.quit"></button>
+  </div>
+</template>

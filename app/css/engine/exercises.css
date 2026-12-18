@@ -1,0 +1,103 @@
+/* Exercise and solution (design/exercise.md). Only rules; values in css/values/exercise.css. */
+
+/* ---------- Task ---------- */
+.exercise-stage .paper__content { text-align: center; }
+.exercise-lead {
+  display: var(--exercise-lead-display);
+  font-size: var(--lead-size);
+  color: var(--lead-color);
+}
+.exercise-type {
+  text-align: left;
+  margin-top: var(--gap-text-text);
+}
+.exercise-lead[hidden] + .exercise-type, .exercise-type:first-child { margin-top: 0; }
+.exercise-prompt {
+  margin-top: var(--gap-eyebrow);
+  font-size: var(--task-size);
+  font-weight: var(--task-weight);
+  line-height: var(--task-row);
+  text-align: var(--exercise-prompt-text);
+  color: var(--task-color);
+}
+.exercise-prompt b { font-weight: var(--task-mark-weight); }
+.exercise-tip__body {
+  margin-top: var(--gap-box);
+  padding: var(--pad-box) var(--pad-box) var(--pad-box) var(--gap-line-left);
+  background: var(--box-fill);
+  border-left: var(--box-line);
+  border-radius: var(--box-radius);
+  font-size: var(--box-size);
+  line-height: var(--prose-row);
+  color: var(--box-font);
+  text-align: left;
+}
+.exercise-tip__body--result {
+  display: flex;
+  justify-content: center;
+}
+.exercise-tip__body--result[hidden] { display: none; }
+.exercise-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-button);
+  margin-top: auto;
+  padding-top: var(--gap-buttons-bottom);
+}
+.exercise-actions__row {
+  display: flex;
+  justify-content: space-between;
+}
+
+/* ---------- Solution ---------- */
+.exercise.is-solution .exercise-type,
+.exercise.is-solution .exercise-actions,
+.exercise.is-solution .exercise-tip__body--result { display: none; }
+.exercise-stage + .exercise-solution { margin-top: var(--gap-sheet-sheet); }
+.exercise.is-solution .exercise-stage { flex: none; }
+.exercise-solution {
+  flex: 1 1 0;
+  min-height: 0;
+}
+.exercise-solution .paper__content { min-height: 0; }
+.exercise-solution .expl-card {
+  flex: 1 1 0;
+  min-height: 0;
+  border-top: var(--divider-line);
+}
+.exercise-step-prompt {
+  display: var(--exercise-step-prompt-display);
+  margin-top: var(--gap-title-content);
+  padding: var(--pad-box) var(--pad-box) var(--pad-box) var(--gap-line-left);
+  background: var(--box-fill);
+  border-left: var(--box-line);
+  border-radius: var(--box-radius);
+  font-size: var(--box-size);
+  color: var(--box-font);
+  text-align: center;
+}
+.exercise-step-explain {
+  font-size: var(--sentence-size);
+  line-height: var(--prose-row);
+}
+.exercise-step-explain b { color: var(--bold-color); }
+.exercise-calculation {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-formula-formula);
+  margin-top: var(--gap-text-formula);
+}
+.exercise-step-formula {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: var(--gap-term);
+  row-gap: var(--gap-formula-wrap);
+  padding-left: var(--indent-calculation);
+  font-size: var(--row-size);
+  color: var(--row-color);
+  opacity: var(--row-pale);
+}
+.exercise-solution .expl-nav .btn__text { display: var(--btn-text-display); }
+.exercise-solution .expl-nav .learn-round__ico { display: var(--learn-round-ico-display); }
+.exercise-stage { display: var(--exercise-stage-display); }

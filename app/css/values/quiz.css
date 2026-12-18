@@ -1,0 +1,81 @@
+/* Values from design/quiz.md. */
+.qz-term {
+  --term-size: 1.8em;
+  --term-color: var(--text-strong);
+}
+.qz-q {
+  --question-size: var(--fs-xl);
+  --question-row: 1.4;
+  --question-color: var(--text-strong);
+  --question-text: center;
+}
+.qz-opt {
+  --answer-size: var(--fs-md);
+  --answer-color: var(--text);
+}
+.qz-opt__letter { --qz-opt-letter-display: none; }
+.qz-opt--ok {
+  --choice-border: 2px solid var(--success);
+  --choice-border-color: var(--success);
+  --choice-fill: color-mix(in srgb, var(--success) 10%, transparent);
+}
+.qz-opt--ok .qz-opt__mark { --mark-color: var(--success-text); }
+.qz-opt--no {
+  --choice-border: 2px solid color-mix(in srgb, var(--neutral) 55%, transparent);
+  --choice-border-color: color-mix(in srgb, var(--neutral) 55%, transparent);
+  --answer-color: var(--text-muted);
+}
+.qz-opt--no .qz-opt__mark { --mark-color: var(--danger-text); }
+.qz-opt.qz-opt--dim { --choice-opacity: 0.45; }
+.qz-foot {
+  --foot-height: var(--control-height);
+  --qz-foot-justify: center;
+}
+.qz-opt__mark {
+  --mark-color: currentColor;
+  --mark-size: 20px;
+  --mark-stroke: 2.2;
+}
+.qz-next {
+  --next-fill: var(--accent);
+  --next-font: var(--on-accent);
+  --next-width: auto;
+  --next-radius: var(--r-pill);
+  --next-border: none;
+  --next-height: var(--control-height);
+  --next-size: var(--fs-md);
+  --qz-next-text-display: inline;
+  --learn-round-ico-display: none;
+  --qz-next-outer: 0px;
+  --pad-button: var(--sp-4);
+}
+
+@media (max-width: 600px) {
+  .qz-q {
+    --question-row: 1.35;
+    --question-text: left;
+  }
+  .qz-opt__letter {
+    --qz-opt-letter-display: flex;
+    --letter: 30px;
+    --letter-fill: color-mix(in srgb, var(--accent) 18%, var(--surface));
+    --letter-font: var(--accent-text);
+  }
+  .qz-opt--ok .qz-opt__letter {
+    --letter-fill: var(--success);
+    --letter-font: var(--success-text);
+  }
+  .qz-foot { --qz-foot-justify: flex-end; }
+  .qz-next {
+    --next-fill: var(--round-fill);
+    --next-font: var(--round-font);
+    --next-width: var(--round-size);
+    --next-radius: var(--round-radius);
+    --next-border: var(--round-border);
+    --next-height: var(--round-size);
+    --qz-next-text-display: none;
+    --learn-round-ico-display: block;
+    --pad-button: var(--pad-round-button);
+    --qz-next-outer: auto;
+  }
+}

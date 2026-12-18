@@ -1,0 +1,378 @@
+{
+  "sections": [
+    {
+      "id": "word-classes",
+      "title": "i18n:german.basics.punch-card.chapter-word-classes.heading",
+      "accent": "blue",
+      "text": true,
+      "rules": [
+        {
+          "kind": "noun",
+          "label": "i18n:german.basics.punch-card.noun.title",
+          "word": "i18n:german.basics.punch-card.noun.word",
+          "rule": "i18n:german.basics.punch-card.noun.rule",
+          "keyFact": "i18n:german.basics.punch-card.noun.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.noun.example-1.word",
+              "note": "i18n:german.basics.punch-card.noun.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.noun.example-2.word",
+              "note": "i18n:german.basics.punch-card.noun.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.noun.example-3.word",
+              "note": "i18n:german.basics.punch-card.noun.example-3.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.noun.example-4.word",
+              "note": "i18n:german.basics.punch-card.noun.example-4.note"
+            }
+          ]
+        },
+        {
+          "kind": "verb",
+          "label": "i18n:german.basics.punch-card.verb.title",
+          "word": "i18n:german.basics.punch-card.verb.word",
+          "rule": "i18n:german.basics.punch-card.verb.rule",
+          "keyFact": "i18n:german.basics.punch-card.verb.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.verb.example-1.word",
+              "note": "i18n:german.basics.punch-card.verb.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.verb.example-2.word",
+              "note": "i18n:german.basics.punch-card.verb.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.verb.example-3.word",
+              "note": ""
+            },
+            {
+              "word": "i18n:german.basics.punch-card.verb.example-4.word",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "kind": "adjective",
+          "label": "i18n:german.basics.punch-card.adjective.title",
+          "word": "i18n:german.basics.punch-card.adjective.word",
+          "rule": "i18n:german.basics.punch-card.adjective.rule",
+          "keyFact": "i18n:german.basics.punch-card.adjective.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.adjective.example-1.word",
+              "note": "i18n:german.basics.punch-card.adjective.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.adjective.example-2.word",
+              "note": ""
+            },
+            {
+              "word": "i18n:german.basics.punch-card.adjective.example-3.word",
+              "note": ""
+            },
+            {
+              "word": "i18n:german.basics.punch-card.adjective.example-4.word",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "kind": "article",
+          "label": "i18n:german.basics.punch-card.article.title",
+          "word": "i18n:german.basics.punch-card.article.word",
+          "rule": "i18n:german.basics.punch-card.article.rule",
+          "keyFact": "i18n:german.basics.punch-card.article.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.article.example-1.word",
+              "note": "i18n:german.basics.punch-card.article.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.article.example-2.word",
+              "note": "i18n:german.basics.punch-card.article.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.article.example-3.word",
+              "note": ""
+            },
+            {
+              "word": "i18n:german.basics.punch-card.article.example-4.word",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "kind": "pronoun",
+          "label": "i18n:german.basics.punch-card.pronoun.title",
+          "word": "i18n:german.basics.punch-card.pronoun.word",
+          "rule": "i18n:german.basics.punch-card.pronoun.rule",
+          "keyFact": "i18n:german.basics.punch-card.pronoun.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.pronoun.example-1.word",
+              "note": ""
+            },
+            {
+              "word": "i18n:german.basics.punch-card.pronoun.example-2.word",
+              "note": ""
+            },
+            {
+              "word": "i18n:german.basics.punch-card.pronoun.example-3.word",
+              "note": "i18n:german.basics.punch-card.pronoun.example-3.note"
+            }
+          ]
+        },
+        {
+          "kind": "preposition",
+          "label": "i18n:german.basics.punch-card.preposition.title",
+          "word": "i18n:german.basics.punch-card.preposition.word",
+          "rule": "i18n:german.basics.punch-card.preposition.rule",
+          "keyFact": "i18n:german.basics.punch-card.preposition.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.preposition.example-1.word",
+              "note": "i18n:german.basics.punch-card.preposition.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.preposition.example-2.word",
+              "note": "i18n:german.basics.punch-card.preposition.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.preposition.example-3.word",
+              "note": "i18n:german.basics.punch-card.preposition.example-3.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.preposition.example-4.word",
+              "note": "i18n:german.basics.punch-card.preposition.example-4.note"
+            }
+          ]
+        },
+        {
+          "kind": "adverb",
+          "label": "i18n:german.basics.punch-card.adverb.title",
+          "word": "i18n:german.basics.punch-card.adverb.word",
+          "rule": "i18n:german.basics.punch-card.adverb.rule",
+          "keyFact": "i18n:german.basics.punch-card.adverb.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.adverb.example-1.word",
+              "note": "i18n:german.basics.punch-card.adverb.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.adverb.example-2.word",
+              "note": "i18n:german.basics.punch-card.adverb.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.adverb.example-3.word",
+              "note": "i18n:german.basics.punch-card.adverb.example-3.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.adverb.example-4.word",
+              "note": "i18n:german.basics.punch-card.adverb.example-4.note"
+            }
+          ]
+        },
+        {
+          "kind": "sentence",
+          "label": "i18n:german.basics.punch-card.sentence-example.title",
+          "rule": "i18n:german.basics.punch-card.sentence-example.rule",
+          "words": [
+            {
+              "w": "i18n:german.basics.punch-card.sentence-example.word-1.word",
+              "color": "amber"
+            },
+            {
+              "w": "i18n:german.basics.punch-card.sentence-example.word-2.word",
+              "color": "green"
+            },
+            {
+              "w": "i18n:german.basics.punch-card.sentence-example.word-3.word",
+              "color": "blue"
+            },
+            {
+              "w": "i18n:german.basics.punch-card.sentence-example.word-4.word",
+              "color": "red"
+            },
+            {
+              "w": "i18n:german.basics.punch-card.sentence-example.word-5.word",
+              "color": "green"
+            },
+            {
+              "w": "i18n:german.basics.punch-card.sentence-example.word-6.word",
+              "color": "cyan"
+            },
+            {
+              "w": "i18n:german.basics.punch-card.sentence-example.word-7.word",
+              "color": "amber"
+            },
+            {
+              "w": "i18n:german.basics.punch-card.sentence-example.word-8.word",
+              "color": "blue"
+            }
+          ],
+          "legend": [
+            {
+              "label": "i18n:german.basics.punch-card.sentence-example.legend-1.title",
+              "color": "blue"
+            },
+            {
+              "label": "i18n:german.basics.punch-card.sentence-example.legend-2.title",
+              "color": "red"
+            },
+            {
+              "label": "i18n:german.basics.punch-card.sentence-example.legend-3.title",
+              "color": "green"
+            },
+            {
+              "label": "i18n:german.basics.punch-card.sentence-example.legend-4.title",
+              "color": "amber"
+            },
+            {
+              "label": "i18n:german.basics.punch-card.sentence-example.legend-5.title",
+              "color": "cyan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-family",
+      "title": "i18n:german.basics.punch-card.chapter-word-family.heading",
+      "accent": "green",
+      "text": true,
+      "rules": [
+        {
+          "kind": "stem",
+          "label": "i18n:german.basics.punch-card.word-stem.title",
+          "word": "i18n:german.basics.punch-card.word-stem.word",
+          "rule": "i18n:german.basics.punch-card.word-stem.rule",
+          "keyFact": "i18n:german.basics.punch-card.word-stem.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.word-stem.example-1.word",
+              "note": "i18n:german.basics.punch-card.word-stem.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.word-stem.example-2.word",
+              "note": "i18n:german.basics.punch-card.word-stem.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.word-stem.example-3.word",
+              "note": "i18n:german.basics.punch-card.word-stem.example-3.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.word-stem.example-4.word",
+              "note": "i18n:german.basics.punch-card.word-stem.example-4.note"
+            }
+          ]
+        },
+        {
+          "kind": "family",
+          "label": "i18n:german.basics.punch-card.word-family.title",
+          "word": "i18n:german.basics.punch-card.word-family.word",
+          "rule": "i18n:german.basics.punch-card.word-family.rule",
+          "keyFact": "i18n:german.basics.punch-card.word-family.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.word-family.example-1.word",
+              "note": "i18n:german.basics.punch-card.word-family.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.word-family.example-2.word",
+              "note": "i18n:german.basics.punch-card.word-family.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.word-family.example-3.word",
+              "note": "i18n:german.basics.punch-card.word-family.example-3.note"
+            }
+          ]
+        },
+        {
+          "kind": "parts",
+          "label": "i18n:german.basics.punch-card.word-parts.title",
+          "word": "i18n:german.basics.punch-card.word-parts.word",
+          "rule": "i18n:german.basics.punch-card.word-parts.rule",
+          "keyFact": "i18n:german.basics.punch-card.word-parts.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.word-parts.example-1.word",
+              "note": "i18n:german.basics.punch-card.word-parts.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.word-parts.example-2.word",
+              "note": "i18n:german.basics.punch-card.word-parts.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.word-parts.example-3.word",
+              "note": "i18n:german.basics.punch-card.word-parts.example-3.note"
+            }
+          ]
+        },
+        {
+          "kind": "vowel",
+          "label": "i18n:german.basics.punch-card.stem-vowel.title",
+          "word": "i18n:german.basics.punch-card.stem-vowel.word",
+          "rule": "i18n:german.basics.punch-card.stem-vowel.rule",
+          "keyFact": "i18n:german.basics.punch-card.stem-vowel.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.stem-vowel.example-1.word",
+              "note": "i18n:german.basics.punch-card.stem-vowel.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.stem-vowel.example-2.word",
+              "note": ""
+            },
+            {
+              "word": "i18n:german.basics.punch-card.stem-vowel.example-3.word",
+              "note": "i18n:german.basics.punch-card.stem-vowel.example-3.note"
+            }
+          ]
+        },
+        {
+          "kind": "derive",
+          "label": "i18n:german.basics.punch-card.derive.title",
+          "word": "i18n:german.basics.punch-card.derive.word",
+          "rule": "i18n:german.basics.punch-card.derive.rule",
+          "keyFact": "i18n:german.basics.punch-card.derive.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.derive.example-1.word",
+              "note": "i18n:german.basics.punch-card.derive.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.derive.example-2.word",
+              "note": "i18n:german.basics.punch-card.derive.example-2.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.derive.example-3.word",
+              "note": "i18n:german.basics.punch-card.derive.example-3.note"
+            }
+          ]
+        },
+        {
+          "kind": "false-friends",
+          "label": "i18n:german.basics.punch-card.false-friends.title",
+          "word": "i18n:german.basics.punch-card.false-friends.word",
+          "rule": "i18n:german.basics.punch-card.false-friends.rule",
+          "keyFact": "i18n:german.basics.punch-card.false-friends.key-fact",
+          "examples": [
+            {
+              "word": "i18n:german.basics.punch-card.false-friends.example-1.word",
+              "note": "i18n:german.basics.punch-card.false-friends.example-1.note"
+            },
+            {
+              "word": "i18n:german.basics.punch-card.false-friends.example-2.word",
+              "note": "i18n:german.basics.punch-card.false-friends.example-2.note"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

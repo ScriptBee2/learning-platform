@@ -1,0 +1,45 @@
+/* Values from design/steps.md: text card of player and solution. */
+.expl-card {
+  --text-card-fill: var(--surface-sunken);
+  --text-card-container: inline-size;
+  --text-card-border: 1px solid var(--border);
+  --text-card-radius: var(--r-lg);
+  --expl-card-inner: var(--pad-box);
+  --expl-card-inner-top: var(--pad-box);
+  --divider-line: none;
+}
+.expl-steps {
+  --explain-row: var(--lh-relaxed);
+  --text-size: var(--fs-md);
+  --expl-steps-display: grid;
+}
+.expl-steps section {
+  --expl-steps-section-visibility: hidden;
+  --expl-steps-section-display: flex;
+}
+.expl-steps section.on { --expl-steps-section-visibility: visible; }
+.expl-steps b { --bold-color: var(--mark); }
+.steps--cards li, .hint {
+  --small-card-fill: var(--surface);
+  --small-card-border: 1px solid var(--neutral);
+  --small-card-radius: 10px;
+  --small-card-font: var(--text-strong);
+}
+.steps__num {
+  --num-size: 22px;
+  --num-border: 1px solid var(--neutral);
+  --num-fill: transparent;
+  --num-font: var(--fs-sm);
+  --num-color: var(--text);
+}
+.expl-card__title {
+  --step-title: var(--fs-xl);
+  --step-title-weight: 700;
+}
+.expl-narrator { --narrator: 64px; --mascot-size: var(--narrator); }
+.expl-steps section > * { --hint-gap: var(--gap-text-note-box); }
+.expl-steps section > .steps--cards { --hint-gap: var(--gap-small-card); }
+.expl-nav { --nav-line: 1px solid var(--border); --expl-nav-gap: var(--gap-content-line); }
+.expl-dots { --dot-size: 9px; --expl-dots-display: flex; }
+.expl-dots span { --dot-fill: var(--border-strong); }
+.expl-dots span.on { --dot-fill: var(--accent); }

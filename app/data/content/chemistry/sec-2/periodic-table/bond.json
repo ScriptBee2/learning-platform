@@ -1,0 +1,29 @@
+{
+  "molecules": [
+    { "id": "hydrogen", "formula": "H₂" },
+    { "id": "oxygen", "formula": "O₂" },
+    { "id": "nitrogen", "formula": "N₂" },
+    { "id": "fluorine", "formula": "F₂" },
+    { "id": "chlorine", "formula": "Cl₂" },
+    { "id": "bromine", "formula": "Br₂" },
+    { "id": "iodine", "formula": "I₂" },
+    { "id": "water", "formula": "H₂O" },
+    { "id": "ammonia", "formula": "NH₃" },
+    { "id": "methane", "formula": "CH₄" },
+    { "id": "carbon-dioxide", "formula": "CO₂" },
+    { "id": "hydrogen-chloride", "formula": "HCl" },
+    { "id": "hydrogen-fluoride", "formula": "HF" },
+    { "id": "hydrogen-bromide", "formula": "HBr" },
+    { "id": "hydrogen-iodide", "formula": "HI" },
+    { "id": "hydrogen-sulfide", "formula": "H₂S" },
+    { "id": "carbon-tetrachloride", "formula": "CCl₄" },
+    { "id": "phosphine", "formula": "PH₃" },
+    { "id": "silicon-dioxide", "formula": "SiO₂" },
+    { "id": "oxygen-difluoride", "formula": "OF₂" },
+    { "id": "nitrogen-trichloride", "formula": "NCl₃" },
+    { "id": "phosphorus-trichloride", "formula": "PCl₃" },
+    { "id": "silane", "formula": "SiH₄" },
+    { "id": "carbon-disulfide", "formula": "CS₂" }
+  ],
+  "anions": ["F", "Cl", "Br", "I", "O", "S", "Se", "N", "P", "H", "C"]
+}

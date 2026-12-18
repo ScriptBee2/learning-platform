@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NUBNUB</title>
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/favicon/favicon-180.png">
+  <link rel="manifest" href="assets/favicon/site.webmanifest">
+  <!-- colours and tokens, then the values of the tables, then the rules -->
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/values/core.css">
+  <link rel="stylesheet" href="css/values/base-components.css">
+  <link rel="stylesheet" href="css/values/mascot.css">
+  <link rel="stylesheet" href="css/values/start-and-subject-pages.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script type="module" src="js/pages/start.js"></script>
+</head>
+<!-- js/pages/start.js adds page--start (with profile) or page--welcome (without) -->
+<body class="page page--hub">
+
+  <!-- Startseite: logo as title, one post-it stack per subject -->
+  <template id="start">
+    <header class="hero">
+      <h1 class="hero__title">
+        <img class="hero__logo" src="assets/logo/nubnub.svg" alt="" data-i18n-attr="alt:start.title">
+      </h1>
+    </header>
+    <main class="choices"></main>
+  </template>
+
+  <template id="postit">
+    <div class="stack">
+      <span class="stack__sheet" aria-hidden="true"></span>
+      <span class="stack__sheet" aria-hidden="true"></span>
+      <a class="choice choice--postit">
+        <span class="choice__strip" aria-hidden="true"></span>
+        <span class="choice__content">
+          <div class="choice__icon" aria-hidden="true"></div>
+          <h2 class="choice__title"></h2>
+        </span>
+      </a>
+    </div>
+  </template>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+/* Games (design/games.md): choice of games and the frame all games share. Only rules; the values are in
+   css/values/games.css. The game itself (play area, buttons, notes) is in its package games/<id>/. */
+
+/* ---------- Choice ---------- */
+.game-choose { align-self: var(--game-choose-self-vertical); }
+.game-choose > .close {
+  display: var(--game-choose-close-display);
+  align-self: flex-end;
+  margin: var(--pad-title-bar-top) var(--pad-x-corner) 0 0;
+}
+.game-choose__head { padding: var(--game-choose-head-inner); }
+.game-choose__head h2 {
+  display: flex;
+  align-items: center;
+  justify-content: var(--game-choose-head-h2-justify);
+  gap: var(--gap-beside);
+  font-size: var(--game-choose-title);
+  font-weight: var(--weight-heading);
+  border-bottom: var(--game-choose-line);
+}
+.game-choose__head .panel__icon {
+  display: var(--game-choose-head-panel-icon-display);
+  width: var(--game-choose-icon);
+  height: var(--game-choose-icon);
+  color: var(--game-choose-icon-color);
+}
+.game-grid {
+  display: flex;
+  flex-direction: var(--game-grid-direction);
+  flex-wrap: var(--game-grid-wrap);
+  justify-content: center;
+  gap: var(--game-grid-gutter);
+  padding: var(--game-grid-inner);
+}
+.game-postit {
+  position: relative;
+  display: flex;
+  flex-direction: var(--game-postit-direction);
+  align-items: center;
+  justify-content: var(--game-postit-justify);
+  gap: var(--game-postit-gutter);
+  width: var(--game-postit-width);
+  min-height: var(--game-postit-height);
+  padding: var(--game-postit-inner);
+  background: var(--game-postit-fill);
+  border: var(--game-postit-border);
+  border-radius: var(--game-postit-radius);
+  box-shadow: var(--game-postit-shadow);
+  rotate: var(--game-postit-tilt);
+  translate: var(--game-postit-lift);
+  text-align: var(--game-postit-text);
+  font: inherit;
+  color: inherit;
+}
+button.game-postit { cursor: pointer; }
+.game-postit__strip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--game-strip-height);
+  background: var(--game-strip-fill);
+  border-radius: var(--game-postit-radius) var(--game-postit-radius) 0 0;
+}
+.game-postit__icon {
+  font-size: var(--game-postit-icon);
+  line-height: 1;
+}
+.game-postit__title {
+  font-family: 'Kalam', cursive;
+  font-size: var(--game-postit-title);
+  font-weight: var(--weight-bold);
+  color: var(--game-postit-title-color);
+}
+.game-postit--soon { opacity: var(--game-postit-pale); }
+.game-postit__badge {
+  padding: var(--pad-pill-vertical) var(--pad-pill-side);
+  background: var(--game-badge-fill);
+  border-radius: var(--r-pill);
+  font-size: var(--game-badge-size);
+  font-weight: var(--weight-bold);
+}
+
+/* ---------- Frame ---------- */
+.game-dialog {
+  display: grid;
+  grid-template-columns: var(--game-dialog-columns);
+  grid-template-areas: var(--game-dialog-areas);
+  grid-template-rows: var(--game-dialog-rows);
+}
+.game-dialog--fixed { height: min(var(--game-height), 100dvh - 2 * var(--sp-6)); }
+.game-dialog > .close {
+  display: var(--game-dialog-close-display);
+  grid-area: close;
+  margin: var(--pad-title-bar-top) var(--pad-x-corner) 0 0;
+}
+.game-dialog > .close[hidden] { display: none; }
+.game-head {
+  display: var(--game-head-display);
+  grid-area: head;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-beside);
+  margin: 0 var(--pad-learn-title-side);
+  padding: var(--pad-learn-title-top) 0 var(--pad-learn-title-bottom);
+  border-bottom: var(--game-head-line);
+}
+.game-head__name {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+  font-size: var(--game-head-name);
+  font-weight: var(--weight-heading);
+}
+.game-head__name .panel__icon {
+  width: 1em;
+  height: 1em;
+  color: var(--game-head-icon-color);
+}
+/* „Alle Spiele“ only while the game's × shows, „Beenden“ only while its „Abbrechen“ shows */
+.game-dialog:has(> .close[hidden]) .game-head__link--all { display: none; }
+.game-dialog:not(:has(.game-hud [data-action="cancel"]:not([hidden], [hidden] *))) .game-head__link--quit { display: none; }
+.game-hud {
+  display: var(--game-hud-display);
+  grid-area: var(--game-hud-area);
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  align-self: start;
+  justify-self: var(--game-hud-self-horizontal);
+  z-index: var(--z-raised);
+  gap: var(--game-hud-gutter);
+  margin: var(--game-hud-top) var(--game-hud-right) 0 0;
+  padding: var(--game-hud-inner);
+}
+.game-hud__target {
+  display: var(--game-hud-target-display);
+  padding: var(--game-score-sign-inner);
+  border-radius: var(--game-score-sign-radius);
+  background: var(--game-score-sign-fill);
+  box-shadow: var(--game-score-sign-shadow);
+  font-size: var(--game-hud-title);
+  font-weight: var(--weight-bold);
+  color: var(--game-hud-title-color);
+}
+.game-hud__target b { color: var(--accent-text); }
+.game-hud__right {
+  display: flex;
+  align-items: center;
+  gap: var(--game-hud-gutter);
+  font-size: var(--game-hud-size);
+}
+.game-hud__right .btn { display: var(--game-hud-right-btn-display); }
+.game-hud__right .btn[hidden], .game-hud__right[hidden] { display: none; }
+.game-hud__score {
+  padding: var(--game-score-sign-inner);
+  border-radius: var(--game-score-sign-radius);
+  background: var(--game-score-sign-fill);
+  box-shadow: var(--game-score-sign-shadow);
+  font-size: var(--game-score-size);
+  color: var(--game-score-color);
+}
+.game-hud__score b { color: var(--text-strong); }
+.game-fill {
+  grid-area: fill;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  min-height: 0;
+  padding: var(--game-fill-inner);
+  position: relative;
+  overflow: hidden;
+}
+.game-fill > * { grid-area: 1 / 1; min-height: 0; }
+.game-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: safe center;
+  gap: var(--game-screen-gutter);
+  padding: var(--pad-dialog);
+  text-align: center;
+  overflow: auto;
+  z-index: var(--z-raised);
+}
+.game-screen > * { flex-shrink: 0; }
+.game-screen[hidden] { display: none; }
+.game-screen h2 {
+  font-size: var(--game-screen-title);
+  color: var(--game-screen-title-color);
+}
+.game-screen p {
+  max-width: var(--text-measure);
+  color: var(--game-screen-text);
+}

@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "*"
+  ],
+  "language": "de",
+  "mascot": {
+    "type": "nacho",
+    "name": "Don Nacho"
+  }
+}

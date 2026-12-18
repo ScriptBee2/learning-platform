@@ -1,0 +1,57 @@
+/* Periodic table page (design/periodic-table.md): rules of the bond bar. Values in css/values/periodic-table.css. */
+.bond-bar {
+  position: fixed;
+  bottom: var(--bond-bar-bottom);
+  left: var(--bond-bar-left);
+  right: var(--bond-bar-right);
+  z-index: var(--z-float);
+  display: flex;
+  align-items: center;
+  gap: var(--gap-button);
+  width: var(--bond-bar-fit);
+  min-width: var(--bond-bar-width);
+  min-height: var(--bond-bar-height);
+  margin-inline: var(--bond-bar-margin);
+  padding: var(--bond-bar-inner);
+  background: var(--bond-bar-fill);
+  border: var(--bond-bar-border);
+  border-top: var(--bond-bar-border-top);
+  border-radius: var(--bond-bar-radius);
+  box-shadow: var(--bond-bar-shadow);
+}
+.bond-bar[hidden] { display: none; }
+.bond-bar__picked {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: var(--gap-beside);
+  min-height: var(--bond-bar-picked-height);
+}
+.bond-bar__hint {
+  color: var(--bond-bar-hint-font);
+  font-weight: 600;
+}
+.bond-bar__plus {
+  color: var(--bond-bar-plus-font);
+  font-weight: 800;
+}
+.bond-pick {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--gap-beside);
+  min-height: var(--bond-pick-height);
+  padding: 0 var(--pad-button);
+  background: var(--bond-pick-fill);
+  border: 0;
+  border-radius: var(--bond-pick-radius);
+  color: var(--bond-pick-font);
+  font-size: var(--bond-pick-size);
+  font-weight: 800;
+}
+.bond-pick__remove {
+  opacity: var(--bond-pick-remove-pale);
+  font-weight: 600;
+}
+.bond-bar__go { min-width: var(--bond-bar-go-width); }
+.bond-bar__finish { display: var(--bond-bar-finish-display); }

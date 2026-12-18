@@ -1,0 +1,1266 @@
+{
+  "questions": [
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-001.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-001.answer-1",
+        "i18n:german.basics.quiz.word-classes-001.answer-2",
+        "i18n:german.basics.quiz.word-classes-001.answer-3",
+        "i18n:german.basics.quiz.word-classes-001.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-002.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-002.answer-1",
+        "i18n:german.basics.quiz.word-classes-002.answer-2",
+        "i18n:german.basics.quiz.word-classes-002.answer-3",
+        "i18n:german.basics.quiz.word-classes-002.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-003.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-003.answer-1",
+        "i18n:german.basics.quiz.word-classes-003.answer-2",
+        "i18n:german.basics.quiz.word-classes-003.answer-3",
+        "i18n:german.basics.quiz.word-classes-003.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-004.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-004.answer-1",
+        "i18n:german.basics.quiz.word-classes-004.answer-2",
+        "i18n:german.basics.quiz.word-classes-004.answer-3",
+        "i18n:german.basics.quiz.word-classes-004.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-005.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-005.answer-1",
+        "i18n:german.basics.quiz.word-classes-005.answer-2",
+        "i18n:german.basics.quiz.word-classes-005.answer-3",
+        "i18n:german.basics.quiz.word-classes-005.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-006.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-006.answer-1",
+        "i18n:german.basics.quiz.word-classes-006.answer-2",
+        "i18n:german.basics.quiz.word-classes-006.answer-3",
+        "i18n:german.basics.quiz.word-classes-006.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-007.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-007.answer-1",
+        "i18n:german.basics.quiz.word-classes-007.answer-2",
+        "i18n:german.basics.quiz.word-classes-007.answer-3",
+        "i18n:german.basics.quiz.word-classes-007.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-008.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-008.answer-1",
+        "i18n:german.basics.quiz.word-classes-008.answer-2",
+        "i18n:german.basics.quiz.word-classes-008.answer-3",
+        "i18n:german.basics.quiz.word-classes-008.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-009.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-009.answer-1",
+        "i18n:german.basics.quiz.word-classes-009.answer-2",
+        "i18n:german.basics.quiz.word-classes-009.answer-3",
+        "i18n:german.basics.quiz.word-classes-009.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-010.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-010.answer-1",
+        "i18n:german.basics.quiz.word-classes-010.answer-2",
+        "i18n:german.basics.quiz.word-classes-010.answer-3",
+        "i18n:german.basics.quiz.word-classes-010.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-011.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-011.answer-1",
+        "i18n:german.basics.quiz.word-classes-011.answer-2",
+        "i18n:german.basics.quiz.word-classes-011.answer-3",
+        "i18n:german.basics.quiz.word-classes-011.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-012.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-012.answer-1",
+        "i18n:german.basics.quiz.word-classes-012.answer-2",
+        "i18n:german.basics.quiz.word-classes-012.answer-3",
+        "i18n:german.basics.quiz.word-classes-012.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-013.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-013.answer-1",
+        "i18n:german.basics.quiz.word-classes-013.answer-2",
+        "i18n:german.basics.quiz.word-classes-013.answer-3",
+        "i18n:german.basics.quiz.word-classes-013.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-014.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-014.answer-1",
+        "i18n:german.basics.quiz.word-classes-014.answer-2",
+        "i18n:german.basics.quiz.word-classes-014.answer-3",
+        "i18n:german.basics.quiz.word-classes-014.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-015.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-015.answer-1",
+        "i18n:german.basics.quiz.word-classes-015.answer-2",
+        "i18n:german.basics.quiz.word-classes-015.answer-3",
+        "i18n:german.basics.quiz.word-classes-015.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-016.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-016.answer-1",
+        "i18n:german.basics.quiz.word-classes-016.answer-2",
+        "i18n:german.basics.quiz.word-classes-016.answer-3",
+        "i18n:german.basics.quiz.word-classes-016.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-017.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-017.answer-1",
+        "i18n:german.basics.quiz.word-classes-017.answer-2",
+        "i18n:german.basics.quiz.word-classes-017.answer-3",
+        "i18n:german.basics.quiz.word-classes-017.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-018.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-018.answer-1",
+        "i18n:german.basics.quiz.word-classes-018.answer-2",
+        "i18n:german.basics.quiz.word-classes-018.answer-3",
+        "i18n:german.basics.quiz.word-classes-018.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-019.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-019.answer-1",
+        "i18n:german.basics.quiz.word-classes-019.answer-2",
+        "i18n:german.basics.quiz.word-classes-019.answer-3",
+        "i18n:german.basics.quiz.word-classes-019.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-020.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-020.answer-1",
+        "i18n:german.basics.quiz.word-classes-020.answer-2",
+        "i18n:german.basics.quiz.word-classes-020.answer-3",
+        "i18n:german.basics.quiz.word-classes-020.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-021.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-021.answer-1",
+        "i18n:german.basics.quiz.word-classes-021.answer-2",
+        "i18n:german.basics.quiz.word-classes-021.answer-3",
+        "i18n:german.basics.quiz.word-classes-021.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-022.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-022.answer-1",
+        "i18n:german.basics.quiz.word-classes-022.answer-2",
+        "i18n:german.basics.quiz.word-classes-022.answer-3",
+        "i18n:german.basics.quiz.word-classes-022.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-023.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-023.answer-1",
+        "i18n:german.basics.quiz.word-classes-023.answer-2",
+        "i18n:german.basics.quiz.word-classes-023.answer-3",
+        "i18n:german.basics.quiz.word-classes-023.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-024.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-024.answer-1",
+        "i18n:german.basics.quiz.word-classes-024.answer-2",
+        "i18n:german.basics.quiz.word-classes-024.answer-3",
+        "i18n:german.basics.quiz.word-classes-024.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-025.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-025.answer-1",
+        "i18n:german.basics.quiz.word-classes-025.answer-2",
+        "i18n:german.basics.quiz.word-classes-025.answer-3",
+        "i18n:german.basics.quiz.word-classes-025.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-026.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-026.answer-1",
+        "i18n:german.basics.quiz.word-classes-026.answer-2",
+        "i18n:german.basics.quiz.word-classes-026.answer-3",
+        "i18n:german.basics.quiz.word-classes-026.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-027.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-027.answer-1",
+        "i18n:german.basics.quiz.word-classes-027.answer-2",
+        "i18n:german.basics.quiz.word-classes-027.answer-3",
+        "i18n:german.basics.quiz.word-classes-027.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-028.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-028.answer-1",
+        "i18n:german.basics.quiz.word-classes-028.answer-2",
+        "i18n:german.basics.quiz.word-classes-028.answer-3",
+        "i18n:german.basics.quiz.word-classes-028.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-029.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-029.answer-1",
+        "i18n:german.basics.quiz.word-classes-029.answer-2",
+        "i18n:german.basics.quiz.word-classes-029.answer-3",
+        "i18n:german.basics.quiz.word-classes-029.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-030.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-030.answer-1",
+        "i18n:german.basics.quiz.word-classes-030.answer-2",
+        "i18n:german.basics.quiz.word-classes-030.answer-3",
+        "i18n:german.basics.quiz.word-classes-030.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-031.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-031.answer-1",
+        "i18n:german.basics.quiz.word-classes-031.answer-2",
+        "i18n:german.basics.quiz.word-classes-031.answer-3",
+        "i18n:german.basics.quiz.word-classes-031.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-032.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-032.answer-1",
+        "i18n:german.basics.quiz.word-classes-032.answer-2",
+        "i18n:german.basics.quiz.word-classes-032.answer-3",
+        "i18n:german.basics.quiz.word-classes-032.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-033.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-033.answer-1",
+        "i18n:german.basics.quiz.word-classes-033.answer-2",
+        "i18n:german.basics.quiz.word-classes-033.answer-3",
+        "i18n:german.basics.quiz.word-classes-033.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-034.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-034.answer-1",
+        "i18n:german.basics.quiz.word-classes-034.answer-2",
+        "i18n:german.basics.quiz.word-classes-034.answer-3",
+        "i18n:german.basics.quiz.word-classes-034.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-035.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-035.answer-1",
+        "i18n:german.basics.quiz.word-classes-035.answer-2",
+        "i18n:german.basics.quiz.word-classes-035.answer-3",
+        "i18n:german.basics.quiz.word-classes-035.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-036.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-036.answer-1",
+        "i18n:german.basics.quiz.word-classes-036.answer-2",
+        "i18n:german.basics.quiz.word-classes-036.answer-3",
+        "i18n:german.basics.quiz.word-classes-036.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-037.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-037.answer-1",
+        "i18n:german.basics.quiz.word-classes-037.answer-2",
+        "i18n:german.basics.quiz.word-classes-037.answer-3",
+        "i18n:german.basics.quiz.word-classes-037.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-038.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-038.answer-1",
+        "i18n:german.basics.quiz.word-classes-038.answer-2",
+        "i18n:german.basics.quiz.word-classes-038.answer-3",
+        "i18n:german.basics.quiz.word-classes-038.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-039.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-039.answer-1",
+        "i18n:german.basics.quiz.word-classes-039.answer-2",
+        "i18n:german.basics.quiz.word-classes-039.answer-3",
+        "i18n:german.basics.quiz.word-classes-039.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-040.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-040.answer-1",
+        "i18n:german.basics.quiz.word-classes-040.answer-2",
+        "i18n:german.basics.quiz.word-classes-040.answer-3",
+        "i18n:german.basics.quiz.word-classes-040.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-041.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-041.answer-1",
+        "i18n:german.basics.quiz.word-classes-041.answer-2",
+        "i18n:german.basics.quiz.word-classes-041.answer-3",
+        "i18n:german.basics.quiz.word-classes-041.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-042.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-042.answer-1",
+        "i18n:german.basics.quiz.word-classes-042.answer-2",
+        "i18n:german.basics.quiz.word-classes-042.answer-3",
+        "i18n:german.basics.quiz.word-classes-042.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-043.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-043.answer-1",
+        "i18n:german.basics.quiz.word-classes-043.answer-2",
+        "i18n:german.basics.quiz.word-classes-043.answer-3",
+        "i18n:german.basics.quiz.word-classes-043.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-044.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-044.answer-1",
+        "i18n:german.basics.quiz.word-classes-044.answer-2",
+        "i18n:german.basics.quiz.word-classes-044.answer-3",
+        "i18n:german.basics.quiz.word-classes-044.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-045.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-045.answer-1",
+        "i18n:german.basics.quiz.word-classes-045.answer-2",
+        "i18n:german.basics.quiz.word-classes-045.answer-3",
+        "i18n:german.basics.quiz.word-classes-045.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-046.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-046.answer-1",
+        "i18n:german.basics.quiz.word-classes-046.answer-2",
+        "i18n:german.basics.quiz.word-classes-046.answer-3",
+        "i18n:german.basics.quiz.word-classes-046.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-047.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-047.answer-1",
+        "i18n:german.basics.quiz.word-classes-047.answer-2",
+        "i18n:german.basics.quiz.word-classes-047.answer-3",
+        "i18n:german.basics.quiz.word-classes-047.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-048.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-048.answer-1",
+        "i18n:german.basics.quiz.word-classes-048.answer-2",
+        "i18n:german.basics.quiz.word-classes-048.answer-3",
+        "i18n:german.basics.quiz.word-classes-048.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-049.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-049.answer-1",
+        "i18n:german.basics.quiz.word-classes-049.answer-2",
+        "i18n:german.basics.quiz.word-classes-049.answer-3",
+        "i18n:german.basics.quiz.word-classes-049.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-050.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-050.answer-1",
+        "i18n:german.basics.quiz.word-classes-050.answer-2",
+        "i18n:german.basics.quiz.word-classes-050.answer-3",
+        "i18n:german.basics.quiz.word-classes-050.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-051.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-051.answer-1",
+        "i18n:german.basics.quiz.word-classes-051.answer-2",
+        "i18n:german.basics.quiz.word-classes-051.answer-3",
+        "i18n:german.basics.quiz.word-classes-051.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-classes-052.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-052.answer-1",
+        "i18n:german.basics.quiz.word-classes-052.answer-2",
+        "i18n:german.basics.quiz.word-classes-052.answer-3",
+        "i18n:german.basics.quiz.word-classes-052.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-053.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-053.answer-1",
+        "i18n:german.basics.quiz.word-classes-053.answer-2",
+        "i18n:german.basics.quiz.word-classes-053.answer-3",
+        "i18n:german.basics.quiz.word-classes-053.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-054.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-054.answer-1",
+        "i18n:german.basics.quiz.word-classes-054.answer-2",
+        "i18n:german.basics.quiz.word-classes-054.answer-3",
+        "i18n:german.basics.quiz.word-classes-054.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-055.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-055.answer-1",
+        "i18n:german.basics.quiz.word-classes-055.answer-2",
+        "i18n:german.basics.quiz.word-classes-055.answer-3",
+        "i18n:german.basics.quiz.word-classes-055.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-056.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-056.answer-1",
+        "i18n:german.basics.quiz.word-classes-056.answer-2",
+        "i18n:german.basics.quiz.word-classes-056.answer-3",
+        "i18n:german.basics.quiz.word-classes-056.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-057.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-057.answer-1",
+        "i18n:german.basics.quiz.word-classes-057.answer-2",
+        "i18n:german.basics.quiz.word-classes-057.answer-3",
+        "i18n:german.basics.quiz.word-classes-057.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-classes-058.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-058.answer-1",
+        "i18n:german.basics.quiz.word-classes-058.answer-2",
+        "i18n:german.basics.quiz.word-classes-058.answer-3",
+        "i18n:german.basics.quiz.word-classes-058.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-059.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-059.answer-1",
+        "i18n:german.basics.quiz.word-classes-059.answer-2",
+        "i18n:german.basics.quiz.word-classes-059.answer-3",
+        "i18n:german.basics.quiz.word-classes-059.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-060.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-060.answer-1",
+        "i18n:german.basics.quiz.word-classes-060.answer-2",
+        "i18n:german.basics.quiz.word-classes-060.answer-3",
+        "i18n:german.basics.quiz.word-classes-060.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-061.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-061.answer-1",
+        "i18n:german.basics.quiz.word-classes-061.answer-2",
+        "i18n:german.basics.quiz.word-classes-061.answer-3",
+        "i18n:german.basics.quiz.word-classes-061.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-classes-062.question",
+      "options": [
+        "i18n:german.basics.quiz.word-classes-062.answer-1",
+        "i18n:german.basics.quiz.word-classes-062.answer-2",
+        "i18n:german.basics.quiz.word-classes-062.answer-3",
+        "i18n:german.basics.quiz.word-classes-062.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-001.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-001.answer-1",
+        "i18n:german.basics.quiz.word-family-001.answer-2",
+        "i18n:german.basics.quiz.word-family-001.answer-3",
+        "i18n:german.basics.quiz.word-family-001.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-002.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-002.answer-1",
+        "i18n:german.basics.quiz.word-family-002.answer-2",
+        "i18n:german.basics.quiz.word-family-002.answer-3",
+        "i18n:german.basics.quiz.word-family-002.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-003.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-003.answer-1",
+        "i18n:german.basics.quiz.word-family-003.answer-2",
+        "i18n:german.basics.quiz.word-family-003.answer-3",
+        "i18n:german.basics.quiz.word-family-003.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-004.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-004.answer-1",
+        "i18n:german.basics.quiz.word-family-004.answer-2",
+        "i18n:german.basics.quiz.word-family-004.answer-3",
+        "i18n:german.basics.quiz.word-family-004.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-005.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-005.answer-1",
+        "i18n:german.basics.quiz.word-family-005.answer-2",
+        "i18n:german.basics.quiz.word-family-005.answer-3",
+        "i18n:german.basics.quiz.word-family-005.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-006.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-006.answer-1",
+        "i18n:german.basics.quiz.word-family-006.answer-2",
+        "i18n:german.basics.quiz.word-family-006.answer-3",
+        "i18n:german.basics.quiz.word-family-006.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-007.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-007.answer-1",
+        "i18n:german.basics.quiz.word-family-007.answer-2",
+        "i18n:german.basics.quiz.word-family-007.answer-3",
+        "i18n:german.basics.quiz.word-family-007.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-008.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-008.answer-1",
+        "i18n:german.basics.quiz.word-family-008.answer-2",
+        "i18n:german.basics.quiz.word-family-008.answer-3",
+        "i18n:german.basics.quiz.word-family-008.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-009.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-009.answer-1",
+        "i18n:german.basics.quiz.word-family-009.answer-2",
+        "i18n:german.basics.quiz.word-family-009.answer-3",
+        "i18n:german.basics.quiz.word-family-009.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-010.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-010.answer-1",
+        "i18n:german.basics.quiz.word-family-010.answer-2",
+        "i18n:german.basics.quiz.word-family-010.answer-3",
+        "i18n:german.basics.quiz.word-family-010.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-011.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-011.answer-1",
+        "i18n:german.basics.quiz.word-family-011.answer-2",
+        "i18n:german.basics.quiz.word-family-011.answer-3",
+        "i18n:german.basics.quiz.word-family-011.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-012.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-012.answer-1",
+        "i18n:german.basics.quiz.word-family-012.answer-2",
+        "i18n:german.basics.quiz.word-family-012.answer-3",
+        "i18n:german.basics.quiz.word-family-012.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-013.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-013.answer-1",
+        "i18n:german.basics.quiz.word-family-013.answer-2",
+        "i18n:german.basics.quiz.word-family-013.answer-3",
+        "i18n:german.basics.quiz.word-family-013.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-014.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-014.answer-1",
+        "i18n:german.basics.quiz.word-family-014.answer-2",
+        "i18n:german.basics.quiz.word-family-014.answer-3",
+        "i18n:german.basics.quiz.word-family-014.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-015.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-015.answer-1",
+        "i18n:german.basics.quiz.word-family-015.answer-2",
+        "i18n:german.basics.quiz.word-family-015.answer-3",
+        "i18n:german.basics.quiz.word-family-015.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-016.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-016.answer-1",
+        "i18n:german.basics.quiz.word-family-016.answer-2",
+        "i18n:german.basics.quiz.word-family-016.answer-3",
+        "i18n:german.basics.quiz.word-family-016.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-017.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-017.answer-1",
+        "i18n:german.basics.quiz.word-family-017.answer-2",
+        "i18n:german.basics.quiz.word-family-017.answer-3",
+        "i18n:german.basics.quiz.word-family-017.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-018.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-018.answer-1",
+        "i18n:german.basics.quiz.word-family-018.answer-2",
+        "i18n:german.basics.quiz.word-family-018.answer-3",
+        "i18n:german.basics.quiz.word-family-018.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-019.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-019.answer-1",
+        "i18n:german.basics.quiz.word-family-019.answer-2",
+        "i18n:german.basics.quiz.word-family-019.answer-3",
+        "i18n:german.basics.quiz.word-family-019.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-020.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-020.answer-1",
+        "i18n:german.basics.quiz.word-family-020.answer-2",
+        "i18n:german.basics.quiz.word-family-020.answer-3",
+        "i18n:german.basics.quiz.word-family-020.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-021.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-021.answer-1",
+        "i18n:german.basics.quiz.word-family-021.answer-2",
+        "i18n:german.basics.quiz.word-family-021.answer-3",
+        "i18n:german.basics.quiz.word-family-021.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-022.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-022.answer-1",
+        "i18n:german.basics.quiz.word-family-022.answer-2",
+        "i18n:german.basics.quiz.word-family-022.answer-3",
+        "i18n:german.basics.quiz.word-family-022.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-023.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-023.answer-1",
+        "i18n:german.basics.quiz.word-family-023.answer-2",
+        "i18n:german.basics.quiz.word-family-023.answer-3",
+        "i18n:german.basics.quiz.word-family-023.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-024.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-024.answer-1",
+        "i18n:german.basics.quiz.word-family-024.answer-2",
+        "i18n:german.basics.quiz.word-family-024.answer-3",
+        "i18n:german.basics.quiz.word-family-024.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-025.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-025.answer-1",
+        "i18n:german.basics.quiz.word-family-025.answer-2",
+        "i18n:german.basics.quiz.word-family-025.answer-3",
+        "i18n:german.basics.quiz.word-family-025.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-026.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-026.answer-1",
+        "i18n:german.basics.quiz.word-family-026.answer-2",
+        "i18n:german.basics.quiz.word-family-026.answer-3",
+        "i18n:german.basics.quiz.word-family-026.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-027.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-027.answer-1",
+        "i18n:german.basics.quiz.word-family-027.answer-2",
+        "i18n:german.basics.quiz.word-family-027.answer-3",
+        "i18n:german.basics.quiz.word-family-027.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-028.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-028.answer-1",
+        "i18n:german.basics.quiz.word-family-028.answer-2",
+        "i18n:german.basics.quiz.word-family-028.answer-3",
+        "i18n:german.basics.quiz.word-family-028.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-029.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-029.answer-1",
+        "i18n:german.basics.quiz.word-family-029.answer-2",
+        "i18n:german.basics.quiz.word-family-029.answer-3",
+        "i18n:german.basics.quiz.word-family-029.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-030.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-030.answer-1",
+        "i18n:german.basics.quiz.word-family-030.answer-2",
+        "i18n:german.basics.quiz.word-family-030.answer-3",
+        "i18n:german.basics.quiz.word-family-030.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-031.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-031.answer-1",
+        "i18n:german.basics.quiz.word-family-031.answer-2",
+        "i18n:german.basics.quiz.word-family-031.answer-3",
+        "i18n:german.basics.quiz.word-family-031.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-032.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-032.answer-1",
+        "i18n:german.basics.quiz.word-family-032.answer-2",
+        "i18n:german.basics.quiz.word-family-032.answer-3",
+        "i18n:german.basics.quiz.word-family-032.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-033.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-033.answer-1",
+        "i18n:german.basics.quiz.word-family-033.answer-2",
+        "i18n:german.basics.quiz.word-family-033.answer-3",
+        "i18n:german.basics.quiz.word-family-033.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-034.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-034.answer-1",
+        "i18n:german.basics.quiz.word-family-034.answer-2",
+        "i18n:german.basics.quiz.word-family-034.answer-3",
+        "i18n:german.basics.quiz.word-family-034.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-035.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-035.answer-1",
+        "i18n:german.basics.quiz.word-family-035.answer-2",
+        "i18n:german.basics.quiz.word-family-035.answer-3",
+        "i18n:german.basics.quiz.word-family-035.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-036.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-036.answer-1",
+        "i18n:german.basics.quiz.word-family-036.answer-2",
+        "i18n:german.basics.quiz.word-family-036.answer-3",
+        "i18n:german.basics.quiz.word-family-036.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-037.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-037.answer-1",
+        "i18n:german.basics.quiz.word-family-037.answer-2",
+        "i18n:german.basics.quiz.word-family-037.answer-3",
+        "i18n:german.basics.quiz.word-family-037.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-038.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-038.answer-1",
+        "i18n:german.basics.quiz.word-family-038.answer-2",
+        "i18n:german.basics.quiz.word-family-038.answer-3",
+        "i18n:german.basics.quiz.word-family-038.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-039.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-039.answer-1",
+        "i18n:german.basics.quiz.word-family-039.answer-2",
+        "i18n:german.basics.quiz.word-family-039.answer-3",
+        "i18n:german.basics.quiz.word-family-039.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-040.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-040.answer-1",
+        "i18n:german.basics.quiz.word-family-040.answer-2",
+        "i18n:german.basics.quiz.word-family-040.answer-3",
+        "i18n:german.basics.quiz.word-family-040.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-041.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-041.answer-1",
+        "i18n:german.basics.quiz.word-family-041.answer-2",
+        "i18n:german.basics.quiz.word-family-041.answer-3",
+        "i18n:german.basics.quiz.word-family-041.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-042.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-042.answer-1",
+        "i18n:german.basics.quiz.word-family-042.answer-2",
+        "i18n:german.basics.quiz.word-family-042.answer-3",
+        "i18n:german.basics.quiz.word-family-042.answer-4"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-043.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-043.answer-1",
+        "i18n:german.basics.quiz.word-family-043.answer-2",
+        "i18n:german.basics.quiz.word-family-043.answer-3",
+        "i18n:german.basics.quiz.word-family-043.answer-4"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-044.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-044.answer-1",
+        "i18n:german.basics.quiz.word-family-044.answer-2",
+        "i18n:german.basics.quiz.word-family-044.answer-3",
+        "i18n:german.basics.quiz.word-family-044.answer-4"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-045.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-045.answer-1",
+        "i18n:german.basics.quiz.word-family-045.answer-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-046.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-046.answer-1",
+        "i18n:german.basics.quiz.word-family-046.answer-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-047.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-047.answer-1",
+        "i18n:german.basics.quiz.word-family-047.answer-2"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-048.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-048.answer-1",
+        "i18n:german.basics.quiz.word-family-048.answer-2"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-049.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-049.answer-1",
+        "i18n:german.basics.quiz.word-family-049.answer-2"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-050.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-050.answer-1",
+        "i18n:german.basics.quiz.word-family-050.answer-2"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-051.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-051.answer-1",
+        "i18n:german.basics.quiz.word-family-051.answer-2"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-052.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-052.answer-1",
+        "i18n:german.basics.quiz.word-family-052.answer-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-053.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-053.answer-1",
+        "i18n:german.basics.quiz.word-family-053.answer-2"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-054.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-054.answer-1",
+        "i18n:german.basics.quiz.word-family-054.answer-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "question": "i18n:german.basics.quiz.word-family-055.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-055.answer-1",
+        "i18n:german.basics.quiz.word-family-055.answer-2"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-056.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-056.answer-1",
+        "i18n:german.basics.quiz.word-family-056.answer-2"
+      ]
+    },
+    {
+      "level": "medium",
+      "question": "i18n:german.basics.quiz.word-family-057.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-057.answer-1",
+        "i18n:german.basics.quiz.word-family-057.answer-2"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-058.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-058.answer-1",
+        "i18n:german.basics.quiz.word-family-058.answer-2"
+      ]
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-059.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-059.answer-1",
+        "i18n:german.basics.quiz.word-family-059.answer-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-060.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-060.answer-1",
+        "i18n:german.basics.quiz.word-family-060.answer-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-061.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-061.answer-1",
+        "i18n:german.basics.quiz.word-family-061.answer-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-062.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-062.answer-1",
+        "i18n:german.basics.quiz.word-family-062.answer-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-063.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-063.answer-1",
+        "i18n:german.basics.quiz.word-family-063.answer-2"
+      ],
+      "a": 1,
+      "fixed": true
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-064.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-064.answer-1",
+        "i18n:german.basics.quiz.word-family-064.answer-2"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-065.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-065.answer-1",
+        "i18n:german.basics.quiz.word-family-065.answer-2"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-066.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-066.answer-1",
+        "i18n:german.basics.quiz.word-family-066.answer-2"
+      ],
+      "a": 0,
+      "fixed": true
+    },
+    {
+      "level": "hard",
+      "question": "i18n:german.basics.quiz.word-family-067.question",
+      "options": [
+        "i18n:german.basics.quiz.word-family-067.answer-1",
+        "i18n:german.basics.quiz.word-family-067.answer-2"
+      ],
+      "a": 0,
+      "fixed": true
+    }
+  ]
+}

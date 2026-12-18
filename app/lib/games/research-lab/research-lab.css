@@ -1,0 +1,83 @@
+/* Game „Research lab": stage of the experiments, question row with the mascot's speech bubble.
+   Game package: loads itself (research-lab.js). Shared parts (window, HUD, screens, round buttons) in css/engine/games.css
+   and lib/games/games.css. The experiments are drawn by research-lab-experiments.js (colours there as a palette). */
+
+.game-research-lab { --lab-wall: #f6f1e8; }   /* background of the stage, in case a drawing does not fill it completely */
+
+/* Game in the fill: the stage at the top, the question row below. The stage gets the height the question row
+   leaves; the width follows from the aspect ratio 2 : 1 (drawings 600 × 300), centred. So it fits into every
+   window without being cut off or distorted. */
+.lab-play { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+
+.lab-scene {
+  position: relative; overflow: hidden;
+  height: 100%; aspect-ratio: 2 / 1; max-width: 100%; justify-self: center;
+  border: 1px solid var(--border-strong); border-radius: var(--r-lg);
+  box-shadow: var(--shadow-inset); background: var(--lab-wall);
+}
+.lab-scene svg { display: block; width: 100%; height: 100%; }
+
+/* Question row: question and answers centred below the stage, the mascot (its speech bubble explains) at the bottom left */
+.lab-ask { position: relative; }
+.lab-ask__mascot {
+  position: absolute; left: 0; bottom: 0; width: 120px; height: 120px; z-index: 4;
+  --mascot-tip-size: 120px; --hamster-tip-size: 120px;
+}
+.lab-question {
+  margin: var(--sp-5) auto var(--sp-4); max-width: 640px; text-align: center;
+  font-size: var(--fs-lg); font-weight: 700; color: var(--text-strong);
+}
+.lab-question b { color: var(--accent-text); }
+
+/* Speech bubble: wider, heading visible and coloured (all mascots: <figure>-tip__…) */
+.lab-ask [class*="-tip__bubble"] { max-width: 340px; font-size: var(--fs-md); }
+.lab-ask [class*="-tip__title"] {
+  clip: auto; white-space: normal; font-weight: 800; font-size: var(--fs-md); margin-bottom: .3rem;
+}
+.lab-ask.is-right [class*="-tip__title"] { color: var(--success-text); }
+.lab-ask.is-wrong [class*="-tip__title"] { color: var(--danger-text); }
+
+/* Answers in one row */
+.lab-ask .game-answers { flex-wrap: nowrap; }
+.lab-ask .game-answer { padding: var(--sp-2) var(--sp-3); white-space: nowrap; }
+
+/* Answers: locked after the tap, the others pale until the result */
+.lab-ask .game-answer:disabled { cursor: default; transform: none; box-shadow: none; }
+.lab-ask .game-answer.lab-dim { opacity: .45; }
+.lab-ask .game-answer.game-answer--right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
+.lab-ask .game-answer.game-answer--wrong { background: var(--danger); border-color: var(--danger); color: var(--on-accent); }
+
+/* One point more */
+.lab-pop { display: inline-block; animation: lab-pop .45s ease; }
+@keyframes lab-pop { 50% { transform: scale(1.4); color: var(--success-text); } }
+
+.lab-screen { padding: var(--sp-4) var(--sp-2); }
+/* Result with tricky experiments (up to 10 chips): chips over the whole width, mascot smaller
+   (like the result with a note) – so everything fits into the fixed window */
+.lab-screen .game-chips { max-width: none; }
+.lab-screen:has(.game-chips) .game-mascot { --mascot-size: 96px; min-height: 96px; }
+.lab-screen:has(.game-chips) .game-mascot > * { margin-top: 0; }   /* the mascot frame brings its own space at the top */
+
+/* Phone (game as a view, css/engine/games.css): stage over the whole width, question and answers below each other.
+   The mascot sits in the bottom right corner like everywhere (.game-mascot-corner); its speech bubble opens above it
+   and may cover something for a moment. */
+@media (max-width: 600px) {
+  .lab-ask .game-answers { flex-wrap: wrap; }
+  .overlay--view .lab-play { position: relative; display: flex; flex-direction: column; }
+  .overlay--view .lab-scene { flex: none; width: 100%; height: auto; }
+  .overlay--view .lab-question { margin: var(--sp-3) 0 var(--sp-2); font-size: 1.05rem; line-height: 1.4; text-align: left; }
+  .overlay--view .lab-ask { --lab-figure: 76px; position: static; }
+  .overlay--view .lab-ask .game-answers { display: grid; grid-template-columns: minmax(0, 1fr); gap: 7px; }
+  .overlay--view .lab-ask .game-answer { min-height: 44px; padding-block: 6px; white-space: normal; }
+  .overlay--view .lab-ask__mascot {
+    left: auto; right: 6px; bottom: 0; width: var(--lab-figure); height: var(--lab-figure);
+    --mascot-tip-size: var(--lab-figure); --hamster-tip-size: var(--lab-figure);
+  }
+  .overlay--view .lab-ask__mascot > [class*="-tip--inline"] { position: absolute; inset: 0; width: auto; height: auto; margin: 0; transform: none; }
+  .overlay--view .lab-ask__mascot [class*="-tip__figure"] { position: absolute; left: 0; top: auto; bottom: 0; width: var(--lab-figure); height: var(--lab-figure); }
+  .overlay--view .lab-ask [class*="-tip__bubble"] { width: max-content; padding: 10px 12px; font-size: 0.92rem; }
+  .overlay--view .lab-ask [class*="-tip__title"] { margin-bottom: 0.15rem; font-size: 0.95rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lab-pop { animation: none; }
+}

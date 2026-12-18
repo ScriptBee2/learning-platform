@@ -1,0 +1,32 @@
+<!-- Explanation player (design/player.md, design/steps.md): title bar, stage | text card. -->
+<template id="explainer">
+  <div class="dialog expl-dialog" role="dialog" aria-modal="true">
+    <header class="expl-dialog__head">
+      <div class="expl-dialog__title">
+        <h2 class="expl-dialog__title"></h2>
+        <span class="muted"></span>
+      </div>
+    </header>
+    <div class="expl">
+      <div class="expl-stage">
+        <svg viewBox="0 0 600 340" role="img" data-i18n-attr="aria-label:explainer.stage"></svg>
+      </div>
+      <div class="expl-card">
+        <div class="expl-card__head">
+          <div class="expl-narrator" aria-hidden="true"></div>
+          <div>
+            <span class="eyebrow expl-card__step"></span>
+            <h3 class="expl-card__title"></h3>
+          </div>
+        </div>
+        <div class="expl-steps"></div>
+        <div class="expl-nav">
+          <button class="btn expl-back" type="button"></button>
+          <div class="expl-dots" aria-hidden="true"></div>
+          <button class="btn expl-replay" type="button" data-i18n-attr="aria-label:explainer.replay">↻</button>
+          <button class="btn btn--primary expl-next" type="button"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

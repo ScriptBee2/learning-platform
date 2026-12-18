@@ -1,0 +1,105 @@
+<!-- Shared frames of the engines (DESIGN.md, Dateistruktur): sidebar panel, card in the dialog with its
+     explanation button and rows, and the learning window of quiz and exercise with sheet, start screen
+     and question back (design/topic-page.md, design/cards.md, design/base-components.md, design/learning-window.md). -->
+
+<!-- section.panel > h2.panel__title (icon and name set by the page), then the content of the engine -->
+<template id="panel">
+  <section class="panel">
+    <h2 class="panel__title"></h2>
+  </section>
+</template>
+
+<!-- div.dialog.bigcard: coloured title bar with the title text (target of aria-labelledby) and ×, body scrolls -->
+<template id="bigcard">
+  <div class="dialog bigcard" role="dialog" aria-modal="true">
+    <div class="bigcard__title">
+      <span class="bigcard__text"></span>
+    </div>
+    <div class="bigcard__body"></div>
+  </div>
+</template>
+
+<!-- button.btn.sbs-button: play dot, then title and line below -->
+<template id="sbs-button">
+  <button class="btn sbs-button" type="button">
+    <span class="sbs-dot" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M6 3.5v17l15-8.5z"/></svg>
+    </span>
+    <span class="sbs-button__text">
+      <b data-i18n="flashcards.explain"></b>
+      <small data-i18n="flashcards.explain-sub"></small>
+    </span>
+  </button>
+</template>
+
+<!-- li > button.sbs-row: name, then the play dot -->
+<template id="sbs-row">
+  <li>
+    <button class="sbs-row" type="button">
+      <span class="sbs-row__name"></span>
+      <span class="sbs-dot" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M6 3.5v17l15-8.5z"/></svg>
+      </span>
+    </button>
+  </li>
+</template>
+
+<!-- learning window: title bar (phone, during a round), head with dots, × (PC) and „Beenden“ (phone), content.
+     The quiz strip and the exercise counter come from their own files. -->
+<template id="learn-window">
+  <div class="dialog learn-window" role="dialog" aria-modal="true">
+    <div class="learn-title">
+      <h2 class="learn-title__name"></h2>
+      <span class="learn-title__level"></span>
+    </div>
+    <div class="learn-window__head">
+      <div class="learn-dots" aria-hidden="true"></div>
+      <button class="learn-quit head-link" type="button" data-i18n="common.quit"></button>
+    </div>
+    <div class="learn-window__content"></div>
+  </div>
+</template>
+
+<!-- sheet: band, red line, content -->
+<template id="paper">
+  <div class="paper">
+    <span class="paper__band" aria-hidden="true"></span>
+    <span class="paper__line" aria-hidden="true"></span>
+    <div class="paper__content"></div>
+  </div>
+</template>
+
+<!-- start screen: title with icon, module name (PC), topics and levels; no start button -->
+<template id="learn-start">
+  <div class="start">
+    <h2 class="start__title"></h2>
+    <p class="start__sub"></p>
+    <p class="eyebrow start__label" data-i18n="start.topic"></p>
+    <div class="start__topics"></div>
+    <p class="eyebrow start__label" data-i18n="start.level"></p>
+    <div class="start__levels"></div>
+  </div>
+</template>
+
+<!-- one level: three bars (1, 2 or 3 on), name and description -->
+<template id="level-card">
+  <button class="choice level-card" type="button">
+    <span class="level-card__bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="level-card__text">
+      <span class="level-card__name"></span>
+      <span class="level-card__desc"></span>
+    </span>
+  </button>
+</template>
+
+<!-- question back (phone): over the whole screen, directly in body; box at the bottom -->
+<template id="learn-confirm">
+  <div class="learn-confirm">
+    <div class="learn-confirm__box" role="alertdialog" aria-modal="true">
+      <p class="learn-confirm__question"></p>
+      <p class="learn-confirm__text"></p>
+      <button class="learn-button learn-button--main learn-confirm__stay" type="button"></button>
+      <button class="learn-button learn-confirm__quit" type="button" data-i18n="common.quit"></button>
+    </div>
+  </div>
+</template>

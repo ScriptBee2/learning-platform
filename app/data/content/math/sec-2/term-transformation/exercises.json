@@ -1,0 +1,3548 @@
+{
+  "tasks": [
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "10x^2y - 15xy^2",
+      "note": "i18n:math.term-transformation.exercise.factor-out-001.note",
+      "result": "5xy(2x - 3y)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-001.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-001.solution-1.text",
+          "tex": "10x^2y - 15xy^2 = \\mathbf{5} \\cdot 2x^2y - \\mathbf{5} \\cdot 3xy^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-001.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-001.solution-2.text",
+          "tex": "= \\mathbf{5xy} \\cdot 2x - \\mathbf{5xy} \\cdot 3y"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-001.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-001.solution-3.text",
+          "tex": "= 5xy(2x - 3y)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "6x^2y + 9xy^2",
+      "note": "i18n:math.term-transformation.exercise.factor-out-002.note",
+      "result": "3xy(2x + 3y)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-002.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-002.solution-1.text",
+          "tex": "6x^2y + 9xy^2 = \\mathbf{3} \\cdot 2x^2y + \\mathbf{3} \\cdot 3xy^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-002.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-002.solution-2.text",
+          "tex": "= \\mathbf{3xy} \\cdot 2x + \\mathbf{3xy} \\cdot 3y"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-002.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-002.solution-3.text",
+          "tex": "= 3xy(2x + 3y)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "14a^3 - 21a^2",
+      "note": "i18n:math.term-transformation.exercise.factor-out-003.note",
+      "result": "7a^2(2a - 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-003.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-003.solution-1.text",
+          "tex": "14a^3 - 21a^2 = \\mathbf{7} \\cdot 2a^3 - \\mathbf{7} \\cdot 3a^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-003.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-003.solution-2.text",
+          "tex": "= \\mathbf{7a^2} \\cdot 2a - \\mathbf{7a^2} \\cdot 3"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-003.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-003.solution-3.text",
+          "tex": "= 7a^2(2a - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "8m^2n - 12mn",
+      "note": "i18n:math.term-transformation.exercise.factor-out-004.note",
+      "result": "4mn(2m - 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-004.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-004.solution-1.text",
+          "tex": "8m^2n - 12mn = \\mathbf{4} \\cdot 2m^2n - \\mathbf{4} \\cdot 3mn"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-004.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-004.solution-2.text",
+          "tex": "= \\mathbf{4mn} \\cdot 2m - \\mathbf{4mn} \\cdot 3"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-004.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-004.solution-3.text",
+          "tex": "= 4mn(2m - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "20a^2b^2 - 15ab",
+      "note": "i18n:math.term-transformation.exercise.factor-out-005.note",
+      "result": "5ab(4ab - 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-005.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-005.solution-1.text",
+          "tex": "20a^2b^2 - 15ab = \\mathbf{5} \\cdot 4a^2b^2 - \\mathbf{5} \\cdot 3ab"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-005.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-005.solution-2.text",
+          "tex": "= \\mathbf{5ab} \\cdot 4ab - \\mathbf{5ab} \\cdot 3"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-005.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-005.solution-3.text",
+          "tex": "= 5ab(4ab - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "18x^2y - 24xy^2",
+      "note": "i18n:math.term-transformation.exercise.factor-out-006.note",
+      "result": "6xy(3x - 4y)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-006.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-006.solution-1.text",
+          "tex": "18x^2y - 24xy^2 = \\mathbf{6} \\cdot 3x^2y - \\mathbf{6} \\cdot 4xy^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-006.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-006.solution-2.text",
+          "tex": "= \\mathbf{6xy} \\cdot 3x - \\mathbf{6xy} \\cdot 4y"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-006.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-006.solution-3.text",
+          "tex": "= 6xy(3x - 4y)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "12a^2b - 8ab^2",
+      "note": "i18n:math.term-transformation.exercise.factor-out-007.note",
+      "result": "4ab(3a - 2b)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-007.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-007.solution-1.text",
+          "tex": "12a^2b - 8ab^2 = \\mathbf{4} \\cdot 3a^2b - \\mathbf{4} \\cdot 2ab^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-007.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-007.solution-2.text",
+          "tex": "= \\mathbf{4ab} \\cdot 3a - \\mathbf{4ab} \\cdot 2b"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-007.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-007.solution-3.text",
+          "tex": "= 4ab(3a - 2b)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "5(a+3) + a(a+3)",
+      "note": "i18n:math.term-transformation.exercise.factor-out-008.note",
+      "result": "(a+3)(a + 5)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-008.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-008.solution-1.text",
+          "tex": "5(a+3) + a(a+3) = 5 \\cdot \\mathbf{(a+3)} + a \\cdot \\mathbf{(a+3)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-008.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-008.solution-2.text",
+          "tex": "= (a+3)(a + 5)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "2x(y-4) - 3(y-4)",
+      "note": "i18n:math.term-transformation.exercise.factor-out-009.note",
+      "result": "(y-4)(2x - 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-009.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-009.solution-1.text",
+          "tex": "2x(y-4) - 3(y-4) = 2x \\cdot \\mathbf{(y-4)} - 3 \\cdot \\mathbf{(y-4)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-009.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-009.solution-2.text",
+          "tex": "= (y-4)(2x - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "2(x-1) + x(x-1)",
+      "note": "i18n:math.term-transformation.exercise.factor-out-010.note",
+      "result": "(x-1)(x + 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-010.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-010.solution-1.text",
+          "tex": "2(x-1) + x(x-1) = 2 \\cdot \\mathbf{(x-1)} + x \\cdot \\mathbf{(x-1)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-010.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-010.solution-2.text",
+          "tex": "= (x-1)(x + 2)"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "2x^2(3x-1)",
+      "note": "i18n:math.term-transformation.exercise.expand-001.note",
+      "result": "6x^3 - 2x^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-001.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-001.solution-1.text",
+          "tex": "2x^2(3x-1) = 2x^2 \\cdot 3x + 2x^2 \\cdot (-1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-001.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-001.solution-2.text",
+          "tex": "= 6x^3 - 2x^2"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "2a(a^2-3a+1)",
+      "note": "i18n:math.term-transformation.exercise.expand-002.note",
+      "result": "2a^3 - 6a^2 + 2a",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-002.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-002.solution-1.text",
+          "tex": "2a(a^2-3a+1) = 2a \\cdot a^2 + 2a \\cdot (-3a) + 2a \\cdot 1"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-002.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-002.solution-2.text",
+          "tex": "= 2a^3 - 6a^2 + 2a"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "-x(x^2-2x+5)",
+      "note": "i18n:math.term-transformation.exercise.expand-003.note",
+      "result": "-x^3 + 2x^2 - 5x",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-003.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-003.solution-1.text",
+          "tex": "-x(x^2-2x+5) = (-x) \\cdot x^2 + (-x) \\cdot (-2x) + (-x) \\cdot 5"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-003.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-003.solution-2.text",
+          "tex": "= -x^3 + 2x^2 - 5x"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "3x(2x+5)",
+      "note": "i18n:math.term-transformation.exercise.expand-004.note",
+      "result": "6x^2 + 15x",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-004.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-004.solution-1.text",
+          "tex": "3x(2x+5) = 3x \\cdot 2x + 3x \\cdot 5"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-004.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-004.solution-2.text",
+          "tex": "= 6x^2 + 15x"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "-(x^2 - 4x + 1)",
+      "note": "i18n:math.term-transformation.exercise.expand-005.note",
+      "result": "-x^2 + 4x - 1",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-005.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-005.solution-1.text",
+          "tex": "-(x^2 - 4x + 1) = (-1) \\cdot (x^2 - 4x + 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-005.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-005.solution-2.text",
+          "tex": "= -x^2 + 4x - 1"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "-3(2x-4)",
+      "note": "i18n:math.term-transformation.exercise.expand-006.note",
+      "result": "-6x + 12",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-006.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-006.solution-1.text",
+          "tex": "-3(2x-4) = (-3) \\cdot 2x + (-3) \\cdot (-4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-006.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-006.solution-2.text",
+          "tex": "= -6x + 12"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "9a^2 - 4",
+      "note": "i18n:math.term-transformation.exercise.factorize-001.note",
+      "result": "(3a + 2)(3a - 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-001.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-001.solution-1.text",
+          "tex": "9a^2 - 4 = (3a)^2 - 2^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-001.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-001.solution-2.text",
+          "tex": "= (3a + 2)(3a - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "4m^2 - 1",
+      "note": "i18n:math.term-transformation.exercise.factorize-002.note",
+      "result": "(2m + 1)(2m - 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-002.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-002.solution-1.text",
+          "tex": "4m^2 - 1 = (2m)^2 - 1^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-002.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-002.solution-2.text",
+          "tex": "= (2m + 1)(2m - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "49 - a^2",
+      "note": "i18n:math.term-transformation.exercise.factorize-003.note",
+      "result": "(7 + a)(7 - a)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-003.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-003.solution-1.text",
+          "tex": "49 - a^2 = 7^2 - a^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-003.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-003.solution-2.text",
+          "tex": "= (7 + a)(7 - a)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "9a^2 - 6a + 1",
+      "note": "i18n:math.term-transformation.exercise.factorize-004.note",
+      "result": "(3a - 1)^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-004.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-004.solution-1.text",
+          "tex": "9a^2 - 6a + 1 = (3a)^2 - 6a + 1^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-004.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-004.solution-2.text",
+          "tex": "= (3a)^2 - 2 \\cdot 3a \\cdot 1 + 1^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-004.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-004.solution-3.text",
+          "tex": "= (3a - 1)^2"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "16x^2 - 24x + 9",
+      "note": "i18n:math.term-transformation.exercise.factorize-005.note",
+      "result": "(4x - 3)^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-005.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-005.solution-1.text",
+          "tex": "16x^2 - 24x + 9 = (4x)^2 - 24x + 3^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-005.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-005.solution-2.text",
+          "tex": "= (4x)^2 - 2 \\cdot 4x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-005.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-005.solution-3.text",
+          "tex": "= (4x - 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "4x^2 + 12x + 9",
+      "note": "i18n:math.term-transformation.exercise.factorize-006.note",
+      "result": "(2x + 3)^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-006.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-006.solution-1.text",
+          "tex": "4x^2 + 12x + 9 = (2x)^2 + 12x + 3^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-006.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-006.solution-2.text",
+          "tex": "= (2x)^2 + 2 \\cdot 2x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-006.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-006.solution-3.text",
+          "tex": "= (2x + 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "10x^2 + 15x",
+      "note": "i18n:math.term-transformation.exercise.factorize-007.note",
+      "result": "5x(2x + 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-007.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-007.solution-1.text",
+          "tex": "10x^2 + 15x = \\mathbf{5x} \\cdot 2x + \\mathbf{5x} \\cdot 3"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-007.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-007.solution-2.text",
+          "tex": "= 5x(2x + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce",
+      "question": "\\frac{4x + 8}{x + 2}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-001.note",
+      "result": "4",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-001.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-001.solution-1.text",
+          "tex": "\\frac{4x + 8}{x + 2} = \\frac{4 \\cdot x + 4 \\cdot 2}{x + 2} = \\frac{4(x + 2)}{x + 2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-001.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-001.solution-2.text",
+          "tex": "= \\frac{4}{1} = 4"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce",
+      "question": "\\frac{x^2 - 9}{x + 3}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-002.note",
+      "result": "x - 3",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-002.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-002.solution-1.text",
+          "tex": "\\frac{x^2 - 9}{x + 3} = \\frac{x^2 - 3^2}{x + 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-002.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-002.solution-2.text",
+          "tex": "= \\frac{(x + 3)(x - 3)}{x + 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-002.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-002.solution-3.text",
+          "tex": "= \\frac{x - 3}{1} = x - 3"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce",
+      "question": "\\frac{x^2 - 1}{x + 1}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-003.note",
+      "result": "x - 1",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-003.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-003.solution-1.text",
+          "tex": "\\frac{x^2 - 1}{x + 1} = \\frac{x^2 - 1^2}{x + 1}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-003.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-003.solution-2.text",
+          "tex": "= \\frac{(x + 1)(x - 1)}{x + 1}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-003.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-003.solution-3.text",
+          "tex": "= \\frac{x - 1}{1} = x - 1"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce",
+      "question": "\\frac{x^2 + 6x + 9}{x + 3}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-004.note",
+      "result": "x + 3",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-004.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-004.solution-1.text",
+          "tex": "\\frac{x^2 + 6x + 9}{x + 3} = \\frac{x^2 + 6x + 3^2}{x + 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-004.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-004.solution-2.text",
+          "tex": "= \\frac{x^2 + 2 \\cdot x \\cdot 3 + 3^2}{x + 3} = \\frac{(x + 3)^2}{x + 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-004.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-004.solution-3.text",
+          "tex": "= \\frac{(x + 3)(x + 3)}{x + 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-004.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-004.solution-4.text",
+          "tex": "= \\frac{x + 3}{1} = x + 3"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce",
+      "question": "\\frac{x - 3}{x^2 - 9}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-005.note",
+      "result": "\\frac{1}{x + 3}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-005.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-005.solution-1.text",
+          "tex": "\\frac{x - 3}{x^2 - 9} = \\frac{x - 3}{x^2 - 3^2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-005.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-005.solution-2.text",
+          "tex": "= \\frac{x - 3}{(x + 3)(x - 3)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-005.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-005.solution-3.text",
+          "tex": "= \\frac{1 \\cdot (x - 3)}{(x + 3)(x - 3)} = \\frac{1}{x + 3}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.domain",
+      "question": "\\frac{5}{x + 4}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-006.note",
+      "result": "D = \\mathbb{R} \\setminus \\{-4\\}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-006.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-006.solution-1.text",
+          "tex": "x + 4 = 0 \\quad | -4 \\;\\Rightarrow\\; x = -4"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-006.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-006.solution-2.text",
+          "tex": "D = \\mathbb{R} \\setminus \\{-4\\}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce",
+      "question": "\\frac{x + 3}{x}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-007.note",
+      "result": "\\frac{x + 3}{x}\\ \\htmlData{i18n=math.term-transformation.exercise.algebraic-fractions-007.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-007.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-007.solution-1.text",
+          "tex": "\\frac{x + 3}{x} = \\frac{1 \\cdot (x + 3)}{1 \\cdot x}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-007.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-007.solution-2.text",
+          "tex": "= \\frac{x + 3}{x}\\ \\htmlData{i18n=math.term-transformation.exercise.algebraic-fractions-007.solution-2.formula.word-1}{}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{48}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-001.note",
+      "result": "4\\sqrt{3}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-001.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-001.solution-1.text",
+          "tex": "\\sqrt{48} = \\sqrt{\\mathbf{16} \\cdot 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-001.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-001.solution-2.text",
+          "tex": "= \\sqrt{16} \\cdot \\sqrt{3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-001.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-001.solution-3.text",
+          "tex": "= 4\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{75}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-002.note",
+      "result": "5\\sqrt{3}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-002.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-002.solution-1.text",
+          "tex": "\\sqrt{75} = \\sqrt{\\mathbf{25} \\cdot 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-002.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-002.solution-2.text",
+          "tex": "= \\sqrt{25} \\cdot \\sqrt{3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-002.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-002.solution-3.text",
+          "tex": "= 5\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{98}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-003.note",
+      "result": "7\\sqrt{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-003.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-003.solution-1.text",
+          "tex": "\\sqrt{98} = \\sqrt{\\mathbf{49} \\cdot 2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-003.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-003.solution-2.text",
+          "tex": "= \\sqrt{49} \\cdot \\sqrt{2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-003.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-003.solution-3.text",
+          "tex": "= 7\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{27}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-004.note",
+      "result": "3\\sqrt{3}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-004.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-004.solution-1.text",
+          "tex": "\\sqrt{27} = \\sqrt{\\mathbf{9} \\cdot 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-004.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-004.solution-2.text",
+          "tex": "= \\sqrt{9} \\cdot \\sqrt{3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-004.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-004.solution-3.text",
+          "tex": "= 3\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.rationalize",
+      "question": "\\frac{1}{\\sqrt{3}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-005.note",
+      "result": "\\frac{\\sqrt{3}}{3}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-005.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-005.solution-1.text",
+          "tex": "\\frac{1}{\\sqrt{3}} = \\frac{1 \\cdot \\sqrt{3}}{\\sqrt{3} \\cdot \\sqrt{3}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-005.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-005.solution-2.text",
+          "tex": "= \\frac{\\sqrt{3}}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.rationalize",
+      "question": "\\frac{4}{\\sqrt{7}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-006.note",
+      "result": "\\frac{4\\sqrt{7}}{7}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-006.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-006.solution-1.text",
+          "tex": "\\frac{4}{\\sqrt{7}} = \\frac{4 \\cdot \\sqrt{7}}{\\sqrt{7} \\cdot \\sqrt{7}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-006.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-006.solution-2.text",
+          "tex": "= \\frac{4\\sqrt{7}}{7}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{\\frac{3}{4}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-007.note",
+      "result": "\\frac{\\sqrt{3}}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-007.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-007.solution-1.text",
+          "tex": "\\sqrt{\\frac{3}{4}} = \\frac{\\sqrt{3}}{\\sqrt{4}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-007.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-007.solution-2.text",
+          "tex": "= \\frac{\\sqrt{3}}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{\\frac{2}{9}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-008.note",
+      "result": "\\frac{\\sqrt{2}}{3}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-008.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-008.solution-1.text",
+          "tex": "\\sqrt{\\frac{2}{9}} = \\frac{\\sqrt{2}}{\\sqrt{9}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-008.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-008.solution-2.text",
+          "tex": "= \\frac{\\sqrt{2}}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.for-r",
+      "question": "U = 2\\pi r",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-001.note",
+      "result": "r = \\frac{U}{2\\pi}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-001.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-001.solution-1.text",
+          "tex": "U = 2\\pi r \\quad | \\div 2\\pi \\;\\Rightarrow\\; \\frac{U}{2\\pi} = \\frac{2\\pi r}{2\\pi}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-001.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-001.solution-2.text",
+          "tex": "\\frac{U}{2\\pi} = \\frac{2\\pi r}{2\\pi} \\;\\Rightarrow\\; r = \\frac{U}{2\\pi}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.for-a",
+      "question": "A = a \\cdot b",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-002.note",
+      "result": "a = \\frac{A}{b}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-002.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-002.solution-1.text",
+          "tex": "A = a \\cdot b \\quad | \\div b \\;\\Rightarrow\\; \\frac{A}{b} = \\frac{a \\cdot b}{b}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-002.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-002.solution-2.text",
+          "tex": "\\frac{A}{b} = \\frac{a \\cdot b}{b} \\;\\Rightarrow\\; a = \\frac{A}{b}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.for-capital-r",
+      "question": "U = R \\cdot I",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-003.note",
+      "result": "R = \\frac{U}{I}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-003.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-003.solution-1.text",
+          "tex": "U = R \\cdot I \\quad | \\div I \\;\\Rightarrow\\; \\frac{U}{I} = \\frac{R \\cdot I}{I}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-003.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-003.solution-2.text",
+          "tex": "\\frac{U}{I} = \\frac{R \\cdot I}{I} \\;\\Rightarrow\\; R = \\frac{U}{I}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.for-capital-i",
+      "question": "P = U \\cdot I",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-004.note",
+      "result": "I = \\frac{P}{U}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-004.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-004.solution-1.text",
+          "tex": "P = U \\cdot I \\quad | \\div U \\;\\Rightarrow\\; \\frac{P}{U} = \\frac{U \\cdot I}{U}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-004.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-004.solution-2.text",
+          "tex": "\\frac{P}{U} = \\frac{U \\cdot I}{U} \\;\\Rightarrow\\; I = \\frac{P}{U}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "3p = 3xzk",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-005.note",
+      "result": "x = \\frac{p}{zk}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-005.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-005.solution-1.text",
+          "tex": "3p = 3xzk \\quad | \\div 3zk \\;\\Rightarrow\\; \\frac{3p}{3zk} = \\frac{3xzk}{3zk}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-005.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-005.solution-2.text",
+          "tex": "\\frac{3p}{3zk} = \\frac{3xzk}{3zk} \\;\\Rightarrow\\; x = \\frac{3 \\cdot p}{3 \\cdot zk} = \\frac{p}{zk}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "4cx = 2ab",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-006.note",
+      "result": "x = \\frac{ab}{2c}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-006.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-006.solution-1.text",
+          "tex": "4cx = 2ab \\quad | \\div 4c \\;\\Rightarrow\\; \\frac{4cx}{4c} = \\frac{2ab}{4c}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-006.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-006.solution-2.text",
+          "tex": "\\frac{4cx}{4c} = \\frac{2ab}{4c} \\;\\Rightarrow\\; x = \\frac{2 \\cdot ab}{2 \\cdot 2c} = \\frac{ab}{2c}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "easy",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "kmx = p",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-007.note",
+      "result": "x = \\frac{p}{km}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-007.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-007.solution-1.text",
+          "tex": "kmx = p \\quad | \\div km \\;\\Rightarrow\\; \\frac{kmx}{km} = \\frac{p}{km}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-007.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-007.solution-2.text",
+          "tex": "\\frac{kmx}{km} = \\frac{p}{km} \\;\\Rightarrow\\; x = \\frac{p}{km}"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "-2x^2 - 6x",
+      "note": "i18n:math.term-transformation.exercise.factor-out-011.note",
+      "result": "-2x(x + 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-011.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-011.solution-1.text",
+          "tex": "-2x^2 - 6x = (\\mathbf{-2x}) \\cdot x + (\\mathbf{-2x}) \\cdot 3"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-011.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-011.solution-2.text",
+          "tex": "= -2x(x + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "-4a^2 + 8a",
+      "note": "i18n:math.term-transformation.exercise.factor-out-012.note",
+      "result": "-4a(a - 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-012.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-012.solution-1.text",
+          "tex": "-4a^2 + 8a = (\\mathbf{-4a}) \\cdot a + (\\mathbf{-4a}) \\cdot (-2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-012.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-012.solution-2.text",
+          "tex": "= -4a(a - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "-3x^3 + 6x^2",
+      "note": "i18n:math.term-transformation.exercise.factor-out-013.note",
+      "result": "-3x^2(x - 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-013.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-013.solution-1.text",
+          "tex": "-3x^3 + 6x^2 = (\\mathbf{-3x^2}) \\cdot x + (\\mathbf{-3x^2}) \\cdot (-2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-013.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-013.solution-2.text",
+          "tex": "= -3x^2(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "-6xy - 9x",
+      "note": "i18n:math.term-transformation.exercise.factor-out-014.note",
+      "result": "-3x(2y + 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-014.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-014.solution-1.text",
+          "tex": "-6xy - 9x = (\\mathbf{-3x}) \\cdot 2y + (\\mathbf{-3x}) \\cdot 3"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-014.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-014.solution-2.text",
+          "tex": "= -3x(2y + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "8x^4 - 12x^3 + 4x^2",
+      "note": "i18n:math.term-transformation.exercise.factor-out-015.note",
+      "result": "4x^2(2x^2 - 3x + 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-015.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-015.solution-1.text",
+          "tex": "8x^4 - 12x^3 + 4x^2 = \\mathbf{4} \\cdot 2x^4 - \\mathbf{4} \\cdot 3x^3 + \\mathbf{4} \\cdot x^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-015.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-015.solution-2.text",
+          "tex": "= \\mathbf{4x^2} \\cdot 2x^2 - \\mathbf{4x^2} \\cdot 3x + \\mathbf{4x^2} \\cdot 1"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-015.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-015.solution-3.text",
+          "tex": "= 4x^2(2x^2 - 3x + 1)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "10a^3 - 25a^2 + 15a",
+      "note": "i18n:math.term-transformation.exercise.factor-out-016.note",
+      "result": "5a(2a^2 - 5a + 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-016.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-016.solution-1.text",
+          "tex": "10a^3 - 25a^2 + 15a = \\mathbf{5} \\cdot 2a^3 - \\mathbf{5} \\cdot 5a^2 + \\mathbf{5} \\cdot 3a"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-016.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-016.solution-2.text",
+          "tex": "= \\mathbf{5a} \\cdot 2a^2 - \\mathbf{5a} \\cdot 5a + \\mathbf{5a} \\cdot 3"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-016.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-016.solution-3.text",
+          "tex": "= 5a(2a^2 - 5a + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "12x^3y - 18x^2y^2 + 6x^2y",
+      "note": "i18n:math.term-transformation.exercise.factor-out-017.note",
+      "result": "6x^2y(2x - 3y + 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-017.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-017.solution-1.text",
+          "tex": "12x^3y - 18x^2y^2 + 6x^2y = \\mathbf{6} \\cdot 2x^3y - \\mathbf{6} \\cdot 3x^2y^2 + \\mathbf{6} \\cdot x^2y"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-017.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-017.solution-2.text",
+          "tex": "= \\mathbf{6x^2y} \\cdot 2x - \\mathbf{6x^2y} \\cdot 3y + \\mathbf{6x^2y} \\cdot 1"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-017.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-017.solution-3.text",
+          "tex": "= 6x^2y(2x - 3y + 1)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "7x(2a+b) - (2a+b)",
+      "note": "i18n:math.term-transformation.exercise.factor-out-018.note",
+      "result": "(2a+b)(7x - 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-018.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-018.solution-1.text",
+          "tex": "7x(2a+b) - (2a+b) = 7x \\cdot \\mathbf{(2a+b)} - 1 \\cdot \\mathbf{(2a+b)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-018.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-018.solution-2.text",
+          "tex": "= (2a+b)(7x - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(x+2)(x-5)",
+      "note": "i18n:math.term-transformation.exercise.expand-007.note",
+      "result": "x^2 - 3x - 10",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-007.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-007.solution-1.text",
+          "tex": "(x+2)(x-5) = x \\cdot x + x \\cdot (-5) + 2 \\cdot x + 2 \\cdot (-5)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-007.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-007.solution-2.text",
+          "tex": "= x^2 - 5x + 2x - 10"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-007.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-007.solution-3.text",
+          "tex": "= x^2 - 3x - 10"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(2x+1)(x-3)",
+      "note": "i18n:math.term-transformation.exercise.expand-008.note",
+      "result": "2x^2 - 5x - 3",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-008.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-008.solution-1.text",
+          "tex": "(2x+1)(x-3) = 2x \\cdot x + 2x \\cdot (-3) + 1 \\cdot x + 1 \\cdot (-3)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-008.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-008.solution-2.text",
+          "tex": "= 2x^2 - 6x + x - 3"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-008.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-008.solution-3.text",
+          "tex": "= 2x^2 - 5x - 3"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(x-4)(x-2)",
+      "note": "i18n:math.term-transformation.exercise.expand-009.note",
+      "result": "x^2 - 6x + 8",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-009.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-009.solution-1.text",
+          "tex": "(x-4)(x-2) = x \\cdot x + x \\cdot (-2) + (-4) \\cdot x + (-4) \\cdot (-2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-009.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-009.solution-2.text",
+          "tex": "= x^2 - 2x - 4x + 8"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-009.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-009.solution-3.text",
+          "tex": "= x^2 - 6x + 8"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(5a-1)^2",
+      "note": "i18n:math.term-transformation.exercise.expand-010.note",
+      "result": "25a^2 - 10a + 1",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-010.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-010.solution-1.text",
+          "tex": "(5a-1)^2 = (5a)^2 - 2 \\cdot 5a \\cdot 1 + 1^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-010.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-010.solution-2.text",
+          "tex": "= 25a^2 - 10a + 1"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(4x+5)(4x-5)",
+      "note": "i18n:math.term-transformation.exercise.expand-011.note",
+      "result": "16x^2 - 25",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-011.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-011.solution-1.text",
+          "tex": "(4x+5)(4x-5) = (4x)^2 - 5^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-011.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-011.solution-2.text",
+          "tex": "= 16x^2 - 25"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(2a+3b)^2",
+      "note": "i18n:math.term-transformation.exercise.expand-012.note",
+      "result": "4a^2 + 12ab + 9b^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-012.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-012.solution-1.text",
+          "tex": "(2a+3b)^2 = (2a)^2 + 2 \\cdot 2a \\cdot 3b + (3b)^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-012.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-012.solution-2.text",
+          "tex": "= 4a^2 + 12ab + 9b^2"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(3x-2y)^2",
+      "note": "i18n:math.term-transformation.exercise.expand-013.note",
+      "result": "9x^2 - 12xy + 4y^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-013.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-013.solution-1.text",
+          "tex": "(3x-2y)^2 = (3x)^2 - 2 \\cdot 3x \\cdot 2y + (2y)^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-013.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-013.solution-2.text",
+          "tex": "= 9x^2 - 12xy + 4y^2"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(2x+7)^2",
+      "note": "i18n:math.term-transformation.exercise.expand-014.note",
+      "result": "4x^2 + 28x + 49",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-014.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-014.solution-1.text",
+          "tex": "(2x+7)^2 = (2x)^2 + 2 \\cdot 2x \\cdot 7 + 7^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-014.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-014.solution-2.text",
+          "tex": "= 4x^2 + 28x + 49"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "2x^3 - 8x",
+      "note": "i18n:math.term-transformation.exercise.factorize-008.note",
+      "result": "2x(x + 2)(x - 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-008.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-008.solution-1.text",
+          "tex": "2x^3 - 8x = 2x(x^2 - 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-008.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-008.solution-2.text",
+          "tex": "= 2x(x^2 - 2^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-008.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-008.solution-3.text",
+          "tex": "= 2x(x + 2)(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "a^3 - a",
+      "note": "i18n:math.term-transformation.exercise.factorize-009.note",
+      "result": "a(a + 1)(a - 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-009.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-009.solution-1.text",
+          "tex": "a^3 - a = a(a^2 - 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-009.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-009.solution-2.text",
+          "tex": "= a(a^2 - 1^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-009.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-009.solution-3.text",
+          "tex": "= a(a + 1)(a - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "3x^2 - 12x + 12",
+      "note": "i18n:math.term-transformation.exercise.factorize-010.note",
+      "result": "3(x - 2)^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-010.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-010.solution-1.text",
+          "tex": "3x^2 - 12x + 12 = 3(x^2 - 4x + 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-010.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-010.solution-2.text",
+          "tex": "= 3(x^2 - 4x + 2^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-010.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-010.solution-3.text",
+          "tex": "= 3\\left(x^2 - 2 \\cdot x \\cdot 2 + 2^2\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-010.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-010.solution-4.text",
+          "tex": "= 3(x - 2)^2"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "2a^2 - 18",
+      "note": "i18n:math.term-transformation.exercise.factorize-011.note",
+      "result": "2(a + 3)(a - 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-011.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-011.solution-1.text",
+          "tex": "2a^2 - 18 = 2(a^2 - 9)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-011.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-011.solution-2.text",
+          "tex": "= 2(a^2 - 3^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-011.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-011.solution-3.text",
+          "tex": "= 2(a + 3)(a - 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "8x^3 + 8x^2 + 2x",
+      "note": "i18n:math.term-transformation.exercise.factorize-012.note",
+      "result": "2x(2x + 1)^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-012.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-012.solution-1.text",
+          "tex": "8x^3 + 8x^2 + 2x = 2x(4x^2 + 4x + 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-012.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-012.solution-2.text",
+          "tex": "= 2x\\left((2x)^2 + 4x + 1^2\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-012.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-012.solution-3.text",
+          "tex": "= 2x\\left((2x)^2 + 2 \\cdot 2x \\cdot 1 + 1^2\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-012.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-012.solution-4.text",
+          "tex": "= 2x(2x + 1)^2"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "5x^2 + 20",
+      "note": "i18n:math.term-transformation.exercise.factorize-013.note",
+      "result": "5(x^2 + 4)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-013.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-013.solution-1.text",
+          "tex": "5x^2 + 20 = 5(x^2 + 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-013.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-013.solution-2.text",
+          "tex": "= 5(x^2 + 4)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "4m^4 - 1",
+      "note": "i18n:math.term-transformation.exercise.factorize-014.note",
+      "result": "(2m^2 + 1)(2m^2 - 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-014.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-014.solution-1.text",
+          "tex": "4m^4 - 1 = (2m^2)^2 - 1^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-014.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-014.solution-2.text",
+          "tex": "= (2m^2 + 1)(2m^2 - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "12a^3b - 3ab^3",
+      "note": "i18n:math.term-transformation.exercise.factorize-015.note",
+      "result": "3ab(2a + b)(2a - b)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-015.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-015.solution-1.text",
+          "tex": "12a^3b - 3ab^3 = \\mathbf{3ab} \\cdot 4a^2 - \\mathbf{3ab} \\cdot b^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-015.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-015.solution-2.text",
+          "tex": "= 3ab(4a^2 - b^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-015.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-015.solution-3.text",
+          "tex": "= 3ab\\left((2a)^2 - b^2\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-015.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-015.solution-4.text",
+          "tex": "= 3ab(2a + b)(2a - b)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "x^3 - 6x^2 + 9x",
+      "note": "i18n:math.term-transformation.exercise.factorize-016.note",
+      "result": "x(x - 3)^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-016.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-016.solution-1.text",
+          "tex": "x^3 - 6x^2 + 9x = x(x^2 - 6x + 9)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-016.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-016.solution-2.text",
+          "tex": "= x(x^2 - 6x + 3^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-016.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-016.solution-3.text",
+          "tex": "= x\\left(x^2 - 2 \\cdot x \\cdot 3 + 3^2\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-016.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-016.solution-4.text",
+          "tex": "= x(x - 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "50x^3 - 2x",
+      "note": "i18n:math.term-transformation.exercise.factorize-017.note",
+      "result": "2x(5x + 1)(5x - 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-017.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-017.solution-1.text",
+          "tex": "50x^3 - 2x = 2x(25x^2 - 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-017.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-017.solution-2.text",
+          "tex": "= 2x\\left((5x)^2 - 1^2\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-017.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-017.solution-3.text",
+          "tex": "= 2x(5x + 1)(5x - 1)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "\\tfrac{1}{4}x^2 - x + 1",
+      "note": "i18n:math.term-transformation.exercise.factorize-018.note",
+      "result": "\\left(\\tfrac{1}{2}x - 1\\right)^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-018.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-018.solution-1.text",
+          "tex": "\\tfrac{1}{4}x^2 - x + 1 = \\left(\\tfrac{1}{2}x\\right)^2 - x + 1^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-018.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-018.solution-2.text",
+          "tex": "= \\left(\\tfrac{1}{2}x\\right)^2 - 2 \\cdot \\tfrac{1}{2}x \\cdot 1 + 1^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-018.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-018.solution-3.text",
+          "tex": "= \\left(\\tfrac{1}{2}x - 1\\right)^2"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^2 - 4}{x^2 - 2x}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-008.note",
+      "result": "\\frac{x + 2}{x}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-008.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-008.solution-1.text",
+          "tex": "\\frac{x^2 - 4}{x^2 - 2x} = \\frac{x^2 - 2^2}{x^2 - 2x} = \\frac{(x + 2)(x - 2)}{x^2 - 2x}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-008.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-008.solution-2.text",
+          "tex": "= \\frac{(x + 2)(x - 2)}{x \\cdot x - x \\cdot 2} = \\frac{(x + 2)(x - 2)}{x(x - 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-008.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-008.solution-3.text",
+          "tex": "= \\frac{x + 2}{x}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^2 - 9}{x^2 + 3x}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-009.note",
+      "result": "\\frac{x - 3}{x}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-009.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-009.solution-1.text",
+          "tex": "\\frac{x^2 - 9}{x^2 + 3x} = \\frac{x^2 - 3^2}{x^2 + 3x} = \\frac{(x + 3)(x - 3)}{x^2 + 3x}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-009.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-009.solution-2.text",
+          "tex": "= \\frac{(x + 3)(x - 3)}{x \\cdot x + x \\cdot 3} = \\frac{(x + 3)(x - 3)}{x(x + 3)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-009.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-009.solution-3.text",
+          "tex": "= \\frac{x - 3}{x}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^2 - 25}{x^2 - 5x}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-010.note",
+      "result": "\\frac{x + 5}{x}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-010.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-010.solution-1.text",
+          "tex": "\\frac{x^2 - 25}{x^2 - 5x} = \\frac{x^2 - 5^2}{x^2 - 5x} = \\frac{(x + 5)(x - 5)}{x^2 - 5x}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-010.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-010.solution-2.text",
+          "tex": "= \\frac{(x + 5)(x - 5)}{x \\cdot x - x \\cdot 5} = \\frac{(x + 5)(x - 5)}{x(x - 5)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-010.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-010.solution-3.text",
+          "tex": "= \\frac{x + 5}{x}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^2 + 4x + 4}{x^2 - 4}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-011.note",
+      "result": "\\frac{x + 2}{x - 2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-1.text",
+          "tex": "\\frac{x^2 + 4x + 4}{x^2 - 4} = \\frac{x^2 + 4x + 2^2}{x^2 - 4}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-2.text",
+          "tex": "= \\frac{x^2 + 2 \\cdot x \\cdot 2 + 2^2}{x^2 - 4} = \\frac{(x + 2)^2}{x^2 - 4}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-3.text",
+          "tex": "= \\frac{(x + 2)^2}{x^2 - 2^2} = \\frac{(x + 2)^2}{(x + 2)(x - 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-4.text",
+          "tex": "= \\frac{(x + 2)(x + 2)}{(x + 2)(x - 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-011.solution-5.text",
+          "tex": "= \\frac{x + 2}{x - 2}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x - 3}{3 - x}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-012.note",
+      "result": "-1",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-012.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-012.solution-1.text",
+          "tex": "\\frac{x - 3}{3 - x} = \\frac{x - 3}{-x + 3}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-012.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-012.solution-2.text",
+          "tex": "= \\frac{1 \\cdot (x - 3)}{-1 \\cdot (x - 3)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-012.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-012.solution-3.text",
+          "tex": "= \\frac{1}{-1} = -1"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^2 - 4}{x^2 - 4x + 4}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-013.note",
+      "result": "\\frac{x + 2}{x - 2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-013.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-013.solution-1.text",
+          "tex": "\\frac{x^2 - 4}{x^2 - 4x + 4} = \\frac{x^2 - 2^2}{x^2 - 4x + 4} = \\frac{(x + 2)(x - 2)}{x^2 - 4x + 4}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-013.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-013.solution-2.text",
+          "tex": "= \\frac{(x + 2)(x - 2)}{x^2 - 2 \\cdot x \\cdot 2 + 2^2} = \\frac{(x + 2)(x - 2)}{(x - 2)^2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-013.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-013.solution-3.text",
+          "tex": "= \\frac{(x + 2)(x - 2)}{(x - 2)(x - 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-013.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-013.solution-4.text",
+          "tex": "= \\frac{x + 2}{x - 2}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.domain",
+      "question": "\\frac{x + 1}{x^2 - 16}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-014.note",
+      "result": "D = \\mathbb{R} \\setminus \\{-4,\\ 4\\}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-014.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-014.solution-1.text",
+          "tex": "x^2 - 16 = x^2 - 4^2 = (x + 4)(x - 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-014.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-014.solution-2.text",
+          "tex": "(x + 4)(x - 4) = 0 \\;\\Rightarrow\\; x = -4 \\quad \\htmlData{i18n=math.term-transformation.exercise.algebraic-fractions-014.solution-2.formula.word-1}{} \\quad x = 4"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-014.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-014.solution-3.text",
+          "tex": "D = \\mathbb{R} \\setminus \\{-4,\\ 4\\}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce",
+      "question": "\\frac{x^2 + 9}{x + 3}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-015.note",
+      "result": "\\frac{x^2 + 9}{x + 3}\\ \\htmlData{i18n=math.term-transformation.exercise.algebraic-fractions-015.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-015.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-015.solution-1.text",
+          "tex": "\\frac{x^2 + 9}{x + 3} = \\frac{1 \\cdot (x^2 + 9)}{1 \\cdot (x + 3)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-015.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-015.solution-2.text",
+          "tex": "= \\frac{x^2 + 9}{x + 3}\\ \\htmlData{i18n=math.term-transformation.exercise.algebraic-fractions-015.solution-2.formula.word-1}{}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "x^{p+2} + x^p",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-016.note",
+      "result": "x^p(x^2 + 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-016.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-016.solution-1.text",
+          "tex": "x^{p+2} + x^p = x^p \\cdot x^2 + x^p"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-016.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-016.solution-2.text",
+          "tex": "= x^p \\cdot x^2 + x^p \\cdot 1 = x^p(x^2 + 1)"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "3^{n+1} + 3^n",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-017.note",
+      "result": "4 \\cdot 3^n",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-017.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-017.solution-1.text",
+          "tex": "3^{n+1} + 3^n = 3^n \\cdot 3 + 3^n"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-017.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-017.solution-2.text",
+          "tex": "= 3^n \\cdot 3 + 3^n \\cdot 1 = 3^n(3 + 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-017.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-017.solution-3.text",
+          "tex": "= 3^n \\cdot 4"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-017.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-017.solution-4.text",
+          "tex": "= 4 \\cdot 3^n"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^3 - x}{x^2 - 1}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-018.note",
+      "result": "x",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-018.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-018.solution-1.text",
+          "tex": "\\frac{x^3 - x}{x^2 - 1} = \\frac{x \\cdot x^2 - x \\cdot 1}{x^2 - 1} = \\frac{x(x^2 - 1)}{x^2 - 1}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-018.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-018.solution-2.text",
+          "tex": "= \\frac{x}{1} = x"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.rationalize",
+      "question": "\\frac{6}{\\sqrt{2}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-009.note",
+      "result": "3\\sqrt{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-009.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-009.solution-1.text",
+          "tex": "\\frac{6}{\\sqrt{2}} = \\frac{6 \\cdot \\sqrt{2}}{\\sqrt{2} \\cdot \\sqrt{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-009.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-009.solution-2.text",
+          "tex": "= \\frac{6\\sqrt{2}}{2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-009.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-009.solution-3.text",
+          "tex": "= 3\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{12a^{2}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-010.note",
+      "result": "2a\\sqrt{3}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-010.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-010.solution-1.text",
+          "tex": "\\sqrt{12a^{2}} = \\sqrt{\\mathbf{4} \\cdot 3 \\cdot a^{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-010.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-010.solution-2.text",
+          "tex": "= \\sqrt{4} \\cdot \\sqrt{3} \\cdot \\sqrt{a^{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-010.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-010.solution-3.text",
+          "tex": "= 2 \\cdot \\sqrt{3} \\cdot a"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-010.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-010.solution-4.text",
+          "tex": "= 2a\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{32y^{2}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-011.note",
+      "result": "4y\\sqrt{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-011.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-011.solution-1.text",
+          "tex": "\\sqrt{32y^{2}} = \\sqrt{\\mathbf{16} \\cdot 2 \\cdot y^{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-011.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-011.solution-2.text",
+          "tex": "= \\sqrt{16} \\cdot \\sqrt{2} \\cdot \\sqrt{y^{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-011.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-011.solution-3.text",
+          "tex": "= 4 \\cdot \\sqrt{2} \\cdot y"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-011.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-011.solution-4.text",
+          "tex": "= 4y\\sqrt{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{x^{5}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-012.note",
+      "result": "x^{2}\\sqrt{x}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-012.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-012.solution-1.text",
+          "tex": "\\sqrt{x^{5}} = \\sqrt{x^{4} \\cdot x}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-012.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-012.solution-2.text",
+          "tex": "= \\sqrt{x^{4}} \\cdot \\sqrt{x}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-012.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-012.solution-3.text",
+          "tex": "= x^{2}\\sqrt{x}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{x^{3}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-013.note",
+      "result": "x\\sqrt{x}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-013.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-013.solution-1.text",
+          "tex": "\\sqrt{x^{3}} = \\sqrt{x^{2} \\cdot x}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-013.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-013.solution-2.text",
+          "tex": "= \\sqrt{x^{2}} \\cdot \\sqrt{x}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-013.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-013.solution-3.text",
+          "tex": "= x\\sqrt{x}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{75p^{12}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-014.note",
+      "result": "5p^{6}\\sqrt{3}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-014.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-014.solution-1.text",
+          "tex": "\\sqrt{75p^{12}} = \\sqrt{\\mathbf{25} \\cdot 3 \\cdot p^{12}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-014.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-014.solution-2.text",
+          "tex": "= \\sqrt{25} \\cdot \\sqrt{3} \\cdot \\sqrt{p^{12}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-014.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-014.solution-3.text",
+          "tex": "= 5 \\cdot \\sqrt{3} \\cdot p^{6}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-014.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-014.solution-4.text",
+          "tex": "= 5p^{6}\\sqrt{3}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{a^{5}b^{2}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-015.note",
+      "result": "a^{2}b\\sqrt{a}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-015.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-015.solution-1.text",
+          "tex": "\\sqrt{a^{5}b^{2}} = \\sqrt{a^{4} \\cdot a \\cdot b^{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-015.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-015.solution-2.text",
+          "tex": "= \\sqrt{a^{4}} \\cdot \\sqrt{a} \\cdot \\sqrt{b^{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-015.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-015.solution-3.text",
+          "tex": "= a^{2} \\cdot \\sqrt{a} \\cdot b"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-015.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-015.solution-4.text",
+          "tex": "= a^{2}b\\sqrt{a}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.rationalize",
+      "question": "\\frac{5}{\\sqrt{5}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-016.note",
+      "result": "\\sqrt{5}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-016.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-016.solution-1.text",
+          "tex": "\\frac{5}{\\sqrt{5}} = \\frac{5 \\cdot \\sqrt{5}}{\\sqrt{5} \\cdot \\sqrt{5}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-016.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-016.solution-2.text",
+          "tex": "= \\frac{5\\sqrt{5}}{5}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-016.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-016.solution-3.text",
+          "tex": "= \\sqrt{5}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt[3]{16}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-017.note",
+      "result": "2\\sqrt[3]{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-017.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-017.solution-1.text",
+          "tex": "\\sqrt[3]{16} = \\sqrt[3]{\\mathbf{8} \\cdot 2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-017.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-017.solution-2.text",
+          "tex": "= \\sqrt[3]{8} \\cdot \\sqrt[3]{2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-017.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-017.solution-3.text",
+          "tex": "= 2\\sqrt[3]{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt[3]{54}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-018.note",
+      "result": "3\\sqrt[3]{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-018.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-018.solution-1.text",
+          "tex": "\\sqrt[3]{54} = \\sqrt[3]{\\mathbf{27} \\cdot 2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-018.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-018.solution-2.text",
+          "tex": "= \\sqrt[3]{27} \\cdot \\sqrt[3]{2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-018.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-018.solution-3.text",
+          "tex": "= 3\\sqrt[3]{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{a + b}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-019.note",
+      "result": "\\sqrt{a + b} \\quad \\htmlData{i18n=math.term-transformation.exercise.simplify-roots-019.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-019.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-019.solution-1.text",
+          "tex": "\\sqrt{a + b}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-019.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-019.solution-2.text"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-019.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-019.solution-3.text",
+          "tex": "= \\sqrt{a + b} \\quad \\htmlData{i18n=math.term-transformation.exercise.simplify-roots-019.solution-3.formula.word-1}{}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "y = \\frac{a+1}{x}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-008.note",
+      "result": "x = \\frac{a + 1}{y}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-008.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-008.solution-1.text",
+          "tex": "y = \\frac{a + 1}{x} \\quad | \\cdot x \\;\\Rightarrow\\; y \\cdot x = a + 1"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-008.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-008.solution-2.text",
+          "tex": "y \\cdot x = a + 1 \\quad | \\div y \\;\\Rightarrow\\; x = \\frac{a + 1}{y}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "V = \\frac{m}{x}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-009.note",
+      "result": "x = \\frac{m}{V}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-009.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-009.solution-1.text",
+          "tex": "V = \\frac{m}{x} \\quad | \\cdot x \\;\\Rightarrow\\; V \\cdot x = m"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-009.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-009.solution-2.text",
+          "tex": "V \\cdot x = m \\quad | \\div V \\;\\Rightarrow\\; x = \\frac{m}{V}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "g = \\frac{b-2}{x}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-010.note",
+      "result": "x = \\frac{b - 2}{g}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-010.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-010.solution-1.text",
+          "tex": "g = \\frac{b - 2}{x} \\quad | \\cdot x \\;\\Rightarrow\\; g \\cdot x = b - 2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-010.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-010.solution-2.text",
+          "tex": "g \\cdot x = b - 2 \\quad | \\div g \\;\\Rightarrow\\; x = \\frac{b - 2}{g}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "p = 3x - kx",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-011.note",
+      "result": "x = \\frac{p}{3 - k}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-011.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-011.solution-1.text",
+          "tex": "p = 3x - kx \\;\\Rightarrow\\; p = x(3 - k)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-011.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-011.solution-2.text",
+          "tex": "p = x(3 - k) \\quad | \\div (3 - k) \\;\\Rightarrow\\; x = \\frac{p}{3 - k}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "a = x + bx",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-012.note",
+      "result": "x = \\frac{a}{1 + b}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-012.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-012.solution-1.text",
+          "tex": "a = x + bx \\;\\Rightarrow\\; a = x \\cdot 1 + x \\cdot b = x(1 + b)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-012.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-012.solution-2.text",
+          "tex": "a = x(1 + b) \\quad | \\div (1 + b) \\;\\Rightarrow\\; x = \\frac{a}{1 + b}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "p = ax + bx",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-013.note",
+      "result": "x = \\frac{p}{a + b}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-013.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-013.solution-1.text",
+          "tex": "p = ax + bx \\;\\Rightarrow\\; p = x(a + b)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-013.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-013.solution-2.text",
+          "tex": "p = x(a + b) \\quad | \\div (a + b) \\;\\Rightarrow\\; x = \\frac{p}{a + b}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "medium",
+      "type": "i18n:math.term-transformation.exercise.kind.for-h",
+      "question": "A = \\frac{(a + c) \\cdot h}{2}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-014.note",
+      "result": "h = \\frac{2A}{a + c}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-014.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-014.solution-1.text",
+          "tex": "A = \\frac{(a + c) \\cdot h}{2} \\quad | \\cdot 2 \\;\\Rightarrow\\; 2A = (a + c) \\cdot h"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-014.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-014.solution-2.text",
+          "tex": "2A = (a + c) \\cdot h \\quad | \\div (a + c) \\;\\Rightarrow\\; h = \\frac{2A}{a + c}"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "3a(x+y) - 6b(x+y) + 9(x+y)",
+      "note": "i18n:math.term-transformation.exercise.factor-out-019.note",
+      "result": "3(x+y)(a - 2b + 3)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-019.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-019.solution-1.text",
+          "tex": "3a(x+y) - 6b(x+y) + 9(x+y) = (x+y)(3a - 6b + 9)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-019.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-019.solution-2.text",
+          "tex": "= (x+y)(\\mathbf{3} \\cdot a - \\mathbf{3} \\cdot 2b + \\mathbf{3} \\cdot 3)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-019.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-019.solution-3.text",
+          "tex": "= 3(x+y)(a - 2b + 3)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "x^2(x - 3) + 4(3 - x)",
+      "note": "i18n:math.term-transformation.exercise.factor-out-020.note",
+      "result": "(x - 3)(x^2 - 4)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-020.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-020.solution-1.text",
+          "tex": "x^2(x - 3) + 4(3 - x) = x^2(x - 3) + 4 \\cdot \\left(-(x - 3)\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-020.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-020.solution-2.text",
+          "tex": "= x^2(x - 3) - 4(x - 3)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-020.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-020.solution-3.text",
+          "tex": "= (x - 3)(x^2 - 4)"
+        }
+      ]
+    },
+    {
+      "topic": "factor-out",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.factor-out",
+      "question": "3(x + 2)^2 - 5(x + 2)",
+      "note": "i18n:math.term-transformation.exercise.factor-out-021.note",
+      "result": "(x + 2)(3x + 1)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-021.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-021.solution-1.text",
+          "tex": "3(x + 2)^2 - 5(x + 2) = 3(x + 2)(x + 2) - 5(x + 2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-021.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-021.solution-2.text",
+          "tex": "= (x + 2)\\bigl(3(x + 2) - 5\\bigr)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-021.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-021.solution-3.text",
+          "tex": "= (x + 2)(3x + 6 - 5)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factor-out-021.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factor-out-021.solution-4.text",
+          "tex": "= (x + 2)(3x + 1)"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-together",
+      "question": "3(x - 2)^2 - 2x(x + 1)",
+      "note": "i18n:math.term-transformation.exercise.expand-015.note",
+      "result": "x^2 - 14x + 12",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-015.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-015.solution-1.text",
+          "tex": "3(x - 2)^2 - 2x(x + 1) = 3(x^2 - 2 \\cdot x \\cdot 2 + 2^2) - 2x(x + 1) = 3(x^2 - 4x + 4) - 2x(x + 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-015.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-015.solution-2.text",
+          "tex": "= (3x^2 - 12x + 12) - 2x(x + 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-015.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-015.solution-3.text",
+          "tex": "= (3x^2 - 12x + 12) - (2x^2 + 2x)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-015.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-015.solution-4.text",
+          "tex": "= 3x^2 - 12x + 12 - 2x^2 - 2x"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-015.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-015.solution-5.text",
+          "tex": "= x^2 - 14x + 12"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-together",
+      "question": "(x + 3)^2 - (x - 3)^2",
+      "note": "i18n:math.term-transformation.exercise.expand-016.note",
+      "result": "12x",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-016.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-016.solution-1.text",
+          "tex": "(x + 3)^2 - (x - 3)^2 = (x^2 + 2 \\cdot x \\cdot 3 + 3^2) - (x - 3)^2 = (x^2 + 6x + 9) - (x - 3)^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-016.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-016.solution-2.text",
+          "tex": "= (x^2 + 6x + 9) - (x^2 - 2 \\cdot x \\cdot 3 + 3^2) = (x^2 + 6x + 9) - (x^2 - 6x + 9)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-016.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-016.solution-3.text",
+          "tex": "= x^2 + 6x + 9 - x^2 + 6x - 9"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-016.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-016.solution-4.text",
+          "tex": "= 12x"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-together",
+      "question": "(2x + 1)(2x - 1) - (2x - 1)^2",
+      "note": "i18n:math.term-transformation.exercise.expand-017.note",
+      "result": "4x - 2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-017.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-017.solution-1.text",
+          "tex": "(2x + 1)(2x - 1) - (2x - 1)^2 = ((2x)^2 - 1^2) - (2x - 1)^2 = (4x^2 - 1) - (2x - 1)^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-017.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-017.solution-2.text",
+          "tex": "= (4x^2 - 1) - ((2x)^2 - 2 \\cdot 2x \\cdot 1 + 1^2) = (4x^2 - 1) - (4x^2 - 4x + 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-017.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-017.solution-3.text",
+          "tex": "= 4x^2 - 1 - 4x^2 + 4x - 1"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-017.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-017.solution-4.text",
+          "tex": "= 4x - 2"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "x(x + 1)(x - 1)",
+      "note": "i18n:math.term-transformation.exercise.expand-018.note",
+      "result": "x^3 - x",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-018.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-018.solution-1.text",
+          "tex": "x(x + 1)(x - 1) = x(x^2 - 1^2) = x(x^2 - 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-018.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-018.solution-2.text",
+          "tex": "= x \\cdot x^2 - x \\cdot 1 = x^3 - x"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-out",
+      "question": "(x^2 + 1)(x + 1)(x - 1)",
+      "note": "i18n:math.term-transformation.exercise.expand-019.note",
+      "result": "x^4 - 1",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-019.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-019.solution-1.text",
+          "tex": "(x^2 + 1)(x + 1)(x - 1) = (x^2 + 1)(x^2 - 1^2) = (x^2 + 1)(x^2 - 1)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-019.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-019.solution-2.text",
+          "tex": "= (x^2)^2 - 1^2 = x^4 - 1"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-together",
+      "question": "(a + b)^2 - (a - b)^2",
+      "note": "i18n:math.term-transformation.exercise.expand-020.note",
+      "result": "4ab",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-020.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-020.solution-1.text",
+          "tex": "(a + b)^2 - (a - b)^2 = (a^2 + 2 \\cdot a \\cdot b + b^2) - (a - b)^2 = (a^2 + 2ab + b^2) - (a - b)^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-020.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-020.solution-2.text",
+          "tex": "= (a^2 + 2ab + b^2) - (a^2 - 2 \\cdot a \\cdot b + b^2) = (a^2 + 2ab + b^2) - (a^2 - 2ab + b^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-020.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-020.solution-3.text",
+          "tex": "= a^2 + 2ab + b^2 - a^2 + 2ab - b^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-020.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-020.solution-4.text",
+          "tex": "= 4ab"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-together",
+      "question": "2(x + 1)^2 - (x + 2)(x - 2)",
+      "note": "i18n:math.term-transformation.exercise.expand-021.note",
+      "result": "x^2 + 4x + 6",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-021.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-021.solution-1.text",
+          "tex": "2(x + 1)^2 - (x + 2)(x - 2) = 2(x^2 + 2 \\cdot x \\cdot 1 + 1^2) - (x + 2)(x - 2) = 2(x^2 + 2x + 1) - (x + 2)(x - 2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-021.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-021.solution-2.text",
+          "tex": "= 2(x^2 + 2x + 1) - (x^2 - 2^2) = 2(x^2 + 2x + 1) - (x^2 - 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-021.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-021.solution-3.text",
+          "tex": "= (2x^2 + 4x + 2) - (x^2 - 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-021.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-021.solution-4.text",
+          "tex": "= 2x^2 + 4x + 2 - x^2 + 4"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-021.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-021.solution-5.text",
+          "tex": "= x^2 + 4x + 6"
+        }
+      ]
+    },
+    {
+      "topic": "expand",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.multiply-together",
+      "question": "(x - 2)(x^2 + 2x + 4)",
+      "note": "i18n:math.term-transformation.exercise.expand-022.note",
+      "result": "x^3 - 8",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-022.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-022.solution-1.text",
+          "tex": "(x - 2)(x^2 + 2x + 4) = x(x^2 + 2x + 4) - 2(x^2 + 2x + 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-022.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-022.solution-2.text",
+          "tex": "= (x^3 + 2x^2 + 4x) - 2(x^2 + 2x + 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-022.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-022.solution-3.text",
+          "tex": "= (x^3 + 2x^2 + 4x) - (2x^2 + 4x + 8)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-022.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-022.solution-4.text",
+          "tex": "= x^3 + 2x^2 + 4x - 2x^2 - 4x - 8"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.expand-022.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.expand-022.solution-5.text",
+          "tex": "= x^3 - 8"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "3x^4 - 48",
+      "note": "i18n:math.term-transformation.exercise.factorize-019.note",
+      "result": "3(x^2 + 4)(x + 2)(x - 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-019.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-019.solution-1.text",
+          "tex": "3x^4 - 48 = 3(x^4 - 16)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-019.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-019.solution-2.text",
+          "tex": "= 3\\left((x^2)^2 - 4^2\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-019.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-019.solution-3.text",
+          "tex": "= 3(x^2 + 4)(x^2 - 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-019.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-019.solution-4.text",
+          "tex": "= 3(x^2 + 4)(x^2 - 2^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-019.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-019.solution-5.text",
+          "tex": "= 3(x^2 + 4)(x + 2)(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "x^4 - 16",
+      "note": "i18n:math.term-transformation.exercise.factorize-020.note",
+      "result": "(x^2 + 4)(x + 2)(x - 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-020.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-020.solution-1.text",
+          "tex": "x^4 - 16 = (x^2)^2 - 4^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-020.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-020.solution-2.text",
+          "tex": "= (x^2 + 4)(x^2 - 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-020.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-020.solution-3.text",
+          "tex": "= (x^2 + 4)(x^2 - 2^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-020.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-020.solution-4.text",
+          "tex": "= (x^2 + 4)(x + 2)(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize",
+      "question": "x^2 + 9",
+      "note": "i18n:math.term-transformation.exercise.factorize-021.note",
+      "result": "x^2 + 9 \\quad \\htmlData{i18n=math.term-transformation.exercise.factorize-021.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-021.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-021.solution-1.text",
+          "tex": "x^2 + 9 = x^2 + 3^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-021.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-021.solution-2.text",
+          "tex": "= x^2 + 9 \\quad \\htmlData{i18n=math.term-transformation.exercise.factorize-021.solution-2.formula.word-1}{}"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "x^4 - 8x^2 + 16",
+      "note": "i18n:math.term-transformation.exercise.factorize-022.note",
+      "result": "(x + 2)^2(x - 2)^2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-022.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-022.solution-1.text",
+          "tex": "x^4 - 8x^2 + 16 = (x^2)^2 - 8x^2 + 4^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-022.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-022.solution-2.text",
+          "tex": "= (x^2)^2 - 2 \\cdot x^2 \\cdot 4 + 4^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-022.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-022.solution-3.text",
+          "tex": "= (x^2 - 4)^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-022.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-022.solution-4.text",
+          "tex": "= (x^2 - 2^2)^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-022.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-022.solution-5.text",
+          "tex": "= \\left((x + 2)(x - 2)\\right)^2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-022.solution-6.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-022.solution-6.text",
+          "tex": "= (x + 2)^2(x - 2)^2"
+        }
+      ]
+    },
+    {
+      "topic": "factorize",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.factorize-fully",
+      "question": "2x^4 - 32",
+      "note": "i18n:math.term-transformation.exercise.factorize-023.note",
+      "result": "2(x^2 + 4)(x + 2)(x - 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-023.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-023.solution-1.text",
+          "tex": "2x^4 - 32 = 2(x^4 - 16)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-023.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-023.solution-2.text",
+          "tex": "= 2\\left((x^2)^2 - 4^2\\right)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-023.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-023.solution-3.text",
+          "tex": "= 2(x^2 + 4)(x^2 - 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-023.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-023.solution-4.text",
+          "tex": "= 2(x^2 + 4)(x^2 - 2^2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.factorize-023.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.factorize-023.solution-5.text",
+          "tex": "= 2(x^2 + 4)(x + 2)(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{2x^2 - 8}{x + 2}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-019.note",
+      "result": "2(x - 2)",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-019.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-019.solution-1.text",
+          "tex": "\\frac{2x^2 - 8}{x + 2} = \\frac{2 \\cdot x^2 - 2 \\cdot 4}{x + 2} = \\frac{2(x^2 - 4)}{x + 2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-019.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-019.solution-2.text",
+          "tex": "= \\frac{2(x^2 - 2^2)}{x + 2} = \\frac{2(x + 2)(x - 2)}{x + 2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-019.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-019.solution-3.text",
+          "tex": "= \\frac{2(x - 2)}{1} = 2(x - 2)"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{2x^2 - 8}{x^2 - 4x + 4}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-020.note",
+      "result": "\\frac{2(x + 2)}{x - 2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-1.text",
+          "tex": "\\frac{2x^2 - 8}{x^2 - 4x + 4} = \\frac{2 \\cdot x^2 - 2 \\cdot 4}{x^2 - 4x + 4} = \\frac{2(x^2 - 4)}{x^2 - 4x + 4}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-2.text",
+          "tex": "= \\frac{2(x^2 - 2^2)}{x^2 - 4x + 4} = \\frac{2(x + 2)(x - 2)}{x^2 - 4x + 4}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-3.text",
+          "tex": "= \\frac{2(x + 2)(x - 2)}{x^2 - 2 \\cdot x \\cdot 2 + 2^2} = \\frac{2(x + 2)(x - 2)}{(x - 2)^2}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-4.text",
+          "tex": "= \\frac{2(x + 2)(x - 2)}{(x - 2)(x - 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-020.solution-5.text",
+          "tex": "= \\frac{2(x + 2)}{x - 2}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{2 - x}{x^2 - 4}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-021.note",
+      "result": "\\frac{-1}{x + 2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-021.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-021.solution-1.text",
+          "tex": "\\frac{2 - x}{x^2 - 4} = \\frac{-x + 2}{x^2 - 4}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-021.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-021.solution-2.text",
+          "tex": "= \\frac{-1 \\cdot (x - 2)}{x^2 - 4}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-021.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-021.solution-3.text",
+          "tex": "= \\frac{-1 \\cdot (x - 2)}{x^2 - 2^2} = \\frac{-1 \\cdot (x - 2)}{(x + 2)(x - 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-021.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-021.solution-4.text",
+          "tex": "= \\frac{-1}{x + 2}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^3 - 4x}{x^2 + 2x}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-022.note",
+      "result": "x - 2",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-022.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-022.solution-1.text",
+          "tex": "\\frac{x^3 - 4x}{x^2 + 2x} = \\frac{x \\cdot x^2 - x \\cdot 4}{x \\cdot x + x \\cdot 2} = \\frac{x(x^2 - 4)}{x(x + 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-022.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-022.solution-2.text",
+          "tex": "= \\frac{x(x^2 - 2^2)}{x(x + 2)} = \\frac{x(x + 2)(x - 2)}{x(x + 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-022.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-022.solution-3.text",
+          "tex": "= \\frac{x - 2}{1} = x - 2"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{3x^2 - 12}{6x + 12}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-023.note",
+      "result": "\\frac{x - 2}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-023.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-023.solution-1.text",
+          "tex": "\\frac{3x^2 - 12}{6x + 12} = \\frac{3 \\cdot x^2 - 3 \\cdot 4}{6 \\cdot x + 6 \\cdot 2} = \\frac{3(x^2 - 4)}{6(x + 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-023.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-023.solution-2.text",
+          "tex": "= \\frac{3(x^2 - 2^2)}{6(x + 2)} = \\frac{3(x + 2)(x - 2)}{6(x + 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-023.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-023.solution-3.text",
+          "tex": "= \\frac{3(x + 2)(x - 2)}{3 \\cdot 2 \\cdot (x + 2)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-023.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-023.solution-4.text",
+          "tex": "= \\frac{x - 2}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^{p+2} + x^p}{x^p}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-024.note",
+      "result": "x^2 + 1",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-024.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-024.solution-1.text",
+          "tex": "\\frac{x^{p+2} + x^p}{x^p} = \\frac{x^p \\cdot x^2 + x^p}{x^p}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-024.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-024.solution-2.text",
+          "tex": "= \\frac{x^p \\cdot x^2 + x^p \\cdot 1}{x^p} = \\frac{x^p(x^2 + 1)}{x^p}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-024.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-024.solution-3.text",
+          "tex": "= \\frac{x^2 + 1}{1} = x^2 + 1"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{a^{n+2} - a^n}{a^{n+1} + a^n}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-025.note",
+      "result": "a - 1",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-1.text",
+          "tex": "\\frac{a^{n+2} - a^n}{a^{n+1} + a^n} = \\frac{a^n \\cdot a^2 - a^n}{a^{n+1} + a^n}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-2.text",
+          "tex": "= \\frac{a^n \\cdot a^2 - a^n}{a^n \\cdot a + a^n}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-3.text",
+          "tex": "= \\frac{a^n \\cdot a^2 - a^n \\cdot 1}{a^n \\cdot a + a^n \\cdot 1} = \\frac{a^n(a^2 - 1)}{a^n(a + 1)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-4.text",
+          "tex": "= \\frac{a^n(a^2 - 1^2)}{a^n(a + 1)} = \\frac{a^n(a + 1)(a - 1)}{a^n(a + 1)}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-025.solution-5.text",
+          "tex": "= \\frac{a - 1}{1} = a - 1"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.reduce-fully",
+      "question": "\\frac{x^{2p} - 1}{x^p - 1}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-026.note",
+      "result": "x^p + 1",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-026.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-026.solution-1.text",
+          "tex": "\\frac{x^{2p} - 1}{x^p - 1} = \\frac{x^p \\cdot x^p - 1 \\cdot 1}{x^p - 1} = \\frac{(x^p)^2 - 1^2}{x^p - 1}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-026.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-026.solution-2.text",
+          "tex": "= \\frac{(x^p + 1)(x^p - 1)}{x^p - 1}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-026.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-026.solution-3.text",
+          "tex": "= \\frac{x^p + 1}{1} = x^p + 1"
+        }
+      ]
+    },
+    {
+      "topic": "algebraic-fractions",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.domain",
+      "question": "\\frac{x}{x^3 - 4x}",
+      "note": "i18n:math.term-transformation.exercise.algebraic-fractions-027.note",
+      "result": "D = \\mathbb{R} \\setminus \\{-2,\\ 0,\\ 2\\}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-027.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-027.solution-1.text",
+          "tex": "x^3 - 4x = x \\cdot x^2 - x \\cdot 4 = x(x^2 - 4)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-027.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-027.solution-2.text",
+          "tex": "= x(x^2 - 2^2) = x(x + 2)(x - 2)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-027.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-027.solution-3.text",
+          "tex": "x(x + 2)(x - 2) = 0"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.algebraic-fractions-027.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.algebraic-fractions-027.solution-4.text",
+          "tex": "D = \\mathbb{R} \\setminus \\{-2,\\ 0,\\ 2\\}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify-rationalize",
+      "question": "\\sqrt{\\frac{5}{8}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-020.note",
+      "result": "\\frac{\\sqrt{10}}{4}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-1.text",
+          "tex": "\\sqrt{\\frac{5}{8}} = \\frac{\\sqrt{5}}{\\sqrt{8}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-2.text",
+          "tex": "= \\frac{\\sqrt{5}}{\\sqrt{\\mathbf{4} \\cdot 2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-3.text",
+          "tex": "= \\frac{\\sqrt{5}}{\\sqrt{4} \\cdot \\sqrt{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-4.text",
+          "tex": "= \\frac{\\sqrt{5}}{2\\sqrt{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-5.text",
+          "tex": "= \\frac{\\sqrt{5} \\cdot \\sqrt{2}}{2\\sqrt{2} \\cdot \\sqrt{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-6.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-6.text",
+          "tex": "= \\frac{\\sqrt{5} \\cdot \\sqrt{2}}{4}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-7.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-020.solution-7.text",
+          "tex": "= \\frac{\\sqrt{10}}{4}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify-rationalize",
+      "question": "\\frac{3}{\\sqrt{12}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-021.note",
+      "result": "\\frac{\\sqrt{3}}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-1.text",
+          "tex": "\\frac{3}{\\sqrt{12}} = \\frac{3}{\\sqrt{\\mathbf{4} \\cdot 3}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-2.text",
+          "tex": "= \\frac{3}{\\sqrt{4} \\cdot \\sqrt{3}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-3.text",
+          "tex": "= \\frac{3}{2\\sqrt{3}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-4.text",
+          "tex": "= \\frac{3 \\cdot \\sqrt{3}}{2\\sqrt{3} \\cdot \\sqrt{3}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-5.text",
+          "tex": "= \\frac{3\\sqrt{3}}{6}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-6.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-021.solution-6.text",
+          "tex": "= \\frac{\\sqrt{3}}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.rationalize",
+      "question": "\\frac{1}{\\sqrt[3]{2}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-022.note",
+      "result": "\\frac{\\sqrt[3]{4}}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-022.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-022.solution-1.text",
+          "tex": "\\frac{1}{\\sqrt[3]{2}} = \\frac{1 \\cdot \\sqrt[3]{4}}{\\sqrt[3]{2} \\cdot \\sqrt[3]{4}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-022.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-022.solution-2.text",
+          "tex": "= \\frac{\\sqrt[3]{4}}{\\sqrt[3]{8}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-022.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-022.solution-3.text",
+          "tex": "= \\frac{\\sqrt[3]{4}}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{2a} \\cdot \\sqrt{8a}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-023.note",
+      "result": "4a",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-023.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-023.solution-1.text",
+          "tex": "\\sqrt{2a} \\cdot \\sqrt{8a} = \\sqrt{2a \\cdot 8a}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-023.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-023.solution-2.text",
+          "tex": "= \\sqrt{16a^{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-023.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-023.solution-3.text",
+          "tex": "= \\sqrt{16} \\cdot \\sqrt{a^{2}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-023.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-023.solution-4.text",
+          "tex": "= 4a"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\frac{\\sqrt{18x^{5}}}{\\sqrt{2x}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-024.note",
+      "result": "3x^{2}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-024.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-024.solution-1.text",
+          "tex": "\\frac{\\sqrt{18x^{5}}}{\\sqrt{2x}} = \\sqrt{\\frac{18x^{5}}{2x}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-024.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-024.solution-2.text",
+          "tex": "= \\sqrt{9 \\cdot x^{5-1}} = \\sqrt{9x^{4}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-024.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-024.solution-3.text",
+          "tex": "= \\sqrt{9} \\cdot \\sqrt{x^{4}}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-024.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-024.solution-4.text",
+          "tex": "= 3x^{2}"
+        }
+      ]
+    },
+    {
+      "topic": "simplify-roots",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.simplify",
+      "question": "\\sqrt{48p^{18}b^{9}}",
+      "note": "i18n:math.term-transformation.exercise.simplify-roots-025.note",
+      "result": "4p^{9}b^{4}\\sqrt{3b}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-025.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-025.solution-1.text",
+          "tex": "\\sqrt{48p^{18}b^{9}} = \\sqrt{16 \\cdot 3 \\cdot p^{18} \\cdot b^{8} \\cdot b}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-025.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-025.solution-2.text",
+          "tex": "= \\sqrt{16} \\cdot \\sqrt{3} \\cdot \\sqrt{p^{18}} \\cdot \\sqrt{b^{8}} \\cdot \\sqrt{b}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-025.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-025.solution-3.text",
+          "tex": "= \\sqrt{16} \\cdot \\sqrt{p^{18}} \\cdot \\sqrt{b^{8}} \\cdot \\sqrt{3b}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.simplify-roots-025.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.simplify-roots-025.solution-4.text",
+          "tex": "= 4p^{9}b^{4}\\sqrt{3b}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "ax + c = bx",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-015.note",
+      "result": "x = \\frac{c}{b - a}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-015.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-015.solution-1.text",
+          "tex": "ax + c = bx \\quad | - ax \\;\\Rightarrow\\; c = bx - ax"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-015.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-015.solution-2.text",
+          "tex": "c = bx - ax \\;\\Rightarrow\\; c = x(b - a)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-015.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-015.solution-3.text",
+          "tex": "c = x(b - a) \\quad | \\div (b - a) \\;\\Rightarrow\\; x = \\frac{c}{b - a}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "kx = m - nx",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-016.note",
+      "result": "x = \\frac{m}{k + n}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-016.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-016.solution-1.text",
+          "tex": "kx = m - nx \\quad | + nx \\;\\Rightarrow\\; kx + nx = m"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-016.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-016.solution-2.text",
+          "tex": "kx + nx = m \\;\\Rightarrow\\; x(k + n) = m"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-016.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-016.solution-3.text",
+          "tex": "x(k + n) = m \\quad | \\div (k + n) \\;\\Rightarrow\\; x = \\frac{m}{k + n}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "\\frac{x}{a} + b = \\frac{x}{c}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-017.note",
+      "result": "x = \\frac{abc}{a - c}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-1.text",
+          "tex": "\\frac{x}{a} + b = \\frac{x}{c} \\quad | \\cdot ac \\;\\Rightarrow\\; \\frac{x}{a} \\cdot ac + b \\cdot ac = \\frac{x}{c} \\cdot ac"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-2.text",
+          "tex": "\\frac{x}{a} \\cdot ac + b \\cdot ac = \\frac{x}{c} \\cdot ac \\;\\Rightarrow\\; cx + abc = ax"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-3.text",
+          "tex": "cx + abc = ax \\quad | - cx \\;\\Rightarrow\\; abc = ax - cx"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-4.text",
+          "tex": "abc = ax - cx \\;\\Rightarrow\\; abc = x(a - c)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-017.solution-5.text",
+          "tex": "abc = x(a - c) \\quad | \\div (a - c) \\;\\Rightarrow\\; x = \\frac{abc}{a - c}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "\\frac{a}{x} + c = d",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-018.note",
+      "result": "x = \\frac{a}{d - c}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-018.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-018.solution-1.text",
+          "tex": "\\frac{a}{x} + c = d \\quad | - c \\;\\Rightarrow\\; \\frac{a}{x} = d - c"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-018.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-018.solution-2.text",
+          "tex": "\\frac{a}{x} = d - c \\quad | \\cdot x \\;\\Rightarrow\\; a = (d - c) \\cdot x"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-018.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-018.solution-3.text",
+          "tex": "a = (d - c) \\cdot x \\quad | \\div (d - c) \\;\\Rightarrow\\; x = \\frac{a}{d - c}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "\\frac{x}{a} = \\frac{x + b}{c}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-019.note",
+      "result": "x = \\frac{ab}{c - a}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-1.text",
+          "tex": "\\frac{x}{a} = \\frac{x + b}{c} \\quad | \\cdot ac \\;\\Rightarrow\\; \\frac{x}{a} \\cdot ac = \\frac{x + b}{c} \\cdot ac"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-2.text",
+          "tex": "\\frac{x}{a} \\cdot ac = \\frac{x + b}{c} \\cdot ac \\;\\Rightarrow\\; cx = a(x + b)"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-3.text",
+          "tex": "cx = a(x + b) \\;\\Rightarrow\\; cx = ax + ab"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-4.text",
+          "tex": "cx = ax + ab \\quad | - ax \\;\\Rightarrow\\; cx - ax = ab"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-5.text",
+          "tex": "cx - ax = ab \\;\\Rightarrow\\; x(c - a) = ab"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-6.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-019.solution-6.text",
+          "tex": "x(c - a) = ab \\quad | \\div (c - a) \\;\\Rightarrow\\; x = \\frac{ab}{c - a}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.for-g",
+      "question": "\\frac{1}{f} = \\frac{1}{g} + \\frac{1}{b}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-020.note",
+      "result": "g = \\frac{bf}{b - f}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-1.text",
+          "tex": "\\frac{1}{f} = \\frac{1}{g} + \\frac{1}{b} \\quad | -\\frac{1}{b} \\;\\Rightarrow\\; \\frac{1}{f} - \\frac{1}{b} = \\frac{1}{g}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-2.text",
+          "tex": "\\frac{1}{f} - \\frac{1}{b} = \\frac{1}{g} \\;\\Rightarrow\\; \\frac{1 \\cdot b}{f \\cdot b} - \\frac{1 \\cdot f}{b \\cdot f} = \\frac{1}{g}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-3.text",
+          "tex": "\\frac{1 \\cdot b}{f \\cdot b} - \\frac{1 \\cdot f}{b \\cdot f} = \\frac{1}{g} \\;\\Rightarrow\\; \\frac{b - f}{bf} = \\frac{1}{g}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-4.text",
+          "tex": "\\frac{b - f}{bf} = \\frac{1}{g} \\quad | \\htmlData{i18n=math.term-transformation.exercise.rearrange-formula-020.solution-4.formula.word-1}{} \\;\\Rightarrow\\; \\frac{bf}{b - f} = \\frac{g}{1}"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-020.solution-5.text",
+          "tex": "\\frac{bf}{b - f} = \\frac{g}{1} \\;\\Rightarrow\\; g = \\frac{bf}{b - f}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "y = \\frac{x + 2}{x - 1}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-021.note",
+      "result": "x = \\frac{y + 2}{y - 1}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-1.text",
+          "tex": "y = \\frac{x + 2}{x - 1} \\quad | \\cdot (x - 1) \\;\\Rightarrow\\; y(x - 1) = x + 2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-2.text",
+          "tex": "y(x - 1) = x + 2 \\;\\Rightarrow\\; yx - y = x + 2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-3.text",
+          "tex": "yx - y = x + 2 \\quad | - x \\;\\Rightarrow\\; yx - x - y = 2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-4.text",
+          "tex": "yx - x - y = 2 \\quad | + y \\;\\Rightarrow\\; yx - x = y + 2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-5.text",
+          "tex": "yx - x = y + 2 \\;\\Rightarrow\\; x \\cdot y - x \\cdot 1 = y + 2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-6.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-6.text",
+          "tex": "x \\cdot y - x \\cdot 1 = y + 2 \\;\\Rightarrow\\; x(y - 1) = y + 2"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-7.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-021.solution-7.text",
+          "tex": "x(y - 1) = y + 2 \\quad | \\div (y - 1) \\;\\Rightarrow\\; x = \\frac{y + 2}{y - 1}"
+        }
+      ]
+    },
+    {
+      "topic": "rearrange-formula",
+      "level": "hard",
+      "type": "i18n:math.term-transformation.exercise.kind.for-x",
+      "question": "\\frac{a}{x} - b = \\frac{c}{x}",
+      "note": "i18n:math.term-transformation.exercise.rearrange-formula-022.note",
+      "result": "x = \\frac{a - c}{b}",
+      "solution": [
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-1.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-1.text",
+          "tex": "\\frac{a}{x} - b = \\frac{c}{x} \\quad | \\cdot x \\;\\Rightarrow\\; \\frac{a}{x} \\cdot x - b \\cdot x = \\frac{c}{x} \\cdot x"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-2.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-2.text",
+          "tex": "\\frac{a}{x} \\cdot x - b \\cdot x = \\frac{c}{x} \\cdot x \\;\\Rightarrow\\; a - bx = c"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-3.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-3.text",
+          "tex": "a - bx = c \\quad | + bx \\;\\Rightarrow\\; a = c + bx"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-4.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-4.text",
+          "tex": "a = c + bx \\quad | - c \\;\\Rightarrow\\; a - c = bx"
+        },
+        {
+          "title": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-5.heading",
+          "text": "i18n:math.term-transformation.exercise.rearrange-formula-022.solution-5.text",
+          "tex": "a - c = bx \\quad | \\div b \\;\\Rightarrow\\; x = \\frac{a - c}{b}"
+        }
+      ]
+    }
+  ]
+}

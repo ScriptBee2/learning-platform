@@ -1,0 +1,43 @@
+{
+  "title": "i18n:physics.explanation.light-mirror.title",
+  "subtitle": "i18n:physics.explanation.light-mirror.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:physics.explanation.light-mirror.scene-1.heading",
+      "text": "i18n:physics.explanation.light-mirror.scene-1.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-mirror.scene-2.heading",
+      "text": "i18n:physics.explanation.light-mirror.scene-2.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-mirror.scene-3.heading",
+      "text": "i18n:physics.explanation.light-mirror.scene-3.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-mirror.scene-4.heading",
+      "text": "i18n:physics.explanation.light-mirror.scene-4.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-mirror.scene-5.heading",
+      "text": "i18n:physics.explanation.light-mirror.scene-5.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-mirror.scene-6.heading",
+      "text": "i18n:physics.explanation.light-mirror.scene-6.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-mirror.scene-7.heading",
+      "text": "i18n:physics.explanation.light-mirror.scene-7.text"
+    }
+  ],
+  "labels": {
+    "floor": "i18n:physics.explanation.light-mirror.caption.floor",
+    "mirror": "i18n:physics.explanation.light-mirror.caption.mirror",
+    "normal": "i18n:physics.explanation.light-mirror.caption.normal",
+    "paper": "i18n:physics.explanation.light-mirror.caption.paper",
+    "incidence": "i18n:physics.explanation.light-mirror.caption.incidence",
+    "reflection": "i18n:physics.explanation.light-mirror.caption.reflection",
+    "rule": "i18n:physics.explanation.light-mirror.caption.rule"
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "sections": [
+    {
+      "id": "arithmetic-rules",
+      "title": "i18n:math.basics.punch-card.chapter-arithmetic-rules.heading",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "i18n:math.basics.punch-card.multiply-before-add.title",
+          "card": "a + b \\cdot c = a + (b \\cdot c)",
+          "image": "assets/images/math/multiply-before-add.svg",
+          "keyFact": "i18n:math.basics.punch-card.multiply-before-add.key-fact",
+          "examples": [
+            "3 + \\underbrace{4 \\cdot 2}_{8} = 11"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.brackets-first.title",
+          "card": "(a + b) \\cdot c \\neq a + b \\cdot c",
+          "image": "assets/images/math/brackets-first.svg",
+          "keyFact": "i18n:math.basics.punch-card.brackets-first.key-fact",
+          "examples": [
+            "\\underbrace{(3 + 4)}_{7} \\cdot 2 = 14"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.signs.title",
+          "card": "(-a) \\cdot (-b) = a \\cdot b",
+          "image": "assets/images/math/signs.svg",
+          "keyFact": "i18n:math.basics.punch-card.signs.key-fact",
+          "examples": [
+            "(-3) \\cdot (-4) = +12"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.division-by-zero.title",
+          "card": "a \\div 0 \\;\\;\\htmlData{i18n=math.basics.punch-card.division-by-zero.card.word-1}{}",
+          "image": "assets/images/math/division-by-zero.svg",
+          "keyFact": "i18n:math.basics.punch-card.division-by-zero.key-fact",
+          "examples": [
+            {
+              "tex": "5 \\div 0",
+              "note": "i18n:math.basics.punch-card.division-by-zero.example-1.note",
+              "ok": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fractions",
+      "title": "i18n:math.basics.punch-card.chapter-fractions.heading",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "i18n:math.basics.punch-card.scale-up-and-reduce.title",
+          "card": "\\frac{a}{b} = \\frac{a \\cdot k}{b \\cdot k}",
+          "image": "assets/images/math/scale-up.svg",
+          "keyFact": "i18n:math.basics.punch-card.scale-up-and-reduce.key-fact",
+          "examples": [
+            {
+              "tex": "\\frac{3}{4} = \\frac{3 \\cdot 5}{4 \\cdot 5} = \\frac{15}{20}",
+              "note": "i18n:math.basics.punch-card.scale-up-and-reduce.example-1.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.add-subtract.title",
+          "card": "\\frac{a}{c} + \\frac{b}{c} = \\frac{a + b}{c}",
+          "image": "assets/images/math/add.svg",
+          "keyFact": "i18n:math.basics.punch-card.add-subtract.key-fact",
+          "examples": [
+            {
+              "tex": "\\frac{1}{3} + \\frac{1}{6} = \\frac{2}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}",
+              "note": "$\\kgV(3, 6) = 6$"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.multiply.title",
+          "card": "\\frac{a}{b} \\cdot \\frac{c}{d} = \\frac{a \\cdot c}{b \\cdot d}",
+          "image": "assets/images/math/multiply.svg",
+          "keyFact": "i18n:math.basics.punch-card.multiply.key-fact",
+          "examples": [
+            "\\frac{2}{3} \\cdot \\frac{4}{5} = \\frac{2 \\cdot 4}{3 \\cdot 5} = \\frac{8}{15}"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.divide.title",
+          "card": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\cdot \\frac{d}{c}",
+          "image": "assets/images/math/divide.svg",
+          "keyFact": "i18n:math.basics.punch-card.divide.key-fact",
+          "examples": [
+            "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3} = \\frac{24}{12} = 2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "powers",
+      "title": "i18n:math.basics.punch-card.chapter-powers.heading",
+      "accent": "amber",
+      "rules": [
+        {
+          "label": "i18n:math.basics.punch-card.what-is-a-power.title",
+          "card": "a^n = \\underbrace{a \\cdot a \\cdot \\ldots \\cdot a}_{n\\ \\htmlData{i18n=math.basics.punch-card.what-is-a-power.card.word-1}{}}",
+          "image": "assets/images/math/power.svg",
+          "keyFact": "i18n:math.basics.punch-card.what-is-a-power.key-fact",
+          "examples": [
+            "2^3 = 2 \\cdot 2 \\cdot 2 = 8"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.same-base-product.title",
+          "card": "a^m \\cdot a^n = a^{m+n}",
+          "image": "assets/images/math/power-product.svg",
+          "keyFact": "i18n:math.basics.punch-card.same-base-product.key-fact",
+          "examples": [
+            "2^3 \\cdot 2^2 = 2^{3+2} = 2^5 = 32"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.same-base-quotient.title",
+          "card": "a^m \\div a^n = a^{m-n}",
+          "image": "assets/images/math/power-quotient.svg",
+          "keyFact": "i18n:math.basics.punch-card.same-base-quotient.key-fact",
+          "examples": [
+            "3^5 \\div 3^2 = 3^{5-2} = 3^3 = 27"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.power-of-a-power.title",
+          "card": "(a^m)^n = a^{m \\cdot n}",
+          "image": "assets/images/math/power-power.svg",
+          "keyFact": "i18n:math.basics.punch-card.power-of-a-power.key-fact",
+          "examples": [
+            "(2^2)^3 = 2^{2 \\cdot 3} = 2^6 = 64"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.negative-exponent.title",
+          "card": "a^{-n} = \\frac{1}{a^n}",
+          "image": "assets/images/math/negative-exponent.svg",
+          "keyFact": "i18n:math.basics.punch-card.negative-exponent.key-fact",
+          "examples": [
+            "2^{-2} = \\frac{1}{2^2} = \\frac{1}{2 \\cdot 2} = \\frac{1}{4}"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.exponent-zero.title",
+          "card": "a^0 = 1",
+          "image": "assets/images/math/exponent-zero.svg",
+          "keyFact": "i18n:math.basics.punch-card.exponent-zero.key-fact",
+          "examples": [
+            "7^0 = 1"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.same-exponent.title",
+          "card": "a^n \\cdot b^n = (a \\cdot b)^n",
+          "image": "assets/images/math/same-exponent.svg",
+          "keyFact": "i18n:math.basics.punch-card.same-exponent.key-fact",
+          "examples": [
+            "2^3 \\cdot 3^3 = (2 \\cdot 3)^3 = 6^3 = 216"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roots",
+      "title": "i18n:math.basics.punch-card.chapter-roots.heading",
+      "accent": "purple",
+      "rules": [
+        {
+          "label": "i18n:math.basics.punch-card.what-is-a-root.title",
+          "card": "\\sqrt{a} = b \\;\\Leftrightarrow\\; b^2 = a",
+          "image": "assets/images/math/root.svg",
+          "keyFact": "i18n:math.basics.punch-card.what-is-a-root.key-fact",
+          "examples": [
+            {
+              "tex": "\\sqrt{9} = 3",
+              "note": "i18n:math.basics.punch-card.what-is-a-root.example-1.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.multiply-2.title",
+          "card": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}",
+          "image": "assets/images/math/root-times.svg",
+          "keyFact": "i18n:math.basics.punch-card.multiply-2.key-fact",
+          "examples": [
+            "\\sqrt{4} \\cdot \\sqrt{9} = \\sqrt{4 \\cdot 9} = \\sqrt{36} = 6"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.divide-2.title",
+          "card": "\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}",
+          "image": "assets/images/math/root-divided.svg",
+          "keyFact": "i18n:math.basics.punch-card.divide-2.key-fact",
+          "examples": [
+            "\\frac{\\sqrt{36}}{\\sqrt{4}} = \\sqrt{\\frac{36}{4}} = \\sqrt{9} = 3"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.raise-root-to-power.title",
+          "card": "\\left(\\sqrt[n]{a}\\right)^m = \\sqrt[n]{a^m}",
+          "image": "assets/images/math/root-power.svg",
+          "keyFact": "i18n:math.basics.punch-card.raise-root-to-power.key-fact",
+          "examples": [
+            "\\left(\\sqrt{5}\\right)^2 = \\sqrt{5^2} = \\sqrt{25} = 5"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.root-of-a-root.title",
+          "card": "\\sqrt[m]{\\sqrt[n]{a}} = \\sqrt[m \\cdot n]{a}",
+          "image": "assets/images/math/root-root.svg",
+          "keyFact": "i18n:math.basics.punch-card.root-of-a-root.key-fact",
+          "examples": [
+            {
+              "tex": "\\sqrt{\\sqrt{16}} = \\sqrt[4]{16} = 2",
+              "note": "i18n:math.basics.punch-card.root-of-a-root.example-1.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.root-as-power.title",
+          "card": "\\sqrt[n]{a^m} = a^{\\frac{m}{n}}",
+          "image": "assets/images/math/root-as-power.svg",
+          "keyFact": "i18n:math.basics.punch-card.root-as-power.key-fact",
+          "examples": [
+            "\\sqrt[3]{8^2} = 8^{\\frac{2}{3}} = \\left(\\sqrt[3]{8}\\right)^2 = 2^2 = 4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "binomial",
+      "title": "i18n:math.basics.punch-card.chapter-binomial.heading",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "i18n:math.basics.punch-card.1-formula.title",
+          "card": "\\begin{aligned} &(a + b)^2 \\\\ &= a^2 + 2ab + b^2 \\end{aligned}",
+          "image": "assets/images/math/binomial-1.svg",
+          "keyFact": "i18n:math.basics.punch-card.1-formula.key-fact",
+          "examples": [
+            "(x + 3)^2 = x^2 + 2 \\cdot x \\cdot 3 + 3^2 = x^2 + 6x + 9"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.2-formula.title",
+          "card": "\\begin{aligned} &(a - b)^2 \\\\ &= a^2 - 2ab + b^2 \\end{aligned}",
+          "image": "assets/images/math/binomial-2.svg",
+          "keyFact": "i18n:math.basics.punch-card.2-formula.key-fact",
+          "examples": [
+            "(x - 4)^2 = x^2 - 2 \\cdot x \\cdot 4 + 4^2 = x^2 - 8x + 16"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.3-formula.title",
+          "card": "\\begin{aligned} &(a + b)(a - b) \\\\ &= a^2 - b^2 \\end{aligned}",
+          "image": "assets/images/math/binomial-3.svg",
+          "keyFact": "i18n:math.basics.punch-card.3-formula.key-fact",
+          "examples": [
+            "(x + 5)(x - 5) = x^2 - 5^2 = x^2 - 25"
+          ]
+        },
+        {
+          "label": "i18n:math.basics.punch-card.reverse.title",
+          "card": "\\begin{aligned} &a^2 \\pm 2ab + b^2 \\\\ &= (a \\pm b)^2 \\end{aligned}",
+          "image": "assets/images/math/binomial-reverse.svg",
+          "keyFact": "i18n:math.basics.punch-card.reverse.key-fact",
+          "examples": [
+            {
+              "tex": "x^2 + 6x + 9 = (x + 3)^2",
+              "note": "$a = x$, $b = 3$, $2 \\cdot x \\cdot 3 = 6x$ ✓"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

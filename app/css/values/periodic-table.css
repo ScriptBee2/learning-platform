@@ -1,0 +1,70 @@
+/* Periodic table page (design/periodic-table.md): the parts of the page around the lib – bond bar and the
+   app variables of the element sheet and the bond film. The lib's own values stand in lib/periodic-table/*.css. */
+
+/* ---------- Bond bar ---------- */
+.bond-bar {
+  --bond-bar-bottom: var(--sp-5);
+  --bond-bar-left: 0;
+  --bond-bar-right: 0;
+  --bond-bar-margin: auto;
+  --bond-bar-fit: fit-content;
+  --bond-bar-width: 380px;
+  --bond-bar-height: auto;
+  --bond-bar-fill: var(--surface);
+  --bond-bar-border: 1.5px solid var(--border);
+  --bond-bar-border-top: 1.5px solid var(--border);
+  --bond-bar-radius: var(--r-lg);
+  --bond-bar-shadow: var(--shadow-md);
+  --bond-bar-inner: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-4);
+}
+.bond-bar__picked { --bond-bar-picked-height: 44px; }
+.bond-bar__hint { --bond-bar-hint-font: var(--text-muted); }
+.bond-bar__plus { --bond-bar-plus-font: var(--text-muted); }
+.bond-pick {
+  --bond-pick-height: 40px;
+  --bond-pick-fill: var(--accent);
+  --bond-pick-font: var(--on-accent);
+  --bond-pick-radius: var(--r-md);
+  --bond-pick-size: 1.1rem;
+}
+.bond-pick__remove { --bond-pick-remove-pale: 0.7; }
+.bond-pick:hover .bond-pick__remove { --bond-pick-remove-pale: 1; }
+.bond-bar__go { --bond-bar-go-width: 84px; }
+.bond-bar__finish { --bond-bar-finish-display: flex; }
+
+/* ---------- Element sheet: app variables of the dialog (the bond film sets its own in the lib) ---------- */
+.dialog.element-sheet { --window-width: 640px; }
+
+@media (max-width: 600px) {
+  .bond-bar {
+    --bond-bar-bottom: var(--bottombar-h);
+    --bond-bar-margin: 0;
+    --bond-bar-fit: auto;
+    --bond-bar-width: 0;
+    --bond-bar-height: 64px;
+    --bond-bar-border: none;
+    --bond-bar-border-top: 1px solid var(--border);
+    --bond-bar-radius: 0;
+    --bond-bar-shadow: var(--shadow-bottombar);
+    --bond-bar-inner: var(--sp-2) var(--sp-3) var(--sp-2) var(--sp-4);
+  }
+  .bond-pick {
+    --bond-pick-height: 44px;
+    --bond-pick-size: 1.15rem;
+  }
+  .bond-pick:hover .bond-pick__remove { --bond-pick-remove-pale: 0.7; }
+  .bond-bar__go { --bond-bar-go-width: 88px; }
+  .bond-bar__finish { --bond-bar-finish-display: none; }
+
+  .dialog.element-sheet {
+    --window-width: 100%;
+    --window-height: 100dvh;
+    --dialog-radius: 0;
+    --dialog-entrance: none;
+  }
+  .overlay:has(> .element-sheet) {
+    --overlay-position: stretch;
+    --pad-overlay: 0px;
+  }
+  .element-sheet .close { --close-size: 44px; }
+}

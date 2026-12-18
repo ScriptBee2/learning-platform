@@ -1,0 +1,99 @@
+/* Parts the game packages share (design/games.md: lib/games/games.css): answer buttons, mascot without caption,
+   word chips, the note of the word-class games and the result grid. Library like the packages: its own values
+   stay in the rules; colours are tokens or variables at the top. */
+
+.game-answers { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-2); }
+.game-answer {
+  padding: var(--sp-2) var(--sp-4); border-radius: var(--r-pill);
+  border: 2px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+  color: var(--text-strong); font-family: var(--font); font-size: var(--fs-md); font-weight: var(--weight-bold);
+  cursor: pointer; transition: transform .12s, box-shadow .12s, background .12s;
+}
+.game-answer:hover { transform: translateY(-2px); box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 35%, transparent); }
+/* tapped right / wrong (together with the button class, otherwise its own background wins) */
+.game-answer.game-answer--right { background: var(--success); border-color: var(--success); color: var(--on-accent); }
+.game-answer.game-answer--wrong { background: var(--danger); border-color: var(--danger); color: var(--on-accent); }
+
+/* mascot on the screens of a game: min height, so the screen does not jump while the figure loads */
+.game-mascot { min-height: var(--mascot-size); display: grid; place-items: center; }
+/* cancelled: only the sad mascot, no mood caption */
+.game-mascot--bare :is(p, .hamster-label) { display: none; }
+
+/* words in the result (missed / tricky) */
+.game-screen .game-chips__title { margin: var(--sp-1) 0 0; color: var(--text-muted); font-size: var(--fs-sm); }
+.game-chips { margin: 0; display: flex; flex-wrap: wrap; gap: var(--sp-2); justify-content: center; max-width: 520px; }
+
+/* Note in the result: chequered sheet (.paper) in the colour of the game.
+   Several word classes: tabs at the top, all pages lie on top of each other (height = longest page, nothing jumps). */
+.game-screen .game-notes__title { margin: var(--sp-2) 0 0; color: var(--text-muted); font-size: var(--fs-sm); font-weight: var(--weight-bold); }
+.game-notes { width: 100%; max-width: 420px; padding: 40px var(--sp-4) var(--sp-4); text-align: left; }
+.game-screen .game-notes p { max-width: none; }
+.game-notes__tabs { display: flex; gap: var(--sp-2); margin: 0 0 var(--sp-3); }
+.game-notes__tab {
+  flex: 1; display: grid; place-items: center; min-height: 36px; padding: 0 var(--sp-2); border-radius: var(--r-pill); cursor: pointer;
+  border: 2px solid var(--accent); background: var(--surface); color: var(--text-strong); font-weight: var(--weight-bold); font-size: var(--fs-sm);
+}
+.game-notes__tab input { position: absolute; opacity: 0; pointer-events: none; }
+.game-notes__tab:has(input:checked) { background: var(--accent); color: var(--on-accent); }
+.game-notes__tab:has(input:focus-visible) { outline: 3px solid var(--accent-text); outline-offset: 2px; }
+.game-notes__pages { display: grid; }
+.game-notes__page { grid-area: 1 / 1; visibility: hidden; }
+.game-notes__page:first-child,
+.game-notes:has(.game-notes__tab:nth-child(2) input:checked) .game-notes__page:nth-child(2),
+.game-notes:has(.game-notes__tab:nth-child(3) input:checked) .game-notes__page:nth-child(3) { visibility: visible; }
+.game-notes:has(.game-notes__tab:nth-child(n+2) input:checked) .game-notes__page:first-child { visibility: hidden; }
+.game-screen .game-notes__kind { margin: 0 0 var(--sp-1); font-size: var(--fs-lg); font-weight: var(--weight-heading); color: var(--accent-text); }
+.game-notes__kind span { font-size: var(--fs-sm); font-weight: var(--weight-bold); color: var(--text-muted); }
+.game-screen .game-notes__fact { margin: 0; color: var(--text-strong); line-height: 1.45; }
+.game-notes__examples { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: var(--sp-3) 0 0; padding: 0; list-style: none; }
+
+/* Result with a note: a grid that fits without scrolling.
+   Wide: head and buttons on the left, note on the right. Narrow: below each other, smaller mascot. */
+.game-result {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); grid-template-areas: "head notes" "buttons notes";
+  align-items: center; column-gap: var(--sp-6); row-gap: var(--sp-6); width: 100%; max-width: 820px;
+}
+.game-result__head { grid-area: head; display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); align-self: end; }
+.game-result__notes { grid-area: notes; display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); }
+.game-result__buttons { grid-area: buttons; align-self: start; }
+.game-result .game-notes { max-width: none; }
+.game-result .game-mascot { --mascot-size: 96px; }
+.game-result .game-mascot > * { margin-top: 0; }   /* the mascot frame brings its own space at the top */
+.game-result .btn-row { justify-content: center; }
+
+@media (max-width: 600px) {
+  /* the grid fills the height: figure at the top, buttons at the bottom, note in between */
+  .game-result { grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "notes" "buttons"; flex: 1; align-content: space-between; row-gap: var(--sp-4); padding: var(--sp-2) 0 var(--sp-3); }
+  .game-result__head { align-self: auto; }
+  .game-result .game-mascot { --mascot-size: 80px; }
+  .game-result .btn-row { flex-wrap: wrap; }
+
+  /* screens: big buttons; answers big enough for the thumb, no hover */
+  .overlay--view .game-screen .btn-row { flex-wrap: wrap; justify-content: center; }
+  .overlay--view .game-screen .btn { min-height: 52px; padding: 0 var(--sp-6); font-size: var(--fs-md); }
+  .overlay--view .game-answer { min-height: 52px; font-size: var(--fs-md); }
+  .overlay--view .game-answer:hover { transform: none; box-shadow: none; }
+}
+
+/* Mascot in a game, bottom right with the bubble above it (speaker, lib/games/speaker.js). On the phone the bubble
+   looks like that of the tip mascot (design/mascot.md, „Werte der Tipp-Figur am Handy“). */
+.game-mascot-corner { --game-mascot-corner-bubble-bottom: calc(0.98 * var(--_size)); }
+@media (max-width: 600px) {
+  .game-mascot-corner :is(.hamster-tip__bubble, .nacho-tip__bubble, .fisch-tip__bubble, .schildkroete-tip__bubble) {
+    left: auto; right: var(--mascot-bubble-right); bottom: var(--game-mascot-corner-bubble-bottom);
+    max-width: var(--mascot-bubble-width); border-radius: var(--mascot-bubble-radius); transform-origin: 90% 100%;
+  }
+  .game-mascot-corner :is(.hamster-tip__bubble, .nacho-tip__bubble, .fisch-tip__bubble, .schildkroete-tip__bubble)::after {
+    left: auto; right: var(--mascot-tail-right); bottom: var(--mascot-tail-bottom);
+    border-style: solid; border-color: transparent; border-width: var(--mascot-tail-size) var(--mascot-tail-size) 0;
+    border-top-color: var(--_bubble);
+  }
+}
+
+/* low phones: screens tighter, so „Spiel starten“ shows without scrolling */
+@media (max-width: 600px) and (max-height: 760px) {
+  .overlay--view .game-screen { gap: var(--sp-2); }
+  .overlay--view .game-screen .game-mascot { --mascot-size: 80px; }
+  .overlay--view .game-screen h2 { font-size: var(--fs-xl); }
+  .overlay--view .game-screen .btn { min-height: 48px; }
+}

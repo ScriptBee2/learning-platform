@@ -1,0 +1,40 @@
+<!-- Quiz (design/quiz.md, design/learning-window.md). -->
+
+<!-- strip at the edge of the window, only in the quiz, only PC -->
+<template id="quiz-strip">
+  <span class="learn-window__strip" aria-hidden="true"></span>
+</template>
+
+<!-- content of the sheet: term, question, answers, foot that keeps the place of „Weiter“ -->
+<template id="quiz-stage">
+  <div class="qz-term"></div>
+  <p class="qz-q"></p>
+  <div class="qz-opts"></div>
+  <div class="qz-foot">
+    <button class="qz-next learn-round" type="button" hidden>
+      <span class="qz-next__text"></span>
+      <span class="learn-round__ico" aria-hidden="true"></span>
+    </button>
+  </div>
+</template>
+
+<!-- one answer: letter (phone), text; the mark ✓/✗ comes only after answering -->
+<template id="quiz-option">
+  <button class="choice qz-opt" type="button">
+    <span class="qz-opt__letter" aria-hidden="true"></span>
+    <span class="qz-opt__text"></span>
+  </button>
+</template>
+
+<!-- result without sheet: figure with mood, score, buttons (PC) or „Beenden“ (phone) -->
+<template id="quiz-done">
+  <div class="qz-done">
+    <div class="qz-done__mascot"></div>
+    <p class="qz-done__score"></p>
+    <div class="qz-done__btns">
+      <button class="btn learn-again" type="button" data-i18n="common.again"></button>
+      <button class="btn btn--primary learn-finish" type="button" data-i18n="common.finish"></button>
+    </div>
+    <button class="learn-button learn-button--main learn-end" type="button" data-i18n="common.quit"></button>
+  </div>
+</template>

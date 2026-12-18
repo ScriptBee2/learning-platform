@@ -1,0 +1,68 @@
+<!-- Word catch: templates of the game. Texts through data-i18n (keys in i18n/<language>.json), content from the game file is set by word-catch.js.
+     Whitespace only between block/flex elements; in lines with text everything stands deliberately without a line break. -->
+
+<template data-template="window">
+  <div class="dialog game-dialog game-dialog--fixed" role="dialog" aria-modal="true" aria-labelledby="wordCatchTitle">
+    <button type="button" class="close" data-ref="close" data-action="close" data-i18n-attr="aria-label:common.close" hidden>&times;</button>
+    <div class="game-hud">
+      <div class="game-hud__target" id="wordCatchTitle" data-ref="target"></div>
+      <div class="game-hud__right" data-ref="hud-right" hidden>
+        <span class="game-hud__score"><span data-i18n="games.score-label"></span> <b data-ref="score">0</b></span>
+        <button type="button" class="btn btn--sm" data-ref="cancel" data-action="cancel" data-i18n="games.cancel" hidden></button>
+      </div>
+    </div>
+    <div class="game-fill">
+      <div class="wc-field" data-ref="field">
+        <div class="wc-bubbles" data-ref="bubbles"></div>
+        <div class="wc-timebar" data-ref="timebar"></div>
+        <div class="wc-overlay game-screen" data-ref="screen"></div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- start screen -->
+<template data-template="start">
+  <div class="game-mascot" data-ref="mascot"></div>
+  <h2 data-ref="title"></h2>
+  <p data-ref="subtitle"></p>
+  <button type="button" class="btn btn--primary" data-action="start" data-i18n="games.start-cta"></button>
+</template>
+
+<!-- short reminder of the word class before the round -->
+<template data-template="intro">
+  <p class="eyebrow" data-i18n="games.round-eyebrow"></p>
+  <h2 class="wc-intro__kind" data-ref="kind"></h2>
+  <p class="wc-intro__hint" data-ref="hint"></p>
+</template>
+
+<!-- target of the round in the title bar (PC): „Fang alle <b>Nomen</b>!" – sentence from games.catch-all, word class bold -->
+<template data-template="target">
+  <span data-ref="before"></span><b data-ref="kind"></b><span data-ref="after"></span>
+</template>
+
+<!-- rising decoration bubble; size, place and speed as CSS variables -->
+<template data-template="bubble">
+  <div class="wc-bubble"></div>
+</template>
+
+<!-- flying word = button (accessible) -->
+<template data-template="word">
+  <button type="button" class="wc-word" data-action="catch"></button>
+</template>
+
+<template data-template="result">
+  <div class="game-mascot" data-ref="mascot"></div>
+  <h2 data-ref="title"></h2>
+</template>
+
+<template data-template="cancelled">
+  <div class="game-mascot game-mascot--bare" data-ref="mascot"></div>
+</template>
+
+<template data-template="buttons">
+  <div class="btn-row">
+    <button type="button" class="btn btn--primary" data-action="again" data-i18n="games.again"></button>
+    <button type="button" class="btn" data-action="stop" data-i18n="games.stop"></button>
+  </div>
+</template>

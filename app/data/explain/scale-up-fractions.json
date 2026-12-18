@@ -1,0 +1,19 @@
+{
+  "title": "i18n:math.explanation.scale-up-fractions.title",
+  "subtitle": "i18n:math.explanation.scale-up-fractions.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.scale-up-fractions.scene-1.heading",
+      "text": "i18n:math.explanation.scale-up-fractions.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.scale-up-fractions.scene-2.heading",
+      "text": "i18n:math.explanation.scale-up-fractions.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.scale-up-fractions.scene-3.heading",
+      "text": "i18n:math.explanation.scale-up-fractions.scene-3.text"
+    }
+  ],
+  "labels": {}
+}

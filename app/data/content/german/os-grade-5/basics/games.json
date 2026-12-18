@@ -1,0 +1,245 @@
+{
+  "games": [
+    {
+      "id": "word-catch",
+      "title": "i18n:german.basics.game.game-word-catch.title",
+      "subtitle": "i18n:german.basics.game.game-word-catch.subtitle",
+      "icon": "🫧",
+      "accent": "blue"
+    },
+    {
+      "id": "word-race",
+      "title": "i18n:german.basics.game.game-word-race.title",
+      "subtitle": "i18n:german.basics.game.game-word-race.subtitle",
+      "icon": "🏁",
+      "accent": "amber"
+    }
+  ],
+  "kinds": {
+    "noun": {
+      "label": "i18n:german.basics.game.word-class.noun.title",
+      "hint": "i18n:german.basics.game.word-class.noun.hint",
+      "keyFact": "i18n:german.basics.game.word-class.noun.key-fact",
+      "examples": [
+        "i18n:german.basics.game.word-class.noun.example-1",
+        "i18n:german.basics.game.word-class.noun.example-2",
+        "i18n:german.basics.game.word-class.noun.example-3"
+      ],
+      "words": [
+        "i18n:german.basics.game.word-class.noun.word-1",
+        "i18n:german.basics.game.word-class.noun.word-2",
+        "i18n:german.basics.game.word-class.noun.word-3",
+        "i18n:german.basics.game.word-class.noun.word-4",
+        "i18n:german.basics.game.word-class.noun.word-5",
+        "i18n:german.basics.game.word-class.noun.word-6",
+        "i18n:german.basics.game.word-class.noun.word-7",
+        "i18n:german.basics.game.word-class.noun.word-8",
+        "i18n:german.basics.game.word-class.noun.word-9",
+        "i18n:german.basics.game.word-class.noun.word-10",
+        "i18n:german.basics.game.word-class.noun.word-11",
+        "i18n:german.basics.game.word-class.noun.word-12",
+        "i18n:german.basics.game.word-class.noun.word-13",
+        "i18n:german.basics.game.word-class.noun.word-14"
+      ]
+    },
+    "verb": {
+      "label": "i18n:german.basics.game.word-class.verb.title",
+      "hint": "i18n:german.basics.game.word-class.verb.hint",
+      "keyFact": "i18n:german.basics.game.word-class.verb.key-fact",
+      "examples": [
+        "i18n:german.basics.game.word-class.verb.example-1",
+        "i18n:german.basics.game.word-class.verb.example-2",
+        "i18n:german.basics.game.word-class.verb.example-3"
+      ],
+      "words": [
+        "i18n:german.basics.game.word-class.verb.word-1",
+        "i18n:german.basics.game.word-class.verb.word-2",
+        "i18n:german.basics.game.word-class.verb.word-3",
+        "i18n:german.basics.game.word-class.verb.word-4",
+        "i18n:german.basics.game.word-class.verb.word-5",
+        "i18n:german.basics.game.word-class.verb.word-6",
+        "i18n:german.basics.game.word-class.verb.word-7",
+        "i18n:german.basics.game.word-class.verb.word-8",
+        "i18n:german.basics.game.word-class.verb.word-9",
+        "i18n:german.basics.game.word-class.verb.word-10"
+      ]
+    },
+    "adj": {
+      "label": "i18n:german.basics.game.word-class.adj.title",
+      "hint": "i18n:german.basics.game.word-class.adj.hint",
+      "keyFact": "i18n:german.basics.game.word-class.adj.key-fact",
+      "examples": [
+        "i18n:german.basics.game.word-class.adj.example-1",
+        "i18n:german.basics.game.word-class.adj.example-2",
+        "i18n:german.basics.game.word-class.adj.example-3"
+      ],
+      "words": [
+        "i18n:german.basics.game.word-class.adj.word-1",
+        "i18n:german.basics.game.word-class.adj.word-2",
+        "i18n:german.basics.game.word-class.adj.word-3",
+        "i18n:german.basics.game.word-class.adj.word-4",
+        "i18n:german.basics.game.word-class.adj.word-5",
+        "i18n:german.basics.game.word-class.adj.word-6",
+        "i18n:german.basics.game.word-class.adj.word-7",
+        "i18n:german.basics.game.word-class.adj.word-8",
+        "i18n:german.basics.game.word-class.adj.word-9",
+        "i18n:german.basics.game.word-class.adj.word-10",
+        "i18n:german.basics.game.word-class.adj.word-11",
+        "i18n:german.basics.game.word-class.adj.word-12",
+        "i18n:german.basics.game.word-class.adj.word-13",
+        "i18n:german.basics.game.word-class.adj.word-14",
+        "i18n:german.basics.game.word-class.adj.word-15",
+        "i18n:german.basics.game.word-class.adj.word-16",
+        "i18n:german.basics.game.word-class.adj.word-17",
+        "i18n:german.basics.game.word-class.adj.word-18",
+        "i18n:german.basics.game.word-class.adj.word-19",
+        "i18n:german.basics.game.word-class.adj.word-20",
+        "i18n:german.basics.game.word-class.adj.word-21",
+        "i18n:german.basics.game.word-class.adj.word-22",
+        "i18n:german.basics.game.word-class.adj.word-23",
+        "i18n:german.basics.game.word-class.adj.word-24",
+        "i18n:german.basics.game.word-class.adj.word-25",
+        "i18n:german.basics.game.word-class.adj.word-26",
+        "i18n:german.basics.game.word-class.adj.word-27",
+        "i18n:german.basics.game.word-class.adj.word-28",
+        "i18n:german.basics.game.word-class.adj.word-29",
+        "i18n:german.basics.game.word-class.adj.word-30",
+        "i18n:german.basics.game.word-class.adj.word-31",
+        "i18n:german.basics.game.word-class.adj.word-32",
+        "i18n:german.basics.game.word-class.adj.word-33",
+        "i18n:german.basics.game.word-class.adj.word-34",
+        "i18n:german.basics.game.word-class.adj.word-35",
+        "i18n:german.basics.game.word-class.adj.word-36",
+        "i18n:german.basics.game.word-class.adj.word-37",
+        "i18n:german.basics.game.word-class.adj.word-38",
+        "i18n:german.basics.game.word-class.adj.word-39",
+        "i18n:german.basics.game.word-class.adj.word-40",
+        "i18n:german.basics.game.word-class.adj.word-41",
+        "i18n:german.basics.game.word-class.adj.word-42",
+        "i18n:german.basics.game.word-class.adj.word-43",
+        "i18n:german.basics.game.word-class.adj.word-44",
+        "i18n:german.basics.game.word-class.adj.word-45",
+        "i18n:german.basics.game.word-class.adj.word-46"
+      ]
+    },
+    "article": {
+      "label": "i18n:german.basics.game.word-class.article.title",
+      "hint": "i18n:german.basics.game.word-class.article.hint",
+      "keyFact": "i18n:german.basics.game.word-class.article.key-fact",
+      "examples": [
+        "i18n:german.basics.game.word-class.article.example-1",
+        "i18n:german.basics.game.word-class.article.example-2",
+        "i18n:german.basics.game.word-class.article.example-3"
+      ],
+      "words": [
+        "i18n:german.basics.game.word-class.article.word-1",
+        "i18n:german.basics.game.word-class.article.word-2",
+        "i18n:german.basics.game.word-class.article.word-3",
+        "i18n:german.basics.game.word-class.article.word-4",
+        "i18n:german.basics.game.word-class.article.word-5",
+        "i18n:german.basics.game.word-class.article.word-6",
+        "i18n:german.basics.game.word-class.article.word-7",
+        "i18n:german.basics.game.word-class.article.word-8",
+        "i18n:german.basics.game.word-class.article.word-9",
+        "i18n:german.basics.game.word-class.article.word-10",
+        "i18n:german.basics.game.word-class.article.word-11",
+        "i18n:german.basics.game.word-class.article.word-12"
+      ]
+    },
+    "pron": {
+      "label": "i18n:german.basics.game.word-class.pron.title",
+      "hint": "i18n:german.basics.game.word-class.pron.hint",
+      "keyFact": "i18n:german.basics.game.word-class.pron.key-fact",
+      "examples": [
+        "i18n:german.basics.game.word-class.pron.example-1",
+        "i18n:german.basics.game.word-class.pron.example-2",
+        "i18n:german.basics.game.word-class.pron.example-3"
+      ],
+      "words": [
+        "i18n:german.basics.game.word-class.pron.word-1",
+        "i18n:german.basics.game.word-class.pron.word-2",
+        "i18n:german.basics.game.word-class.pron.word-3",
+        "i18n:german.basics.game.word-class.pron.word-4",
+        "i18n:german.basics.game.word-class.pron.word-5",
+        "i18n:german.basics.game.word-class.pron.word-6",
+        "i18n:german.basics.game.word-class.pron.word-7"
+      ]
+    },
+    "prep": {
+      "label": "i18n:german.basics.game.word-class.prep.title",
+      "hint": "i18n:german.basics.game.word-class.prep.hint",
+      "keyFact": "i18n:german.basics.game.word-class.prep.key-fact",
+      "examples": [
+        "i18n:german.basics.game.word-class.prep.example-1",
+        "i18n:german.basics.game.word-class.prep.example-2",
+        "i18n:german.basics.game.word-class.prep.example-3"
+      ],
+      "words": [
+        "i18n:german.basics.game.word-class.prep.word-1",
+        "i18n:german.basics.game.word-class.prep.word-2",
+        "i18n:german.basics.game.word-class.prep.word-3",
+        "i18n:german.basics.game.word-class.prep.word-4",
+        "i18n:german.basics.game.word-class.prep.word-5",
+        "i18n:german.basics.game.word-class.prep.word-6",
+        "i18n:german.basics.game.word-class.prep.word-7",
+        "i18n:german.basics.game.word-class.prep.word-8",
+        "i18n:german.basics.game.word-class.prep.word-9",
+        "i18n:german.basics.game.word-class.prep.word-10",
+        "i18n:german.basics.game.word-class.prep.word-11",
+        "i18n:german.basics.game.word-class.prep.word-12",
+        "i18n:german.basics.game.word-class.prep.word-13",
+        "i18n:german.basics.game.word-class.prep.word-14",
+        "i18n:german.basics.game.word-class.prep.word-15",
+        "i18n:german.basics.game.word-class.prep.word-16",
+        "i18n:german.basics.game.word-class.prep.word-17",
+        "i18n:german.basics.game.word-class.prep.word-18",
+        "i18n:german.basics.game.word-class.prep.word-19",
+        "i18n:german.basics.game.word-class.prep.word-20",
+        "i18n:german.basics.game.word-class.prep.word-21",
+        "i18n:german.basics.game.word-class.prep.word-22",
+        "i18n:german.basics.game.word-class.prep.word-23",
+        "i18n:german.basics.game.word-class.prep.word-24",
+        "i18n:german.basics.game.word-class.prep.word-25",
+        "i18n:german.basics.game.word-class.prep.word-26",
+        "i18n:german.basics.game.word-class.prep.word-27"
+      ]
+    },
+    "adverb": {
+      "label": "i18n:german.basics.game.word-class.adverb.title",
+      "hint": "i18n:german.basics.game.word-class.adverb.hint",
+      "keyFact": "i18n:german.basics.game.word-class.adverb.key-fact",
+      "examples": [
+        "i18n:german.basics.game.word-class.adverb.example-1",
+        "i18n:german.basics.game.word-class.adverb.example-2",
+        "i18n:german.basics.game.word-class.adverb.example-3"
+      ],
+      "words": [
+        "i18n:german.basics.game.word-class.adverb.word-1",
+        "i18n:german.basics.game.word-class.adverb.word-2",
+        "i18n:german.basics.game.word-class.adverb.word-3",
+        "i18n:german.basics.game.word-class.adverb.word-4",
+        "i18n:german.basics.game.word-class.adverb.word-5",
+        "i18n:german.basics.game.word-class.adverb.word-6",
+        "i18n:german.basics.game.word-class.adverb.word-7",
+        "i18n:german.basics.game.word-class.adverb.word-8",
+        "i18n:german.basics.game.word-class.adverb.word-9",
+        "i18n:german.basics.game.word-class.adverb.word-10",
+        "i18n:german.basics.game.word-class.adverb.word-11",
+        "i18n:german.basics.game.word-class.adverb.word-12",
+        "i18n:german.basics.game.word-class.adverb.word-13",
+        "i18n:german.basics.game.word-class.adverb.word-14",
+        "i18n:german.basics.game.word-class.adverb.word-15",
+        "i18n:german.basics.game.word-class.adverb.word-16",
+        "i18n:german.basics.game.word-class.adverb.word-17",
+        "i18n:german.basics.game.word-class.adverb.word-18",
+        "i18n:german.basics.game.word-class.adverb.word-19",
+        "i18n:german.basics.game.word-class.adverb.word-20",
+        "i18n:german.basics.game.word-class.adverb.word-21",
+        "i18n:german.basics.game.word-class.adverb.word-22",
+        "i18n:german.basics.game.word-class.adverb.word-23",
+        "i18n:german.basics.game.word-class.adverb.word-24",
+        "i18n:german.basics.game.word-class.adverb.word-25"
+      ]
+    }
+  }
+}

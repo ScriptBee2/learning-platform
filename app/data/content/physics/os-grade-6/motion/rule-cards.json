@@ -1,0 +1,533 @@
+{
+  "sections": [
+    {
+      "id": "motions",
+      "title": "i18n:physics.motion.punch-card.chapter-motions.heading",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "i18n:physics.motion.punch-card.linear-motion.title",
+          "cardText": "i18n:physics.motion.punch-card.linear-motion.card",
+          "image": "assets/images/physics/motion-linear.svg",
+          "keyFact": "i18n:physics.motion.punch-card.linear-motion.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.linear-motion.example-1.word",
+              "note": "i18n:physics.motion.punch-card.linear-motion.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.linear-motion.example-2.word",
+              "note": "i18n:physics.motion.punch-card.linear-motion.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.linear-motion.example-3.word",
+              "note": "i18n:physics.motion.punch-card.linear-motion.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.circular-motion.title",
+          "cardText": "i18n:physics.motion.punch-card.circular-motion.card",
+          "image": "assets/images/physics/motion-circle.svg",
+          "keyFact": "i18n:physics.motion.punch-card.circular-motion.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.circular-motion.example-1.word",
+              "note": "i18n:physics.motion.punch-card.circular-motion.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.circular-motion.example-2.word",
+              "note": "i18n:physics.motion.punch-card.circular-motion.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.circular-motion.example-3.word",
+              "note": "i18n:physics.motion.punch-card.circular-motion.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.oscillation.title",
+          "cardText": "i18n:physics.motion.punch-card.oscillation.card",
+          "image": "assets/images/physics/motion-oscillation.svg",
+          "keyFact": "i18n:physics.motion.punch-card.oscillation.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.oscillation.example-1.word",
+              "note": "i18n:physics.motion.punch-card.oscillation.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.oscillation.example-2.word",
+              "note": "i18n:physics.motion.punch-card.oscillation.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.oscillation.example-3.word",
+              "note": "i18n:physics.motion.punch-card.oscillation.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.uniform.title",
+          "cardText": "i18n:physics.motion.punch-card.uniform.card",
+          "image": "assets/images/physics/motion-uniform.svg",
+          "keyFact": "i18n:physics.motion.punch-card.uniform.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.uniform.example-1.word",
+              "note": "i18n:physics.motion.punch-card.uniform.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.uniform.example-2.word",
+              "note": "i18n:physics.motion.punch-card.uniform.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.uniform.example-3.word",
+              "note": "i18n:physics.motion.punch-card.uniform.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.non-uniform.title",
+          "cardText": "i18n:physics.motion.punch-card.non-uniform.card",
+          "image": "assets/images/physics/motion-non-uniform.svg",
+          "keyFact": "i18n:physics.motion.punch-card.non-uniform.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.non-uniform.example-1.word",
+              "note": "i18n:physics.motion.punch-card.non-uniform.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.non-uniform.example-2.word",
+              "note": "i18n:physics.motion.punch-card.non-uniform.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.non-uniform.example-3.word",
+              "note": "i18n:physics.motion.punch-card.non-uniform.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "title": "i18n:physics.motion.punch-card.chapter-speed.heading",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "i18n:physics.motion.punch-card.what-is-speed.title",
+          "cardText": "i18n:physics.motion.punch-card.what-is-speed.card",
+          "image": "assets/images/physics/motion-speed.svg",
+          "keyFact": "i18n:physics.motion.punch-card.what-is-speed.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.what-is-speed.example-1.word",
+              "note": "i18n:physics.motion.punch-card.what-is-speed.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.what-is-speed.example-2.word",
+              "note": "i18n:physics.motion.punch-card.what-is-speed.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.units.title",
+          "card": "\\text{km/h} \\quad \\text{m/s}",
+          "keyFact": "i18n:physics.motion.punch-card.units.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.units.example-1.word",
+              "note": "i18n:physics.motion.punch-card.units.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.units.example-2.word",
+              "note": "i18n:physics.motion.punch-card.units.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.units.example-3.word",
+              "note": "i18n:physics.motion.punch-card.units.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.how-fast-is.title",
+          "cardText": "i18n:physics.motion.punch-card.how-fast-is.card",
+          "image": "assets/images/physics/motion-speed-ladder.svg",
+          "keyFact": "i18n:physics.motion.punch-card.how-fast-is.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.how-fast-is.example-1.word",
+              "note": "i18n:physics.motion.punch-card.how-fast-is.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.how-fast-is.example-2.word",
+              "note": "i18n:physics.motion.punch-card.how-fast-is.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.how-fast-is.example-3.word",
+              "note": "i18n:physics.motion.punch-card.how-fast-is.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.the-longer-the-further.title",
+          "cardText": "i18n:physics.motion.punch-card.the-longer-the-further.card",
+          "image": "assets/images/physics/motion-the-longer-the-further.svg",
+          "keyFact": "i18n:physics.motion.punch-card.the-longer-the-further.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.the-longer-the-further.example-1.word",
+              "note": "i18n:physics.motion.punch-card.the-longer-the-further.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.the-longer-the-further.example-2.word",
+              "note": "i18n:physics.motion.punch-card.the-longer-the-further.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.the-longer-the-further.example-3.word",
+              "note": "i18n:physics.motion.punch-card.the-longer-the-further.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.convert-m-s-and-km-h.title",
+          "card": "\\text{m/s} \\;\\underset{:\\,3\\komma 6}{\\overset{\\cdot\\,3\\komma 6}{\\rightleftarrows}}\\; \\text{km/h}",
+          "keyFact": "i18n:physics.motion.punch-card.convert-m-s-and-km-h.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.convert-m-s-and-km-h.example-1.word",
+              "note": "i18n:physics.motion.punch-card.convert-m-s-and-km-h.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.convert-m-s-and-km-h.example-2.word",
+              "note": "i18n:physics.motion.punch-card.convert-m-s-and-km-h.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.convert-m-s-and-km-h.example-3.word",
+              "note": "i18n:physics.motion.punch-card.convert-m-s-and-km-h.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distance",
+      "title": "i18n:physics.motion.punch-card.chapter-distance.heading",
+      "accent": "amber",
+      "rules": [
+        {
+          "label": "i18n:physics.motion.punch-card.given-wanted-solution.title",
+          "cardText": "i18n:physics.motion.punch-card.given-wanted-solution.card",
+          "keyFact": "i18n:physics.motion.punch-card.given-wanted-solution.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.given-wanted-solution.example-1.word",
+              "note": "i18n:physics.motion.punch-card.given-wanted-solution.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.given-wanted-solution.example-2.word",
+              "note": "i18n:physics.motion.punch-card.given-wanted-solution.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.given-wanted-solution.example-3.word",
+              "note": "i18n:physics.motion.punch-card.given-wanted-solution.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.rule-of-three-table.title",
+          "card": "\\begin{aligned} 1\\,\\text{h} &\\to 15\\,\\text{km} \\\\ 2\\,\\text{h} &\\to 30\\,\\text{km} \\end{aligned}",
+          "image": "assets/images/physics/motion-rule-of-three.svg",
+          "keyFact": "i18n:physics.motion.punch-card.rule-of-three-table.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.rule-of-three-table.example-1.word",
+              "note": "i18n:physics.motion.punch-card.rule-of-three-table.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.rule-of-three-table.example-2.word",
+              "note": "i18n:physics.motion.punch-card.rule-of-three-table.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.rule-of-three-table.example-3.word",
+              "note": "i18n:physics.motion.punch-card.rule-of-three-table.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.minutes-in-hours.title",
+          "card": "\\begin{aligned} 30\\,\\text{min} &= 0\\komma 5\\,\\text{h} \\\\ 20\\,\\text{min} &= \\tfrac{1}{3}\\,\\text{h} \\end{aligned}",
+          "image": "assets/images/physics/motion-minutes-clock.svg",
+          "keyFact": "i18n:physics.motion.punch-card.minutes-in-hours.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.minutes-in-hours.example-1.word",
+              "note": "i18n:physics.motion.punch-card.minutes-in-hours.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.minutes-in-hours.example-2.word",
+              "note": "i18n:physics.motion.punch-card.minutes-in-hours.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.minutes-in-hours.example-3.word",
+              "note": "i18n:physics.motion.punch-card.minutes-in-hours.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.formula-for-the-distance.title",
+          "card": "s = v \\cdot t",
+          "keyFact": "i18n:physics.motion.punch-card.formula-for-the-distance.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.formula-for-the-distance.example-1.word",
+              "note": "i18n:physics.motion.punch-card.formula-for-the-distance.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.formula-for-the-distance.example-2.word",
+              "note": "i18n:physics.motion.punch-card.formula-for-the-distance.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.formula-for-the-distance.example-3.word",
+              "note": "i18n:physics.motion.punch-card.formula-for-the-distance.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.fits-the-result.title",
+          "cardText": "i18n:physics.motion.punch-card.fits-the-result.card",
+          "keyFact": "i18n:physics.motion.punch-card.fits-the-result.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.fits-the-result.example-1.word",
+              "note": "i18n:physics.motion.punch-card.fits-the-result.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.fits-the-result.example-2.word",
+              "note": "i18n:physics.motion.punch-card.fits-the-result.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.fits-the-result.example-3.word",
+              "note": "i18n:physics.motion.punch-card.fits-the-result.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time-speed",
+      "title": "i18n:physics.motion.punch-card.chapter-time-speed.heading",
+      "accent": "orange",
+      "rules": [
+        {
+          "label": "i18n:physics.motion.punch-card.calculate-time.title",
+          "card": "t = s \\,:\\, v",
+          "keyFact": "i18n:physics.motion.punch-card.calculate-time.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.calculate-time.example-1.word",
+              "note": "i18n:physics.motion.punch-card.calculate-time.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.calculate-time.example-2.word",
+              "note": "i18n:physics.motion.punch-card.calculate-time.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.calculate-time.example-3.word",
+              "note": "i18n:physics.motion.punch-card.calculate-time.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.calculate-speed.title",
+          "card": "v = s \\,:\\, t",
+          "image": "assets/images/physics/motion-bus-a-b.svg",
+          "keyFact": "i18n:physics.motion.punch-card.calculate-speed.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.calculate-speed.example-1.word",
+              "note": "i18n:physics.motion.punch-card.calculate-speed.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.calculate-speed.example-2.word",
+              "note": "i18n:physics.motion.punch-card.calculate-speed.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.calculate-speed.example-3.word",
+              "note": "i18n:physics.motion.punch-card.calculate-speed.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.the-faster-the-shorter.title",
+          "cardText": "i18n:physics.motion.punch-card.the-faster-the-shorter.card",
+          "image": "assets/images/physics/motion-faster-shorter.svg",
+          "keyFact": "i18n:physics.motion.punch-card.the-faster-the-shorter.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.the-faster-the-shorter.example-1.word",
+              "note": "i18n:physics.motion.punch-card.the-faster-the-shorter.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.the-faster-the-shorter.example-2.word",
+              "note": "i18n:physics.motion.punch-card.the-faster-the-shorter.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.the-faster-the-shorter.example-3.word",
+              "note": "i18n:physics.motion.punch-card.the-faster-the-shorter.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.average-speed.title",
+          "cardText": "i18n:physics.motion.punch-card.average-speed.card",
+          "keyFact": "i18n:physics.motion.punch-card.average-speed.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.average-speed.example-1.word",
+              "note": "i18n:physics.motion.punch-card.average-speed.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.average-speed.example-2.word",
+              "note": "i18n:physics.motion.punch-card.average-speed.example-2.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagrams",
+      "title": "i18n:physics.motion.punch-card.chapter-diagrams.heading",
+      "accent": "cyan",
+      "rules": [
+        {
+          "label": "i18n:physics.motion.punch-card.distance-time-diagram.title",
+          "cardText": "i18n:physics.motion.punch-card.distance-time-diagram.card",
+          "image": "assets/images/physics/motion-distance-time.svg",
+          "keyFact": "i18n:physics.motion.punch-card.distance-time-diagram.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.distance-time-diagram.example-1.word",
+              "note": "i18n:physics.motion.punch-card.distance-time-diagram.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.distance-time-diagram.example-2.word",
+              "note": "i18n:physics.motion.punch-card.distance-time-diagram.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.steep-line.title",
+          "cardText": "i18n:physics.motion.punch-card.steep-line.card",
+          "image": "assets/images/physics/motion-steep-flat.svg",
+          "keyFact": "i18n:physics.motion.punch-card.steep-line.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.steep-line.example-1.word",
+              "note": "i18n:physics.motion.punch-card.steep-line.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.steep-line.example-2.word",
+              "note": "i18n:physics.motion.punch-card.steep-line.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.horizontal-line.title",
+          "cardText": "i18n:physics.motion.punch-card.horizontal-line.card",
+          "image": "assets/images/physics/motion-pause.svg",
+          "keyFact": "i18n:physics.motion.punch-card.horizontal-line.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.horizontal-line.example-1.word",
+              "note": "i18n:physics.motion.punch-card.horizontal-line.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.horizontal-line.example-2.word",
+              "note": "i18n:physics.motion.punch-card.horizontal-line.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.horizontal-line.example-3.word",
+              "note": "i18n:physics.motion.punch-card.horizontal-line.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mistakes",
+      "title": "i18n:physics.motion.punch-card.chapter-mistakes.heading",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "i18n:physics.motion.punch-card.minutes-trap.title",
+          "card": "20\\,\\text{min} \\ne 0\\komma 2\\,\\text{h}",
+          "keyFact": "i18n:physics.motion.punch-card.minutes-trap.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.minutes-trap.example-1.word",
+              "note": "i18n:physics.motion.punch-card.minutes-trap.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.minutes-trap.example-2.word",
+              "note": "i18n:physics.motion.punch-card.minutes-trap.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.minutes-trap.example-3.word",
+              "note": "i18n:physics.motion.punch-card.minutes-trap.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.formula-reversed.title",
+          "card": "t \\ne v \\,:\\, s",
+          "image": "assets/images/physics/motion-formula-triangle.svg",
+          "keyFact": "i18n:physics.motion.punch-card.formula-reversed.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.formula-reversed.example-1.word",
+              "note": "i18n:physics.motion.punch-card.formula-reversed.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.formula-reversed.example-2.word",
+              "note": "i18n:physics.motion.punch-card.formula-reversed.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.3-6-reversed.title",
+          "card": "10\\,\\text{m/s} \\ne 2\\komma 8\\,\\text{km/h}",
+          "keyFact": "i18n:physics.motion.punch-card.3-6-reversed.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.3-6-reversed.example-1.word",
+              "note": "i18n:physics.motion.punch-card.3-6-reversed.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.3-6-reversed.example-2.word",
+              "note": "i18n:physics.motion.punch-card.3-6-reversed.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:physics.motion.punch-card.speed-not-average.title",
+          "cardText": "i18n:physics.motion.punch-card.speed-not-average.card",
+          "image": "assets/images/physics/motion-average.svg",
+          "keyFact": "i18n:physics.motion.punch-card.speed-not-average.key-fact",
+          "examples": [
+            {
+              "word": "i18n:physics.motion.punch-card.speed-not-average.example-1.word",
+              "note": "i18n:physics.motion.punch-card.speed-not-average.example-1.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.speed-not-average.example-2.word",
+              "note": "i18n:physics.motion.punch-card.speed-not-average.example-2.note"
+            },
+            {
+              "word": "i18n:physics.motion.punch-card.speed-not-average.example-3.word",
+              "note": "i18n:physics.motion.punch-card.speed-not-average.example-3.note"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "modules": [
+    "german-os-grade-5-basics",
+    "english-os-grade-5-basics"
+  ],
+  "language": "de",
+  "mascot": {
+    "type": "fish",
+    "name": "Mac Blubb"
+  }
+}

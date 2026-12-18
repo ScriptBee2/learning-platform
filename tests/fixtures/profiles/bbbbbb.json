@@ -1,5 +1,0 @@
-{
-  "module": ["mathe-sek2-grundlagen", "mathe-sek2-termumformung", "chemie-sek2-bindungsarten"],
-  "sprache": "de",
-  "maskottchen": { "typ": "hamster", "name": "Testi" }
-}

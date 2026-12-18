@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- Shell model of chlorine. Colours (token = CSS variable in app/css/theme.css): shell #475569 (fixed value),
+       outer shell #22d3ee = token cyan, electron #fbbf24 = token yellow with edge #92400e (fixed value),
+       nucleus #1e293b = token text-strong, nuclear charge #ffffff (fixed value). -->
+  <circle cx="100" cy="100" r="26" fill="none" stroke="#475569" stroke-width="2"/>
+  <circle cx="100.0" cy="74.0" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="100.0" cy="126.0" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="56" fill="none" stroke="#475569" stroke-width="2"/>
+  <circle cx="100.0" cy="44.0" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="139.6" cy="60.4" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="156.0" cy="100.0" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="139.6" cy="139.6" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="100.0" cy="156.0" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="60.4" cy="139.6" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="44.0" cy="100.0" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="60.4" cy="60.4" r="5" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="100.0" cy="14.0" r="6" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="167.2" cy="46.4" r="6" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="183.8" cy="119.1" r="6" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="137.3" cy="177.5" r="6" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="62.7" cy="177.5" r="6" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="16.2" cy="119.1" r="6" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="32.8" cy="46.4" r="6" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+  <circle cx="100" cy="100" r="16" fill="#1e293b"/>
+  <text x="100" y="100" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="central">17+</text>
+</svg>

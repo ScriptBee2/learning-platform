@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 110" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <rect x="131.0" y="35.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="155.0" y="35.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="124.5" y="42.0" width="48" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <text x="182.2" y="52.0" fill="#1e293b" font-size="28" font-weight="800" data-i18n="math.image.power.1"></text>
+  <text x="221.5" y="65.5" fill="#1e293b" font-size="42" font-weight="800" data-i18n="math.image.power.2"></text>
+  <rect x="260.0" y="35.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="284.0" y="35.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="253.5" y="42.0" width="48" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <text x="321.2" y="66.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="math.image.power.3"></text>
+  <rect x="347.0" y="35.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="371.0" y="35.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="340.5" y="42.0" width="48" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+  <text x="408.2" y="66.0" fill="#1e293b" font-size="42" font-weight="800" data-i18n="math.image.power.4"></text>
+  <rect x="434.0" y="35.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="458.0" y="35.0" width="11" height="9" rx="2" fill="#f87171" stroke="#991b1b" stroke-width="2.5"/>
+  <rect x="427.5" y="42.0" width="48" height="26" rx="4" fill="#fcbcbc" stroke="#991b1b" stroke-width="2.5"/>
+</svg>

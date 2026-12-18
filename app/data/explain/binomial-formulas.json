@@ -1,0 +1,34 @@
+{
+  "title": "i18n:math.explanation.binomial-formulas.title",
+  "subtitle": "i18n:math.explanation.binomial-formulas.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.binomial-formulas.scene-1.heading",
+      "text": "i18n:math.explanation.binomial-formulas.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.binomial-formulas.scene-2.heading",
+      "text": "i18n:math.explanation.binomial-formulas.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.binomial-formulas.scene-3.heading",
+      "text": "i18n:math.explanation.binomial-formulas.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.binomial-formulas.scene-4.heading",
+      "text": "i18n:math.explanation.binomial-formulas.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.binomial-formulas.scene-5.heading",
+      "text": "i18n:math.explanation.binomial-formulas.scene-5.text"
+    }
+  ],
+  "labels": {
+    "tagExpand": "i18n:math.explanation.binomial-formulas.caption.tag-expand",
+    "tagMinus": "i18n:math.explanation.binomial-formulas.caption.tag-minus",
+    "tagFactorize": "i18n:math.explanation.binomial-formulas.caption.tag-factorize",
+    "directly": "i18n:math.explanation.binomial-formulas.caption.directly",
+    "withFormula": "i18n:math.explanation.binomial-formulas.caption.with-formula",
+    "bothWays": "i18n:math.explanation.binomial-formulas.caption.both-ways"
+  }
+}

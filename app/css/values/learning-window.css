@@ -1,0 +1,181 @@
+/* Values from design/learning-window.md: window, sheet, start screen, result, question back. */
+
+:root { --dot-open: color-mix(in srgb, var(--neutral) 30%, var(--surface)); }
+
+.learn-window {
+  --lw-height: min(800px, 100dvh - 2 * max(var(--sp-6), 7vh));
+  --window-top: max(var(--sp-6), 7vh);
+}
+.overlay:has(> .learn-window) { --pad-overlay-top: 0px; }
+.learn-window__strip { --quiz-strip: 6px; --quiz-strip-fill: var(--accent); --learn-window-strip-display: block; }
+.learn-dots { --dot-size: 9px; }
+.learn-dot {
+  --dot-fill: var(--dot-open);
+  --dot-ring: none;
+  --dot-large: none;
+}
+.learn-dot, .expl-dots span { --dot-radius: 50%; }
+.learn-dot--ok { --dot-fill: var(--accent); }
+.learn-dot--no {
+  --dot-fill: var(--surface);
+  --dot-ring: inset 0 0 0 2px var(--accent);
+}
+.learn-dot--current {
+  --dot-fill: var(--accent);
+  --dot-ring: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent);
+  --dot-large: scale(1.45);
+}
+.exercise-counter {
+  --counter-size: var(--fs-xs);
+  --counter-color: var(--text-muted);
+}
+/* layout switches: PC head with dots or counter and ×; phone title bar, dots and „Beenden“ */
+.learn-title { --learn-title-display: none; }
+.learn-window__head {
+  --learn-window-head-display: flex;
+  --learn-head-inner: var(--pad-title-bar-top) var(--pad-x-corner) 0 var(--pad-title-bar-left);
+}
+.learn-window__content { --content-top: var(--gap-title-content); }
+.exercise .learn-dots { --learn-dots-display: none; }
+.learn-dots { --learn-dots-display: flex; }
+.exercise-counter { --exercise-counter-display: block; }
+.learn-window__head .close { --close-display: flex; }
+.learn-quit { --learn-quit-display: none; }
+
+/* ---------- Blatt ---------- */
+.paper {
+  --sheet-fill: var(--checks-cross), var(--checks-long), var(--paper);
+  --sheet-overhang: hidden;
+  --sheet-radius: 3px;
+  --sheet-shadow: var(--shadow-paper);
+}
+.paper__band {
+  --sheet-band: 14px;
+  --sheet-band-fill: color-mix(in srgb, var(--accent) 42%, var(--paper));
+  --paper-band-display: block;
+}
+.paper__line {
+  --sheet-line: 1.5px;
+  --sheet-line-fill: var(--paper-red);
+  --paper-line-display: block;
+}
+.paper__content { --paper-content-inner-top: var(--pad-sheet); }
+
+/* ---------- Startschirm ---------- */
+.start__title {
+  --start-title: var(--fs-2xl);
+  --start-line: none;
+  --start-title-justify: center;
+  --start-title-inner-bottom: 0px;
+}
+.start__title svg {
+  --start-icon: 26px;
+  --start-icon-color: var(--accent-text);
+}
+.start__sub {
+  --sub-color: var(--text-muted);
+  --sub-size: var(--fs-md);
+  --start-sub-display: block;
+}
+.level-card__bars i {
+  --bar-width: 6px;
+  --bar-radius: 2px;
+  --bar-fill: var(--dot-open);
+}
+.level-card__bars i:nth-child(1) { --bar-height: 10px; }
+.level-card__bars i:nth-child(2) { --bar-height: 15px; }
+.level-card__bars i:nth-child(3) { --bar-height: 20px; }
+.level-card__bars i.on { --bar-fill: var(--accent); }
+.level-card__name {
+  --name-size: var(--fs-md);
+  --name-color: var(--text-strong);
+}
+.level-card__desc {
+  --desc-size: var(--fs-sm);
+  --desc-color: var(--text-muted);
+}
+
+/* ---------- Ergebnis ---------- */
+.qz-done__score {
+  --sentence-size: var(--fs-lg);
+  --sentence-color: var(--text-muted);
+}
+.qz-done__score b {
+  --score-size: var(--fs-xl);
+  --score-color: var(--accent-text);
+}
+.exercise-score {
+  --sentence-size: var(--fs-2xl);
+  --sentence-color: var(--text);
+}
+.qz-done__btns { --qz-done-btns-display: flex; }
+.exercise-result-btns { --exercise-result-btns-display: flex; }
+.learn-end { --learn-end-display: none; }
+.qz-done { --qz-done-flex: none; }
+.exercise-result { --exercise-result-flex: none; }
+
+@media (max-width: 600px) {
+  .learn-window {
+    --lw-height: 100%;
+    --window-top: 0px;
+  }
+  .learn-window__strip { --learn-window-strip-display: none; }
+  .learn-dots { --dot-open: color-mix(in srgb, var(--neutral) 55%, var(--bg)); }
+  .learn-window.is-running .learn-title { --learn-title-display: flex; }
+  .learn-title {
+    --lt-line: 1px solid var(--border);
+  }
+  .learn-title__name {
+    --lt-size: var(--fs-xl);
+    --lt-color: var(--text-strong);
+  }
+  .learn-title__name .panel__icon {
+    --lt-icon: 1em;
+    --lt-icon-color: var(--accent-text);
+  }
+  .learn-title__level {
+    --level-fill: color-mix(in srgb, var(--accent) 18%, var(--surface));
+    --level-font: var(--accent-text);
+    --level-size: var(--fs-sm);
+    --level-radius: var(--r-pill);
+    --level-weight: 700;
+  }
+  .learn-window__head {
+    --learn-head-inner: var(--pad-learn-head-top) var(--pad-learn-head-side) var(--pad-learn-head-bottom);
+  }
+  .learn-window__head:not(:has(.learn-dot)) { --learn-window-head-display: none; }
+  .learn-window:not(:has(.learn-dot)) .learn-window__content { --content-top: var(--sp-5); }
+  .exercise .learn-dots { --learn-dots-display: flex; }
+  .exercise-counter { --exercise-counter-display: none; }
+  .learn-window__head .close { --close-display: none; }
+  .learn-window.is-running .learn-quit { --learn-quit-display: flex; }
+
+  .start__title {
+    --start-title: var(--fs-xl);
+    --start-line: 1px solid var(--border);
+    --start-title-justify: flex-start;
+    --start-title-inner-bottom: var(--gap-line-title);
+  }
+  .start__sub { --start-sub-display: none; }
+
+  .qz-done__score { --sentence-size: 1.1rem; }
+  .qz-done__score b { --score-size: 2.2rem; }
+  .qz-done__btns { --qz-done-btns-display: none; }
+  .exercise-result-btns { --exercise-result-btns-display: none; }
+  .learn-end { --learn-end-display: flex; }
+  .qz-done { --qz-done-flex: 1 1 auto; }
+  .exercise-result { --exercise-result-flex: 1 1 auto; }
+
+  .learn-confirm { --cf-veil: var(--backdrop-soft); }
+  .learn-confirm__box {
+    --cf-fill: var(--surface);
+    --cf-radius: var(--r-xl) var(--r-xl) 0 0;
+    --cf-shadow: var(--shadow-lg);
+    --cf-bottom: env(safe-area-inset-bottom);
+  }
+  .learn-confirm__question {
+    --cf-question: var(--fs-xl);
+    --cf-question-color: var(--text-strong);
+  }
+  .learn-confirm__text { --cf-text: var(--text-muted); }
+}

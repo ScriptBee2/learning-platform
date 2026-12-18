@@ -1,0 +1,436 @@
+/* Values from design/start-and-subject-pages.md: tables „Startseite“, „Willkommensseite“, „Fachseite“, row for row.
+   Also, as variables after the schema in DESIGN.md („Variablen-Tabellen“, Layout-Wechsel): what the trees switch on the phone,
+   the position of the „liegt über“ parts (table „Lage außerhalb des Flusses“), and what the column „wirkt auf“
+   names in brackets (line height, colour). PC first, then the phone. */
+
+/* =====================================================================
+   Startseite
+   ===================================================================== */
+
+.page--hub { --page-height: 100dvh; }
+
+/* tree: Spalte, mittig · Handy: Spalte, oben, Text mittig, Kinder gestreckt */
+.page--start {
+  --page-start-align: center;
+  --page-start-justify: center;
+  --page-start-text: start;
+}
+
+.hero__logo { --logo-height: clamp(120px, 20vw, 190px); }
+
+.choices {
+  --choices-width: calc(4 * 220px + 3 * var(--gap-note));
+  /* tree: Zeile mit Umbruch, mittig, steht mittig · Handy: Spalte, Kinder volle Breite, oben */
+  --choices-direction: row;
+  --choices-align: center;
+  --choices-justify: center;
+}
+
+.choice--postit {
+  --postit-width: 220px;
+  --postit-height: 220px;
+  --postit-fill: color-mix(in srgb, var(--accent) 30%, var(--paper));
+  --postit-radius: 2px;
+  --postit-shadow: var(--shadow-postit);
+  --postit-lift: translate(-4px, -4px) rotate(-2deg);
+  --strip-height: 18px;
+}
+
+.choice__strip {
+  --strip-fill: color-mix(in srgb, var(--accent) 42%, var(--paper));
+  /* liegt über: oben, volle Breite */
+}
+
+/* tree: Spalte, mittig, füllt den Rest · Handy: Zeile, Icon und Titel links, height from the content */
+.choice__content {
+  --choice-content-direction: column;
+  --choice-content-justify: center;
+  --choice-content-flex: 1 1 0;
+  --choice-content-gutter: var(--gap-below);   /* Icon → Titel auf dem Post-it am PC */
+}
+.choice--postit .choice__content { --content-text: center; }
+.choice--postit .choice__icon { --postit-icon: 46px; }
+.choice__icon { --icon-color: var(--accent-text); }
+
+.choice__title {
+  --title-family: var(--font-hand);
+  --title-color: var(--ink);
+  --title-row: 1.15;
+}
+.choice--postit .choice__title { --postit-title: var(--fs-2xl); }
+
+.stack {
+  --tilt: 0deg;   /* set by JS as style */
+  --tilt-factor: 1;
+}
+
+.stack__sheet {
+  --stack-shadow: var(--shadow-sheet);
+  --stack-radius: 2px;
+  /* liegt über: hinter dem Post-it, gleich groß */
+}
+.stack__sheet:first-child {
+  --stack-fill: color-mix(in srgb, var(--accent) 10%, var(--paper));
+  --stack-position: translate(9px, 8px) rotate(2deg);
+  --stack-position-hover: translate(30px, 6px) rotate(9deg);
+}
+.stack__sheet:nth-child(2) {
+  --stack-fill: color-mix(in srgb, var(--accent) 18%, var(--paper));
+  --stack-position: translate(4px, 4px) rotate(1deg);
+  --stack-position-hover: translate(15px, 2px) rotate(4.5deg);
+}
+
+/* 601–1180 px: two post-its per row */
+@media (min-width: 601px) and (max-width: 1180px) {
+  .choices:not(.choices--cards) { --choices-width: calc(2 * 220px + var(--gap-note)); }
+}
+
+/* =====================================================================
+   Willkommensseite
+   ===================================================================== */
+
+.page--welcome {
+  --welcome-max: 1120px;
+  --welcome-logo: clamp(110px, 24vh, 240px);
+  --sheet-border: clamp(36px, 4vw, 54px);
+  --mascot-size: clamp(66px, 12vh, 118px);
+}
+
+/* tree: PC Raster, zwei Spalten (0.9fr | 1.1fr) · bis 900 px eine Spalte · Handy: Kopf aufgelöst */
+.welcome {
+  --welcome-columns: 0.9fr 1.1fr;
+  --welcome-areas: "head sheet";
+  --welcome-gutter: var(--gap-welcome-columns);
+}
+.welcome__head { --welcome-head-display: flex; }
+
+.welcome__sentence {
+  --welcome-sentence-size: clamp(1.5rem, 3.8vh, 2.3rem);
+  --welcome-sentence-family: var(--font-hand);
+  --welcome-sentence-row: 1.25;
+  --welcome-sentence-color: var(--ink);
+}
+
+.wish-note {
+  --wish-fill: color-mix(in srgb, var(--yellow) 40%, var(--paper));
+  --wish-shadow: var(--shadow-postit);
+  --wish-rotation: -1.2deg;
+  --wish-width: 30ch;
+  --wish-font: var(--fs-md);
+  --wish-color: var(--text-strong);
+  --wish-note-self-horizontal: auto;   /* Handy: steht mittig */
+}
+.wish-note svg {
+  --wish-symbol: 26px;
+  --wish-symbol-color: var(--yellow-text);
+}
+.wish-note__strip {
+  --strip-size-width: 80px;   /* „80px · 18px“: width · height */
+  --strip-size-height: 18px;
+  --strip-fill: color-mix(in srgb, var(--surface) 70%, transparent);
+  --strip-shadow: var(--shadow-sm);
+  --strip-rotation: 2deg;
+  /* liegt über: oben mittig, 9 px über der Oberkante */
+  --wish-note-strip-top: -9px;
+}
+
+.sheet {
+  --sheet-fill: var(--checks), var(--paper);
+  --sheet-radius: 4px;
+  --sheet-shadow: var(--shadow-paper);
+  --sheet-rotation: 0.6deg;
+  --sheet-gap: 0px;   /* Handy: Kopf → Blatt as margin-top (the grid has no gap there) */
+}
+.sheet__line {
+  --line-color: var(--paper-red);
+  --sheet-line-width: 2px;
+  /* liegt über: oben bis unten, links bei --sheet-border */
+}
+.sheet__title {
+  --sheet-title-size: clamp(1.5rem, 3.6vh, 2.1rem);
+  --sheet-title-family: var(--font-hand);
+  --sheet-title-color: var(--ink);
+}
+.sheet__list li {
+  --image-size: clamp(40px, 5.5vh, 52px);
+  --sheet-list-li-columns: var(--image-size) 1fr;   /* Raster, zwei Spalten (Bild | Text) */
+}
+.sheet__image {
+  --image-fill: color-mix(in srgb, var(--accent) 30%, var(--paper));
+  --image-radius: var(--r-md);
+  --image-color: var(--text);
+  --sheet-image-rows: span 2;     /* über zwei Zeilen */
+  --sheet-image-symbol: 62%;      /* Symbol, 62 % der Fläche */
+}
+.sheet__name {
+  --name-size: clamp(1.25rem, 2.8vh, 1.6rem);
+  --name-family: var(--font-hand);
+  --name-row: 1.1;
+  --name-color: var(--ink);
+}
+.sheet__text {
+  --text-size: clamp(14px, 1.9vh, 17px);
+  --text-color: var(--text);
+  --text-row: var(--lh-normal);
+}
+.sheet__figures {
+  /* liegt über: links --sheet-border, rechts 0, unten 0.45 × Figurgröße unter der Blattkante */
+  --sheet-figures-bottom: calc(-0.45 * var(--mascot-size));
+}
+
+/* narrow PC (601–900 px): one column, head above the sheet */
+@media (min-width: 601px) and (max-width: 900px) {
+  .page--welcome {
+    --welcome-max: 560px;
+    --welcome-logo: clamp(90px, 15vh, 160px);
+  }
+  .welcome {
+    --welcome-columns: 1fr;
+    --welcome-areas: "head" "sheet";
+  }
+}
+
+/* =====================================================================
+   Fachseite
+   ===================================================================== */
+
+.page--subject .hero__title { --hero-title: var(--fs-hero); }
+.hero__title {
+  --hero-title: var(--fs-hero);
+  --title-family: var(--font-hand);
+  --title-color: var(--ink);
+  --title-row: 1.1;
+}
+.hero__subtitle {
+  --subtitle-size: var(--fs-lg);
+  --subtitle-color: var(--text-muted);
+  --subtitle-top: var(--sp-2);
+}
+.choice--card {
+  --card-width: 250px;
+  --card-height: 230px;
+  --card-radius: 4px;
+  --card-overhang: hidden;
+  --card-border: 1.5px solid var(--sidebar-edge);
+  --card-shadow: var(--shadow-sm);
+  --card-fill: var(--checks-cross), var(--checks-long), var(--paper);
+  --card-lift: translateY(-5px);
+  --card-shadow-hover: var(--shadow-md);
+  --tilt-factor: 1;
+}
+.choices--cards { --choices-width: calc(2 * 250px + var(--gap-index-card)); }
+.choice__band { --band-fill: color-mix(in srgb, var(--accent) 30%, var(--paper)); }
+.choice__line { --line-fill: var(--paper-red); }
+.choice--card .choice__icon { --card-icon: 46px; }
+.choice--card .choice__title { --card-title: var(--fs-2xl); }
+.choice__text {
+  --text-color: var(--text-muted);
+  --text-size: var(--fs-sm);
+  --text-row: 1.4;
+}
+
+
+/* layout switches of the subject page tree (PC first) */
+/* body: PC Spalte, mittig · Handy Raster (Spalten auto 1fr; Bereiche "sign title" / "cards cards") */
+.page--subject {
+  --page-subject-display: flex;
+  --page-subject-columns: none;
+  --page-subject-areas: none;
+  --page-subject-content-position: normal;
+  --page-subject-gutter: 0px;
+}
+.hero { --hero-text: center; }
+.choices { --choices-gutter: var(--sp-12) var(--sp-18); }
+.choices--cards { --choices-gutter: var(--gap-index-card); }
+
+/* index card: PC Raster (Zeilen 56px 1.5px auto auto auto; Bereiche head/line/icon/text/badge), Text mittig */
+.choice--card {
+  --choice-card-columns: none;
+  --choice-card-rows: 56px 1.5px auto auto auto;
+  --choice-card-areas: "head" "line" "icon" "text" "badge";
+  --choice-card-align: normal;
+  --choice-card-content-align: normal;
+  --choice-card-content-position: start;
+  --choice-card-text: center;
+  --choice-card-inner: 0px;
+}
+/* PC: band and line fill their cells · Handy: they lie over (position) */
+.choice__band {
+  --choice-band-position: static;
+  --choice-band-area: head;
+  --choice-band-width: auto;
+}
+.choice__line {
+  --choice-line-position: static;
+  --choice-line-area: line;
+  --choice-line-width: auto;
+  --choice-line-left: 0px;
+}
+/* icon: PC Bereich icon, Rand Karte nur oben · Handy Bereich head, senkrecht mittig, ohne Rand */
+.choice--card .choice__icon {
+  --choice-icon-area: icon;
+  --choice-icon-gap: var(--pad-card);
+  --choice-icon-self-vertical: auto;
+}
+/* title: PC Bereich head (only the side card padding) · Handy Bereich title, left gap-line-left */
+.choice--card .choice__title {
+  --choice-title-area: head;
+  --choice-title-self-horizontal: center;
+  --choice-title-self-vertical: center;
+  --choice-title-gap-left: var(--pad-card);
+  --choice-title-gap-right: var(--pad-card);
+}
+/* text: PC Icon → Text gap-below, card padding at the sides and (as last child) at the bottom
+   · Handy Titel → Text gap-title-content, left gap-line-left */
+.choice__text {
+  --choice-text-gap: var(--gap-below);
+  --choice-text-gap-left: var(--pad-card);
+  --choice-text-gap-right: var(--pad-card);
+  --choice-text-gap-bottom: var(--pad-card);
+}
+.choice__text:has(+ .badge) { --choice-text-gap-bottom: 0px; }
+/* badge (drafts): Text → Badge gap-text-text; PC steht mittig, last child carries the card padding below */
+.choice--card .badge {
+  --badge-self-horizontal: center;
+  --choice-badge-gap: var(--gap-text-text);
+  --choice-badge-gap-left: var(--pad-card);
+  --choice-badge-gap-right: var(--pad-card);
+  --choice-badge-gap-bottom: var(--pad-card);
+}
+
+/* =====================================================================
+   Handy
+   ===================================================================== */
+@media (max-width: 600px) {
+  .choices { --choices-gutter: var(--sp-6); }
+  .choices--cards { --choices-gutter: var(--gap-index-card); }
+  /* Startseite */
+  .page--hub { --page-height: auto; }
+  .page--start {
+    --page-start-align: stretch;
+    --page-start-justify: flex-start;
+  }
+  .hero__logo { --logo-height: 72px; }
+  .choices {
+    --choices-width: 360px;
+    --choices-direction: column;
+    --choices-align: stretch;
+    --choices-justify: flex-start;
+  }
+  .choice--postit {
+    --postit-width: 100%;
+    --postit-height: auto;
+    --postit-lift: none;
+  }
+  .choice__content {
+    --choice-content-direction: row;
+    --choice-content-justify: flex-start;
+    --choice-content-flex: 1 1 auto;
+    --choice-content-gutter: var(--gap-beside);   /* Icon → Titel auf dem Post-it am Handy */
+  }
+  .choice--postit .choice__content { --content-text: left; }
+  .choice--postit .choice__icon { --postit-icon: 36px; }
+  .stack { --tilt-factor: 0.4; }
+  /* hover rows „–“: no hover on the phone, back to the resting value */
+  .stack__sheet:first-child,
+  .stack__sheet:nth-child(2) { --stack-position-hover: var(--stack-position); }
+
+  /* Willkommensseite */
+  .page--welcome {
+    --welcome-max: 560px;
+    --welcome-logo: 72px;
+    --sheet-border: 32px;
+    --mascot-size: 64px;
+  }
+  .welcome {
+    --welcome-columns: 1fr;
+    --welcome-areas: "title" "sentence" "sheet" "note";
+    --welcome-gutter: 0px;
+  }
+  .welcome__head { --welcome-head-display: contents; }
+  .welcome__sentence { --welcome-sentence-size: 1.35rem; }
+  .wish-note {
+    --wish-width: 340px;
+    --wish-font: var(--fs-sm);
+    --wish-note-self-horizontal: center;
+  }
+  .sheet {
+    --sheet-rotation: 0deg;
+    --sheet-gap: var(--gap-welcome-columns);
+  }
+  .sheet__title { --sheet-title-size: 1.4rem; }
+  .sheet__list li { --image-size: 40px; }
+  .sheet__name { --name-size: 1.2rem; }
+  .sheet__text {
+    --text-size: var(--fs-sm);
+    --text-row: 1.4;
+  }
+
+  /* Fachseite */
+  .page--subject .hero__title { --hero-title: var(--fs-3xl); }
+  .choice--card {
+    --card-width: 100%;
+    --card-height: 96px;
+    --card-lift: none;
+    --card-shadow-hover: var(--shadow-sm);
+    --tilt-factor: 0.5;
+  }
+  .choices--cards { --choices-width: none; }
+  .choice--card .choice__icon { --card-icon: 34px; }
+  .choice__text { --text-row: 1.35; }
+
+  /* subject page: layout switches */
+  .page--subject {
+    --page-subject-display: grid;
+    --page-subject-columns: auto 1fr;
+    --page-subject-areas: "sign title" "cards cards";
+    --page-subject-content-position: start;
+    --page-subject-gutter: 0px var(--gap-button);   /* Schilder → Titel; Titel → Karten trägt .choices */
+  }
+  .page--subject .hero { --hero-text: left; }
+  .choice--card {
+    --choice-card-columns: 64px 1.5px 1fr;
+    --choice-card-rows: auto;
+    --choice-card-areas: "head line title" "head line text" "head line badge";
+    --choice-card-align: center;
+    --choice-card-content-align: start;
+    --choice-card-content-position: center;
+    --choice-card-text: left;
+    --choice-card-inner: var(--pad-card) var(--pad-card) var(--pad-card) 0px;
+  }
+  .choice__band {
+    --choice-band-position: absolute;
+    --choice-band-area: auto;
+    --choice-band-width: 64px;
+  }
+  .choice__line {
+    --choice-line-position: absolute;
+    --choice-line-area: auto;
+    --choice-line-width: 1.5px;
+    --choice-line-left: 64px;
+  }
+  .choice--card .choice__icon {
+    --choice-icon-area: head;
+    --choice-icon-gap: 0px;
+    --choice-icon-self-vertical: center;
+  }
+  .choice--card .choice__title {
+    --choice-title-area: title;
+    --choice-title-self-horizontal: start;
+    --choice-title-self-vertical: auto;
+    --choice-title-gap-left: var(--gap-line-left);
+    --choice-title-gap-right: 0px;
+  }
+  .choice__text {
+    --choice-text-gap: var(--gap-title-content);
+    --choice-text-gap-left: var(--gap-line-left);
+    --choice-text-gap-right: 0px;
+    --choice-text-gap-bottom: 0px;
+  }
+  .choice--card .badge {
+    --badge-self-horizontal: start;
+    --choice-badge-gap-left: var(--gap-line-left);
+    --choice-badge-gap-right: 0px;
+    --choice-badge-gap-bottom: 0px;
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "cards": [
+    {
+      "front": "i18n:physics.motion.flashcard.motions.title",
+      "section": "motions",
+      "items": []
+    },
+    {
+      "front": "i18n:physics.motion.flashcard.speed.title",
+      "section": "speed",
+      "items": []
+    },
+    {
+      "front": "i18n:physics.motion.flashcard.calculate-distance.title",
+      "section": "distance",
+      "items": []
+    },
+    {
+      "front": "i18n:physics.motion.flashcard.time-speed.title",
+      "section": "time-speed",
+      "items": []
+    },
+    {
+      "front": "i18n:physics.motion.flashcard.diagrams.title",
+      "section": "diagrams",
+      "items": []
+    },
+    {
+      "front": "i18n:physics.motion.flashcard.typical-mistakes.title",
+      "section": "mistakes",
+      "items": []
+    }
+  ]
+}

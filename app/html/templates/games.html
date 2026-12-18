@@ -1,0 +1,50 @@
+<!-- Games: choice and frame shared by all games (design/games.md). Filled in by js/engine/games.js. -->
+
+<!-- choice of games: × only on the PC, dice only on the phone -->
+<template id="game-choose">
+  <div class="dialog game-choose" role="dialog" aria-modal="true" aria-labelledby="gameChooseTitle">
+    <button type="button" class="close" data-i18n-attr="aria-label:common.close">&times;</button>
+    <div class="game-choose__head"><h2 id="gameChooseTitle"></h2></div>
+    <div class="game-grid"></div>
+  </div>
+</template>
+
+<!-- one game in the choice; the strip at the top takes the accent of the game -->
+<template id="game-postit">
+  <button type="button" class="game-postit"><span class="game-postit__strip" aria-hidden="true"></span><span class="game-postit__icon" aria-hidden="true"></span><span class="game-postit__title"></span></button>
+</template>
+
+<!-- a game that cannot be played yet: „Bald“ -->
+<template id="game-postit-soon">
+  <div class="game-postit game-postit--soon"><span class="game-postit__strip" aria-hidden="true"></span><span class="game-postit__icon" aria-hidden="true"></span><span class="game-postit__title"></span><span class="game-postit__badge" data-i18n="games.soon"></span></div>
+</template>
+
+<!-- head of a game, only on the phone: name with dice, on the right „Alle Spiele“ (before and after the game)
+     or „Beenden“ (during the game). The buttons trigger the game's actions (data-action); which one shows follows
+     the game's × and its cancel button (css/engine/games.css). -->
+<template id="game-head">
+  <div class="game-head"><h2 class="game-head__name"></h2><button type="button" class="head-link game-head__link--all" data-action="close" data-i18n="games.all"></button><button type="button" class="head-link game-head__link--quit" data-action="cancel" data-i18n="common.quit"></button></div>
+</template>
+
+<!-- Note in the result of a game (lib/games/notes.js): key fact and examples of what went badly, in the colour of
+     the game. Several pages: tabs at the top (radio buttons, switching without script), pages on top of each other. -->
+<template id="game-notes">
+  <p class="game-notes__title" data-i18n="games.explain-title"></p><div class="game-notes paper"><div class="game-notes__tabs"></div><div class="game-notes__pages"></div></div>
+</template>
+
+<template id="game-notes-tab">
+  <label class="game-notes__tab"><input type="radio"></label>
+</template>
+
+<template id="game-notes-page">
+  <div class="game-notes__page"><p class="game-notes__kind"></p><p class="game-notes__fact"></p><ul class="game-notes__examples"></ul></div>
+</template>
+
+<template id="game-notes-example">
+  <li class="marker"></li>
+</template>
+
+<!-- result with a note: head and buttons on the left, the note on the right (phone: below each other) -->
+<template id="game-result">
+  <div class="game-result"><div class="game-result__head"></div><div class="game-result__notes"></div><div class="game-result__buttons"></div></div>
+</template>

@@ -1,0 +1,65 @@
+<!-- Research lab: templates of the game. Texts through data-i18n (keys in i18n/<language>.json), content from the game file is set by research-lab.js.
+     The experiments themselves are drawn by research-lab-experiments.js into the stage ([data-ref="stage"]).
+     White space only between block/flex elements; in lines with text everything stands without a line break on purpose. -->
+
+<template data-template="window">
+  <div class="dialog game-dialog game-dialog--fixed" role="dialog" aria-modal="true" aria-labelledby="researchLabTitle">
+    <button type="button" class="close" data-ref="close" data-action="close" data-i18n-attr="aria-label:common.close" hidden>&times;</button>
+    <div class="game-hud">
+      <div class="game-hud__target" id="researchLabTitle"></div>
+      <div class="game-hud__right" data-ref="hud-right" hidden>
+        <span class="game-hud__score"><span data-i18n="games.score-label"></span> <b data-ref="score">0</b></span>
+        <button type="button" class="btn btn--sm" data-action="cancel" data-i18n="games.cancel"></button>
+      </div>
+    </div>
+    <div class="game-fill">
+      <div class="lab-play" data-ref="play" hidden>
+        <div class="lab-scene"><svg data-ref="stage" viewBox="0 0 600 300" role="img" data-i18n-attr="aria-label:games.lab.stage"></svg></div>
+        <div class="lab-ask" data-ref="ask">
+          <div class="lab-ask__mascot game-mascot-corner" data-ref="speaker"></div>
+          <div class="lab-ask__main">
+            <p class="lab-question" data-ref="question"></p>
+            <div class="game-answers" data-ref="answers"></div>
+          </div>
+        </div>
+      </div>
+      <div class="game-screen lab-screen" data-ref="screen" hidden></div>
+    </div>
+  </div>
+</template>
+
+<template data-template="start">
+  <div class="game-mascot" data-ref="mascot"></div>
+  <h2 data-ref="title"></h2>
+  <p data-ref="hint"></p>
+  <button type="button" class="btn btn--primary" data-action="start" data-i18n="games.start-cta"></button>
+</template>
+
+<!-- answer button; the right one carries data-right -->
+<template data-template="answer">
+  <button type="button" class="game-answer" data-action="answer"></button>
+</template>
+
+<!-- result; the game takes the tricky list (chips) out when everything was right -->
+<template data-template="result">
+  <div class="game-mascot" data-ref="mascot"></div>
+  <h2 data-ref="title"></h2>
+  <p data-ref="line"></p>
+  <p class="game-chips__title" data-ref="tricky" data-i18n="games.lab.tricky"></p>
+  <div class="game-chips" data-ref="chips"></div>
+</template>
+
+<template data-template="chip">
+  <span class="marker"></span>
+</template>
+
+<template data-template="cancelled">
+  <div class="game-mascot game-mascot--bare" data-ref="mascot"></div>
+</template>
+
+<template data-template="buttons">
+  <div class="btn-row">
+    <button type="button" class="btn btn--primary" data-action="again" data-i18n="games.again"></button>
+    <button type="button" class="btn" data-action="stop" data-i18n="games.stop"></button>
+  </div>
+</template>

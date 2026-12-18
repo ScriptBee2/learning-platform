@@ -1,0 +1,499 @@
+{
+  "sections": [
+    {
+      "id": "factor-out",
+      "title": "i18n:math.term-transformation.punch-card.chapter-factor-out.heading",
+      "accent": "blue",
+      "rules": [
+        {
+          "label": "i18n:math.term-transformation.punch-card.common-factor.title",
+          "card": "ab + ac = a(b + c)",
+          "title": "i18n:math.term-transformation.punch-card.common-factor.heading",
+          "formula": "a \\cdot b + a \\cdot c = a(b + c)",
+          "inWords": "i18n:math.term-transformation.punch-card.common-factor.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.common-factor.step-1",
+            "i18n:math.term-transformation.punch-card.common-factor.step-2",
+            "i18n:math.term-transformation.punch-card.common-factor.step-3",
+            "i18n:math.term-transformation.punch-card.common-factor.step-4"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.common-factor.why",
+          "examples": [
+            {
+              "tex": "6x^3 + 4x^2 = 2x^2(3x + 2)",
+              "note": "i18n:math.term-transformation.punch-card.common-factor.example-1.note"
+            },
+            {
+              "tex": "12a^2b - 8ab^2 = 4ab(3a - 2b)",
+              "note": "i18n:math.term-transformation.punch-card.common-factor.example-2.note"
+            },
+            {
+              "tex": "x(x+1) + 3(x+1) = (x+1)(x+3)",
+              "note": "i18n:math.term-transformation.punch-card.common-factor.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.negative-factor-out.title",
+          "card": "\\begin{aligned} &-ab - ac \\\\ &= -a(b + c) \\end{aligned}",
+          "title": "i18n:math.term-transformation.punch-card.negative-factor-out.heading",
+          "formula": "-a \\cdot b - a \\cdot c = -a(b + c)",
+          "inWords": "i18n:math.term-transformation.punch-card.negative-factor-out.in-words",
+          "why": "i18n:math.term-transformation.punch-card.negative-factor-out.why",
+          "examples": [
+            {
+              "tex": "-x^2 + 3x = -x(x - 3)",
+              "note": "i18n:math.term-transformation.punch-card.negative-factor-out.example-1.note"
+            },
+            {
+              "tex": "-(2a - 4b) = -2(a - 2b)",
+              "note": "i18n:math.term-transformation.punch-card.negative-factor-out.example-2.note"
+            },
+            {
+              "tex": "b - a = -(a - b)",
+              "note": "i18n:math.term-transformation.punch-card.negative-factor-out.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.common-bracket.title",
+          "card": "\\begin{aligned} &x(a + b) + y(a + b) \\\\ &= (a + b)(x + y) \\end{aligned}",
+          "title": "i18n:math.term-transformation.punch-card.common-bracket.heading",
+          "formula": "P \\cdot x + P \\cdot y = P(x + y)",
+          "inWords": "i18n:math.term-transformation.punch-card.common-bracket.in-words",
+          "why": "i18n:math.term-transformation.punch-card.common-bracket.why",
+          "examples": [
+            {
+              "tex": "2(x-1) + x(x-1) = (x-1)(2+x)",
+              "note": "i18n:math.term-transformation.punch-card.common-bracket.example-1.note"
+            },
+            {
+              "tex": "a(b+3) - 5(b+3) = (b+3)(a-5)",
+              "note": "i18n:math.term-transformation.punch-card.common-bracket.example-2.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expand",
+      "title": "i18n:math.term-transformation.punch-card.chapter-expand.heading",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "i18n:math.term-transformation.punch-card.distributive-law.title",
+          "card": "a(b + c) = ab + ac",
+          "title": "i18n:math.term-transformation.punch-card.distributive-law.heading",
+          "formula": "a(b + c) = ab + ac",
+          "inWords": "i18n:math.term-transformation.punch-card.distributive-law.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.distributive-law.step-1",
+            "i18n:math.term-transformation.punch-card.distributive-law.step-2",
+            "i18n:math.term-transformation.punch-card.distributive-law.step-3"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.distributive-law.why",
+          "examples": [
+            {
+              "tex": "5(2x - 3) = 10x - 15",
+              "note": "i18n:math.term-transformation.punch-card.distributive-law.example-1.note"
+            },
+            {
+              "tex": "-(x^2 - 4x + 1) = -x^2 + 4x - 1",
+              "note": "i18n:math.term-transformation.punch-card.distributive-law.example-2.note"
+            },
+            {
+              "tex": "2x^2(3x - 1) = 6x^3 - 2x^2",
+              "note": "i18n:math.term-transformation.punch-card.distributive-law.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.double-bracket.title",
+          "card": "\\begin{aligned} &(a + b)(c + d) \\\\ &= ac + ad + bc + bd \\end{aligned}",
+          "title": "i18n:math.term-transformation.punch-card.double-bracket.heading",
+          "formula": "(a + b)(c + d) = ac + ad + bc + bd",
+          "inWords": "i18n:math.term-transformation.punch-card.double-bracket.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.double-bracket.step-1",
+            "i18n:math.term-transformation.punch-card.double-bracket.step-2",
+            "i18n:math.term-transformation.punch-card.double-bracket.step-3",
+            "i18n:math.term-transformation.punch-card.double-bracket.step-4"
+          ],
+          "whyLabel": "i18n:math.term-transformation.punch-card.double-bracket.why-title",
+          "why": "i18n:math.term-transformation.punch-card.double-bracket.why",
+          "examples": [
+            {
+              "tex": "(x + 2)(x + 3) = x^2 + 3x + 2x + 6 = x^2 + 5x + 6",
+              "note": "i18n:math.term-transformation.punch-card.double-bracket.example-1.note"
+            },
+            {
+              "tex": "(x - 1)(x + 4) = x^2 + 4x - x - 4 = x^2 + 3x - 4",
+              "note": "i18n:math.term-transformation.punch-card.double-bracket.example-2.note"
+            },
+            {
+              "tex": "(2a - b)(3a + 2b) = 6a^2 + 4ab - 3ab - 2b^2 = 6a^2 + ab - 2b^2",
+              "note": "i18n:math.term-transformation.punch-card.double-bracket.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.binomial-formula-n.title",
+          "card": "\\begin{aligned} &(a \\pm b)^2 \\\\ &= a^2 \\pm 2ab + b^2 \\end{aligned}",
+          "title": "i18n:math.term-transformation.punch-card.binomial-formula-n.heading",
+          "formula": "(a + b)^2 = a^2 + 2ab + b^2",
+          "inWords": "i18n:math.term-transformation.punch-card.binomial-formula-n.in-words",
+          "why": "i18n:math.term-transformation.punch-card.binomial-formula-n.why",
+          "derivation": "\\begin{aligned} (a+b)^2 &= a^2 + 2ab + b^2 \\\\ (a-b)^2 &= a^2 - 2ab + b^2 \\\\ (a+b)(a-b) &= a^2 - b^2 \\end{aligned}",
+          "examples": [
+            {
+              "tex": "(3x + 2)^2 = 9x^2 + 12x + 4",
+              "note": "$a = 3x,\\; b = 2$"
+            },
+            {
+              "tex": "(5a - 1)^2 = 25a^2 - 10a + 1",
+              "note": "$a = 5a,\\; b = 1$"
+            },
+            {
+              "tex": "(x + 4)(x - 4) = x^2 - 16",
+              "note": "i18n:math.term-transformation.punch-card.binomial-formula-n.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "factorize",
+      "title": "i18n:math.term-transformation.punch-card.chapter-factorize.heading",
+      "accent": "amber",
+      "rules": [
+        {
+          "label": "i18n:math.term-transformation.punch-card.common-factor-2.title",
+          "card": "ab + ac = a(b + c)",
+          "title": "i18n:math.term-transformation.punch-card.common-factor-2.heading",
+          "formula": "a \\cdot b + a \\cdot c = a(b + c)",
+          "inWords": "i18n:math.term-transformation.punch-card.common-factor-2.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.common-factor-2.step-1",
+            "i18n:math.term-transformation.punch-card.common-factor-2.step-2",
+            "i18n:math.term-transformation.punch-card.common-factor-2.step-3"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.common-factor-2.why",
+          "examples": [
+            {
+              "tex": "15x^3 - 10x^2 + 5x = 5x(3x^2 - 2x + 1)",
+              "note": "i18n:math.term-transformation.punch-card.common-factor-2.example-1.note"
+            },
+            {
+              "tex": "8a^2b + 12ab^2 = 4ab(2a + 3b)",
+              "note": "i18n:math.term-transformation.punch-card.common-factor-2.example-2.note"
+            },
+            {
+              "tex": "k(64k^6 - 16k^3 + 1)",
+              "note": "$64k^7 - 16k^4 + k = k(64k^6 - 16k^3 + 1)$"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.binomial-formula-n-2.title",
+          "card": "\\begin{aligned} &a^2 \\pm 2ab + b^2 \\\\ &= (a \\pm b)^2 \\end{aligned}",
+          "title": "i18n:math.term-transformation.punch-card.binomial-formula-n-2.heading",
+          "formula": "a^2 - b^2 = (a+b)(a-b)",
+          "inWords": "i18n:math.term-transformation.punch-card.binomial-formula-n-2.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.binomial-formula-n-2.step-1",
+            "i18n:math.term-transformation.punch-card.binomial-formula-n-2.step-2",
+            "i18n:math.term-transformation.punch-card.binomial-formula-n-2.step-3",
+            "i18n:math.term-transformation.punch-card.binomial-formula-n-2.step-4"
+          ],
+          "whyLabel": "i18n:math.term-transformation.punch-card.binomial-formula-n-2.why-title",
+          "why": "i18n:math.term-transformation.punch-card.binomial-formula-n-2.why",
+          "derivation": "\\begin{aligned} a^2 + 2ab + b^2 &= (a+b)^2 \\\\ a^2 - 2ab + b^2 &= (a-b)^2 \\\\ a^2 - b^2 &= (a+b)(a-b) \\end{aligned}",
+          "examples": [
+            {
+              "tex": "x^2 - 16 = (x+4)(x-4)",
+              "note": "i18n:math.term-transformation.punch-card.binomial-formula-n-2.example-1.note"
+            },
+            {
+              "tex": "9a^2 - 6a + 1 = (3a - 1)^2",
+              "note": "i18n:math.term-transformation.punch-card.binomial-formula-n-2.example-2.note"
+            },
+            {
+              "tex": "0\\komma \\overline{4}\\,m^4y^2 - \\tfrac{4}{3}m^2y + 1 = \\left(\\tfrac{2}{\\sqrt{3}}m^2y - 1\\right)^2",
+              "note": "i18n:math.term-transformation.punch-card.binomial-formula-n-2.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.fully-factorize.title",
+          "card": "\\begin{aligned} &ax^2 - ab^2 \\\\ &= a(x + b)(x - b) \\end{aligned}",
+          "title": "i18n:math.term-transformation.punch-card.fully-factorize.heading",
+          "formula": "\\htmlData{i18n=math.term-transformation.punch-card.fully-factorize.formula.word-1}{}",
+          "inWords": "i18n:math.term-transformation.punch-card.fully-factorize.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.fully-factorize.step-1",
+            "i18n:math.term-transformation.punch-card.fully-factorize.step-2",
+            "i18n:math.term-transformation.punch-card.fully-factorize.step-3",
+            "i18n:math.term-transformation.punch-card.fully-factorize.step-4"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.fully-factorize.why",
+          "examples": [
+            {
+              "tex": "2x^3 - 8x = 2x(x^2 - 4) = 2x(x+2)(x-2)",
+              "note": "i18n:math.term-transformation.punch-card.fully-factorize.example-1.note"
+            },
+            {
+              "tex": "3x^4 - 48 = 3(x^4 - 16) = 3(x^2+4)(x^2-4) = 3(x^2+4)(x+2)(x-2)",
+              "note": "i18n:math.term-transformation.punch-card.fully-factorize.example-2.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "algebraic-fractions",
+      "title": "i18n:math.term-transformation.punch-card.chapter-algebraic-fractions.heading",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.title",
+          "card": "\\frac{a \\cdot c}{b \\cdot c} = \\frac{a}{b}",
+          "title": "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.heading",
+          "formula": "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.formula",
+          "inWords": "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.step-1",
+            "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.step-2",
+            "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.step-3",
+            "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.step-4"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.why",
+          "examples": [
+            {
+              "tex": "\\frac{x^2 - 4}{x^2 - 2x} = \\frac{(x+2)(x-2)}{x(x-2)} = \\frac{x+2}{x} \\quad (x \\neq 0,\\; x \\neq 2)",
+              "note": "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.example-1.note"
+            },
+            {
+              "tex": "\\frac{3x^3 - 6x^2 + 3x}{0\\komma \\overline{3}\\,x^2 - \\tfrac{2x}{3} + 0\\komma \\overline{3}} = \\frac{3x(x-1)^2}{\\tfrac{1}{3}(x-1)^2} = 9x",
+              "note": "i18n:math.term-transformation.punch-card.factorize-numerator-and-denominator.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.domain.title",
+          "card": "i18n:math.term-transformation.punch-card.domain.card",
+          "title": "i18n:math.term-transformation.punch-card.domain.heading",
+          "formula": "i18n:math.term-transformation.punch-card.domain.formula",
+          "condition": "i18n:math.term-transformation.punch-card.domain.condition",
+          "inWords": "i18n:math.term-transformation.punch-card.domain.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.domain.step-1",
+            "i18n:math.term-transformation.punch-card.domain.step-2",
+            "i18n:math.term-transformation.punch-card.domain.step-3"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.domain.why",
+          "examples": [
+            {
+              "tex": "\\frac{3}{x-3}: \\quad x \\neq 3",
+              "note": "$x - 3 = 0 \\Rightarrow x = 3$"
+            },
+            {
+              "tex": "\\frac{x+1}{x^2-4}: \\quad x \\neq \\pm 2",
+              "note": "$x^2 - 4 = (x+2)(x-2) = 0 \\Rightarrow x = \\pm 2$"
+            },
+            {
+              "tex": "\\frac{x^2-9}{x-3} = x+3 \\;(x \\neq 3)",
+              "note": "i18n:math.term-transformation.punch-card.domain.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.fractions-with-power-terms.title",
+          "card": "\\begin{aligned} &x^{p+k} + x^p \\\\ &= x^p\\,(x^k + 1) \\end{aligned}",
+          "title": "i18n:math.term-transformation.punch-card.fractions-with-power-terms.heading",
+          "formula": "\\frac{x^{2p+4} - 2x^p \\cdot x^0 + x^{-4}}{3x^{p+2} - 3x^{-2}}",
+          "inWords": "i18n:math.term-transformation.punch-card.fractions-with-power-terms.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.fractions-with-power-terms.step-1",
+            "i18n:math.term-transformation.punch-card.fractions-with-power-terms.step-2",
+            "i18n:math.term-transformation.punch-card.fractions-with-power-terms.step-3"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.fractions-with-power-terms.why",
+          "examples": [
+            {
+              "tex": "\\frac{x^{2p+4} - 2x^p + x^{-4}}{3x^{p+2} - 3x^{-2}} = \\frac{x^{-4}(x^{2p+8} - 2x^{p+4} + 1)}{3x^{-2}(x^{p+4} - 1)} = \\frac{(x^{p+4} - 1)^2}{3x^2(x^{p+4}-1)} = \\frac{x^{p+4}-1}{3x^2}",
+              "note": "i18n:math.term-transformation.punch-card.fractions-with-power-terms.example-1.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simplify-roots",
+      "title": "i18n:math.term-transformation.punch-card.chapter-simplify-roots.heading",
+      "accent": "cyan",
+      "rules": [
+        {
+          "label": "i18n:math.term-transformation.punch-card.product-under-the-root.title",
+          "card": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}",
+          "title": "i18n:math.term-transformation.punch-card.product-under-the-root.heading",
+          "formula": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}",
+          "condition": "i18n:math.term-transformation.punch-card.product-under-the-root.condition",
+          "inWords": "i18n:math.term-transformation.punch-card.product-under-the-root.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.product-under-the-root.step-1",
+            "i18n:math.term-transformation.punch-card.product-under-the-root.step-2",
+            "i18n:math.term-transformation.punch-card.product-under-the-root.step-3",
+            "i18n:math.term-transformation.punch-card.product-under-the-root.step-4"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.product-under-the-root.why",
+          "examples": [
+            {
+              "tex": "\\sqrt{48} = \\sqrt{16 \\cdot 3} = 4\\sqrt{3}",
+              "note": "i18n:math.term-transformation.punch-card.product-under-the-root.example-1.note"
+            },
+            {
+              "tex": "\\sqrt{48p^{18} \\cdot b^9} = \\sqrt{16p^{18} \\cdot b^8 \\cdot 3b} = 4p^9 b^4 \\sqrt{3b}",
+              "note": "i18n:math.term-transformation.punch-card.product-under-the-root.example-2.note"
+            },
+            {
+              "tex": "\\sqrt{x^5} = \\sqrt{x^4 \\cdot x} = x^2\\sqrt{x}",
+              "note": "i18n:math.term-transformation.punch-card.product-under-the-root.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.quotient-under-the-root.title",
+          "card": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}",
+          "title": "i18n:math.term-transformation.punch-card.quotient-under-the-root.heading",
+          "formula": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}",
+          "condition": "i18n:math.term-transformation.punch-card.quotient-under-the-root.condition",
+          "inWords": "i18n:math.term-transformation.punch-card.quotient-under-the-root.in-words",
+          "why": "i18n:math.term-transformation.punch-card.quotient-under-the-root.why",
+          "examples": [
+            {
+              "tex": "\\sqrt{\\frac{60p \\cdot x^5}{120b^{24} \\cdot x^9}} = \\sqrt{\\frac{1}{2b^{24}x^4}} = \\frac{1}{b^{12}x^2\\sqrt{2}} = \\frac{\\sqrt{2}}{2b^{12}x^2}",
+              "note": "i18n:math.term-transformation.punch-card.quotient-under-the-root.example-1.note"
+            },
+            {
+              "tex": "\\sqrt{\\frac{75p^{12}}{b^9}} = \\frac{\\sqrt{75p^{12}}}{\\sqrt{b^9}} = \\frac{5p^6\\sqrt{3}}{b^4\\sqrt{b}} = \\frac{5p^6\\sqrt{3}}{b^4\\sqrt{b}} \\cdot \\frac{\\sqrt{b}}{\\sqrt{b}} = \\frac{5p^6\\sqrt{3b}}{b^5}",
+              "note": "i18n:math.term-transformation.punch-card.quotient-under-the-root.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.rationalize.title",
+          "card": "\\frac{a}{\\sqrt{b}} = \\frac{a \\cdot \\sqrt{b}}{b}",
+          "title": "i18n:math.term-transformation.punch-card.rationalize.heading",
+          "formula": "\\frac{a}{\\sqrt{b}} = \\frac{a \\cdot \\sqrt{b}}{b}",
+          "inWords": "i18n:math.term-transformation.punch-card.rationalize.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.rationalize.step-1",
+            "i18n:math.term-transformation.punch-card.rationalize.step-2",
+            "i18n:math.term-transformation.punch-card.rationalize.step-3"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.rationalize.why",
+          "examples": [
+            {
+              "tex": "\\frac{3}{\\sqrt{5}} = \\frac{3\\sqrt{5}}{5}",
+              "note": "i18n:math.term-transformation.punch-card.rationalize.example-1.note"
+            },
+            {
+              "tex": "\\frac{2}{\\sqrt{12}} = \\frac{2}{2\\sqrt{3}} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}",
+              "note": "i18n:math.term-transformation.punch-card.rationalize.example-2.note"
+            },
+            {
+              "tex": "\\frac{6}{\\sqrt[3]{4}} = \\frac{6\\sqrt[3]{2}}{2} = 3\\sqrt[3]{2}",
+              "note": "i18n:math.term-transformation.punch-card.rationalize.example-3.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rearrange-formula",
+      "title": "i18n:math.term-transformation.punch-card.chapter-rearrange-formula.heading",
+      "accent": "indigo",
+      "rules": [
+        {
+          "label": "i18n:math.term-transformation.punch-card.variable-as-factor.title",
+          "card": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}",
+          "title": "i18n:math.term-transformation.punch-card.variable-as-factor.heading",
+          "formula": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}",
+          "condition": "i18n:math.term-transformation.punch-card.variable-as-factor.condition",
+          "inWords": "i18n:math.term-transformation.punch-card.variable-as-factor.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.variable-as-factor.step-1",
+            "i18n:math.term-transformation.punch-card.variable-as-factor.step-2",
+            "i18n:math.term-transformation.punch-card.variable-as-factor.step-3",
+            "i18n:math.term-transformation.punch-card.variable-as-factor.step-4"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.variable-as-factor.why",
+          "examples": [
+            {
+              "tex": "3p = 3x \\quad | \\div 3 \\;\\Rightarrow\\; p = x",
+              "note": "i18n:math.term-transformation.punch-card.variable-as-factor.example-1.note"
+            },
+            {
+              "tex": "3p = 3 \\cdot x \\cdot p \\cdot z \\cdot k \\quad | \\div 3pzk \\;\\Rightarrow\\; x = \\frac{3p}{3pzk} = \\frac{1}{zk}",
+              "note": "i18n:math.term-transformation.punch-card.variable-as-factor.example-2.note"
+            },
+            {
+              "tex": "a = b \\cdot x \\quad | \\div b \\;\\Rightarrow\\; x = \\frac{a}{b}",
+              "note": "i18n:math.term-transformation.punch-card.variable-as-factor.example-3.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.variable-in-denominator.title",
+          "card": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}",
+          "title": "i18n:math.term-transformation.punch-card.variable-in-denominator.heading",
+          "formula": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}",
+          "condition": "i18n:math.term-transformation.punch-card.variable-in-denominator.condition",
+          "inWords": "i18n:math.term-transformation.punch-card.variable-in-denominator.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.variable-in-denominator.step-1",
+            "i18n:math.term-transformation.punch-card.variable-in-denominator.step-2",
+            "i18n:math.term-transformation.punch-card.variable-in-denominator.step-3"
+          ],
+          "whyLabel": "i18n:math.term-transformation.punch-card.variable-in-denominator.why-title",
+          "why": "i18n:math.term-transformation.punch-card.variable-in-denominator.why",
+          "examples": [
+            {
+              "tex": "\\htmlData{i18n=math.term-transformation.punch-card.variable-in-denominator.example-1.formula.word-1}{} y = \\frac{a+1}{x} \\quad | \\cdot x \\;\\Rightarrow\\; y \\cdot x = a+1 \\quad | \\div y \\;\\Rightarrow\\; x = \\frac{a+1}{y}",
+              "note": "i18n:math.term-transformation.punch-card.variable-in-denominator.example-1.note"
+            },
+            {
+              "tex": "\\htmlData{i18n=math.term-transformation.punch-card.variable-in-denominator.example-2.formula.word-1}{} y = \\frac{a+1}{x} \\;\\Rightarrow\\; \\frac{1}{y} = \\frac{x}{a+1} \\quad | \\cdot (a+1) \\;\\Rightarrow\\; x = \\frac{a+1}{y}",
+              "note": "i18n:math.term-transformation.punch-card.variable-in-denominator.example-2.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.term-transformation.punch-card.two-or-more-terms.title",
+          "card": "\\begin{aligned} &p = ax - bx \\\\ &\\Rightarrow\\; x = \\frac{p}{a - b} \\end{aligned}",
+          "title": "i18n:math.term-transformation.punch-card.two-or-more-terms.heading",
+          "formula": "\\begin{aligned} p &= ax - bx \\\\ \\Rightarrow\\; p &= x(a-b) \\\\ \\Rightarrow\\; x &= \\frac{p}{a-b} \\end{aligned}",
+          "condition": "i18n:math.term-transformation.punch-card.two-or-more-terms.condition",
+          "inWords": "i18n:math.term-transformation.punch-card.two-or-more-terms.in-words",
+          "steps": [
+            "i18n:math.term-transformation.punch-card.two-or-more-terms.step-1",
+            "i18n:math.term-transformation.punch-card.two-or-more-terms.step-2",
+            "i18n:math.term-transformation.punch-card.two-or-more-terms.step-3",
+            "i18n:math.term-transformation.punch-card.two-or-more-terms.step-4"
+          ],
+          "why": "i18n:math.term-transformation.punch-card.two-or-more-terms.why",
+          "examples": [
+            {
+              "tex": "p = 3x - kx \\;\\Rightarrow\\; p = x(3 - k) \\quad | \\div (3-k) \\;\\Rightarrow\\; x = \\frac{p}{3-k}",
+              "note": "i18n:math.term-transformation.punch-card.two-or-more-terms.example-1.note"
+            },
+            {
+              "tex": "ax + c = bx \\;\\Rightarrow\\; c = bx - ax = x(b-a) \\;\\Rightarrow\\; x = \\frac{c}{b-a}",
+              "note": "i18n:math.term-transformation.punch-card.two-or-more-terms.example-2.note"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

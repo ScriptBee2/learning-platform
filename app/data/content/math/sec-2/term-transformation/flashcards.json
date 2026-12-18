@@ -1,0 +1,141 @@
+{
+  "cards": [
+    {
+      "front": "i18n:math.term-transformation.flashcard.factor-out.title",
+      "section": "factor-out",
+      "items": [
+        {
+          "label": "i18n:math.term-transformation.flashcard.factor-out.formula-1.title",
+          "tex": "ab + ac = a(b + c)"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.factor-out.formula-2.title",
+          "tex": "6x^3 + 4x^2 = 2x^2(3x + 2)"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.factor-out.formula-3.title",
+          "tex": "-a^2 + 2a = -a(a - 2)"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.factor-out.formula-4.title",
+          "tex": "x(a+b) + y(a+b) = (a+b)(x+y)"
+        }
+      ]
+    },
+    {
+      "front": "i18n:math.term-transformation.flashcard.expand.title",
+      "section": "expand",
+      "items": [
+        {
+          "label": "i18n:math.term-transformation.flashcard.expand.formula-1.title",
+          "tex": "a(b + c) = ab + ac"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.expand.formula-2.title",
+          "tex": "(a+b)(c+d) = ac+ad+bc+bd"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.expand.formula-3.title",
+          "tex": "(a+b)^2 = a^2+2ab+b^2"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.expand.formula-4.title",
+          "tex": "(a-b)^2 = a^2-2ab+b^2"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.expand.formula-5.title",
+          "tex": "(a+b)(a-b) = a^2-b^2"
+        }
+      ]
+    },
+    {
+      "front": "i18n:math.term-transformation.flashcard.factorize.title",
+      "section": "factorize",
+      "items": [
+        {
+          "label": "i18n:math.term-transformation.flashcard.factorize.formula-1.title",
+          "tex": "15x^3 - 5x = 5x(3x^2-1)"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.factorize.formula-2.title",
+          "tex": "a^2 - b^2 = (a+b)(a-b)"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.factorize.formula-3.title",
+          "tex": "a^2+2ab+b^2 = (a+b)^2"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.factorize.formula-4.title",
+          "tex": "a^2-2ab+b^2 = (a-b)^2"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.factorize.formula-5.title",
+          "tex": "2x^3-8x = 2x(x+2)(x-2)"
+        }
+      ]
+    },
+    {
+      "front": "i18n:math.term-transformation.flashcard.algebraic-fractions.title",
+      "section": "algebraic-fractions",
+      "items": [
+        {
+          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.formula-1.title",
+          "tex": "\\frac{x(x+2)}{x(x-1)} = \\frac{x+2}{x-1}"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.formula-2.title",
+          "tex": "\\frac{x^2-4}{x^2-2x} = \\frac{(x+2)(x-2)}{x(x-2)} = \\frac{x+2}{x}"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.formula-3.title",
+          "text": "i18n:math.term-transformation.flashcard.algebraic-fractions.formula-3.text"
+        }
+      ]
+    },
+    {
+      "front": "i18n:math.term-transformation.flashcard.simplify-roots.title",
+      "section": "simplify-roots",
+      "items": [
+        {
+          "label": "i18n:math.term-transformation.flashcard.simplify-roots.formula-1.title",
+          "tex": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.simplify-roots.formula-2.title",
+          "tex": "\\sqrt{48p^{18}} = 4p^9\\sqrt{3}"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.simplify-roots.formula-3.title",
+          "tex": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.simplify-roots.formula-4.title",
+          "tex": "\\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}"
+        }
+      ]
+    },
+    {
+      "front": "i18n:math.term-transformation.flashcard.rearrange-formula.title",
+      "section": "rearrange-formula",
+      "explainBtn": "rearrange-formula",
+      "items": [
+        {
+          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.formula-1.title",
+          "tex": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.formula-2.title",
+          "tex": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.formula-3.title",
+          "tex": "y = \\frac{a}{x} \\;\\Rightarrow\\; \\frac{1}{y} = \\frac{x}{a}"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.formula-4.title",
+          "tex": "p = ax - bx = x(a-b) \\;\\Rightarrow\\; x = \\frac{p}{a-b}"
+        }
+      ]
+    }
+  ]
+}

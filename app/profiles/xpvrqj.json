@@ -1,0 +1,11 @@
+{
+  "modules": [
+    "physics-os-grade-6-basics",
+    "physics-os-grade-6-motion"
+  ],
+  "language": "de",
+  "mascot": {
+    "type": "turtle",
+    "name": "Dr. Tüftel"
+  }
+}

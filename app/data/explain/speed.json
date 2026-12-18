@@ -1,0 +1,41 @@
+{
+  "title": "i18n:physics.explanation.speed.title",
+  "subtitle": "i18n:physics.explanation.speed.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:physics.explanation.speed.scene-1.heading",
+      "text": "i18n:physics.explanation.speed.scene-1.text"
+    },
+    {
+      "title": "i18n:physics.explanation.speed.scene-2.heading",
+      "text": "i18n:physics.explanation.speed.scene-2.text"
+    },
+    {
+      "title": "i18n:physics.explanation.speed.scene-3.heading",
+      "text": "i18n:physics.explanation.speed.scene-3.text"
+    },
+    {
+      "title": "i18n:physics.explanation.speed.scene-4.heading",
+      "text": "i18n:physics.explanation.speed.scene-4.text"
+    },
+    {
+      "title": "i18n:physics.explanation.speed.scene-5.heading",
+      "text": "i18n:physics.explanation.speed.scene-5.text"
+    },
+    {
+      "title": "i18n:physics.explanation.speed.scene-6.heading",
+      "text": "i18n:physics.explanation.speed.scene-6.text"
+    }
+  ],
+  "labels": {
+    "a": "i18n:physics.explanation.speed.caption.a",
+    "b": "i18n:physics.explanation.speed.caption.b",
+    "km": "i18n:physics.explanation.speed.caption.km",
+    "kmh": "i18n:physics.explanation.speed.caption.kmh",
+    "h": "i18n:physics.explanation.speed.caption.h",
+    "min": "i18n:physics.explanation.speed.caption.min",
+    "car": "i18n:physics.explanation.speed.caption.car",
+    "bus": "i18n:physics.explanation.speed.caption.bus",
+    "pause": "i18n:physics.explanation.speed.caption.pause"
+  }
+}

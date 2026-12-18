@@ -1,0 +1,283 @@
+{
+  "languages": [
+    "de",
+    "en"
+  ],
+  "defaultLanguage": "de",
+  "subjects": [
+    {
+      "id": "math",
+      "title": "i18n:math.subject.title",
+      "accent": "math",
+      "icon": "assets/icons/math.svg"
+    },
+    {
+      "id": "chemistry",
+      "title": "i18n:chemistry.subject.title",
+      "accent": "chemistry",
+      "icon": "assets/icons/chemistry.svg"
+    },
+    {
+      "id": "german",
+      "title": "i18n:german.subject.title",
+      "accent": "german",
+      "icon": "assets/icons/german.svg"
+    },
+    {
+      "id": "english",
+      "title": "i18n:english.subject.title",
+      "accent": "english",
+      "icon": "assets/icons/english.svg"
+    },
+    {
+      "id": "physics",
+      "title": "i18n:physics.subject.title",
+      "accent": "physics",
+      "icon": "assets/icons/physics.svg"
+    }
+  ],
+  "modules": [
+    {
+      "id": "math-sec-2-basics",
+      "subject": "math",
+      "level": "sec-2",
+      "topic": "basics",
+      "title": "i18n:math.basics.module.title",
+      "pageTitle": "i18n:math.basics.module.page-title",
+      "text": "i18n:math.basics.module.text",
+      "icon": "assets/icons/math-basics.svg",
+      "draft": false,
+      "types": [
+        {
+          "type": "rule-cards"
+        },
+        {
+          "type": "flashcards"
+        },
+        {
+          "type": "exercises"
+        },
+        {
+          "type": "quiz"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": [
+        "order-of-operations",
+        "scale-up-fractions",
+        "add-fractions",
+        "multiply-fractions",
+        "divide-fractions",
+        "combine-fractions",
+        "binomial-formulas"
+      ]
+    },
+    {
+      "id": "math-sec-2-term-transformation",
+      "subject": "math",
+      "level": "sec-2",
+      "topic": "term-transformation",
+      "title": "i18n:math.term-transformation.module.title",
+      "pageTitle": "i18n:math.term-transformation.module.page-title",
+      "text": "i18n:math.term-transformation.module.text",
+      "icon": "assets/icons/math-term-transformation.svg",
+      "draft": false,
+      "types": [
+        {
+          "type": "rule-cards"
+        },
+        {
+          "type": "flashcards"
+        },
+        {
+          "type": "exercises"
+        },
+        {
+          "type": "quiz"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": [
+        "rearrange-formula"
+      ]
+    },
+    {
+      "id": "chemistry-sec-2-periodic-table",
+      "subject": "chemistry",
+      "level": "sec-2",
+      "topic": "periodic-table",
+      "title": "i18n:chemistry.periodic-table.module.title",
+      "text": "i18n:chemistry.periodic-table.module.text",
+      "icon": "assets/icons/chemistry-periodic-table.svg",
+      "draft": false,
+      "types": [
+        {
+          "type": "periodic-table"
+        },
+        {
+          "type": "flashcards"
+        },
+        {
+          "type": "quiz"
+        },
+        {
+          "type": "bond"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": [
+        "shell-model",
+        "periods",
+        "lewis",
+        "octet-rule"
+      ]
+    },
+    {
+      "id": "chemistry-sec-2-bond-types",
+      "subject": "chemistry",
+      "level": "sec-2",
+      "topic": "bond-types",
+      "title": "i18n:chemistry.bond-types.module.title",
+      "pageTitle": "i18n:chemistry.bond-types.module.page-title",
+      "text": "i18n:chemistry.bond-types.module.text",
+      "icon": "assets/icons/chemistry-bond-types.svg",
+      "draft": false,
+      "types": [
+        {
+          "type": "rule-cards"
+        },
+        {
+          "type": "flashcards"
+        },
+        {
+          "type": "quiz"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": [
+        "octet-rule"
+      ]
+    },
+    {
+      "id": "german-os-grade-5-basics",
+      "subject": "german",
+      "level": "os-grade-5",
+      "topic": "basics",
+      "title": "i18n:german.basics.module.title",
+      "pageTitle": "i18n:german.basics.module.page-title",
+      "text": "i18n:german.basics.module.text",
+      "icon": "assets/icons/german.svg",
+      "draft": false,
+      "types": [
+        {
+          "type": "rule-cards"
+        },
+        {
+          "type": "exercises"
+        },
+        {
+          "type": "quiz"
+        },
+        {
+          "type": "games"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": []
+    },
+    {
+      "id": "english-os-grade-5-basics",
+      "subject": "english",
+      "level": "os-grade-5",
+      "topic": "basics",
+      "title": "i18n:english.basics.module.title",
+      "text": "i18n:english.basics.module.text",
+      "icon": "assets/icons/english.svg",
+      "draft": true,
+      "types": [
+        {
+          "type": "rule-cards"
+        },
+        {
+          "type": "flashcards"
+        },
+        {
+          "type": "exercises"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": []
+    },
+    {
+      "id": "physics-os-grade-6-basics",
+      "subject": "physics",
+      "level": "os-grade-6",
+      "topic": "basics",
+      "title": "i18n:physics.basics.module.title",
+      "pageTitle": "i18n:physics.basics.module.page-title",
+      "text": "i18n:physics.basics.module.text",
+      "icon": "assets/icons/physics.svg",
+      "types": [
+        {
+          "type": "rule-cards"
+        },
+        {
+          "type": "flashcards"
+        },
+        {
+          "type": "quiz"
+        },
+        {
+          "type": "games"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": [
+        "light-shadow",
+        "light-mirror",
+        "light-refraction",
+        "light-lens",
+        "speed",
+        "density",
+        "particles",
+        "circuit"
+      ]
+    },
+    {
+      "id": "physics-os-grade-6-motion",
+      "subject": "physics",
+      "level": "os-grade-6",
+      "topic": "motion",
+      "title": "i18n:physics.motion.module.title",
+      "pageTitle": "i18n:physics.motion.module.page-title",
+      "text": "i18n:physics.motion.module.text",
+      "icon": "assets/icons/physics-motion.svg",
+      "types": [
+        {
+          "type": "rule-cards"
+        },
+        {
+          "type": "flashcards"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": []
+    }
+  ]
+}

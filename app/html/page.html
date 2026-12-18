@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NUBNUB</title>
+  <link rel="icon" href="../assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/favicon/favicon-180.png">
+  <link rel="manifest" href="../assets/favicon/site.webmanifest">
+  <!-- colours and tokens, then the values of the tables (one file per design file), then the rules;
+       KaTeX's stylesheet is put first by js/core/math.js when a page shows formulas -->
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/values/core.css">
+  <link rel="stylesheet" href="../css/values/base-components.css">
+  <link rel="stylesheet" href="../css/values/topic-page.css">
+  <link rel="stylesheet" href="../css/values/mascot.css">
+  <link rel="stylesheet" href="../css/values/start-and-subject-pages.css">
+  <link rel="stylesheet" href="../css/values/cards.css">
+  <link rel="stylesheet" href="../css/values/learning-window.css">
+  <link rel="stylesheet" href="../css/values/quiz.css">
+  <link rel="stylesheet" href="../css/values/steps.css">
+  <link rel="stylesheet" href="../css/values/exercise.css">
+  <link rel="stylesheet" href="../css/values/player.css">
+  <link rel="stylesheet" href="../css/values/games.css">
+  <link rel="stylesheet" href="../css/values/periodic-table.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/learning-window.css">
+  <link rel="stylesheet" href="../css/engine/rule-cards.css">
+  <link rel="stylesheet" href="../css/engine/flashcards.css">
+  <link rel="stylesheet" href="../css/engine/quiz.css">
+  <link rel="stylesheet" href="../css/engine/exercises.css">
+  <link rel="stylesheet" href="../css/engine/explainer.css">
+  <link rel="stylesheet" href="../css/engine/games.css">
+  <link rel="stylesheet" href="../lib/games/games.css">
+  <link rel="stylesheet" href="../css/engine/periodic-table.css">
+  <script type="module" src="../js/pages/page.js"></script>
+</head>
+<!-- One shell for subject and topic pages; js/pages/page.js adds the page classes of the view -->
+<body class="page">
+
+  <!-- Fachseite: back sign, title in handwriting, one index card per module -->
+  <template id="subject">
+    <div class="nav-buttons">
+      <a class="back"></a>
+    </div>
+    <header class="hero">
+      <h1 class="hero__title"></h1>
+    </header>
+    <main class="choices choices--cards"></main>
+  </template>
+
+  <template id="index-card">
+    <a class="choice choice--card">
+      <span class="choice__band" aria-hidden="true"></span>
+      <span class="choice__line" aria-hidden="true"></span>
+      <div class="choice__icon" aria-hidden="true"></div>
+      <h2 class="choice__title"></h2>
+      <p class="choice__text"></p>
+      <span class="badge"></span>
+    </a>
+  </template>
+
+  <!-- Themenseite (design/topic-page.md): head, chapters, sidebar, bottom bar; the tip mascot comes last (module) -->
+  <template id="topic">
+    <div class="topic-head">
+      <div class="nav-buttons">
+        <a class="back"></a>
+        <a class="home"></a>
+      </div>
+      <header class="topbar">
+        <div class="topbar__row">
+          <h1 class="topbar__title"></h1>
+          <span class="topbar__hint" data-i18n="rule-cards.hint"></span>
+        </div>
+      </header>
+    </div>
+    <main class="container">
+      <p class="pages-notice" data-i18n="rule-cards.hint"></p>
+    </main>
+    <aside class="sidebar" id="sidebar">
+      <button class="sidebar__toggle" type="button" aria-controls="sidebar" aria-expanded="true" data-i18n-attr="aria-label:sidebar.toggle">
+        <span class="sidebar__grip-ico" aria-hidden="true"></span>
+      </button>
+      <div class="sidebar__content"></div>
+    </aside>
+    <nav class="bottombar" data-i18n-attr="aria-label:bar.label"></nav>
+  </template>
+
+  <!-- one tab of the bottom bar: icon (set by js/parts/bottombar.js), name -->
+  <template id="bottombar-tab">
+    <button class="bottombar__tab" type="button">
+      <span></span>
+    </button>
+  </template>
+
+</body>
+</html>

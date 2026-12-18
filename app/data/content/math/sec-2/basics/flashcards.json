@@ -1,0 +1,121 @@
+{
+  "cards": [
+    {
+      "front": "i18n:math.basics.flashcard.arithmetic-rules.title",
+      "section": "arithmetic-rules",
+      "keyFact": "i18n:math.basics.flashcard.arithmetic-rules.key-fact",
+      "items": [
+        {
+          "label": "i18n:math.basics.flashcard.arithmetic-rules.example",
+          "tex": "\\begin{aligned} (2 + 1) \\cdot 3^2 - 4 &= 3 \\cdot 9 - 4 \\\\ &= 27 - 4 \\\\ &= 23 \\end{aligned}"
+        }
+      ],
+      "explainBtn": "order-of-operations"
+    },
+    {
+      "front": "i18n:math.basics.flashcard.fractions.title",
+      "section": "fractions",
+      "explains": [
+        {
+          "label": "i18n:math.basics.flashcard.fractions.scale-up",
+          "explainBtn": "scale-up-fractions"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.fractions.add",
+          "explainBtn": "add-fractions"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.fractions.multiply",
+          "explainBtn": "multiply-fractions"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.fractions.divide",
+          "explainBtn": "divide-fractions"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.fractions.together",
+          "explainBtn": "combine-fractions"
+        }
+      ]
+    },
+    {
+      "front": "i18n:math.basics.flashcard.power-laws.title",
+      "section": "powers",
+      "items": [
+        {
+          "label": "i18n:math.basics.flashcard.power-laws.formula-1.title",
+          "tex": "a^m \\cdot a^n = a^{m+n}"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.power-laws.formula-2.title",
+          "tex": "a^m \\div a^n = a^{m-n}"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.power-laws.formula-3.title",
+          "tex": "(a^m)^n = a^{m \\cdot n}"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.power-laws.formula-4.title",
+          "tex": "a^n \\cdot b^n = (a \\cdot b)^n"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.power-laws.formula-5.title",
+          "tex": "a^0 = 1 \\qquad a^{-n} = \\frac{1}{a^n}"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.power-laws.formula-6.title",
+          "text": "i18n:math.basics.flashcard.power-laws.formula-6.text"
+        }
+      ]
+    },
+    {
+      "front": "i18n:math.basics.flashcard.roots.title",
+      "section": "roots",
+      "items": [
+        {
+          "label": "i18n:math.basics.flashcard.roots.formula-1.title",
+          "tex": "\\sqrt{9} = 3, \\;\\htmlData{i18n=math.basics.flashcard.roots.formula-1.formula.word-1}{}\\; 3^2 = 9"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.roots.formula-2.title",
+          "tex": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.roots.formula-3.title",
+          "tex": "\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.roots.formula-4.title",
+          "tex": "\\sqrt[n]{a^m} = a^{\\frac{m}{n}}"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.roots.formula-5.title",
+          "tex": "\\sqrt{9 + 16} = 5, \\;\\htmlData{i18n=math.basics.flashcard.roots.formula-5.formula.word-1}{}\\; \\sqrt{9} + \\sqrt{16} = 7"
+        }
+      ]
+    },
+    {
+      "front": "i18n:math.basics.flashcard.binomial-formulas.title",
+      "section": "binomial",
+      "explainBtn": "binomial-formulas",
+      "items": [
+        {
+          "label": "i18n:math.basics.flashcard.binomial-formulas.formula-1.title",
+          "tex": "(a + b)^2 = a^2 + 2ab + b^2"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.binomial-formulas.formula-2.title",
+          "tex": "(a - b)^2 = a^2 - 2ab + b^2"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.binomial-formulas.formula-3.title",
+          "tex": "(a + b)(a - b) = a^2 - b^2"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.binomial-formulas.formula-4.title",
+          "tex": "x^2 + 6x + 9 = (x + 3)^2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1233 @@
+/* Explanation player (design/player.md) and its text card (design/steps.md), also used by the solution.
+   Only rules; values in css/values/player.css and css/values/steps.css. */
+
+/* ---------- Player ---------- */
+.expl-dialog {
+  height: var(--dialog-height);
+}
+.expl-dialog__head {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+  padding: var(--pad-title-bar-top) var(--pad-x-corner) var(--pad-title-bar-bottom) var(--pad-title-bar-left);
+}
+div.expl-dialog__title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--gap-beside);
+  flex: 1 1 auto;
+}
+h2.expl-dialog__title {
+  font-size: var(--player-title);
+  font-weight: var(--weight-heading);
+}
+.expl-dialog__head .muted {
+  display: var(--muted-display);
+  font-size: var(--player-below);
+  color: var(--player-below-color);
+}
+.expl {
+  display: grid;
+  grid-template-columns: var(--columns);
+  grid-template-rows: var(--expl-rows);
+  gap: var(--gap-stage-text-card);
+  flex: var(--expl-flex);
+  min-height: 0;
+  margin-top: var(--gap-title-content);
+  padding: 0 var(--pad-dialog) var(--pad-dialog);
+}
+.expl-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: var(--pad-stage);
+  background: var(--stage-fill);
+  border: var(--stage-border);
+  border-radius: var(--stage-radius);
+}
+.expl-stage svg {
+  width: 100%;
+  height: auto;
+  max-height: var(--stage-height);
+}
+
+/* ---------- Text card ---------- */
+.expl-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: var(--expl-card-inner-top) var(--expl-card-inner) var(--expl-card-inner);
+  background: var(--text-card-fill);
+  border: var(--text-card-border);
+  border-radius: var(--text-card-radius);
+  container-type: var(--text-card-container);
+}
+.expl-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+}
+.expl-card__head > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-eyebrow);
+}
+/* frame and figure in it are always the same size; the figure takes it from --mascot-size (values) */
+.expl-narrator {
+  flex: none;
+}
+.expl-narrator, .expl-narrator .mascot-narrator {
+  width: var(--narrator);
+  height: var(--narrator);
+}
+.expl-card__title {
+  font-size: var(--step-title);
+  font-weight: var(--step-title-weight);
+}
+.expl-steps {
+  display: var(--expl-steps-display);
+  flex-direction: column;
+  flex: var(--expl-steps-flex);
+  min-height: 0;
+  overflow-y: auto;
+  margin-top: var(--gap-title-content);
+  font-size: var(--text-size);
+  line-height: var(--explain-row);
+}
+.expl-steps section {
+  grid-area: 1 / 1;
+  display: var(--expl-steps-section-display);
+  flex-direction: column;
+  visibility: var(--expl-steps-section-visibility);
+}
+.expl-steps b { color: var(--bold-color); }
+.steps--cards {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-small-card);
+}
+.expl-steps section > * + * { margin-top: var(--gap-text-text); }
+.expl-steps section > p + .steps--cards { margin-top: var(--gap-box); }
+/* the note box sits at the bottom, at least its gap below the text or the cards */
+.expl-steps section > .hint { margin-top: auto; }
+.expl-steps section > :has(+ .hint) { margin-bottom: var(--hint-gap); }
+.steps--cards li, .hint {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-beside);
+  padding: var(--pad-box);
+  background: var(--small-card-fill);
+  border: var(--small-card-border);
+  border-radius: var(--small-card-radius);
+  color: var(--small-card-font);
+}
+.steps__num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: var(--num-size);
+  height: var(--num-size);
+  background: var(--num-fill);
+  border: var(--num-border);
+  border-radius: 50%;
+  color: var(--num-color);
+  font-size: var(--num-font);
+  font-weight: var(--weight-bold);
+  line-height: 1;
+}
+.steps__text { flex: 1 1 auto; }
+.expl-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--gap-button);
+  margin-top: var(--expl-nav-gap);
+  padding-top: var(--gap-line-buttons);
+  border-top: var(--nav-line);
+}
+.expl-dots {
+  display: var(--expl-dots-display);
+  align-items: center;
+  gap: var(--gap-mark);
+}
+.expl-dots span {
+  width: var(--dot-size);
+  height: var(--dot-size);
+  background: var(--dot-fill);
+  border-radius: var(--dot-radius);
+}
+
+/* ---------- Stage drawings: rules only, values in css/values/player.css ---------- */
+.expl-stage .ring {
+  fill: none;
+  stroke: var(--ring-stroke);
+  stroke-width: var(--ring-line);
+}
+.expl-stage .ring.outer {
+  filter: var(--ring-glow);
+}
+.expl-stage .ring.dim {
+  opacity: var(--ring-opacity);
+}
+.expl-stage .e {
+  fill: var(--e-fill);
+  stroke: var(--e-stroke);
+  stroke-width: var(--e-line);
+}
+.expl-stage .seat {
+  fill: none;
+  animation: expl-blink 1s ease-in-out infinite;
+  stroke: var(--seat-stroke);
+  stroke-width: var(--seat-line);
+  stroke-dasharray: var(--seat-dash);
+}
+.expl-stage .sym {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--sym-fill);
+  font-size: var(--sym-size);
+  font-weight: var(--sym-weight);
+}
+.expl-stage .count {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--count-fill);
+  font-size: var(--count-size);
+}
+.expl-stage .count.full {
+  font-weight: var(--count-weight);
+}
+.expl-stage .note {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--note-fill);
+  font-size: var(--note-size);
+}
+.expl-stage .note.text-start {
+  text-anchor: start;
+}
+.expl-stage .note.text-end {
+  text-anchor: end;
+}
+.expl-stage .note.text-bold {
+  font-weight: var(--note-weight);
+}
+.expl-stage .charge {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--charge-fill);
+  font-size: var(--charge-size);
+  font-weight: var(--charge-weight);
+}
+.expl-stage .atom-core {
+  fill: var(--atom-core-fill);
+}
+.expl-stage .atom-eye {
+  fill: var(--atom-eye-fill);
+}
+.expl-stage .atom-mouth {
+  fill: none;
+  stroke-linecap: round;
+  stroke: var(--atom-mouth-stroke);
+  stroke-width: var(--atom-mouth-line);
+}
+.expl-stage .octet-eight {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--octet-eight-fill);
+  font-size: var(--octet-eight-size);
+  font-weight: var(--octet-eight-weight);
+  opacity: var(--octet-eight-opacity);
+}
+.expl-stage .spark {
+  fill: var(--spark-fill);
+}
+.expl-stage .pair {
+  fill: var(--pair-fill);
+  stroke: var(--pair-stroke);
+  stroke-width: var(--pair-line);
+  stroke-dasharray: var(--pair-dash);
+}
+.expl-stage .big {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--big-fill);
+  font-weight: var(--big-weight);
+}
+.expl-stage .lsym {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--lsym-fill);
+  font-weight: var(--lsym-weight);
+}
+.expl-stage .octet {
+  fill: none;
+  stroke: var(--octet-stroke);
+  stroke-width: var(--octet-line);
+  stroke-dasharray: var(--octet-dash);
+}
+.expl-stage .glow {
+  filter: var(--glow-glow);
+}
+.expl-stage .vline {
+  stroke-linecap: round;
+  stroke: var(--vline-stroke);
+  stroke-width: var(--vline-line);
+}
+.expl-stage .pt rect {
+  transition: fill var(--pt-time) ease, opacity var(--pt-time) ease;
+  fill: var(--pt-fill);
+}
+.expl-stage .pt-sym {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  transition: fill var(--pt-sym-time) ease;
+  fill: var(--pt-sym-fill);
+  font-size: var(--pt-sym-size);
+  font-weight: var(--pt-sym-weight);
+}
+.expl-stage .pt-sym--lg {
+  font-size: var(--pt-sym-lg-size);
+}
+.expl-stage .pt-transition {
+  fill: var(--pt-transition-fill);
+  stroke: var(--pt-transition-stroke);
+  stroke-dasharray: var(--pt-transition-dash);
+}
+.expl-stage .pt-transition__text {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--pt-transition-text-fill);
+  font-size: var(--pt-transition-text-size);
+}
+.expl-stage .pt.on .pt-label {
+  fill: var(--pt-label-fill);
+}
+.expl-stage .pt.dim rect {
+  opacity: var(--pt-opacity);
+}
+.expl-stage .pt-label {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--pt-label-fill);
+  font-size: var(--pt-label-size);
+  font-weight: var(--pt-label-weight);
+}
+.expl-stage:not(.expl-stage--tall) .pt-label--row {
+  font-size: var(--pt-label-row-size);
+  fill: var(--pt-label-row-fill);
+}
+.expl-stage .area {
+  stroke: none;
+}
+.expl-stage .area-a2 {
+  fill: var(--area-a2-fill);
+}
+.expl-stage .area-ab {
+  fill: var(--area-ab-fill);
+}
+.expl-stage .area-b2 {
+  fill: var(--area-b2-fill);
+}
+.expl-stage .area-ab-neg {
+  fill: var(--area-ab-neg-fill);
+}
+.expl-stage .area-b2-neg {
+  fill: var(--area-b2-neg-fill);
+}
+.expl-stage .area-disc {
+  fill: var(--area-disc-fill);
+}
+.expl-stage .area-text {
+  fill: var(--area-text-fill);
+  font-weight: var(--area-text-weight);
+  font-size: var(--area-text-size);
+}
+.expl-stage .note.note--sum {
+  font-weight: var(--note-weight);
+}
+.expl-stage .note.note--big {
+  font-weight: var(--note-weight);
+}
+.expl-stage .measure {
+  stroke: var(--measure-stroke);
+}
+.expl-stage .frame {
+  fill: none;
+  stroke: var(--frame-stroke);
+}
+.expl-stage .guide {
+  stroke: var(--guide-stroke);
+}
+.expl-stage .area-label {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--area-label-fill);
+  font-size: var(--area-label-size);
+  font-weight: var(--area-label-weight);
+}
+.expl-stage .area-label--nr {
+  font-size: var(--area-label-nr-size);
+  font-weight: var(--area-label-nr-weight);
+}
+.expl-stage .formula {
+  font-family: var(--font);
+  dominant-baseline: central;
+  fill: var(--formula-fill);
+  font-size: var(--formula-size);
+  font-weight: var(--formula-weight);
+}
+.expl-stage .formula-tag {
+  font-family: var(--font);
+  dominant-baseline: central;
+  fill: var(--formula-tag-fill);
+  font-size: var(--formula-tag-size);
+}
+.expl-stage .col-head {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--col-head-fill);
+  font-size: var(--col-head-size);
+  font-weight: var(--col-head-weight);
+}
+.expl-stage .num-step {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--num-step-fill);
+  font-size: var(--fs, var(--num-step-size));
+}
+.expl-stage .num-step--accent {
+  fill: var(--num-step-accent-fill);
+  font-weight: var(--num-step-accent-weight);
+}
+.expl-stage .num-step--bold {
+  font-weight: var(--num-step-bold-weight);
+}
+.expl-stage .num-step--done {
+  fill: var(--num-step-done-fill);
+}
+.expl-stage .num-result {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--num-result-fill);
+  font-size: var(--fs, var(--num-result-size));
+  font-weight: var(--num-result-weight);
+}
+.expl-stage .frac-bar {
+  stroke: var(--frac-bar-stroke);
+  stroke-width: var(--frac-bar-line);
+}
+.expl-stage .frac-bar--done {
+  stroke: var(--frac-bar-done-stroke);
+}
+.expl-stage .formula--big {
+  font-size: var(--formula-big-size);
+  font-weight: var(--formula-big-weight);
+}
+.expl-stage .formula-tag--big {
+  font-size: var(--formula-tag-big-size);
+}
+.expl-stage .magnet {
+  fill: none;
+  stroke: var(--magnet-stroke);
+}
+.expl-stage .magnet-n {
+  fill: var(--magnet-n-fill);
+}
+.expl-stage .magnet-s {
+  fill: var(--magnet-s-fill);
+}
+.expl-stage .magnet-pole {
+  font-family: var(--font);
+  fill: var(--magnet-pole-fill);
+  font-weight: var(--magnet-pole-weight);
+}
+.expl-stage .plate {
+  fill: var(--plate-fill);
+  stroke: var(--plate-stroke);
+  stroke-width: var(--plate-line);
+}
+.expl-stage .plate-shine {
+  fill: var(--plate-shine-fill);
+  opacity: var(--plate-shine-opacity);
+}
+.expl-stage .plate-text {
+  font-family: var(--font);
+  fill: var(--plate-text-fill);
+  font-size: var(--plate-text-size);
+  font-weight: var(--plate-text-weight);
+}
+.expl-stage .lock {
+  fill: none;
+  stroke: var(--lock-stroke);
+  stroke-width: var(--lock-line);
+}
+.expl-stage .lock-shackle {
+  fill: none;
+  stroke: var(--lock-shackle-stroke);
+  stroke-width: var(--lock-shackle-line);
+}
+.expl-stage .lock-body {
+  fill: var(--lock-body-fill);
+}
+.expl-stage .lock-text {
+  font-family: var(--font);
+  fill: var(--lock-text-fill);
+  font-size: var(--lock-text-size);
+  font-weight: var(--lock-text-weight);
+}
+.expl-stage .num-eq {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--num-eq-fill);
+  font-size: var(--num-eq-size);
+  font-weight: var(--num-eq-weight);
+}
+.expl-stage .num-done {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--num-done-fill);
+  font-size: var(--num-done-size);
+  font-weight: var(--num-done-weight);
+}
+.expl-stage .sep {
+  stroke: var(--sep-stroke);
+  stroke-width: var(--sep-line);
+}
+.step-arrow {
+  color: var(--step-arrow-color);
+}
+.step-arrow,
+.step-arrow svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.expl-stage .lamp__glass {
+  fill: var(--lamp-glass-fill);
+  stroke: var(--lamp-glass-stroke);
+  stroke-width: var(--lamp-glass-line);
+}
+.expl-stage .lamp-halo__inner {
+  stop-color: var(--lamp-halo-inner-stop);
+  stop-opacity: var(--lamp-halo-inner-stop-opacity);
+}
+.expl-stage .lamp-halo__outer {
+  stop-color: var(--lamp-halo-outer-stop);
+  stop-opacity: var(--lamp-halo-outer-stop-opacity);
+}
+.expl-stage .lamp__core {
+  fill: var(--lamp-core-fill);
+}
+.expl-stage .ray {
+  stroke-linecap: round;
+  stroke: var(--ray-stroke);
+  stroke-width: var(--ray-line);
+}
+.expl-stage .wall {
+  fill: var(--wall-fill);
+  stroke: var(--wall-stroke);
+  stroke-width: var(--wall-line);
+}
+.expl-stage .body circle {
+  fill: var(--body-fill);
+  stroke: var(--body-stroke);
+  stroke-width: var(--body-line);
+}
+.expl-stage .shadow--core {
+  fill: var(--shadow-core-fill);
+}
+.expl-stage .shadow--half {
+  fill: var(--shadow-half-fill);
+}
+.expl-stage .shadow-cone {
+  fill: var(--shadow-cone-fill);
+  fill-opacity: var(--shadow-cone-fill-opacity);
+}
+.expl-stage .ray-arrow {
+  fill: var(--ray-arrow-fill);
+}
+.expl-stage .mirror {
+  fill: var(--mirror-fill);
+  stroke: var(--mirror-stroke);
+  stroke-width: var(--mirror-line);
+}
+.expl-stage .mirror__shine {
+  stroke: var(--mirror-shine-stroke);
+  stroke-width: var(--mirror-shine-line);
+}
+.expl-stage .mirror__hatch {
+  stroke: var(--mirror-hatch-stroke);
+  stroke-width: var(--mirror-hatch-line);
+}
+.expl-stage .rough {
+  fill: var(--rough-fill);
+  stroke: var(--rough-stroke);
+  stroke-width: var(--rough-line);
+}
+.expl-stage .floor {
+  fill: var(--floor-fill);
+  stroke: var(--floor-stroke);
+  stroke-width: var(--floor-line);
+}
+.expl-stage .torch {
+  fill: var(--torch-fill);
+}
+.expl-stage .torch__head {
+  fill: var(--torch-head-fill);
+}
+.expl-stage .normal {
+  stroke: var(--normal-stroke);
+  stroke-width: var(--normal-line);
+  stroke-dasharray: var(--normal-dash);
+}
+.expl-stage .angle {
+  fill-opacity: var(--angle-fill-opacity);
+  stroke-width: var(--angle-line);
+}
+.expl-stage .angle--in {
+  fill: var(--angle-in-fill);
+  stroke: var(--angle-in-stroke);
+}
+.expl-stage .angle--out {
+  fill: var(--angle-out-fill);
+  stroke: var(--angle-out-stroke);
+}
+.expl-stage .angle-label {
+  font-weight: var(--angle-label-weight);
+}
+.expl-stage .angle-label--in {
+  fill: var(--angle-label-in-fill);
+}
+.expl-stage .angle-label--out {
+  fill: var(--angle-label-out-fill);
+}
+.expl-stage .rule-line {
+  font-size: var(--rule-line-size);
+  font-weight: var(--rule-line-weight);
+}
+.expl-stage .bounce-ball {
+  fill: var(--bounce-ball-fill);
+  stroke: var(--bounce-ball-stroke);
+  stroke-width: var(--bounce-ball-line);
+}
+.expl-stage .bounce-trail {
+  fill: none;
+  stroke: var(--bounce-trail-stroke);
+  stroke-width: var(--bounce-trail-line);
+  stroke-dasharray: var(--bounce-trail-dash);
+}
+.expl-stage .air {
+  fill: var(--air-fill);
+}
+.expl-stage .water {
+  fill: var(--water-fill);
+  fill-opacity: var(--water-fill-opacity);
+}
+.expl-stage .surface {
+  stroke: var(--surface-stroke);
+  stroke-width: var(--surface-line);
+}
+.expl-stage .glass {
+  fill: var(--glass-fill);
+  stroke: var(--glass-stroke);
+  stroke-width: var(--glass-line);
+}
+.expl-stage .pencil {
+  stroke-linecap: round;
+  stroke: var(--pencil-stroke);
+  stroke-width: var(--pencil-line);
+}
+.expl-stage .pencil--seen {
+  opacity: var(--pencil-seen-opacity);
+}
+.expl-stage .sight-line {
+  stroke: var(--sight-line-stroke);
+  stroke-width: var(--sight-line-line);
+  stroke-dasharray: var(--sight-line-dash);
+}
+.expl-stage .eye {
+  stroke-linejoin: round;
+  fill: var(--eye-fill);
+  stroke: var(--eye-stroke);
+  stroke-width: var(--eye-line);
+}
+.expl-stage .eye__iris {
+  fill: var(--eye-iris-fill);
+}
+.expl-stage .eye__pupil {
+  fill: var(--eye-pupil-fill);
+}
+.expl-stage .eye__shine {
+  fill: var(--eye-shine-fill);
+}
+.expl-stage .road {
+  fill: var(--road-fill);
+}
+.expl-stage .sand {
+  fill: var(--sand-fill);
+}
+.expl-stage .sand-edge {
+  stroke: var(--sand-edge-stroke);
+  stroke-width: var(--sand-edge-line);
+}
+.expl-stage .cart {
+  fill: var(--cart-fill);
+  stroke: var(--cart-stroke);
+  stroke-width: var(--cart-line);
+}
+.expl-stage .cart__axle {
+  stroke: var(--cart-axle-stroke);
+  stroke-width: var(--cart-axle-line);
+}
+.expl-stage .cart__wheel {
+  fill: var(--cart-wheel-fill);
+}
+.expl-stage .cart-track {
+  fill: none;
+  stroke: var(--cart-track-stroke);
+  stroke-width: var(--cart-track-line);
+  stroke-dasharray: var(--cart-track-dash);
+}
+.expl-stage .label-start {
+  text-anchor: start;
+}
+.expl-stage .lens {
+  fill: var(--lens-fill);
+  fill-opacity: var(--lens-fill-opacity);
+  stroke: var(--lens-stroke);
+  stroke-width: var(--lens-line);
+}
+.expl-stage .optic-axis {
+  stroke: var(--optic-axis-stroke);
+  stroke-width: var(--optic-axis-line);
+  stroke-dasharray: var(--optic-axis-dash);
+}
+.expl-stage polyline.ray {
+  fill: none;
+}
+.expl-stage .focus {
+  fill: var(--focus-fill);
+}
+.expl-stage .kink {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+  stroke: var(--kink-stroke);
+  stroke-width: var(--kink-line);
+}
+.expl-stage .dimension {
+  stroke: var(--dimension-stroke);
+  stroke-width: var(--dimension-line);
+}
+.expl-stage .sun__disc {
+  fill: var(--sun-disc-fill);
+  stroke: var(--sun-disc-stroke);
+  stroke-width: var(--sun-disc-line);
+}
+.expl-stage .sun__ray {
+  stroke-linecap: round;
+  stroke: var(--sun-ray-stroke);
+  stroke-width: var(--sun-ray-line);
+}
+.expl-stage .paper {
+  fill: var(--paper-fill);
+  stroke: var(--paper-stroke);
+  stroke-width: var(--paper-line);
+}
+.expl-stage .hot-spot {
+  fill: var(--hot-spot-fill);
+  fill-opacity: var(--hot-spot-fill-opacity);
+}
+.expl-stage .hot-spot__core {
+  fill: var(--hot-spot-core-fill);
+}
+.expl-stage .note.hot-label {
+  font-weight: var(--note-weight);
+}
+.expl-stage .object__stem {
+  stroke-linecap: round;
+  stroke-width: var(--object-stem-line);
+}
+.expl-stage .object--real .object__stem {
+  stroke: var(--object-stem-stroke);
+}
+.expl-stage .object--real .object__head {
+  fill: var(--object-head-fill);
+}
+.expl-stage .object--seen .object__stem {
+  stroke: var(--object-stem-stroke);
+  stroke-opacity: var(--object-stem-stroke-opacity);
+  stroke-dasharray: var(--object-stem-dash);
+}
+.expl-stage .object--seen .object__head {
+  fill: var(--object-head-fill);
+  fill-opacity: var(--object-head-fill-opacity);
+}
+.expl-stage .street {
+  fill: var(--street-fill);
+}
+.expl-stage .street__line {
+  stroke: var(--street-line-stroke);
+  stroke-width: var(--street-line-line);
+  stroke-dasharray: var(--street-line-dash);
+}
+.expl-stage .place__post {
+  stroke: var(--place-post-stroke);
+  stroke-width: var(--place-post-line);
+}
+.expl-stage .place__name {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--place-name-fill);
+  font-size: var(--place-name-size);
+  font-weight: var(--place-name-weight);
+}
+.expl-stage .vehicle__body {
+  stroke: var(--vehicle-body-stroke);
+  stroke-width: var(--vehicle-body-line);
+}
+.expl-stage .vehicle--bus .vehicle__body {
+  fill: var(--vehicle-body-fill);
+}
+.expl-stage .vehicle--car .vehicle__body {
+  fill: var(--vehicle-body-fill);
+}
+.expl-stage .vehicle__window {
+  fill: var(--vehicle-window-fill);
+}
+.expl-stage .vehicle__wheel {
+  fill: var(--vehicle-wheel-fill);
+}
+.expl-stage .clock {
+  fill: var(--clock-fill);
+  stroke: var(--clock-stroke);
+  stroke-width: var(--clock-line);
+}
+.expl-stage .clock__tick {
+  stroke: var(--clock-tick-stroke);
+  stroke-width: var(--clock-tick-line);
+}
+.expl-stage .clock__hour {
+  stroke-linecap: round;
+  stroke: var(--clock-hour-stroke);
+  stroke-width: var(--clock-hour-line);
+}
+.expl-stage .clock__minute {
+  stroke-linecap: round;
+  stroke: var(--clock-minute-stroke);
+  stroke-width: var(--clock-minute-line);
+}
+.expl-stage .clock__pin {
+  fill: var(--clock-pin-fill);
+}
+.expl-stage .clock__text {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--clock-text-fill);
+  font-size: var(--clock-text-size);
+  font-weight: var(--clock-text-weight);
+}
+.expl-stage .hour-piece--a {
+  fill: var(--hour-piece-a-fill);
+}
+.expl-stage .hour-piece--b {
+  fill: var(--hour-piece-b-fill);
+}
+.expl-stage .hour-piece__time {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--hour-piece-time-fill);
+  font-size: var(--hour-piece-time-size);
+  font-weight: var(--hour-piece-time-weight);
+}
+.expl-stage .hour-piece__km {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--hour-piece-km-fill);
+  font-size: var(--hour-piece-km-size);
+  font-weight: var(--hour-piece-km-weight);
+}
+.expl-stage .brace {
+  fill: none;
+  stroke: var(--brace-stroke);
+  stroke-width: var(--brace-line);
+}
+.expl-stage .calc {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--calc-fill);
+  font-size: var(--calc-size);
+  font-weight: var(--calc-weight);
+}
+.expl-stage .calc__result {
+  fill: var(--calc-result-fill);
+}
+.expl-stage .calc--formula {
+  font-size: var(--calc-formula-size);
+  font-style: var(--calc-formula-style);
+}
+.expl-stage .pause-label {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--pause-label-fill);
+  font-size: var(--pause-label-size);
+  font-weight: var(--pause-label-weight);
+}
+.expl-stage .cube__front {
+  stroke: var(--cube-front-stroke);
+}
+.expl-stage .cube__top {
+  stroke: var(--cube-top-stroke);
+}
+.expl-stage .cube__side {
+  stroke: var(--cube-side-stroke);
+}
+.expl-stage .cube__front {
+  stroke-width: var(--cube-front-line);
+}
+.expl-stage .cube__top {
+  stroke-width: var(--cube-top-line);
+}
+.expl-stage .cube__side {
+  stroke-width: var(--cube-side-line);
+}
+.expl-stage .cube__front,
+.expl-stage .cube__top,
+.expl-stage .cube__side {
+  stroke-linejoin: round;
+}
+.expl-stage .cubes--sugar .cube__front {
+  fill: var(--cube-front-fill);
+}
+.expl-stage .cubes--sugar .cube__top {
+  fill: var(--cube-top-fill);
+}
+.expl-stage .cubes--sugar .cube__side {
+  fill: var(--cube-side-fill);
+}
+.expl-stage .cubes--wood .cube__front {
+  fill: var(--cube-front-fill);
+}
+.expl-stage .cubes--wood .cube__top {
+  fill: var(--cube-top-fill);
+}
+.expl-stage .cubes--wood .cube__side {
+  fill: var(--cube-side-fill);
+}
+.expl-stage .cubes--iron .cube__front {
+  fill: var(--cube-front-fill);
+}
+.expl-stage .cubes--iron .cube__top {
+  fill: var(--cube-top-fill);
+}
+.expl-stage .cubes--iron .cube__side {
+  fill: var(--cube-side-fill);
+}
+.expl-stage .balance__foot {
+  fill: var(--balance-foot-fill);
+}
+.expl-stage .balance__post {
+  fill: var(--balance-post-fill);
+}
+.expl-stage .balance__beam {
+  stroke-linecap: round;
+  stroke: var(--balance-beam-stroke);
+  stroke-width: var(--balance-beam-line);
+}
+.expl-stage .balance__rod {
+  stroke: var(--balance-rod-stroke);
+  stroke-width: var(--balance-rod-line);
+}
+.expl-stage .balance__plate {
+  fill: var(--balance-plate-fill);
+  stroke: var(--balance-plate-stroke);
+  stroke-width: var(--balance-plate-line);
+}
+.expl-stage .balance__plate-top {
+  stroke-linejoin: round;
+  fill: var(--balance-plate-top-fill);
+  stroke: var(--balance-plate-top-stroke);
+  stroke-width: var(--balance-plate-top-line);
+}
+.expl-stage .balance__pivot {
+  fill: var(--balance-pivot-fill);
+}
+.expl-stage .tank {
+  fill: none;
+  stroke-linejoin: round;
+  stroke: var(--tank-stroke);
+  stroke-width: var(--tank-line);
+}
+.expl-stage .water--front {
+  pointer-events: none;
+  fill-opacity: var(--water-front-fill-opacity);
+}
+.expl-stage .thermo__tube {
+  fill: var(--thermo-tube-fill);
+  stroke: var(--thermo-tube-stroke);
+  stroke-width: var(--thermo-tube-line);
+}
+.expl-stage .thermo__bulb {
+  fill: var(--thermo-bulb-fill);
+}
+.expl-stage .thermo__liquid {
+  fill: var(--thermo-liquid-fill);
+}
+.expl-stage .thermo__bulb {
+  stroke: var(--thermo-bulb-stroke);
+  stroke-width: var(--thermo-bulb-line);
+}
+.expl-stage .thermo__tick {
+  stroke: var(--thermo-tick-stroke);
+  stroke-width: var(--thermo-tick-line);
+}
+.expl-stage .particle {
+  stroke: var(--particle-stroke);
+  stroke-width: var(--particle-line);
+}
+.expl-stage .vessel {
+  fill: var(--vessel-fill);
+  fill-opacity: var(--vessel-fill-opacity);
+  stroke: var(--vessel-stroke);
+  stroke-width: var(--vessel-line);
+}
+.expl-stage .expand-outline {
+  fill: none;
+  stroke: var(--expand-outline-stroke);
+  stroke-width: var(--expand-outline-line);
+  stroke-dasharray: var(--expand-outline-dash);
+}
+.expl-stage .level-line {
+  stroke-width: var(--level-line-line);
+  stroke-dasharray: var(--level-line-dash);
+}
+.expl-stage .level-line--water {
+  stroke: var(--level-line-water-stroke);
+}
+.expl-stage .level-line--ice {
+  stroke: var(--level-line-ice-stroke);
+}
+.expl-stage .lake-ice {
+  fill: var(--lake-ice-fill);
+  stroke: var(--lake-ice-stroke);
+  stroke-width: var(--lake-ice-line);
+}
+.expl-stage .fish {
+  fill: var(--fish-fill);
+  stroke: var(--fish-stroke);
+  stroke-width: var(--fish-line);
+}
+.expl-stage .fish__eye {
+  fill: var(--fish-eye-fill);
+}
+.expl-stage .ice-bond {
+  stroke: var(--ice-bond-stroke);
+  stroke-width: var(--ice-bond-line);
+}
+.expl-stage .wire {
+  fill: none;
+  stroke-linejoin: round;
+  stroke: var(--wire-stroke);
+  stroke-width: var(--wire-line);
+}
+.expl-stage .lamp-symbol {
+  fill: var(--lamp-symbol-fill);
+  stroke: var(--lamp-symbol-stroke);
+  stroke-width: var(--lamp-symbol-line);
+}
+.expl-stage .lamp-symbol__cross {
+  stroke: var(--lamp-symbol-cross-stroke);
+  stroke-width: var(--lamp-symbol-cross-line);
+}
+.expl-stage .lamp-glow {
+  fill: var(--lamp-glow-fill);
+  fill-opacity: var(--lamp-glow-fill-opacity);
+}
+.expl-stage .lamp-crack {
+  fill: none;
+  stroke-linejoin: round;
+  stroke: var(--lamp-crack-stroke);
+  stroke-width: var(--lamp-crack-line);
+}
+.expl-stage .battery__plus {
+  stroke: var(--battery-plus-stroke);
+  stroke-width: var(--battery-plus-line);
+}
+.expl-stage .battery__minus {
+  stroke: var(--battery-minus-stroke);
+  stroke-width: var(--battery-minus-line);
+}
+.expl-stage .switch__lever {
+  stroke-linecap: round;
+  stroke: var(--switch-lever-stroke);
+  stroke-width: var(--switch-lever-line);
+}
+.expl-stage .switch__pin {
+  fill: var(--switch-pin-fill);
+}
+.expl-stage .node {
+  fill: var(--node-fill);
+}
+.expl-stage .clip {
+  fill: var(--clip-fill);
+}
+.expl-stage .current {
+  fill: var(--current-fill);
+  stroke: var(--current-stroke);
+  stroke-width: var(--current-line);
+}
+.expl-stage .item--nail {
+  fill: var(--item-nail-fill);
+  stroke: var(--item-nail-stroke);
+  stroke-width: var(--item-nail-line);
+}
+.expl-stage .item--paperclip {
+  fill: var(--item-paperclip-fill);
+  stroke: var(--item-paperclip-stroke);
+  stroke-width: var(--item-paperclip-line);
+}
+.expl-stage .item--wood {
+  fill: var(--item-wood-fill);
+  stroke: var(--item-wood-stroke);
+  stroke-width: var(--item-wood-line);
+}
+.expl-stage .item--eraser {
+  fill: var(--item-eraser-fill);
+  stroke: var(--item-eraser-stroke);
+  stroke-width: var(--item-eraser-line);
+}
+.expl-stage .note.verdict--yes {
+  font-weight: var(--note-weight);
+}
+.expl-stage .note.verdict--no {
+  font-weight: var(--note-weight);
+}
+.expl-lines {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--expl-lines-color);
+  font-size: var(--expl-lines-size);
+}
+.expl-lines--long {
+  font-size: var(--expl-lines-long-size);
+}
+.expl-lines__grid {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  align-items: center;
+  column-gap: var(--expl-lines-grid-column-gap);
+  row-gap: var(--expl-lines-grid-row-gap);
+}
+.expl-lines__left {
+  text-align: right;
+}
+.expl-lines__equals {
+  text-align: center;
+}
+.expl-lines__term {
+  text-align: left;
+}
+.expl-lines .katex {
+  font-size: var(--katex-size);
+}
+.expl-stage--tall .expl-lines {
+  font-size: var(--expl-lines-size);
+}
+.expl-stage--tall .expl-lines--long {
+  font-size: var(--expl-lines-long-size);
+}
+.expl-stage .st-red {
+  fill: var(--st-red-fill);
+}
+.expl-stage .st-purple {
+  fill: var(--st-purple-fill);
+}
+.expl-stage .st-blue {
+  fill: var(--st-blue-fill);
+}
+.expl-stage .st-green {
+  fill: var(--st-green-fill);
+}
+.expl-stage .st-yellow {
+  fill: var(--st-yellow-fill);
+}
+.expl-image__frame {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.expl-image {
+  width: var(--expl-image-width);
+}
+.expl-image svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.expl-stage .tier {
+  stroke-width: var(--tier-line);
+}
+.expl-stage .tier--red {
+  fill: var(--tier-red-fill);
+  stroke: var(--tier-red-stroke);
+}
+.expl-stage .tier--purple {
+  fill: var(--tier-purple-fill);
+  stroke: var(--tier-purple-stroke);
+}
+.expl-stage .tier--blue {
+  fill: var(--tier-blue-fill);
+  stroke: var(--tier-blue-stroke);
+}
+.expl-stage .tier--green {
+  fill: var(--tier-green-fill);
+  stroke: var(--tier-green-stroke);
+}
+.expl-stage .tier-name {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  font-size: var(--tier-name-size);
+  font-weight: var(--tier-name-weight);
+}
+.expl-steps .st-red {
+  color: var(--st-red-color);
+}
+.expl-steps .st-purple {
+  color: var(--st-purple-color);
+}
+.expl-steps .st-blue {
+  color: var(--st-blue-color);
+}
+.expl-steps .st-green {
+  color: var(--st-green-color);
+}
+.expl-steps .st-yellow {
+  color: var(--st-yellow-color);
+}
+.expl-stage .particle {
+  fill: color-mix(in srgb, var(--particle-warm) calc(var(--heat) * 100%), var(--particle-cold));
+}
+.expl-stage .note.note--accent {
+  font-weight: var(--note-weight);
+}
+@keyframes expl-blink { 50% { opacity: 0.25; } }

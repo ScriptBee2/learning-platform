@@ -1,0 +1,36 @@
+{
+  "title": "i18n:math.explanation.rearrange-formula.title",
+  "subtitle": "i18n:math.explanation.rearrange-formula.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.rearrange-formula.scene-1.heading",
+      "text": "i18n:math.explanation.rearrange-formula.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-formula.scene-2.heading",
+      "text": "i18n:math.explanation.rearrange-formula.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-formula.scene-3.heading",
+      "text": "i18n:math.explanation.rearrange-formula.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-formula.scene-4.heading",
+      "text": "i18n:math.explanation.rearrange-formula.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-formula.scene-5.heading",
+      "text": "i18n:math.explanation.rearrange-formula.scene-5.text"
+    }
+  ],
+  "labels": {
+    "weak": "i18n:math.explanation.rearrange-formula.caption.weak",
+    "weakHint": "i18n:math.explanation.rearrange-formula.caption.weak-hint",
+    "strong": "i18n:math.explanation.rearrange-formula.caption.strong",
+    "strongHint": "i18n:math.explanation.rearrange-formula.caption.strong-hint",
+    "strongOps": "i18n:math.explanation.rearrange-formula.caption.strong-ops",
+    "case": "i18n:math.explanation.rearrange-formula.caption.case",
+    "caseHint": "i18n:math.explanation.rearrange-formula.caption.case-hint",
+    "divideBy": "i18n:math.explanation.rearrange-formula.caption.divide-by"
+  }
+}

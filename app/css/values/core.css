@@ -1,0 +1,188 @@
+/* Values from DESIGN.md: „Abstände“ (table Abstände nach Beziehung: Ränder, Zwischen Teilen) and „Größen“.
+   One variable per row at :root (other places only where the row names them), PC first, then phone. */
+
+:root {
+  /* ---------- Ränder (padding) ---------- */
+  --pad-card: var(--sp-4);
+  --pad-box: var(--sp-4);
+  --pad-sheet: var(--sp-5);
+  --pad-dialog: var(--sp-6);
+  --pad-pill-vertical: var(--sp-1);
+  --pad-pill-side: var(--sp-3);
+  --pad-button: var(--sp-4);
+  --pad-text-button: 0px;
+  --pad-explain-button-vertical: var(--sp-2);
+  --pad-explain-button-left: var(--sp-3);
+  --pad-explain-button-right: var(--sp-4);
+  --pad-formula-block-vertical: var(--sp-1);
+  --pad-formula-block-side: 0px;
+  --pad-explain-line: var(--sp-2);
+  --pad-explain-line-left: var(--sp-4);
+  --pad-round-button: 0px;
+  --pad-pill-button: var(--sp-3);
+  --pad-title-bar-top: var(--sp-3);
+  --pad-title-bar-bottom: 0px;
+  --pad-x-corner: var(--sp-3);
+  --pad-page-hub: var(--sp-8);
+  /* Willkommensseite: oben/unten · seitlich */
+  --pad-page-welcome-top: clamp(16px, 4vh, 40px);
+  --pad-page-welcome-bottom: clamp(16px, 4vh, 40px);
+  --pad-page-welcome-side: var(--sp-8);
+  /* Wunsch-Zettel: oben · seitlich · unten */
+  --pad-wish-note-top: 14px;
+  --pad-wish-note-side: 20px;
+  --pad-wish-note-bottom: 12px;
+  --pad-page-topic: var(--sp-4);
+  --pad-stage: var(--sp-2);
+  --pad-sidebar-vertical: var(--sp-6);
+  --pad-sidebar-side: var(--sp-5);
+  --space-bottom: 120px;
+  --pad-overlay: var(--sp-6);
+
+  /* ---------- Zwischen Teilen (gap) ---------- */
+  --gap-title-content: var(--sp-3);
+  --gap-eyebrow: var(--sp-1);
+  --gap-text-text: var(--sp-3);
+  --gap-title-subtitle-button: 0px;
+  --gap-small-card: var(--sp-2);
+  --gap-text-note-box: var(--sp-5);
+  --gap-text-formula: var(--sp-3);
+  --gap-formula-formula: var(--sp-4);
+  --gap-formula-wrap: var(--sp-2);
+  --gap-image: var(--sp-4);
+  --gap-box: var(--sp-4);
+  --gap-beside: var(--sp-2);
+  --gap-below: var(--sp-1);
+  --gap-tooltip: var(--sp-2);
+  --gap-section: var(--sp-5);
+  --gap-term: var(--sp-1);
+  --indent-list: var(--sp-5);
+  --indent-calculation: var(--sp-4);
+  --gap-line-title: var(--sp-2);
+  --gap-content-line: var(--sp-6);
+  --gap-line-buttons: var(--sp-3);
+  --gap-line-left: var(--sp-4);
+  --gap-band-line: var(--sp-4);
+  --gap-strip-head: 0px;
+  --gap-line-images: var(--sp-3);
+  --gap-button: var(--sp-3);
+  --gap-mark: var(--sp-2);
+  --gap-bars: 3px;
+  --gap-buttons-bottom: var(--sp-6);
+  --gap-grid: var(--sp-3);
+  --gap-note: var(--sp-18);
+  --gap-note-row: var(--sp-12);
+  --gap-index-card: var(--sp-10);
+  --gap-welcome-columns: clamp(32px, 6vw, 96px);
+  --gap-welcome-logo: clamp(14px, 3vh, 28px);
+  --gap-welcome-note: clamp(16px, 3.5vh, 32px);
+  --gap-wish-symbol: var(--sp-3);
+  --gap-sheet-title: clamp(10px, 2vh, 20px);
+  --gap-sheet-entry: clamp(12px, 2.4vh, 22px);
+  --gap-sheet-image: var(--sp-4);
+  --gap-chapter: var(--sp-10);
+  --gap-panel: var(--sp-8);
+  --gap-page-title-hub: var(--sp-10);
+  --gap-page-title-topic: var(--sp-6);
+  --gap-page-title-notice: var(--sp-6);
+  --gap-stage-text-card: var(--sp-4);
+
+  /* ---------- Größen ---------- */
+  --control-height: 44px;
+  --page-pad: var(--pad-page-topic);
+}
+
+/* rows that name their own place */
+/* Formeln (KaTeX), „Größen“: KaTeX's own sizes are too small and too thin */
+.katex { --katex-size: 1.1em; }
+.katex .msupsub .katex-sizing.reset-size6.size3 { --katex-high: 0.8em; }
+.katex .msupsub .mfrac .katex-sizing.reset-size3.size1 { --katex-high-fraction: 0.9em; }
+.katex .katex-root .katex-sizing.reset-size6.size1 { --katex-root: 0.7em; }
+.math-lines { --math-lines-size: var(--fs-lg); }
+
+.page--hub { --page-pad: var(--pad-page-hub); }
+.dialog { --pad-title-bar-left: var(--pad-dialog); }
+.overlay { --pad-overlay-top: var(--pad-overlay); }
+/* Blatt der Willkommensseite: oben · rechts · unten · links (reads --sheet-border and --mascot-size of the page) */
+.sheet {
+  --pad-sheet-top: clamp(28px, 5vh, 44px);
+  --pad-sheet-right: clamp(24px, 3vw, 44px);
+  --pad-sheet-bottom: calc(0.95 * var(--mascot-size));
+  --pad-sheet-left: calc(var(--sheet-border) + clamp(20px, 2vw, 26px));
+}
+
+/* 601–900 px */
+@media (min-width: 601px) and (max-width: 900px) {
+  :root { --gap-welcome-columns: var(--sp-8); }
+}
+
+/* ---------- Handy ---------- */
+@media (max-width: 600px) {
+  :root {
+    --pad-sheet: var(--sp-4);
+    --pad-dialog: var(--sp-4);
+    --pad-learn-title-top: var(--sp-5);
+    --pad-learn-title-side: var(--pad-view);
+    --pad-learn-title-bottom: var(--sp-2);
+    --pad-learn-head-top: 0px;
+    --pad-learn-head-side: var(--pad-view);
+    --pad-learn-head-bottom: 0px;
+    --pad-page-hub: var(--sp-4);
+    --pad-page-welcome-top: var(--sp-6);
+    --pad-page-welcome-bottom: var(--sp-8);
+    --pad-page-welcome-side: var(--sp-4);
+    --pad-handy-head-vertical: var(--sp-2);
+    --pad-handy-head-side: var(--sp-4);
+    --pad-sidebar-vertical: var(--sp-5);
+    --pad-sidebar-side: var(--sp-4);
+    --space-bottom: calc(var(--bottombar-h) + 120px);
+    --pad-bottombar: var(--sp-1);
+    --pad-bottombar-tab: var(--sp-1);
+    --pad-view: var(--sp-4);
+    --pad-confirm: var(--sp-4);
+    --pad-overlay: var(--sp-3);
+
+    --gap-tab: 0px;
+    --gap-sheet-sheet: 0px;
+    --gap-note: var(--sp-6);
+    --gap-note-row: var(--gap-note);
+    --gap-index-card: var(--sp-6);
+    --gap-welcome-columns: var(--sp-6);
+    --gap-welcome-logo: 0px;
+    --gap-welcome-note: var(--sp-10);
+    --gap-sheet-title: 10px;
+    --gap-sheet-entry: 14px;
+    --gap-sheet-image: 12px;
+    --gap-chapter: var(--sp-4);
+    --gap-page-title-hub: var(--sp-5);
+    --gap-page-title-topic: 0;
+
+    --control-height: 52px;
+  }
+  .sheet {
+    --pad-sheet-top: 22px;
+    --pad-sheet-right: 16px;
+    --pad-sheet-left: 46px;
+  }
+}
+
+/* ---------- niedriges Handy ---------- */
+@media (max-width: 600px) and (max-height: 760px) {
+  :root {
+    --pad-card: var(--sp-3);
+    --pad-box: var(--sp-3);
+    --pad-sheet: var(--sp-3);
+    --pad-dialog: var(--sp-3);
+    --pad-learn-title-top: var(--sp-3);
+    --pad-handy-head-vertical: var(--sp-1);
+    --pad-view: var(--sp-3);
+    --pad-confirm: var(--sp-3);
+    --gap-band-line: var(--sp-3);
+  }
+}
+
+/* page--fit (Seitenrahmen, DESIGN.md): no space for the mascot, the page fits the window */
+.page--fit { --space-bottom: var(--sp-3); }
+@media (max-width: 600px) {
+  .page--fit { --space-bottom: var(--bottombar-h); }
+}

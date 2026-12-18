@@ -1,0 +1,366 @@
+/* Chapters and punch cards (design/topic-page.md) and the card in the dialog with both backs (design/cards.md).
+   Only rules; values in css/values/topic-page.css and css/values/cards.css. */
+
+/* ---------- Chapter ---------- */
+.rule-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-title-content);
+}
+.rule-section__head {
+  position: var(--rule-section-head-position);
+  top: var(--topic-head-h);
+  z-index: var(--z-raised);
+  display: flex;
+  flex-direction: column;
+  min-height: var(--chapter-height);
+  background: var(--chapter-fill);
+  border-radius: var(--chapter-radius);
+  overflow: var(--chapter-overhang);
+  box-shadow: var(--chapter-shadow);
+  cursor: var(--rule-section-head-cursor);
+  scroll-margin-top: var(--topic-head-h);
+}
+.rule-section__strip {
+  display: var(--rule-section-strip-display);
+  height: var(--strip-height);
+  background: var(--strip-fill);
+}
+.rule-section__row {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+  flex: 1 1 auto;
+  padding: var(--chapter-row-inner);
+}
+.rule-section__dot {
+  display: var(--rule-section-dot-display);
+  flex: none;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  background: var(--dot-fill);
+  border-radius: var(--dot-radius);
+}
+.rule-section__title {
+  flex: 1 1 auto;
+  font-family: var(--chapter-font);
+  font-size: var(--chapter-title);
+  font-weight: var(--chapter-weight);
+  line-height: var(--chapter-row);
+  color: var(--chapter-color);
+}
+.rule-section__count {
+  display: var(--count-display);
+  font-size: var(--count-size);
+  font-weight: var(--weight-bold);
+  color: var(--count-color);
+}
+.rule-section__arrow {
+  display: var(--count-display);
+  flex: none;
+  width: var(--arrow-size);
+  height: var(--arrow-size);
+  fill: none;
+  stroke: var(--count-color);
+  stroke-width: var(--arrow-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform: var(--arrow-tilt);
+  transition: transform var(--t-fast);
+}
+.rule-grid {
+  display: var(--rule-grid-display);
+  grid-template-columns: var(--grid-columns);
+  gap: var(--gap-grid);
+}
+
+/* ---------- Punch card ---------- */
+.rule-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: var(--punch-card-height);
+  background: var(--punch-card-button);
+  border: var(--punch-card-button);
+  text-align: left;
+  filter:
+    drop-shadow(1px 0 0 var(--punch-card-border))
+    drop-shadow(-1px 0 0 var(--punch-card-border))
+    drop-shadow(0 1px 0 var(--punch-card-border))
+    drop-shadow(0 -1px 0 var(--punch-card-border))
+    var(--punch-card-shadow);
+  transition: transform var(--t-fast), filter var(--t-fast);
+}
+.rule-card:hover { transform: var(--punch-card-lift); }
+.rule-card:focus-visible { outline: none; }
+.rule-card__sheet {
+  display: grid;
+  grid-template-columns: var(--punch-card-columns);
+  flex: 1 1 auto;
+  background: var(--punch-card-fill);
+  border-radius: var(--punch-card-radius);
+  overflow: var(--punch-card-overhang);
+  clip-path: var(--punch-card-corner);
+}
+.rule-card__strip {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  background: var(--punch-strip-fill);
+}
+.rule-card__hole {
+  width: var(--hole-size);
+  height: var(--hole-size);
+  background: var(--hole-fill);
+  border-radius: 50%;
+  box-shadow: var(--hole-border);
+}
+.rule-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-eyebrow);
+  min-width: 0;
+  padding: var(--pad-card);
+}
+.rule-card__formula {
+  display: flex;
+  flex-direction: var(--rule-card-formula-direction);
+  align-items: var(--rule-card-formula-align);
+  justify-content: var(--rule-card-formula-justify);
+  overflow: var(--rule-card-formula-overflow);
+  line-height: var(--formula-row);
+  padding: var(--formula-inner) 0;
+  flex: 1 1 auto;
+  font-size: var(--formula-size);
+  color: var(--formula-color);
+}
+.rule-card__corner {
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  width: var(--corner-size);
+  height: var(--corner-size);
+  background: var(--corner-fill);
+  border-radius: var(--corner-radius);
+  box-shadow: var(--corner-shadow);
+  clip-path: var(--corner-form);
+}
+
+/* ---------- Card in the dialog ---------- */
+.bigcard { height: var(--bigcard-height); }
+.bigcard__title {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+  flex: none;
+  padding: calc(var(--pad-title-bar-top) + var(--title-top)) var(--pad-x-corner) var(--pad-title-bar-top) var(--pad-title-bar-left);
+  background: var(--title-fill);
+  color: var(--title-font);
+  font-size: var(--title-size);
+  font-weight: var(--title-weight);
+  line-height: var(--lh-tight);
+}
+.bigcard__text { flex: 1 1 auto; }
+.bigcard__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--gap-title-content) var(--pad-dialog) var(--pad-dialog);
+}
+
+/* back of the flash card */
+.key-fact {
+  padding: var(--pad-box) var(--pad-box) var(--pad-box) var(--gap-line-left);
+  background: var(--key-fact-fill);
+  border-left: var(--key-fact-line);
+  border-radius: var(--key-fact-radius);
+  font-size: var(--key-fact-size);
+  font-weight: var(--key-fact-weight);
+  color: var(--key-fact-color);
+}
+.key-fact + p { margin-top: var(--gap-box); }
+.formula-list {
+  list-style: none;
+  display: flex;
+  flex-direction: var(--formula-list-direction);
+  flex-wrap: var(--formula-list-wrap);
+  gap: var(--gap-formula-formula) var(--formula-row-gap);
+}
+:is(.key-fact, p) + .formula-list { margin-top: var(--gap-box); }
+.formula-list li {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-eyebrow);
+}
+.formula-list__label {
+  font-size: var(--label-size);
+  font-weight: var(--label-weight);
+  color: var(--label-color);
+}
+.formula-list__math {
+  overflow-x: auto;
+  font-size: var(--formula-size);
+}
+.card-list {
+  padding-left: var(--list-indent);
+  list-style: var(--list-marker);
+  line-height: var(--prose-row);
+}
+.card-list li + li { margin-top: var(--list-gap); }
+.card-list strong {
+  font-weight: 700;
+  color: var(--term-color);
+}
+
+/* pictures of the flash card (design/cards.md, „Ergänzungen: Wort-Beispiele, Stichpunkte, Bilder der Lernkarte, Legende“) */
+.card-example--images {
+  display: flex;
+  flex-direction: var(--images-direction);
+  gap: var(--images-gutter);
+  margin-top: var(--images-above);
+  padding-top: var(--images-below-line);
+  border-top: var(--images-line);
+}
+.card-example__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  gap: var(--item-gutter);
+  min-width: 0;
+}
+.card-example--images svg {
+  height: var(--image-height);
+  max-height: var(--image-max);
+  width: var(--image-width);
+  max-width: 100%;
+}
+.card-example__cap {
+  font-size: var(--cap-size);
+  color: var(--cap-color);
+}
+.card-example__item--pc-only, .card-example__cap--pc-only { display: var(--pc-only-display); }
+.formula-list + .card-list { margin-top: var(--gap-text-formula); }
+.key-fact + .card-list { margin-top: var(--gap-box); }
+.bigcard__body > p:not(.key-fact) + .card-list { margin-top: var(--gap-text-text); }
+.bigcard__body > :is(.sbs-button, .sbs-rows) { margin-top: var(--gap-box); }
+.bigcard__body > :is(.sbs-button, .sbs-rows):first-child { margin-top: 0; }
+
+/* back of the punch card: image → key sentence → example */
+.rule-detail__image {
+  display: flex;
+  justify-content: center;
+}
+.rule-detail__image svg {
+  height: var(--image-height);
+  width: var(--image-width);
+  max-width: 100%;
+}
+.rule-detail__words {
+  padding-left: var(--gap-line-left);
+  border-left: var(--words-line);
+  font-size: var(--words-size);
+  line-height: var(--prose-row);
+}
+.rule-detail__image + .rule-detail__words { margin-top: var(--gap-image); }
+.rule-detail__box:first-child { margin-top: 0; }
+.rule-detail__box {
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--gap-box);
+  padding: var(--pad-box);
+  background: var(--box-fill);
+  border-radius: var(--box-radius);
+}
+.rule-detail__box .eyebrow { margin-bottom: var(--eyebrow-gap); }
+.rule-detail__box p { line-height: var(--prose-row); }
+
+/* long back (design/cards.md, „Die Karte im Dialog“, Übergang: lange Rückseite): parts in a column, box → box gap-box */
+.rule-detail > :is(.math-block, .rule-detail__words, .steps--lines) + * { margin-top: var(--gap-box); }
+.rule-detail .math-block {
+  padding: var(--block-inner);
+  background: var(--block-fill);
+  border-radius: var(--block-radius);
+  font-size: var(--block-size);
+  color: var(--block-color);
+}
+.rule-detail__condition {
+  margin-top: var(--condition-gap);
+  font-size: var(--condition-size);
+  font-weight: 400;
+  color: var(--condition-color);
+}
+.steps--lines { list-style: none; }
+.steps--lines li {
+  display: flex;
+  align-items: baseline;
+  gap: var(--line-gutter);
+  padding: var(--line-inner) 0;
+  border-bottom: var(--line-rule);
+}
+.steps--lines li:last-child { border-bottom: none; }
+.rule-detail__derivation { margin-top: var(--derivation-gap); }
+.rule-detail__derivation .katex-display { text-align: var(--derivation-align); }
+
+/* text instead of the formula on the front (design/topic-page.md, „Ergänzungen“) */
+.rule-card__formula--text { font-weight: var(--weight-text); }
+.math-lines__note {
+  font-size: var(--note-size);
+  color: var(--note-color);
+}
+
+/* text mode (design/cards.md, „Sprach-Themen“): front word and short term, examples, sentence with chips */
+.rc-word {
+  font-size: var(--rc-word);
+  font-weight: 400;
+  color: var(--text-strong);
+}
+.rc-rule {
+  margin-top: auto;
+  font-size: var(--rc-rule);
+  color: var(--text-muted);
+}
+.rc-ex {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--rc-ex-gutter);
+}
+.rc-ex b { color: var(--rc-ex-word); }
+.rc-ex span {
+  font-size: var(--rc-ex-note);
+  color: var(--text-muted);
+}
+.rc-sentence-big {
+  font-size: var(--rc-sentence);
+  font-weight: 700;
+  line-height: 1.9;
+  text-align: center;
+}
+.rc-chip {
+  margin: 0 var(--rc-chip-side);
+  padding: var(--rc-chip-inner);
+  border-radius: var(--rc-chip-radius);
+  background: var(--rc-chip-fill);
+  color: var(--text-strong);
+}
+.rc-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--rc-legend-gap);
+}
+.rc-leg {
+  display: flex;
+  align-items: center;
+  gap: var(--rc-leg-gap);
+  color: var(--rc-leg-color);
+}
+.rc-leg__dot {
+  width: var(--rc-dot);
+  height: var(--rc-dot);
+  border-radius: var(--rc-dot-radius);
+  background: var(--accent);
+}

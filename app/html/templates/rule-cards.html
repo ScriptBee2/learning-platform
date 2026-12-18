@@ -1,0 +1,43 @@
+<!-- Chapters and punch cards (design/topic-page.md, „Themenseite: Kapitel und Lochkarten“) and the back of the punch card
+     (design/cards.md, „Die Karte im Dialog“). -->
+
+<!-- one chapter: head (strip, dot, title, count, arrow; phone or PC parts by CSS), grid of cards -->
+<template id="rule-section">
+  <section class="rule-section">
+    <header class="rule-section__head">
+      <span class="rule-section__strip" aria-hidden="true"></span>
+      <div class="rule-section__row">
+        <span class="rule-section__dot" aria-hidden="true"></span>
+        <h2 class="rule-section__title"></h2>
+        <span class="rule-section__count"></span>
+        <svg class="rule-section__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+    </header>
+    <div class="rule-grid"></div>
+  </section>
+</template>
+
+<!-- one punch card: sheet (punched strip with three holes | label and formula), folded corner -->
+<template id="rule-card">
+  <button class="rule-card" type="button">
+    <span class="rule-card__sheet">
+      <span class="rule-card__strip" aria-hidden="true">
+        <span class="rule-card__hole"></span>
+        <span class="rule-card__hole"></span>
+        <span class="rule-card__hole"></span>
+      </span>
+      <span class="rule-card__content">
+        <span class="eyebrow rule-card__label"></span>
+        <span class="rule-card__formula"></span>
+      </span>
+    </span>
+    <span class="rule-card__corner" aria-hidden="true"></span>
+  </button>
+</template>
+
+<!-- a box on the back of the punch card (examples, why, colors): eyebrow, then its content -->
+<template id="rule-detail-box">
+  <section class="rule-detail__box">
+    <h3 class="eyebrow"></h3>
+  </section>
+</template>

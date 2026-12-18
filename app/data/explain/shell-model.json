@@ -1,0 +1,37 @@
+{
+  "title": "i18n:chemistry.explanation.shell-model.title",
+  "subtitle": "i18n:chemistry.explanation.shell-model.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:chemistry.explanation.shell-model.scene-1.heading",
+      "text": "i18n:chemistry.explanation.shell-model.scene-1.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.shell-model.scene-2.heading",
+      "text": "i18n:chemistry.explanation.shell-model.scene-2.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.shell-model.scene-3.heading",
+      "text": "i18n:chemistry.explanation.shell-model.scene-3.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.shell-model.scene-4.heading",
+      "text": "i18n:chemistry.explanation.shell-model.scene-4.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.shell-model.scene-5.heading",
+      "text": "i18n:chemistry.explanation.shell-model.scene-5.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.shell-model.scene-6.heading",
+      "text": "i18n:chemistry.explanation.shell-model.scene-6.text"
+    }
+  ],
+  "labels": {
+    "atomicNumber": "i18n:chemistry.explanation.shell-model.caption.atomic-number",
+    "electrons": "i18n:chemistry.explanation.shell-model.caption.electrons",
+    "shellFull": "i18n:chemistry.explanation.shell-model.caption.shell-full",
+    "periodShells": "i18n:chemistry.explanation.shell-model.caption.period-shells",
+    "mainGroupOuter": "i18n:chemistry.explanation.shell-model.caption.main-group-outer"
+  }
+}

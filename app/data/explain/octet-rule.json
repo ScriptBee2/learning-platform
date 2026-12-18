@@ -1,0 +1,44 @@
+{
+  "title": "i18n:chemistry.explanation.octet-rule.title",
+  "subtitle": "i18n:chemistry.explanation.octet-rule.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:chemistry.explanation.octet-rule.scene-1.heading",
+      "text": "i18n:chemistry.explanation.octet-rule.scene-1.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.octet-rule.scene-2.heading",
+      "text": "i18n:chemistry.explanation.octet-rule.scene-2.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.octet-rule.scene-3.heading",
+      "text": "i18n:chemistry.explanation.octet-rule.scene-3.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.octet-rule.scene-4.heading",
+      "text": "i18n:chemistry.explanation.octet-rule.scene-4.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.octet-rule.scene-5.heading",
+      "text": "i18n:chemistry.explanation.octet-rule.scene-5.text"
+    },
+    {
+      "title": "i18n:chemistry.explanation.octet-rule.scene-6.heading",
+      "text": "i18n:chemistry.explanation.octet-rule.scene-6.text"
+    }
+  ],
+  "labels": {
+    "outerShellSeven": "i18n:chemistry.explanation.octet-rule.caption.outer-shell-seven",
+    "outerShellFull": "i18n:chemistry.explanation.octet-rule.caption.outer-shell-full",
+    "outer": "i18n:chemistry.explanation.octet-rule.caption.outer",
+    "outerFull": "i18n:chemistry.explanation.octet-rule.caption.outer-full",
+    "attract": "i18n:chemistry.explanation.octet-rule.caption.attract",
+    "satisfied": "i18n:chemistry.explanation.octet-rule.caption.satisfied",
+    "give": "i18n:chemistry.explanation.octet-rule.caption.give",
+    "take": "i18n:chemistry.explanation.octet-rule.caption.take",
+    "share": "i18n:chemistry.explanation.octet-rule.caption.share",
+    "sharedPair": "i18n:chemistry.explanation.octet-rule.caption.shared-pair",
+    "eachAtomOwnShared": "i18n:chemistry.explanation.octet-rule.caption.each-atom-own-shared",
+    "eachAtomShared": "i18n:chemistry.explanation.octet-rule.caption.each-atom-shared"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "title": "i18n:physics.explanation.light-refraction.title",
+  "subtitle": "i18n:physics.explanation.light-refraction.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:physics.explanation.light-refraction.scene-1.heading",
+      "text": "i18n:physics.explanation.light-refraction.scene-1.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-refraction.scene-2.heading",
+      "text": "i18n:physics.explanation.light-refraction.scene-2.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-refraction.scene-3.heading",
+      "text": "i18n:physics.explanation.light-refraction.scene-3.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-refraction.scene-4.heading",
+      "text": "i18n:physics.explanation.light-refraction.scene-4.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-refraction.scene-5.heading",
+      "text": "i18n:physics.explanation.light-refraction.scene-5.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-refraction.scene-6.heading",
+      "text": "i18n:physics.explanation.light-refraction.scene-6.text"
+    },
+    {
+      "title": "i18n:physics.explanation.light-refraction.scene-7.heading",
+      "text": "i18n:physics.explanation.light-refraction.scene-7.text"
+    }
+  ],
+  "labels": {
+    "air": "i18n:physics.explanation.light-refraction.caption.air",
+    "water": "i18n:physics.explanation.light-refraction.caption.water",
+    "normal": "i18n:physics.explanation.light-refraction.caption.normal",
+    "looksBent": "i18n:physics.explanation.light-refraction.caption.looks-bent",
+    "road": "i18n:physics.explanation.light-refraction.caption.road",
+    "sand": "i18n:physics.explanation.light-refraction.caption.sand",
+    "seenHere": "i18n:physics.explanation.light-refraction.caption.seen-here",
+    "reallyHere": "i18n:physics.explanation.light-refraction.caption.really-here",
+    "towardsNormal": "i18n:physics.explanation.light-refraction.caption.towards-normal"
+  }
+}

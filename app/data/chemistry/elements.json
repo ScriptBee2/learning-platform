@@ -1,0 +1,960 @@
+{
+  "elements": {
+    "H": {
+      "number": 1,
+      "mass": 1.008,
+      "en": 2.2,
+      "group": 1,
+      "period": 1,
+      "category": "nonmetal"
+    },
+    "He": {
+      "number": 2,
+      "mass": 4.003,
+      "en": null,
+      "group": 18,
+      "period": 1,
+      "category": "nobleGas"
+    },
+    "Li": {
+      "number": 3,
+      "mass": 6.94,
+      "en": 0.98,
+      "group": 1,
+      "period": 2,
+      "category": "alkali"
+    },
+    "Be": {
+      "number": 4,
+      "mass": 9.012,
+      "en": 1.57,
+      "group": 2,
+      "period": 2,
+      "category": "alkalineEarth"
+    },
+    "B": {
+      "number": 5,
+      "mass": 10.81,
+      "en": 2.04,
+      "group": 13,
+      "period": 2,
+      "category": "metalloid"
+    },
+    "C": {
+      "number": 6,
+      "mass": 12.011,
+      "en": 2.55,
+      "group": 14,
+      "period": 2,
+      "category": "nonmetal"
+    },
+    "N": {
+      "number": 7,
+      "mass": 14.007,
+      "en": 3.04,
+      "group": 15,
+      "period": 2,
+      "category": "nonmetal"
+    },
+    "O": {
+      "number": 8,
+      "mass": 15.999,
+      "en": 3.44,
+      "group": 16,
+      "period": 2,
+      "category": "nonmetal"
+    },
+    "F": {
+      "number": 9,
+      "mass": 18.998,
+      "en": 3.98,
+      "group": 17,
+      "period": 2,
+      "category": "halogen"
+    },
+    "Ne": {
+      "number": 10,
+      "mass": 20.18,
+      "en": null,
+      "group": 18,
+      "period": 2,
+      "category": "nobleGas"
+    },
+    "Na": {
+      "number": 11,
+      "mass": 22.99,
+      "en": 0.93,
+      "group": 1,
+      "period": 3,
+      "category": "alkali"
+    },
+    "Mg": {
+      "number": 12,
+      "mass": 24.305,
+      "en": 1.31,
+      "group": 2,
+      "period": 3,
+      "category": "alkalineEarth"
+    },
+    "Al": {
+      "number": 13,
+      "mass": 26.982,
+      "en": 1.61,
+      "group": 13,
+      "period": 3,
+      "category": "metal"
+    },
+    "Si": {
+      "number": 14,
+      "mass": 28.085,
+      "en": 1.9,
+      "group": 14,
+      "period": 3,
+      "category": "metalloid"
+    },
+    "P": {
+      "number": 15,
+      "mass": 30.974,
+      "en": 2.19,
+      "group": 15,
+      "period": 3,
+      "category": "nonmetal"
+    },
+    "S": {
+      "number": 16,
+      "mass": 32.06,
+      "en": 2.58,
+      "group": 16,
+      "period": 3,
+      "category": "nonmetal"
+    },
+    "Cl": {
+      "number": 17,
+      "mass": 35.45,
+      "en": 3.16,
+      "group": 17,
+      "period": 3,
+      "category": "halogen"
+    },
+    "Ar": {
+      "number": 18,
+      "mass": 39.948,
+      "en": null,
+      "group": 18,
+      "period": 3,
+      "category": "nobleGas"
+    },
+    "K": {
+      "number": 19,
+      "mass": 39.098,
+      "en": 0.82,
+      "group": 1,
+      "period": 4,
+      "category": "alkali"
+    },
+    "Ca": {
+      "number": 20,
+      "mass": 40.078,
+      "en": 1.0,
+      "group": 2,
+      "period": 4,
+      "category": "alkalineEarth"
+    },
+    "Sc": {
+      "number": 21,
+      "mass": 44.956,
+      "en": 1.36,
+      "group": 3,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Ti": {
+      "number": 22,
+      "mass": 47.867,
+      "en": 1.54,
+      "group": 4,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "V": {
+      "number": 23,
+      "mass": 50.942,
+      "en": 1.63,
+      "group": 5,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Cr": {
+      "number": 24,
+      "mass": 51.996,
+      "en": 1.66,
+      "group": 6,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Mn": {
+      "number": 25,
+      "mass": 54.938,
+      "en": 1.55,
+      "group": 7,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Fe": {
+      "number": 26,
+      "mass": 55.845,
+      "en": 1.83,
+      "group": 8,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Co": {
+      "number": 27,
+      "mass": 58.933,
+      "en": 1.88,
+      "group": 9,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Ni": {
+      "number": 28,
+      "mass": 58.693,
+      "en": 1.91,
+      "group": 10,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Cu": {
+      "number": 29,
+      "mass": 63.546,
+      "en": 1.9,
+      "group": 11,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Zn": {
+      "number": 30,
+      "mass": 65.38,
+      "en": 1.65,
+      "group": 12,
+      "period": 4,
+      "category": "transitionMetal"
+    },
+    "Ga": {
+      "number": 31,
+      "mass": 69.723,
+      "en": 1.81,
+      "group": 13,
+      "period": 4,
+      "category": "metal"
+    },
+    "Ge": {
+      "number": 32,
+      "mass": 72.63,
+      "en": 2.01,
+      "group": 14,
+      "period": 4,
+      "category": "metalloid"
+    },
+    "As": {
+      "number": 33,
+      "mass": 74.922,
+      "en": 2.18,
+      "group": 15,
+      "period": 4,
+      "category": "metalloid"
+    },
+    "Se": {
+      "number": 34,
+      "mass": 78.971,
+      "en": 2.55,
+      "group": 16,
+      "period": 4,
+      "category": "nonmetal"
+    },
+    "Br": {
+      "number": 35,
+      "mass": 79.904,
+      "en": 2.96,
+      "group": 17,
+      "period": 4,
+      "category": "halogen"
+    },
+    "Kr": {
+      "number": 36,
+      "mass": 83.798,
+      "en": 3.0,
+      "group": 18,
+      "period": 4,
+      "category": "nobleGas"
+    },
+    "Rb": {
+      "number": 37,
+      "mass": 85.468,
+      "en": 0.82,
+      "group": 1,
+      "period": 5,
+      "category": "alkali"
+    },
+    "Sr": {
+      "number": 38,
+      "mass": 87.62,
+      "en": 0.95,
+      "group": 2,
+      "period": 5,
+      "category": "alkalineEarth"
+    },
+    "Y": {
+      "number": 39,
+      "mass": 88.906,
+      "en": 1.22,
+      "group": 3,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Zr": {
+      "number": 40,
+      "mass": 91.224,
+      "en": 1.33,
+      "group": 4,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Nb": {
+      "number": 41,
+      "mass": 92.906,
+      "en": 1.6,
+      "group": 5,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Mo": {
+      "number": 42,
+      "mass": 95.95,
+      "en": 2.16,
+      "group": 6,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Tc": {
+      "number": 43,
+      "mass": 98.0,
+      "en": 1.9,
+      "group": 7,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Ru": {
+      "number": 44,
+      "mass": 101.07,
+      "en": 2.2,
+      "group": 8,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Rh": {
+      "number": 45,
+      "mass": 102.906,
+      "en": 2.28,
+      "group": 9,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Pd": {
+      "number": 46,
+      "mass": 106.42,
+      "en": 2.2,
+      "group": 10,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Ag": {
+      "number": 47,
+      "mass": 107.868,
+      "en": 1.93,
+      "group": 11,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "Cd": {
+      "number": 48,
+      "mass": 112.414,
+      "en": 1.69,
+      "group": 12,
+      "period": 5,
+      "category": "transitionMetal"
+    },
+    "In": {
+      "number": 49,
+      "mass": 114.818,
+      "en": 1.78,
+      "group": 13,
+      "period": 5,
+      "category": "metal"
+    },
+    "Sn": {
+      "number": 50,
+      "mass": 118.71,
+      "en": 1.96,
+      "group": 14,
+      "period": 5,
+      "category": "metal"
+    },
+    "Sb": {
+      "number": 51,
+      "mass": 121.76,
+      "en": 2.05,
+      "group": 15,
+      "period": 5,
+      "category": "metalloid"
+    },
+    "Te": {
+      "number": 52,
+      "mass": 127.6,
+      "en": 2.1,
+      "group": 16,
+      "period": 5,
+      "category": "metalloid"
+    },
+    "I": {
+      "number": 53,
+      "mass": 126.904,
+      "en": 2.66,
+      "group": 17,
+      "period": 5,
+      "category": "halogen"
+    },
+    "Xe": {
+      "number": 54,
+      "mass": 131.293,
+      "en": 2.6,
+      "group": 18,
+      "period": 5,
+      "category": "nobleGas"
+    },
+    "Cs": {
+      "number": 55,
+      "mass": 132.905,
+      "en": 0.79,
+      "group": 1,
+      "period": 6,
+      "category": "alkali"
+    },
+    "Ba": {
+      "number": 56,
+      "mass": 137.327,
+      "en": 0.89,
+      "group": 2,
+      "period": 6,
+      "category": "alkalineEarth"
+    },
+    "La": {
+      "number": 57,
+      "mass": 138.905,
+      "en": 1.1,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Ce": {
+      "number": 58,
+      "mass": 140.116,
+      "en": 1.12,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Pr": {
+      "number": 59,
+      "mass": 140.908,
+      "en": 1.13,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Nd": {
+      "number": 60,
+      "mass": 144.242,
+      "en": 1.14,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Pm": {
+      "number": 61,
+      "mass": 145.0,
+      "en": null,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Sm": {
+      "number": 62,
+      "mass": 150.36,
+      "en": 1.17,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Eu": {
+      "number": 63,
+      "mass": 151.964,
+      "en": null,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Gd": {
+      "number": 64,
+      "mass": 157.25,
+      "en": 1.2,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Tb": {
+      "number": 65,
+      "mass": 158.925,
+      "en": null,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Dy": {
+      "number": 66,
+      "mass": 162.5,
+      "en": 1.22,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Ho": {
+      "number": 67,
+      "mass": 164.93,
+      "en": 1.23,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Er": {
+      "number": 68,
+      "mass": 167.259,
+      "en": 1.24,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Tm": {
+      "number": 69,
+      "mass": 168.934,
+      "en": 1.25,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Yb": {
+      "number": 70,
+      "mass": 173.045,
+      "en": null,
+      "group": 0,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Lu": {
+      "number": 71,
+      "mass": 174.967,
+      "en": 1.27,
+      "group": 3,
+      "period": 6,
+      "category": "lanthanoid"
+    },
+    "Hf": {
+      "number": 72,
+      "mass": 178.49,
+      "en": 1.3,
+      "group": 4,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "Ta": {
+      "number": 73,
+      "mass": 180.948,
+      "en": 1.5,
+      "group": 5,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "W": {
+      "number": 74,
+      "mass": 183.84,
+      "en": 2.36,
+      "group": 6,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "Re": {
+      "number": 75,
+      "mass": 186.207,
+      "en": 1.9,
+      "group": 7,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "Os": {
+      "number": 76,
+      "mass": 190.23,
+      "en": 2.2,
+      "group": 8,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "Ir": {
+      "number": 77,
+      "mass": 192.217,
+      "en": 2.2,
+      "group": 9,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "Pt": {
+      "number": 78,
+      "mass": 195.084,
+      "en": 2.28,
+      "group": 10,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "Au": {
+      "number": 79,
+      "mass": 196.967,
+      "en": 2.54,
+      "group": 11,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "Hg": {
+      "number": 80,
+      "mass": 200.592,
+      "en": 2.0,
+      "group": 12,
+      "period": 6,
+      "category": "transitionMetal"
+    },
+    "Tl": {
+      "number": 81,
+      "mass": 204.38,
+      "en": 1.62,
+      "group": 13,
+      "period": 6,
+      "category": "metal"
+    },
+    "Pb": {
+      "number": 82,
+      "mass": 207.2,
+      "en": 2.33,
+      "group": 14,
+      "period": 6,
+      "category": "metal"
+    },
+    "Bi": {
+      "number": 83,
+      "mass": 208.98,
+      "en": 2.02,
+      "group": 15,
+      "period": 6,
+      "category": "metal"
+    },
+    "Po": {
+      "number": 84,
+      "mass": 209.0,
+      "en": 2.0,
+      "group": 16,
+      "period": 6,
+      "category": "metal"
+    },
+    "At": {
+      "number": 85,
+      "mass": 210.0,
+      "en": 2.2,
+      "group": 17,
+      "period": 6,
+      "category": "halogen"
+    },
+    "Rn": {
+      "number": 86,
+      "mass": 222.0,
+      "en": 2.2,
+      "group": 18,
+      "period": 6,
+      "category": "nobleGas"
+    },
+    "Fr": {
+      "number": 87,
+      "mass": 223.0,
+      "en": 0.7,
+      "group": 1,
+      "period": 7,
+      "category": "alkali"
+    },
+    "Ra": {
+      "number": 88,
+      "mass": 226.0,
+      "en": 0.9,
+      "group": 2,
+      "period": 7,
+      "category": "alkalineEarth"
+    },
+    "Ac": {
+      "number": 89,
+      "mass": 227.0,
+      "en": 1.1,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Th": {
+      "number": 90,
+      "mass": 232.038,
+      "en": 1.3,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Pa": {
+      "number": 91,
+      "mass": 231.036,
+      "en": 1.5,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "U": {
+      "number": 92,
+      "mass": 238.029,
+      "en": 1.38,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Np": {
+      "number": 93,
+      "mass": 237.0,
+      "en": 1.36,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Pu": {
+      "number": 94,
+      "mass": 244.0,
+      "en": 1.28,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Am": {
+      "number": 95,
+      "mass": 243.0,
+      "en": 1.13,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Cm": {
+      "number": 96,
+      "mass": 247.0,
+      "en": 1.28,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Bk": {
+      "number": 97,
+      "mass": 247.0,
+      "en": 1.3,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Cf": {
+      "number": 98,
+      "mass": 251.0,
+      "en": 1.3,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Es": {
+      "number": 99,
+      "mass": 252.0,
+      "en": 1.3,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Fm": {
+      "number": 100,
+      "mass": 257.0,
+      "en": 1.3,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Md": {
+      "number": 101,
+      "mass": 258.0,
+      "en": 1.3,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "No": {
+      "number": 102,
+      "mass": 259.0,
+      "en": 1.3,
+      "group": 0,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Lr": {
+      "number": 103,
+      "mass": 266.0,
+      "en": null,
+      "group": 3,
+      "period": 7,
+      "category": "actinoid"
+    },
+    "Rf": {
+      "number": 104,
+      "mass": 267.0,
+      "en": null,
+      "group": 4,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Db": {
+      "number": 105,
+      "mass": 268.0,
+      "en": null,
+      "group": 5,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Sg": {
+      "number": 106,
+      "mass": 269.0,
+      "en": null,
+      "group": 6,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Bh": {
+      "number": 107,
+      "mass": 270.0,
+      "en": null,
+      "group": 7,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Hs": {
+      "number": 108,
+      "mass": 269.0,
+      "en": null,
+      "group": 8,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Mt": {
+      "number": 109,
+      "mass": 278.0,
+      "en": null,
+      "group": 9,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Ds": {
+      "number": 110,
+      "mass": 281.0,
+      "en": null,
+      "group": 10,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Rg": {
+      "number": 111,
+      "mass": 282.0,
+      "en": null,
+      "group": 11,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Cn": {
+      "number": 112,
+      "mass": 285.0,
+      "en": null,
+      "group": 12,
+      "period": 7,
+      "category": "transitionMetal"
+    },
+    "Nh": {
+      "number": 113,
+      "mass": 286.0,
+      "en": null,
+      "group": 13,
+      "period": 7,
+      "category": "metal"
+    },
+    "Fl": {
+      "number": 114,
+      "mass": 289.0,
+      "en": null,
+      "group": 14,
+      "period": 7,
+      "category": "metal"
+    },
+    "Mc": {
+      "number": 115,
+      "mass": 290.0,
+      "en": null,
+      "group": 15,
+      "period": 7,
+      "category": "metal"
+    },
+    "Lv": {
+      "number": 116,
+      "mass": 293.0,
+      "en": null,
+      "group": 16,
+      "period": 7,
+      "category": "metal"
+    },
+    "Ts": {
+      "number": 117,
+      "mass": 294.0,
+      "en": null,
+      "group": 17,
+      "period": 7,
+      "category": "halogen"
+    },
+    "Og": {
+      "number": 118,
+      "mass": 294.0,
+      "en": null,
+      "group": 18,
+      "period": 7,
+      "category": "nobleGas"
+    }
+  },
+  "categories": {
+    "alkali": "i18n:chemistry.element-group.alkali",
+    "alkalineEarth": "i18n:chemistry.element-group.alkaline-earth",
+    "metal": "i18n:chemistry.element-group.metal",
+    "metalloid": "i18n:chemistry.element-group.metalloid",
+    "nonmetal": "i18n:chemistry.element-group.nonmetal",
+    "halogen": "i18n:chemistry.element-group.halogen",
+    "nobleGas": "i18n:chemistry.element-group.noble-gas",
+    "transitionMetal": "i18n:chemistry.element-group.transition-metal",
+    "lanthanoid": "i18n:chemistry.element-group.lanthanoid",
+    "actinoid": "i18n:chemistry.element-group.actinoid"
+  }
+}

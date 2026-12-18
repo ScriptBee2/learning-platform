@@ -1,0 +1,3132 @@
+{
+  "questions": [
+    {
+      "level": "easy",
+      "term": "3 + 4 \\cdot 5",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$4 \\cdot 5$",
+        "$3 + 4$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "12 - 2 \\cdot 3",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$2 \\cdot 3$",
+        "$12 - 2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(3 + 4) \\cdot 5",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$3 + 4$",
+        "$4 \\cdot 5$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "2 \\cdot 3^2",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$3^2$",
+        "$2 \\cdot 3$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "20 - 8 \\div 4",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$8 \\div 4$",
+        "$20 - 8$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(9 - 3) \\div 3",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$9 - 3$",
+        "$3 \\div 3$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "5 + 2^3",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$2^3$",
+        "$5 + 2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "7 \\cdot (2 + 1)",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$2 + 1$",
+        "$7 \\cdot 2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(-3) \\cdot (-4)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(-5) \\cdot 2",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "6 \\div (-2)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(-8) \\div (-4)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "7 \\div 0",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.not-defined",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "3 \\cdot (-7)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(-2) \\cdot (-6)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(-4) \\div 0",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.not-defined",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{1}{5} + \\frac{2}{5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{2}{7} + \\frac{3}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{4}{9} + \\frac{1}{9}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{3}{11} + \\frac{5}{11}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{1}{8} + \\frac{3}{8}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{1}{3} + \\frac{1}{4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{2}{5} + \\frac{1}{2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{1}{6} + \\frac{2}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{3}{4} + \\frac{1}{5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{2}{3} + \\frac{1}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{2}{3} \\cdot \\frac{4}{5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reciprocal"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{1}{2} \\cdot \\frac{3}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reciprocal"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{3}{5} \\cdot \\frac{2}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reciprocal"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{5}{6} \\cdot \\frac{1}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reciprocal"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{3}{4} \\div \\frac{5}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{2}{5} \\div \\frac{3}{8}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{1}{6} \\div \\frac{5}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{4}{9} \\div \\frac{3}{5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{6}{8}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{9}{12}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{10}{15}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{14}{21}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{8}{20}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{5}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{4}{9}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{7}{12}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "x^5 \\cdot x^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "a^2 \\cdot a^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "2^3 \\cdot 2^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "b^4 \\cdot b^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "y^3 \\cdot y^6",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{y^9}{y^4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "a^7 \\div a^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{5^6}{5^2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{x^8}{x^3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(x^2)^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(a^4)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(2^3)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(b^5)^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "2^3 \\cdot 5^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "x^2 \\cdot y^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "3^4 \\cdot 2^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "a^5 \\cdot b^5",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "x^2 \\cdot y^5",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-combinable",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-bases"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "2^3 \\cdot 5^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-combinable",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-bases"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "a^3 \\cdot b^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-combinable",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-bases"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "7^0",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.gives-one",
+        "i18n:math.basics.quiz.gives-zero",
+        "i18n:math.basics.quiz.gives-base"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "x^0",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.gives-one",
+        "i18n:math.basics.quiz.gives-zero",
+        "i18n:math.basics.quiz.gives-base"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(ab)^0",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.gives-one",
+        "i18n:math.basics.quiz.gives-zero",
+        "i18n:math.basics.quiz.gives-base"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "1000^0",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.gives-one",
+        "i18n:math.basics.quiz.gives-zero",
+        "i18n:math.basics.quiz.gives-base"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "2^{-3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "x^{-2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "5^{-1}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "a^{-4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{2} \\cdot \\sqrt{8}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{3} \\cdot \\sqrt{12}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{5} \\cdot \\sqrt{20}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{2} \\cdot \\sqrt{18}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{\\sqrt{50}}{\\sqrt{2}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.subtract-roots",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{\\sqrt{27}}{\\sqrt{3}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.subtract-roots",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\frac{\\sqrt{72}}{\\sqrt{2}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.subtract-roots",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\left(\\sqrt{5}\\right)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.cancel-out",
+        "i18n:math.basics.quiz.square-number",
+        "i18n:math.basics.quiz.times-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\left(\\sqrt{7}\\right)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.cancel-out",
+        "i18n:math.basics.quiz.square-number",
+        "i18n:math.basics.quiz.times-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\left(\\sqrt{x}\\right)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.cancel-out",
+        "i18n:math.basics.quiz.square-number",
+        "i18n:math.basics.quiz.times-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\left(\\sqrt{11}\\right)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.cancel-out",
+        "i18n:math.basics.quiz.square-number",
+        "i18n:math.basics.quiz.times-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{\\sqrt{16}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-root-exponents",
+        "i18n:math.basics.quiz.add-root-exponents",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt[3]{\\sqrt{x}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-root-exponents",
+        "i18n:math.basics.quiz.add-root-exponents",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{\\sqrt[3]{a}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-root-exponents",
+        "i18n:math.basics.quiz.add-root-exponents",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{\\frac{16}{81}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.numerator-denominator-separately",
+        "i18n:math.basics.quiz.by-2",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{\\frac{9}{25}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.numerator-denominator-separately",
+        "i18n:math.basics.quiz.by-2",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{\\frac{4}{49}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.numerator-denominator-separately",
+        "i18n:math.basics.quiz.by-2",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{\\frac{1}{36}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.numerator-denominator-separately",
+        "i18n:math.basics.quiz.by-2",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt[3]{x^2}",
+      "question": "i18n:math.basics.quiz.question.exponent",
+      "options": [
+        "$\\frac{2}{3}$",
+        "$\\frac{3}{2}$",
+        "$6$"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt{x^3}",
+      "question": "i18n:math.basics.quiz.question.exponent",
+      "options": [
+        "$\\frac{3}{2}$",
+        "$\\frac{2}{3}$",
+        "$6$"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt[4]{x}",
+      "question": "i18n:math.basics.quiz.question.exponent",
+      "options": [
+        "$\\frac{1}{4}$",
+        "$4$",
+        "$-4$"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "\\sqrt[5]{a^2}",
+      "question": "i18n:math.basics.quiz.question.exponent",
+      "options": [
+        "$\\frac{2}{5}$",
+        "$\\frac{5}{2}$",
+        "$10$"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(x + 3)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-3"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(a + 5)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(z + 1)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-3"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(x - 4)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-1"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(b - 1)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-3"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(m - 6)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-1"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(x + 5)(x - 5)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-2"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "(y - 2)(y + 2)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.binomial-1"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "x^2 + 6x + 9",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.factor-out"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "y^2 + 2y + 1",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-3-back"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "a^2 - 10a + 25",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "x^2 - 8x + 16",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "x^2 - 16",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.factor-out"
+      ]
+    },
+    {
+      "level": "easy",
+      "term": "b^2 - 9",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-2-back"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "5 + (6 - 2)^2",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$6 - 2$",
+        "$2^2$",
+        "$5 + 6$",
+        "$6^2$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "18 \\div 3 \\cdot 2",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$18 \\div 3$",
+        "$3 \\cdot 2$",
+        "$18 \\cdot 2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "4 + 2 \\cdot (5 - 3)",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$5 - 3$",
+        "$4 + 2$",
+        "$2 \\cdot 5$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "10 - 3 + 2",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$10 - 3$",
+        "$3 + 2$",
+        "$10 + 2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "3 \\cdot 2^3",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$2^3$",
+        "$3 \\cdot 2$",
+        "$3^3$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "24 \\div (2 \\cdot 3)",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$2 \\cdot 3$",
+        "$24 \\div 2$",
+        "$24 \\div 3$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "6 + 4 \\div 2 \\cdot 3",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$4 \\div 2$",
+        "$6 + 4$",
+        "$2 \\cdot 3$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(2 + 3)^2 - 1",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$2 + 3$",
+        "$3^2$",
+        "$2^2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "-(-5)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(-2)^3",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(-2)^4",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(-1) \\cdot (-2) \\cdot (-3)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(-3)^2",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(-2) \\cdot (-3) \\div (-1)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(-12) \\div (-3) \\cdot (-1)",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(-6) \\div 0",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.not-defined",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{5}{x} + \\frac{2}{x}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{3}{2a} + \\frac{1}{2a}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{a}{7} + \\frac{b}{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{4}{y} + \\frac{3}{y}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{1}{6} + \\frac{3}{4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.numerator-times-numerator"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{1}{x} + \\frac{1}{y}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.numerator-times-numerator"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{2}{a} + \\frac{3}{b}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.numerator-times-numerator"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{5}{12} + \\frac{1}{8}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.numerator-times-numerator"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "2 \\div \\frac{3}{5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "x \\div \\frac{2}{3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{\\;\\frac{a}{b}\\;}{\\frac{c}{d}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{\\;\\frac{2}{3}\\;}{\\frac{5}{7}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{4a}{9} \\cdot \\frac{3}{2a}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.cross-multiply",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.add-numerators-and-denominators"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{6}{7} \\cdot \\frac{14}{9}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.cross-multiply",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.add-numerators-and-denominators"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{5}{12} \\cdot \\frac{8}{15}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.cross-multiply",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.add-numerators-and-denominators"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{3x}{4} \\cdot \\frac{8}{9x}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.cross-multiply",
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.add-numerators-and-denominators"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{12x}{18x}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{15ab}{25b}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{8x^2}{12x}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{6a}{9a^2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.common-denominator"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{3x}{5y}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.cross-multiply"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{7a}{9b}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.cross-multiply"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{2a}{3b}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.scale-up",
+        "i18n:math.basics.quiz.cross-multiply"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{3}{4} = \\frac{?}{20}",
+      "question": "i18n:math.basics.quiz.question.scale-up-by",
+      "options": [
+        "$5$",
+        "$16$",
+        "$4$",
+        "$20$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{2}{3} = \\frac{?}{12}",
+      "question": "i18n:math.basics.quiz.question.scale-up-by",
+      "options": [
+        "$4$",
+        "$9$",
+        "$3$",
+        "$12$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{5}{6} = \\frac{?}{18}",
+      "question": "i18n:math.basics.quiz.question.scale-up-by",
+      "options": [
+        "$3$",
+        "$12$",
+        "$6$",
+        "$18$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{1}{7} = \\frac{?}{28}",
+      "question": "i18n:math.basics.quiz.question.scale-up-by",
+      "options": [
+        "$4$",
+        "$21$",
+        "$7$",
+        "$28$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{4}{5} = \\frac{?}{35}",
+      "question": "i18n:math.basics.quiz.question.scale-up-by",
+      "options": [
+        "$7$",
+        "$30$",
+        "$5$",
+        "$35$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "a^2 \\cdot a^{-5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "x^{-3} \\cdot x^7",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "2^{-1} \\cdot 2^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "y \\cdot y^5",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "x^n \\cdot x^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{10^8}{10^5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{a^3}{a^5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{x^n}{x^2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{b^{10}}{b^2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{1}{x^{-3}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-numerator",
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{1}{2^{-2}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-numerator",
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{3}{a^{-2}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-numerator",
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{1}{y^{-1}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-numerator",
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "4^6 \\cdot 25^6",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.add-bases",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "5^3 \\cdot 2^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.add-bases",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "20^2 \\cdot 5^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.add-bases",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{18^4}{6^4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.divide-bases",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.subtract-bases",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{12^3}{4^3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.divide-bases",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.subtract-bases",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{15^2}{5^2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.divide-bases",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.subtract-bases",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{35^5}{7^5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.divide-bases",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.subtract-bases",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(2a)^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.every-factor",
+        "i18n:math.basics.quiz.only-variable",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.times-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(3x)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.every-factor",
+        "i18n:math.basics.quiz.only-variable",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.times-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(xy)^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.every-factor",
+        "i18n:math.basics.quiz.only-variable",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.times-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(-2b)^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.every-factor",
+        "i18n:math.basics.quiz.only-variable",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.times-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(5ab)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.every-factor",
+        "i18n:math.basics.quiz.only-variable",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.times-exponent"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "2^x \\cdot 8",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "3^n \\cdot 9",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "4 \\cdot 2^k",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "5^m \\cdot 25",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\sqrt{2a} \\cdot \\sqrt{8a}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.only-numbers"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\sqrt{3x} \\cdot \\sqrt{12x}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.only-numbers"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\sqrt{5b} \\cdot \\sqrt{5b}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.only-numbers"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\frac{\\sqrt{12x^3}}{\\sqrt{3x}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.only-numbers"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\left(\\sqrt[3]{2}\\right)^6",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.exp-under-root",
+        "i18n:math.basics.quiz.multiply-root-exponents",
+        "i18n:math.basics.quiz.exp-before-root",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\left(\\sqrt{3}\\right)^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.exp-under-root",
+        "i18n:math.basics.quiz.multiply-root-exponents",
+        "i18n:math.basics.quiz.exp-before-root",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\left(\\sqrt[4]{x}\\right)^8",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.exp-under-root",
+        "i18n:math.basics.quiz.multiply-root-exponents",
+        "i18n:math.basics.quiz.exp-before-root",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\left(\\sqrt[3]{a}\\right)^6",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.exp-under-root",
+        "i18n:math.basics.quiz.multiply-root-exponents",
+        "i18n:math.basics.quiz.exp-before-root",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\sqrt{3} + \\sqrt{5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.add-root-exponents"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\sqrt{2} + \\sqrt{7}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.add-root-exponents"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\sqrt{x} + \\sqrt{y}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.add-root-exponents"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "\\sqrt{5} - \\sqrt{2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.add-roots",
+        "i18n:math.basics.quiz.add-root-exponents"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "x^{\\frac{3}{4}}",
+      "question": "i18n:math.basics.quiz.question.as-root",
+      "options": [
+        "$\\sqrt[4]{x^3}$",
+        "$\\sqrt[3]{x^4}$",
+        "$\\frac{3}{4}x$",
+        "$\\frac{\\sqrt{x^3}}{4}$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "x^{\\frac{2}{3}}",
+      "question": "i18n:math.basics.quiz.question.as-root",
+      "options": [
+        "$\\sqrt[3]{x^2}$",
+        "$\\sqrt{x^3}$",
+        "$\\frac{2}{3}x$",
+        "$\\frac{\\sqrt{x^2}}{3}$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "a^{\\frac{3}{5}}",
+      "question": "i18n:math.basics.quiz.question.as-root",
+      "options": [
+        "$\\sqrt[5]{a^3}$",
+        "$\\sqrt[3]{a^5}$",
+        "$\\frac{3}{5}a$",
+        "$\\frac{\\sqrt{a^3}}{5}$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "x^{\\frac{1}{3}}",
+      "question": "i18n:math.basics.quiz.question.as-root",
+      "options": [
+        "$\\sqrt[3]{x}$",
+        "$\\sqrt{x^3}$",
+        "$\\frac{1}{3}x$",
+        "$\\frac{1}{\\sqrt[3]{x}}$"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(3a - 2b)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-1"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(2x + y)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-2"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(4x + 3)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.binomial-3"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(1 - 2y)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.square-separately",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-3"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(5 - a)(5 + a)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(b + a)(a - b)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(2a + 3b)(2a - 3b)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "(7 + x)(7 - x)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "4x^2 + 4x + 1",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "49a^2 + 14a + 1",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "9a^2 - 12a + 4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "x^2 - 12x + 36",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.factor-out"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "25x^2 - 36",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.factor-out"
+      ]
+    },
+    {
+      "level": "medium",
+      "term": "16 - y^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.factor-out"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "-3^2",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$3^2$",
+        "$(-3) \\cdot (-3)$",
+        "$-3 \\cdot 2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "10 - 4 - 3",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$10 - 4$",
+        "$4 - 3$",
+        "$10 - 3$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "48 \\div 8 \\div 2",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$48 \\div 8$",
+        "$8 \\div 2$",
+        "$48 \\div 2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "2 + 3 \\cdot (8 - 6)^2",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$8 - 6$",
+        "$2 + 3$",
+        "$3 \\cdot 8$",
+        "$6^2$"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "12 - (5 - 2) + 1",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$5 - 2$",
+        "$12 - 5$",
+        "$2 + 1$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-2)^2 \\cdot 3",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$(-2)^2$",
+        "$(-2) \\cdot 3$",
+        "$2 \\cdot 3$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "2 \\cdot 3^2 - 4",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$3^2$",
+        "$2 \\cdot 3$",
+        "$2 - 4$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "100 \\div 10 \\cdot 2",
+      "question": "i18n:math.basics.quiz.question.first",
+      "options": [
+        "$100 \\div 10$",
+        "$10 \\cdot 2$",
+        "$100 \\cdot 2$",
+        "i18n:math.basics.quiz.either"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "-3^2",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-1)^{100}",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "-(-2)^2",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "-2^4",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-2)^{-3}",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-2)^{-2}",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "-(-3)^3",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.depends",
+        "i18n:math.basics.quiz.not-defined"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-5)^2 \\div 0",
+      "question": "i18n:math.basics.quiz.question.signs",
+      "options": [
+        "i18n:math.basics.quiz.not-defined",
+        "i18n:math.basics.quiz.plus",
+        "i18n:math.basics.quiz.minus",
+        "i18n:math.basics.quiz.depends"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{3x}{3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{3(x + 1)}{3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{x + 3}{x + 3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{2(a + b)}{4(a + b)}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{3 + x}{3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{x + 3}{x - 3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{x + 4}{4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{a + b}{a}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{3x + 6}{3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{4x + 8}{4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{5a - 10}{5}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{2x + 4}{x + 2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.factor-out-and-reduce",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible",
+        "i18n:math.basics.quiz.scale-up"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{3}{4} \\div \\frac{3}{8}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.cross-multiply"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{1}{2} \\div 4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.reciprocal",
+        "i18n:math.basics.quiz.numerator-times-numerator",
+        "i18n:math.basics.quiz.reduce",
+        "i18n:math.basics.quiz.irreducible"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{1}{x} + \\frac{1}{2x}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{3}{2a} - \\frac{1}{a}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{1}{x + 1} + \\frac{1}{x}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.common-denominator",
+        "i18n:math.basics.quiz.add-numerators-and-denominators",
+        "i18n:math.basics.quiz.add-numerators",
+        "i18n:math.basics.quiz.reduce"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^2 + x^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-combinable",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.like-terms"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "a^4 + a^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-combinable",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.like-terms"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "2^3 + 2^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-combinable",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.like-terms"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^3 + x^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.like-terms",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "3^n + 3^n + 3^n",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.like-terms",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "2^5 + 2^5",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.like-terms",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "5a^2 - 2a^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.like-terms",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^2 \\cdot x^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.like-terms",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "2^3 \\cdot 3^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-combinable",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.number-as-power"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "5^2 \\cdot 3^4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-combinable",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.number-as-power"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "4^3 \\cdot 2^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "9^2 \\cdot 3^5",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "25^n \\cdot 5",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "2^3 \\cdot 7^3",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "6^{-2} \\cdot 5^{-2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.number-as-power",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "3^4 \\cdot 3^{-2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-bases",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^{2n} \\cdot x^{-n}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{x^{n+1}}{x^{n-1}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.subtract-exponents",
+        "i18n:math.basics.quiz.divide-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(x^n)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.add-exponents",
+        "i18n:math.basics.quiz.every-factor",
+        "i18n:math.basics.quiz.not-combinable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{2}{x^{-3}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-numerator",
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{x^{-2}}{y}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.in-denominator",
+        "i18n:math.basics.quiz.in-numerator",
+        "i18n:math.basics.quiz.minus-before",
+        "i18n:math.basics.quiz.remove-exponent"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{9 + 16}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.calculate-first",
+        "i18n:math.basics.quiz.each-summand",
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.each-factor"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{36 + 64}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.calculate-first",
+        "i18n:math.basics.quiz.each-summand",
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.each-factor"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{x^2 + 16}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.each-summand",
+        "i18n:math.basics.quiz.calculate-first",
+        "i18n:math.basics.quiz.each-factor"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{x^2 + y^2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.each-summand",
+        "i18n:math.basics.quiz.calculate-first",
+        "i18n:math.basics.quiz.each-factor"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{a^2 + 9}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.each-summand",
+        "i18n:math.basics.quiz.calculate-first",
+        "i18n:math.basics.quiz.each-factor"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{9x^2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.each-factor",
+        "i18n:math.basics.quiz.each-summand",
+        "i18n:math.basics.quiz.calculate-first",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{16a^2b^2}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.each-factor",
+        "i18n:math.basics.quiz.each-summand",
+        "i18n:math.basics.quiz.calculate-first",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{25x^2y^4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.each-factor",
+        "i18n:math.basics.quiz.each-summand",
+        "i18n:math.basics.quiz.calculate-first",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^{\\frac{3}{4}} \\cdot \\sqrt[4]{x}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.as-power",
+        "i18n:math.basics.quiz.remove-root",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{x} \\cdot x^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.as-power",
+        "i18n:math.basics.quiz.remove-root",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt[3]{a} \\cdot a",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.as-power",
+        "i18n:math.basics.quiz.remove-root",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\frac{x^2}{\\sqrt{x}}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.as-power",
+        "i18n:math.basics.quiz.remove-root",
+        "i18n:math.basics.quiz.multiply-exponents",
+        "i18n:math.basics.quiz.not-simplifiable"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{2x} \\cdot \\sqrt{8x^3}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.under-one-root",
+        "i18n:math.basics.quiz.only-numbers",
+        "i18n:math.basics.quiz.not-simplifiable",
+        "i18n:math.basics.quiz.add-roots"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{-4}",
+      "question": "i18n:math.basics.quiz.question.real",
+      "options": [
+        "i18n:math.basics.quiz.not-defined",
+        "$-2$",
+        "$2$",
+        "$\\pm 2$"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{-9}",
+      "question": "i18n:math.basics.quiz.question.real",
+      "options": [
+        "i18n:math.basics.quiz.not-defined",
+        "$-3$",
+        "$3$",
+        "$\\pm 3$"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "\\sqrt{-25}",
+      "question": "i18n:math.basics.quiz.question.real",
+      "options": [
+        "i18n:math.basics.quiz.not-defined",
+        "$-5$",
+        "$5$",
+        "$\\pm 5$"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-a - b)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-2x - 1)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-x + 6)^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(x - 3)(3 + x)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(-a + b)(a + b)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-2",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(x + 2)(x + 3)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-2"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "(2x + 1)(x + 2)",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.binomial-1",
+        "i18n:math.basics.quiz.binomial-3",
+        "i18n:math.basics.quiz.binomial-2"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "9x^2 - 30xy + 25y^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "a^2b^2 - 2ab + 1",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.no-binomial"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^2 + x + \\tfrac{1}{4}",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.binomial-3-back"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "25 - 9y^2",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.factor-out"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^2 + 10x + 16",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.binomial-2-back"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^2 + 4",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.binomial-3-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-2-back"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^2 + 4x + 16",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-3-back"
+      ]
+    },
+    {
+      "level": "hard",
+      "term": "x^2 - 2x - 1",
+      "question": "i18n:math.basics.quiz.question.what-do-you-do",
+      "options": [
+        "i18n:math.basics.quiz.no-binomial",
+        "i18n:math.basics.quiz.binomial-2-back",
+        "i18n:math.basics.quiz.binomial-1-back",
+        "i18n:math.basics.quiz.binomial-3-back"
+      ]
+    }
+  ]
+}

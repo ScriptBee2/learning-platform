@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<!-- Test page for harness/clock.js: a timer on loading, one after every click (then loading over the network) -->
+<title>clock</title>
+<p id="load">start</p>
+<p id="click">start</p>
+<p id="frames">0</p>
+<script>
+  setTimeout(() => (document.getElementById("load").textContent = "after 5000"), 5000);
+  document.addEventListener("click", () => setTimeout(() =>
+    fetch("index.html").then(() => (document.getElementById("click").textContent = "click + 3000, then loaded")), 3000));
+  // frames (requestAnimationFrame), the way the stage of the explanation player animates
+  addEventListener("keydown", () => {
+    const t0 = performance.now();
+    (function frame(now) {
+      document.getElementById("frames").textContent = String(Math.round(now - t0));
+      if (now - t0 < 2000) requestAnimationFrame(frame);
+    })(t0);
+  });
+</script>

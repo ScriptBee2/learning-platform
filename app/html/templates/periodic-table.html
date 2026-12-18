@@ -1,0 +1,65 @@
+<!-- Periodic table: frames of the page around the lib (design/periodic-table.md). Filled in by
+     js/engine/periodic-table.js (element sheet) and js/engine/bond.js (bond bar, bond film). -->
+
+<!-- element sheet: the dialog frame; the lib (fillElementSheet) fills in head, body and paging after the × -->
+<template id="element-sheet">
+  <div class="dialog element-sheet" role="dialog" aria-modal="true">
+    <button type="button" class="close" data-i18n-attr="aria-label:common.close">&times;</button>
+  </div>
+</template>
+
+<!-- bond bar: fixed at the bottom while the bond mode is on; „Beenden“ only on the PC -->
+<template id="bond-bar">
+  <div class="bond-bar">
+    <div class="bond-bar__picked"></div>
+    <button type="button" class="btn btn--primary bond-bar__go" data-i18n="chemistry.periodic-table.text.bond.go" disabled></button>
+    <button type="button" class="head-link bond-bar__finish" data-i18n="chemistry.periodic-table.text.bond.finish"></button>
+  </div>
+</template>
+
+<!-- the hint of the bond bar while nothing is picked -->
+<template id="bond-bar-hint">
+  <span class="bond-bar__hint" data-i18n="chemistry.periodic-table.text.bond.hint"></span>
+</template>
+
+<!-- „+“ between two picks (bar) and between the symbols of the film's chip -->
+<template id="bond-plus">
+  <span class="bond-bar__plus">+</span>
+</template>
+
+<!-- one picked element in the bond bar -->
+<template id="bond-pick">
+  <button type="button" class="bond-pick"><b class="bond-pick__symbol"></b><span class="bond-pick__remove" aria-hidden="true">&times;</span></button>
+</template>
+
+<!-- bond film: title bar (× on the PC, „Beenden“ on the phone), stage with the sentence and the result;
+     the stop view instead when no bond is possible -->
+<template id="bond-film">
+  <div class="dialog bond-film" role="dialog" aria-modal="true" aria-labelledby="bondFilmTitle">
+    <header class="bond-film__head">
+      <h2 class="bond-film__title" id="bondFilmTitle"><span></span><span class="bond-film__chip"></span></h2>
+      <button type="button" class="head-link bond-film__quit" data-i18n="chemistry.periodic-table.text.bond.finish"></button>
+      <button type="button" class="close close--on-accent" data-i18n-attr="aria-label:common.close">&times;</button>
+    </header>
+    <div class="bond-film__body">
+      <div class="expl-stage bond-film__stage"><svg role="img" viewBox="0 0 420 380"></svg></div>
+      <div class="bond-film__side">
+        <p class="bond-film__caption" aria-live="polite"></p>
+        <div class="bond-film__end">
+          <div class="bond-film__formula"></div>
+          <div class="bond-film__name"></div>
+          <span class="bond-film__type"></span>
+          <div class="bond-film__buttons">
+            <button type="button" class="btn" data-i18n="chemistry.periodic-table.text.bond.again"></button>
+            <button type="button" class="btn btn--primary" data-i18n="chemistry.periodic-table.text.bond.other"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bond-film__stop" hidden>
+      <h3 class="bond-film__stop-title"></h3>
+      <p></p>
+      <button type="button" class="btn btn--primary" data-i18n="chemistry.periodic-table.text.film.stop.again"></button>
+    </div>
+  </div>
+</template>

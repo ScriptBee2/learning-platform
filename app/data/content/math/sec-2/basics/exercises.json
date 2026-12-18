@@ -1,0 +1,2022 @@
+{
+  "tasks": [
+    {
+      "topic": "arithmetic-rules",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "3 + 4 \\cdot 2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-001.note",
+      "result": "11",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-001.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-001.solution-1.text",
+          "tex": "3 + \\mathbf{4 \\cdot 2} = 3 + 8"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-001.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-001.solution-2.text",
+          "tex": "= 11"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(3 + 4) \\cdot 2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-002.note",
+      "result": "14",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-002.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-002.solution-1.text",
+          "tex": "(3 + 4) \\cdot 2 = 7 \\cdot 2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-002.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-002.solution-2.text",
+          "tex": "= 14"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(-3) \\cdot (-4)",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-003.note",
+      "result": "+12",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-003.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-003.solution-1.text",
+          "tex": "(-3) \\cdot (-4) = +(3 \\cdot 4)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-003.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-003.solution-2.text",
+          "tex": "= +12"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(-5) \\cdot 3",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-004.note",
+      "result": "-15",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-004.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-004.solution-1.text",
+          "tex": "(-5) \\cdot 3 = -(5 \\cdot 3)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-004.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-004.solution-2.text",
+          "tex": "= -15"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "-(-8)",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-005.note",
+      "result": "8",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-005.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-005.solution-1.text",
+          "tex": "-(-8) = (-1) \\cdot (-8)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-005.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-005.solution-2.text",
+          "tex": "= 8"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(-12) \\div (-3)",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-006.note",
+      "result": "+4",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-006.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-006.solution-1.text",
+          "tex": "(-12) \\div (-3) = +(12 \\div 3)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-006.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-006.solution-2.text",
+          "tex": "= +4"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{3}{4} - \\frac{1}{4}",
+      "note": "i18n:math.basics.exercise.fractions-001.note",
+      "result": "\\frac{1}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-001.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-001.solution-1.text",
+          "tex": "\\frac{3}{4} - \\frac{1}{4} = \\frac{3 - 1}{4} = \\frac{2}{4}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-001.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-001.solution-2.text",
+          "tex": "= \\frac{2 \\div 2}{4 \\div 2} = \\frac{1}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{2}{3} \\cdot \\frac{3}{4}",
+      "note": "i18n:math.basics.exercise.fractions-002.note",
+      "result": "\\frac{1}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-002.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-002.solution-1.text",
+          "tex": "\\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{2 \\cdot 3}{3 \\cdot 4} = \\frac{6}{12}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-002.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-002.solution-2.text",
+          "tex": "= \\frac{6 \\div 6}{12 \\div 6} = \\frac{1}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.reduce-fully",
+      "question": "\\frac{12}{18}",
+      "note": "i18n:math.basics.exercise.fractions-003.note",
+      "result": "\\frac{2}{3}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-003.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-003.solution-1.text",
+          "tex": "\\frac{12}{18} = \\frac{2 \\cdot 6}{3 \\cdot 6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-003.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-003.solution-2.text",
+          "tex": "= \\frac{2}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "3 \\cdot \\frac{2}{5}",
+      "note": "i18n:math.basics.exercise.fractions-004.note",
+      "result": "\\frac{6}{5}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-004.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-004.solution-1.text",
+          "tex": "3 \\cdot \\frac{2}{5} = \\frac{3 \\cdot 2}{5}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-004.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-004.solution-2.text",
+          "tex": "= \\frac{6}{5}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "1 + \\frac{1}{2}",
+      "note": "i18n:math.basics.exercise.fractions-005.note",
+      "result": "\\frac{3}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-005.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-005.solution-1.text",
+          "tex": "1 + \\frac{1}{2} = \\frac{2}{2} + \\frac{1}{2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-005.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-005.solution-2.text",
+          "tex": "= \\frac{3}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{5}{6} \\cdot \\frac{3}{10}",
+      "note": "i18n:math.basics.exercise.fractions-006.note",
+      "result": "\\frac{1}{4}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-006.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-006.solution-1.text",
+          "tex": "\\frac{5}{6} \\cdot \\frac{3}{10} = \\frac{5 \\cdot 3}{6 \\cdot 10} = \\frac{15}{60}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-006.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-006.solution-2.text",
+          "tex": "= \\frac{15 \\div 15}{60 \\div 15} = \\frac{1}{4}"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "2^3",
+      "note": "i18n:math.basics.exercise.powers-001.note",
+      "result": "8",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-001.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-001.solution-1.text",
+          "tex": "2^3 = 2 \\cdot 2 \\cdot 2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-001.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-001.solution-2.text",
+          "tex": "= 4 \\cdot 2 = 8"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "5^0",
+      "note": "i18n:math.basics.exercise.powers-002.note",
+      "result": "1",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-002.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-002.solution-1.text",
+          "tex": "5^0 = 5^1 \\div 5 = 5 \\div 5 = 1"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "2^3 \\cdot 2^2",
+      "note": "i18n:math.basics.exercise.powers-003.note",
+      "result": "32",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-003.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-003.solution-1.text",
+          "tex": "2^3 \\cdot 2^2 = 2^{3+2} = 2^5"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-003.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-003.solution-2.text",
+          "tex": "= 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 32"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "10^2 \\cdot 10^3",
+      "note": "i18n:math.basics.exercise.powers-004.note",
+      "result": "100\\,000",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-004.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-004.solution-1.text",
+          "tex": "10^2 \\cdot 10^3 = 10^{2+3} = 10^5"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-004.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-004.solution-2.text",
+          "tex": "= 10 \\cdot 10 \\cdot 10 \\cdot 10 \\cdot 10 = 100\\,000"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "3^5 \\div 3^2",
+      "note": "i18n:math.basics.exercise.powers-005.note",
+      "result": "27",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-005.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-005.solution-1.text",
+          "tex": "3^5 \\div 3^2 = 3^{5-2} = 3^3"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-005.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-005.solution-2.text",
+          "tex": "= 3 \\cdot 3 \\cdot 3 = 27"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(2^3)^2",
+      "note": "i18n:math.basics.exercise.powers-006.note",
+      "result": "64",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-006.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-006.solution-1.text",
+          "tex": "(2^3)^2 = 2^{3 \\cdot 2} = 2^6"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-006.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-006.solution-2.text",
+          "tex": "= 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 \\cdot 2 = 64"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\sqrt{9}",
+      "note": "i18n:math.basics.exercise.roots-001.note",
+      "result": "3",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-001.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-001.solution-1.text",
+          "tex": "\\sqrt{9} = 3 \\quad {(3 \\cdot 3 = 9)}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\sqrt{\\frac{9}{4}}",
+      "note": "i18n:math.basics.exercise.roots-002.note",
+      "result": "\\frac{3}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-002.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-002.solution-1.text",
+          "tex": "\\sqrt{\\frac{9}{4}} = \\frac{\\sqrt{9}}{\\sqrt{4}}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-002.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-002.solution-2.text",
+          "tex": "= \\frac{3}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\sqrt[3]{8}",
+      "note": "i18n:math.basics.exercise.roots-003.note",
+      "result": "2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-003.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-003.solution-1.text",
+          "tex": "\\sqrt[3]{8} = 2 \\quad {(2 \\cdot 2 \\cdot 2 = 8)}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\sqrt{4} \\cdot \\sqrt{9}",
+      "note": "i18n:math.basics.exercise.roots-004.note",
+      "result": "6",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-004.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-004.solution-1.text",
+          "tex": "\\sqrt{4} \\cdot \\sqrt{9} = 2 \\cdot 3"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-004.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-004.solution-2.text",
+          "tex": "= 6"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\left(\\sqrt{5}\\right)^2",
+      "note": "i18n:math.basics.exercise.roots-005.note",
+      "result": "5",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-005.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-005.solution-1.text",
+          "tex": "\\left(\\sqrt{5}\\right)^2 = \\sqrt{5} \\cdot \\sqrt{5} = 5"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\sqrt{2} \\cdot \\sqrt{8}",
+      "note": "i18n:math.basics.exercise.roots-006.note",
+      "result": "4",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-006.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-006.solution-1.text",
+          "tex": "\\sqrt{2} \\cdot \\sqrt{8} = \\sqrt{2 \\cdot 8} = \\sqrt{16}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-006.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-006.solution-2.text",
+          "tex": "= 4 \\quad {(4 \\cdot 4 = 16)}"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(x + 3)^2",
+      "note": "i18n:math.basics.exercise.binomial-001.note",
+      "result": "x^2 + 6x + 9",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-001.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-001.solution-1.text",
+          "tex": "(x + 3)^2 = x^2 + 2 \\cdot x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-001.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-001.solution-2.text",
+          "tex": "= x^2 + 6x + 9"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(x - 4)^2",
+      "note": "i18n:math.basics.exercise.binomial-002.note",
+      "result": "x^2 - 8x + 16",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-002.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-002.solution-1.text",
+          "tex": "(x - 4)^2 = x^2 - 2 \\cdot x \\cdot 4 + 4^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-002.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-002.solution-2.text",
+          "tex": "= x^2 - 8x + 16"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(x + 5)(x - 5)",
+      "note": "i18n:math.basics.exercise.binomial-003.note",
+      "result": "x^2 - 25",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-003.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-003.solution-1.text",
+          "tex": "(x + 5)(x - 5) = x^2 - 5^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-003.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-003.solution-2.text",
+          "tex": "= x^2 - 25"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(a + 2)^2",
+      "note": "i18n:math.basics.exercise.binomial-004.note",
+      "result": "a^2 + 4a + 4",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-004.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-004.solution-1.text",
+          "tex": "(a + 2)^2 = a^2 + 2 \\cdot a \\cdot 2 + 2^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-004.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-004.solution-2.text",
+          "tex": "= a^2 + 4a + 4"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(y - 1)^2",
+      "note": "i18n:math.basics.exercise.binomial-005.note",
+      "result": "y^2 - 2y + 1",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-005.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-005.solution-1.text",
+          "tex": "(y - 1)^2 = y^2 - 2 \\cdot y \\cdot 1 + 1^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-005.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-005.solution-2.text",
+          "tex": "= y^2 - 2y + 1"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "easy",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(x + 6)(x - 6)",
+      "note": "i18n:math.basics.exercise.binomial-006.note",
+      "result": "x^2 - 36",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-006.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-006.solution-1.text",
+          "tex": "(x + 6)(x - 6) = x^2 - 6^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-006.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-006.solution-2.text",
+          "tex": "= x^2 - 36"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "12 \\div 4 \\cdot 3",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-007.note",
+      "result": "9",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-007.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-007.solution-1.text",
+          "tex": "\\mathbf{12 \\div 4} \\cdot 3 = 3 \\cdot 3"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-007.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-007.solution-2.text",
+          "tex": "= 9"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "2 + 3^2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-008.note",
+      "result": "11",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-008.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-008.solution-1.text",
+          "tex": "2 + 3^2 = 2 + 3 \\cdot 3 = 2 + 9"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-008.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-008.solution-2.text",
+          "tex": "= 11"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "-3^2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-009.note",
+      "result": "-9",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-009.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-009.solution-1.text",
+          "tex": "-3^2 = -(3 \\cdot 3)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-009.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-009.solution-2.text",
+          "tex": "= -9"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "5 \\div 0",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-010.note",
+      "result": "\\htmlData{i18n=math.basics.exercise.arithmetic-rules-010.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-010.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-010.solution-1.text"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-010.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-010.solution-2.text"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-010.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-010.solution-3.text",
+          "tex": "5 \\div 0 \\quad \\htmlData{i18n=math.basics.exercise.arithmetic-rules-010.solution-3.formula.word-1}{}"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "20 - 3 \\cdot 4 + 2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-011.note",
+      "result": "10",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-011.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-011.solution-1.text",
+          "tex": "20 - \\mathbf{3 \\cdot 4} + 2 = 20 - 12 + 2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-011.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-011.solution-2.text",
+          "tex": "= 8 + 2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-011.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-011.solution-3.text",
+          "tex": "= 10"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(-2)^3",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-012.note",
+      "result": "-8",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-012.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-012.solution-1.text",
+          "tex": "(-2)^3 = (-2) \\cdot (-2) \\cdot (-2)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-012.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-012.solution-2.text",
+          "tex": "= 4 \\cdot (-2)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-012.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-012.solution-3.text",
+          "tex": "= -8"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{1}{2} + \\frac{1}{3}",
+      "note": "i18n:math.basics.exercise.fractions-007.note",
+      "result": "\\frac{5}{6}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-007.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-007.solution-1.text",
+          "tex": "\\frac{1}{2} + \\frac{1}{3} = \\frac{1 \\cdot 3}{2 \\cdot 3} + \\frac{1 \\cdot 2}{3 \\cdot 2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-007.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-007.solution-2.text",
+          "tex": "= \\frac{3}{6} + \\frac{2}{6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-007.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-007.solution-3.text",
+          "tex": "= \\frac{5}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{2}{3} + \\frac{1}{6}",
+      "note": "i18n:math.basics.exercise.fractions-008.note",
+      "result": "\\frac{5}{6}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-008.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-008.solution-1.text",
+          "tex": "\\frac{2}{3} + \\frac{1}{6} = \\frac{2 \\cdot 2}{3 \\cdot 2} + \\frac{1}{6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-008.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-008.solution-2.text",
+          "tex": "= \\frac{4}{6} + \\frac{1}{6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-008.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-008.solution-3.text",
+          "tex": "= \\frac{5}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{3}{4} \\div \\frac{3}{8}",
+      "note": "i18n:math.basics.exercise.fractions-009.note",
+      "result": "2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-009.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-009.solution-1.text",
+          "tex": "\\frac{3}{4} \\div \\frac{3}{8} = \\frac{3}{4} \\cdot \\frac{8}{3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-009.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-009.solution-2.text",
+          "tex": "= \\frac{3 \\cdot 8}{4 \\cdot 3} = \\frac{24}{12}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-009.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-009.solution-3.text",
+          "tex": "= 24 \\div 12 = 2"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{1}{4} \\div \\frac{1}{2}",
+      "note": "i18n:math.basics.exercise.fractions-010.note",
+      "result": "\\frac{1}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-010.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-010.solution-1.text",
+          "tex": "\\frac{1}{4} \\div \\frac{1}{2} = \\frac{1}{4} \\cdot \\frac{2}{1}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-010.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-010.solution-2.text",
+          "tex": "= \\frac{1 \\cdot 2}{4 \\cdot 1} = \\frac{2}{4}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-010.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-010.solution-3.text",
+          "tex": "= \\frac{2 \\div 2}{4 \\div 2} = \\frac{1}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{2}{3} \\div 4",
+      "note": "i18n:math.basics.exercise.fractions-011.note",
+      "result": "\\frac{1}{6}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-011.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-011.solution-1.text",
+          "tex": "\\frac{2}{3} \\div 4 = \\frac{2}{3} \\div \\frac{4}{1} = \\frac{2}{3} \\cdot \\frac{1}{4}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-011.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-011.solution-2.text",
+          "tex": "= \\frac{2 \\cdot 1}{3 \\cdot 4} = \\frac{2}{12}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-011.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-011.solution-3.text",
+          "tex": "= \\frac{2 \\div 2}{12 \\div 2} = \\frac{1}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{5}{6} - \\frac{3}{4}",
+      "note": "i18n:math.basics.exercise.fractions-012.note",
+      "result": "\\frac{1}{12}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-012.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-012.solution-1.text",
+          "tex": "\\frac{5}{6} - \\frac{3}{4} = \\frac{5 \\cdot 2}{6 \\cdot 2} - \\frac{3 \\cdot 3}{4 \\cdot 3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-012.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-012.solution-2.text",
+          "tex": "= \\frac{10}{12} - \\frac{9}{12}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-012.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-012.solution-3.text",
+          "tex": "= \\frac{1}{12}"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "2^3 + 2^2",
+      "note": "i18n:math.basics.exercise.powers-007.note",
+      "result": "12",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-007.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-007.solution-1.text",
+          "tex": "2^3 + 2^2 = 8 + 4"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-007.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-007.solution-2.text",
+          "tex": "= 12"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\left(\\frac{2}{3}\\right)^{-1}",
+      "note": "i18n:math.basics.exercise.powers-008.note",
+      "result": "\\frac{3}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-008.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-008.solution-1.text",
+          "tex": "\\left(\\frac{2}{3}\\right)^{-1} = 1 \\div \\frac{2}{3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-008.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-008.solution-2.text",
+          "tex": "= 1 \\cdot \\frac{3}{2} = \\frac{3}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "2^{-3}",
+      "note": "i18n:math.basics.exercise.powers-009.note",
+      "result": "\\frac{1}{8}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-009.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-009.solution-1.text",
+          "tex": "2^{-3} = \\frac{1}{2^3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-009.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-009.solution-2.text",
+          "tex": "= \\frac{1}{2 \\cdot 2 \\cdot 2} = \\frac{1}{8}"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "2^3 \\cdot 3^3",
+      "note": "i18n:math.basics.exercise.powers-010.note",
+      "result": "216",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-010.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-010.solution-1.text",
+          "tex": "2^3 \\cdot 3^3 = (2 \\cdot 3)^3 = 6^3"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-010.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-010.solution-2.text",
+          "tex": "= 6 \\cdot 6 \\cdot 6 = 216"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.simplify",
+      "question": "x^4 \\cdot x^{-2}",
+      "note": "i18n:math.basics.exercise.powers-011.note",
+      "result": "x^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-011.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-011.solution-1.text",
+          "tex": "x^4 \\cdot x^{-2} = x^{4 + (-2)}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-011.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-011.solution-2.text",
+          "tex": "= x^{4 - 2} = x^2"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.simplify",
+      "question": "(2a)^3",
+      "note": "i18n:math.basics.exercise.powers-012.note",
+      "result": "8a^3",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-012.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-012.solution-1.text",
+          "tex": "(2a)^3 = 2a \\cdot 2a \\cdot 2a"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-012.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-012.solution-2.text",
+          "tex": "= 2 \\cdot 2 \\cdot 2 \\cdot a \\cdot a \\cdot a"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-012.solution-3.heading",
+          "text": "i18n:math.basics.exercise.powers-012.solution-3.text",
+          "tex": "= 2^3 \\cdot a^3"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-012.solution-4.heading",
+          "text": "i18n:math.basics.exercise.powers-012.solution-4.text",
+          "tex": "= 8a^3"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\sqrt{\\sqrt{81}}",
+      "note": "i18n:math.basics.exercise.roots-007.note",
+      "result": "3",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-007.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-007.solution-1.text",
+          "tex": "\\sqrt{\\sqrt{81}} = \\sqrt{9}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-007.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-007.solution-2.text",
+          "tex": "= 3 \\quad {(3 \\cdot 3 = 9)}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.as-power",
+      "question": "\\sqrt{a}",
+      "note": "i18n:math.basics.exercise.roots-008.note",
+      "result": "a^{\\frac{1}{2}}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-008.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-008.solution-1.text",
+          "tex": "\\sqrt{a} = \\sqrt[2]{a^1}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-008.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-008.solution-2.text",
+          "tex": "= a^{\\frac{1}{2}}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.as-power",
+      "question": "\\sqrt[3]{a^2}",
+      "note": "i18n:math.basics.exercise.roots-009.note",
+      "result": "a^{\\frac{2}{3}}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-009.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-009.solution-1.text",
+          "tex": "\\sqrt[3]{a^2} = a^{\\frac{2}{3}}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\sqrt{9 + 16}",
+      "note": "i18n:math.basics.exercise.roots-010.note",
+      "result": "5",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-010.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-010.solution-1.text",
+          "tex": "\\sqrt{9 + 16} = \\sqrt{25}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-010.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-010.solution-2.text",
+          "tex": "= 5 \\quad {(5 \\cdot 5 = 25)}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\sqrt{\\frac{50}{2}}",
+      "note": "i18n:math.basics.exercise.roots-011.note",
+      "result": "5",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-011.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-011.solution-1.text",
+          "tex": "\\sqrt{\\frac{50}{2}} = \\sqrt{25}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-011.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-011.solution-2.text",
+          "tex": "= 5 \\quad {(5 \\cdot 5 = 25)}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{\\sqrt{72}}{\\sqrt{2}}",
+      "note": "i18n:math.basics.exercise.roots-012.note",
+      "result": "6",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-012.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-012.solution-1.text",
+          "tex": "\\frac{\\sqrt{72}}{\\sqrt{2}} = \\sqrt{\\frac{72}{2}} = \\sqrt{36}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-012.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-012.solution-2.text",
+          "tex": "= 6 \\quad {(6 \\cdot 6 = 36)}"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(2x + 1)^2",
+      "note": "i18n:math.basics.exercise.binomial-007.note",
+      "result": "4x^2 + 4x + 1",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-007.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-007.solution-1.text",
+          "tex": "(2x + 1)^2 = (2x)^2 + 2 \\cdot 2x \\cdot 1 + 1^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-007.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-007.solution-2.text",
+          "tex": "= 4x^2 + 4x + 1"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(3x - 2)^2",
+      "note": "i18n:math.basics.exercise.binomial-008.note",
+      "result": "9x^2 - 12x + 4",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-008.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-008.solution-1.text",
+          "tex": "(3x - 2)^2 = (3x)^2 - 2 \\cdot 3x \\cdot 2 + 2^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-008.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-008.solution-2.text",
+          "tex": "= 9x^2 - 12x + 4"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.factorize",
+      "question": "x^2 + 6x + 9",
+      "note": "i18n:math.basics.exercise.binomial-009.note",
+      "result": "(x + 3)^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-009.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-009.solution-1.text",
+          "tex": "x^2 + 6x + 9 = x^2 + 6x + 3^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-009.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-009.solution-2.text",
+          "tex": "= x^2 + 2 \\cdot x \\cdot 3 + 3^2 = (x + 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.factorize",
+      "question": "x^2 - 16",
+      "note": "i18n:math.basics.exercise.binomial-010.note",
+      "result": "(x + 4)(x - 4)",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-010.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-010.solution-1.text",
+          "tex": "x^2 - 16 = x^2 - 4^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-010.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-010.solution-2.text",
+          "tex": "= (x + 4)(x - 4)"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.factorize",
+      "question": "x^2 - 10x + 25",
+      "note": "i18n:math.basics.exercise.binomial-011.note",
+      "result": "(x - 5)^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-011.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-011.solution-1.text",
+          "tex": "x^2 - 10x + 25 = x^2 - 10x + 5^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-011.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-011.solution-2.text",
+          "tex": "= x^2 - 2 \\cdot x \\cdot 5 + 5^2 = (x - 5)^2"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.factorize",
+      "question": "y^2 + 2y + 1",
+      "note": "i18n:math.basics.exercise.binomial-012.note",
+      "result": "(y + 1)^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-012.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-012.solution-1.text",
+          "tex": "y^2 + 2y + 1 = y^2 + 2y + 1^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-012.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-012.solution-2.text",
+          "tex": "= y^2 + 2 \\cdot y \\cdot 1 + 1^2 = (y + 1)^2"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "medium",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(5 - 2y)(5 + 2y)",
+      "note": "i18n:math.basics.exercise.binomial-013.note",
+      "result": "25 - 4y^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-013.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-013.solution-1.text",
+          "tex": "(5 - 2y)(5 + 2y) = 5^2 - (2y)^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-013.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-013.solution-2.text",
+          "tex": "= 25 - 4y^2"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "2 + 3 \\cdot (4 - 2)^2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-013.note",
+      "result": "14",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-013.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-013.solution-1.text",
+          "tex": "2 + 3 \\cdot (4 - 2)^2 = 2 + 3 \\cdot 2^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-013.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-013.solution-2.text",
+          "tex": "= 2 + 3 \\cdot 4"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-013.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-013.solution-3.text",
+          "tex": "= 2 + 12"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-013.solution-4.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-013.solution-4.text",
+          "tex": "= 14"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(-2)^3 + (-3)^2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-014.note",
+      "result": "1",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-014.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-014.solution-1.text",
+          "tex": "(-2)^3 + (-3)^2 = -8 + (-3)^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-014.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-014.solution-2.text",
+          "tex": "= -8 + 9"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-014.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-014.solution-3.text",
+          "tex": "= 1"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "12 \\div (-2) - (-3) \\cdot 4",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-015.note",
+      "result": "6",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-015.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-015.solution-1.text",
+          "tex": "12 \\div (-2) - (-3) \\cdot 4 = -6 - (-3) \\cdot 4"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-015.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-015.solution-2.text",
+          "tex": "= -6 - (-12)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-015.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-015.solution-3.text",
+          "tex": "= -6 + 12"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-015.solution-4.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-015.solution-4.text",
+          "tex": "= 6"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "-2^2 + (-2)^2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-016.note",
+      "result": "0",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-016.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-016.solution-1.text",
+          "tex": "-2^2 + (-2)^2 = -4 + (-2)^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-016.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-016.solution-2.text",
+          "tex": "= -4 + 4"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-016.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-016.solution-3.text",
+          "tex": "= 0"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "-(3 - 5)^2 \\cdot 2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-017.note",
+      "result": "-8",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-017.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-017.solution-1.text",
+          "tex": "-(3 - 5)^2 \\cdot 2 = -(-2)^2 \\cdot 2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-017.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-017.solution-2.text",
+          "tex": "= -4 \\cdot 2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-017.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-017.solution-3.text",
+          "tex": "= -8"
+        }
+      ]
+    },
+    {
+      "topic": "arithmetic-rules",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(-1)^5 \\cdot (-3)^2",
+      "note": "i18n:math.basics.exercise.arithmetic-rules-018.note",
+      "result": "-9",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-018.solution-1.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-018.solution-1.text",
+          "tex": "(-1)^5 \\cdot (-3)^2 = (-1) \\cdot (-3)^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-018.solution-2.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-018.solution-2.text",
+          "tex": "= (-1) \\cdot 9"
+        },
+        {
+          "title": "i18n:math.basics.exercise.arithmetic-rules-018.solution-3.heading",
+          "text": "i18n:math.basics.exercise.arithmetic-rules-018.solution-3.text",
+          "tex": "= -9"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{2}{3} + \\frac{1}{4} \\cdot \\frac{2}{3}",
+      "note": "i18n:math.basics.exercise.fractions-013.note",
+      "result": "\\frac{5}{6}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-013.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-013.solution-1.text",
+          "tex": "\\frac{2}{3} + \\frac{1}{4} \\cdot \\frac{2}{3} = \\frac{2}{3} + \\frac{1 \\cdot 2}{4 \\cdot 3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-013.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-013.solution-2.text",
+          "tex": "= \\frac{2}{3} + \\frac{2}{12}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-013.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-013.solution-3.text",
+          "tex": "= \\frac{2}{3} + \\frac{2 \\div 2}{12 \\div 2} = \\frac{2}{3} + \\frac{1}{6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-013.solution-4.heading",
+          "text": "i18n:math.basics.exercise.fractions-013.solution-4.text",
+          "tex": "= \\frac{2 \\cdot 2}{3 \\cdot 2} + \\frac{1}{6} = \\frac{4}{6} + \\frac{1}{6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-013.solution-5.heading",
+          "text": "i18n:math.basics.exercise.fractions-013.solution-5.text",
+          "tex": "= \\frac{5}{6}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{3}{4} - \\frac{1}{2} \\div \\frac{2}{3}",
+      "note": "i18n:math.basics.exercise.fractions-014.note",
+      "result": "0",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-014.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-014.solution-1.text",
+          "tex": "\\frac{3}{4} - \\frac{1}{2} \\div \\frac{2}{3} = \\frac{3}{4} - \\frac{1}{2} \\cdot \\frac{3}{2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-014.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-014.solution-2.text",
+          "tex": "= \\frac{3}{4} - \\frac{1 \\cdot 3}{2 \\cdot 2} = \\frac{3}{4} - \\frac{3}{4}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-014.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-014.solution-3.text",
+          "tex": "= 0"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{\\frac{1}{2}}{\\frac{3}{4}}",
+      "note": "i18n:math.basics.exercise.fractions-015.note",
+      "result": "\\frac{2}{3}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-015.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-015.solution-1.text",
+          "tex": "\\frac{\\frac{1}{2}}{\\frac{3}{4}} = \\frac{1}{2} \\div \\frac{3}{4}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-015.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-015.solution-2.text",
+          "tex": "= \\frac{1}{2} \\cdot \\frac{4}{3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-015.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-015.solution-3.text",
+          "tex": "= \\frac{1 \\cdot 4}{2 \\cdot 3} = \\frac{4}{6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-015.solution-4.heading",
+          "text": "i18n:math.basics.exercise.fractions-015.solution-4.text",
+          "tex": "= \\frac{4 \\div 2}{6 \\div 2} = \\frac{2}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\left(\\frac{2}{3} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5}",
+      "note": "i18n:math.basics.exercise.fractions-016.note",
+      "result": "\\frac{1}{3}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-016.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-016.solution-1.text",
+          "tex": "\\left(\\frac{2}{3} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5} = \\left(\\frac{2 \\cdot 2}{3 \\cdot 2} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5} = \\left(\\frac{4}{6} + \\frac{1}{6}\\right) \\cdot \\frac{2}{5}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-016.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-016.solution-2.text",
+          "tex": "= \\frac{5}{6} \\cdot \\frac{2}{5}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-016.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-016.solution-3.text",
+          "tex": "= \\frac{5 \\cdot 2}{6 \\cdot 5} = \\frac{10}{30}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-016.solution-4.heading",
+          "text": "i18n:math.basics.exercise.fractions-016.solution-4.text",
+          "tex": "= \\frac{10 \\div 10}{30 \\div 10} = \\frac{1}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "1 - \\frac{2}{3} \\cdot \\frac{3}{4}",
+      "note": "i18n:math.basics.exercise.fractions-017.note",
+      "result": "\\frac{1}{2}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-017.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-017.solution-1.text",
+          "tex": "1 - \\frac{2}{3} \\cdot \\frac{3}{4} = 1 - \\frac{2 \\cdot 3}{3 \\cdot 4} = 1 - \\frac{6}{12}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-017.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-017.solution-2.text",
+          "tex": "= 1 - \\frac{6 \\div 6}{12 \\div 6} = 1 - \\frac{1}{2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-017.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-017.solution-3.text",
+          "tex": "= \\frac{2}{2} - \\frac{1}{2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-017.solution-4.heading",
+          "text": "i18n:math.basics.exercise.fractions-017.solution-4.text",
+          "tex": "= \\frac{1}{2}"
+        }
+      ]
+    },
+    {
+      "topic": "fractions",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{\\;\\frac{1}{2} + \\frac{1}{4}\\;}{\\frac{3}{8}}",
+      "note": "i18n:math.basics.exercise.fractions-018.note",
+      "result": "2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.fractions-018.solution-1.heading",
+          "text": "i18n:math.basics.exercise.fractions-018.solution-1.text",
+          "tex": "\\frac{\\;\\frac{1}{2} + \\frac{1}{4}\\;}{\\frac{3}{8}} = \\frac{\\;\\frac{1 \\cdot 2}{2 \\cdot 2} + \\frac{1}{4}\\;}{\\frac{3}{8}} = \\frac{\\;\\frac{2}{4} + \\frac{1}{4}\\;}{\\frac{3}{8}}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-018.solution-2.heading",
+          "text": "i18n:math.basics.exercise.fractions-018.solution-2.text",
+          "tex": "= \\frac{\\frac{3}{4}}{\\frac{3}{8}}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-018.solution-3.heading",
+          "text": "i18n:math.basics.exercise.fractions-018.solution-3.text",
+          "tex": "= \\frac{3}{4} \\div \\frac{3}{8}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-018.solution-4.heading",
+          "text": "i18n:math.basics.exercise.fractions-018.solution-4.text",
+          "tex": "= \\frac{3}{4} \\cdot \\frac{8}{3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-018.solution-5.heading",
+          "text": "i18n:math.basics.exercise.fractions-018.solution-5.text",
+          "tex": "= \\frac{3 \\cdot 8}{4 \\cdot 3} = \\frac{24}{12}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.fractions-018.solution-6.heading",
+          "text": "i18n:math.basics.exercise.fractions-018.solution-6.text",
+          "tex": "= 24 \\div 12 = 2"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{2^5 \\cdot 2^3}{2^6}",
+      "note": "i18n:math.basics.exercise.powers-013.note",
+      "result": "4",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-013.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-013.solution-1.text",
+          "tex": "\\frac{2^5 \\cdot 2^3}{2^6} = \\frac{2^{5+3}}{2^6} = \\frac{2^8}{2^6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-013.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-013.solution-2.text",
+          "tex": "= 2^{8-6} = 2^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-013.solution-3.heading",
+          "text": "i18n:math.basics.exercise.powers-013.solution-3.text",
+          "tex": "= 2 \\cdot 2 = 4"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "(3^2)^2 \\div 3^3",
+      "note": "i18n:math.basics.exercise.powers-014.note",
+      "result": "3",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-014.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-014.solution-1.text",
+          "tex": "(3^2)^2 \\div 3^3 = 3^{2 \\cdot 2} \\div 3^3 = 3^4 \\div 3^3"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-014.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-014.solution-2.text",
+          "tex": "= 3^{4-3} = 3^1"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-014.solution-3.heading",
+          "text": "i18n:math.basics.exercise.powers-014.solution-3.text",
+          "tex": "= 3"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\left(\\frac{2}{3}\\right)^{-2}",
+      "note": "i18n:math.basics.exercise.powers-015.note",
+      "result": "\\frac{9}{4}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-015.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-015.solution-1.text",
+          "tex": "\\left(\\frac{2}{3}\\right)^{-2} = \\left(\\frac{3}{2}\\right)^{2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-015.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-015.solution-2.text",
+          "tex": "= \\frac{3^2}{2^2} = \\frac{9}{4}"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.simplify",
+      "question": "\\frac{a^5 \\cdot a}{a^3}",
+      "note": "i18n:math.basics.exercise.powers-016.note",
+      "result": "a^3",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-016.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-016.solution-1.text",
+          "tex": "\\frac{a^5 \\cdot a}{a^3} = \\frac{a^5 \\cdot a^1}{a^3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-016.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-016.solution-2.text",
+          "tex": "= \\frac{a^{5+1}}{a^3} = \\frac{a^6}{a^3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-016.solution-3.heading",
+          "text": "i18n:math.basics.exercise.powers-016.solution-3.text",
+          "tex": "= a^{6-3} = a^3"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.simplify",
+      "question": "(x^2)^3 \\cdot x^{-4}",
+      "note": "i18n:math.basics.exercise.powers-017.note",
+      "result": "x^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-017.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-017.solution-1.text",
+          "tex": "(x^2)^3 \\cdot x^{-4} = x^{2 \\cdot 3} \\cdot x^{-4} = x^6 \\cdot x^{-4}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-017.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-017.solution-2.text",
+          "tex": "= x^{6 + (-4)}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-017.solution-3.heading",
+          "text": "i18n:math.basics.exercise.powers-017.solution-3.text",
+          "tex": "= x^{6 - 4} = x^2"
+        }
+      ]
+    },
+    {
+      "topic": "powers",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "2^{-2} + 2^{-1}",
+      "note": "i18n:math.basics.exercise.powers-018.note",
+      "result": "\\frac{3}{4}",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.powers-018.solution-1.heading",
+          "text": "i18n:math.basics.exercise.powers-018.solution-1.text",
+          "tex": "2^{-2} + 2^{-1} = \\frac{1}{2^2} + \\frac{1}{2^1}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-018.solution-2.heading",
+          "text": "i18n:math.basics.exercise.powers-018.solution-2.text",
+          "tex": "= \\frac{1}{4} + \\frac{1}{2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-018.solution-3.heading",
+          "text": "i18n:math.basics.exercise.powers-018.solution-3.text",
+          "tex": "= \\frac{1}{4} + \\frac{1 \\cdot 2}{2 \\cdot 2} = \\frac{1}{4} + \\frac{2}{4}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.powers-018.solution-4.heading",
+          "text": "i18n:math.basics.exercise.powers-018.solution-4.text",
+          "tex": "= \\frac{3}{4}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "3\\sqrt{2} \\cdot \\sqrt{8}",
+      "note": "i18n:math.basics.exercise.roots-013.note",
+      "result": "12",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-013.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-013.solution-1.text",
+          "tex": "3\\sqrt{2} \\cdot \\sqrt{8} = 3 \\cdot \\sqrt{2 \\cdot 8} = 3 \\cdot \\sqrt{16}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-013.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-013.solution-2.text",
+          "tex": "= 3 \\cdot 4"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-013.solution-3.heading",
+          "text": "i18n:math.basics.exercise.roots-013.solution-3.text",
+          "tex": "= 12"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.simplify",
+      "question": "\\sqrt{x} \\cdot \\sqrt{x^3}",
+      "note": "i18n:math.basics.exercise.roots-014.note",
+      "result": "x^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-014.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-014.solution-1.text",
+          "tex": "\\sqrt{x} \\cdot \\sqrt{x^3} = \\sqrt{x \\cdot x^3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-014.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-014.solution-2.text",
+          "tex": "= \\sqrt{x^1 \\cdot x^3}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-014.solution-3.heading",
+          "text": "i18n:math.basics.exercise.roots-014.solution-3.text",
+          "tex": "= \\sqrt{x^4}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-014.solution-4.heading",
+          "text": "i18n:math.basics.exercise.roots-014.solution-4.text",
+          "tex": "= x^2 \\quad {(x^2 \\cdot x^2 = x^4)}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\left(\\sqrt[3]{2}\\right)^6",
+      "note": "i18n:math.basics.exercise.roots-015.note",
+      "result": "4",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-015.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-015.solution-1.text",
+          "tex": "\\left(\\sqrt[3]{2}\\right)^6 = \\sqrt[3]{2^6}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-015.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-015.solution-2.text",
+          "tex": "= \\sqrt[3]{64}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-015.solution-3.heading",
+          "text": "i18n:math.basics.exercise.roots-015.solution-3.text",
+          "tex": "= 4 \\quad {(4 \\cdot 4 \\cdot 4 = 64)}"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.simplify",
+      "question": "\\sqrt{\\sqrt{16x^4}}",
+      "note": "i18n:math.basics.exercise.roots-016.note",
+      "result": "2x",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-016.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-016.solution-1.text",
+          "tex": "\\sqrt{\\sqrt{16x^4}} = \\sqrt{\\sqrt{16} \\cdot \\sqrt{x^4}} = \\sqrt{4x^2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-016.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-016.solution-2.text",
+          "tex": "= \\sqrt{4} \\cdot \\sqrt{x^2} = 2x"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.simplify",
+      "question": "x^{\\frac{1}{2}} \\cdot x^{\\frac{3}{2}}",
+      "note": "i18n:math.basics.exercise.roots-017.note",
+      "result": "x^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-017.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-017.solution-1.text",
+          "tex": "x^{\\frac{1}{2}} \\cdot x^{\\frac{3}{2}} = x^{\\frac{1}{2} + \\frac{3}{2}}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-017.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-017.solution-2.text",
+          "tex": "= x^{\\frac{4}{2}}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-017.solution-3.heading",
+          "text": "i18n:math.basics.exercise.roots-017.solution-3.text",
+          "tex": "= x^2"
+        }
+      ]
+    },
+    {
+      "topic": "roots",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.calculate",
+      "question": "\\frac{\\sqrt{3} \\cdot \\sqrt{12}}{\\sqrt{4}}",
+      "note": "i18n:math.basics.exercise.roots-018.note",
+      "result": "3",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.roots-018.solution-1.heading",
+          "text": "i18n:math.basics.exercise.roots-018.solution-1.text",
+          "tex": "\\frac{\\sqrt{3} \\cdot \\sqrt{12}}{\\sqrt{4}} = \\frac{\\sqrt{3 \\cdot 12}}{\\sqrt{4}} = \\frac{\\sqrt{36}}{\\sqrt{4}}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-018.solution-2.heading",
+          "text": "i18n:math.basics.exercise.roots-018.solution-2.text",
+          "tex": "= \\frac{6}{2}"
+        },
+        {
+          "title": "i18n:math.basics.exercise.roots-018.solution-3.heading",
+          "text": "i18n:math.basics.exercise.roots-018.solution-3.text",
+          "tex": "= 3"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.factorize",
+      "question": "4x^2 - 12x + 9",
+      "note": "i18n:math.basics.exercise.binomial-014.note",
+      "result": "(2x - 3)^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-014.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-014.solution-1.text",
+          "tex": "4x^2 - 12x + 9 = (2x)^2 - 12x + 3^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-014.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-014.solution-2.text",
+          "tex": "= (2x)^2 - 2 \\cdot 2x \\cdot 3 + 3^2 = (2x - 3)^2"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.factorize",
+      "question": "9x^2 - 25",
+      "note": "i18n:math.basics.exercise.binomial-015.note",
+      "result": "(3x + 5)(3x - 5)",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-015.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-015.solution-1.text",
+          "tex": "9x^2 - 25 = (3x)^2 - 5^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-015.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-015.solution-2.text",
+          "tex": "= (3x + 5)(3x - 5)"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.multiply-together",
+      "question": "(x + 2)^2 - (x - 2)^2",
+      "note": "i18n:math.basics.exercise.binomial-016.note",
+      "result": "8x",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-016.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-016.solution-1.text",
+          "tex": "(x + 2)^2 - (x - 2)^2 = (x^2 + 2 \\cdot x \\cdot 2 + 2^2) - (x - 2)^2 = (x^2 + 4x + 4) - (x - 2)^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-016.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-016.solution-2.text",
+          "tex": "= (x^2 + 4x + 4) - (x^2 - 2 \\cdot x \\cdot 2 + 2^2) = (x^2 + 4x + 4) - (x^2 - 4x + 4)"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-016.solution-3.heading",
+          "text": "i18n:math.basics.exercise.binomial-016.solution-3.text",
+          "tex": "= x^2 + 4x + 4 - x^2 + 4x - 4"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-016.solution-4.heading",
+          "text": "i18n:math.basics.exercise.binomial-016.solution-4.text",
+          "tex": "= 8x"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.multiply-out",
+      "question": "(-x - 3)^2",
+      "note": "i18n:math.basics.exercise.binomial-017.note",
+      "result": "x^2 + 6x + 9",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-017.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-017.solution-1.text",
+          "tex": "(-x - 3)^2 = \\left(-(x + 3)\\right)^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-017.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-017.solution-2.text",
+          "tex": "= (-1)^2 \\cdot (x + 3)^2 = (x + 3)^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-017.solution-3.heading",
+          "text": "i18n:math.basics.exercise.binomial-017.solution-3.text",
+          "tex": "= x^2 + 2 \\cdot x \\cdot 3 + 3^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-017.solution-4.heading",
+          "text": "i18n:math.basics.exercise.binomial-017.solution-4.text",
+          "tex": "= x^2 + 6x + 9"
+        }
+      ]
+    },
+    {
+      "topic": "binomial",
+      "level": "hard",
+      "type": "i18n:math.basics.exercise.kind.factorize",
+      "question": "x^2 + x + \\tfrac{1}{4}",
+      "note": "i18n:math.basics.exercise.binomial-018.note",
+      "result": "\\left(x + \\tfrac{1}{2}\\right)^2",
+      "solution": [
+        {
+          "title": "i18n:math.basics.exercise.binomial-018.solution-1.heading",
+          "text": "i18n:math.basics.exercise.binomial-018.solution-1.text",
+          "tex": "x^2 + x + \\tfrac{1}{4} = x^2 + x + \\left(\\tfrac{1}{2}\\right)^2"
+        },
+        {
+          "title": "i18n:math.basics.exercise.binomial-018.solution-2.heading",
+          "text": "i18n:math.basics.exercise.binomial-018.solution-2.text",
+          "tex": "= x^2 + 2 \\cdot x \\cdot \\tfrac{1}{2} + \\left(\\tfrac{1}{2}\\right)^2 = \\left(x + \\tfrac{1}{2}\\right)^2"
+        }
+      ]
+    }
+  ]
+}

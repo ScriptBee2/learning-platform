@@ -1,0 +1,56 @@
+{
+  "title": "i18n:physics.explanation.circuit.title",
+  "subtitle": "i18n:physics.explanation.circuit.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:physics.explanation.circuit.scene-1.heading",
+      "text": "i18n:physics.explanation.circuit.scene-1.text"
+    },
+    {
+      "title": "i18n:physics.explanation.circuit.scene-2.heading",
+      "text": "i18n:physics.explanation.circuit.scene-2.text"
+    },
+    {
+      "title": "i18n:physics.explanation.circuit.scene-3.heading",
+      "text": "i18n:physics.explanation.circuit.scene-3.text"
+    },
+    {
+      "title": "i18n:physics.explanation.circuit.scene-4.heading",
+      "text": "i18n:physics.explanation.circuit.scene-4.text"
+    },
+    {
+      "title": "i18n:physics.explanation.circuit.scene-5.heading",
+      "text": "i18n:physics.explanation.circuit.scene-5.text"
+    },
+    {
+      "title": "i18n:physics.explanation.circuit.scene-6.heading",
+      "text": "i18n:physics.explanation.circuit.scene-6.text"
+    },
+    {
+      "title": "i18n:physics.explanation.circuit.scene-7.heading",
+      "text": "i18n:physics.explanation.circuit.scene-7.text"
+    }
+  ],
+  "labels": {
+    "battery": "i18n:physics.explanation.circuit.caption.battery",
+    "lamp": "i18n:physics.explanation.circuit.caption.lamp",
+    "wire": "i18n:physics.explanation.circuit.caption.wire",
+    "switch": "i18n:physics.explanation.circuit.caption.switch",
+    "openOff": "i18n:physics.explanation.circuit.caption.open-off",
+    "closedOn": "i18n:physics.explanation.circuit.caption.closed-on",
+    "nail": "i18n:physics.explanation.circuit.caption.nail",
+    "wood": "i18n:physics.explanation.circuit.caption.wood",
+    "paperclip": "i18n:physics.explanation.circuit.caption.paperclip",
+    "eraser": "i18n:physics.explanation.circuit.caption.eraser",
+    "conductor": "i18n:physics.explanation.circuit.caption.conductor",
+    "insulator": "i18n:physics.explanation.circuit.caption.insulator",
+    "lampSign": "i18n:physics.explanation.circuit.caption.lamp-sign",
+    "batterySign": "i18n:physics.explanation.circuit.caption.battery-sign",
+    "switchSign": "i18n:physics.explanation.circuit.caption.switch-sign",
+    "ruler": "i18n:physics.explanation.circuit.caption.ruler",
+    "series": "i18n:physics.explanation.circuit.caption.series",
+    "allOff": "i18n:physics.explanation.circuit.caption.all-off",
+    "parallel": "i18n:physics.explanation.circuit.caption.parallel",
+    "otherOn": "i18n:physics.explanation.circuit.caption.other-on"
+  }
+}

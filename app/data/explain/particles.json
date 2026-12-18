@@ -1,0 +1,63 @@
+{
+  "title": "i18n:physics.explanation.particles.title",
+  "subtitle": "i18n:physics.explanation.particles.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:physics.explanation.particles.scene-1.heading",
+      "text": "i18n:physics.explanation.particles.scene-1.text"
+    },
+    {
+      "title": "i18n:physics.explanation.particles.scene-2.heading",
+      "text": "i18n:physics.explanation.particles.scene-2.text"
+    },
+    {
+      "title": "i18n:physics.explanation.particles.scene-3.heading",
+      "text": "i18n:physics.explanation.particles.scene-3.text"
+    },
+    {
+      "title": "i18n:physics.explanation.particles.scene-4.heading",
+      "text": "i18n:physics.explanation.particles.scene-4.text"
+    },
+    {
+      "title": "i18n:physics.explanation.particles.scene-5.heading",
+      "text": "i18n:physics.explanation.particles.scene-5.text"
+    },
+    {
+      "title": "i18n:physics.explanation.particles.scene-6.heading",
+      "text": "i18n:physics.explanation.particles.scene-6.text"
+    },
+    {
+      "title": "i18n:physics.explanation.particles.scene-7.heading",
+      "text": "i18n:physics.explanation.particles.scene-7.text"
+    },
+    {
+      "title": "i18n:physics.explanation.particles.scene-8.heading",
+      "text": "i18n:physics.explanation.particles.scene-8.text"
+    }
+  ],
+  "labels": {
+    "freeze": "i18n:physics.explanation.particles.caption.freeze",
+    "room": "i18n:physics.explanation.particles.caption.room",
+    "body": "i18n:physics.explanation.particles.caption.body",
+    "boil": "i18n:physics.explanation.particles.caption.boil",
+    "tiny": "i18n:physics.explanation.particles.caption.tiny",
+    "cold": "i18n:physics.explanation.particles.caption.cold",
+    "warm": "i18n:physics.explanation.particles.caption.warm",
+    "solid": "i18n:physics.explanation.particles.caption.solid",
+    "liquid": "i18n:physics.explanation.particles.caption.liquid",
+    "gas": "i18n:physics.explanation.particles.caption.gas",
+    "ice": "i18n:physics.explanation.particles.caption.ice",
+    "water": "i18n:physics.explanation.particles.caption.water",
+    "steam": "i18n:physics.explanation.particles.caption.steam",
+    "warmer": "i18n:physics.explanation.particles.caption.warmer",
+    "biggerWarm": "i18n:physics.explanation.particles.caption.bigger-warm",
+    "slow": "i18n:physics.explanation.particles.caption.slow",
+    "fast": "i18n:physics.explanation.particles.caption.fast",
+    "waterLevel": "i18n:physics.explanation.particles.caption.water-level",
+    "iceLevel": "i18n:physics.explanation.particles.caption.ice-level",
+    "moreSpace": "i18n:physics.explanation.particles.caption.more-space",
+    "winterAir": "i18n:physics.explanation.particles.caption.winter-air",
+    "iceTop": "i18n:physics.explanation.particles.caption.ice-top",
+    "bottom4": "i18n:physics.explanation.particles.caption.bottom4"
+  }
+}
