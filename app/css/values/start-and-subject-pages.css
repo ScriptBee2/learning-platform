@@ -288,10 +288,12 @@
   --choice-text-gap-right: var(--pad-card);
   --choice-text-gap-bottom: var(--pad-card);
 }
-.choice__text:has(+ .badge) { --choice-text-gap-bottom: 0px; }
-/* badge (drafts): Text → Badge gap-text-text; PC steht mittig, last child carries the card padding below */
-.choice--card .badge {
+.choice__text:has(+ .choice__badges) { --choice-text-gap-bottom: 0px; }
+/* badges (teacher only: class level, draft): Text → Badges gap-text-text, Badge → Badge gap-beside; PC steht mittig,
+   last child carries the card padding below */
+.choice__badges {
   --badge-self-horizontal: center;
+  --choice-badges-gap: var(--gap-beside);
   --choice-badge-gap: var(--gap-text-text);
   --choice-badge-gap-left: var(--pad-card);
   --choice-badge-gap-right: var(--pad-card);
@@ -427,7 +429,7 @@
     --choice-text-gap-right: 0px;
     --choice-text-gap-bottom: 0px;
   }
-  .choice--card .badge {
+  .choice__badges {
     --badge-self-horizontal: start;
     --choice-badge-gap-left: var(--gap-line-left);
     --choice-badge-gap-right: 0px;

@@ -3,6 +3,7 @@
 import { cloneTemplate, inlineSvg } from "../core/dom.js";
 import { subjectLink, topicLink } from "../core/navigation.js";
 import { resolveTexts } from "../core/i18n.js";
+import { isTeacher } from "../core/profile.js";
 
 // tilt in turn (degrees)
 const TILT = [-1.5, 0.8, -0.5, 1.2, -1, 0.6];
@@ -26,7 +27,8 @@ export function postitStack(subject, index, session) {
   return stack;
 }
 
-// subject page: one index card per module, in the colour of the subject; drafts with a badge (teacher only)
+// subject page: one index card per module, in the colour of the subject; for the teacher only: badges with the
+// class level (level.<level>) and, for drafts, "draft"
 export function indexCard(entry, subject, index, session) {
   const card = cloneTemplate("index-card").firstElementChild;
   card.classList.add(accentClass(subject.accent));
@@ -34,9 +36,13 @@ export function indexCard(entry, subject, index, session) {
   card.href = topicLink(entry, session);
   card.querySelector(".choice__title").textContent = resolveTexts(entry.title, session.t);
   card.querySelector(".choice__text").textContent = resolveTexts(entry.text, session.t);
-  const badge = card.querySelector(".badge");
-  if (entry.draft) badge.textContent = session.t("card.draft");
-  else badge.remove();
+  const badges = card.querySelector(".choice__badges");
+  if (isTeacher(session.profile)) {
+    badges.querySelector(".badge--level").textContent = session.t(`level.${entry.level}`);
+    const draft = badges.querySelector(".badge--draft");
+    if (entry.draft) draft.textContent = session.t("card.draft");
+    else draft.remove();
+  } else badges.remove();
   setIcon(card.querySelector(".choice__icon"), entry.icon);
   return card;
 }

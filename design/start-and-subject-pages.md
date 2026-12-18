@@ -223,7 +223,9 @@ body.page.page--hub.page--subject           Spalte, mittig (Handy: Raster, `alig
       div.choice__icon                   PC: Bereich icon, steht mittig · Handy: Bereich head, steht mittig, senkrecht mittig (über dem Band)
       h2.choice__title                   PC: Bereich head, steht mittig, senkrecht mittig (über dem Band) · Handy: Bereich title
       p.choice__text                     Bereich text
-      span.badge                         nur Entwürfe · Bereich badge · PC: steht mittig
+      span.choice__badges                nur Lehrer-Profil · Bereich badge · eine Zeile Badges, Badge → Badge `gap-beside` · PC: steht mittig
+        span.badge.badge--level          Klasse des Moduls (`level.<level>`: „Klasse 5“, „Klasse 6“, „Sek II“)
+        span.badge.badge--draft          nur Entwürfe („Entwurf“)
 ```
 Titel, Text und Badge tragen den Rand Karte zur Kartenkante (als `margin`); Band und Linie liegen an der Kante. Das Icon steht am PC mit Rand Karte nur oben (Icon → Text: `gap-below`), am Handy im Band nur mittig (ohne Rand). Am Handy trägt die Karte selbst den Rand Karte oben, rechts und unten (Schema `choice-card-inner`, links 0), Titel, Text und Badge haben dort keinen `margin` außer links `gap-line-left` (Schema `choice-title-gap-left` usw.).
 
@@ -256,7 +258,7 @@ Titel, Text und Badge tragen den Rand Karte zur Kartenkante (als `margin`); Band
 | `.choice__text` | `--text-size` | font-size | `--fs-sm` | wie PC |
 | `.choice__text` | `--text-row` | line-height | 1.4 | 1.35 |
 
-Badge `.badge` „Entwurf“ (nur Lehrer-Profil). Holzschild „zurück“: fertiger Baustein.
+Badges `.badge` nur im Lehrer-Profil: Klasse des Moduls und bei Entwürfen „Entwurf“. Schüler sehen keine Badges. Holzschild „zurück“: fertiger Baustein.
 
 ## Lage außerhalb des Flusses
 
@@ -290,10 +292,11 @@ Badge `.badge` „Entwurf“ (nur Lehrer-Profil). Holzschild „zurück“: fert
 | `.choice__text` | `--choice-text-gap-left` | margin-left | `pad-card` | `gap-line-left` |
 | `.choice__text` | `--choice-text-gap-right` | margin-right | `pad-card` | 0 |
 | `.choice__text` | `--choice-text-gap-bottom` | margin-bottom (als letztes Kind; vor dem Badge 0) | `pad-card` | 0 |
-| `.choice--card .badge` | `--choice-badge-gap` | margin-top | `gap-text-text` | wie PC |
-| `.choice--card .badge` | `--choice-badge-gap-left` | margin-left | `pad-card` | `gap-line-left` |
-| `.choice--card .badge` | `--choice-badge-gap-right` | margin-right | `pad-card` | 0 |
-| `.choice--card .badge` | `--choice-badge-gap-bottom` | margin-bottom | `pad-card` | 0 |
+| `.choice__badges` | `--choice-badges-gap` | gap (Badge → Badge) | `gap-beside` | wie PC |
+| `.choice__badges` | `--choice-badge-gap` | margin-top | `gap-text-text` | wie PC |
+| `.choice__badges` | `--choice-badge-gap-left` | margin-left | `pad-card` | `gap-line-left` |
+| `.choice__badges` | `--choice-badge-gap-right` | margin-right | `pad-card` | 0 |
+| `.choice__badges` | `--choice-badge-gap-bottom` | margin-bottom | `pad-card` | 0 |
 | `.page--subject` | `--page-subject-gutter` | gap (Zeile · Spalte) | 0 | 0 `gap-button` |
 | `.welcome` | `--welcome-gutter` | gap | `gap-welcome-columns` | 0 (am Handy tragen die Einzelabstände) |
 | `.sheet` | `--sheet-gap` | margin-top | 0 | `gap-welcome-columns` |

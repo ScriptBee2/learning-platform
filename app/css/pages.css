@@ -386,8 +386,11 @@
   line-height: var(--text-row);
 }
 
-.choice--card .badge {
+.choice__badges {
   grid-area: badge;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--choice-badges-gap);
   justify-self: var(--badge-self-horizontal);
   margin-top: var(--choice-badge-gap);
   margin-left: var(--choice-badge-gap-left);

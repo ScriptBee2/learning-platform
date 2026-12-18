@@ -80,7 +80,7 @@ Beschreibt: wie die App ihre Daten liest. Alle Pfade gelten relativ zu `app/`; a
 
 | Profil | sieht |
 |---|---|
-| `modules` enthält `"*"` (Lehrer) | jedes Modul, auch Entwürfe; die Karteikarte trägt das Badge `card.draft` |
+| `modules` enthält `"*"` (Lehrer) | jedes Modul, auch Entwürfe; die Karteikarte trägt das Badge der Klasse (`level.<level>` aus `level`) und bei Entwürfen `card.draft` |
 | sonst (Schüler) | nur Module aus `modules`, die kein Entwurf sind |
 
 Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sieht.
