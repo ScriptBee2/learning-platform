@@ -3,7 +3,7 @@
    Maße (Abstände, Schrift, Formen, Ebenen), Grundlayout und Bausteine, die auf allen Seiten oder in
    mehreren Engines vorkommen. Farben: theme.css (vorher geladen). Was nur ein Teil braucht, steht in seiner Datei:
    seiten.css (Start- und Fachseiten), lernfenster.css (Quiz/Übungen), css/engine/<engine>.css, spiele/<id>/.
-   Regeln und Beispiele: siehe DESIGN.md
+   Regeln und Beispiele: siehe DESIGN.md (Kern) und design/ (Bausteine)
    Seiten-CSS (z. B. periodensystem.css) enthält NUR seitenspezifische Teile.
    ===================================================================== */
 
@@ -71,6 +71,7 @@
   /* Layout */
   --page-pad:  var(--sp-4);
   --sidebar-w: 260px;
+  --schilder-breite: 128px;   /* Zurück- und Haus-Schild nebeneinander (längste Sprache: „zurück“), für den Kopf am schmalen PC */
   --content-max: 1100px;
   --text-measure: 460px;   /* lesbare Zeilenlänge für Erklärtexte (Schirme in Spielen) */
 
@@ -584,6 +585,10 @@ strong { color: var(--text-strong); font-weight: 700; }
   /* Seitenleiste schiebt sich über den Inhalt statt Platz zu reservieren */
   .page--with-sidebar,
   .page--with-sidebar:has(.sidebar--collapsed) { padding-right: var(--page-pad); }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  /* Schmaler PC: der Titel rückt neben die festen Schilder (beidseitig, damit er mittig bleibt) */
+  .page--thema .topbar { padding-inline: calc(var(--schilder-breite) + var(--sp-3)); }
 }
 @media (max-width: 600px) {
   /* Übersichtsseiten: oben beginnen; unten Platz, damit das Maskottchen (unten rechts) nichts verdeckt */

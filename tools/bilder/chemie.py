@@ -2,7 +2,7 @@
 # kommen aus i18n/<sprache>.json (chemie.bild.wort.*), Zeichen bekommen chemie.bild.<bild>.<n>.
 # Aufruf: python3 tools/bilder/chemie.py
 #
-# Regeln (DESIGN.md, „Kurze Rückseite“):
+# Regeln (design/karten.md, „Rückseite der Lochkarte“):
 #   - Schrift der Seite („Lern Sans“); das Bild steht direkt in der Seite (js/core/bilder.js).
 #   - Symbole (Elementzeichen, Ladungen) sitzen nach ihrer echten Tinte mittig in Kreisen bzw. am Punkt.
 #   - Elektronenpunkte um ein Lewis-Symbol: immer PUNKT_ABSTAND zwischen Buchstabenrand und Punkt, auf allen Seiten.

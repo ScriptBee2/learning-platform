@@ -26,7 +26,7 @@ Live: https://scriptbee2.github.io/learning-platform/?&lt;student-id&gt;
 - Content lives as language-neutral JSON in `data/content/<subject>/<level>/<topic>/<type>.json`. **Every text of the site** (interface, content, explanations, picture labels) lives once per language in `i18n/de.json` and `i18n/en.json`; data files and SVGs only hold keys like `"i18n:mathe.grundlagen.lochkarte.punkt-vor-strich.merksatz"`.
 - `html/page.html` renders hubs and topics from the catalog with small engine modules in `js/engine/`. The two chemistry pages are bespoke and sit behind the same profile check.
 
-Details: [`docs/architektur.md`](docs/architektur.md). Design and writing rules: [`DESIGN.md`](DESIGN.md).
+Details: [`docs/architektur.md`](docs/architektur.md). Design and writing rules: [`DESIGN.md`](DESIGN.md) (core, read first) and one file per building block in [`design/`](design/).
 
 > Profiles are public (public repo on GitHub Pages). The student ID personalises the view, it is not access control. Never put names or grades into a profile.
 

@@ -1,6 +1,6 @@
 # Architektur Lernportal
 
-Wie Katalog, Profile, Inhalte und Engines zusammenspielen. Aussehen und Schreibregeln: `DESIGN.md`.
+Wie Katalog, Profile, Inhalte und Engines zusammenspielen. Aussehen und Schreibregeln: `DESIGN.md` (Kern, immer zuerst) und `design/` (eine Datei je Baustein).
 
 ## Aufruf und Navigation
 
@@ -139,14 +139,14 @@ Engines: `regelkarten`, `lernkarten`, `uebungen`, `quiz`, `spiele`, `tipps`; daz
 
 ## Sprachen
 
-**Alle Texte stehen zentral in `i18n/de.json` und `i18n/en.json`**, je Sprache genau eine Datei mit flachen Schlüsseln. Daten, Bilder und HTML enthalten keine Wörter, nur Schlüssel. Die Regeln für Schlüssel und Formeln stehen in DESIGN.md, Abschnitt 10a.
+**Alle Texte stehen zentral in `i18n/de.json` und `i18n/en.json`**, je Sprache genau eine Datei mit flachen Schlüsseln. Daten, Bilder und HTML enthalten keine Wörter, nur Schlüssel. Die Regeln für Schlüssel und Formeln stehen in DESIGN.md, Abschnitt 13.
 
 - **Laden:** `js/core/i18n.js`. `loadTranslator(lang)` lädt `i18n/<lang>.json` (mit `de` als Ersatz) und liefert `t("schlüssel", { platzhalter })`; `t.roh(key)` liefert den Text ohne Platzhalter einzusetzen (für TeX wie `\frac{a}{b}`). `resolveTexts(wert, t)` ersetzt jedes `"i18n:<schlüssel>"` in einem JSON-Wert, `loadResolved(pfad, lang)` lädt und ersetzt in einem Schritt (Inhalte, Erklärungen, Elementnamen, Start-Tipps).
 - **Sprachwahl:** `?lang=` in der URL, sonst `sprache` im Profil, sonst `standardSprache`.
 - **Fehlende Übersetzung:** fehlt ein Inhaltsschlüssel in `en.json`, kommt der deutsche Text. Ist ein Modul gar nicht übersetzt (`sprachen` des Moduls), kommen seine Inhalte in der ersten Sprache des Moduls, die Oberfläche bleibt in der gewählten Sprache.
 - **Neue Sprache:** in `catalog.sprachen` eintragen, `i18n/<sprache>.json` als Kopie von `de.json` anlegen und übersetzen, Formel-Schreibweise in `mathe.formel.*` setzen, die Sprache in `sprachen` der übersetzten Module ergänzen. Andere Dateien braucht es nicht.
 - **HTML (eigene Seiten, Vorlagen, Spiele):** sichtbare Texte tragen einen Schlüssel (`data-i18n`, `data-i18n-html` für Text mit Markup, `data-i18n-attr="aria-label:key;title:key"`), `translateDom` aus `js/core/dom.js` setzt sie. JS-Texte laufen über `texts(key, params)`; die Texte einer eigenen Seite stehen unter `<fach>.<thema>.text.…`, `texte.json` des Moduls verweist darauf.
-- **Erklärungen:** `data/explain/<id>.json` (`{ title, short, subtitle, scenes: [{ title, text }], labels }`) verweist auf `<fach>.erklaerung.<id>.…`. Im Code nur `D.t("key", params)`. Optional liefert `prepare(lang)` zusätzliche Daten in den Werkzeugkasten (Chemie: Elementnamen). Eine Datei pro Erklärung (`js/explain/<id>.js`), mit Handy-Fassung im Hochformat (`handy: { viewBox, scenes }`, Szenen aus einem Maßblatt je Bühne, siehe DESIGN.md); gemeinsame Zeichenteile eines Fachs im Werkzeugkasten `js/<fach>/zeichnen.js` (Chemie: Atome; Physik: Lampe, Strahlen, Schatten). Der Werkzeugkasten enthält keinen Text, Beschriftungen übergibt die Erklärung mit `D.t`.
+- **Erklärungen:** `data/explain/<id>.json` (`{ title, short, subtitle, scenes: [{ title, text }], labels }`) verweist auf `<fach>.erklaerung.<id>.…`. Im Code nur `D.t("key", params)`. Optional liefert `prepare(lang)` zusätzliche Daten in den Werkzeugkasten (Chemie: Elementnamen). Eine Datei pro Erklärung (`js/explain/<id>.js`), mit Handy-Fassung im Hochformat (`handy: { viewBox, scenes }`, Szenen aus einem Maßblatt je Bühne, siehe `design/player.md`); gemeinsame Zeichenteile eines Fachs im Werkzeugkasten `js/<fach>/zeichnen.js` (Chemie: Atome; Physik: Lampe, Strahlen, Schatten). Der Werkzeugkasten enthält keinen Text, Beschriftungen übergibt die Erklärung mit `D.t`.
 - **Bilder** (`assets/bilder/<fach>/*.svg`): jedes Bild gibt es nur einmal. `js/core/bilder.js` lädt es per `fetch` und setzt es als echtes `<svg>` in die Seite (kein `<img>`), dann füllt `translateDom` die Texte in der Sprache des Inhalts. Jeder `<text>` ist leer und trägt `data-i18n="<fach>.bild.<bild>.<n>"` (oder `<fach>.bild.wort.<name>` für ein Wort, das der Bild-Werkzeugkasten aus `i18n/` holt). IDs im SVG bekommen beim Einsetzen einen Vorsatz, damit sich zwei Bilder auf einer Seite nicht stören. `tools/bilder/zeichnen.py` schreibt SVG und Bildtexte selbst.
 - **Elementnamen:** `data/chemie/elemente.json` (Schlüssel `chemie.element.<Symbol>`, `chemie.stoffgruppe.<k>`), geladen über `loadElementNames(lang)` aus `js/chemie/elements.js`.
 - **Formeln** gelten für alle Sprachen. `createMath(t)` aus `js/core/math.js` setzt die Schreibweise je Sprache über Makros aus `i18n/`: `\komma` (`mathe.formel.komma`), `\div` (`mathe.formel.geteilt`), `\kgV`/`\ggT` (`mathe.formel.kgv`/`ggt`). Ein Wort in einer Formel steht als `\htmlData{i18n=<schlüssel>}{}`; `math.js` setzt das Wort vor dem Zeichnen ein (als `\text{…}`, KaTeX mit `trust` nur für `\htmlData`).
