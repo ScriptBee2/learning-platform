@@ -8,7 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { afterEach, after } from "node:test";
 import { startStaticServer, REPO_ROOT } from "./static-server.js";
-import { launchBrowser, WAIT_MS } from "./browser.js";
+import { launchBrowser, WAIT_MS, deadline } from "./browser.js";
 import * as clock from "./clock.js";
 
 export { REPO_ROOT, WAIT_MS };
@@ -73,8 +73,11 @@ export async function settled(page) {
     if (Date.now() > end) throw new Error(`requests still open: ${[...page.inflight.values()].join(", ")}`);
     await new Promise(resolve => setTimeout(resolve, 50));
   }
-  await page.evaluate(page.clockInstalled ? "document.fonts.ready.then(() => true)"
-    : "document.fonts.ready.then(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => r(true)))))");
+  // With the clock stopped, nothing that waits for time ends by itself (not even fonts.ready): there the network is
+  // all that is waited for. And no wait in the page may hang the test, so it has a deadline too.
+  if (page.clockInstalled) return;
+  await deadline(page.evaluate("document.fonts.ready.then(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(() => r(true)))))"),
+    WAIT_MS, () => "fonts or frames did not finish");
 }
 
 // Profiles come from app/tests/fixtures/profiles; further replacements (files, folders) as in static-server
