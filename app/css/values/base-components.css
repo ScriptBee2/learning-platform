@@ -192,6 +192,7 @@
   --tip-font: var(--text-strong);
   --tip-opacity: 0;
   --tip-visibility: hidden;
+  --tip-pointer: none;
   --tip-left: 0;
   --tip-right: auto;
   --tip-top: auto;
@@ -211,6 +212,8 @@
   --tip-opacity: 1;
   --tip-visibility: visible;
 }
+/* a tapped-open bubble takes taps itself, so a tap into it leaves it open (js/core/tooltip.js) */
+.tip.is-open .tip__bubble { --tip-pointer: auto; }
 .tip--end .tip__bubble {
   --tip-left: auto;
   --tip-right: 0;

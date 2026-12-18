@@ -492,7 +492,7 @@ strong { color: var(--text-strong); }
   letter-spacing: normal;
   opacity: var(--tip-opacity);
   visibility: var(--tip-visibility);
-  pointer-events: none;
+  pointer-events: var(--tip-pointer);
 }
 .tip__tail {
   position: absolute;

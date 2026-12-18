@@ -58,7 +58,9 @@ const CHECK = `(device, controlSelectors) => {
   const dialogs = [...document.querySelectorAll("[role=dialog], [role=alertdialog]")].filter(d => d.checkVisibility());
   const layer = dialogs.length ? [dialogs.at(-1), ...document.querySelectorAll("nav.bottombar")] : [document.body];
   const controls = layer.flatMap(root => [...root.querySelectorAll("button, a[href], [role=button], [role=link]")])
-    .filter(el => shown(el) && !el.disabled);
+    // a control that takes clicks only on its painted shape (pointer-events: none on itself, e.g. the mascot figure
+    // of lib/) cannot be judged by points spread over its box: left out
+    .filter(el => shown(el) && !el.disabled && getComputedStyle(el).pointerEvents !== "none");
   // a control may lie partly under another on purpose (cards stacked in a box show only their tab): it is covered
   // when none of 15 points spread over it reaches it
   for (const el of controls) {

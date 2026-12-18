@@ -290,7 +290,7 @@ div.overlay
     button.close                         liegt über (oben rechts)
     header.element-sheet__head           Zeile
       div.element-card[data-category]    Raster (2 Spalten 1fr 1fr; Zeilen auto 1fr auto), Höhe aus dem Inhalt, feste Größe
-        span.element-card__number.tip.tip--bottom   Spalte 1, Zeile 1 (tabindex 0, data-tip detail.number.tip)
+        span.element-card__number.tip.tip--bottom   Spalte 1, Zeile 1, oben, nur so hoch wie die Zahl (tabindex 0, data-tip detail.number.tip)
         span.element-card__mass.tip.tip--bottom.tip--end   Spalte 2, Zeile 1; Text rechts
         span.element-card__en.tip.tip--bottom       Spalte 1, Zeile 1 unter der Nummer
         span.element-card__symbol        Spalten 1–2, Zeile 2; steht mittig, senkrecht mittig

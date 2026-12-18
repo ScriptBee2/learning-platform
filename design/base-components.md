@@ -258,8 +258,10 @@ span.tip[data-tip]                       (Begriff)
 | `.tip__tail` | `--tip-tail-fill` | background | `--paper` | wie PC |
 | `.tip__bubble` | `--tip-opacity` | opacity | 0 | wie PC |
 | `.tip__bubble` | `--tip-visibility` | visibility | hidden | wie PC |
+| `.tip__bubble` | `--tip-pointer` | pointer-events | none | wie PC |
 | `.tip:is(:hover, :focus-visible, .is-open) .tip__bubble` | `--tip-opacity` | | 1 | wie PC |
 | `.tip:is(:hover, :focus-visible, .is-open) .tip__bubble` | `--tip-visibility` | | visible | wie PC |
+| `.tip.is-open .tip__bubble` | `--tip-pointer` | | auto | wie PC |
 | `.tip__bubble` | `--tip-font` | color | `--text-strong` | wie PC |
 | `.tip__bubble` | `--tip-left` | left | 0 | wie PC |
 | `.tip__bubble` | `--tip-right` | right | auto | wie PC |
@@ -277,7 +279,7 @@ span.tip[data-tip]                       (Begriff)
 | `.tip` | `--tip-pointer` | cursor (der Begriff sieht sonst aus wie der Text um ihn) | help | wie PC |
 | `.prose` | `--prose-row` | line-height (jede Klasse, die `--prose-row` setzt, liest sie selbst als `line-height`) | `--lh-relaxed` | wie PC |
 
-**Verhalten:** `.tip` öffnet bei :hover, Fokus oder Antippen (`.is-open`, `connectTips` in `js/core/tooltip.js`); nochmal Antippen schließt. `.eyebrow` in `--accent-text` an `.rule-card__label`, `.exercise-type`, `.expl-card__step`. `<strong>`: `--text-strong` ohne Farbe. `<b>` färbt nur, wo eine Tabelle es nennt.
+**Verhalten:** `.tip` öffnet bei :hover, Fokus oder Antippen (`.is-open`, `connectTips` in `js/core/tooltip.js`); nochmal Antippen schließt. Ein Tipp in die offene Blase lässt sie offen: Nur die angetippte Blase (`.is-open`) nimmt Klicks an, bei Hover und Fokus gehen sie hindurch. `.eyebrow` in `--accent-text` an `.rule-card__label`, `.exercise-type`, `.expl-card__step`. `<strong>`: `--text-strong` ohne Farbe. `<b>` färbt nur, wo eine Tabelle es nennt.
 
 **Icons:** Strich-Icons als SVG, Strich 1.6, `currentColor`. Eigene Zeichen: Play-Dreieck in `.sbs-dot` gefüllt, `viewBox 0 0 24 24`, Pfad `M6 3.5v17l15-8.5z`, `fill: currentColor`; Pfeil `svg.rule-section__arrow` `viewBox 0 0 24 24`, Pfad `M6 9l6 6 6-6`, Strich 2.2, runde Enden; Masken immer `mask: <Symbol> center / contain no-repeat`. Griff der Seitenleiste: `span.sidebar__grip-ico` als Maske (Variable `--grip-symbol` an `:root`), `viewBox 0 0 24 24`, Pfad `M4 12h10M10 7l5 5-5 5M19 5v14` (Pfeil an Kante →|), Strich 1.8, runde Enden; zugeklappt um 180° gedreht. Panels und Leiste aus `ICONS` in `js/core/icons.js`, Fächer und Module aus dem Katalog.
 

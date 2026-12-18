@@ -214,6 +214,7 @@
 .element-card__number {
   grid-column: 1;
   grid-row: 1;
+  align-self: start;
   font-size: var(--element-card-number-size);
   font-weight: var(--weight-bold);
 }
