@@ -43,7 +43,7 @@ async function image(D, M, name) {
 }
 
 // The description of a fraction explanation. Each scene gets R: lines(rows, { long, keep }), image(name), cheer()
-export function fractionExplanation(sceneList, viewBoxes) {
+export function fractionExplanation(sceneList) {
   const run = M => sceneList.map(scene => ({
     run: D => scene({
       lines: (rows, options) => lines(D, M, rows, options),
@@ -51,5 +51,5 @@ export function fractionExplanation(sceneList, viewBoxes) {
       cheer: () => D.cheer()
     })
   }));
-  return { accent: "green", viewBoxes, scenes: run(PC), phone: { viewBox: PHONE.viewBox, scenes: run(PHONE) } };
+  return { accent: "green", scenes: run(PC), phone: { viewBox: PHONE.viewBox, scenes: run(PHONE) } };
 }

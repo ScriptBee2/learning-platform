@@ -36,7 +36,7 @@ function rows(tex) {
   return tex.split(/\\;\s*\\Rightarrow\s*\\;|\\Rightarrow/).map((part, i) => (i === 0 ? part : `\\Rightarrow ${part}`).trim()).filter(Boolean);
 }
 // the rows of every step of a solution; before: the last row of the step before, if it differs from the first own row
-function solutionRows(solution) {
+export function solutionRows(solution) {
   let previous = null;
   return solution.map(step => {
     const own = rows(step.tex ?? "");
@@ -45,7 +45,7 @@ function solutionRows(solution) {
     return { before, rows: own };
   });
 }
-function splitTerms(row) {
+export function splitTerms(row) {
   const parts = [];
   let depth = 0;
   let current = "";
@@ -62,6 +62,36 @@ function splitTerms(row) {
   }
   if (current.trim()) parts.push(current.trim());
   return parts;
+}
+
+// a fixed break \\ in a row of the solution stage (design/data.md, „Probetest“)
+export const BREAK = /\s*\\\\\s*/;
+const tall = term => `\\displaystyle ${term}`;
+// a row coloured as a whole (\st{red}{a = b} or \textcolor{#…}{a = b}) → each side coloured on its own
+// (\st{red}{a} = \st{red}{b}), so its „=“ stands in the column of the others; any other row stays as it is
+const WHOLE_COLOUR = /^\\(st|textcolor)\{([^{}]*)\}\{/;
+function unwrapColour(row) {
+  const text = row.trim();
+  const head = text.match(WHOLE_COLOUR);
+  if (!head) return row;
+  let depth = 1;
+  let end = head[0].length;
+  for (; end < text.length && depth; end++) {
+    if (text[end] === "{") depth++;
+    if (text[end] === "}") depth--;
+  }
+  if (end !== text.length) return row;   // the colour does not hold the whole row
+  const terms = splitTerms(text.slice(head[0].length, -1));
+  if (terms.length < 2) return row;
+  const wrap = term => `\\${head[1]}{${head[2]}}{${term}}`;
+  return [wrap(terms[0]), ...terms.slice(1).map(term => `= ${wrap(term.replace(/^=\s*/, ""))}`)].join(" ");
+}
+// one row of the solution stage (design/player.md, „Lösungsweg-Bühne“): [left, "=", right], cut at its first „=“ on
+// the top level, both sides \displaystyle; a fixed break \\ is read as a space
+export function solutionLine(row) {
+  const [first, ...rest] = splitTerms(unwrapColour(row).split(BREAK).join(" "));
+  if (!rest.length) return ["", "", tall(first ?? "")];
+  return [tall(first), "=", tall(rest.join(" ").replace(/^=\s*/, ""))];
 }
 // the task: questionHtml as it is (text tasks, no KaTeX), otherwise the formula of question
 // (design/exercise.md, „Text-Aufgaben (Sprachen)“)

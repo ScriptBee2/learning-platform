@@ -1,7 +1,7 @@
 /* Values from design/player.md. The player switches by its own limits, not at 600 px. */
 .expl-dialog {
   --mark: var(--draw-mark);
-  --dialog-height: auto;
+  --dialog-height: 540px;
   --expl-flex: 1 1 auto;
   --expl-steps-flex: 1 1 auto;
 }
@@ -1027,6 +1027,26 @@
 }
 .expl-lines .katex {
   --katex-size: 1em;
+}
+.expl-lines--solution {
+  --expl-lines-solution-gap: var(--sp-3);
+}
+.expl-lines__top {
+  --expl-lines-top-color: var(--expl-lines-faded);
+  --expl-lines-op-gap: var(--sp-4);
+}
+.expl-lines__top--first {
+  --expl-lines-top-color: var(--expl-lines-dark);
+}
+.expl-lines__rule {
+  --expl-lines-rule-border: 2px dashed var(--border-strong);
+  --expl-lines-rule-width: 70%;
+}
+.expl-lines__final {
+  --expl-lines-final-fill: color-mix(in srgb, var(--success) 10%, transparent);
+  --expl-lines-final-border: 2px solid var(--success);
+  --expl-lines-final-radius: var(--r-md);
+  --expl-lines-final-pad: var(--sp-2) var(--sp-4);
 }
 .expl-stage--tall .expl-lines {
   --expl-lines-size: 23px;

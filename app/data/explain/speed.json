@@ -4,27 +4,39 @@
   "scenes": [
     {
       "title": "i18n:physics.explanation.speed.scene-1.heading",
-      "text": "i18n:physics.explanation.speed.scene-1.text"
+      "text": "i18n:physics.explanation.speed.scene-1.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.speed.scene-2.heading",
-      "text": "i18n:physics.explanation.speed.scene-2.text"
+      "text": "i18n:physics.explanation.speed.scene-2.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.speed.scene-3.heading",
-      "text": "i18n:physics.explanation.speed.scene-3.text"
+      "text": "i18n:physics.explanation.speed.scene-3.text",
+      "viewBox": "24 23 552 313",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.speed.scene-4.heading",
-      "text": "i18n:physics.explanation.speed.scene-4.text"
+      "text": "i18n:physics.explanation.speed.scene-4.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.speed.scene-5.heading",
-      "text": "i18n:physics.explanation.speed.scene-5.text"
+      "text": "i18n:physics.explanation.speed.scene-5.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.speed.scene-6.heading",
-      "text": "i18n:physics.explanation.speed.scene-6.text"
+      "text": "i18n:physics.explanation.speed.scene-6.text",
+      "viewBox": "24 20 552 313",
+      "phoneViewBox": "3 9 252 261"
     }
   ],
   "labels": {

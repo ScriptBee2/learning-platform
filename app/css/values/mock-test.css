@@ -1,0 +1,107 @@
+/* Values from design/mock-test.md: mock test sheet, start box, picker and list of tests. */
+.mock-test {
+  --mock-test-width: 760px;
+  --mock-test-gutter: var(--gap-text-text);
+  --mock-test-picker-display: none;
+}
+.mock-test__sheet {
+  --sheet-overhang: visible;
+  --sheet-fill: var(--paper);
+  --sheet-shadow: var(--shadow-md);
+  --sheet-radius: var(--r-sm);
+}
+.mock-test__sheet .paper__content {
+  --mock-test-content-gap: var(--gap-section);
+  --mock-test-blur: none;
+}
+.mock-test__head {
+  --mock-test-head-gap: var(--gap-box);
+  --mock-test-head-line: 1.5px solid var(--sidebar-edge);
+  --mock-test-head-inner: var(--gap-title-content) 0;
+  --mock-test-head-fill: var(--paper);
+}
+.mock-test__title { --mock-test-title: var(--fs-xl); }
+.mock-test__meta {
+  --mock-test-meta-gap: var(--gap-below);
+  --mock-test-meta-size: var(--fs-sm);
+  --mock-test-meta-color: var(--text-muted);
+}
+.mock-test__clock {
+  --mock-test-clock-size: var(--fs-2xl);
+  --mock-test-clock-color: var(--text-strong);
+}
+.mock-test__clock.is-over { --mock-test-clock-color: var(--danger-text); }
+.mock-test__stop { --mock-test-stop-gap: var(--gap-small-card); }
+.mock-test__lead {
+  --mock-test-lead-size: var(--fs-sm);
+  --mock-test-lead-color: var(--text-muted);
+}
+.mock-test__task { --mock-test-task-gap: var(--gap-title-content); }
+.mock-test__parts {
+  --mock-test-parts-columns: repeat(2, 1fr);
+  --mock-test-parts-gap: var(--gap-box);
+}
+.mock-test__part {
+  --mock-test-part-border: 1.5px dashed var(--sidebar-edge);
+  --mock-test-part-radius: var(--r-sm);
+  --mock-test-part-inner: var(--pad-box);
+  --mock-test-part-gap: var(--gap-section);
+}
+.mock-test__question { --mock-test-question-size: var(--fs-lg); }
+.mock-test__actions { --mock-test-actions-gap: var(--gap-button); }
+.mock-test__actions .exercise-link {
+  --link-size: var(--fs-sm);
+  --link-weight: var(--weight-choice);
+  --link-font: var(--text-muted);
+  --link-font-hover: var(--text-strong);
+}
+.mock-test__tip {
+  --mock-test-tip-size: var(--fs-sm);
+  --mock-test-tip-color: var(--text-muted);
+}
+.mock-test__result {
+  --mock-test-result-fill: color-mix(in srgb, var(--accent) 10%, var(--paper));
+  --mock-test-result-radius: var(--r-sm);
+  --mock-test-result-inner: var(--pad-explain-line) var(--pad-explain-line-left);
+  --mock-test-result-gap: var(--gap-eyebrow);
+}
+.mock-test[data-state="waiting"] .mock-test__sheet .paper__content { --mock-test-blur: blur(6px); }
+.mock-test__start {
+  --mock-test-start-top: var(--sp-16);
+  --mock-test-start-side: var(--pad-card);
+}
+.mock-test__start-box {
+  --mock-test-start-width: 360px;
+  --mock-test-start-fill: var(--paper);
+  --mock-test-start-shadow: var(--shadow-md);
+  --mock-test-start-radius: var(--r-lg);
+  --mock-test-start-inner: var(--pad-dialog);
+  --mock-test-start-gap: var(--gap-text-text);
+}
+.mock-test__start-title { --mock-test-start-title: var(--fs-xl); }
+.mock-test__start-summary { --mock-test-start-summary-color: var(--text-muted); }
+.mock-test__list { --mock-test-list-gap: var(--gap-small-card); }
+.mock-test__picker-list {
+  --mock-test-picker-list-gap: var(--gap-small-card);
+  --mock-test-picker-list-inner: var(--pad-explain-line);
+  --mock-test-picker-list-fill: var(--paper);
+  --mock-test-picker-list-shadow: var(--shadow-md);
+  --mock-test-picker-list-radius: var(--r-md);
+  --mock-test-picker-list-layer: var(--z-float);
+}
+.level-card[aria-pressed="true"] {
+  --choice-fill: color-mix(in srgb, var(--accent) 18%, var(--surface));
+  --choice-border-color: var(--accent);
+}
+
+@media (max-width: 600px) {
+  .mock-test {
+    --mock-test-width: none;
+    --mock-test-picker-display: flex;
+  }
+  .mock-test__title { --mock-test-title: var(--fs-lg); }
+  .mock-test__clock { --mock-test-clock-size: var(--fs-xl); }
+  .mock-test__parts { --mock-test-parts-columns: 1fr; }
+  .mock-test__start { --mock-test-start-top: var(--sp-12); }
+  .mock-test__start-box { --mock-test-start-inner: var(--pad-sheet); }
+}

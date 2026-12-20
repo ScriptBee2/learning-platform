@@ -4,31 +4,45 @@
   "scenes": [
     {
       "title": "i18n:chemistry.explanation.lewis.scene-1.heading",
-      "text": "i18n:chemistry.explanation.lewis.scene-1.text"
+      "text": "i18n:chemistry.explanation.lewis.scene-1.text",
+      "viewBox": "1 0 597 339",
+      "phoneViewBox": "8 0 245 254"
     },
     {
       "title": "i18n:chemistry.explanation.lewis.scene-2.heading",
-      "text": "i18n:chemistry.explanation.lewis.scene-2.text"
+      "text": "i18n:chemistry.explanation.lewis.scene-2.text",
+      "viewBox": "53 31 494 280",
+      "phoneViewBox": "21 44 217 226"
     },
     {
       "title": "i18n:chemistry.explanation.lewis.scene-3.heading",
-      "text": "i18n:chemistry.explanation.lewis.scene-3.text"
+      "text": "i18n:chemistry.explanation.lewis.scene-3.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.lewis.scene-4.heading",
-      "text": "i18n:chemistry.explanation.lewis.scene-4.text"
+      "text": "i18n:chemistry.explanation.lewis.scene-4.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.lewis.scene-5.heading",
-      "text": "i18n:chemistry.explanation.lewis.scene-5.text"
+      "text": "i18n:chemistry.explanation.lewis.scene-5.text",
+      "viewBox": "46 53 506 287",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.lewis.scene-6.heading",
-      "text": "i18n:chemistry.explanation.lewis.scene-6.text"
+      "text": "i18n:chemistry.explanation.lewis.scene-6.text",
+      "viewBox": "4 5 591 335",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.lewis.scene-7.heading",
-      "text": "i18n:chemistry.explanation.lewis.scene-7.text"
+      "text": "i18n:chemistry.explanation.lewis.scene-7.text",
+      "viewBox": "68 76 464 263",
+      "phoneViewBox": "13 39 223 231"
     }
   ],
   "labels": {

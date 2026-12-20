@@ -42,10 +42,4 @@ export default fractionExplanation([
     ], { long: true });
     R.cheer();
   }
-], [
-  "109 2 382 312",
-  "113 17 375 307",
-  "99 6 401 328",
-  "99 6 401 328",
-  "99 6 401 328"
 ]);

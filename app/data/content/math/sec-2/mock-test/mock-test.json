@@ -1,0 +1,583 @@
+{
+  "tests": [
+    {
+      "id": "terms-and-equations",
+      "title": "i18n:math.mock-test.terms-and-equations.title",
+      "lead": "i18n:math.mock-test.terms-and-equations.lead",
+      "minutes": 45,
+      "tasks": [
+        {
+          "points": 10,
+          "prompt": "i18n:math.mock-test.terms-and-equations.task-1.prompt",
+          "parts": [
+            {
+              "label": "a",
+              "question": "1\\komma\\overline{7}\\,p^9k^3 - \\frac{8p^5k^2}{3} + pk",
+              "note": "i18n:math.mock-test.terms-and-equations.task-1.a.note",
+              "result": "pk\\left(\\frac{4}{3}p^4k - 1\\right)^2",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.a.solution-1.heading",
+                  "preview": true,
+                  "top": [
+                    "1\\komma\\overline{7}\\,\\st{blue}{p^9k^3}",
+                    "\\st{red}{-}",
+                    "\\dfrac{8p^5k^2}{3}",
+                    "+",
+                    "\\st{green}{pk}"
+                  ],
+                  "pattern": [
+                    "\\st{blue}{a^2}",
+                    "\\st{red}{-}",
+                    "2ab",
+                    "+",
+                    "\\st{green}{b^2}"
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-1.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-1.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-1.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.a.solution-2.heading",
+                  "top": "\\st{blue}{1\\komma\\overline{7}}\\,p^9k^3 - \\dfrac{8p^5k^2}{3} + pk",
+                  "lines": [
+                    "\\st{blue}{1\\komma\\overline{7}} = 1 + 0\\komma\\overline{7}",
+                    "\\st{green}{0\\komma\\overline{7}} = \\st{green}{\\dfrac{7}{9}}",
+                    "1 = \\st{red}{\\dfrac{9}{9}}"
+                  ],
+                  "result": "\\st{red}{\\dfrac{9}{9}} + \\st{green}{\\dfrac{7}{9}} = \\dfrac{16}{9}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-2.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-2.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.a.solution-3.heading",
+                  "top": "\\dfrac{16}{9}p^9k^3 - \\st{red}{\\dfrac{8p^5k^2}{3}} + pk",
+                  "lines": [
+                    "\\st{red}{\\dfrac{8p^5k^2}{3}} = \\dfrac{8}{3}\\st{red}{p^5k^2}"
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-3.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.a.solution-4.heading",
+                  "top": "\\dfrac{16}{9}\\st{red}{p^9k^3} - \\dfrac{8}{3}\\st{red}{p^5k^2} + \\st{red}{pk}",
+                  "lines": [
+                    "\\st{red}{p^9k^3} : pk = \\st{yellow}{p^8k^2}",
+                    "\\st{red}{p^5k^2} : pk = \\st{yellow}{p^4k}",
+                    "\\st{red}{pk} : pk = \\st{green}{1}"
+                  ],
+                  "result": "\\st{red}{pk}\\left(\\dfrac{16}{9}\\st{yellow}{p^8k^2} - \\dfrac{8}{3}\\st{yellow}{p^4k} + \\st{green}{1}\\right)",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-4.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-4.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-4.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.a.solution-5.heading",
+                  "top": "pk\\Big(\\st{blue}{\\dfrac{16}{9}p^8k^2} - \\dfrac{8}{3}p^4k + 1\\Big)",
+                  "lines": [
+                    "\\sqrt{\\dfrac{16}{9}} = \\st{yellow}{\\dfrac{4}{3}}",
+                    "\\sqrt{p^8k^2} = \\st{blue}{p^4k}"
+                  ],
+                  "result": "\\dfrac{16}{9}p^8k^2 = \\left(\\st{yellow}{\\tfrac{4}{3}}\\st{blue}{p^4k}\\right)^2",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-5.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-5.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.a.solution-6.heading",
+                  "top": "pk\\Big(\\big(\\tfrac{4}{3}p^4k\\big)^2 - \\dfrac{8}{3}p^4k + \\st{green}{1}\\Big)",
+                  "lines": [
+                    "\\sqrt{\\st{green}{1}} = \\st{green}{1}"
+                  ],
+                  "result": "pk\\Big(\\big(\\tfrac{4}{3}p^4k\\big)^2 - \\dfrac{8}{3}p^4k + \\st{green}{1}^2\\Big)",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-6.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.a.solution-7.heading",
+                  "top": "pk\\Big(\\st{blue}{\\big(\\tfrac{4}{3}p^4k\\big)}^2 \\st{red}{- \\dfrac{8}{3}p^4k} + \\st{green}{1}^2\\Big)",
+                  "lines": [
+                    "-2 \\cdot \\st{blue}{\\tfrac{4}{3}p^4k} \\cdot \\st{green}{1} = \\st{red}{-\\tfrac{8}{3}p^4k}"
+                  ],
+                  "final": "pk\\left(\\frac{4}{3}p^4k - 1\\right)^2",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-7.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-7.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-7.card-3",
+                    "i18n:math.mock-test.terms-and-equations.task-1.a.solution-7.card-4"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "question": "64x^{p+2} - 16x^{p+1} + x^p",
+              "note": "i18n:math.mock-test.terms-and-equations.task-1.b.note",
+              "result": "x^p(8x - 1)^2",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.b.solution-1.heading",
+                  "preview": true,
+                  "top": [
+                    "\\st{blue}{64}x^{p+2}",
+                    "-",
+                    "\\st{red}{16}x^{p+1}",
+                    "+",
+                    "\\st{green}{x^p}"
+                  ],
+                  "pattern": [
+                    "\\st{blue}{a^2}",
+                    "-",
+                    "\\st{red}{2ab}",
+                    "+",
+                    "\\st{green}{b^2}"
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-1.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-1.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-1.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.b.solution-2.heading",
+                  "top": "64\\st{purple}{x^{p+2}} - 16\\st{purple}{x^{p+1}} + \\st{purple}{x^p}",
+                  "lines": [
+                    "\\st{purple}{x^{p+2}} : x^p = \\st{yellow}{x^2}",
+                    "\\st{purple}{x^{p+1}} : x^p = \\st{yellow}{x}",
+                    "\\st{purple}{x^p} : x^p = \\st{green}{1}"
+                  ],
+                  "result": "\\st{purple}{x^p}\\left(64\\st{yellow}{x^2} - 16\\st{yellow}{x} + \\st{green}{1}\\right)",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-2.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-2.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.b.solution-3.heading",
+                  "top": "x^p\\left(\\st{blue}{64x^2} - 16x + 1\\right)",
+                  "lines": [
+                    "\\sqrt{64} = \\st{blue}{8}",
+                    "\\sqrt{x^2} = \\st{blue}{x}"
+                  ],
+                  "result": "x^p\\left((\\st{blue}{8x})^2 - 16x + 1\\right)",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-3.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.b.solution-4.heading",
+                  "top": "x^p\\left((8x)^2 - 16x + \\st{green}{1}\\right)",
+                  "lines": [
+                    "\\sqrt{\\st{green}{1}} = \\st{green}{1}"
+                  ],
+                  "result": "x^p\\left((8x)^2 - 16x + \\st{green}{1}^2\\right)",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-4.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-1.b.solution-5.heading",
+                  "top": "x^p\\left(\\st{blue}{(8x)}^2 \\st{red}{- 16x} + \\st{green}{1}^2\\right)",
+                  "lines": [
+                    "2 \\cdot \\st{blue}{8x} \\cdot \\st{green}{1} = \\st{red}{16x}"
+                  ],
+                  "final": "x^p(8x - 1)^2",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-5.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-5.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-5.card-3",
+                    "i18n:math.mock-test.terms-and-equations.task-1.b.solution-5.card-4"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "points": 10,
+          "prompt": "i18n:math.mock-test.terms-and-equations.task-2.prompt",
+          "parts": [
+            {
+              "label": "a",
+              "question": "\\sqrt{7\\komma\\overline{1} \\cdot b^{21} \\cdot k^9}",
+              "note": "i18n:math.mock-test.terms-and-equations.task-2.a.note",
+              "result": "\\frac{8}{3}b^{10}k^4\\sqrt{bk}",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.a.solution-1.heading",
+                  "preview": true,
+                  "top": [
+                    "\\sqrt{\\st{blue}{7\\komma\\overline{1}} \\cdot \\st{red}{b^{21}} \\cdot \\st{green}{k^9}}"
+                  ],
+                  "pattern": [
+                    "\\sqrt{\\st{blue}{x} \\cdot \\st{red}{y} \\cdot \\st{green}{z}} = \\sqrt{\\st{blue}{x}} \\cdot \\sqrt{\\st{red}{y}} \\cdot \\sqrt{\\st{green}{z}}"
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-1.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-1.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-1.card-3",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-1.card-4"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.a.solution-2.heading",
+                  "top": "\\sqrt{\\st{blue}{7\\komma\\overline{1}} \\cdot b^{21} \\cdot k^9}",
+                  "lines": [
+                    "\\st{blue}{7\\komma\\overline{1}} = 7 + 0\\komma\\overline{1}",
+                    "\\st{yellow}{0\\komma\\overline{1}} = \\st{yellow}{\\dfrac{1}{9}}",
+                    "7 = \\dfrac{63}{9}"
+                  ],
+                  "result": "\\dfrac{63}{9} + \\st{yellow}{\\dfrac{1}{9}} = \\st{blue}{\\dfrac{64}{9}}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-2.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-2.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.a.solution-3.heading",
+                  "top": "\\sqrt{\\st{blue}{\\dfrac{64}{9}} \\cdot b^{21} \\cdot k^9}",
+                  "lines": [
+                    "\\sqrt{\\st{blue}{\\dfrac{64}{9}}} = \\st{blue}{\\dfrac{8}{3}}"
+                  ],
+                  "result": "\\st{blue}{\\dfrac{8}{3}}\\sqrt{b^{21} \\cdot k^9}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-3.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-3.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.a.solution-4.heading",
+                  "top": "\\dfrac{8}{3}\\sqrt{\\st{red}{b^{21}} \\cdot k^9}",
+                  "lines": [
+                    "\\st{red}{b^{21}} = \\st{yellow}{b^{20}} \\cdot \\st{purple}{b}",
+                    "\\sqrt{\\st{yellow}{b^{20}}} = \\st{yellow}{b^{10}}"
+                  ],
+                  "result": "\\dfrac{8}{3}\\,\\st{yellow}{b^{10}}\\sqrt{\\st{purple}{b} \\cdot k^9}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-4.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-4.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-4.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.a.solution-5.heading",
+                  "top": "\\dfrac{8}{3}b^{10}\\sqrt{b \\cdot \\st{green}{k^9}}",
+                  "lines": [
+                    "\\st{green}{k^9} = \\st{yellow}{k^8} \\cdot \\st{purple}{k}",
+                    "\\sqrt{\\st{yellow}{k^8}} = \\st{yellow}{k^4}"
+                  ],
+                  "final": "\\dfrac{8}{3}b^{10}k^4\\sqrt{bk}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-5.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-5.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-5.card-3",
+                    "i18n:math.mock-test.terms-and-equations.task-2.a.solution-5.card-4"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "question": "\\sqrt{\\frac{40x^2b^3}{b^{13} \\cdot x^5 \\cdot 160}}",
+              "note": "i18n:math.mock-test.terms-and-equations.task-2.b.note",
+              "result": "\\frac{\\sqrt{x}}{2b^5x^2}",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.b.solution-1.heading",
+                  "preview": true,
+                  "top": [
+                    "\\sqrt{\\dfrac{\\st{green}{40x^2b^3}}{\\st{blue}{b^{13} \\cdot x^5 \\cdot 160}}}"
+                  ],
+                  "pattern": [
+                    "\\sqrt{\\dfrac{\\st{green}{p}}{\\st{blue}{q}}} = \\dfrac{\\sqrt{\\st{green}{p}}}{\\sqrt{\\st{blue}{q}}}"
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-1.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-1.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-1.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.b.solution-2.heading",
+                  "top": "\\sqrt{\\dfrac{\\st{yellow}{40}x^2b^3}{b^{13} \\cdot x^5 \\cdot \\st{yellow}{160}}}",
+                  "lines": [
+                    "\\dfrac{\\st{yellow}{40}}{\\st{yellow}{160}} = \\dfrac{\\st{yellow}{1}}{\\st{yellow}{4}}"
+                  ],
+                  "result": "\\sqrt{\\dfrac{x^2b^3}{b^{13} \\cdot x^5 \\cdot \\st{yellow}{4}}}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-2.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-2.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.b.solution-3.heading",
+                  "top": "\\sqrt{\\dfrac{\\st{green}{x^2}\\st{purple}{b^3}}{\\st{purple}{b^{13}} \\cdot \\st{green}{x^5} \\cdot 4}}",
+                  "lines": [
+                    "\\dfrac{\\st{purple}{b^3}}{\\st{purple}{b^{13}}} = \\dfrac{1}{\\st{purple}{b^{10}}}",
+                    "\\dfrac{\\st{green}{x^2}}{\\st{green}{x^5}} = \\dfrac{1}{\\st{green}{x^3}}"
+                  ],
+                  "result": "\\sqrt{\\dfrac{1}{\\st{purple}{b^{10}} \\cdot \\st{green}{x^3} \\cdot 4}}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-3.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-3.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-3.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.b.solution-4.heading",
+                  "top": "\\sqrt{\\dfrac{\\st{green}{1}}{b^{10} \\cdot \\st{green}{x^3} \\cdot 4}}",
+                  "lines": [
+                    "\\st{green}{x^3} \\cdot x = \\st{green}{x^4}",
+                    "\\st{green}{1} \\cdot x = \\st{green}{x}"
+                  ],
+                  "result": "\\sqrt{\\dfrac{\\st{green}{x}}{b^{10} \\cdot \\st{green}{x^4} \\cdot 4}}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-4.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-4.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-4.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.b.solution-5.heading",
+                  "top": "\\sqrt{\\dfrac{\\st{green}{x}}{\\st{blue}{b^{10} \\cdot x^4 \\cdot 4}}}",
+                  "result": "\\dfrac{\\sqrt{\\st{green}{x}}}{\\sqrt{\\st{blue}{b^{10} \\cdot x^4 \\cdot 4}}}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-5.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-5.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-2.b.solution-6.heading",
+                  "top": "\\dfrac{\\sqrt{x}}{\\sqrt{\\st{purple}{b^{10}} \\cdot \\st{green}{x^4} \\cdot \\st{yellow}{4}}}",
+                  "lines": [
+                    "\\sqrt{\\st{purple}{b^{10}}} = \\st{purple}{b^5}",
+                    "\\sqrt{\\st{green}{x^4}} = \\st{green}{x^2}",
+                    "\\sqrt{\\st{yellow}{4}} = \\st{yellow}{2}"
+                  ],
+                  "final": "\\dfrac{\\sqrt{x}}{2b^5x^2}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-6.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-6.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-6.card-3",
+                    "i18n:math.mock-test.terms-and-equations.task-2.b.solution-6.card-4"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "points": 10,
+          "prompt": "i18n:math.mock-test.terms-and-equations.task-3.prompt",
+          "parts": [
+            {
+              "label": "a",
+              "question": "z = \\frac{25x + xp}{3} + p",
+              "note": "i18n:math.mock-test.terms-and-equations.task-3.a.note",
+              "result": "x = \\frac{3(z - p)}{25 + p} \\quad (p \\neq -25)",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.a.solution-1.heading",
+                  "preview": true,
+                  "top": [
+                    "z",
+                    "=",
+                    "\\dfrac{25\\st{red}{x} + \\st{red}{x}p}{3} + p"
+                  ],
+                  "pattern": [
+                    "\\ldots",
+                    "=",
+                    "\\st{red}{x}"
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-1.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.a.solution-2.heading",
+                  "top": "z = \\dfrac{25x + xp}{3} \\st{blue}{+ p}",
+                  "op": "- \\st{blue}{p}",
+                  "result": "z \\st{blue}{- p} = \\dfrac{25x + xp}{3}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-2.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.a.solution-3.heading",
+                  "top": "z - p = \\dfrac{25x + xp}{\\st{green}{3}}",
+                  "op": "\\cdot \\st{green}{3}",
+                  "result": "\\st{green}{3(z - p)} = 25x + xp",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-3.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-3.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.a.solution-4.heading",
+                  "top": "3(z - p) = \\st{red}{25x + xp}",
+                  "lines": [
+                    "\\st{red}{25x + xp} = \\st{red}{x}\\,(\\st{yellow}{25 + p})"
+                  ],
+                  "result": "3(z - p) = \\st{red}{x}\\,(\\st{yellow}{25 + p})",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-4.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-4.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.a.solution-5.heading",
+                  "top": "3(z - p) \\\\ = x\\,\\st{yellow}{(25 + p)}",
+                  "op": ":\\st{yellow}{(25 + p)}",
+                  "lines": [
+                    "\\st{yellow}{25 + p \\neq 0}",
+                    "\\st{yellow}{p \\neq -25}"
+                  ],
+                  "final": "x = \\dfrac{3(z - p)}{25 + p} \\\\ \\quad (p \\neq -25)",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-5.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.a.solution-5.card-2"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "question": "k - 2 = \\frac{x + 1}{x^2 - 1} + 1",
+              "note": "i18n:math.mock-test.terms-and-equations.task-3.b.note",
+              "result": "x = \\frac{k - 2}{k - 3} \\quad (k \\neq 3,\\ k \\neq 2\\komma5)",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-1.heading",
+                  "preview": true,
+                  "top": [
+                    "k - 2",
+                    "=",
+                    "\\st{red}{\\frac{x + 1}{x^2 - 1}}",
+                    "+",
+                    "1"
+                  ],
+                  "pattern": [
+                    "\\st{green}{x}",
+                    "=",
+                    "\\dots",
+                    "",
+                    ""
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-1.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-2.heading",
+                  "top": "k - 2 = \\frac{x + 1}{\\st{blue}{x^2 - 1}} + 1",
+                  "lines": [
+                    "\\st{blue}{x^2 - 1} = \\st{blue}{(x + 1)(x - 1)}",
+                    "\\st{red}{x \\neq -1,\\ x \\neq 1}"
+                  ],
+                  "result": "k - 2 = \\frac{x + 1}{\\st{blue}{(x + 1)(x - 1)}} + 1",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-2.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-2.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-3.heading",
+                  "top": "k - 2 = \\frac{\\st{green}{x + 1}}{\\st{green}{(x + 1)}(x - 1)} + 1",
+                  "lines": [
+                    "\\frac{\\st{green}{x + 1}}{\\st{green}{(x + 1)}(x - 1)} = \\frac{\\st{green}{1}}{x - 1}"
+                  ],
+                  "result": "k - 2 = \\frac{1}{x - 1} + 1",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-3.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-4.heading",
+                  "top": "k - 2 = \\frac{1}{x - 1} \\st{yellow}{+ 1}",
+                  "op": "\\st{yellow}{- 1}",
+                  "result": "k - 3 = \\frac{1}{x - 1}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-4.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-5.heading",
+                  "top": "\\st{yellow}{k - 3} = \\frac{1}{\\st{blue}{x - 1}}",
+                  "op": "\\cdot \\st{blue}{(x - 1)}",
+                  "result": "\\st{yellow}{(k - 3)}\\st{blue}{(x - 1)} = 1",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-5.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-5.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-6.heading",
+                  "top": "\\st{purple}{(k - 3)}(x - 1) = 1",
+                  "op": ": \\st{purple}{(k - 3)}",
+                  "lines": [
+                    "\\st{red}{k \\neq 3}"
+                  ],
+                  "result": "x - 1 = \\frac{1}{\\st{purple}{k - 3}}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-6.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-6.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-7.heading",
+                  "top": "x \\st{yellow}{- 1} = \\frac{1}{k - 3}",
+                  "op": "\\st{yellow}{+ 1}",
+                  "result": "x = \\frac{1}{k - 3} + \\st{yellow}{1}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-7.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-8.heading",
+                  "top": "x = \\st{green}{\\frac{1}{k - 3}} + \\st{yellow}{1}",
+                  "lines": [
+                    "\\st{yellow}{1} = \\st{yellow}{\\frac{k - 3}{k - 3}}",
+                    "\\st{green}{\\frac{1}{k - 3}} + \\st{yellow}{\\frac{k - 3}{k - 3}} = \\st{green}{\\frac{1 + k - 3}{k - 3}}"
+                  ],
+                  "result": "x = \\frac{k - 2}{k - 3}",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-8.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-8.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.terms-and-equations.task-3.b.solution-9.heading",
+                  "top": "\\st{red}{x = \\frac{k - 2}{k - 3}}",
+                  "lines": [
+                    "\\st{red}{\\frac{k - 2}{k - 3} = -1}",
+                    "k - 2 = \\st{yellow}{-(k - 3)}",
+                    "k = 2\\komma5"
+                  ],
+                  "final": "x = \\frac{k - 2}{k - 3} \\quad (k \\neq 3,\\ k \\neq 2\\komma5)",
+                  "cards": [
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-9.card-1",
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-9.card-2",
+                    "i18n:math.mock-test.terms-and-equations.task-3.b.solution-9.card-3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

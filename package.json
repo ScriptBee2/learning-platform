@@ -6,6 +6,7 @@
     "test": "node --test --test-concurrency=4 --test-timeout=300000 \"app/tests/**/*.test.js\"",
     "serve": "python3 -m http.server 8087 --bind 0.0.0.0",
     "new-profile": "node app/tools/new-profile.js",
+    "fit-drawings": "node app/tools/fit-drawings.js",
     "test:fast": "node --test \"app/tests/{logic,data,design}/**/*.test.js\""
   },
   "engines": {

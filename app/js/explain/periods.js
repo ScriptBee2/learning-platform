@@ -230,15 +230,6 @@ function scenes(M) {
 }
 
 export default {
-  // crop per PC scene (null = whole stage), measured on the used area
-  viewBoxes: [
-    "89 20 409 334",
-    "49 -66 544 445",
-    "87 4 427 349",
-    "50 -29 500 409",
-    "29 -35 568 464",
-    "46 -18 461 377"
-  ],
   accent: "cyan",
   tools: chemistryTools,
   prepare: prepareChemistry,

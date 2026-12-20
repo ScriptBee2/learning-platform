@@ -198,16 +198,6 @@ function scenes(M) {
 }
 
 export default {
-  // crop per PC scene (null = whole stage), measured on the area in use
-  viewBoxes: [
-    "100 6 400 327",
-    "102 21 396 324",
-    "102 7 396 324",
-    "100 6 400 327",
-    "102 -10 396 324",
-    "101 -11 398 325",
-    "102 7 396 324"
-  ],
   accent: "green",
   tools: drawTools,
   scenes: scenes(PC),

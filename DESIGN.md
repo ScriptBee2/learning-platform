@@ -175,6 +175,7 @@ Dieser Kern gilt immer und wird immer zuerst gelesen. Die Bausteine stehen einze
 | Quiz | `design/base-components.md`, `design/learning-window.md`, `design/quiz.md` |
 | Übung und Lösungsweg | `design/base-components.md`, `design/learning-window.md`, `design/steps.md`, `design/exercise.md` |
 | Spiele-Auswahl und Spielrahmen | `design/base-components.md`, `design/games.md` |
+| Probetest | `design/base-components.md`, `design/topic-page.md`, `design/learning-window.md`, `design/player.md`, `design/mock-test.md` |
 | Periodensystem (Tafel, Element-Blatt, Bindungsfilm) | `design/base-components.md`, `design/topic-page.md`, `design/periodic-table.md` |
 | Erklär-Player | `design/base-components.md`, `design/steps.md`, `design/player.md` |
 | Maskottchen | `design/mascot.md` |
@@ -209,7 +210,7 @@ css/base.css             Tokens (Abstände, Schriftgrößen, Radien, Ebenen), Sc
 css/values/<file>.css    Werte der Variablen-Tabellen, eine Datei je Design-Datei (DESIGN.md → core.css, design/quiz.md → quiz.css …)
 css/pages.css           Start- und Fachseite (Post-its, Karteikarten)
 css/learning-window.css      Fenster von Quiz und Übungen, Startschirm, Fortschritt, Rückfrage
-css/engine/<engine>.css  rule-cards, flashcards, quiz, exercises, games, explainer
+css/engine/<engine>.css  rule-cards, flashcards, quiz, exercises, games, explainer, mock-test, periodic-table
 lib/games/<id>/         Spiel-Paket: <id>.html (Templates), <id>.css, <id>.js
 lib/games/*.js, games.css  gemeinsame Hilfen der Spiele (Paket laden, Merkzettel, Timer) und geteiltes Spiel-CSS
 js/core/                 gemeinsame Module (Katalog, Profil, Sprache, Navigation, Maskottchen, KaTeX …)
@@ -227,7 +228,7 @@ assets/                  Schrift (fonts/), Logo, Favicon, Bilder der Lochkarten 
 lib/katex/               KaTeX 0.19 (Fremdbibliothek, nicht ändern)
 lib/hamster/, lib/nacho/, lib/fish/, lib/turtle/  Maskottchen (eigene Module, nicht hier ändern)
 lib/periodic-table/      Tafel, Element-Blatt, Bindungsfilm (eigene Module ohne App-Importe, design/periodic-table.md)
-tools/                   Werkzeuge: new-profile.js, profile-id.js, images/ (Bilder der Lochkarten zeichnen)
+tools/                   Werkzeuge: new-profile.js, profile-id.js, images/ (Bilder der Lochkarten zeichnen), fit-drawings.js, stage-crop.js (Ausschnitt der Bühne, design/player.md; Browser und Server aus tests/harness/)
 tests/                   node --test: logic/, data/, design/, flows/, cross-page/, tools/, harness/ (Regeln: tests/test-concept.md)
 ```
 

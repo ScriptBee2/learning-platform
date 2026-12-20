@@ -4,31 +4,45 @@
   "scenes": [
     {
       "title": "i18n:physics.explanation.circuit.scene-1.heading",
-      "text": "i18n:physics.explanation.circuit.scene-1.text"
+      "text": "i18n:physics.explanation.circuit.scene-1.text",
+      "viewBox": "8 4 584 331",
+      "phoneViewBox": "1 0 258 268"
     },
     {
       "title": "i18n:physics.explanation.circuit.scene-2.heading",
-      "text": "i18n:physics.explanation.circuit.scene-2.text"
+      "text": "i18n:physics.explanation.circuit.scene-2.text",
+      "viewBox": "31 30 538 305",
+      "phoneViewBox": "6 12 248 258"
     },
     {
       "title": "i18n:physics.explanation.circuit.scene-3.heading",
-      "text": "i18n:physics.explanation.circuit.scene-3.text"
+      "text": "i18n:physics.explanation.circuit.scene-3.text",
+      "viewBox": "55 30 491 278",
+      "phoneViewBox": "6 0 248 258"
     },
     {
       "title": "i18n:physics.explanation.circuit.scene-4.heading",
-      "text": "i18n:physics.explanation.circuit.scene-4.text"
+      "text": "i18n:physics.explanation.circuit.scene-4.text",
+      "viewBox": "8 4 584 331",
+      "phoneViewBox": "1 0 258 268"
     },
     {
       "title": "i18n:physics.explanation.circuit.scene-5.heading",
-      "text": "i18n:physics.explanation.circuit.scene-5.text"
+      "text": "i18n:physics.explanation.circuit.scene-5.text",
+      "viewBox": "24 0 553 313",
+      "phoneViewBox": "6 0 248 258"
     },
     {
       "title": "i18n:physics.explanation.circuit.scene-6.heading",
-      "text": "i18n:physics.explanation.circuit.scene-6.text"
+      "text": "i18n:physics.explanation.circuit.scene-6.text",
+      "viewBox": "24 0 553 313",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.circuit.scene-7.heading",
-      "text": "i18n:physics.explanation.circuit.scene-7.text"
+      "text": "i18n:physics.explanation.circuit.scene-7.text",
+      "viewBox": "55 30 491 278",
+      "phoneViewBox": "6 0 248 258"
     }
   ],
   "labels": {

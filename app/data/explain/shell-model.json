@@ -4,27 +4,39 @@
   "scenes": [
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-1.heading",
-      "text": "i18n:chemistry.explanation.shell-model.scene-1.text"
+      "text": "i18n:chemistry.explanation.shell-model.scene-1.text",
+      "viewBox": "72 24 457 259",
+      "phoneViewBox": "11 0 237 246"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-2.heading",
-      "text": "i18n:chemistry.explanation.shell-model.scene-2.text"
+      "text": "i18n:chemistry.explanation.shell-model.scene-2.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "10 10 250 260"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-3.heading",
-      "text": "i18n:chemistry.explanation.shell-model.scene-3.text"
+      "text": "i18n:chemistry.explanation.shell-model.scene-3.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "5 10 250 260"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-4.heading",
-      "text": "i18n:chemistry.explanation.shell-model.scene-4.text"
+      "text": "i18n:chemistry.explanation.shell-model.scene-4.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "5 10 250 260"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-5.heading",
-      "text": "i18n:chemistry.explanation.shell-model.scene-5.text"
+      "text": "i18n:chemistry.explanation.shell-model.scene-5.text",
+      "viewBox": "51 58 498 282",
+      "phoneViewBox": "35 72 191 198"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-6.heading",
-      "text": "i18n:chemistry.explanation.shell-model.scene-6.text"
+      "text": "i18n:chemistry.explanation.shell-model.scene-6.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     }
   ],
   "labels": {

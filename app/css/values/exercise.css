@@ -142,8 +142,6 @@
   .exercise-solution .expl-steps {
     --expl-steps-display: flex;
   }
-  .exercise-solution .expl-steps section { --expl-steps-section-display: none; }
-  .exercise-solution .expl-steps section.on { --expl-steps-section-display: flex; }
   .exercise-step-explain { --sentence-size: var(--fs-md); }
   .exercise-step-formula.exercise-step-before { --row-size: var(--fs-md); }
   .exercise-step-formula { --row-size: var(--fs-lg); }

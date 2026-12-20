@@ -4,7 +4,9 @@
   "scenes": [
     {
       "title": "i18n:physics.explanation.light-lens.scene-1.heading",
-      "text": "i18n:physics.explanation.light-lens.scene-1.text"
+      "text": "i18n:physics.explanation.light-lens.scene-1.text",
+      "viewBox": "4 0 592 335",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.light-lens.scene-2.heading",
@@ -12,23 +14,33 @@
     },
     {
       "title": "i18n:physics.explanation.light-lens.scene-3.heading",
-      "text": "i18n:physics.explanation.light-lens.scene-3.text"
+      "text": "i18n:physics.explanation.light-lens.scene-3.text",
+      "viewBox": "4 5 592 335",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.light-lens.scene-4.heading",
-      "text": "i18n:physics.explanation.light-lens.scene-4.text"
+      "text": "i18n:physics.explanation.light-lens.scene-4.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.light-lens.scene-5.heading",
-      "text": "i18n:physics.explanation.light-lens.scene-5.text"
+      "text": "i18n:physics.explanation.light-lens.scene-5.text",
+      "viewBox": "0 9 517 293",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.light-lens.scene-6.heading",
-      "text": "i18n:physics.explanation.light-lens.scene-6.text"
+      "text": "i18n:physics.explanation.light-lens.scene-6.text",
+      "viewBox": "4 5 592 335",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.light-lens.scene-7.heading",
-      "text": "i18n:physics.explanation.light-lens.scene-7.text"
+      "text": "i18n:physics.explanation.light-lens.scene-7.text",
+      "viewBox": "4 5 592 335",
+      "phoneViewBox": "0 0 260 270"
     }
   ],
   "labels": {

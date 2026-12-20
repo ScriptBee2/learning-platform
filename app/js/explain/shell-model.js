@@ -160,15 +160,6 @@ const SCENES = [
 const scenes = sheet => SCENES.map(scene => ({ run: D => { M = sheet; return scene.run(D); } }));
 
 export default {
-  // crop per PC scene (null = whole stage), measured on the used area
-  viewBoxes: [
-    "113 0 375 307",
-    "94 11 412 337",
-    "94 11 412 337",
-    "94 11 412 337",
-    "94 11 412 337",
-    "41 -36 528 432"
-  ],
   accent: "cyan",
   tools: chemistryTools,
   prepare: prepareChemistry,

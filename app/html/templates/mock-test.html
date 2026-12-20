@@ -1,0 +1,87 @@
+<!-- Mock test (design/mock-test.md): picker (phone), sheet with head and tasks, start box; one task part -->
+<template id="mock-test">
+  <div class="mock-test">
+    <div class="mock-test__picker" hidden>
+      <button class="choice level-card mock-test__picker-button" type="button" aria-expanded="false" aria-controls="mock-test-picker-list">
+        <span class="level-card__text">
+          <span class="level-card__name"></span>
+          <span class="level-card__desc"></span>
+        </span>
+        <span class="mock-test__picker-arrow" aria-hidden="true"></span>
+      </button>
+      <div class="mock-test__picker-list" id="mock-test-picker-list" hidden></div>
+    </div>
+    <div class="mock-test__stack">
+      <div class="paper mock-test__sheet">
+        <div class="paper__content">
+          <header class="mock-test__head">
+            <h2 class="mock-test__title"></h2>
+            <div class="mock-test__meta" aria-live="off">
+              <span class="mock-test__clock"></span>
+              <span class="mock-test__info"></span>
+              <span class="mock-test__info"></span>
+              <button class="btn btn--primary mock-test__stop" type="button" data-i18n="mock-test.stop" hidden></button>
+            </div>
+          </header>
+          <p class="mock-test__lead"></p>
+        </div>
+      </div>
+      <div class="mock-test__start">
+        <div class="mock-test__start-box">
+          <h2 class="mock-test__start-title"></h2>
+          <p class="mock-test__start-summary"></p>
+          <button class="choice level-card" type="button" data-mode="timed">
+            <span class="level-card__text">
+              <span class="level-card__name" data-i18n="mock-test.mode.timed"></span>
+              <span class="level-card__desc" data-i18n="mock-test.mode.timed-desc"></span>
+            </span>
+          </button>
+          <button class="choice level-card" type="button" data-mode="practice">
+            <span class="level-card__text">
+              <span class="level-card__name" data-i18n="mock-test.mode.practice"></span>
+              <span class="level-card__desc" data-i18n="mock-test.mode.practice-desc"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<template id="mock-test-task">
+  <section class="mock-test__task">
+    <div class="mock-test__task-head">
+      <span class="eyebrow mock-test__number"></span>
+      <span class="eyebrow mock-test__points"></span>
+    </div>
+    <p class="mock-test__prompt"></p>
+    <div class="mock-test__parts"></div>
+  </section>
+</template>
+
+<template id="mock-test-part">
+  <div class="mock-test__part">
+    <b class="mock-test__label"></b>
+    <div class="mock-test__question"></div>
+    <div class="mock-test__actions">
+      <button class="exercise-link mock-test__tip-button" type="button" aria-expanded="false"></button>
+      <button class="exercise-link mock-test__result-button" type="button" data-i18n="exercises.show-result"></button>
+    </div>
+    <p class="mock-test__tip" hidden></p>
+    <div class="mock-test__result" hidden>
+      <span class="eyebrow" data-i18n="mock-test.result"></span>
+      <div class="mock-test__result-formula"></div>
+    </div>
+    <button class="exercise-link mock-test__solution" type="button" hidden></button>
+  </div>
+</template>
+
+<!-- one test as a card (sidebar list, picker list, picker button share it) -->
+<template id="mock-test-card">
+  <button class="choice level-card" type="button" aria-pressed="false">
+    <span class="level-card__text">
+      <span class="level-card__name"></span>
+      <span class="level-card__desc"></span>
+    </span>
+  </button>
+</template>

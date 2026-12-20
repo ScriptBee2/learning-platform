@@ -270,14 +270,6 @@ function scenes(M) {
 }
 
 export default {
-  // crop per PC scene (null = whole stage), measured on the area used
-  viewBoxes: [
-    "9 12 375 307",
-    "96 5 393 321",
-    "90 13 375 307",
-    "48 5 389 318",
-    "53 -35 485 396"
-  ],
   accent: "red",
   scenes: scenes(PC),
   phone: { viewBox: PHONE.viewBox, scenes: scenes(PHONE) }

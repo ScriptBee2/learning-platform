@@ -20,6 +20,7 @@ import * as exercises from "../engine/exercises.js";
 import * as quiz from "../engine/quiz.js";
 import * as games from "../engine/games.js";
 import * as periodicTable from "../engine/periodic-table.js";
+import * as mockTest from "../engine/mock-test.js";
 import * as bond from "../engine/bond.js";
 import { openExplanation, connectExplanations } from "../engine/explainer.js";
 
@@ -28,6 +29,7 @@ import { openExplanation, connectExplanations } from "../engine/explainer.js";
 const PARTS = {
   "rule-cards": { template: "rule-cards" },
   "periodic-table": { template: "periodic-table" },
+  "mock-test": { template: "mock-test" },
   bond: { template: "periodic-table" },
   flashcards: { template: "flashcards" },
   exercises: { template: "exercises" },
@@ -36,8 +38,9 @@ const PARTS = {
   tips: { template: null },
 };
 // main parts: exactly one per module (the first of these types in the catalog); each exports MAIN (tab, hint, frame, notice)
-// and mount(container, data, ctx) → an object (ctx.main; punch cards give { chapters })
-const MAINS = { "rule-cards": ruleCards, "periodic-table": periodicTable };
+// and mount(container, data, ctx) → an object (ctx.main; punch cards give { chapters }, a mock test may give { panel },
+// its own field, first in the sidebar)
+const MAINS = { "rule-cards": ruleCards, "periodic-table": periodicTable, "mock-test": mockTest };
 // panels in the order of the learning path: flash cards, exercises, quiz, bond, games
 const PANELS = { flashcards, exercises, quiz, bond, games };
 const PANEL_TYPES = Object.keys(PANELS);
@@ -119,10 +122,13 @@ export async function showTopic(session) {
   translateDom(page, t);
   signs(page, session, subject);
   page.querySelector(".topbar__title").textContent = title;
-  page.querySelector(".topbar__hint").textContent = t(main.MAIN.hint);
-  // the phone hint on top of the content, unless the main part shows its own (MAIN.notice: false)
+  // the hint next to the title (PC) and on top of the content (phone); a main part without MAIN.hint has none,
+  // one that shows its own on the phone says MAIN.notice: false
+  const hint = page.querySelector(".topbar__hint");
   const notice = page.querySelector(".pages-notice");
-  if (main.MAIN.notice === false) notice.remove();
+  if (main.MAIN.hint) hint.textContent = t(main.MAIN.hint);
+  else hint.remove();
+  if (main.MAIN.notice === false || !main.MAIN.hint) notice.remove();
   else notice.textContent = t(main.MAIN.hint);
 
   const accent = subject.accent;
@@ -161,6 +167,7 @@ export async function showTopic(session) {
   // every panel the same way: mount(slot, data, ctx) builds its content; an engine that opens a window returns
   // { open(done) }, the others show the sidebar itself as the view. A panel that fails to build is left out.
   const sidebarContent = page.querySelector(".sidebar__content");
+  if (ctx.main.panel) sidebarContent.append(ctx.main.panel);
   const tabs = [{ view: "knowledge", label: t(main.MAIN.tab.label), icon: main.MAIN.tab.icon, accent }];
   PANEL_TYPES.forEach((type, i) => {
     const block = PANELS[type];
@@ -183,9 +190,17 @@ export async function showTopic(session) {
     });
   });
 
+  // without anything in it the sidebar goes, and so does a bottom bar with only the first tab (design/topic-page.md)
+  if (!sidebarContent.children.length) {
+    page.querySelector(".sidebar").remove();
+    document.body.classList.remove("page--with-sidebar");
+  }
+  if (tabs.length < 2) page.querySelector(".bottombar").remove();
   document.body.append(page);
-  setupSidebar(document.querySelector(".sidebar"));
-  bar = buildBottombar(document.querySelector(".bottombar"), tabs);
+  const sidebar = document.querySelector(".sidebar");
+  if (sidebar) setupSidebar(sidebar);
+  const bottombar = document.querySelector(".bottombar");
+  bar = bottombar ? buildBottombar(bottombar, tabs) : { open: () => {} };
   measureHead(document.querySelector(".topic-head"));
   connectExplanations(document.body, entry.explain, id => ctx.openExplanation(id));
 

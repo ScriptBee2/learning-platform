@@ -5,12 +5,13 @@
 import { url } from "../core/paths.js";
 import { inlineSvg, translateDom } from "../core/dom.js";
 import { PHONE } from "../core/phone.js";
+import { STAGE_SIZE, viewBoxOf } from "./stage-size.js";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
-const PC_VIEWBOX = "0 0 600 340";   // landscape stage; a phone version brings its own
+const PC_VIEWBOX = viewBoxOf(STAGE_SIZE.pc);   // landscape stage; a phone version brings its own
 // reduced motion (DESIGN.md, „Formen, Schatten, Ebenen, Bewegung“): every movement jumps to its end, the reading pauses stay real time
 const MOTION_REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)");
-const FIELDS = ["accent", "scenes", "phone", "viewBoxes", "tools", "wide", "prepare"];
+const FIELDS = ["accent", "scenes", "phone", "tools", "wide", "prepare"];
 
 const easeInOut = t => 0.5 - Math.cos(Math.PI * t) / 2;
 const easeBack = t => { const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
@@ -31,15 +32,33 @@ function labelTranslator(labels = {}) {
   };
 }
 
-// loadStage(id, ctx): ctx.t (page translator), ctx.labels (labels of the explanation), ctx.narrator() (or null)
-export async function loadStage(id, ctx) {
+// stored crops of the stage, one per scene { viewBox?, phoneViewBox? } (written by
+// tools/fit-drawings.js, design/player.md); a value that is not "x y width height" is left out with a warning
+const CROP = /^-?\d+(\.\d+)? -?\d+(\.\d+)? \d+(\.\d+)? \d+(\.\d+)?$/;
+export function cropsOf(id, scenes) {
+  const valid = value => {
+    if (value === undefined) return null;
+    if (typeof value === "string" && CROP.test(value) && value.split(" ").slice(2).every(size => Number(size) > 0)) return value;
+    console.warn(`explanation ${id}: crop is not "x y width height": ${value}`);
+    return null;
+  };
+  return (Array.isArray(scenes) ? scenes : []).map(scene => ({ viewBox: valid(scene?.viewBox), phoneViewBox: valid(scene?.phoneViewBox) }));
+}
+
+// loadStage(id, ctx, crops): ctx.t (page translator), ctx.labels (labels of the explanation), ctx.narrator() (or null);
+// crops from cropsOf (none: the whole stage)
+export async function loadStage(id, ctx, crops = []) {
   const module = await import(url(`js/explain/${id}.js`));
-  const description = module.default;
+  return makeStage(id, module.default, ctx, crops);
+}
+
+// the stage of one explanation; id only names it in warnings
+async function makeStage(id, description, ctx, crops = []) {
   if (!description || !Array.isArray(description.scenes)) throw new Error(`explanation ${id}: no scenes`);
   for (const key of Object.keys(description)) {
     if (!FIELDS.includes(key)) console.warn(`explanation ${id}: unknown field ${key}`);
   }
-  const { scenes, phone, viewBoxes = [], tools, prepare } = description;
+  const { scenes, phone, tools, prepare } = description;
   if (phone && phone.scenes?.length !== scenes.length) {
     throw new Error(`explanation ${id}: ${phone.scenes?.length} phone scenes for ${scenes.length} scenes`);
   }
@@ -51,7 +70,12 @@ export async function loadStage(id, ctx) {
     const myToken = ++token;
     svg.replaceChildren();
     const onPhone = PHONE.matches && Boolean(phone);
-    svg.setAttribute("viewBox", onPhone ? phone.viewBox : (viewBoxes[index] ?? PC_VIEWBOX));
+    const crop = crops[index] ?? {};
+    svg.setAttribute("viewBox", onPhone ? (crop.phoneViewBox ?? phone.viewBox) : (crop.viewBox ?? PC_VIEWBOX));
+    // data-scene: the scene now playing (its index); data-scene-done once it has finished (tools/stage-crop.js
+    // measures a scene from its start to its end)
+    svg.dataset.scene = String(index);
+    delete svg.dataset.sceneDone;
     svg.parentElement.classList.toggle("expl-stage--tall", onPhone);
 
     const el = (tag, attrs = {}, parent = svg) => {
@@ -105,7 +129,9 @@ export async function loadStage(id, ctx) {
       el, txt, tween, wait, fadeIn, fadeOut, polar, sparkle, cheer, calm, image, t, ...prepared };
     const D = tools ? { ...base, ...tools(base) } : base;
     const scene = (onPhone ? phone.scenes : scenes)[index];
-    Promise.resolve(scene.run(D)).catch(error => {
+    Promise.resolve(scene.run(D)).then(() => {
+      if (myToken === token) svg.dataset.sceneDone = "";
+    }, error => {
       if (myToken === token) console.warn(`explanation ${id}, scene ${index + 1}:`, error);
     });
   }

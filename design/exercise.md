@@ -216,4 +216,4 @@ Die Punkte `.expl-dots` bleiben im Lösungsweg immer sichtbar, auch am Handy (di
 - „Lösungsweg zeigen“ öffnet ihn; „←“ im ersten Schritt führt zurück zur Aufgabe.
 - Ist der Schritt höher als das Fenster, scrollt nur `.expl-steps`; Kopf und Navigation bleiben stehen.
 - Die vorherige Zeile entfällt, wenn sie gleich der neuen wäre. Glieder ohne eigenen Abstand: geschnitten wird vor jedem „=“ der obersten Ebene (das „=“ gehört zum folgenden Glied), jedes Glied wird einzeln mit `MathTex.big` gesetzt, den Abstand zwischen den Gliedern gibt `gap-term` (`column-gap`); „⇒“ beginnt immer eine neue Zeile.
-- Inhaltlich (ein Schritt = eine Handlung, Sätze höchstens 12 Wörter) regelt der Leitfaden zu den Lösungswegen.
+- Inhaltlich (ein Schritt = eine Handlung, Sätze höchstens 12 Wörter) regelt der Skill `schuelergerecht-erklaeren`.

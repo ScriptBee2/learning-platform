@@ -93,6 +93,7 @@ Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sie
 |---|---|---|---|
 | `rule-cards` | Hauptteil (Kapitel mit Lochkarten) | `js/engine/rule-cards.js` | `rule-cards.json` |
 | `periodic-table` | Hauptteil (Tafel) | `js/engine/periodic-table.js` | `periodic-table.json` |
+| `mock-test` | Hauptteil (Probetest) | `js/engine/mock-test.js` | `mock-test.json` |
 | `flashcards` | Panel 1 | `js/engine/flashcards.js` | `flashcards.json` |
 | `exercises` | Panel 2 | `js/engine/exercises.js` | `exercises.json` |
 | `quiz` | Panel 3 | `js/engine/quiz.js` | `quiz.json` |
@@ -100,7 +101,7 @@ Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sie
 | `games` | Panel 5 | `js/engine/games.js` | `games.json` |
 | `tips` | Tipp-Maskottchen, kein Panel | `js/core/mascot.js` | `tips.json` |
 
-- Hauptteil ist der erste `rule-cards`- oder `periodic-table`-Eintrag. Ohne Hauptteil: Fehleranzeige.
+- Hauptteil ist der erste `rule-cards`-, `periodic-table`- oder `mock-test`-Eintrag. Ohne Hauptteil: Fehleranzeige.
 - Panels stehen immer in der Reihenfolge der Tabelle, egal wie `types` sortiert ist.
 
 ## Profile
@@ -255,6 +256,40 @@ Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sie
   "solution": [{ "title": "i18n:…solution-1.heading", "text": "i18n:…solution-1.text", "tex": "3 + \\mathbf{4 \\cdot 2} = 3 + 8" }] }
 ```
 
+### Probetest
+
+`mock-test.json`, Engine `js/engine/mock-test.js`. Aussehen: [Probetest](mock-test.md).
+
+`{ tests: [Test] }`; ein Test: `{ id, title, lead?, minutes, tasks: [Aufgabe] }`, eine Aufgabe: `{ points, prompt, parts: [Teilaufgabe] }`.
+
+| Feld | Pflicht | Art | Wirkung |
+|---|---|---|---|
+| `id` | ja | – | eindeutig im Modul; Teil der Text-Schlüssel |
+| `title` | ja | Text | Name des Tests nach seinem Thema („Terme und Gleichungen“) |
+| `lead` | – | Text | Arbeitsauftrag über den Aufgaben |
+| `minutes` | ja | Zahl | Zeit für „Auf Zeit“ |
+| `points` | ja | Zahl | BE der Aufgabe; der Test zählt sie zusammen |
+| `prompt` | ja | Text | Auftrag der Aufgabe im Wortlaut |
+| `parts` | ja | – | Teilaufgaben mit `label` („a“), den Feldern einer [Übung](#übungen) `question`, `result`, `note` (ohne `topic`, `level`, `type`) und `solution`: die Schritte des Lösungswegs (unten) |
+
+**Schritt des Lösungswegs** (Aussehen: [Lösungsweg-Bühne](player.md#lösungsweg-bühne)):
+
+| Feld | Pflicht | Art | Wirkung |
+|---|---|---|---|
+| `title` | ja | Text | Überschrift des Schritts, 2–4 Wörter |
+| `preview` | – | `true` | Vorab-Schritt „Worauf läuft es hinaus?“: `top` und `pattern`, keine Zeilen |
+| `top` | ja | TeX | die ganze Aufgabe, wie der Schritt davor endet |
+| `op` | – | TeX | nur wenn beide Seiten umgeformt werden: Umformung neben `top` bei Gleichungen („\mid -p“) |
+| `pattern` | nur Vorab | Liste TeX | Muster oder Ziel unter der Aufgabe; im Vorab ist auch `top` eine Liste, gleich lang, ein Eintrag je Glied oder Rechenzeichen; die Seite stellt sie spaltengleich untereinander |
+| `lines` | – | Liste TeX | je Handlung eine Zeile |
+| `result` | – | TeX | Ergebnis des Schritts unter der zweiten Linie |
+| `final` | nur letzter Schritt | TeX | Endergebnis im Kasten, ohne Farben |
+| `cards` | ja | Liste Text | Karten des Schritts, Schlüsselwort mit `<b class="st-…">`; Anzahl und Inhalt regelt der Skill `schuelergerecht-erklaeren` |
+
+Farben: In den TeX-Feldern markiert `\st{green}{…}` (auch `red`, `purple`, `blue`, `yellow`) den Teil, um den es im Schritt geht; auf den Karten dieselbe Farbe mit `<b class="st-green">…</b>`.
+
+Fester Umbruch `\\` in `top`, `lines`, `result` oder `final`: vorgemerkt für eine Handy-Fassung des Probetests (gibt es noch nicht); die Seite liest ihn als Leerzeichen.
+
 ### Spiele
 
 `games.json`, Engine `js/engine/games.js`, Spiele in `lib/games/<id>/`. Aussehen: [Spiele: Auswahl und Rahmen](games.md#spiele-auswahl-und-rahmen).
@@ -321,7 +356,7 @@ Die Elemente selbst kommen aus [Elementdaten](#elementdaten).
 
 | Datei | Inhalt |
 |---|---|
-| `data/explain/<id>.json` | `{ title, subtitle, scenes: [{ title, text }], labels: { … } }`, alle Werte `i18n:`-Verweise auf `<subject>.explanation.<id>.…` |
+| `data/explain/<id>.json` | `{ title, subtitle, scenes: [{ title, text, viewBox?, phoneViewBox? }], labels: { … } }`; Texte als `i18n:`-Verweise auf `<subject>.explanation.<id>.…`. `viewBox`/`phoneViewBox`: Ausschnitt der Bühne je Szene, schreibt nur `npm run fit-drawings`, nie von Hand ([Erklär-Player](player.md#erklär-player)) |
 | `js/explain/<id>.js` | Bühne (Code); so viele Szenen wie `scenes` |
 
 - Geöffnet über `explainBtn`/`explains` einer Lernkarte, `data-explain` auf der Seite oder `#<id>` (nur IDs aus `explain` des Moduls).

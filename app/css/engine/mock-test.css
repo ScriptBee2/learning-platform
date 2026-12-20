@@ -1,0 +1,171 @@
+/* Mock test (design/mock-test.md): one sheet, a start box over it while waiting, a picker on the phone. */
+.mock-test {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mock-test-gutter);
+  width: 100%;
+  max-width: var(--mock-test-width);
+  margin-inline: auto;
+}
+
+/* picker (phone, two tests or more) */
+.mock-test__picker {
+  display: var(--mock-test-picker-display);
+  flex-direction: column;
+  position: relative;
+}
+.mock-test__picker[hidden] { display: none; }
+.mock-test__picker-arrow { margin-left: auto; }
+.mock-test__picker-list {
+  position: absolute;
+  top: calc(100% + var(--gap-beside));
+  left: 0;
+  right: 0;
+  z-index: var(--mock-test-picker-list-layer);
+  display: flex;
+  flex-direction: column;
+  gap: var(--mock-test-picker-list-gap);
+  padding: var(--mock-test-picker-list-inner);
+  background: var(--mock-test-picker-list-fill);
+  box-shadow: var(--mock-test-picker-list-shadow);
+  border-radius: var(--mock-test-picker-list-radius);
+}
+
+/* sheet and start box share one cell */
+.mock-test__stack { display: grid; }
+.mock-test__sheet, .mock-test__start { grid-area: 1 / 1; }
+.mock-test__sheet .paper__content {
+  gap: var(--mock-test-content-gap);
+  filter: var(--mock-test-blur);
+}
+
+.mock-test__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--mock-test-head-gap);
+  padding: var(--mock-test-head-inner);
+  border-bottom: var(--mock-test-head-line);
+  background: var(--mock-test-head-fill);
+}
+.mock-test[data-state="timed"] .mock-test__head {
+  position: sticky;
+  top: var(--topic-head-h, 0px);
+  z-index: var(--z-raised);
+}
+.mock-test__title {
+  margin: 0;
+  font-size: var(--mock-test-title);
+  font-weight: var(--weight-bold);
+}
+.mock-test__meta {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--mock-test-meta-gap);
+  text-align: right;
+  font-size: var(--mock-test-meta-size);
+  font-weight: var(--weight-choice);
+  color: var(--mock-test-meta-color);
+}
+.mock-test__clock {
+  font-size: var(--mock-test-clock-size);
+  color: var(--mock-test-clock-color);
+  font-variant-numeric: tabular-nums;
+}
+.mock-test__clock:empty, .mock-test__info:empty { display: none; }
+.mock-test__stop { margin-top: var(--mock-test-stop-gap); }
+.mock-test__lead {
+  margin: 0;
+  font-size: var(--mock-test-lead-size);
+  color: var(--mock-test-lead-color);
+}
+
+.mock-test__task {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mock-test-task-gap);
+}
+.mock-test__task-head {
+  display: flex;
+  justify-content: space-between;
+}
+.mock-test__prompt { margin: 0; }
+.mock-test__parts {
+  display: grid;
+  grid-template-columns: var(--mock-test-parts-columns);
+  gap: var(--mock-test-parts-gap);
+}
+.mock-test__part {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--mock-test-part-gap);
+  padding: var(--mock-test-part-inner);
+  border: var(--mock-test-part-border);
+  border-radius: var(--mock-test-part-radius);
+}
+.mock-test__question { font-size: var(--mock-test-question-size); }
+.mock-test__actions {
+  align-self: stretch;
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--mock-test-actions-gap);
+}
+.mock-test__result-button { margin-left: auto; }
+.mock-test:is([data-state="waiting"], [data-state="timed"]) .mock-test__actions { display: none; }
+.mock-test__tip {
+  margin: 0;
+  font-size: var(--mock-test-tip-size);
+  color: var(--mock-test-tip-color);
+}
+.mock-test__result {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--mock-test-result-gap);
+  padding: var(--mock-test-result-inner);
+  background: var(--mock-test-result-fill);
+  border-radius: var(--mock-test-result-radius);
+}
+
+/* start box, only while waiting */
+.mock-test__start {
+  position: relative;
+  z-index: var(--z-raised);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--mock-test-start-top) var(--mock-test-start-side) 0;
+}
+.mock-test:not([data-state="waiting"]) .mock-test__start { display: none; }
+.mock-test__start-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mock-test-start-gap);
+  width: 100%;
+  max-width: var(--mock-test-start-width);
+  padding: var(--mock-test-start-inner);
+  background: var(--mock-test-start-fill);
+  box-shadow: var(--mock-test-start-shadow);
+  border-radius: var(--mock-test-start-radius);
+  text-align: center;
+}
+.mock-test__start-title {
+  margin: 0;
+  font-size: var(--mock-test-start-title);
+  font-weight: var(--weight-bold);
+}
+.mock-test__start-summary {
+  margin: 0;
+  color: var(--mock-test-start-summary-color);
+}
+
+/* list of tests in the sidebar (PC) */
+.mock-test__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mock-test-list-gap);
+}

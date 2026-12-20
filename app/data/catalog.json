@@ -106,6 +106,23 @@
       ]
     },
     {
+      "id": "math-sec-2-mock-test",
+      "subject": "math",
+      "level": "sec-2",
+      "topic": "mock-test",
+      "title": "i18n:math.mock-test.module.title",
+      "pageTitle": "i18n:math.mock-test.module.page-title",
+      "text": "i18n:math.mock-test.module.text",
+      "icon": "assets/icons/math-mock-test.svg",
+      "draft": true,
+      "types": [
+        {
+          "type": "mock-test"
+        }
+      ],
+      "explain": []
+    },
+    {
       "id": "chemistry-sec-2-periodic-table",
       "subject": "chemistry",
       "level": "sec-2",

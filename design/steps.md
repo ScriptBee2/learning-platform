@@ -15,7 +15,7 @@ div.expl-card                            Spalte    ← Textkarte (im Player rech
       span.eyebrow.expl-card__step   „SCHRITT 1 VON 5“
       h3.expl-card__title
   div.expl-steps                     füllt den Rest, scrollt (breiter Player ohne feste Höhe: `flex: 1 1 auto; min-height: 0`, der Player wächst mit der Textkarte bis `--window-height`; schmaler Player mit fester Höhe: `flex: 1 1 0`); Raster (eine Zelle: alle Schritte liegen übereinander in `grid-area: 1 / 1`, der höchste gibt die Höhe vor; nur `.on` ist sichtbar, die anderen `visibility: hidden`)
-    section.on  (der jetzige Schritt)   Spalte (so hoch wie die Zelle, darum wirkt „unten angeschlagen“ am Merkkasten); alle `section` liegen in derselben Zelle (`grid-area: 1 / 1`, `.expl-steps` ist ein Raster), die übrigen sind unsichtbar (Schema `expl-steps-section-visibility`: hidden, `.on` visible), damit die Höhe nicht springt; im Lösungsweg am Handy steht nur der jetzige Schritt da, die übrigen haben `expl-steps-section-display: none` (dort ist `.expl-steps` eine Spalte, Schema `expl-steps-display: flex`)
+    section.on  (der jetzige Schritt)   Spalte (so hoch wie die Zelle, darum wirkt „unten angeschlagen“ am Merkkasten); alle `section` stehen in derselben Zelle (`grid-area: 1 / 1`, `.expl-steps` ist ein Raster; im Lösungsweg am Handy eine Spalte, Schema `expl-steps-display: flex`); nur der jetzige Schritt wird gezeigt, die übrigen haben `expl-steps-section-display: none` (Schema: none, `.on` flex). Die Höhe springt trotzdem nicht, weil der Player fest hoch ist; scrollen muss nur ein Schritt, der selbst zu lang ist
       p  (Text)
       ol.steps.steps--cards   Spalte
         li  (je Kärtchen)            Zeile

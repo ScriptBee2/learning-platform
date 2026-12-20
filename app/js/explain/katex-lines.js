@@ -47,11 +47,20 @@ function texPieces(parts, base, big = hasFraction(parts)) {
 
 const katex = src => MathTex.tex(src);
 
+// \\st{green}{…} in a piece: the colour of the tier (worked solutions write their TeX with it); element: any element
+// of the dialog (the colours are its variables)
+export const stageColors = (element, text) => {
+  const colors = readColors(element);
+  return text.replace(/\\st\{(\w+)\}/g, (match, word) => (WORDS.includes(word) ? `\\textcolor{${colors[word]}}` : match));
+};
+
 // Rows below each other, one after the other, centred on the stage (width × height in viewBox units).
 // isGrey(i): whether row i turns grey.
 export async function katexLines(D, { width, height }, rows, { long = false, isGrey = () => false } = {}) {
   COLOR = readColors(D.svg);
-  const fo = D.el("foreignObject", { x: 0, y: 0, width, height });
+  // three times the stage, centred on it: a row wider than the stage is still drawn (the crop of the stage decides
+  // what is seen, design/player.md); the rows stay centred on the stage
+  const fo = D.el("foreignObject", { x: -width, y: -height, width: 3 * width, height: 3 * height });
   const frame = document.createElement("div");
   frame.className = "expl-lines" + (long ? " expl-lines--long" : "");
   const grid = document.createElement("div");
@@ -81,4 +90,74 @@ export async function katexLines(D, { width, height }, rows, { long = false, isG
     await D.tween(420, t => cells.forEach(c => { c.style.opacity = t; }));
     await D.wait(450);
   }
+}
+
+// The stage of a worked solution in the mock test (design/player.md, „Lösungsweg-Bühne“), one step of
+// design/data.md („Probetest“): the task on top (unmarked grey, in the first working step
+// dark), a dashed rule, the rows aligned at „=“, a second rule and the result; the last step ends in the box
+// (final). The preview step puts the task and its pattern column by column below each other.
+// toLines(tex): one row → grid rows [left, "=", right] (aligned at its first „=“);
+// top(tex): task, result or final box → its lines.
+const make = (tag, className) => Object.assign(document.createElement(tag), { className });
+const formula = (className, tex) => Object.assign(make("div", className), { innerHTML: katex(tex) });
+
+export function isSolutionStep(step) {
+  return step !== null && typeof step === "object" && step.top !== undefined;
+}
+
+// The stage is HTML, not SVG: the frame goes straight into div.expl-stage, fixed font size, nothing measured or
+// scaled (design/player.md, „Lösungsweg-Bühne“). host: an element inside the dialog (its colours are read there).
+// Returns the frame.
+export function solutionLines(host, step, { first = false, toLines, top }) {
+  const colour = text => stageColors(host, text);
+  const frame = make("div", "expl-lines expl-lines--solution");
+  // everything at once, no fading in
+  const add = node => {
+    frame.append(node);
+    return node;
+  };
+  const rule = () => add(make("hr", "expl-lines__rule"));
+
+  if (step.preview) {
+    // top and pattern: lists of the same length, one entry per term or sign; the frame is the grid of the columns
+    frame.classList.add("expl-lines--preview");
+    const cells = list => (Array.isArray(list) ? list : [list]);
+    const topCells = cells(step.top);
+    const patternCells = cells(step.pattern ?? []);
+    if (topCells.length !== patternCells.length) console.warn("worked solution: preview top and pattern differ in length");
+    frame.style.setProperty("--expl-lines-columns", String(Math.max(topCells.length, patternCells.length, 1)));
+    const row = (className, list) => {
+      const holder = add(make("div", className));
+      for (const tex of list) holder.append(formula("expl-lines__cell", colour(`\\displaystyle ${tex}`)));
+    };
+    row("expl-lines__top", topCells);
+    rule();
+    row("expl-lines__pattern", patternCells);
+  } else {
+    const head = add(make("div", "expl-lines__top" + (first ? " expl-lines__top--first" : "")));
+    for (const line of top(step.top)) head.append(formula("expl-lines__line", colour(line)));
+    if (step.op) head.append(Object.assign(make("span", "expl-lines__op"), { innerHTML: katex(colour(`\\mid ${step.op}`)) }));
+    const lines = Array.isArray(step.lines) ? step.lines : [];
+    rule();
+    if (lines.length) {
+      const grid = add(make("div", "expl-lines__grid"));
+      for (const line of lines) {
+        for (const [left, equals, right] of toLines(colour(line))) {
+          for (const [className, tex] of [["expl-lines__left", left], ["expl-lines__equals", equals], ["expl-lines__term", right]]) {
+            grid.append(Object.assign(make("span", className), { innerHTML: tex ? katex(tex) : "" }));
+          }
+        }
+      }
+    }
+    if (step.final !== undefined) {
+      if (lines.length) rule();
+      const box = add(make("div", "expl-lines__final"));
+      for (const line of top(String(step.final).replace(/\\st\{\w+\}/g, ""))) box.append(formula("expl-lines__line", line));
+    } else if (step.result !== undefined) {
+      if (lines.length) rule();
+      const box = add(make("div", "expl-lines__result"));
+      for (const line of top(step.result)) box.append(formula("expl-lines__line", colour(line)));
+    }
+  }
+  return frame;
 }

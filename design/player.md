@@ -55,7 +55,8 @@ div.dialog.expl-dialog                   Spalte
                                          breit: `flex: 1 1 auto` (der Dialog hat keine feste Höhe; die höhere Spalte gibt sie vor, Bühne oder Textkarte, höchstens bis `--window-height`) · schmal: füllt den Rest
                                          Player schmal: Raster (eine Spalte; Zeilen auto 1fr: Bühne oben, Textkarte darunter)
     div.expl-stage                       Zeile, mittig
-      svg                                volle Breite; Höhe aus dem Seitenverhältnis seiner `viewBox` (meist 600 × 340)
+      svg                                volle Breite; Höhe aus dem Seitenverhältnis seiner `viewBox` (meist 600 × 340); in der [Lösungsweg-Bühne](#lösungsweg-bühne) `hidden`
+      div.expl-lines.expl-lines--solution  nur in der [Lösungsweg-Bühne](#lösungsweg-bühne), statt des SVG: HTML, volle Breite
     div.expl-card                        Textkarte: Aufbau und Werte in [Schritte](steps.md)
 ```
 Im Player heißen die Spalten „breit“ und „schmal“: Er schaltet nach seinen eigenen Grenzen um, nicht bei 600 px.
@@ -71,19 +72,26 @@ Im Player heißen die Spalten „breit“ und „schmal“: Er schaltet nach sei
 | `.expl-stage` | `--stage-radius` | border-radius | `--r-lg` | wie breit |
 | `.expl-stage` | `--stage-height` | max-height des SVG | none | 34dvh; Hochformat-Bühne (`.expl-stage--tall`) 44dvh; niedriges Handy mit Hochformat-Bühne 38dvh |
 | `.expl-dialog` | `--mark` | Farbe für `<b>` im Erklärtext (Variable der Bühnen-Farben) | #a14a07 | wie breit |
-| `.expl-dialog` | `--dialog-height` | height | auto | 100dvh − 2 × Rand Overlay |
+| `.expl-dialog` | `--dialog-height` | height | 540px | 100dvh − 2 × Rand Overlay |
 
-Bühne und Textkarte sind gleich hoch. Ist die Textkarte höher als die Bühne, wird der Player so hoch wie die Textkarte; erst wenn er an `--window-height` stößt, scrollt `.expl-steps`. Ist die Textkarte schmaler als 400 px, fallen nur die Punkte weg und die Knöpfe werden seitlich schmaler; die Beschriftung bleibt.
+Bühne und Textkarte sind gleich hoch. Der Player ist auf dem PC immer 540 px hoch, bei jeder Erklärung und jedem Schritt (höchstens `--window-height`); hat ein Schritt weniger Text, bleibt unten Luft. Passt der Text eines Schritts nicht hinein, wird der Schritt geteilt; nur in einem niedrigeren Fenster scrollt `.expl-steps`. Ist die Textkarte schmaler als 400 px, fallen nur die Punkte weg und die Knöpfe werden seitlich schmaler; die Beschriftung bleibt.
 
 - **Grenzen** (eigene, nur im Player):
   - `(max-width: 1100px)`: Spalten `1fr minmax(300px, 1fr)` (gleich breit, die Textspalte mindestens 300 px).
   - `(max-width: 860px) and (orientation: portrait), (max-width: 560px)`: eine Spalte (Bühne oben, höchstens 34 % der Bildschirmhöhe, Hochformat-Bühne 44 %), Dialog volle Breite und Bildschirmhöhe minus Overlay-Rand, Rand: Dialog (Handy), Untertitel aus.
   - `(max-width: 600px) and (max-height: 760px)`: Hochformat-Bühne 38 %.
   - `@container (max-width: 400px)` auf der Textkarte, nur im Player (`.expl-dialog .expl-nav`, nicht im Lösungsweg): Punkte aus, Knöpfe seitlich schmaler, Beschriftung bleibt.
-- **Eine Erklärung = eine Datei** `js/explain/<id>.js` (die ID ist der Dateiname): `export default { accent, scenes: [{ run }], phone, viewBoxes, tools, wide, prepare }`. Laden, Handy-Fassung wählen und beim Blättern abbrechen macht `js/engine/stage.js` (`loadStage(id, ctx)` → `{ count, play(svg, n), stop() }`); der Player hängt die Bühne über `onShow` des stepPlayer an. Texte in `i18n/<lang>.json` unter `<subject>.explanation.<id>.…`; `data/explain/<id>.json` verweist nur darauf, im Code nur `D.t("key")`. `tools` erweitert den Werkzeugkasten (z. B. `chemistryTools` aus `js/engine/molecule.js`).
+- **Eine Erklärung = eine Datei** `js/explain/<id>.js` (die ID ist der Dateiname): `export default { accent, scenes: [{ run }], phone, tools, wide, prepare }`. Laden, Handy-Fassung wählen und beim Blättern abbrechen macht `js/engine/stage.js` (`loadStage(id, ctx, crops)` → `{ count, play(svg, n), stop() }`; `crops` aus `cropsOf(id, scenes)`, siehe „Ausschnitt der Bühne“). Die Maße der ganzen Fläche stehen nur in `js/engine/stage-size.js` (`STAGE_SIZE`). der Player hängt die Bühne über `onShow` des stepPlayer an. Texte in `i18n/<lang>.json` unter `<subject>.explanation.<id>.…`; `data/explain/<id>.json` verweist nur darauf, im Code nur `D.t("key")`. `tools` erweitert den Werkzeugkasten (z. B. `chemistryTools` aus `js/engine/molecule.js`).
 - **Szene:** im Code `{ run: async function (D) { … } }`, in der Textdatei `{ title, text }`. `text` ist kurzes HTML (2–4 Absätze, Merkhilfe als `<p class="hint">`). Schritte als Kärtchen: `<ol class="steps steps--cards"><li>…</li></ol>`, Merkhilfe als `<p class="hint">` (Aufbau und Aussehen: [Schritte](steps.md)). Fett ohne Farbe mit `<strong>`; Wörter in der Farbe einer Rechnung mit `<b class="st-…">`.
 - `run` zeichnet in das SVG (`viewBox 0 0 600 340`) mit dem Werkzeugkasten `D`: `el`, `txt`, `tween`, `wait`, `fadeIn`, `makeAtom`/`buildAtom`/`showAll`/`markOuter`, `miniTable` (`mark(fn, "row"|"col"|"on"|"hot"|"dim")`), `sparkle`, `cheer`/`calm`, `t`. Alle Animationen über `D.tween`/`D.wait`, damit der Player sie beim Blättern abbrechen kann.
-- **Handy-Fassung im Hochformat:** jede Erklärung hat `phone: { viewBox: "0 0 260 270", scenes }` (gleich viele Szenen). Auf dem Handy (bis 600 px, `PHONE` aus `js/core/phone.js`; nur `stage.js` fragt das ab, nie ein Skript) setzt `stage.js` diese viewBox und `expl-stage--tall`. Die Szenen werden einmal geschrieben (`scenes(M)`), Lage und Größe kommen aus einem **Maßblatt** je Bühne (`PC`, `PHONE`). Schrift nie verkleinern, sondern umstellen (untereinander statt nebeneinander, Beschriftung unter das Bild, lange Sätze zweizeilig); Zeichnungen dürfen kleiner werden. Größen nur für die Handy-Bühne stehen in `explainer.css` unter `.expl-stage.expl-stage--tall …`. Der PC bleibt pixelgleich.
+- **Ausschnitt der Bühne:** Die Bühne zeigt nicht die ganze Fläche (PC 600 × 340, Handy 260 × 270), sondern je Szene einen Ausschnitt um ihren Inhalt, für PC und Handy getrennt. Das Werkzeug `npm run fit-drawings` bestimmt ihn nach dem Schreiben oder Ändern und schreiben ihn in die Daten (`viewBox` und `phoneViewBox` je Szene); die Seite misst nichts, `stage.js` setzt nur den gespeicherten Wert. Ohne Wert zeigt die Bühne die ganze Fläche. Gemessen wird eine Szene von ihrem Anfang bis zu ihrem Ende: `stage.js` setzt am `svg` `data-scene` (Nummer ab 0) beim Start und `data-scene-done`, wenn `run` fertig ist.
+
+  | Werkzeug | für | schreibt in | Regel |
+  |---|---|---|---|
+  | `npm run fit-drawings [id …]` (`tools/fit-drawings.js`) | Bilder: Szenen der Erklärungen | `scenes[]` von `data/explain/<id>.json` ([Daten: Erklärungen](data.md#erklärungen)) | Alles, was die Szene im Lauf zeigt (bewegte Teile an jeder Stelle), plus Rand, mittig, ohne Obergrenze für die Vergrößerung. Nie größer als die ganze Fläche und immer innerhalb von ihr: Bilder sind für die Fläche gezeichnet und werden nur vergrößert. Eine Szene nur aus Formelzeilen bekommt die Regel der Formeln: Formeln plus Rand, mittig, höchstens 1,6-fach vergrößert (Ausschnitt mindestens PC 375 × 213, Handy 163 × 169), so gilt die Schriftgröße der Klasse `.expl-lines`; nur zu große Formeln machen den Ausschnitt größer und die Schrift kleiner, auf dem Handy höchstens auf 80 % (Ausschnitt höchstens 325 × 338). Braucht es mehr, schreibt das Werkzeug für die Szene keinen Wert und nennt den Grund (Zeile zu breit oder zu viele Zeilen). Eine Szene, die selbst zoomt (setzt die `viewBox`, z. B. Linse, Schatten), bekommt keinen Ausschnitt; das Werkzeug meldet sie. Nicht mitgezählt: Funkeln (`.spark`), Unsichtbares (Deckkraft 0, ohne Füllung und Strich); im `foreignObject` zählen nur ganze Formeln und ganze Bilder (`.katex-html`, `.expl-image svg`, `.step-arrow svg`). |
+
+  Jeder Ausschnitt hat das Seitenverhältnis der ganzen Fläche (PC 600 : 340, Handy 260 : 270); das Werkzeug vergrößert ihn dafür in Breite oder Höhe. So bleiben Bühne und Dialog in jedem Schritt gleich groß. Rand: PC 16, Handy 10 (Einheiten der Fläche). Messen und Regel: `tools/stage-crop.js`.
+- **Handy-Fassung im Hochformat:** jede Erklärung hat `phone: { viewBox: "0 0 260 270", scenes }` (gleich viele Szenen). Auf dem Handy (bis 600 px, `PHONE` aus `js/core/phone.js`; nur `stage.js` fragt das ab, nie ein Skript) setzt `stage.js` diese viewBox und `expl-stage--tall`. Die Szenen werden einmal geschrieben (`scenes(M)`), Lage und Größe kommen aus einem **Maßblatt** je Bühne (`PC`, `PHONE`). Schrift nicht von Hand verkleinern, sondern umstellen (untereinander statt nebeneinander, Beschriftung unter das Bild, lange Sätze zweizeilig); Zeichnungen dürfen kleiner werden. Eine Formelzeile, die breiter ist als die Bühne, verkleinert der Ausschnitt (siehe „Ausschnitt der Bühne“). Größen nur für die Handy-Bühne stehen in `explainer.css` unter `.expl-stage.expl-stage--tall …`. Der PC bleibt pixelgleich.
 - **Beschriftungen auf der PC-Bühne** (`.note`, `.count`, `.formula-tag`, `.col-head`, Uhr/Strecke): schwarz und 20 px. Ausgenommen: farbige Beschriftungen mit Bedeutung, Flächentexte `.area-text`, `wide`-Erklärungen und die Handy-Bühne.
 - **Brüche** (`js/explain/fraction-calculation.js`): Rechnungen als Zeilen aus `fr(numerator, denominator)`, ausgerichtet am ersten „=“. Ab Zeile 2 ist alles grau (`.off`), nur das Wichtige farbig: grün Zähler, lila Nenner/Hauptnenner, blau Erweitern/Kürzen, gelb Kehrwert bzw. „irgendein“ Wert, rot Klammer (Farben `--st-…` im Player). Nie lila und blau im selben Bruch. Erlaubte Farbwörter in den Rechenzeilen sind nur `red`, `purple`, `blue`, `green`, `yellow`, `dark`; ein anderes Wort zeichnet die Stelle ohne Farbe und gibt eine Warnung (`console.warn`). Die Farben selbst stehen nur in der CSS (`--st-…`, dazu `--expl-lines-dark: var(--text)` und `--expl-lines-faded: var(--draw-faded)` auf `.expl-dialog`); der Code liest sie zur Laufzeit und hat keine eigenen Farbwerte. Weil KaTeX nur Hex-Farben annimmt, sind diese Tokens Hex-Werte, nie `color-mix`.
 - **Keine Farben im Zeichencode.** Füllungen und Linien kommen aus Klassen in `explainer.css` (`.frame`, `.guide`, `.area-a2`, …), Farben als Variablen oben im `.expl-dialog`-Block. Atome färbt `makeAtom(x, y, { tone })` (Stoffgruppe oder `green`/`rose`/`purple`/`blue` → Klasse `tone-…`). `text-anchor` setzen die Klassen; andere Ausrichtung über `.text-start`/`.text-end`. Zur Laufzeit berechnete Schriftgrößen: `--fs` bei `.num-step`/`.num-result`, sonst das Attribut `font-size`.
@@ -170,3 +178,49 @@ Weitere feste Farben in diesen Gruppen gibt es nicht.
 **Abgrenzung:** Zu den Bühnen-Regeln gehören nur die Zeichnungs-Klassen unter `.expl-stage` und `.expl-lines`/`.expl-image`. Textkarte ([Schritte](steps.md)) und Player-Rahmen (`.expl-dialog`, `.expl`, Fläche von `.expl-stage`, `.expl-card`, `.expl-nav`, `.expl-dots`) stehen oben.
 
 **Bilder auf der Bühne:** Ein Skript, das ein SVG-Bild zeigt (z. B. den Pfeil in „Formel umstellen“), holt es über `D.image(path)` (`inlineSvg` aus `js/core/dom.js`). Ein eigenes Custom Element gibt es nicht.
+
+## Lösungsweg-Bühne
+
+Gilt nur für die Lösungswege im Probetest (`openWorkedSolution` in `js/engine/explainer.js`, `solutionLines` in `js/explain/katex-lines.js`); Erklärungen der Lernkarten und Übungen behalten ihre Form. Welche Inhalte, sagt der Skill `schuelergerecht-erklaeren`.
+
+Die Bühne zeigt Formelzeilen (KaTeX) in festem Aufbau, in jedem Schritt gleich, alles sofort (kein Einblenden nacheinander). Sie ist HTML, kein SVG: `div.expl-lines.expl-lines--solution` steht direkt in `div.expl-stage` (das SVG der Vorlage ist `hidden`), mittig, mit der festen Schriftgröße der Klasse `.expl-lines`; nichts wird gemessen oder verkleinert, es gibt keinen Ausschnitt (`viewBox`). Sie erweitert den vorhandenen Block `.expl-lines` (`js/explain/katex-lines.js`, `solutionLines`) nach seinem Muster: neue Teile sind Elemente `.expl-lines__…`, Spielarten Modifikatoren `.expl-lines--…`. Die Rechenzeilen sind das vorhandene Raster `.expl-lines__grid` mit `.expl-lines__left`, `.expl-lines__equals`, `.expl-lines__term`.
+
+**Rechenschritt**
+```
+div.expl-lines.expl-lines--solution      Spalte (untereinander, anders als `.expl-lines` allein), mittig
+  div.expl-lines__top                    die ganze Aufgabe, wie der Schritt davor endet
+    span.expl-lines__op                  rechts daneben, nur bei Gleichungen: die Umformung („| −p“)
+  hr.expl-lines__rule                    gestrichelte Linie
+  div.expl-lines__grid                   je Handlung eine Zeile, am „=“ ausgerichtet (vorhanden)
+  hr.expl-lines__rule                    gestrichelte Linie
+  div.expl-lines__result                 Ergebnis des Schritts
+```
+**Letzter Schritt:** statt `div.expl-lines__result` der Kasten `div.expl-lines__final` mit dem Endergebnis ohne Farben (Aussehen unter „Farben“).
+
+**Vorab-Schritt** („Worauf läuft es hinaus?“, ohne Rechnen)
+```
+div.expl-lines.expl-lines--solution.expl-lines--preview
+  div.expl-lines__top                    die Aufgabe
+  hr.expl-lines__rule                    dieselbe Linie wie im Rechenschritt
+  div.expl-lines__pattern                Muster oder Ziel, Spalte für Spalte genau unter der Aufgabe
+```
+Aufgabe und Muster stehen spaltengleich: Der Autor schreibt beide mit gleich vielen Teilen (`top` und `pattern` als Liste, ein Eintrag je Glied oder Rechenzeichen), die Seite macht jede Spalte so breit wie ihren breiteren Eintrag. Von Hand gesetzte Platzhalter (`\hphantom`) gibt es nicht. Die Linie ist immer `hr.expl-lines__rule`, nie eine Linie in der Formel (`\hline`, `\hdashline`).
+
+- Braucht ein Schritt keine Rechenzeile (z. B. nur die Umformungsangabe), folgt auf die Linie gleich `div.expl-lines__result`. Ist die einzige Zeile schon das Ergebnis des Schritts, entfallen die zweite Linie und `div.expl-lines__result`; ist sie ein erklärender Zwischenschritt (das Ergebnis sieht anders aus), bleiben beide; der letzte Schritt hat immer `div.expl-lines__final`.
+- **Farben je Schritt deutlich unterscheidbar:** Blau und Lila nie im selben Schritt (wie bei den Brüchen).
+- **Farben:** die vorhandenen Bühnen-Farben `--st-…` über `\st{…}{…}` in der Formel und `<b class="st-…">` im Kartentext ([Daten: Probetest](data.md#probetest)); grau `--expl-lines-faded`, schwarz `--expl-lines-dark`. Unmarkiertes: in `div.expl-lines__top` grau (der Teil, der in diesem Schritt nicht betrachtet wird; im ersten Rechenschritt schwarz über den Modifikator `div.expl-lines__top.expl-lines__top--first`), in `div.expl-lines__grid` und `div.expl-lines__result` schwarz. Was oben grau ist, kommt in den Rechenzeilen nicht vor. Kasten `__final`: Fläche leicht grün, Rand kräftiger grün, beide aus `--success` mit `color-mix` in der Werte-Datei, wie `--choice-fill` in `css/values/quiz.css`; keine neue Farbe.
+- **Werte** (`css/values/player.css`; die Zahl der Spalten im Vorab setzt die Seite als `--expl-lines-columns` am Element):
+
+  | Klasse | Variable | wirkt auf | Wert |
+  |---|---|---|---|
+  | `.expl-lines--solution` | `--expl-lines-solution-gap` | gap zwischen Aufgabe, Linie, Zeilen und Ergebnis | `--sp-3` |
+  | `.expl-lines__top` | `--expl-lines-top-color` | color | `--expl-lines-faded` |
+  | `.expl-lines__top` | `--expl-lines-op-gap` | gap Aufgabe → Umformung | `--sp-4` |
+  | `.expl-lines__top--first` | `--expl-lines-top-color` | color | `--expl-lines-dark` |
+  | `.expl-lines__rule` | `--expl-lines-rule-border` | border-top | 2px dashed `--border-strong` |
+  | `.expl-lines__rule` | `--expl-lines-rule-width` | width | 70% |
+  | `.expl-lines__final` | `--expl-lines-final-fill` | background | color-mix(in srgb, `--success` 10%, transparent) |
+  | `.expl-lines__final` | `--expl-lines-final-border` | border | 2px solid `--success` |
+  | `.expl-lines__final` | `--expl-lines-final-radius` | border-radius | `--r-md` |
+  | `.expl-lines__final` | `--expl-lines-final-pad` | padding | `--sp-2` `--sp-4` |
+- **Handy:** `div.expl-lines__top` mit festem Umbruch in zwei Zeilen.

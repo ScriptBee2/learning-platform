@@ -8,7 +8,9 @@ import { resolveTexts } from "../core/i18n.js";
 import { MathTex, setMath } from "../core/math.js";
 import { openOverlay, closeButton, uniqueId } from "../core/dialog.js";
 import { createNarrator } from "../core/mascot.js";
-import { loadStage } from "./stage.js";
+import { cropsOf, loadStage } from "./stage.js";
+import { isSolutionStep, solutionLines } from "../explain/katex-lines.js";
+import { solutionLine, BREAK } from "./exercises.js";
 
 // .sbs-button: one explanation on a card
 // the button is locked while the explanation loads (no second dialog from a double click);
@@ -100,19 +102,26 @@ export function stepPlayer({ steps, dots, label, title, back, next, titles, t, o
 // options: onBack (opened from a card: „Zurück“ in the first step leads back there), accent,
 // beforeOpen (called once the explanation is loaded, right before the dialog opens), onClose
 export async function openExplanation(id, ctx, { onBack = null, accent, beforeOpen, onClose } = {}) {
-  const { t, profile } = ctx;
+  const { t } = ctx;
   let narrator = null;
-  // texts and stage in parallel; the stage needs the labels of the texts
-  const texts = loadExplanation(id).then(raw => resolveTexts(raw, t));
+  // texts and stage in parallel; the stage needs the labels of the texts and the crops of the scenes
+  const raw = loadExplanation(id);
+  const texts = raw.then(file => resolveTexts(file, t));
   const [data, stage] = await Promise.all([
     texts,
-    texts.then(resolved => loadStage(id, { t, labels: resolved.labels, narrator: () => narrator })),
+    texts.then(async resolved => loadStage(id, { t, labels: resolved.labels, narrator: () => narrator }, cropsOf(id, (await raw).scenes))),
   ]);
   if (!data.scenes?.length) throw new Error(`explanation ${id} has no scenes`);
   if (stage.count !== data.scenes.length) {
     throw new Error(`explanation ${id}: ${stage.count} stage scenes for ${data.scenes.length} scene texts`);
   }
   beforeOpen?.();
+  return showExplanation(data, stage, ctx, { onBack, accent, onClose, setNarrator: figure => (narrator = figure), getNarrator: () => narrator });
+}
+
+// the dialog of an explanation: data { title, subtitle, scenes: [{ title, text }] } (texts resolved), stage from stage.js
+function showExplanation(data, stage, ctx, { onBack = null, accent, onClose, setNarrator, getNarrator }) {
+  const { t, profile } = ctx;
   const scenes = data.scenes;
   const dialog = cloneTemplate("explainer").firstElementChild;
   translateDom(dialog, t);
@@ -142,7 +151,7 @@ export async function openExplanation(id, ctx, { onBack = null, accent, beforeOp
   const title = dialog.querySelector(".expl-card__title");
   back.textContent = `← ${t("common.back")}`;
 
-  const entry = openOverlay(dialog, { focus: close, onClose: () => { stage.stop(); narrator?.destroy(); narrator = null; onClose?.(); } });
+  const entry = openOverlay(dialog, { focus: close, onClose: () => { stage.stop(); getNarrator()?.destroy(); setNarrator(null); onClose?.(); } });
   close.addEventListener("click", entry.close);
   const player = stepPlayer({
     steps, dots, label: step, title, back, next, t,
@@ -156,17 +165,57 @@ export async function openExplanation(id, ctx, { onBack = null, accent, beforeOp
       next.textContent = last ? t("common.done") : t("common.next");
       stage.play(svg, n);
     },
-    talk: () => narrator?.talk(),
+    talk: () => getNarrator()?.talk(),
   });
   dialog.querySelector(".expl-replay").addEventListener("click", () => player.show(player.index));
   createNarrator(profile, dialog.querySelector(".expl-narrator"))
     .then(figure => {
       if (entry.closed) return figure.destroy();
-      narrator = figure;
-      narrator.talk();
+      setNarrator(figure);
+      figure.talk();
     })
     .catch(error => console.warn(error));
   return entry;
+}
+
+// A worked solution (mock-test.json field solution [{ title, top, …, cards }], texts resolved) as an explanation
+// (mock test, design/mock-test.md): the stage is the solution stage, HTML instead of the SVG (design/player.md,
+// „Lösungsweg-Bühne“); the card shows the cards of the step. title, subtitle: the head of the dialog.
+export async function openWorkedSolution(solution, ctx, { title, subtitle = "" }) {
+  // a solution without steps or a step without top or cards is not shown (js-regelwerk 2.4)
+  if (!Array.isArray(solution) || !solution.length) throw new Error("worked solution without steps");
+  const broken = solution.findIndex(step => !isSolutionStep(step) || !Array.isArray(step.cards) || !step.cards.length);
+  if (broken >= 0) throw new Error(`worked solution: step ${broken + 1} is not { title, top, cards }`);
+  let narrator = null;
+  // the first working step (not the preview) shows its task dark
+  const firstWorking = solution.findIndex(step => !step.preview);
+  // no phone version yet: a fixed break \\ in the data is read as a space (design/data.md, „Probetest“)
+  const lines = tex => [`\\displaystyle ${String(tex).split(BREAK).join(" ")}`];
+  const stage = {
+    count: solution.length,
+    wide: false,
+    play(svg, index) {
+      const host = svg.parentElement;
+      svg.setAttribute("hidden", "");   // an SVG element has no .hidden property
+      host.querySelector(":scope > .expl-lines")?.remove();
+      host.append(solutionLines(host, solution[index], {
+        first: index === firstWorking,
+        toLines: row => [solutionLine(row)],
+        top: lines,
+      }));
+      narrator?.cheer();
+    },
+    stop() {},
+  };
+  const data = {
+    title,
+    subtitle,
+    scenes: solution.map(step => ({
+      title: step.title,
+      text: `<ol>${step.cards.map(card => `<li>${card}</li>`).join("")}</ol>`,
+    })),
+  };
+  return showExplanation(data, stage, ctx, { setNarrator: figure => (narrator = figure), getNarrator: () => narrator });
 }
 
 // buttons with data-explain anywhere on the page, and the anchor #<id> of an explanation of this topic

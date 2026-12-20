@@ -13,11 +13,8 @@
   --text-size: var(--fs-md);
   --expl-steps-display: grid;
 }
-.expl-steps section {
-  --expl-steps-section-visibility: hidden;
-  --expl-steps-section-display: flex;
-}
-.expl-steps section.on { --expl-steps-section-visibility: visible; }
+.expl-steps section { --expl-steps-section-display: none; }
+.expl-steps section.on { --expl-steps-section-display: flex; }
 .expl-steps b { --bold-color: var(--mark); }
 .steps--cards li, .hint {
   --small-card-fill: var(--surface);

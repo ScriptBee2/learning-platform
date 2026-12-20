@@ -4,27 +4,39 @@
   "scenes": [
     {
       "title": "i18n:physics.explanation.density.scene-1.heading",
-      "text": "i18n:physics.explanation.density.scene-1.text"
+      "text": "i18n:physics.explanation.density.scene-1.text",
+      "viewBox": "0 20 514 291",
+      "phoneViewBox": "0 12 240 249"
     },
     {
       "title": "i18n:physics.explanation.density.scene-2.heading",
-      "text": "i18n:physics.explanation.density.scene-2.text"
+      "text": "i18n:physics.explanation.density.scene-2.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "7 7 247 256"
     },
     {
       "title": "i18n:physics.explanation.density.scene-3.heading",
-      "text": "i18n:physics.explanation.density.scene-3.text"
+      "text": "i18n:physics.explanation.density.scene-3.text",
+      "viewBox": "42 20 548 311",
+      "phoneViewBox": "5 0 249 259"
     },
     {
       "title": "i18n:physics.explanation.density.scene-4.heading",
-      "text": "i18n:physics.explanation.density.scene-4.text"
+      "text": "i18n:physics.explanation.density.scene-4.text",
+      "viewBox": "98 59 404 229",
+      "phoneViewBox": "22 8 217 225"
     },
     {
       "title": "i18n:physics.explanation.density.scene-5.heading",
-      "text": "i18n:physics.explanation.density.scene-5.text"
+      "text": "i18n:physics.explanation.density.scene-5.text",
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.density.scene-6.heading",
-      "text": "i18n:physics.explanation.density.scene-6.text"
+      "text": "i18n:physics.explanation.density.scene-6.text",
+      "viewBox": "43 38 533 302",
+      "phoneViewBox": "0 0 246 256"
     }
   ],
   "labels": {

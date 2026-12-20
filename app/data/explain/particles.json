@@ -4,35 +4,51 @@
   "scenes": [
     {
       "title": "i18n:physics.explanation.particles.scene-1.heading",
-      "text": "i18n:physics.explanation.particles.scene-1.text"
+      "text": "i18n:physics.explanation.particles.scene-1.text",
+      "viewBox": "0 4 575 326",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.particles.scene-2.heading",
-      "text": "i18n:physics.explanation.particles.scene-2.text"
+      "text": "i18n:physics.explanation.particles.scene-2.text",
+      "viewBox": "21 24 557 316",
+      "phoneViewBox": "5 6 250 259"
     },
     {
       "title": "i18n:physics.explanation.particles.scene-3.heading",
-      "text": "i18n:physics.explanation.particles.scene-3.text"
+      "text": "i18n:physics.explanation.particles.scene-3.text",
+      "viewBox": "60 24 505 286",
+      "phoneViewBox": "2 0 256 265"
     },
     {
       "title": "i18n:physics.explanation.particles.scene-4.heading",
-      "text": "i18n:physics.explanation.particles.scene-4.text"
+      "text": "i18n:physics.explanation.particles.scene-4.text",
+      "viewBox": "8 9 584 331",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.particles.scene-5.heading",
-      "text": "i18n:physics.explanation.particles.scene-5.text"
+      "text": "i18n:physics.explanation.particles.scene-5.text",
+      "viewBox": "73 41 527 299",
+      "phoneViewBox": "20 21 240 249"
     },
     {
       "title": "i18n:physics.explanation.particles.scene-6.heading",
-      "text": "i18n:physics.explanation.particles.scene-6.text"
+      "text": "i18n:physics.explanation.particles.scene-6.text",
+      "viewBox": "18 0 582 330",
+      "phoneViewBox": "0 0 256 266"
     },
     {
       "title": "i18n:physics.explanation.particles.scene-7.heading",
-      "text": "i18n:physics.explanation.particles.scene-7.text"
+      "text": "i18n:physics.explanation.particles.scene-7.text",
+      "viewBox": "4 3 592 335",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:physics.explanation.particles.scene-8.heading",
-      "text": "i18n:physics.explanation.particles.scene-8.text"
+      "text": "i18n:physics.explanation.particles.scene-8.text",
+      "viewBox": "26 15 548 311",
+      "phoneViewBox": "0 0 260 270"
     }
   ],
   "labels": {

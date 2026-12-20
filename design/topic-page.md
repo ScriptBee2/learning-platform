@@ -36,9 +36,9 @@ body.page.page--scroll.page--topic.page--with-sidebar   Spalte
     header.topbar                        PC: Text mittig (über die ganze Fläche links der Seitenleiste) · Handy: füllt den Rest, Text links
       div.topbar__row                    Zeile mit Umbruch, Grundlinie (PC mittig)
         h1.topbar__title
-        span.topbar__hint                nur PC
+        span.topbar__hint                nur PC; fehlt, wenn der Hauptteil keinen Hinweis hat (`MAIN` ohne `hint`, z. B. Probetest)
   main.container                         Spalte, steht mittig (max-width `--content-max`)
-    p.pages-notice                     nur Handy, Text mittig
+    p.pages-notice                     nur Handy, Text mittig; fehlt ohne Hinweis
     section.rule-section (je Kapitel)    → „Kapitel und Lochkarten“
   aside.sidebar                          → „Seitenleiste“ (nur PC; Handy: nur als Lernkarten-Ansicht)
   nav.bottombar                             → „Untere Leiste“ (nur Handy)
@@ -172,6 +172,8 @@ Der Fokus der Lochkarte ist dieser farbige Rand: `.rule-card:focus-visible` hat 
 - Handy: alle Kapitel starten zu (`.is-closed`); jedes klappt für sich auf. Der Streifen bleibt unter dem Handy-Kopf stehen (`top: var(--topic-head-h)`).
 
 ## Seitenleiste (PC)
+
+Die Seitenleiste zeigt die Panels und, wenn der Hauptteil eins mitbringt, dessen Feld zuerst (Probetest: „Tests“). Bleibt sie leer, fallen Seitenleiste und untere Leiste ganz weg, `body` ohne `page--with-sidebar`; ebenso fällt die untere Leiste weg, wenn sie nur den ersten Reiter hätte.
 
 ```
           ┌───────────────────────┐

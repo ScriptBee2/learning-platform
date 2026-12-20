@@ -47,7 +47,7 @@ h2.expl-dialog__title {
   border: var(--stage-border);
   border-radius: var(--stage-radius);
 }
-.expl-stage svg {
+.expl-stage > svg {
   width: 100%;
   height: auto;
   max-height: var(--stage-height);
@@ -100,7 +100,6 @@ h2.expl-dialog__title {
   grid-area: 1 / 1;
   display: var(--expl-steps-section-display);
   flex-direction: column;
-  visibility: var(--expl-steps-section-visibility);
 }
 .expl-steps b { color: var(--bold-color); }
 .steps--cards {
@@ -1146,6 +1145,62 @@ h2.expl-dialog__title {
 }
 .expl-lines .katex {
   font-size: var(--katex-size);
+}
+.expl-lines--solution {
+  display: grid;
+  grid-template-columns: max-content;
+  justify-content: center;
+  align-content: center;
+  justify-items: center;
+  gap: var(--expl-lines-solution-gap);
+}
+.expl-lines--preview {
+  display: grid;
+  grid-template-columns: repeat(var(--expl-lines-columns), auto);
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  justify-items: center;
+  row-gap: var(--expl-lines-solution-gap);
+}
+.expl-lines--preview .expl-lines__top,
+.expl-lines--preview .expl-lines__pattern {
+  display: contents;
+}
+.expl-lines--preview .expl-lines__rule {
+  grid-column: 1 / -1;
+}
+.expl-lines__top,
+.expl-lines__result,
+.expl-lines__final {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.expl-lines__top {
+  color: var(--expl-lines-top-color);
+}
+.expl-lines__top:has(.expl-lines__op) {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  justify-items: center;
+  column-gap: var(--expl-lines-op-gap);
+}
+.expl-lines__op {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+.expl-lines__rule {
+  width: var(--expl-lines-rule-width);
+  border: 0;
+  border-top: var(--expl-lines-rule-border);
+}
+.expl-lines__final {
+  background: var(--expl-lines-final-fill);
+  border: var(--expl-lines-final-border);
+  border-radius: var(--expl-lines-final-radius);
+  padding: var(--expl-lines-final-pad);
 }
 .expl-stage--tall .expl-lines {
   font-size: var(--expl-lines-size);
