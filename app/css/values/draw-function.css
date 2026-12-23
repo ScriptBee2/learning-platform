@@ -27,7 +27,10 @@
   --plot-direction: row;
   --plot-body-top: var(--gap-title-content);
 }
-.plot__plane { --plot-plane-width: 460px; }
+.plot__plane {
+  --plot-plane-width: 460px;
+  --plot-plane-fill: var(--surface);
+}
 .plot__side { --plot-side-width: max-content; }
 .plot-line {
   --plot-line-pad: var(--sp-3) var(--sp-6) var(--sp-3) var(--sp-3);

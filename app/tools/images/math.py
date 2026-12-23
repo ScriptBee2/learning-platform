@@ -885,5 +885,5 @@ if __name__ == "__main__":
                    linear_m_n, linear_draw_graph, linear_special_cases, linear_slope, linear_monotonic,
                    linear_point_and_gradient, linear_two_points, linear_parallel_through_point, linear_point_test,
                    linear_function_value, linear_x_for_y, linear_zero, linear_calculate_zero, linear_y_intercept,
-                   linear_parallel, linear_intersection, linear_calculate_intersection, linear_no_intersection,
+                   linear_parallel, linear_calculate_intersection, linear_no_intersection,
                    mock_task_2c, mock_task_3a, mock_task_3b, mock_task_6b])

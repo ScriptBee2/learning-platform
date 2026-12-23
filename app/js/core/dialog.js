@@ -1,7 +1,8 @@
 // Dialogs (design/base-components.md, Dialoge): overlay over everything, the dialog in it.
 // Closing by ×, a click beside it and Escape. While open, the focus is in the dialog and every other child of body
 // is inert; on closing both are taken back and the focus returns to the element that opened it.
-// On the phone, panels open as a view (.overlay--view, design/topic-page.md): the same dialog, other values.
+// On the phone, panels open as a view (.overlay--view, design/topic-page.md): the same dialog, other values. A view
+// covers only the content (main, aside): head with back and home, bottom bar and tip mascot stay usable.
 import { make } from "./dom.js";
 import { PHONE } from "./phone.js";
 
@@ -15,18 +16,17 @@ document.addEventListener("keydown", event => {
 
 // dialog: div.dialog with role, aria-modal and its label already set
 // options: view ("phone": a view of the bottom bar on the phone, a normal dialog on the PC; "fixed": always a view
-// on the phone, .overlay--view-fixed; with both the bottom bar stays usable), onClose, escape (replaces closing by Escape and by a click beside),
+// on the phone, .overlay--view-fixed; with both only main and aside become inert), onClose, escape (replaces closing by Escape and by a click beside),
 // focus (the element that gets the focus; without it the dialog itself with tabindex="-1"),
-// keep (children of body that stay usable, e.g. the bottom bar under a phone view)
+// keep (further children of body that stay usable)
 export function openOverlay(dialog, { view = null, onClose, escape, focus, keep = [] } = {}) {
   const returnFocus = document.activeElement;
   const kind = view === "fixed" ? "overlay--view-fixed" : view === "phone" && PHONE.matches ? "overlay--view" : null;
   const overlay = make("div", kind ? `overlay ${kind}` : "overlay");
-  const bottombar = document.querySelector("nav.bottombar");
-  if (kind && bottombar) keep = [...keep, bottombar];
   overlay.append(dialog);
-  // only what this dialog made inert is given back (a dialog over a dialog)
-  const madeInert = [...document.body.children].filter(child => !child.inert && !keep.includes(child));
+  // only what this dialog made inert is given back (a dialog over a dialog); a view only what lies under it
+  const covered = child => !kind || child.matches("main, aside");
+  const madeInert = [...document.body.children].filter(child => !child.inert && !keep.includes(child) && covered(child));
   for (const child of madeInert) child.inert = true;
   document.body.append(overlay);
   if (focus) focus.focus();

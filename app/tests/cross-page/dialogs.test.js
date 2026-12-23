@@ -123,16 +123,17 @@ test("quit question on the phone: the focus goes to 'Keep learning', Escape clos
   }
 });
 
-// On the phone a learning window is a view over the page; the bottom bar stays usable (design/topic-page.md,
-// "Untere Leiste"), everything else behind the view does not.
-test("phone view: Tab reaches the tabs of the bottom bar and nothing else outside the view", async () => {
+// On the phone a learning window is a view over the page. It covers only the content (main, aside): head with back
+// and home, the bottom bar and the tip mascot stay usable (design/base-components.md, "Dialoge"); what lies under
+// the view does not.
+test("phone view: Tab reaches head and bottom bar, nothing of the content under the view", async () => {
   await page.viewport(390, 844);
   try {
     await app.open(TOPIC);
     await waitForRole(page, "button", DE("quiz.title"));
     await click(page, "button", DE("quiz.title"));
     await page.waitFor(`${open}.length === 1`);
-    const bar = [], outside = [];
+    const bar = [], head = [], under = [];
     let last = "dialog";
     for (let i = 0; i < 40; i++) {
       await press(page, "Tab");
@@ -140,14 +141,20 @@ test("phone view: Tab reaches the tabs of the bottom bar and nothing else outsid
         const el = document.activeElement;
         if (!el || el === document.body) return "body";   // out of the page for one step (see the Tab test above)
         if (${open}.some(d => d.contains(el))) return "dialog";
-        return el.closest("nav") ? "bar:" + el.textContent.trim() : "outside:" + (el.getAttribute("aria-label") || el.textContent.trim()).slice(0, 40);
+        const name = (el.getAttribute("aria-label") || el.textContent.trim()).slice(0, 40);
+        if (el.closest("nav")) return "bar:" + el.textContent.trim();
+        if (el.closest(".topic-head")) return "head:" + name;
+        if (el.closest("main, aside")) return "under:" + name;
+        return "other:" + name;   // the tip mascot
       })()`);
       if (where.startsWith("bar:")) bar.push(where.slice(4));
-      if (where.startsWith("outside:")) outside.push(where.slice(8));
-      if (where === "body" && last === "body") outside.push(`Tab ${i + 1}: body twice in a row, the focus is lost`);
+      if (where.startsWith("head:")) head.push(where.slice(5));
+      if (where.startsWith("under:")) under.push(where.slice(6));
+      if (where === "body" && last === "body") under.push(`Tab ${i + 1}: body twice in a row, the focus is lost`);
       last = where;
     }
-    assert.deepEqual(outside, [], "focus behind the view");
+    assert.deepEqual(under, [], "focus on the content under the view");
+    assert.ok(head.length >= 2, `back and home cannot be reached with Tab: ${head}`);
     assert.ok(bar.includes(DE("quiz.title")), `the bar cannot be reached with Tab: ${bar}`);
   } finally {
     await page.viewport();

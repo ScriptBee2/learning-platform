@@ -116,6 +116,7 @@ div.overlay  (Handy: .overlay--view)
 | `.plot__body` | `--plot-direction` | flex-direction | row | column |
 | `.plot__body` | `--plot-body-top` | padding-top (Titelzeile → Inhalt; am Handy ohne Titelzeile: Handy-Kopf → Inhalt) | `gap-title-content` | `--sp-5` |
 | `.plot__plane` | `--plot-plane-width` | width | 460px | 100% |
+| `.plot__plane` | `--plot-plane-fill` | background (am Handy liegt die Ansicht ohne Fläche auf dem Seitengrund; das Gitter braucht den hellen Grund) | `--surface` | wie PC |
 | `.plot__side` | `--plot-side-width` | width | max-content | auto |
 | `.plot-line` | `--plot-line-pad` | padding (keine Beziehung passt: oben · rechts · unten · links, links mit dem Haken) | `--sp-3` `--sp-6` `--sp-3` `--sp-3` | `--sp-3` `--sp-4` `--sp-3` `--sp-3` |
 | `.plot-line` | `--plot-line-color` | border-left (Farbe), accent-color des Hakens | `--plot-f` | wie PC |

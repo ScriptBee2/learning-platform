@@ -236,19 +236,6 @@
           ]
         },
         {
-          "label": "i18n:math.linear-functions.punch-card.intersection.title",
-          "card": "f(x) = g(x)",
-          "image": "assets/images/math/linear-intersection.svg",
-          "formula": "f(x) = g(x)",
-          "inWords": "i18n:math.linear-functions.punch-card.intersection.in-words",
-          "examples": [
-            {
-              "tex": "2x + 1 = -x + 4 \\;\\Rightarrow\\; x = 1",
-              "note": "i18n:math.linear-functions.punch-card.intersection.example-1.note"
-            }
-          ]
-        },
-        {
           "label": "i18n:math.linear-functions.punch-card.calculate-intersection.title",
           "card": "f(x) = g(x)",
           "image": "assets/images/math/linear-calculate-intersection.svg",
@@ -256,7 +243,7 @@
           "inWords": "i18n:math.linear-functions.punch-card.calculate-intersection.in-words",
           "examples": [
             {
-              "tex": "f(\\st{green}{1}) = 2 \\cdot 1 + 1 = 3",
+              "tex": "2x + 1 = -x + 4 \\;\\Rightarrow\\; x = 1",
               "note": "i18n:math.linear-functions.punch-card.calculate-intersection.example-1.note"
             }
           ]
