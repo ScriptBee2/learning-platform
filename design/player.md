@@ -53,7 +53,7 @@ div.dialog.expl-dialog                   Spalte
     button.close                         rechts außen
   div.expl                               Raster (Spalten Bühne 1.35 Teile | Textkarte 1 Teil, mindestens 300 px; eine Zeile `minmax(0, 1fr)`; Bühne und Textkarte `min-height: 0`)
                                          breit: `flex: 1 1 auto` (der Dialog ist fest hoch, `--dialog-height`) · schmal: füllt den Rest
-                                         Player schmal: Raster (eine Spalte; Zeilen auto 1fr: Bühne oben, Textkarte darunter)
+                                         Player schmal: Raster (eine Spalte; Zeilen `minmax(0, 2fr) minmax(0, 3fr)`: Bühne oben 40 %, Textkarte darunter 60 %, in jedem Schritt gleich hoch)
     div.expl-stage                       Zeile, mittig
       svg                                volle Breite; Höhe aus dem Seitenverhältnis seiner `viewBox` (meist 600 × 340); in der [Lösungsweg-Bühne](#lösungsweg-bühne) `hidden` oder als Bild in deren `div.expl-lines__image`
       div.expl-lines.expl-lines--solution  nur in der [Lösungsweg-Bühne](#lösungsweg-bühne) (Probetest und Lernkarten-Schritte in ihrem Aufbau), statt des SVG: HTML, volle Breite
@@ -70,15 +70,16 @@ Im Player heißen die Spalten „breit“ und „schmal“: Er schaltet nach sei
 | `.expl-stage` | `--stage-fill` | background | `--surface-sunken` | wie breit |
 | `.expl-stage` | `--stage-border` | border | 1px solid `--border` | wie breit |
 | `.expl-stage` | `--stage-radius` | border-radius | `--r-lg` | wie breit |
-| `.expl-stage` | `--stage-height` | max-height des SVG | none | 34dvh; Hochformat-Bühne (`.expl-stage--tall`) 44dvh; niedriges Handy mit Hochformat-Bühne 38dvh |
+| `.expl-stage` | `--stage-height` | max-height des SVG | none | 100% (die Bühne ist fest hoch, siehe `--expl-rows`) |
+| `.expl` | `--expl-rows` | grid-template-rows | minmax(0, 1fr) | minmax(0, 2fr) minmax(0, 3fr) |
 | `.expl-dialog` | `--dialog-height` | height | 540px | 100dvh − 2 × Rand Overlay |
 
 Bühne und Textkarte sind gleich hoch. Der Player ist auf dem PC immer 540 px hoch, bei jeder Erklärung und jedem Schritt (höchstens `--window-height`); hat ein Schritt weniger Text, bleibt unten Luft. Passt der Text eines Schritts nicht hinein, wird der Schritt geteilt; nur in einem niedrigeren Fenster scrollt `.expl-steps`. Ist die Textkarte schmaler als 400 px, fallen nur die Punkte weg und die Knöpfe werden seitlich schmaler; die Beschriftung bleibt.
 
 - **Grenzen** (eigene, nur im Player):
   - `(max-width: 1100px)`: Spalten `1fr minmax(300px, 1fr)` (gleich breit, die Textspalte mindestens 300 px).
-  - `(max-width: 860px) and (orientation: portrait), (max-width: 560px)`: eine Spalte (Bühne oben, höchstens 34 % der Bildschirmhöhe, Hochformat-Bühne 44 %), Dialog volle Breite und Bildschirmhöhe minus Overlay-Rand, Rand: Dialog (Handy), Untertitel aus.
-  - `(max-width: 600px) and (max-height: 760px)`: Hochformat-Bühne 38 %.
+  - `(max-width: 860px) and (orientation: portrait), (max-width: 560px)`: eine Spalte (Bühne oben 40 %, Textkarte 60 % der Höhe von `.expl`, fest in jedem Schritt; Bild und Rechnung umschalten), Dialog volle Breite und Bildschirmhöhe minus Overlay-Rand, Rand: Dialog (Handy), Untertitel aus.
+  - `(max-width: 600px) and (max-height: 760px)`: Rand des Dialogs `--sp-3`.
   - `@container (max-width: 400px)` auf der Textkarte, nur im Player (`.expl-dialog .expl-nav`, nicht im Lösungsweg): Punkte aus, Knöpfe seitlich schmaler, Beschriftung bleibt.
 - **Eine Erklärung = eine Datei** `js/explain/<id>.js` (die ID ist der Dateiname): `export default { accent, scenes: [{ run }], phone, tools, wide, prepare, zoom }`. Laden, Handy-Fassung wählen und beim Blättern abbrechen macht `js/engine/stage.js` (`loadStage(id, ctx, crops)` → `{ count, play(svg, n), stop() }`; `crops` aus `cropsOf(id, scenes)`, siehe „Ausschnitt der Bühne“). Die Maße der ganzen Fläche stehen nur in `js/engine/stage-size.js` (`STAGE_SIZE`). der Player hängt die Bühne über `onShow` des stepPlayer an. Texte in `i18n/<lang>.json` unter `<subject>.explanation.<id>.…`; `data/explain/<id>.json` verweist nur darauf, im Code nur `D.t("key")`. `tools` erweitert den Werkzeugkasten (z. B. `chemistryTools` aus `js/engine/molecule.js`). `zoom: true` schaltet [Bild und Rechnung umschalten](#bild-und-rechnung-umschalten) ein (setzt `planeExplanation` in `js/explain/coordinate-plane.js`).
 - **Szene:** im Code `{ run: async function (D) { … } }`, in der Textdatei `{ title, text }`. `text` ist kurzes HTML: Schritte als Kärtchen `<ol class="steps steps--cards"><li>…</li></ol>`, die Hinweis-Karte als `<p class="hint">` (wie viele Karten: Skill `schuelergerecht-erklaeren`; Aufbau und Aussehen: [Schritte](steps.md)). Fett ohne Farbe mit `<strong>`; Wörter in der Farbe einer Rechnung mit `<b class="st-…">`.
@@ -195,7 +196,7 @@ Weitere feste Farben in diesen Gruppen gibt es nicht.
   | `--particle-cold`, `--particle-warm` | `.expl-stage .particle` | `--draw-blue-500`, `--draw-red-500` |
 
   Dazu eine Laufzeit-Variable, die nicht in die Werte-Datei gehört: `--heat` (0 bis 1, setzt das Skript am Teilchen; `.particle` mischt `fill: color-mix(in srgb, var(--particle-warm) calc(var(--heat) * 100%), var(--particle-cold))`).
-- Größen der Handy-Bühne (`.expl-stage--tall …`, z. B. `.calc` 20px) sind Werte derselben Variablen im Handy-Block; die Strahlbreite heißt `--ray-line` (2.5, Handy-Bühne 1.6), die Höchsthöhe der Bühne `--stage-height`.
+- Größen der Handy-Bühne (`.expl-stage--tall …`, z. B. `.calc` 20px) sind Werte derselben Variablen im Handy-Block; die Strahlbreite heißt `--ray-line` (2.5, Handy-Bühne 1.6), die Höchsthöhe des SVG `--stage-height`.
 
 **Klassen statt Stil im Code:** `.note--accent` (Beschriftung in Akzentschrift, fett; Lewis), `kink` (Linse), `pt-transition` und `pt-transition__text` (Platzhalter der Nebengruppen), `item` und `item--nail` …. Die Textfarben `.expl-steps .st-…` (Wörter der Erklärtexte in Stufenfarbe) und `.step-arrow` (Farbe `--text-muted`, Pfeil in „Formel umstellen“, Icon `assets/icons/arrow-down.svg`) stehen ebenfalls in `css/engine/explainer.css`. Maße aus dem Maßblatt einer Szene, die ein HTML-Element braucht (Breite des Bildes in den Brüchen), setzt das Skript als Variable (`--expl-image-width`), die Regel liest sie. Zur Laufzeit berechnete Schriftgrößen (Linse: Schrift gegen den Zoom) setzt das Skript als `style`; das sind keine Design-Werte. Strichbreiten und Strichmuster, die ein Skript als SVG-Attribut für eine einzelne Zeichnung setzt, bleiben Inhalt des Skripts.
 
@@ -278,13 +279,13 @@ Aufgabe und Muster stehen spaltengleich: Der Autor schreibt beide mit gleich vie
   | `.expl-lines__final` | `--expl-lines-final-inner` | padding (keine Beziehung passt) | `--sp-2` `--sp-4` |
   | `.expl-lines__image svg` | `--expl-lines-image-height` | height (Breite aus dem Seitenverhältnis, höchstens die Bühne) | 260px |
 
-**Lernkarten-Schritt** (`sceneLines(D, step, { grey, picture, beside })` in `js/explain/katex-lines.js`; in Erklärungen mit `brickExplanation` als `S.board(step, options)`)
+**Lernkarten-Schritt** (`sceneLines(D, step, { grey, picture, beside, long })` in `js/explain/katex-lines.js`; in Erklärungen mit `brickExplanation` als `S.board(step, options)`)
 
 Derselbe Rahmen wie im Probetest (`solutionLines`), mit fester Schriftgröße 24 px, alles sofort, ohne Ausschnitt. `step` hat die Felder eines Probetest-Schritts (`top`, `op`, `lines`, `result`, `final`), geschrieben als Zeilen aus Stücken wie bei `katexLines` (Text, `[Farbwort, Text]`, `fr(…)`, `"="` bzw. `"= "` am Anfang für die Spalte des „=“); `top`, `result`, `final` auch als ein TeX-Text, `op` als TeX nach dem Strich. Ohne `top` zeigt der Schritt nur sein Bild. `final` steht ohne Farben im Kasten.
 - **Grau:** wie im Probetest. Mit `grey: true` ist Unmarkiertes in `div.expl-lines__top` grau (der Teil, der in diesem Schritt nicht betrachtet wird), in jedem Rechenschritt, auch im ersten. Ohne `grey` ist es schwarz: nur in Schritten, die keinen Teil der Aufgabe herausgreifen (z. B. die ganze Rechnung am Stück).
-- **Bild:** Mit `picture` (`viewBox` des Bildes als „x y Breite Höhe“) wird das SVG der Bühne das Bild des Schritts in `div.expl-lines__image`; die Szene zeichnet und bewegt darin wie bisher (`D.el`, `bricks.js`, `coordinate-plane.js`). Eine Einheit des Bildes ist ein Pixel (Breite als `--expl-lines-image-width` am SVG, gesetzt vom Skript aus dem `viewBox`), so haben Beschriftungen die Größe der Zeilen. Die Zeilen stehen dann in `div.expl-lines__calc` unter dem Bild, mit `beside: true` rechts daneben (`.expl-lines--beside`); die zweite Linie steht dort nur vor einem Ergebnis. Ob daneben oder darunter, sagt das Maßblatt der Szene (PC daneben, Handy darunter).
+- **Bild:** Mit `picture` (`viewBox` des Bildes als „x y Breite Höhe“) wird das SVG der Bühne das Bild des Schritts in `div.expl-lines__image`; die Szene zeichnet und bewegt darin wie bisher (`D.el`, `bricks.js`, `coordinate-plane.js`). Eine Einheit des Bildes ist ein Pixel (Breite als `--expl-lines-image-width` am SVG, gesetzt vom Skript aus dem `viewBox`), so haben Beschriftungen die Größe der Zeilen. Die Zeilen stehen dann in `div.expl-lines__calc` unter dem Bild, mit `beside: true` rechts daneben (`.expl-lines--beside`); die zweite Linie steht dort nur vor einem Ergebnis. Ob daneben oder darunter, sagt das Maßblatt der Szene (PC daneben, Handy darunter). `long: true` gibt dem Rahmen `.expl-lines--long` (kleinere Schrift der Handy-Bühne) für Zeilen, die sonst breiter als die Handy-Bühne wären.
 - **Wechsel der Szene:** `stage.js` holt das SVG zurück in `div.expl-stage`, entfernt den Rahmen und das `hidden`, bevor die nächste Szene beginnt; die Szene bekommt den Kasten der Bühne als `D.stage`.
-- **Handy:** Ist ein solcher Schritt höher als die Bühne sein darf (`--stage-height` der Hochformat-Bühne), scrollt die Bühne (`.expl-stage--tall` mit `.expl-lines--solution`); die Textkarte bleibt.
+- **Handy:** Die Bühne zeigt Bild oder Rechnung ([Bild und Rechnung umschalten](#bild-und-rechnung-umschalten)). Ist das Gezeigte höher als die Bühne, scrollt die Bühne (`.expl-stage--tall` mit `.expl-lines--solution`); die Textkarte bleibt.
 
 ```
 div.expl-lines.expl-lines--solution.expl-lines--drawn[.expl-lines--beside]   nur mit Bild
@@ -298,13 +299,13 @@ div.expl-lines.expl-lines--solution.expl-lines--drawn[.expl-lines--beside]   nur
 
 ## Bild und Rechnung umschalten
 
-Nur auf dem PC, nur in Erklärungen mit `zoom: true` (heute die Karten mit Koordinatensystem über `planeExplanation`) und nur in Schritten mit Bild neben den Zeilen (`.expl-lines--drawn.expl-lines--beside`, [Lernkarten-Schritt](#lösungsweg-bühne)). Die Bühne hat zwei Zustände, `data-view` an `div.expl-stage.expl-stage--zoom`:
+**PC:** nur in Erklärungen mit `zoom: true` (heute die Karten mit Koordinatensystem über `planeExplanation`) und nur in Schritten mit Bild neben den Zeilen (`.expl-lines--drawn.expl-lines--beside`, [Lernkarten-Schritt](#lösungsweg-bühne)). Die Bühne hat zwei Zustände, `data-view` an `div.expl-stage.expl-stage--zoom`:
 - **Bild** (`picture`): Das Bild füllt die Bühne bis auf den Platz der Rechnung, mittig in seinem Kasten; die Zeilen stehen klein daneben.
 - **Rechnung** (`calc`): Die Zeilen in ihrer Größe (`.expl-lines`), mittig im Rest; das Bild klein in der Ecke oben links.
 
-**Ablauf je Schritt** (`stageZoom` in `js/engine/stage.js`): Jeder Schritt beginnt im Zustand Bild, auch nach ↻, Zurück und Weiter. Ist die Szene fertig (`data-scene-done`), bleibt das Bild 1,5 s stehen (`ZOOM_DELAY`, Lesepause, auch bei reduzierter Bewegung), dann gleitet die Bühne zur Rechnung (Breite und Höhe des Bild-Kastens, Schriftgröße der Zeilen; reduzierte Bewegung: ohne Gleiten). Hat das Kind im Schritt selbst umgeschaltet, schaltet die Bühne nicht mehr von selbst. Schritte ohne Bild: kein Knopf, kein Zustand. Handy (Hochformat-Bühne): unverändert, kein Knopf.
+**Ablauf je Schritt** (`stageZoom` in `js/engine/stage.js`): Jeder Schritt beginnt im Zustand Bild, auch nach ↻, Zurück und Weiter. Ist die Szene fertig (`data-scene-done`), bleibt das Bild 1,5 s stehen (`ZOOM_DELAY`, Lesepause, auch bei reduzierter Bewegung), dann gleitet die Bühne zur Rechnung (Breite und Höhe des Bild-Kastens, Schriftgröße der Zeilen; reduzierte Bewegung: ohne Gleiten). Hat das Kind im Schritt selbst umgeschaltet, schaltet die Bühne nicht mehr von selbst. Schritte ohne Bild: kein Knopf, kein Zustand. Handy: gleicher Ablauf, Wechsel ohne Gleiten.
 
-**Knopf** `button.btn.expl-zoom` (Vorlage `html/templates/explainer.html`): sieht aus wie `.btn.expl-replay` (Rand, Ecken, durchsichtig aus `.btn`), quadratisch. Er steht in derselben Zelle von `.expl` wie die Bühne (`grid-area: 1 / 1`, oben rechts, über der Bühne mit `--z-raised`), in beiden Zuständen an derselben Stelle. Im Zustand Bild zeigt er `span.expl-zoom__formula` („f(x)“, kursiv in der Schrift von KaTeX) und schaltet zur Rechnung; im Zustand Rechnung `svg.expl-zoom__picture` (Rahmen mit Berg und Sonne, Strich 1.6 wie die übrigen Symbole) und schaltet zum Bild. `aria-label` aus `explainer.show-calc` bzw. `explainer.show-picture`. Tippen auf das Bild (`.expl-lines__image`) schaltet ebenso.
+**Knopf** `button.btn.expl-zoom` (Vorlage `html/templates/explainer.html`): sieht aus wie `.btn.expl-replay` (Rand, Ecken, durchsichtig aus `.btn`), quadratisch. Er steht in derselben Zelle von `.expl` wie die Bühne (`grid-area: 1 / 1`, PC oben rechts, Handy oben links, über der Bühne mit `--z-raised`), in beiden Zuständen an derselben Stelle. Im Zustand Bild zeigt er `span.expl-zoom__formula` („f(x)“, kursiv in der Schrift von KaTeX) und schaltet zur Rechnung; im Zustand Rechnung `svg.expl-zoom__picture` (Rahmen mit Berg und Sonne, Strich 1.6 wie die übrigen Symbole) und schaltet zum Bild. `aria-label` aus `explainer.show-calc` bzw. `explainer.show-picture`. Tippen auf das Bild (`.expl-lines__image`) schaltet ebenso.
 
 ```
 div.expl                                  Raster
@@ -314,6 +315,8 @@ div.expl                                  Raster
       div.expl-lines__calc                mittig im Rest
   button.btn.expl-zoom                    Zelle 1 / 1, rechts oben
 ```
+
+**Handy** (Hochformat-Bühne): in jeder Erklärung mit Handy-Fassung, in jedem Schritt mit Bild und Zeilen (`.expl-lines__image` und `.expl-lines__calc`). `div.expl-stage.expl-stage--flip` mit `data-view`: Die Bühne zeigt nur das Bild (`picture`, `.expl-lines__calc` aus) oder nur die Zeilen (`calc`, `.expl-lines__image` aus). Das Bild ist höchstens so hoch wie die Bühne (`max-height: 100%`), mittig; Tippen darauf schaltet. Ablauf und Knopf wie auf dem PC, ohne Gleiten; der Knopf steht oben links. Zeilen, die oben über die erste Linie hinausragen, kann der Knopf verdecken (offen).
 
 Das Bild-Seitenverhältnis setzt `sceneLines` als `--expl-lines-image-ratio` am Rahmen (Laufzeit-Wert, nicht in der Werte-Datei).
 
@@ -330,6 +333,7 @@ Das Bild-Seitenverhältnis setzt `sceneLines` als `--expl-lines-image-ratio` am 
 | `.expl-zoom` | `--btn-width` | width (quadratisch) | `--control-height` |
 | `.expl-zoom` | `--pad-button` | padding | 0 |
 | `.expl-zoom` | `--expl-zoom-offset` | margin zum Rand der Bühne (keine Beziehung passt) | `--sp-2` |
+| `.expl-zoom` | `--expl-zoom-side` | justify-self (PC rechts, schmaler Player links) | end; schmal (`.expl .expl-zoom`): start |
 | `.expl-zoom` | `--expl-zoom-icon` | width, height des Bild-Symbols | 1.25em |
 | `.expl-zoom` | `--expl-zoom-formula-font` | font-family von „f(x)“ | KaTeX_Math, serif |
 | `.expl-zoom` | `--expl-zoom-formula-style` | font-style | italic |

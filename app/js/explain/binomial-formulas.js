@@ -98,8 +98,15 @@ export default brickExplanation([
     ];
     const V = { ...M, ...M.overview }, n = A + B, q = V.q;
     const square = V.pad + V.room + n * q + V.gap;            // below the square
-    const { line, width } = V, height = square + rows.length * line;
-    board({}, { picture: `0 0 ${width} ${height}` });
+    // phone: the formulas are the rows of the step (the stage switches between picture and rows), the picture only
+    // the square
+    const split = !M.beside;
+    const { line } = V, width = split ? 2 * (V.pad + V.room) + n * q : V.width;
+    const height = split ? square - V.gap + V.pad : square + rows.length * line;
+    // number | left side | "=" and right side, each in its own column
+    const table = "\\begin{alignedat}{2}" +
+      rows.map(row => "&" + row.replace("\\quad", "\\quad &").replace(" = ", " &= ")).join("\\\\") + "\\end{alignedat}";
+    board(split ? { top: table } : {}, { picture: `0 0 ${width} ${height}`, long: split });
     const x0 = width / 2 - n * q / 2, y0 = V.pad + V.room;
     block(D, V, n, n, parts, x0, y0);
     dim(D, V, "top", x0, x0 + A * q, y0, "a");
@@ -107,7 +114,7 @@ export default brickExplanation([
     dim(D, V, "left", y0, y0 + A * q, x0, "a");
     dim(D, V, "left", y0 + A * q, y0 + n * q, x0, "b");
     await D.wait(500);
-    for (const [i, tex] of rows.entries()) {
+    for (const [i, tex] of (split ? [] : rows).entries()) {
       const label = texLabel(D, M.pad, square + line / 2 + i * line, tex, { anchor: "start", hidden: true });
       await D.fadeIn(label, 380);
       await D.wait(200);

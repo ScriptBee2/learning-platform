@@ -1215,6 +1215,7 @@ h2.expl-dialog__title {
    shows the picture large (data-view="picture") or the rows large ("calc"); the picture fills its box, centred in it,
    box and rows glide between the sizes. The button lies in the corner of the stage, in the same cell of .expl. */
 .expl-stage--zoom,
+.expl-stage--flip,
 .expl-zoom {
   grid-area: 1 / 1;
 }
@@ -1222,7 +1223,7 @@ h2.expl-dialog__title {
   container-type: size;
 }
 .expl-zoom {
-  justify-self: end;
+  justify-self: var(--expl-zoom-side);
   align-self: start;
   margin: var(--expl-zoom-offset);
   z-index: var(--z-raised);
@@ -1262,6 +1263,23 @@ h2.expl-dialog__title {
   justify-self: center;
   font-size: var(--expl-stage-zoom-calc-size);
   transition: font-size var(--expl-stage-zoom-time) ease;
+}
+/* switch picture | rows on the phone: the stage shows only one of both, the picture at most as tall as the stage */
+.expl-stage--flip[data-view="picture"] .expl-lines__calc,
+.expl-stage--flip[data-view="calc"] .expl-lines__image {
+  display: none;
+}
+.expl-stage--flip[data-view="picture"] > .expl-lines {
+  height: 100%;
+}
+.expl-stage--flip .expl-lines__image {
+  min-height: 0;
+  height: 100%;
+  align-items: center;
+  cursor: pointer;
+}
+.expl-stage--flip .expl-lines--drawn .expl-lines__image svg {
+  max-height: 100%;
 }
 /* on the phone such a step can be taller than the stage may be: the stage scrolls, the text card stays */
 .expl-stage--tall:has(> .expl-lines--solution) {

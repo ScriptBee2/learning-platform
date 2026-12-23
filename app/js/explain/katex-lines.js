@@ -196,9 +196,10 @@ export function solutionLines(host, step, { dark = false, toLines, top, picture 
 // options: grey (uncolored parts on top grey, as in the mock test; default: dark, for a step that does not single out
 //   a part of the task, e.g. the whole calculation in one piece),
 //   picture (viewBox "x y width height" of the picture in units of the scene's layout sheet; none: rows only;
-//   with a picture the rows stand in div.expl-lines__calc below it), beside (the rows to the right of the picture).
+//   with a picture the rows stand in div.expl-lines__calc below it), beside (the rows to the right of the picture),
+//   long (rows too wide for the phone stage: the smaller font of .expl-lines--long).
 // Returns the frame. stage.js puts the SVG back and removes the frame when the next scene starts.
-export function sceneLines(D, step, { grey = false, picture = null, beside = false } = {}) {
+export function sceneLines(D, step, { grey = false, picture = null, beside = false, long = false } = {}) {
   const host = D.stage;
   const svg = D.svg;
   COLOR = readColors(host);
@@ -227,6 +228,7 @@ export function sceneLines(D, step, { grey = false, picture = null, beside = fal
       ...(step.final !== undefined ? { final: plain(step.final) } : {}),
     }, { dark: !grey, toLines, top: line => [line], picture: picture ? make("span") : null });
   }
+  frame.classList.toggle("expl-lines--long", long);
   host.querySelector(":scope > .expl-lines")?.remove();
   svg.setAttribute("hidden", "");   // an SVG element has no .hidden property
   if (picture) {

@@ -36,14 +36,14 @@
   .expl-dialog__head .muted { --muted-display: none; }
   .expl {
     --columns: 1fr;
-    --expl-rows: auto 1fr;
+    --expl-rows: minmax(0, 2fr) minmax(0, 3fr);
   }
-  .expl-stage { --stage-height: 34dvh; }
-  .expl-stage.expl-stage--tall { --stage-height: 44dvh; }
+  .expl-stage { --stage-height: 100%; }
+  .expl-stage.expl-stage--tall { --stage-height: 100%; }
+  .expl .expl-zoom { --expl-zoom-side: start; }
 }
 @media (max-width: 600px) and (max-height: 760px) {
   .expl-dialog { --pad-dialog: var(--sp-3); }
-  .expl-stage.expl-stage--tall { --stage-height: 38dvh; }
 }
 @container (max-width: 400px) {
   .expl-dialog .expl-nav { --pad-button: var(--sp-3); }
@@ -1055,6 +1055,7 @@
   --btn-width: var(--control-height);
   --pad-button: 0px;
   --expl-zoom-offset: var(--sp-2);
+  --expl-zoom-side: end;
   --expl-zoom-icon: 1.25em;
   --expl-zoom-formula-font: KaTeX_Math, serif;
   --expl-zoom-formula-style: italic;

@@ -55,10 +55,11 @@ export async function loadStage(id, ctx, crops = []) {
   return makeStage(id, module.default, ctx, crops);
 }
 
-// Picture and rows of a step with a picture beside its rows (sceneLines in js/explain/katex-lines.js), PC only
-// (design/player.md, „Bild und Rechnung umschalten“): the stage shows the picture large ("picture") or the rows large
-// ("calc"), as data-view on div.expl-stage; the button .expl-zoom in the same cell of the player and a tap on the
-// picture switch. host: div.expl-stage; t: page translator. Listeners on the dialog only (they go with it).
+// Picture and rows of a step with a picture and rows (sceneLines in js/explain/katex-lines.js) (design/player.md,
+// „Bild und Rechnung umschalten“): the stage shows the picture large ("picture") or the rows large ("calc"), as
+// data-view on div.expl-stage; the button .expl-zoom in the same cell of the player and a tap on the picture switch.
+// PC (expl-stage--zoom): the picture beside its rows glides; phone (expl-stage--flip): only one of both is shown.
+// host: div.expl-stage; t: page translator. Listeners on the dialog only (they go with it).
 // A stage outside the player (without the button) still switches by itself and by a tap on the picture.
 function stageZoom(host, t) {
   const button = host.parentElement?.querySelector(":scope > .expl-zoom") ?? null;
@@ -77,16 +78,22 @@ function stageZoom(host, t) {
     if (event.target.closest(".expl-lines__image")) toggle();
   });
   return {
-    // a new step (also ↻): on = the explanation has zoom and this is the PC; the step starts with the picture large
-    start(on) {
+    // a new step (also ↻): mode "zoom" (PC, the explanation has zoom), "flip" (phone) or null; the step starts with
+    // the picture large
+    start(mode) {
       touched = false;
-      host.classList.toggle("expl-stage--zoom", on);
+      host.classList.toggle("expl-stage--zoom", mode === "zoom");
+      host.classList.toggle("expl-stage--flip", mode === "flip");
       this.update();
     },
-    // only a step with a picture beside its rows can switch; called at the start and at the end of the scene
+    // only a step with a picture and rows can switch (PC: the picture beside its rows); called at the start and at
+    // the end of the scene
     update() {
-      const picture = host.classList.contains("expl-stage--zoom") &&
-        Boolean(host.querySelector(":scope > .expl-lines--beside > .expl-lines__image"));
+      const image = host.querySelector(":scope > .expl-lines > .expl-lines__image");
+      const lines = image?.parentElement;
+      const picture = Boolean(image) && (
+        (host.classList.contains("expl-stage--zoom") && lines.classList.contains("expl-lines--beside")) ||
+        (host.classList.contains("expl-stage--flip") && Boolean(lines.querySelector(":scope > .expl-lines__calc"))));
       if (button) button.hidden = !picture;
       if (!picture) delete host.dataset.view;
       else if (!host.dataset.view) show("picture");
@@ -131,10 +138,11 @@ async function makeStage(id, description, ctx, crops = []) {
     svg.dataset.scene = String(index);
     delete svg.dataset.sceneDone;
     host.classList.toggle("expl-stage--tall", onPhone);
-    const zooms = Boolean(description.zoom) && !onPhone;
-    if (zooms) zoom ??= stageZoom(host, ctx.t);
+    // switch picture | rows: on the PC if the explanation has zoom, on the phone always
+    const mode = onPhone ? "flip" : description.zoom ? "zoom" : null;
+    if (mode) zoom ??= stageZoom(host, ctx.t);
     delete host.dataset.view;   // every step starts with the picture large
-    zoom?.start(zooms);
+    zoom?.start(mode);
 
     const el = (tag, attrs = {}, parent = svg) => {
       const node = document.createElementNS(SVG_NS, tag);
