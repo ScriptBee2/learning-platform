@@ -159,7 +159,7 @@
           "type": "exercises"
         },
         {
-          "type": "quiz"
+          "type": "draw-function"
         },
         {
           "type": "tips"
@@ -170,6 +170,7 @@
         "linear-points",
         "linear-slope",
         "linear-zero",
+        "linear-special-cases",
         "linear-parallel",
         "linear-intersection"
       ]

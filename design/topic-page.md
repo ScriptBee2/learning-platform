@@ -203,7 +203,7 @@ aside.sidebar#sidebar                    liegt über (fest rechts, top 0, bottom
   button.sidebar__toggle                 liegt über (links außen an der Leiste, senkrecht mittig), Zeile, mittig
     span.sidebar__grip-ico              Symbol (Maske, Fläche `background: currentColor`)
   div.sidebar__content                   Spalte, füllt den Rest, scrollt
-    section.panel.accent-<x>  (je Panel; Lernkarten ohne `.accent-<x>`; `data-block` = flashcards | exercises | quiz | games) Spalte; Reihenfolge wie die Leiste: Lernkarten, Übungen, Quiz, Spiele
+    section.panel.accent-<x>  (je Panel; Lernkarten ohne `.accent-<x>`; `data-block` = flashcards | exercises | quiz | draw-function | bond | games) Spalte; Reihenfolge wie die Leiste: Lernkarten, Übungen, Quiz, Funktion zeichnen, Bindung, Spiele
       h2.panel__title                    Zeile
         svg (Icon)
         (Name)
@@ -211,7 +211,7 @@ aside.sidebar#sidebar                    liegt über (fest rechts, top 0, bottom
 ```
 **Inhalt der Panels**
 - Lernkarten: der Lernkarten-Kasten ([Karten](cards.md)).
-- Übungen, Quiz: ein `button.btn.btn--primary.btn--block` („Übung starten“, „Quiz starten“) in der festen Farbe.
+- Übungen, Quiz, Funktion zeichnen: ein `button.btn.btn--primary.btn--block` („Übung starten“, „Quiz starten“, „Funktion zeichnen“) in der festen Farbe; „Funktion zeichnen“ öffnet sein Fenster ([Funktion zeichnen](draw-function.md)).
 - Spiele: ein `button.btn.btn--primary.btn--block` „Spiele öffnen“; er öffnet die Spiele-Auswahl (eigener Dialog `.game-choose`, `js/engine/games.js`; Spiele-Auswahl und Spielrahmen: [Spiele](games.md)).
 - Ein Panel gibt es nur, wenn das Modul den Inhalt hat. Nur Titel und Inhalt, kein Beschreibungssatz.
 

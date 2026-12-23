@@ -9,138 +9,38 @@
           "label": "i18n:math.linear-functions.punch-card.m-and-n.title",
           "card": "f(x) = mx + n",
           "image": "assets/images/math/linear-m-n.svg",
-          "keyFact": "i18n:math.linear-functions.punch-card.m-and-n.key-fact",
+          "formula": "f(x) = \\st{orange}{m}x + \\st{green}{n}",
+          "inWords": "i18n:math.linear-functions.punch-card.m-and-n.in-words",
           "examples": [
             {
-              "tex": "f(x) = 2x + 1",
+              "tex": "f(x) = \\st{orange}{2}x + \\st{green}{1}",
               "note": "i18n:math.linear-functions.punch-card.m-and-n.example-1.note"
-            },
-            {
-              "tex": "f(x) = -3x + 4",
-              "note": "i18n:math.linear-functions.punch-card.m-and-n.example-2.note"
-            },
-            {
-              "tex": "f(x) = x - 5",
-              "note": "i18n:math.linear-functions.punch-card.m-and-n.example-3.note"
             }
           ]
         },
         {
           "label": "i18n:math.linear-functions.punch-card.draw-graph.title",
           "card": "(0 \\mid n) \\;\\rightarrow\\; (1 \\mid n + m)",
-          "title": "i18n:math.linear-functions.punch-card.draw-graph.heading",
-          "formula": "f(x) = mx + n",
+          "image": "assets/images/math/linear-draw-graph.svg",
+          "formula": "(0 \\mid \\st{green}{n}) \\;\\rightarrow\\; (1 \\mid n + \\st{orange}{m})",
           "inWords": "i18n:math.linear-functions.punch-card.draw-graph.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.draw-graph.step-1",
-            "i18n:math.linear-functions.punch-card.draw-graph.step-2",
-            "i18n:math.linear-functions.punch-card.draw-graph.step-3",
-            "i18n:math.linear-functions.punch-card.draw-graph.step-4",
-            "i18n:math.linear-functions.punch-card.draw-graph.step-5"
-          ],
           "examples": [
             {
-              "tex": "f(x) = 2x + 1",
+              "tex": "(0 \\mid \\st{green}{3}) \\;\\rightarrow\\; (1 \\mid 3 \\st{orange}{- 1}) = (1 \\mid 2)",
               "note": "i18n:math.linear-functions.punch-card.draw-graph.example-1.note"
-            },
-            {
-              "tex": "f(x) = -x + 3",
-              "note": "i18n:math.linear-functions.punch-card.draw-graph.example-2.note"
-            },
-            {
-              "tex": "f(x) = \\tfrac{1}{2}x - 1",
-              "note": "i18n:math.linear-functions.punch-card.draw-graph.example-3.note"
             }
           ]
         },
         {
-          "label": "i18n:math.linear-functions.punch-card.monotonic.title",
-          "card": "\\begin{aligned} &m > 0 \\;\\nearrow \\\\ &m < 0 \\;\\searrow \\end{aligned}",
-          "keyFact": "i18n:math.linear-functions.punch-card.monotonic.key-fact",
+          "label": "i18n:math.linear-functions.punch-card.special-cases.title",
+          "card": "\\begin{aligned} &n = 0 \\\\ &m = 0 \\end{aligned}",
+          "image": "assets/images/math/linear-special-cases.svg",
+          "formula": "\\st{blue}{f(x) = mx} \\qquad \\st{purple}{g(x) = n}",
+          "inWords": "i18n:math.linear-functions.punch-card.special-cases.in-words",
           "examples": [
             {
-              "tex": "f(x) = 2x + 1",
-              "note": "i18n:math.linear-functions.punch-card.monotonic.example-1.note"
-            },
-            {
-              "tex": "f(x) = -x + 3",
-              "note": "i18n:math.linear-functions.punch-card.monotonic.example-2.note"
-            },
-            {
-              "tex": "f(x) = 4",
-              "note": "i18n:math.linear-functions.punch-card.monotonic.example-3.note"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "points",
-      "title": "i18n:math.linear-functions.punch-card.chapter-points.heading",
-      "accent": "green",
-      "rules": [
-        {
-          "label": "i18n:math.linear-functions.punch-card.point-test.title",
-          "card": "f(x_P) \\overset{?}{=} y_P",
-          "title": "i18n:math.linear-functions.punch-card.point-test.heading",
-          "formula": "P(x_P \\mid y_P):\\quad f(x_P) \\overset{?}{=} y_P",
-          "inWords": "i18n:math.linear-functions.punch-card.point-test.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.point-test.step-1",
-            "i18n:math.linear-functions.punch-card.point-test.step-2",
-            "i18n:math.linear-functions.punch-card.point-test.step-3"
-          ],
-          "examples": [
-            {
-              "tex": "f(x) = 2x + 1",
-              "note": "i18n:math.linear-functions.punch-card.point-test.example-1.note"
-            },
-            {
-              "tex": "P(3 \\mid 7):\\; 2 \\cdot 3 + 1 = 7",
-              "note": "i18n:math.linear-functions.punch-card.point-test.example-2.note",
-              "ok": true
-            },
-            {
-              "tex": "Q(-1 \\mid 2):\\; 2 \\cdot (-1) + 1 = -1",
-              "note": "i18n:math.linear-functions.punch-card.point-test.example-3.note",
-              "ok": false
-            }
-          ]
-        },
-        {
-          "label": "i18n:math.linear-functions.punch-card.function-value.title",
-          "card": "y = f(x)",
-          "keyFact": "i18n:math.linear-functions.punch-card.function-value.key-fact",
-          "examples": [
-            {
-              "tex": "f(4) = 2 \\cdot 4 + 1 = 9",
-              "note": "i18n:math.linear-functions.punch-card.function-value.example-1.note"
-            },
-            {
-              "tex": "f(-2) = 2 \\cdot (-2) + 1 = -3",
-              "note": "i18n:math.linear-functions.punch-card.function-value.example-2.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:math.linear-functions.punch-card.x-for-y.title",
-          "card": "mx + n = y_P",
-          "title": "i18n:math.linear-functions.punch-card.x-for-y.heading",
-          "formula": "mx + n = y_P",
-          "inWords": "i18n:math.linear-functions.punch-card.x-for-y.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.x-for-y.step-1",
-            "i18n:math.linear-functions.punch-card.x-for-y.step-2",
-            "i18n:math.linear-functions.punch-card.x-for-y.step-3"
-          ],
-          "examples": [
-            {
-              "tex": "2x + 1 = 7\\;\\Rightarrow\\;2x = 6\\;\\Rightarrow\\;x = 3",
-              "note": "i18n:math.linear-functions.punch-card.x-for-y.example-1.note"
-            },
-            {
-              "tex": "-x + 3 = 5\\;\\Rightarrow\\;-x = 2\\;\\Rightarrow\\;x = -2",
-              "note": "i18n:math.linear-functions.punch-card.x-for-y.example-2.note"
+              "tex": "\\st{blue}{f(x) = 2x}, \\quad \\st{purple}{g(x) = 3}, \\quad \\st{green}{h(x) = 0}",
+              "note": "i18n:math.linear-functions.punch-card.special-cases.example-1.note"
             }
           ]
         }
@@ -155,270 +55,221 @@
           "label": "i18n:math.linear-functions.punch-card.gradient-two-points.title",
           "card": "m = \\dfrac{y_2 - y_1}{x_2 - x_1}",
           "image": "assets/images/math/linear-slope.svg",
-          "keyFact": "i18n:math.linear-functions.punch-card.gradient-two-points.key-fact",
+          "formula": "m = \\dfrac{\\st{orange}{y_2 - y_1}}{\\st{orange}{x_2 - x_1}}",
+          "inWords": "i18n:math.linear-functions.punch-card.gradient-two-points.in-words",
           "examples": [
             {
-              "tex": "m = \\dfrac{7 - 3}{3 - 1} = \\dfrac{4}{2} = 2",
+              "tex": "m = \\dfrac{\\st{orange}{7 - 3}}{\\st{orange}{3 - 1}} = \\dfrac{4}{2} = 2",
               "note": "i18n:math.linear-functions.punch-card.gradient-two-points.example-1.note"
-            },
-            {
-              "tex": "m = \\dfrac{-1 - 5}{2 - (-1)} = \\dfrac{-6}{3} = -2",
-              "note": "i18n:math.linear-functions.punch-card.gradient-two-points.example-2.note"
             }
           ]
         },
         {
-          "label": "i18n:math.linear-functions.punch-card.point-and-gradient.title",
-          "card": "y_P = m \\cdot x_P + n",
-          "title": "i18n:math.linear-functions.punch-card.point-and-gradient.heading",
-          "formula": "y_P = m \\cdot x_P + n",
-          "inWords": "i18n:math.linear-functions.punch-card.point-and-gradient.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.point-and-gradient.step-1",
-            "i18n:math.linear-functions.punch-card.point-and-gradient.step-2",
-            "i18n:math.linear-functions.punch-card.point-and-gradient.step-3"
-          ],
+          "label": "i18n:math.linear-functions.punch-card.monotonic.title",
+          "card": "\\begin{aligned} &m > 0 \\;\\nearrow \\\\ &m < 0 \\;\\searrow \\end{aligned}",
+          "image": "assets/images/math/linear-monotonic.svg",
+          "formula": "\\st{blue}{m > 0}: \\nearrow \\qquad \\st{purple}{m < 0}: \\searrow",
+          "inWords": "i18n:math.linear-functions.punch-card.monotonic.in-words",
           "examples": [
             {
-              "tex": "3 = 2 \\cdot 1 + n\\;\\Rightarrow\\;n = 1",
-              "note": "i18n:math.linear-functions.punch-card.point-and-gradient.example-1.note"
-            },
+              "tex": "\\st{blue}{f(x) = 2x + 1}, \\quad \\st{purple}{g(x) = -x + 3}",
+              "note": "i18n:math.linear-functions.punch-card.monotonic.example-1.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equation",
+      "title": "i18n:math.linear-functions.punch-card.chapter-equation.heading",
+      "accent": "purple",
+      "rules": [
+        {
+          "label": "i18n:math.linear-functions.punch-card.point-and-gradient.title",
+          "card": "y_P = m \\cdot x_P + n",
+          "image": "assets/images/math/linear-point-and-gradient.svg",
+          "formula": "y_P = m \\cdot x_P + \\st{green}{n}",
+          "inWords": "i18n:math.linear-functions.punch-card.point-and-gradient.in-words",
+          "examples": [
             {
-              "tex": "1 = -3 \\cdot 2 + n\\;\\Rightarrow\\;n = 7",
-              "note": "i18n:math.linear-functions.punch-card.point-and-gradient.example-2.note"
+              "tex": "3 = 2 \\cdot 1 + \\st{green}{n} \\;\\Rightarrow\\; \\st{green}{n = 1}",
+              "note": "i18n:math.linear-functions.punch-card.point-and-gradient.example-1.note"
             }
           ]
         },
         {
           "label": "i18n:math.linear-functions.punch-card.two-points.title",
           "card": "\\begin{aligned} &m = \\tfrac{y_2 - y_1}{x_2 - x_1} \\\\ &y_1 = m x_1 + n \\end{aligned}",
-          "title": "i18n:math.linear-functions.punch-card.two-points.heading",
-          "formula": "m = \\dfrac{y_2 - y_1}{x_2 - x_1}, \\qquad y_1 = m \\cdot x_1 + n",
+          "image": "assets/images/math/linear-two-points.svg",
+          "formula": "m = \\dfrac{y_2 - y_1}{x_2 - x_1}, \\qquad y_1 = m \\cdot x_1 + \\st{green}{n}",
           "inWords": "i18n:math.linear-functions.punch-card.two-points.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.two-points.step-1",
-            "i18n:math.linear-functions.punch-card.two-points.step-2",
-            "i18n:math.linear-functions.punch-card.two-points.step-3",
-            "i18n:math.linear-functions.punch-card.two-points.step-4",
-            "i18n:math.linear-functions.punch-card.two-points.step-5"
-          ],
           "examples": [
             {
-              "tex": "m = \\dfrac{7 - 3}{3 - 1} = 2",
+              "tex": "3 = 2 \\cdot 1 + \\st{green}{n} \\;\\Rightarrow\\; \\st{green}{n = 1}",
               "note": "i18n:math.linear-functions.punch-card.two-points.example-1.note"
-            },
-            {
-              "tex": "3 = 2 \\cdot 1 + n\\;\\Rightarrow\\;n = 1",
-              "note": "i18n:math.linear-functions.punch-card.two-points.example-2.note"
-            },
-            {
-              "tex": "f(x) = 2x + 1",
-              "note": "i18n:math.linear-functions.punch-card.two-points.example-3.note",
-              "ok": true
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "zero",
-      "title": "i18n:math.linear-functions.punch-card.chapter-zero.heading",
-      "accent": "red",
-      "rules": [
-        {
-          "label": "i18n:math.linear-functions.punch-card.zero.title",
-          "card": "f(x_0) = 0",
-          "image": "assets/images/math/linear-zero.svg",
-          "keyFact": "i18n:math.linear-functions.punch-card.zero.key-fact",
-          "examples": [
-            {
-              "tex": "2x - 4 = 0\\;\\Rightarrow\\;x = 2",
-              "note": "i18n:math.linear-functions.punch-card.zero.example-1.note"
-            },
-            {
-              "tex": "f(0) = 2 \\cdot 0 - 4 = -4",
-              "note": "i18n:math.linear-functions.punch-card.zero.example-2.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:math.linear-functions.punch-card.calculate-zero.title",
-          "card": "mx + n = 0",
-          "title": "i18n:math.linear-functions.punch-card.calculate-zero.heading",
-          "formula": "f(x) = 0 \\quad\\Rightarrow\\quad mx + n = 0",
-          "inWords": "i18n:math.linear-functions.punch-card.calculate-zero.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.calculate-zero.step-1",
-            "i18n:math.linear-functions.punch-card.calculate-zero.step-2",
-            "i18n:math.linear-functions.punch-card.calculate-zero.step-3",
-            "i18n:math.linear-functions.punch-card.calculate-zero.step-4"
-          ],
-          "examples": [
-            {
-              "tex": "2x - 4 = 0\\;\\Rightarrow\\;2x = 4\\;\\Rightarrow\\;x = 2",
-              "note": "i18n:math.linear-functions.punch-card.calculate-zero.example-1.note"
-            },
-            {
-              "tex": "-3x + 6 = 0\\;\\Rightarrow\\;-3x = -6\\;\\Rightarrow\\;x = 2",
-              "note": "i18n:math.linear-functions.punch-card.calculate-zero.example-2.note"
-            },
-            {
-              "tex": "\\tfrac{1}{2}x + 2 = 0\\;\\Rightarrow\\;\\tfrac{1}{2}x = -2\\;\\Rightarrow\\;x = -4",
-              "note": "i18n:math.linear-functions.punch-card.calculate-zero.example-3.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:math.linear-functions.punch-card.y-intercept.title",
-          "card": "S_y(0 \\mid n)",
-          "keyFact": "i18n:math.linear-functions.punch-card.y-intercept.key-fact",
-          "examples": [
-            {
-              "tex": "f(x) = 2x - 4 \\;\\rightarrow\\; S_y(0 \\mid -4)",
-              "note": "i18n:math.linear-functions.punch-card.y-intercept.example-1.note"
-            },
-            {
-              "tex": "f(x) = -x + 3 \\;\\rightarrow\\; S_y(0 \\mid 3)",
-              "note": "i18n:math.linear-functions.punch-card.y-intercept.example-2.note"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "parallel",
-      "title": "i18n:math.linear-functions.punch-card.chapter-parallel.heading",
-      "accent": "purple",
-      "rules": [
-        {
-          "label": "i18n:math.linear-functions.punch-card.parallel.title",
-          "card": "m_1 = m_2",
-          "image": "assets/images/math/linear-parallel.svg",
-          "keyFact": "i18n:math.linear-functions.punch-card.parallel.key-fact",
-          "examples": [
-            {
-              "tex": "f(x) = 2x + 1,\\quad g(x) = 2x - 3",
-              "note": "i18n:math.linear-functions.punch-card.parallel.example-1.note"
-            },
-            {
-              "tex": "f(x) = 2x + 1,\\quad h(x) = -2x + 1",
-              "note": "i18n:math.linear-functions.punch-card.parallel.example-2.note"
             }
           ]
         },
         {
           "label": "i18n:math.linear-functions.punch-card.parallel-through-point.title",
           "card": "g(x) = m_f \\, x + n",
-          "title": "i18n:math.linear-functions.punch-card.parallel-through-point.heading",
-          "formula": "g(x) = m_f \\cdot x + n",
+          "image": "assets/images/math/linear-parallel-through-point.svg",
+          "formula": "\\st{purple}{g}(x) = m_{\\st{blue}{f}} \\cdot x + n",
           "inWords": "i18n:math.linear-functions.punch-card.parallel-through-point.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.parallel-through-point.step-1",
-            "i18n:math.linear-functions.punch-card.parallel-through-point.step-2",
-            "i18n:math.linear-functions.punch-card.parallel-through-point.step-3",
-            "i18n:math.linear-functions.punch-card.parallel-through-point.step-4"
-          ],
           "examples": [
             {
-              "tex": "1 = 2 \\cdot 2 + n\\;\\Rightarrow\\;n = -3",
+              "tex": "1 = 2 \\cdot 2 + n \\;\\Rightarrow\\; n = -3",
               "note": "i18n:math.linear-functions.punch-card.parallel-through-point.example-1.note"
-            },
-            {
-              "tex": "g(x) = 2x - 3",
-              "note": "i18n:math.linear-functions.punch-card.parallel-through-point.example-2.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:math.linear-functions.punch-card.solve-for-y.title",
-          "card": "2x + y = 6 \\;\\Rightarrow\\; y = -2x + 6",
-          "title": "i18n:math.linear-functions.punch-card.solve-for-y.heading",
-          "formula": "y = mx + n",
-          "inWords": "i18n:math.linear-functions.punch-card.solve-for-y.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.solve-for-y.step-1",
-            "i18n:math.linear-functions.punch-card.solve-for-y.step-2",
-            "i18n:math.linear-functions.punch-card.solve-for-y.step-3",
-            "i18n:math.linear-functions.punch-card.solve-for-y.step-4"
-          ],
-          "examples": [
-            {
-              "tex": "2x + y = 6\\;\\Rightarrow\\;y = -2x + 6",
-              "note": "i18n:math.linear-functions.punch-card.solve-for-y.example-1.note"
-            },
-            {
-              "tex": "3x - 2y = 4\\;\\Rightarrow\\;-2y = -3x + 4\\;\\Rightarrow\\;y = 1{,}5x - 2",
-              "note": "i18n:math.linear-functions.punch-card.solve-for-y.example-2.note"
-            },
-            {
-              "tex": "4x + 2y = 2\\;\\Rightarrow\\;y = -2x + 1",
-              "note": "i18n:math.linear-functions.punch-card.solve-for-y.example-3.note"
             }
           ]
         }
       ]
     },
     {
-      "id": "intersection",
-      "title": "i18n:math.linear-functions.punch-card.chapter-intersection.heading",
+      "id": "points",
+      "title": "i18n:math.linear-functions.punch-card.chapter-points.heading",
+      "accent": "green",
+      "rules": [
+        {
+          "label": "i18n:math.linear-functions.punch-card.point-test.title",
+          "card": "f(x_P) \\overset{?}{=} y_P",
+          "image": "assets/images/math/linear-point-test.svg",
+          "formula": "f(x_P) \\overset{?}{=} y_P",
+          "inWords": "i18n:math.linear-functions.punch-card.point-test.in-words",
+          "examples": [
+            {
+              "tex": "\\st{green}{P(3 \\mid 7)}: \\; 2 \\cdot 3 + 1 = 7",
+              "note": "i18n:math.linear-functions.punch-card.point-test.example-1.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.linear-functions.punch-card.function-value.title",
+          "card": "y = f(x)",
+          "image": "assets/images/math/linear-function-value.svg",
+          "formula": "y = f(\\st{orange}{x})",
+          "inWords": "i18n:math.linear-functions.punch-card.function-value.in-words",
+          "examples": [
+            {
+              "tex": "f(\\st{orange}{-2}) = 2 \\cdot (-2) + 1 = -3",
+              "note": "i18n:math.linear-functions.punch-card.function-value.example-1.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.linear-functions.punch-card.x-for-y.title",
+          "card": "mx + n = y_P",
+          "image": "assets/images/math/linear-x-for-y.svg",
+          "formula": "mx + n = \\st{orange}{y_P}",
+          "inWords": "i18n:math.linear-functions.punch-card.x-for-y.in-words",
+          "examples": [
+            {
+              "tex": "-x + 3 = \\st{orange}{5} \\;\\Rightarrow\\; -x = 2 \\;\\Rightarrow\\; x = -2",
+              "note": "i18n:math.linear-functions.punch-card.x-for-y.example-1.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "axes",
+      "title": "i18n:math.linear-functions.punch-card.chapter-axes.heading",
+      "accent": "red",
+      "rules": [
+        {
+          "label": "i18n:math.linear-functions.punch-card.zero.title",
+          "card": "f(x_0) = 0",
+          "image": "assets/images/math/linear-zero.svg",
+          "formula": "f(\\st{green}{x_0}) = 0",
+          "inWords": "i18n:math.linear-functions.punch-card.zero.in-words",
+          "examples": [
+            {
+              "tex": "f(x) = 2x - 4: \\quad \\st{green}{x_0 = 2}",
+              "note": "i18n:math.linear-functions.punch-card.zero.example-1.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.linear-functions.punch-card.calculate-zero.title",
+          "card": "mx + n = 0",
+          "image": "assets/images/math/linear-calculate-zero.svg",
+          "formula": "m\\st{green}{x} + n = 0",
+          "inWords": "i18n:math.linear-functions.punch-card.calculate-zero.in-words",
+          "examples": [
+            {
+              "tex": "-3x + 6 = 0 \\;\\Rightarrow\\; -3x = -6 \\;\\Rightarrow\\; \\st{green}{x = 2}",
+              "note": "i18n:math.linear-functions.punch-card.calculate-zero.example-1.note"
+            }
+          ]
+        },
+        {
+          "label": "i18n:math.linear-functions.punch-card.y-intercept.title",
+          "card": "S_y(0 \\mid n)",
+          "image": "assets/images/math/linear-y-intercept.svg",
+          "formula": "S_y(0 \\mid \\st{green}{n})",
+          "inWords": "i18n:math.linear-functions.punch-card.y-intercept.in-words",
+          "examples": [
+            {
+              "tex": "f(x) = -x + \\st{green}{3} \\;\\rightarrow\\; S_y(0 \\mid \\st{green}{3})",
+              "note": "i18n:math.linear-functions.punch-card.y-intercept.example-1.note"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-lines",
+      "title": "i18n:math.linear-functions.punch-card.chapter-two-lines.heading",
       "accent": "indigo",
       "rules": [
+        {
+          "label": "i18n:math.linear-functions.punch-card.parallel.title",
+          "card": "m_1 = m_2",
+          "image": "assets/images/math/linear-parallel.svg",
+          "formula": "\\st{orange}{m_1} = \\st{orange}{m_2}",
+          "inWords": "i18n:math.linear-functions.punch-card.parallel.in-words",
+          "examples": [
+            {
+              "tex": "f(x) = \\st{orange}{2}x + 1, \\quad g(x) = \\st{orange}{2}x - 3",
+              "note": "i18n:math.linear-functions.punch-card.parallel.example-1.note"
+            }
+          ]
+        },
         {
           "label": "i18n:math.linear-functions.punch-card.intersection.title",
           "card": "f(x) = g(x)",
           "image": "assets/images/math/linear-intersection.svg",
-          "keyFact": "i18n:math.linear-functions.punch-card.intersection.key-fact",
+          "formula": "f(x) = g(x)",
+          "inWords": "i18n:math.linear-functions.punch-card.intersection.in-words",
           "examples": [
             {
-              "tex": "2x + 1 = -x + 4\\;\\Rightarrow\\;x = 1",
+              "tex": "2x + 1 = -x + 4 \\;\\Rightarrow\\; x = 1",
               "note": "i18n:math.linear-functions.punch-card.intersection.example-1.note"
-            },
-            {
-              "tex": "f(1) = 2 \\cdot 1 + 1 = 3",
-              "note": "i18n:math.linear-functions.punch-card.intersection.example-2.note"
             }
           ]
         },
         {
           "label": "i18n:math.linear-functions.punch-card.calculate-intersection.title",
           "card": "f(x) = g(x)",
-          "title": "i18n:math.linear-functions.punch-card.calculate-intersection.heading",
-          "formula": "f(x) = g(x)",
+          "image": "assets/images/math/linear-calculate-intersection.svg",
+          "formula": "f(\\st{green}{x}) = g(\\st{green}{x})",
           "inWords": "i18n:math.linear-functions.punch-card.calculate-intersection.in-words",
-          "steps": [
-            "i18n:math.linear-functions.punch-card.calculate-intersection.step-1",
-            "i18n:math.linear-functions.punch-card.calculate-intersection.step-2",
-            "i18n:math.linear-functions.punch-card.calculate-intersection.step-3",
-            "i18n:math.linear-functions.punch-card.calculate-intersection.step-4",
-            "i18n:math.linear-functions.punch-card.calculate-intersection.step-5"
-          ],
           "examples": [
             {
-              "tex": "2x + 1 = -x + 4",
+              "tex": "f(\\st{green}{1}) = 2 \\cdot 1 + 1 = 3",
               "note": "i18n:math.linear-functions.punch-card.calculate-intersection.example-1.note"
-            },
-            {
-              "tex": "3x + 1 = 4\\;\\Rightarrow\\;3x = 3\\;\\Rightarrow\\;x = 1",
-              "note": "i18n:math.linear-functions.punch-card.calculate-intersection.example-2.note"
-            },
-            {
-              "tex": "f(1) = 2 \\cdot 1 + 1 = 3",
-              "note": "i18n:math.linear-functions.punch-card.calculate-intersection.example-3.note"
-            },
-            {
-              "tex": "g(1) = -1 + 4 = 3",
-              "note": "i18n:math.linear-functions.punch-card.calculate-intersection.example-4.note",
-              "ok": true
             }
           ]
         },
         {
           "label": "i18n:math.linear-functions.punch-card.no-intersection.title",
           "card": "m_1 = m_2,\\; n_1 \\neq n_2",
-          "keyFact": "i18n:math.linear-functions.punch-card.no-intersection.key-fact",
+          "image": "assets/images/math/linear-no-intersection.svg",
+          "formula": "m_1 = m_2, \\; n_1 \\neq n_2",
+          "inWords": "i18n:math.linear-functions.punch-card.no-intersection.in-words",
           "examples": [
             {
-              "tex": "2x + 1 = 2x - 3\\;\\Rightarrow\\;1 = -3",
+              "tex": "2x + 1 = 2x - 3 \\;\\Rightarrow\\; 1 = -3",
               "note": "i18n:math.linear-functions.punch-card.no-intersection.example-1.note"
             }
           ]

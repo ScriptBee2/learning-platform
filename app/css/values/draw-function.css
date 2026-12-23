@@ -1,0 +1,72 @@
+/* Values from design/draw-function.md. */
+.dialog.plot { --window-width: 1060px; }
+.plot {
+  --plot-f: var(--blue-text);
+  --plot-g: var(--purple-text);
+  --plot-m: var(--draw-amber-700);
+  --plot-n: var(--green-text);
+  --plot-p: var(--draw-slate-800);
+  --plot-grid: color-mix(in srgb, var(--draw-slate-200) 55%, var(--surface));
+  --plot-grid-major: var(--draw-slate-200);
+  --plot-axis: var(--draw-slate-800);
+  --plot-num: var(--draw-slate-500);
+  --plot-tag: color-mix(in srgb, var(--draw-amber-700) 18%, var(--surface));
+  --plot-bubble: var(--draw-slate-300);
+  --plot-face: var(--shine);
+  --plot-ring: var(--shine);
+  --plot-halo: 0.16;
+  --plot-box-fill: var(--surface-sunken);
+  --plot-box-line: 5px;
+}
+.plot__head { --plot-head-display: flex; }
+.plot__title {
+  --plot-title-size: var(--fs-xl);
+  --plot-title-icon: 22px;
+}
+.plot__body {
+  --plot-direction: row;
+  --plot-body-top: var(--gap-title-content);
+}
+.plot__plane { --plot-plane-width: 460px; }
+.plot__side { --plot-side-width: max-content; }
+.plot-line {
+  --plot-line-pad: var(--sp-3) var(--sp-6) var(--sp-3) var(--sp-3);
+  --plot-line-color: var(--plot-f);
+}
+.plot-line--g { --plot-line-color: var(--plot-g); }
+.plot-line__content {
+  --plot-line-wrap: nowrap;
+  --plot-line-gap: var(--sp-8);
+}
+.plot-line.is-off .plot-line__content { --plot-off: 0.35; }
+.plot-eq { --plot-eq-size: var(--fs-2xl); }
+.plot-frac__bar { --plot-bar: 2px; }
+.plot-step__arrow {
+  --plot-arrow-width: 44px;
+  --plot-arrow-height: 18px;
+}
+.plot-step__arrow svg { --plot-arrow-size: 18px; }
+.plot-step__value {
+  --plot-value-width: 46px;
+  --plot-value-height: 34px;
+  --plot-value-fill: var(--shine);
+  --plot-value-border: 2px solid var(--draw-slate-200);
+}
+.plot-line__info { --plot-info-basis: auto; }
+.plot-line__tick input, .plot-option input { --plot-tick: 22px; }
+.plot-dot { --plot-dot: 10px; }
+.plot-cross { --plot-cross-pad: var(--sp-3) var(--pad-box); }
+
+@media (max-width: 600px) {
+  .dialog.plot { --window-width: 100%; }
+  .plot__head { --plot-head-display: none; }
+  .plot__body {
+    --plot-direction: column;
+    --plot-body-top: var(--sp-5);
+  }
+  .plot__plane { --plot-plane-width: 100%; }
+  .plot__side { --plot-side-width: auto; }
+  .plot-line { --plot-line-pad: var(--sp-3) var(--sp-4) var(--sp-3) var(--sp-3); }
+  .plot-line__content { --plot-line-wrap: wrap; }
+  .plot-line__info { --plot-info-basis: 100%; }
+}

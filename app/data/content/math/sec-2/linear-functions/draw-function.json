@@ -1,0 +1,8 @@
+{
+  "lines": {
+    "f": { "rise": 1, "run": 2, "n": -1, "shown": true },
+    "g": { "rise": -2, "run": 1, "n": 4, "shown": false }
+  },
+  "show": { "gradient": true, "points": true, "point": false },
+  "point": [4, 3]
+}

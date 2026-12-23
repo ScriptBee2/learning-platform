@@ -21,20 +21,24 @@
       "explainBtn": "linear-function-term"
     },
     {
-      "front": "i18n:math.linear-functions.flashcard.points.title",
-      "section": "points",
-      "keyFact": "i18n:math.linear-functions.flashcard.points.key-fact",
+      "front": "i18n:math.linear-functions.flashcard.special-cases.title",
+      "section": "function-term",
+      "keyFact": "i18n:math.linear-functions.flashcard.special-cases.key-fact",
       "items": [
         {
-          "label": "i18n:math.linear-functions.flashcard.points.formula-1.title",
-          "tex": "2 \\cdot 3 - 4 = 2 \\;\\checkmark"
+          "label": "i18n:math.linear-functions.flashcard.special-cases.formula-1.title",
+          "tex": "f(x) = 2x:\\; n = 0"
         },
         {
-          "label": "i18n:math.linear-functions.flashcard.points.formula-2.title",
-          "tex": "2 \\cdot 1 - 4 = -2 \\neq 1"
+          "label": "i18n:math.linear-functions.flashcard.special-cases.formula-2.title",
+          "tex": "f(x) = 3:\\; m = 0"
+        },
+        {
+          "label": "i18n:math.linear-functions.flashcard.special-cases.formula-3.title",
+          "tex": "f(x) = 0:\\; m = 0,\\; n = 0"
         }
       ],
-      "explainBtn": "linear-points"
+      "explainBtn": "linear-special-cases"
     },
     {
       "front": "i18n:math.linear-functions.flashcard.slope.title",
@@ -53,8 +57,24 @@
       "explainBtn": "linear-slope"
     },
     {
+      "front": "i18n:math.linear-functions.flashcard.points.title",
+      "section": "points",
+      "keyFact": "i18n:math.linear-functions.flashcard.points.key-fact",
+      "items": [
+        {
+          "label": "i18n:math.linear-functions.flashcard.points.formula-1.title",
+          "tex": "2 \\cdot 3 - 4 = 2 \\;\\checkmark"
+        },
+        {
+          "label": "i18n:math.linear-functions.flashcard.points.formula-2.title",
+          "tex": "2 \\cdot 1 - 4 = -2 \\neq 1"
+        }
+      ],
+      "explainBtn": "linear-points"
+    },
+    {
       "front": "i18n:math.linear-functions.flashcard.zero.title",
-      "section": "zero",
+      "section": "axes",
       "keyFact": "i18n:math.linear-functions.flashcard.zero.key-fact",
       "items": [
         {
@@ -70,7 +90,7 @@
     },
     {
       "front": "i18n:math.linear-functions.flashcard.parallel.title",
-      "section": "parallel",
+      "section": "two-lines",
       "keyFact": "i18n:math.linear-functions.flashcard.parallel.key-fact",
       "items": [
         {
@@ -82,7 +102,7 @@
     },
     {
       "front": "i18n:math.linear-functions.flashcard.intersection.title",
-      "section": "intersection",
+      "section": "two-lines",
       "keyFact": "i18n:math.linear-functions.flashcard.intersection.key-fact",
       "items": [
         {

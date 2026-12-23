@@ -1,0 +1,52 @@
+<!-- Draw a function (design/draw-function.md): coordinate plane | the lines f and g, intersection, options. -->
+<template id="draw-function">
+  <div class="dialog plot" role="dialog" aria-modal="true">
+    <header class="plot__head">
+      <h2 class="plot__title"></h2>
+    </header>
+    <div class="plot__body">
+      <svg class="plot__plane" viewBox="0 0 420 420" width="420" height="420" role="img" data-i18n-attr="aria-label:draw-function.plane"></svg>
+      <div class="plot__side">
+        <p class="plot-cross"></p>
+        <div class="plot__options">
+          <label class="plot-option"><input type="checkbox" name="gradient"><span data-i18n="draw-function.show-gradient"></span></label>
+          <label class="plot-option"><input type="checkbox" name="points"><span data-i18n="draw-function.show-points"></span></label>
+          <label class="plot-option"><input type="checkbox" name="point"><span data-i18n="draw-function.show-point"></span></label>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- one line: tick, equation with steppers, facts -->
+<template id="draw-function-line">
+  <div class="plot-line">
+    <label class="plot-line__tick"><input type="checkbox"></label>
+    <div class="plot-line__content">
+      <div class="plot-eq">
+        <span class="plot-eq__name"></span>
+        <span class="plot-frac"><span class="plot-frac__bar"></span></span>
+        <span class="plot-eq__x"></span>
+      </div>
+      <div class="plot-line__info">
+        <p class="plot-row"><span class="plot-dot"></span><span class="plot-row__text"></span></p>
+        <p class="plot-row"><span class="plot-dot plot-ink--m"></span><span class="plot-row__text"></span></p>
+        <p class="plot-row"><span class="plot-dot plot-ink--n"></span><span class="plot-row__text"></span></p>
+        <p class="plot-row"><span class="plot-dot plot-ink--p"></span><span class="plot-row__text"></span></p>
+      </div>
+    </div>
+  </div>
+</template>
+
+<!-- a number with an arrow above (one more) and below (one less) -->
+<template id="draw-function-stepper">
+  <span class="plot-step">
+    <button class="plot-step__arrow" type="button" data-step="1" data-i18n-attr="aria-label:draw-function.up">
+      <svg viewBox="0 0 18 11" aria-hidden="true"><path d="M0 11L9 0l9 11z"/></svg>
+    </button>
+    <span class="plot-step__value"></span>
+    <button class="plot-step__arrow" type="button" data-step="-1" data-i18n-attr="aria-label:draw-function.down">
+      <svg viewBox="0 0 18 11" aria-hidden="true"><path d="M0 0l9 11 9-11z"/></svg>
+    </button>
+  </span>
+</template>

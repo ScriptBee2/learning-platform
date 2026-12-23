@@ -97,8 +97,9 @@ Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sie
 | `flashcards` | Panel 1 | `js/engine/flashcards.js` | `flashcards.json` |
 | `exercises` | Panel 2 | `js/engine/exercises.js` | `exercises.json` |
 | `quiz` | Panel 3 | `js/engine/quiz.js` | `quiz.json` |
-| `bond` | Panel 4, braucht `periodic-table` | `js/engine/bond.js` | `bond.json` |
-| `games` | Panel 5 | `js/engine/games.js` | `games.json` |
+| `draw-function` | Panel 4 | `js/engine/draw-function.js` | `draw-function.json` |
+| `bond` | Panel 5, braucht `periodic-table` | `js/engine/bond.js` | `bond.json` |
+| `games` | Panel 6 | `js/engine/games.js` | `games.json` |
 | `tips` | Tipp-Maskottchen, kein Panel | `js/core/mascot.js` | `tips.json` |
 
 - Hauptteil ist der erste `rule-cards`-, `periodic-table`- oder `mock-test`-Eintrag. Ohne Hauptteil: Fehleranzeige.
@@ -367,6 +368,21 @@ Die Elemente selbst kommen aus [Elementdaten](#elementdaten).
 
 ```json
 { "molecules": [{ "id": "water", "formula": "H₂O" }], "anions": ["F", "Cl", "O"] }
+```
+
+### Funktion zeichnen
+
+`draw-function.json`, Engine `js/engine/draw-function.js` ([Funktion zeichnen](draw-function.md)). Alle Felder sind Startwerte; fehlt eines oder ist es ungültig, gilt der Standard in Klammern.
+
+| Feld | Pflicht | Wirkung |
+|---|---|---|
+| `lines.f`, `lines.g`: `{ rise, run, n, shown }` | – | Gerade $y = \tfrac{rise}{run}\,x + n$: `rise` ganz −9 … 9, `run` ganz −9 … 9 ohne 0, `n` ganz −8 … 8; `shown` an oder aus (f: 1, 1, 0, an; g: −1, 1, 2, aus) |
+| `show: { gradient, points, point }` | – | Anstiegsdreieck, Nullstellen und Schnittpunkt, Punkt P (an, an, aus) |
+| `point: [x, y]` | – | Lage des Punktes P, ganz −8 … 8 (4, 3) |
+
+```json
+{ "lines": { "f": { "rise": 1, "run": 2, "n": -1, "shown": true }, "g": { "rise": -2, "run": 1, "n": 4, "shown": false } },
+  "show": { "gradient": true, "points": true, "point": false }, "point": [4, 3] }
 ```
 
 ## Erklärungen

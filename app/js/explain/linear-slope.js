@@ -1,9 +1,9 @@
 import { coordTex, planeExplanation, planeStep, pointText } from "./coordinate-plane.js";
 // Slope from two points with the difference quotient: height over width of the slope triangle from P1 to P2.
 // First an easy task, P1(1 | −2) and P2(4 | 4) (as the flashcard „Anstieg“): width 3, height 6 (minus minus is
-// plus), m = 6/3 = 2. Then one on the level of the grade, P1(−3 | 2) and P2(1 | 5), in the same steps: width 4
-// (minus minus again), height 3, m = 3/4 stays a fraction (4 to the right, 3 up). Points as the language writes
-// them (label "point").
+// plus), m = 6/3 = 2. Then one on the level of the grade, P1(−3 | 5) and P2(1 | 2), in the same steps: width 4
+// (minus minus again), height −3 (the line falls), m = −3/4 stays a fraction (4 to the right, 3 down). Points as the
+// language writes them (label "point").
 // Colors (coordinate-plane.js): m, the slope triangle, its width and height orange; P1 and its numbers (x1, y1) blue,
 // P2 and its numbers (x2, y2) green: which number comes from which point. The box of the end shows no colors.
 // level: the unit is big (40), so the numbers of the axes (−3 −2 −1) and the width of the triangle stand apart.
@@ -23,7 +23,7 @@ const SHEETS = {
 
 // right: the name of P2 right of it (away from the y-axis)
 const EASY = { p1: [1, -2], p2: [4, 4], right: false };
-const LEVEL = { p1: [-3, 2], p2: [1, 5], right: true };
+const LEVEL = { p1: [-3, 5], p2: [1, 2], right: true };
 
 function scenes(M) {
   const both = (D, task) => [["blue", "P_1", ...task.p1], ["green", "P_2", ...task.p2]]
@@ -87,19 +87,19 @@ function scenes(M) {
     {
       // the task on the level of the grade: width and height, both times P2 minus P1
       run: async function (D) {
-        const plane = planeStep(D, M.level, { top: [both(D, LEVEL)], lines: sides([1, -3], [5, 2]) });
+        const plane = planeStep(D, M.level, { top: [both(D, LEVEL)], lines: sides([1, -3], [2, 5]) });
         points(plane, LEVEL);
         await D.wait(300);
         await triangle(plane, LEVEL, { ms: 1600 });
       }
     },
     {
-      // the difference quotient: 3/4 stays a fraction
+      // the difference quotient: −3/4 stays a fraction, the minus in front of it
       run: async function (D) {
         const plane = planeStep(D, M.level, {
           top: [quotient],
-          lines: [["\\st{orange}{m}", "=", "\\dfrac{\\st{orange}{3}}{\\st{orange}{4}}"]],
-          final: ["m = \\dfrac{3}{4}"]
+          lines: [["\\st{orange}{m}", "=", "\\dfrac{\\st{orange}{-3}}{\\st{orange}{4}}"], ["= \\st{orange}{-\\dfrac{3}{4}}"]],
+          final: ["m = -\\dfrac{3}{4}"]
         }, { grey: true });
         points(plane, LEVEL);
         triangle(plane, LEVEL);

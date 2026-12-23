@@ -1,8 +1,26 @@
 {
   "cards": [
     {
+      "front": "i18n:math.term-transformation.flashcard.expand.title",
+      "section": "expand",
+      "explains": [
+        {
+          "label": "i18n:math.term-transformation.flashcard.expand.expand-distributive",
+          "explainBtn": "expand-distributive"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.expand.expand-double-bracket",
+          "explainBtn": "expand-double-bracket"
+        },
+        {
+          "label": "i18n:math.term-transformation.flashcard.expand.binomial-formulas",
+          "explainBtn": "binomial-formulas-terms"
+        }
+      ]
+    },
+    {
       "front": "i18n:math.term-transformation.flashcard.factor-out.title",
-      "section": "factor-out",
+      "section": "factorize",
       "explains": [
         {
           "label": "i18n:math.term-transformation.flashcard.factor-out.factor-out-common",
@@ -19,24 +37,6 @@
         {
           "label": "i18n:math.term-transformation.flashcard.factor-out.factor-out-bracket",
           "explainBtn": "factor-out-bracket"
-        }
-      ]
-    },
-    {
-      "front": "i18n:math.term-transformation.flashcard.expand.title",
-      "section": "expand",
-      "explains": [
-        {
-          "label": "i18n:math.term-transformation.flashcard.expand.expand-distributive",
-          "explainBtn": "expand-distributive"
-        },
-        {
-          "label": "i18n:math.term-transformation.flashcard.expand.expand-double-bracket",
-          "explainBtn": "expand-double-bracket"
-        },
-        {
-          "label": "i18n:math.term-transformation.flashcard.expand.binomial-formulas",
-          "explainBtn": "binomial-formulas-terms"
         }
       ]
     },

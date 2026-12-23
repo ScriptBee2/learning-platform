@@ -644,62 +644,182 @@ class Coord:
         """Label at the point (x | y) of the grid, moved by dx, dy (pixels), vertically centred."""
         return text(self.px(x) + dx, D.baseline(self.py(y) + dy, "1", LABEL, 700), t, colour, LABEL, 700, anchor)
 
-    def svg(self, name, body):
-        D.svg(name, self.w, self.h, self.frame() + body, attr='data-width="full"')
+    def svg(self, name, body, attr='data-width="full"'):
+        D.svg(name, self.w, self.h, self.frame() + body, attr=attr)
+
+
+# Linear functions punch cards: every card has a drawing, all in one size (7 × 7 units, 400 wide,
+# data-width="plane": shown smaller than a full-width image, design/cards.md). Numbers from an example of the card.
+PLANE = dict(width=400)
+PLANE_ATTR = 'data-width="plane"'
+
+
+def plane(xs, ys):
+    return Coord(xs, ys, **PLANE)
+
+
+def dashed(k, pts, colour=ORANGE_T):
+    """Dashed way through the grid points pts (reading a value off an axis)."""
+    d = " L".join(f"{k.px(x):.1f} {k.py(y):.1f}" for x, y in pts)
+    return f'  <path d="M{d}" fill="none" stroke="{colour}" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>\n'
 
 
 def linear_m_n():
     # f(x) = 2x + 1: the line starts at n = 1 on the y-axis; 1 to the right, m = 2 up (slope triangle).
-    k = Coord((-3, 3), (-1, 5))
+    k = plane((-3, 4), (-1, 6))
     b = k.triangle(0, 2, 1) + k.line(2, 1, LINE_F) + k.point(0, 1, OK)
     b += k.label(0, 1, "n = 1", OK, "end", dx=-38)                   # left of the numbers of the y-axis
     b += k.label(0.5, 1, "1", ORANGE_T, dy=20)
     b += k.label(1, 2, "m = 2", ORANGE_T, "start", dx=14)
-    b += k.label(2, 5, "f", LINE_F, "start", dx=12, dy=4)
-    k.svg("linear-m-n.svg", b)
+    b += k.label(2.5, 6, "f", LINE_F, "start", dx=12, dy=4)
+    k.svg("linear-m-n.svg", b, PLANE_ATTR)
+
+
+def linear_draw_graph():
+    # f(x) = −x + 3: start at n = 3, 1 to the right, 1 down, second point (1 | 2).
+    k = plane((-2, 5), (-1, 6))
+    b = k.triangle(0, -1, 3) + k.line(-1, 3, LINE_F) + k.point(0, 3, OK) + k.point(1, 2, TEXT)
+    b += k.label(0, 3, "n = 3", OK, "end", dx=-38)
+    b += k.label(0.5, 3, "1", ORANGE_T, dy=-18) + k.label(1, 2.5, "1", ORANGE_T, "start", dx=12)
+    b += k.label(-2, 5, "f", LINE_F, "end", dx=-8)
+    k.svg("linear-draw-graph.svg", b, PLANE_ATTR)
+
+
+def linear_special_cases():
+    # f(x) = 2x through the origin, g(x) = 3 level, h(x) = 0 on the x-axis.
+    k = plane((-3, 4), (-2, 5))
+    b = k.line(2, 0, LINE_F) + k.line(0, 3, LINE_G)
+    b += f'  <line x1="{k.px(-3):.1f}" y1="{k.py(0):.1f}" x2="{k.px(4):.1f}" y2="{k.py(0):.1f}" stroke="{OK}" stroke-width="5" stroke-linecap="round" opacity=".8"/>\n'
+    b += k.point(0, 0, TEXT)
+    b += k.label(2.5, 5, "f", LINE_F, "start", dx=12, dy=4) + k.label(-3, 3, "g", LINE_G, "start", dx=4, dy=-18)
+    b += k.label(-3, 0, "h", OK, "start", dx=4, dy=-18)
+    k.svg("linear-special-cases.svg", b, PLANE_ATTR)
 
 
 def linear_slope():
-    # Gradient from two points of f(x) = 2x + 1: P₁(1 | 3), P₂(3 | 7); 3 − 1 = 2 across, 7 − 3 = 4 up, m = 4 : 2 = 2.
-    k = Coord((-1, 5), (0, 8))
+    # Gradient from two points of f(x) = 2x + 1: P₁(1 | 3), P₂(3 | 7); 2 across, 4 up.
+    k = plane((-2, 5), (0, 7))
     b = k.triangle(1, 2, 1, run=2) + k.line(2, 1, LINE_F) + k.point(1, 3, TEXT) + k.point(3, 7, TEXT)
-    b += k.label(1, 3, "P₁", TEXT, "end", dx=-6, dy=-20)
-    b += k.label(3, 7, "P₂", TEXT, "end", dx=-14)
-    b += k.label(1, 3, "3 − 1 = 2", ORANGE_T, "start", dx=10, dy=22)
-    b += k.label(3, 5, "7 − 3 = 4", ORANGE_T, "start", dx=14)
-    k.svg("linear-slope.svg", b)
+    b += k.label(1, 3, "P₁", TEXT, "end", dx=-6, dy=-20) + k.label(3, 7, "P₂", TEXT, "end", dx=-14)
+    b += k.label(2, 3, "2", ORANGE_T, dy=20) + k.label(3, 5, "4", ORANGE_T, "start", dx=12)
+    k.svg("linear-slope.svg", b, PLANE_ATTR)
+
+
+def linear_monotonic():
+    # f(x) = 2x + 1 rises (m > 0), g(x) = −x + 3 falls (m < 0).
+    k = plane((-3, 4), (-1, 6))
+    b = k.line(2, 1, LINE_F) + k.line(-1, 3, LINE_G)
+    b += k.label(2.5, 6, "m > 0", LINE_F, "start", dx=10, dy=4) + k.label(-3, 3, "m < 0", LINE_G, "start", dx=2)
+    k.svg("linear-monotonic.svg", b, PLANE_ATTR)
+
+
+def linear_point_and_gradient():
+    # m = 2 through P(1 | 3): the triangle at P, the line, then n = 1 on the y-axis.
+    k = plane((-3, 4), (-1, 6))
+    b = k.triangle(1, 2, 1) + k.line(2, 1, LINE_F) + k.point(1, 3, TEXT) + k.point(0, 1, OK)
+    b += k.label(1, 3, "P", TEXT, "end", dx=-12) + k.label(2, 4, "2", ORANGE_T, "start", dx=12)
+    b += k.label(0, 1, "n = 1", OK, "end", dx=-38)
+    k.svg("linear-point-and-gradient.svg", b, PLANE_ATTR)
+
+
+def linear_two_points():
+    # through P₁(1 | 3) and P₂(3 | 7): f(x) = 2x + 1, n = 1.
+    k = plane((-2, 5), (0, 7))
+    b = k.line(2, 1, LINE_F) + k.point(1, 3, TEXT) + k.point(3, 7, TEXT) + k.point(0, 1, OK)
+    b += k.label(1, 3, "P₁", TEXT, "start", dx=12, dy=8) + k.label(3, 7, "P₂", TEXT, "start", dx=12)
+    b += k.label(0, 1, "n = 1", OK, "end", dx=-38)
+    k.svg("linear-two-points.svg", b, PLANE_ATTR)
+
+
+def linear_parallel_through_point():
+    # g parallel to f(x) = 2x + 1 through P(2 | 1): g(x) = 2x − 3.
+    k = plane((-2, 5), (-3, 4))
+    b = k.line(2, 1, LINE_F) + k.line(2, -3, LINE_G) + k.point(2, 1, TEXT)
+    b += k.label(2, 1, "P", TEXT, "start", dx=12, dy=8)
+    b += k.label(1.5, 4, "f", LINE_F, "start", dx=10, dy=4) + k.label(3.5, 4, "g", LINE_G, "start", dx=10, dy=4)
+    k.svg("linear-parallel-through-point.svg", b, PLANE_ATTR)
+
+
+def linear_point_test():
+    # f(x) = 2x + 1: P(3 | 7) lies on the line, Q(−1 | 2) does not.
+    k = plane((-2, 5), (0, 7))
+    b = k.line(2, 1, LINE_F) + k.point(3, 7, OK) + k.point(-1, 2, FORBIDDEN)
+    b += k.label(3, 7, "P", OK, "start", dx=12) + k.label(-1, 2, "Q", FORBIDDEN, "end", dx=-12)
+    b += k.label(2.5, 6, "f", LINE_F, "end", dx=-12)
+    k.svg("linear-point-test.svg", b, PLANE_ATTR)
+
+
+def linear_function_value():
+    # f(x) = 2x + 1 at x = −2: from the x-axis to the line, across to the y-axis: f(−2) = −3.
+    k = plane((-4, 3), (-5, 2))
+    b = dashed(k, [(-2, 0), (-2, -3), (0, -3)]) + k.line(2, 1, LINE_F) + k.point(-2, -3, TEXT)
+    b += k.label(-2, -3, "(−2 | −3)", TEXT, "end", dx=-12) + k.label(0.5, 2, "f", LINE_F, "start", dx=10, dy=4)
+    k.svg("linear-function-value.svg", b, PLANE_ATTR)
+
+
+def linear_x_for_y():
+    # f(x) = −x + 3 and y = 5: from the y-axis to the line, down to the x-axis: x = −2.
+    k = plane((-3, 4), (-1, 6))
+    b = dashed(k, [(0, 5), (-2, 5), (-2, 0)]) + k.line(-1, 3, LINE_F) + k.point(-2, 5, TEXT)
+    b += k.label(-2, 5, "(−2 | 5)", TEXT, "end", dx=-10, dy=22) + k.label(-3, 6, "f", LINE_F, "start", dx=12, dy=4)
+    k.svg("linear-x-for-y.svg", b, PLANE_ATTR)
 
 
 def linear_zero():
     # f(x) = 2x − 4: crosses the x-axis at the zero (2 | 0), the y-axis at (0 | −4).
-    k = Coord((-2, 5), (-5, 2))
+    k = plane((-2, 5), (-5, 2))
     b = k.line(2, -4, LINE_F) + k.point(2, 0, OK) + k.point(0, -4, TEXT)   # the zero is asked for: n stays black
     b += k.label(2, 0, "(2 | 0)", OK, "start", dx=14, dy=-18)
     b += k.label(0, -4, "(0 | −4)", TEXT, "start", dx=14)
     b += k.label(3, 2, "f", LINE_F, "start", dx=12, dy=4)
-    k.svg("linear-zero.svg", b)
+    k.svg("linear-zero.svg", b, PLANE_ATTR)
+
+
+def linear_calculate_zero():
+    # f(x) = −3x + 6: zero (2 | 0).
+    k = plane((-2, 5), (-1, 6))
+    b = k.line(-3, 6, LINE_F) + k.point(2, 0, OK)
+    b += k.label(2, 0, "(2 | 0)", OK, "start", dx=14, dy=-18) + k.label(0.5, 4.5, "f", LINE_F, "start", dx=10)
+    k.svg("linear-calculate-zero.svg", b, PLANE_ATTR)
+
+
+def linear_y_intercept():
+    # f(x) = −x + 3 crosses the y-axis at (0 | 3).
+    k = plane((-2, 5), (-1, 6))
+    b = k.line(-1, 3, LINE_F) + k.point(0, 3, OK)
+    b += k.label(0, 3, "(0 | 3)", OK, "start", dx=14, dy=-14) + k.label(-2, 5, "f", LINE_F, "end", dx=-8)
+    k.svg("linear-y-intercept.svg", b, PLANE_ATTR)
 
 
 def linear_parallel():
-    # f(x) = 2x + 1 and g(x) = 2x − 3 through P(2 | 1): the same triangle (1 across, 2 up) on both lines.
-    k = Coord((-2, 4), (-3, 5))
-    b = k.triangle(0, 2, 1) + k.triangle(2, 2, -3) + k.line(2, 1, LINE_F) + k.line(2, -3, LINE_G) + k.point(2, 1, TEXT)
-    b += k.label(2, 1, "P", TEXT, "end", dx=-12)
-    b += k.label(1, 2, "2", ORANGE_T, "start", dx=12)
-    b += k.label(3, 2, "2", ORANGE_T, "start", dx=12)
-    b += k.label(2, 5, "f", LINE_F, "start", dx=12, dy=4)
-    b += k.label(4, 5, "g", LINE_G, "start", dx=12, dy=4)
-    k.svg("linear-parallel.svg", b)
+    # f(x) = 2x + 1 and g(x) = 2x − 3: the same triangle (1 across, 2 up) on both lines.
+    k = plane((-2, 5), (-3, 4))
+    b = k.triangle(0, 2, 1) + k.triangle(2, 2, -3) + k.line(2, 1, LINE_F) + k.line(2, -3, LINE_G)
+    b += k.label(1, 2, "2", ORANGE_T, "start", dx=12) + k.label(3, 2, "2", ORANGE_T, "start", dx=12)
+    b += k.label(1.5, 4, "f", LINE_F, "start", dx=10, dy=4) + k.label(3.5, 4, "g", LINE_G, "start", dx=10, dy=4)
+    k.svg("linear-parallel.svg", b, PLANE_ATTR)
 
 
-def linear_intersection():
-    # f(x) = 2x + 1 and g(x) = −x + 4 cross at S(1 | 3).
-    k = Coord((-2, 5), (-1, 6))
-    b = k.line(2, 1, LINE_F) + k.line(-1, 4, LINE_G) + k.point(1, 3, OK)
+def linear_intersection(name="linear-intersection.svg", read_off=False):
+    # f(x) = 2x + 1 and g(x) = −x + 4 cross at S(1 | 3); read_off: dashed ways from S to both axes.
+    k = plane((-2, 5), (-1, 6))
+    b = dashed(k, [(1, 0), (1, 3), (0, 3)], OK) if read_off else ""
+    b += k.line(2, 1, LINE_F) + k.line(-1, 4, LINE_G) + k.point(1, 3, OK)
     b += k.label(1, 3, "S(1 | 3)", OK, "start", dx=16, dy=-6)
-    b += k.label(2.5, 6, "f", LINE_F, "start", dx=12, dy=4)
-    b += k.label(-2, 6, "g", LINE_G, "end", dx=-12, dy=4)
-    k.svg("linear-intersection.svg", b)
+    b += k.label(2.5, 6, "f", LINE_F, "start", dx=10, dy=4) + k.label(-2, 6, "g", LINE_G, "end", dx=-12, dy=4)
+    k.svg(name, b, PLANE_ATTR)
+
+
+def linear_calculate_intersection():
+    linear_intersection("linear-calculate-intersection.svg", read_off=True)
+
+
+def linear_no_intersection():
+    # f(x) = 2x + 1 and g(x) = 2x − 3: parallel, no point in common.
+    k = plane((-2, 5), (-3, 4))
+    b = k.line(2, 1, LINE_F) + k.line(2, -3, LINE_G)
+    b += k.label(1.5, 4, "f", LINE_F, "start", dx=10, dy=4) + k.label(3.5, 4, "g", LINE_G, "start", dx=10, dy=4)
+    k.svg("linear-no-intersection.svg", b, PLANE_ATTR)
 
 
 # Mock test „mixed-test“ (data/content/math/sec-2/mock-test/mock-test.json): pictures of the drawing and reading
@@ -762,5 +882,8 @@ if __name__ == "__main__":
                    negative_exponent, root,
                    root_times, root_divided, root_power, root_root, root_as_power,
                    binomial_1, binomial_2, binomial_3, binomial_reverse,
-                   linear_m_n, linear_slope, linear_zero, linear_parallel, linear_intersection,
+                   linear_m_n, linear_draw_graph, linear_special_cases, linear_slope, linear_monotonic,
+                   linear_point_and_gradient, linear_two_points, linear_parallel_through_point, linear_point_test,
+                   linear_function_value, linear_x_for_y, linear_zero, linear_calculate_zero, linear_y_intercept,
+                   linear_parallel, linear_intersection, linear_calculate_intersection, linear_no_intersection,
                    mock_task_2c, mock_task_3a, mock_task_3b, mock_task_6b])

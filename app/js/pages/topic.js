@@ -1,5 +1,5 @@
 // Topic page (html/page.html?view=topic&module=<id>, design/topic-page.md): head with signs and title,
-// chapters full of punch cards, the sidebar with flash cards, exercises, quiz and games, the bottom bar on the phone
+// chapters full of punch cards, the sidebar with flash cards, exercises, quiz, draw a function and games, the bottom bar on the phone
 // and the tip mascot. Which building blocks a module has says the catalog (types); the page builds only those.
 import { cloneTemplate, loadTemplates, translateDom, setAccent } from "../core/dom.js";
 import { url, fetchJson } from "../core/paths.js";
@@ -22,6 +22,7 @@ import * as games from "../engine/games.js";
 import * as periodicTable from "../engine/periodic-table.js";
 import * as mockTest from "../engine/mock-test.js";
 import * as bond from "../engine/bond.js";
+import * as drawFunction from "../engine/draw-function.js";
 import { openExplanation, connectExplanations } from "../engine/explainer.js";
 
 // shared frames (html/templates/); the topic shell itself sits inline in html/page.html
@@ -34,6 +35,7 @@ const PARTS = {
   flashcards: { template: "flashcards" },
   exercises: { template: "exercises" },
   quiz: { template: "quiz" },
+  "draw-function": { template: "draw-function" },
   games: { template: "games" },
   tips: { template: null },
 };
@@ -41,8 +43,8 @@ const PARTS = {
 // and mount(container, data, ctx) → an object (ctx.main; punch cards give { chapters }, a mock test may give { panel },
 // its own field, first in the sidebar)
 const MAINS = { "rule-cards": ruleCards, "periodic-table": periodicTable, "mock-test": mockTest };
-// panels in the order of the learning path: flash cards, exercises, quiz, bond, games
-const PANELS = { flashcards, exercises, quiz, bond, games };
+// panels in the order of the learning path: flash cards, exercises, quiz, draw a function, bond, games
+const PANELS = { flashcards, exercises, quiz, "draw-function": drawFunction, bond, games };
 const PANEL_TYPES = Object.keys(PANELS);
 
 function signs(page, session, subject) {

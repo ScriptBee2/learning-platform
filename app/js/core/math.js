@@ -6,6 +6,7 @@ import { translateDom } from "./dom.js";
 let loading;
 let katex;
 let macros = {};
+const ST_CLASSES = ["red", "purple", "blue", "green", "yellow", "orange"].map(word => `st-${word}`);
 
 export function loadMath(t) {
   loading ??= new Promise((resolve, reject) => {
@@ -31,6 +32,9 @@ export function loadMath(t) {
       ...own("\\komma", t("math.formula.comma")),
       "\\kgV": `\\operatorname{${t("math.formula.lcm")}}`,
       "\\ggT": `\\operatorname{${t("math.formula.gcd")}}`,
+      // \st{blue}{…}: a coloured part of a formula outside the player stage (punch cards, design/cards.md); the
+      // stage turns \st into fixed colours itself (stageColors in js/explain/katex-lines.js)
+      "\\st": "\\htmlClass{st-#1}{#2}",
     };
   });
 }
@@ -39,7 +43,9 @@ function render(src, displayMode) {
   return katex.renderToString(src, {
     displayMode,
     throwOnError: false,
-    trust: context => context.command === "\\htmlData",   // words in formulas: \htmlData{i18n=<key>}{}
+    // words in formulas: \htmlData{i18n=<key>}{}; coloured parts: \st{word}{…} (only the colour words of the stage)
+    trust: context => context.command === "\\htmlData" ||
+      (context.command === "\\htmlClass" && ST_CLASSES.includes(context.class)),
     strict: false,
     macros: { ...macros },
   });

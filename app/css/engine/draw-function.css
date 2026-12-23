@@ -1,0 +1,190 @@
+/* Draw a function (design/draw-function.md). Only rules; values in css/values/draw-function.css. */
+
+.plot__head {
+  display: var(--plot-head-display);
+  align-items: center;
+  gap: var(--gap-beside);
+  padding: var(--pad-title-bar-top) var(--pad-x-corner) var(--pad-title-bar-bottom) var(--pad-title-bar-left);
+}
+.plot__title {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+  flex: 1 1 auto;
+  font-size: var(--plot-title-size);
+  font-weight: var(--weight-heading);
+}
+.plot__title .panel__icon {
+  width: var(--plot-title-icon);
+  height: var(--plot-title-icon);
+  color: var(--accent-text);
+}
+.plot__body {
+  display: flex;
+  flex-direction: var(--plot-direction);
+  align-items: flex-start;
+  gap: var(--gap-image);
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--plot-body-top) var(--pad-dialog) var(--pad-dialog);
+}
+.plot__plane {
+  display: block;
+  flex: none;
+  width: var(--plot-plane-width);
+  height: auto;
+  touch-action: none;
+  user-select: none;
+}
+.plot__side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-box);
+  width: var(--plot-side-width);
+  min-width: 0;
+}
+
+/* a line: tick | equation and facts */
+.plot-line {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap-beside);
+  padding: var(--plot-line-pad);
+  background: var(--plot-box-fill);
+  border-left: var(--plot-box-line) solid var(--plot-line-color);
+  border-radius: var(--r-md);
+}
+.plot-line__tick input {
+  width: var(--plot-tick);
+  height: var(--plot-tick);
+  accent-color: var(--plot-line-color);
+}
+.plot-line__content {
+  display: flex;
+  flex-wrap: var(--plot-line-wrap);
+  align-items: center;
+  column-gap: var(--plot-line-gap);
+  row-gap: var(--gap-section);
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.plot-line.is-off .plot-line__content {
+  opacity: var(--plot-off);
+  pointer-events: none;
+}
+.plot-eq {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  font-size: var(--plot-eq-size);
+}
+.plot-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-1);
+}
+.plot-frac__bar {
+  width: 100%;
+  height: var(--plot-bar);
+  background: var(--plot-m);
+}
+.plot-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.plot-step__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--plot-arrow-width);
+  height: var(--plot-arrow-height);
+  background: none;
+  border: 0;
+  color: inherit;
+}
+.plot-step__arrow svg {
+  width: var(--plot-arrow-size);
+  fill: currentColor;
+}
+.plot-step__value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--plot-value-width);
+  height: var(--plot-value-height);
+  background: var(--plot-value-fill);
+  border: var(--plot-value-border);
+  border-radius: var(--r-sm);
+  font-size: var(--fs-xl);
+  font-weight: var(--weight-bold);
+}
+.plot-line__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-mark);
+  flex-basis: var(--plot-info-basis);
+}
+.plot-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--gap-beside);
+  white-space: nowrap;
+}
+.plot-dot {
+  flex: none;
+  width: var(--plot-dot);
+  height: var(--plot-dot);
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* intersection between the two lines */
+.plot-cross {
+  padding: var(--plot-cross-pad);
+  background: var(--plot-box-fill);
+  border-left: var(--plot-box-line) solid var(--plot-n);
+  border-radius: var(--r-md);
+  font-size: var(--fs-lg);
+}
+.plot-cross.is-off { color: var(--text-muted); }
+
+.plot__options {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--gap-section);
+  padding: 0 var(--pad-box);
+  background: var(--plot-box-fill);
+  border-radius: var(--r-md);
+}
+.plot-option {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-beside);
+  min-height: var(--control-height);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+.plot-option input {
+  width: var(--plot-tick);
+  height: var(--plot-tick);
+}
+
+/* colours: one ink per part, in the plane (currentColor) and in the text; KaTeX colours with \st{…} */
+.plot-ink--f, .plot .st-blue { color: var(--plot-f); }
+.plot-ink--g, .plot .st-purple { color: var(--plot-g); }
+.plot-ink--m, .plot .st-orange, .plot-step--m { color: var(--plot-m); }
+.plot-ink--n, .plot .st-green, .plot-step--n { color: var(--plot-n); }
+.plot-ink--p { color: var(--plot-p); }
+.plot-ink--grid { color: var(--plot-grid); }
+.plot-ink--major { color: var(--plot-grid-major); }
+.plot-ink--axis { color: var(--plot-axis); }
+.plot-ink--num { color: var(--plot-num); }
+.plot-ink--tag { color: var(--plot-tag); }
+.plot-ink--bubble { color: var(--plot-bubble); }
+.plot-ink--face { color: var(--plot-face); }
+.plot-ring { stroke: var(--plot-ring); }
+.plot-halo { opacity: var(--plot-halo); }
+.plot-knob { cursor: grab; }

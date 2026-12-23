@@ -2,7 +2,7 @@
 import { fetchJson } from "./paths.js";
 
 // building block types of a module
-const TYPES = ["rule-cards", "periodic-table", "mock-test", "flashcards", "exercises", "quiz", "bond", "tips", "games"];
+const TYPES = ["rule-cards", "periodic-table", "mock-test", "flashcards", "exercises", "quiz", "draw-function", "bond", "tips", "games"];
 function moduleTypes(entry) {
   const types = [];
   for (const part of entry.types ?? []) {

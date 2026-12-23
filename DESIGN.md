@@ -175,6 +175,7 @@ Dieser Kern gilt immer und wird immer zuerst gelesen. Die Bausteine stehen einze
 | Übung und Lösungsweg | `design/base-components.md`, `design/learning-window.md`, `design/steps.md`, `design/exercise.md` |
 | Spiele-Auswahl und Spielrahmen | `design/base-components.md`, `design/topic-page.md`, `design/learning-window.md`, `design/mascot.md`, `design/games.md` |
 | Probetest | `design/base-components.md`, `design/topic-page.md`, `design/learning-window.md`, `design/steps.md`, `design/player.md`, `design/mock-test.md` |
+| Funktion zeichnen (Geraden im Koordinatensystem) | `design/base-components.md`, `design/topic-page.md`, `design/formulas.md`, `design/draw-function.md` |
 | Periodensystem (Tafel, Element-Blatt, Bindungsfilm) | `design/base-components.md`, `design/topic-page.md`, `design/player.md`, `design/periodic-table.md` |
 | Erklär-Player | `design/base-components.md`, `design/steps.md`, `design/player.md` |
 | Maskottchen | `design/mascot.md` |
@@ -208,6 +209,7 @@ Dieser Kern gilt immer und wird immer zuerst gelesen. Die Bausteine stehen einze
 7. **Inhalt getrennt von Logik.** Aufbau, Formeln und Fragen als JSON in `data/content/`, **alle Texte in `i18n/`** ([Texte und Sprachen](design/i18n.md)), Verhalten in `js/`. Was es gibt und wer es sieht: `data/catalog.json` und `profiles/` (siehe [design/data.md](design/data.md#katalog)). Woher ein Baustein seine Inhalte holt, steht in der Zeile **Inhalte** oben in seiner Datei in `design/`. Lochkarten-Bilder sind SVG in `assets/images/`. Ausnahmen mit Inhalt im Code:
    - Bühnen des Players (`js/explain/`)
    - Zeichnungen der Spiele (`lib/games/<id>/`; Wörter und Fragen der Spiele in `games.json`)
+   - Koordinatensystem von „Funktion zeichnen“ (`js/engine/draw-function.js`; Startwerte in `draw-function.json`)
 8. **Formeln immer mit KaTeX**, in allen Fächern: Rechnungen, Größen und Einheiten in Physik, Summenformeln, Ionen und Reaktionsgleichungen in Chemie, auch einfache wie MgCl₂ ([Formeln](design/formulas.md)). Ausnahmen, nur dort Unicode-Formeln:
    - Bilder (SVG)
    - Sprechblase des Maskottchens
@@ -237,7 +239,7 @@ css/base.css             Tokens (Abstände, Schriftgrößen, Radien, Ebenen), Sc
 css/values/<file>.css    Werte der Variablen-Tabellen, eine Datei je Design-Datei (DESIGN.md → core.css, design/quiz.md → quiz.css …)
 css/pages.css           Start- und Fachseite (Post-its, Karteikarten)
 css/learning-window.css      Fenster von Quiz und Übungen, Startschirm, Fortschritt, Rückfrage
-css/engine/<engine>.css  rule-cards, flashcards, quiz, exercises, games, explainer, mock-test, periodic-table
+css/engine/<engine>.css  rule-cards, flashcards, quiz, exercises, games, explainer, mock-test, periodic-table, draw-function
 lib/games/<id>/         Spiel-Paket: <id>.html (Templates), <id>.css, <id>.js
 lib/games/*.js, games.css  gemeinsame Hilfen der Spiele (Paket laden, Merkzettel, Timer) und geteiltes Spiel-CSS
 js/core/                 gemeinsame Module (Katalog, Profil, Sprache, Navigation, Maskottchen, KaTeX …)
@@ -454,7 +456,7 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 
 ### Fertige Bausteine
 
-Holzschilder, Maskottchen mit Sprechblase, Lochkarten-Bilder, der Lernkarten-Kasten und die Strich-Icons der Panels, Leisten-Tabs und Fächer (`ICONS` in `js/core/icons.js`; Schlüssel englisch: `cards`, `pencil`, `quiz`, `dice`, `punch-card`, `bond`, `table`, Katalog) sind gezeichnet und fertig. Sie werden eingebunden, nicht nachgebaut. Ihre eigenen Maße gelten nur in ihnen. Ebenso die lib `lib/periodic-table/` (Tafel, Element-Blatt, Bindungsfilm): eigene Werte außerhalb der Skalen, Akzent-Stufen, Ebenen, Bedienhöhe, Fokusring und Unicode-Formeln im Film ([Periodensystem](design/periodic-table.md#entscheidungen)).
+Holzschilder, Maskottchen mit Sprechblase, Lochkarten-Bilder, der Lernkarten-Kasten und die Strich-Icons der Panels, Leisten-Tabs und Fächer (`ICONS` in `js/core/icons.js`; Schlüssel englisch: `cards`, `pencil`, `quiz`, `dice`, `punch-card`, `bond`, `graph`, `table`, Katalog) sind gezeichnet und fertig. Sie werden eingebunden, nicht nachgebaut. Ihre eigenen Maße gelten nur in ihnen. Ebenso die lib `lib/periodic-table/` (Tafel, Element-Blatt, Bindungsfilm): eigene Werte außerhalb der Skalen, Akzent-Stufen, Ebenen, Bedienhöhe, Fokusring und Unicode-Formeln im Film ([Periodensystem](design/periodic-table.md#entscheidungen)).
 
 ### Lage: Bild und Baum
 

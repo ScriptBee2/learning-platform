@@ -46,7 +46,7 @@ KaTeX-Standard ist zu klein und zu dünn. `base.css` setzt (nicht entfernen):
 | `.katex .katex-root .katex-sizing.reset-size6.size1` | `--katex-root` | font-size (Wurzelexponent) | 0.7em | wie PC |
 | `.math-lines` | `--math-lines-size` | font-size (Formeln zum Lesen und Vergleichen: Beispiele, Lernkarten, Antworten) | `--fs-lg` | wie PC |
 
-`.katex-display`: `margin: 0`, `padding` aus `pad-formula-block-vertical` und `-side`, waagerecht scrollbar.
+`.katex-display`: `margin: 0`, `padding` aus `pad-formula-block-vertical` und `-side`, waagerecht scrollbar, senkrecht nicht (`overflow-y: hidden`, sonst bekäme eine hohe Formel einen Scrollbalken).
 
 ```
 div.math-block                           Text mittig: eine Hauptformel (MathTex.tex(src, true)); Schriftgröße und Farbe erben

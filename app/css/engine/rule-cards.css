@@ -268,7 +268,7 @@
   font-size: var(--words-size);
   line-height: var(--prose-row);
 }
-.rule-detail__image + .rule-detail__words { margin-top: var(--gap-image); }
+.rule-detail__image + :is(.rule-detail__words, .math-block) { margin-top: var(--gap-image); }
 .rule-detail__box:first-child { margin-top: 0; }
 .rule-detail__box {
   display: flex;
@@ -366,4 +366,23 @@
   height: var(--rc-dot);
   border-radius: var(--rc-dot-radius);
   background: var(--accent);
+}
+/* coloured parts of formula, text and example (\st{word}{…}, <b class="st-…">; design/cards.md) */
+.rule-detail .st-red {
+  color: var(--rule-st-red);
+}
+.rule-detail .st-purple {
+  color: var(--rule-st-purple);
+}
+.rule-detail .st-blue {
+  color: var(--rule-st-blue);
+}
+.rule-detail .st-green {
+  color: var(--rule-st-green);
+}
+.rule-detail .st-yellow {
+  color: var(--rule-st-yellow);
+}
+.rule-detail .st-orange {
+  color: var(--rule-st-orange);
 }

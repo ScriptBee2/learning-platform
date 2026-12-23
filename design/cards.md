@@ -160,14 +160,18 @@ div.bigcard__body.rule-detail            Spalte
 | `.rule-detail__image svg[data-width="full"]` | `--image-height` | | auto | wie PC |
 | `.rule-detail__image svg` | `--image-width` | width | auto | wie PC |
 | `.rule-detail__image svg[data-width="full"]` | `--image-width` | | 100% | wie PC |
+| `.rule-detail__image svg[data-width="plane"]` | `--image-height` | | auto | wie PC |
+| `.rule-detail__image svg[data-width="plane"]` | `--image-width` | | 260px | wie PC |
 | `.rule-detail__words` | `--words-line` | border-left | 3px solid `--accent` | wie PC |
 | `.rule-detail__words` | `--words-size` | font-size | `--fs-lg` | wie PC |
 | `.rule-detail__words` | `--prose-row` | | `--lh-relaxed` | wie PC |
 | `.rule-detail__box` | `--box-fill` | background | `--surface-sunken` | wie PC |
 | `.rule-detail__box` | `--box-radius` | border-radius | `--r-md` | wie PC |
 
+`data-width="plane"`: Koordinatensysteme der Lochkarten (heute lineare Funktionen), alle 7 × 7 Kästchen und 400 breit gezeichnet (`tools/images/math.py`), so stehen sie auf jeder Karte gleich groß und kleiner als ein Bild über die ganze Breite.
+
 Typische Fehler stehen nicht auf Lochkarten (sie werden Fallen im Quiz; der Test verbietet `mistake`/`mistakes`). Sprachen (Text-Modus) haben kein Bild. Bilder entstehen gemeinsam mit dem Nutzer, Karte für Karte.
-**Übergang: lange Rückseite (nur Mathe Termumformung).** Eine Lochkarte mit `formula` bekommt die alte, lange Rückseite; ohne `formula`, aber mit `keyFact`, die kurze. Sie wird Karte für Karte auf die kurze umgestellt, sobald die Bilder da sind. Neue Karten bekommen nur die kurze. Die lange Karte hat kein Bild. Im Titel des Dialogs steht `title` (gibt es kein `title`: `label`).
+**Übergang: lange Rückseite (Mathe Termumformung und lineare Funktionen).** Eine Lochkarte mit `formula` bekommt die alte, lange Rückseite; ohne `formula`, aber mit `keyFact`, die kurze. Sie wird Karte für Karte auf die kurze umgestellt, sobald die Bilder da sind. Neue Karten bekommen nur die kurze. Hat sie `image`, steht das Bild oben, vor dem Formelkasten, wie bei der kurzen. Im Titel des Dialogs steht `title` (gibt es kein `title`: `label`).
 
 ```
 ┌────────────────────────────────────┐
@@ -194,6 +198,7 @@ Typische Fehler stehen nicht auf Lochkarten (sie werden Fallen im Quiz; der Test
 ```
 ```
 div.bigcard__body.rule-detail            Spalte (Kasten → Kasten: `gap-box`)
+  figure.rule-detail__image              optional, wie bei der kurzen Karte; Bild → Formel: `gap-image`
   div.math-block                         Spalte, Text mittig; trägt den Rand Kasten seitlich
     (Formel, `MathTex.tex(formula, true)`)
     p.rule-detail__condition             optional: `MathTex.html(condition)`
@@ -228,6 +233,17 @@ div.bigcard__body.rule-detail            Spalte (Kasten → Kasten: `gap-box`)
 | `.steps--lines .steps__num` | `--num-fill` | background | Akzent 18 % auf transparent | wie PC |
 | `.steps--lines .steps__num` | `--num-font` | font-size (Gewicht 700) | `--fs-xs` | wie PC |
 | `.steps--lines .steps__num` | `--num-color` | color | `--text-strong` | wie PC |
+
+**Farben in Formel, Text und Beispiel** (heute die Lochkarten der Termumformung und der linearen Funktionen: Bild, Formel, ein kurzer Text, ein Beispiel; ohne Schritte und „Warum?“): Der Teil, um den es geht, hat in allen drei dieselbe Farbe. In Formeln `\st{blue}{…}` (Makro in `js/core/math.js`, wird zu `\htmlClass{st-blue}{…}`, nur die Farbwörter der Bühne), im Text `<b class="st-blue">…</b>` (nur das Schlüsselwort). Die Farbwörter sind die der Bühne ([Schrift und Farben auf der Bühne](player.md#schrift-und-farben-auf-der-bühne)), die Töne die dunklen der Bilder (`tools/images/`), damit Formel und Zeichnung gleich aussehen.
+
+| Klasse | Variable | wirkt auf | PC | Handy |
+|---|---|---|---|---|
+| `.rule-detail .st-red` | `--rule-st-red` | color | `--danger-text` | wie PC |
+| `.rule-detail .st-purple` | `--rule-st-purple` | color | `--purple-text` | wie PC |
+| `.rule-detail .st-blue` | `--rule-st-blue` | color | `--blue-text` | wie PC |
+| `.rule-detail .st-green` | `--rule-st-green` | color | `--green-text` | wie PC |
+| `.rule-detail .st-yellow` | `--rule-st-yellow` | color | `--draw-yellow-600` | wie PC |
+| `.rule-detail .st-orange` | `--rule-st-orange` | color | `--draw-amber-700` | wie PC |
 | `.steps--lines .steps__num` | `--num-border` | border | none | wie PC |
 | `.rule-detail__box .eyebrow` | `--eyebrow-gap` | margin-bottom (Eyebrow → Inhalt) | `gap-eyebrow` | wie PC |
 | `.rule-detail__box p` | `--prose-row` | line-height | `--lh-relaxed` | wie PC |

@@ -249,6 +249,7 @@ h1, h2, h3 {
   margin: 0;
   padding: var(--pad-formula-block-vertical) var(--pad-formula-block-side);
   overflow-x: auto;
+  overflow-y: hidden;   /* overflow-x alone makes the block scroll upright too, for a pixel of a tall formula */
 }
 .math-block { text-align: center; }
 .math-lines {

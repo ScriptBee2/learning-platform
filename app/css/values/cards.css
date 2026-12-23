@@ -144,6 +144,10 @@
   --image-height: auto;
   --image-width: 100%;
 }
+.rule-detail__image svg[data-width="plane"] {
+  --image-height: auto;
+  --image-width: 260px;
+}
 .rule-detail__words {
   --words-line: 3px solid var(--accent);
   --words-size: var(--fs-lg);
@@ -249,3 +253,9 @@
   .bigcard__title { --title-top: env(safe-area-inset-top); }
   .card-example__item--pc-only, .card-example__cap--pc-only { --pc-only-display: none; }
 }
+.rule-detail .st-red { --rule-st-red: var(--danger-text); }
+.rule-detail .st-purple { --rule-st-purple: var(--purple-text); }
+.rule-detail .st-blue { --rule-st-blue: var(--blue-text); }
+.rule-detail .st-green { --rule-st-green: var(--green-text); }
+.rule-detail .st-yellow { --rule-st-yellow: var(--draw-yellow-600); }
+.rule-detail .st-orange { --rule-st-orange: var(--draw-amber-700); }

@@ -142,24 +142,29 @@ function sentence(rule, body, t) {
   body.append(big, box);
 }
 
+function appendImage(rule, body, t) {
+  if (!rule.image) return;
+  const figure = make("figure", "rule-detail__image");
+  body.append(figure);
+  inlineSvg(rule.image).then(svg => {
+    if (!svg) return figure.remove();
+    translateDom(svg, t);
+    figure.append(svg);
+  });
+}
+
 // short back: image → key sentence → examples
 function shortBack(rule, section, body, t) {
-  if (rule.image) {
-    const figure = make("figure", "rule-detail__image");
-    body.append(figure);
-    inlineSvg(rule.image).then(svg => {
-      if (!svg) return figure.remove();
-      translateDom(svg, t);
-      figure.append(svg);
-    });
-  }
+  appendImage(rule, body, t);
   if (section.text && rule.kind === SENTENCE) return sentence(rule, body, t);
   if (rule.keyFact) body.append(setMath(make("p", "rule-detail__words"), MathTex.html(rule.keyFact), t));   // texts may carry <b>
   if (rule.examples.length) body.append(examplesBox(rule.examples, section.text, t));
 }
 
-// long back (design/cards.md, „Die Karte im Dialog“, Übergang: lange Rückseite): formula box, in words, steps, why, examples
+// long back (design/cards.md, „Die Karte im Dialog“, Übergang: lange Rückseite): image, formula box, in words, steps, why,
+// examples
 function longBack(rule, body, t) {
+  appendImage(rule, body, t);
   const block = setMath(make("div", "math-block"), MathTex.tex(rule.formula, true), t);
   if (rule.condition) block.append(setMath(make("p", "rule-detail__condition"), MathTex.html(rule.condition), t));
   body.append(block);
