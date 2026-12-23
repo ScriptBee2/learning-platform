@@ -2,10 +2,12 @@
 // „Ausschnitt der Bühne“), and writes the crops into the text files: every scene of data/explain/<id>.json gets
 // "viewBox" and "phoneViewBox". Run it after drawing or changing an explanation: npm run fit-drawings [id …]
 // Drawings are only enlarged, never made smaller than the whole stage. A scene that shows only formula lines gets
-// the rule of the formulas (cropFor in tools/stage-crop.js). A scene that zooms itself (sets the viewBox) gets no crop.
+// the rule of the formulas (cropFor in tools/stage-crop.js). A scene that zooms itself (sets the viewBox) gets no crop,
+// nor does a step in the layout of the solution stage (sceneLines: rows and picture have a fixed size).
 // The page itself measures nothing; it only shows the stored crop.
 import path from "node:path";
 import { APP, STAGES, cropFor, openApp, readJson, relative, writeJson } from "./stage-crop.js";
+import { viewBoxOf } from "../js/engine/stage-size.js";
 
 async function fitExplanation(app, id, moduleId) {
   const file = path.join(APP, "data/explain", `${id}.json`);
@@ -15,10 +17,15 @@ async function fitExplanation(app, id, moduleId) {
   const notes = [];
   for (const stage of Object.values(STAGES)) {
     await app.openTopic(moduleId, stage, id);
-    await page.waitFor(`document.querySelector(".expl-stage > svg")?.checkVisibility()`);
+    await page.waitFor(`document.querySelector(".expl-stage")?.checkVisibility()`);
     for (const [index, scene] of data.scenes.entries()) {
       if (index) await app.nextStep();
-      const box = await app.measure(index);
+      const box = await app.measure(index, scene[stage.field] ?? viewBoxOf(stage));
+      if (box.board) {
+        if (scene[stage.field] !== undefined) changed++;
+        delete scene[stage.field];
+        continue;
+      }
       const crop = box.ownZoom ? null : cropFor(box, stage, { formula: box.formulasOnly });
       const value = typeof crop === "string" ? crop : undefined;
       if (scene[stage.field] !== value) changed++;

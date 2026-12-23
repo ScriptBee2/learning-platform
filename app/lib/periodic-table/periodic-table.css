@@ -203,7 +203,7 @@
     --periodic-table-justify: flex-start;
     --periodic-table-overflow: hidden;
   }
-  .periodic-table--picking { --periodic-table-bottom: 64px; }
+  .periodic-table--picking { --periodic-table-bottom: var(--bond-bar-h); }   /* height of the bond bar, measured by the page */
   .periodic-table:has(> .periodic-table__grid[data-view="main"]) .periodic-table__notice { --periodic-table-notice-display: block; }
   .periodic-table--picking:has(> .periodic-table__grid[data-view="main"]) .periodic-table__notice { --periodic-table-notice-display: none; }
   .periodic-table__tools {

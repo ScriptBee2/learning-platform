@@ -6,7 +6,7 @@
   --btn-border: 1px solid var(--neutral);
   --btn-font: var(--text);
   --btn-size: var(--fs-md);
-  --btn-weight: 600;
+  --btn-weight: var(--weight-choice);
   --btn-radius: var(--r-md);
   --btn-fill-hover: var(--surface-hover);
   --btn-border-hover: var(--text-muted);
@@ -20,7 +20,7 @@
   --btn-fill: color-mix(in srgb, var(--accent) 30%, var(--surface));
   --btn-border: 1px solid color-mix(in srgb, var(--accent-text) 40%, transparent);
   --btn-font: var(--accent-text);
-  --btn-weight: 700;
+  --btn-weight: var(--weight-bold);
   --btn-fill-hover: color-mix(in srgb, var(--accent) 42%, var(--surface));
   --btn-border-hover: var(--accent);
   --btn-border-color: color-mix(in srgb, var(--accent-text) 40%, transparent);
@@ -58,7 +58,7 @@
 
 .head-link, .exercise-link {
   --link-height: var(--control-height);
-  --link-weight: 700;
+  --link-weight: var(--weight-bold);
   --link-fill: transparent;
   --link-border: none;
   --link-line-gap: 3px;
@@ -107,7 +107,7 @@
   --sbs-row-border-hover: var(--accent);
   --sbs-row-border-color: var(--neutral);
   --sbs-row-font: var(--text-strong);
-  --sbs-row-weight: 600;
+  --sbs-row-weight: var(--weight-choice);
   --sbs-row-width: 100%;
 }
 .sbs-dot {
@@ -171,11 +171,11 @@
 .marker, .badge {
   --pill-size: var(--fs-sm);
   --pill-radius: var(--r-pill);
-  --pill-weight: 600;
+  --pill-weight: var(--weight-choice);
 }
 /* tooltip: span.tip > span.tip__bubble > span.tip__tail (design/base-components.md, Auswahl und Anzeige) */
 .tip {
-  --tip-pointer: help;
+  --tip-cursor: help;
 }
 .tip__bubble {
   --tip-width: 260px;
@@ -184,7 +184,7 @@
   --tip-shadow: var(--shadow-bubble);
   --tip-radius: 16px 16px 16px 6px;
   --tip-size: var(--fs-sm);
-  --tip-weight: 400;
+  --tip-weight: var(--weight-text);
   --tip-row: 1.45;
   --tip-text: left;
   --tip-spelling: none;
@@ -279,7 +279,7 @@
     --lb-border: 2px solid var(--border-strong);
     --lb-font: var(--text-strong);
     --lb-size: var(--fs-md);
-    --lb-weight: 700;
+    --lb-weight: var(--weight-bold);
     --lb-radius: var(--r-pill);
     --lb-width: 100%;
     --lb-height: var(--control-height);

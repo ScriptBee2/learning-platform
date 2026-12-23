@@ -11,7 +11,7 @@
   --pad-pill-side: var(--sp-3);
   --pad-button: var(--sp-4);
   --pad-text-button: 0px;
-  --pad-explain-button-vertical: var(--sp-2);
+  --pad-explain-button-vertical: var(--sp-3);
   --pad-explain-button-left: var(--sp-3);
   --pad-explain-button-right: var(--sp-4);
   --pad-formula-block-vertical: var(--sp-1);
@@ -47,7 +47,7 @@
   --gap-small-card: var(--sp-2);
   --gap-text-note-box: var(--sp-5);
   --gap-text-formula: var(--sp-3);
-  --gap-formula-formula: var(--sp-4);
+  --gap-formula-formula: var(--sp-6);
   --gap-formula-wrap: var(--sp-2);
   --gap-image: var(--sp-4);
   --gap-box: var(--sp-4);
@@ -59,12 +59,11 @@
   --indent-list: var(--sp-5);
   --indent-calculation: var(--sp-4);
   --gap-line-title: var(--sp-2);
-  --gap-content-line: var(--sp-6);
+  --gap-content-line: var(--sp-4);
   --gap-line-buttons: var(--sp-3);
   --gap-line-left: var(--sp-4);
   --gap-band-line: var(--sp-4);
   --gap-strip-head: 0px;
-  --gap-line-images: var(--sp-3);
   --gap-button: var(--sp-3);
   --gap-mark: var(--sp-2);
   --gap-bars: 3px;
@@ -93,13 +92,6 @@
 }
 
 /* rows that name their own place */
-/* Formeln (KaTeX), „Größen“: KaTeX's own sizes are too small and too thin */
-.katex { --katex-size: 1.1em; }
-.katex .msupsub .katex-sizing.reset-size6.size3 { --katex-high: 0.8em; }
-.katex .msupsub .mfrac .katex-sizing.reset-size3.size1 { --katex-high-fraction: 0.9em; }
-.katex .katex-root .katex-sizing.reset-size6.size1 { --katex-root: 0.7em; }
-.math-lines { --math-lines-size: var(--fs-lg); }
-
 .page--hub { --page-pad: var(--pad-page-hub); }
 .dialog { --pad-title-bar-left: var(--pad-dialog); }
 .overlay { --pad-overlay-top: var(--pad-overlay); }

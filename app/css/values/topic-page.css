@@ -1,13 +1,12 @@
 /* Values from design/topic-page.md: head, chapters and punch cards, sidebar, bottom bar, view. */
 
 /* ---------- Kopf ---------- */
-:root { --signs-width: 128px; }
 .nav-buttons {
   --sign-height: 40px;
   --nav-buttons-top: var(--sp-4);
   --nav-buttons-left: var(--sp-4);
   --nav-buttons-position: fixed;
-  --nav-buttons-self: auto;
+  --nav-buttons-self-vertical: auto;
   --nav-buttons-gap-bottom: 0px;
 }
 /* the drawn wood signs (js/parts/back-arrow.js), design/topic-page.md „Weitere Werte“ */
@@ -24,11 +23,10 @@
   --sign-nail-outline-width: 3;
   --sign-text-size: 46px;
 }
-.page--topic .topbar { --topbar-page: 0px; }
 .topbar__title {
   --topbar-title: var(--fs-3xl);
   --topbar-rows: none;
-  --topbar-weight: 800;
+  --topbar-weight: var(--weight-heading);
   --topbar-color: var(--text);
   --topbar-title-display: block;
   --topbar-title-overflow: visible;
@@ -43,12 +41,23 @@
 }
 .page--with-sidebar { --space-right: calc(var(--page-pad) + var(--sidebar-w)); }
 .page--with-sidebar:has(.sidebar--collapsed) { --space-right: var(--page-pad); }
-.page--topic { --page-border: var(--page-pad); }
-/* layout switches: PC head without own box, hint only PC, notice only phone */
-.topic-head {
-  --topic-head-display: contents;
-  --topic-head-position: static;
+/* the head carries its own space above the title (it stays there when the page scrolls); the page keeps the rest */
+.page--topic {
+  --page-border: var(--page-pad);
+  --page-top: calc(var(--page-pad) - var(--sp-3));
 }
+/* layout switches: the head stays on top (PC grid, phone row), hint only PC, notice only phone */
+.topic-head {
+  --topic-head-display: grid;
+  --topic-head-columns: 1fr auto 1fr;
+  --topic-head-position: sticky;
+  --topic-head-pad-vertical: var(--sp-3);
+  --topic-head-pad-side: 0px;
+  --head-fill: color-mix(in srgb, var(--bg) 94%, transparent);
+  --head-blur: blur(6px);
+  --head-line: 1px solid var(--border);
+}
+.topic-head .nav-buttons { --nav-buttons-position: static; }
 .topbar {
   --topbar-text: center;
   --topbar-flex: none;
@@ -80,7 +89,7 @@
 .rule-section__title {
   --chapter-title: var(--fs-xl);
   --chapter-font: var(--font);
-  --chapter-weight: 800;
+  --chapter-weight: var(--weight-heading);
   --chapter-color: var(--text);
   --chapter-row: var(--lh-tight);
 }
@@ -171,7 +180,7 @@
 .panel__title {
   --panel-title: var(--fs-lg);
   --panel-icon: 20px;
-  --panel-weight: 800;
+  --panel-weight: var(--weight-heading);
   --panel-color: var(--text);
   --panel-line: 1px solid var(--border);
 }
@@ -185,7 +194,6 @@
    601–900 px
    ===================================================================== */
 @media (min-width: 601px) and (max-width: 900px) {
-  .page--topic .topbar { --topbar-page: calc(var(--signs-width) + var(--sp-3)); }
   .page--with-sidebar { --space-right: var(--page-pad); }
 }
 
@@ -199,11 +207,10 @@
   }
   /* „not unlocked“: the sign stays top left, the centred message below it */
   .page--hub[data-state="unavailable"] .nav-buttons {
-    --nav-buttons-self: flex-start;
+    --nav-buttons-self-vertical: flex-start;
     --nav-buttons-gap-bottom: var(--sp-4);
   }
-  .page--topic .topbar { --topbar-page: 0px; }
-  .topbar__title {
+    .topbar__title {
     --topbar-title: var(--fs-xl);
     --topbar-rows: 2;
     --topbar-title-display: -webkit-box;
@@ -214,10 +221,15 @@
     --container-inner: var(--pad-page-topic);
   }
   .page--with-sidebar, .page--with-sidebar:has(.sidebar--collapsed) { --space-right: 0px; }
-  .page--topic { --page-border: 0px; }
+  .page--topic {
+    --page-border: 0px;
+    --page-top: 0px;
+  }
   .topic-head {
     --topic-head-display: flex;
     --topic-head-position: sticky;
+    --topic-head-pad-vertical: var(--pad-handy-head-vertical);
+    --topic-head-pad-side: var(--pad-handy-head-side);
     --head-fill: color-mix(in srgb, var(--bg) 94%, transparent);
     --head-blur: blur(6px);
     --head-line: 1px solid var(--border);
@@ -249,7 +261,7 @@
   .rule-section__title {
     --chapter-title: 1.45rem;
     --chapter-font: var(--font-hand);
-    --chapter-weight: 700;
+    --chapter-weight: var(--weight-bold);
     --chapter-color: var(--ink);
     --chapter-row: var(--lh-normal);
   }

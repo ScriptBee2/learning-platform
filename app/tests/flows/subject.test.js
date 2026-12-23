@@ -13,7 +13,6 @@ const catalog = readJson("data/catalog.json");
 catalog.modules.find(m => m.id === "math-sec-2-term-transformation").draft = true;
 const math = catalog.subjects.find(s => s.id === "math");
 const basics = catalog.modules.find(m => m.id === "math-sec-2-basics");
-const termTransformation = catalog.modules.find(m => m.id === "math-sec-2-term-transformation");
 
 let app, page;
 before(async () => { app = await startApp({ files: { "/app/data/catalog.json": JSON.stringify(catalog) } }); page = app.page; });
@@ -43,13 +42,15 @@ test("start → subject → topic: each page shows its title, and every link kee
   await everyLinkCarries("bbbbbb", "en");
 });
 
-test("the teacher sees a draft module with the draft badge, the other modules without", async () => {
+// which modules are drafts comes from the catalog, so the test holds when a module leaves the draft state
+test("the teacher sees every draft module with the draft badge, the other modules without", async () => {
   await app.open("html/page.html?view=subject&subject=math&id=aaaaaa");
   await waitForRole(page, "heading", tx(DE, math.title));
   const cards = (await links(page)).filter(l => new URL(l.href).searchParams.has("module"));
-  const withBadge = cards.filter(c => c.name.includes(DE("card.draft"))).map(c => c.name);
-  assert.equal(withBadge.length, 1);
-  assert.ok(withBadge[0].startsWith(tx(DE, termTransformation.title)), withBadge[0]);
+  const shown = cards.map(c => [new URL(c.href).searchParams.get("module"), c.name.includes(DE("card.draft"))]);
+  const wanted = catalog.modules.filter(m => m.subject === "math").map(m => [m.id, m.draft === true]);
+  assert.ok(wanted.some(([, draft]) => draft), "the catalog has no math draft to test with");
+  assert.deepEqual(Object.fromEntries(shown), Object.fromEntries(wanted));
 });
 
 // the periodic table is a normal topic page (no page of its own): its card on the subject page leads there

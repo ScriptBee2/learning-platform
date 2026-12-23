@@ -80,7 +80,7 @@ Abstände: wie Themenseite (Rand Seite `pad-page-topic`, Seitentitel → Inhalt 
 
 **Lücke**: ein Element in Spalte 4, Zeilen 2–9, `aria-hidden`; nur am Handy bei „Hauptgruppen“ zu sehen, als senkrechte Strichlinie an der Stelle der Nebengruppen.
 
-**Stoffgruppen-Filter**: Titel „Stoffgruppen“ und je Stoffgruppe ein Chip mit Farbpunkt. Reihenfolge: alkali, alkalineEarth, metal, metalloid, nonmetal, halogen, nobleGas, dann (Nebengruppen, `--sub`) transitionMetal, lanthanoid, actinoid (`categories` in `elements.json` hat eine andere Reihenfolge). PC: im freien Feld der Tafel, Spalten 4–13, Zeilen 3–5 (Perioden 1–3, Inline-`style`). Handy: über der Tafel im Werkzeug (JS hängt ihn um, wenn `phone` wechselt).
+**Stoffgruppen-Filter**: Titel „Stoffgruppen“ und je Stoffgruppe ein Chip mit Farbpunkt. Reihenfolge: alkali, alkalineEarth, metal, metalloid, nonmetal, halogen, nobleGas, dann (Nebengruppen, `.category-chip--sub`) transitionMetal, lanthanoid, actinoid (`categories` in `elements.json` hat eine andere Reihenfolge). PC: im freien Feld der Tafel, Spalten 4–13, Zeilen 3–5 (Perioden 1–3, Inline-`style`). Handy: über der Tafel im Werkzeug (JS hängt ihn um, wenn `phone` wechselt).
 
 **Umschalter Haupt/Alle**: nur Handy. Zwei Knöpfe mit `aria-pressed`, setzt `data-view="main"|"all"` am Raster und scrollt die Tafel nach links (`scrollLeft = 0`).
 
@@ -107,6 +107,7 @@ div.periodic-table                       PC: Zeile, mittig, füllt den Rest · 6
         button.category-chip[data-category][aria-pressed]  (10×) Zeile, mittig (Nebengruppen: .category-chip--sub)
           span.category-chip__dot        Kreis in Stoffgruppen-Farbe
           (Name der Stoffgruppe)
+  p.periodic-table__notice               Hinweis unter der Tafel, nur Handy ([Entscheidungen](#entscheidungen), „Hinweis am Handy“)
 ```
 `data-category` trägt den Schlüssel als Klassen-Teil (`categoryClass`: `nobleGas` → `noble-gas`) und setzt `--accent`/`--accent-text` auf `--c-<key>`/`--c-<key>-text`. Die Regel steht einmal oben in `lib/periodic-table/periodic-table.css` (die Seite lädt diese CSS) und gilt auch für Element-Blatt und Bindungsleiste.
 
@@ -119,7 +120,7 @@ Abstände: alle als Variablen der lib in der Tabelle. Am Handy ist der Spaltenab
 | `.periodic-table` | `--periodic-table-justify` | justify-content | center; 601–900 px: flex-start | flex-start |
 | `.periodic-table` | `--periodic-table-overflow` | overflow | visible; 601–900 px: auto | hidden |
 | `.periodic-table` | `--periodic-table-bottom` | padding-bottom im Bindungsmodus (`.periodic-table--picking`, setzt `setPickable`) | 0 | wie PC |
-| `.periodic-table--picking` | `--periodic-table-bottom` | | – | 64px (Höhe der Bindungsleiste) |
+| `.periodic-table--picking` | `--periodic-table-bottom` | | – | `--bond-bar-h` (gemessene Höhe der Bindungsleiste) |
 | `.periodic-table__tools` | `--periodic-table-tools-display` | display | none | flex |
 | `.periodic-table__tools` | `--periodic-table-tools-layer` | z-index | – | 1 (über der Tafel) |
 | `.periodic-table__tools` | `--periodic-table-tools-inner-top` | padding-top | – | `--sp-3` (niedrig `--sp-2`) |
@@ -149,7 +150,7 @@ Abstände: alle als Variablen der lib in der Tabelle. Am Handy ist der Spaltenab
 | `.periodic-table__grid` | `--periodic-table-grid-inner-right` | padding-right | 0 | 0 (den Rand gibt der Container) |
 | `.periodic-table__grid` | `--periodic-table-grid-inner-bottom` | padding-bottom | 0 | `--sp-3` |
 | `.periodic-table__grid` | `--periodic-table-grid-inner-left` | padding-left | 0 | wie PC; „Hauptgruppen“: `--sp-1` |
-| `.table-axis` | `--table-axis-font` | color | `--table-axis-text` (neu, #4b5563; siehe Hex-Liste) | wie PC |
+| `.table-axis` | `--table-axis-font` | color | `--table-axis-text` (neu, #4b5563; siehe [Entscheidungen](#entscheidungen), „Eigene Farben der Tafel“) | wie PC |
 | `.table-axis` | `--table-axis-size` | font-size (Gewicht 600) | 0.7rem | wie PC |
 | `.table-axis` | `--table-axis-display` | display | flex | wie PC; „Hauptgruppen“ (span, corner, sub): none |
 | `.table-axis` | `--table-axis-weight` | font-weight | `--weight-choice` (600) | wie PC |
@@ -179,7 +180,7 @@ Abstände: alle als Variablen der lib in der Tabelle. Am Handy ist der Spaltenab
 | `.element-tile` | `--element-tile-font` | color | `--on-accent` | wie PC |
 | `.element-tile` | `--element-tile-radius` | border-radius | `--r-sm` | wie PC |
 | `.element-tile` | `--element-tile-overhang` | overflow | hidden | wie PC |
-| `.element-tile` | `--element-tile-display` | display | flex | wie PC (`--sub` bei „Hauptgruppen“: none) |
+| `.element-tile` | `--element-tile-display` | display | flex | wie PC (`.element-tile--sub` bei „Hauptgruppen“: none) |
 | `.element-tile` | `--element-tile-inner` | padding | 2px | wie PC |
 | `.element-tile` | `--element-tile-gap-left`, `--element-tile-gap-right` | margin-inline | 0 | 1.5px |
 | `.element-tile__number` | `--element-tile-number-size` | font-size (line-height 1.1) | 0.6rem | „Alle“: 0.62rem · „Hauptgruppen“: 0.78rem |
@@ -242,8 +243,8 @@ Abstände: alle als Variablen der lib in der Tabelle. Am Handy ist der Spaltenab
 
 **Verhalten**
 - Klick auf eine Kachel ruft `onSelect(element)`; die Seite entscheidet: Element-Blatt öffnen oder (im Bindungsmodus) wählen.
-- Filter: Antippen eines Chips blendet alle anderen Stoffgruppen aus (`--faded`, bleiben anklickbar); nochmal Antippen hebt den Filter auf. Genau ein Chip ist `aria-pressed="true"` oder keiner. Der Bindungsmodus hebt den Filter auf.
-- Gesperrt (`--locked`): im Bindungsmodus alle Kacheln, die keine Hauptgruppe sind (Gruppe 1–2, 13–18).
+- Filter: Antippen eines Chips blendet alle anderen Stoffgruppen aus (`.element-tile--faded`, bleiben anklickbar); nochmal Antippen hebt den Filter auf. Genau ein Chip ist `aria-pressed="true"` oder keiner. Der Bindungsmodus hebt den Filter auf.
+- Gesperrt (`.element-tile--locked`): im Bindungsmodus alle Kacheln, die keine Hauptgruppe sind (Gruppe 1–2, 13–18).
 - Hover nur am PC; zwischen 601 und 900 px ohne Vergrößern, nur Schatten.
 - Handy „Alle“: die Tafel wischt seitlich, Periodenspalte und Ecke bleiben links stehen; „Hauptgruppen“: Nebengruppen und f-Block weg, an ihrer Stelle die Strichlinie, Symbole und Zahlen größer, keine Namen.
 - Elementnamen stehen nur am PC in der Kachel (am Handy im Element-Blatt).
@@ -404,7 +405,7 @@ Abstände:
 **Inhalt**:
 - Kachel: Ordnungszahl, Atommasse (wie in den Daten), Elektronegativität (`toFixed(2)`, ohne Wert „—“), Symbol, Name. Die drei Zahlen haben Tooltips nach unten (`detail.number.tip`, `detail.mass.tip`, `detail.en.tip`).
 - Werte: Atommasse „<Masse> u“, Elektronegativität wie oben, Gruppe „<römisch> (Hauptgruppe)“ bzw. „(Nebengruppe)“ (`detail.group.main`/`.sub`, f-Block mit Gruppe 0: „—“), Periode. Jeder Kasten ist ein Tooltip (`….fact-tip`, `detail.group.tip`, `detail.period.tip`).
-- Schalen-Bild (`viewBox 0 0 200 200`): Hauptgruppen und Z ≤ 2: so viele Ringe wie Schalen nach dem Aufbauprinzip (`ORBITALS`), Text „2 · 8 · 1“ mit der letzten Zahl fett. Nebengruppen und f-Block: so viele Ringe wie die Periode, Außenelektronen 2 außer `OUTER_EXCEPTIONS` (Cr, Cu, Nb, Mo, Ru, Rh, Ag, Pt, Au: 1; Pd: 0; Lr: 3), Text „Außenelektronen: n“ (`detail.outer`). Ringe gleichmäßig von r 30 bis r 92 (nur ein Ring: r 46); nur auf dem äußeren Ring die Außenelektronen (r 5.5), gleich verteilt ab oben; Kern r 17 mit „Z+“.
+- Schalen-Bild (`viewBox 0 0 200 200`): Hauptgruppen und Z ≤ 2: so viele Ringe wie Schalen nach dem Aufbauprinzip (`ORBITALS`), Text „2 · 8 · 1“ mit der letzten Zahl fett. Nebengruppen und f-Block: so viele Ringe wie die Periode, Außenelektronen 2 außer den Ausnahmen aus den Daten (`outerExceptions`) (Cr, Cu, Nb, Mo, Ru, Rh, Ag, Pt, Au: 1; Pd: 0; Lr: 3), Text „Außenelektronen: n“ (`detail.outer`). Ringe gleichmäßig von r 30 bis r 92 (nur ein Ring: r 46); nur auf dem äußeren Ring die Außenelektronen (r 5.5), gleich verteilt ab oben; Kern r 17 mit „Z+“.
 - Blättern: Vorgänger/Nachfolger nach Ordnungszahl; Knopf mit Symbol (fett) und Nummer (klein); `aria-label` `detail.prev`/`detail.next`. Am Anfang/Ende ist der Knopf unsichtbar.
 
 **Verhalten:** Öffnet sich beim Antippen einer Kachel (außer im Bindungsmodus); Fokus auf ×. Pfeiltasten links/rechts blättern (die lib setzt keinen Listener am Dokument). Escape, ×, Klick daneben schließen; der Fokus kehrt zur Kachel zurück. Tooltips im Blatt sind antippbar.
@@ -413,13 +414,13 @@ Abstände:
 
 Startet über das Panel „Bindung bauen“ bzw. den Tab „Bindung“. Die Tafel bleibt sichtbar; Nebengruppen sind gesperrt.
 
-**PC** (unten mittig, 381 × 63 px)
+**PC** (unten mittig, 380 × 62 px)
 ```
               ┌──────────────────────────────────────────┐
               │ [Na ×] + [Cl ×]          [ Los ]  Beenden │   ← leer: „Klicke 1–2 Elemente an“, „Los“ gesperrt
               └──────────────────────────────────────────┘
 ```
-**Handy** (über der unteren Leiste, volle Breite, 65 px)
+**Handy** (über der unteren Leiste, volle Breite, 69 px)
 ```
 ├──────────────────────────────┤
 │ [Na ×] + [Cl ×]      [ Los ] │   ← ohne „Beenden“ (das übernimmt die untere Leiste)
@@ -457,7 +458,7 @@ Abstände: Teil → Teil der Leiste `gap-button`. Chip → „+“ → Chip `gap
 | `.bond-bar` | `--bond-bar-shadow` | box-shadow | `--shadow-md` | `--shadow-bottombar` |
 | `.bond-bar__hint` | `--bond-bar-hint-font` | color (Gewicht 600) | `--text-muted` | wie PC |
 | `.bond-bar__plus` | `--bond-bar-plus-font` | color (Gewicht 800) | `--text-muted` | wie PC |
-| `.bond-pick` | `--bond-pick-height` | min-height | 40px | 44px |
+| `.bond-pick` | `--bond-pick-height` | min-height | `--control-height` | wie PC (`--control-height`) |
 | `.bond-pick` | `--bond-pick-fill` | background | `--accent` (Stoffgruppe) | wie PC |
 | `.bond-pick` | `--bond-pick-font` | color | `--on-accent` | wie PC |
 | `.bond-pick` | `--bond-pick-radius` | border-radius | `--r-md` | wie PC |
@@ -472,10 +473,10 @@ Der Knopf „Beenden“ ist ein `.head-link` ([Grundbausteine](base-components.m
 
 **Verhalten**
 - Start: Filter aus, Nebengruppen gesperrt, Wahl leer, Leiste sichtbar.
-- Antippen einer Hauptgruppen-Kachel wählt sie (`--selected`). Dasselbe Element darf zweimal gewählt werden (Cl + Cl). Ein drittes ersetzt das älteste. Das × am Chip entfernt dieses Element.
+- Antippen einer Hauptgruppen-Kachel wählt sie (`.element-tile--selected`). Dasselbe Element darf zweimal gewählt werden (Cl + Cl). Ein drittes ersetzt das älteste. Das × am Chip entfernt dieses Element.
 - „Los“ öffnet den Bindungsfilm; die Wahl bleibt danach stehen.
 - „Beenden“ (PC) bzw. Wechsel des Tabs (Handy) beendet den Modus: Film zu, Sperre weg, Wahl leer, Leiste weg.
-- Handy: Ist die Leiste offen, fallen Hinweis und Tipp-Maskottchen weg, die Tafel hält unten 64px frei. Ist der Film offen, ist die Leiste weg.
+- Handy: Ist die Leiste offen, fallen Hinweis und Tipp-Maskottchen weg, die Tafel hält unten so viel frei, wie die Leiste hoch ist (`--bond-bar-h`, misst `bond.js`). Ist der Film offen, ist die Leiste weg.
 
 ## Bindungsfilm (`lib/periodic-table/bond-film.css`, `bond-film.js`)
 
@@ -612,7 +613,7 @@ Abstände:
 | `.bond-film__stop-title` | `--bond-film-stop-title-size` | font-size | 1.3rem | wie PC |
 | `.bond-film__stop p` | `--bond-film-stop-measure` | max-width | 46ch | wie PC |
 
-**Bühne: Farben und Klassen.** Die Klassen kommen aus der Bühne des Players (`.expl-stage …`, [Player](player.md#bühne-farben-werte-regeln-cssengineexplainercss)). Weil der Film nicht in `.expl-dialog` liegt, setzt `.bond-film__stage` die Bühnen-Variablen selbst, alle als Token:
+**Bühne: Farben und Klassen.** Die Klassen kommen aus der Bühne des Players (`.expl-stage …`, [Player](player.md#bühne-farben-werte-regeln-cssengineexplainercss)). Weil der Film nicht in `.expl-dialog` liegt, setzt `.bond-film__stage` die Bühnen-Variablen selbst, alle als Token (lib: hier auch Rollen-Tokens wie `--text-strong`, `--text-muted`, `--border-strong`, `--green`):
 
 | Klasse | Variable | wirkt auf | Wert |
 |---|---|---|---|
@@ -662,7 +663,7 @@ Unverändert aus dem Player: `.e`, `.seat` (blinkt), `.atom-core` (Farbe über `
 7. **Attribut:** `data-category` (wie in der App). Die Regel, die daraus `--accent` macht, gehört in die lib-CSS der Tafel; DESIGN.md nennt ebenfalls `data-category`.
 8. **Stoffgruppen-Chip und Umschalter:** eigene Bausteine der lib, keine Variante von `.chip`.
 9. **× im Element-Blatt:** liegt über (oben rechts im Blatt), wie im Original; Eintrag in „Lage außerhalb des Flusses“.
-10. **Bindungsleiste (Seite):** folgt dem Kern: Knöpfe mit `--control-height`; mittig über `left: 0; right: 0; margin-inline: auto; width: fit-content` (kein `transform`, kein Halter). Die Leiste selbst behält ihre Höhe aus der Tabelle.
+10. **Bindungsleiste (Seite):** folgt dem Kern: Knöpfe mit `--control-height` (die gewählten Elemente `.bond-pick` sind kleiner, 40/44 px aus der Tabelle); mittig über `left: 0; right: 0; margin-inline: auto; width: fit-content` (kein `transform`, kein Halter). Die Leiste selbst behält ihre Höhe aus der Tabelle.
 11. **Fokus im Film am Handy:** Ist das × verborgen, bekommt der erste Knopf im Film den Fokus (Dialog-Regel in [base-components.md](base-components.md)).
 12. **Pfeiltasten im Blatt:** Die lib gibt eine Tastenfunktion zurück (`keydown`), der Dialog der Seite hängt sie an sich, nicht ans Dokument.
 13. **Ausnahmen der Außenelektronen:** in den Daten (`data/content/chemistry/sec-2/periodic-table/periodic-table.json`, `outerExceptions`), die lib bekommt sie als Parameter.

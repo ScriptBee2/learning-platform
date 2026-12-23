@@ -4,33 +4,27 @@
   "scenes": [
     {
       "title": "i18n:math.explanation.order-of-operations.scene-1.heading",
-      "text": "i18n:math.explanation.order-of-operations.scene-1.text",
-      "viewBox": "117 64 375 213",
-      "phoneViewBox": "53 50 163 169"
+      "text": "i18n:math.explanation.order-of-operations.scene-1.text"
     },
     {
       "title": "i18n:math.explanation.order-of-operations.scene-2.heading",
-      "text": "i18n:math.explanation.order-of-operations.scene-2.text",
-      "viewBox": "117 64 375 213",
-      "phoneViewBox": "53 50 163 169"
+      "text": "i18n:math.explanation.order-of-operations.scene-2.text"
     },
     {
       "title": "i18n:math.explanation.order-of-operations.scene-3.heading",
-      "text": "i18n:math.explanation.order-of-operations.scene-3.text",
-      "viewBox": "117 64 375 213",
-      "phoneViewBox": "53 50 163 169"
+      "text": "i18n:math.explanation.order-of-operations.scene-3.text"
     },
     {
       "title": "i18n:math.explanation.order-of-operations.scene-4.heading",
-      "text": "i18n:math.explanation.order-of-operations.scene-4.text",
-      "viewBox": "87 47 434 246",
-      "phoneViewBox": "31 28 205 213"
+      "text": "i18n:math.explanation.order-of-operations.scene-4.text"
     },
     {
       "title": "i18n:math.explanation.order-of-operations.scene-5.heading",
-      "text": "i18n:math.explanation.order-of-operations.scene-5.text",
-      "viewBox": "14 14 576 326",
-      "phoneViewBox": "0 0 260 270"
+      "text": "i18n:math.explanation.order-of-operations.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.order-of-operations.scene-6.heading",
+      "text": "i18n:math.explanation.order-of-operations.scene-6.text"
     }
   ],
   "labels": {

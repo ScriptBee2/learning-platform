@@ -54,11 +54,13 @@ export function cropFor(box, stage, { formula = false } = {}) {
 
 // in the page: box (in stage units) of everything the scene shows, as a union over the whole scene (parts that move
 // or fade out count with every place they were seen), until the stage marks the end of the scene (data-scene-done,
-// js/engine/stage.js). formulasOnly: nothing but formula lines. ownZoom: the scene changes the viewBox itself.
+// js/engine/stage.js). board: the step is in the layout of the solution stage (no crop).
+// formulasOnly: nothing but formula lines. ownZoom: the scene changes the viewBox itself, during
+// the scene or right at its start (then the viewBox at the start is not the one the stage set: expected).
 // Not counted: sparkles of the cheer, hidden parts, shapes without fill and stroke. Inside a foreignObject only whole
 // formulas and whole pictures count (not the root sign, not the parts of a picture); other HTML there is not used.
-const measure = index => `(async () => {
-  const svg = document.querySelector(".expl-stage > svg");
+const measure = (index, expected) => `(async () => {
+  const svg = document.querySelector(".expl-stage svg");   // in a step with rows: inside the picture of the step
   const begun = Date.now();
   while (svg.dataset.scene !== "${index}") {
     if (Date.now() - begun > ${LONGEST_MS}) throw new Error("scene ${index + 1} did not start");
@@ -78,7 +80,8 @@ const measure = index => `(async () => {
   };
   // measured whole: a formula, a picture, an arrow, and the box of the final result with its border
   const WHOLE = ".katex-html, .expl-image svg, .step-arrow svg";
-  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, formulasOnly = true, ownZoom = false;
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity, formulasOnly = true;
+  let ownZoom = startBox !== ${JSON.stringify(expected)};
   const start = Date.now();
   let doneAt = null;
   while (Date.now() - start < ${LONGEST_MS} && (doneAt === null || Date.now() - doneAt < ${AFTER_MS})) {
@@ -99,6 +102,8 @@ const measure = index => `(async () => {
     }
     await new Promise(resolve => setTimeout(resolve, 100));
   }
+  // a step in the layout of the solution stage (sceneLines) has no crop: its rows and picture have a fixed size
+  if (document.querySelector(".expl-stage > .expl-lines")) return { board: true };
   if (x0 === Infinity) throw new Error("the stage shows nothing");
   return { x: x0, y: y0, width: x1 - x0, height: y1 - y0, formulasOnly, ownZoom };
 })()`;
@@ -118,8 +123,9 @@ export async function openApp() {
       await page.goto(server.url("app/tests/harness/blank.html"));   // a fresh page, also when only the screen changes
       await page.goto(server.url(`app/html/page.html?view=topic&module=${moduleId}&id=${TEACHER}&lang=de${hash ? "#" + hash : ""}`));
     },
-    // measures scene index (0, 1, …) from its start to its end
-    measure: index => page.evaluate(measure(index)),
+    // measures scene index (0, 1, …) from its start to its end; expected: the viewBox the stage sets at the start
+    // (the stored crop or the whole stage)
+    measure: (index, expected) => page.evaluate(measure(index, expected)),
     async nextStep() {
       await page.evaluate(`document.querySelector(".expl-next").click()`);
     },

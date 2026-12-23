@@ -4,27 +4,19 @@
   "scenes": [
     {
       "title": "i18n:math.explanation.multiply-fractions.scene-1.heading",
-      "text": "i18n:math.explanation.multiply-fractions.scene-1.text",
-      "viewBox": "4 2 592 335",
-      "phoneViewBox": "0 0 260 270"
+      "text": "i18n:math.explanation.multiply-fractions.scene-1.text"
     },
     {
       "title": "i18n:math.explanation.multiply-fractions.scene-2.heading",
-      "text": "i18n:math.explanation.multiply-fractions.scene-2.text",
-      "viewBox": "117 64 375 213",
-      "phoneViewBox": "50 48 167 174"
+      "text": "i18n:math.explanation.multiply-fractions.scene-2.text"
     },
     {
       "title": "i18n:math.explanation.multiply-fractions.scene-3.heading",
-      "text": "i18n:math.explanation.multiply-fractions.scene-3.text",
-      "viewBox": "100 55 407 231",
-      "phoneViewBox": "37 35 192 199"
+      "text": "i18n:math.explanation.multiply-fractions.scene-3.text"
     },
     {
       "title": "i18n:math.explanation.multiply-fractions.scene-4.heading",
-      "text": "i18n:math.explanation.multiply-fractions.scene-4.text",
-      "viewBox": "49 26 509 289",
-      "phoneViewBox": "12 9 242 252"
+      "text": "i18n:math.explanation.multiply-fractions.scene-4.text"
     }
   ],
   "labels": {}

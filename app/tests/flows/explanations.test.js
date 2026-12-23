@@ -95,7 +95,8 @@ for (const [device, width, height] of [["PC", 1280, 800], ["phone", 390, 844]]) 
         p.warnings.length = 0;
         await p.evaluate(`window.svg = window.newSvg(), window.stages[${JSON.stringify(id)}].play(window.svg, ${n})`);
         await clock.advance(p, SCENE_DONE);
-        const empty = await p.evaluate("window.svg.childElementCount === 0");
+        // a step in the layout of the solution stage shows its rows as HTML beside the (then hidden) SVG
+        const empty = await p.evaluate("window.svg.childElementCount === 0 && !document.querySelector('.expl-stage > .expl-lines')");
         if (empty) wrong.push(`${id} scene ${n + 1}: stage empty`);
         for (const e of [...p.errors, ...p.warnings]) wrong.push(`${id} scene ${n + 1}: ${e}`);
       }
@@ -104,7 +105,7 @@ for (const [device, width, height] of [["PC", 1280, 800], ["phone", 390, 844]]) 
 }
 
 // In the real player: "Next" three times quickly while the scenes still play, then advance. The stage must then
-// look exactly as after turning the pages slowly to the same step. Each way in a tab of its own.
+// look exactly as after turning the pages slowly to the same step (picture and rows of the stage). Each way in a tab of its own.
 const DE = texts("de");
 const tx = resolver(DE);
 const EXPLANATION = "order-of-operations";
@@ -120,7 +121,7 @@ const toStep = (steps, wait) => withApp({}, async own => {
     await click(p, "button", DE("common.next"));
   }
   await clock.advance(p, SCENE_DONE);
-  return p.evaluate(`document.querySelector("[role=dialog] .expl-stage svg").innerHTML.replace(/svg\\d+-/g, "")`);
+  return p.evaluate(`document.querySelector("[role=dialog] .expl-stage").innerHTML.replace(/svg\\d+-/g, "")`);
 });
 
 test("turning pages quickly while scenes still play leaves no remains of the old scenes", async () => {

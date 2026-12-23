@@ -1,18 +1,17 @@
-import { drawTools } from "../engine/draw.js";
+import { drawTools, splitTwo } from "../engine/draw.js";
 
 // One layout sheet per stage: PC landscape (600 × 340), phone portrait (260 × 270). The scenes are the same,
 // only place and size come from the sheet. On the phone the stage is drawn narrower,
-// so the text there is large enough by itself.
+// so the text there is large enough by itself. The crop of each scene comes from npm run fit-drawings.
 const PC = {
   wallX: 540, top: 20, bottom: 320, mid: 170, lampX: 80,
-  box: "45 12 535 335",                       // crop from the lamp to the wall, everything a little bigger
   rays: { fan: [-18, 18, 4.5], ball: [-18, 18, 3] },
   ball: { x: 300, r: 35 }, ballTo: 220,
   // names as a legend below the picture, left-aligned, not on the rays
   twoLamps: { dy: 30, ball: { x: 330, r: 40 }, up: [-14, 20, 4], down: [-20, 14, 4], legend: { y: 338, x: [60, 220] } },
   shadowLabel: { x: -50, cls: "note" }, bigLabel: { x: -70, cls: "note" },
   // the key point as a picture equation: lamp with rays + ball = wall with shadow, names below
-  picture: { box: "28 50 480 272", lamp: { x: 70, y: 150 }, rayTo: 150, plus: [195, 158], ball: { x: 270, y: 150, r: 34 }, equals: [355, 158],
+  picture: { lamp: { x: 70, y: 150 }, rayTo: 150, plus: [195, 158], ball: { x: 270, y: 150, r: 34 }, equals: [355, 158],
     wall: { x: 450, top: 80, bottom: 220, shade: [118, 182] },
     names: [[D => D.t("sumLight"), 95, 270, "note"], [D => D.t("sumBody"), 270, 270, "note"], [D => D.t("shadow"), 461, 270, "note"]] }
 };
@@ -33,23 +32,16 @@ const PHONE = {
     names: [[D => D.t("sumLight"), 135, 48, "note small text-start"], [D => D.t("sumBody"), 135, 144, "note small text-start"], [D => D.t("shadow"), 135, 237, "note small text-start"]] }
 };
 
-function room(D, M, lampText = D.t("lamp")) {
-  if (M.box) D.svg.setAttribute("viewBox", M.box);
+// wall and lamps (heights ys, the first one named); returns the lamps
+function room(D, M, ys = [M.mid]) {
   D.wall(M.wallX, M.top, M.bottom, D.t("wall"));
-  return D.lamp(M.lampX, M.mid, lampText);
+  return ys.map((y, k) => D.lamp(M.lampX, y, k === 0 && ys.length === 1 ? D.t("lamp") : undefined));
 }
 
-// text, split on spaces onto two lines if wanted
+// hidden text (to fade in), on two lines (centred on y) if wanted
 function label(D, text, x, y, cls, twoLines) {
-  const node = D.txt(twoLines ? "" : text, { class: cls, x, y, opacity: 0 });
-  if (twoLines) {
-    const [first, ...rest] = text.split(" ");
-    for (const [k, row] of [first, rest.join(" ")].entries()) {
-      const tspan = D.el("tspan", { x, dy: k === 0 ? "-0.55em" : "1.15em" }, node);
-      tspan.textContent = row;
-    }
-  }
-  return node;
+  const attrs = { class: cls, x, y, opacity: 0 };
+  return twoLines ? D.rows(splitTwo(text), attrs, undefined, true) : D.txt(text, attrs);
 }
 
 function scenes(M) {
@@ -57,14 +49,14 @@ function scenes(M) {
     {
       // light goes straight, in all directions
       run: async function (D) {
-        const lamp = room(D, M);
+        const [lamp] = room(D, M);
         D.rays(lamp, ...M.rays.fan, M.wallX, [], 1100);
       }
     },
     {
       // a ball is in the way: rays end at it
       run: async function (D) {
-        const lamp = room(D, M);
+        const [lamp] = room(D, M);
         const ball = { x: M.ball.x, y: M.mid, r: M.ball.r };
         D.rays(lamp, ...M.rays.ball, M.wallX, [ball], 1100);
         D.ball(ball.x, ball.y, ball.r, D.t("ball"));
@@ -73,7 +65,7 @@ function scenes(M) {
     {
       // behind it: shadow
       run: async function (D) {
-        const lamp = room(D, M);
+        const [lamp] = room(D, M);
         const ball = { x: M.ball.x, y: M.mid, r: M.ball.r };
         D.rays(lamp, ...M.rays.ball, M.wallX, [ball], 0);
         const span = D.shadowSpan(lamp, ball, M.wallX);
@@ -88,7 +80,7 @@ function scenes(M) {
     {
       // closer to the lamp: bigger shadow
       run: async function (D) {
-        const lamp = room(D, M);
+        const [lamp] = room(D, M);
         const live = D.el("g", {});
         const ball = D.ball(M.ball.x, M.mid, M.ball.r, D.t("ball"));
         function draw() {
@@ -109,9 +101,7 @@ function scenes(M) {
       // two lamps: core and half shadow
       run: async function (D) {
         const T = M.twoLamps;
-        if (M.box) D.svg.setAttribute("viewBox", M.box);
-        D.wall(M.wallX, M.top, M.bottom, D.t("wall"));
-        const l1 = D.lamp(M.lampX, M.mid - T.dy), l2 = D.lamp(M.lampX, M.mid + T.dy);
+        const [l1, l2] = room(D, M, [M.mid - T.dy, M.mid + T.dy]);
         const ball = { x: T.ball.x, y: M.mid, r: T.ball.r };
         D.rays(l1, ...T.up, M.wallX, [ball], 900);
         D.rays(l2, ...T.down, M.wallX, [ball], 900);
@@ -135,15 +125,8 @@ function scenes(M) {
       // the key point
       run: async function (D) {
         const B = M.picture;
-        if (B.box) D.svg.setAttribute("viewBox", B.box);
-        // collect what a drawing function creates into a group, so it fades in together
-        const group = draw => {
-          const before = new Set(D.svg.children);
-          draw();
-          const g = D.el("g", { opacity: 0 });
-          for (const n of [...D.svg.children]) if (!before.has(n) && n !== g) g.append(n);
-          return g;
-        };
+        // what a drawing function creates goes into a group, so it fades in together
+        const group = draw => D.collect(draw, { opacity: 0 }).g;
         const parts = [
           group(() => { const l = D.lamp(B.lamp.x, B.lamp.y); D.rays(l, -16, 16, 16, B.rayTo, [], 0); }),
           group(() => D.txt("+", { class: "note note--big", x: B.plus[0], y: B.plus[1] })),

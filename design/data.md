@@ -15,9 +15,9 @@ Beschreibt: wie die App ihre Daten liest. Alle Pfade gelten relativ zu `app/`; a
 | Parameter | Wirkung |
 |---|---|
 | `id` | Profil-ID. Nur sechs Kleinbuchstaben gelten (`/^[a-z]{6}$/`). Fehlt sie, ist sie falsch oder gibt es die Datei nicht (404): Willkommensseite. |
-| `view` | nur auf `html/page.html`: `subject` oder `topic`. Anderer Wert: Fehleranzeige. |
-| `subject` | Fach-ID. Unbekannt oder ohne sichtbares Modul: Fehleranzeige. |
-| `module` | Modul-ID. Unbekannt oder für das Profil nicht sichtbar: Fehleranzeige. |
+| `view` | nur auf `html/page.html`: `subject` oder `topic`. Anderer Wert: Meldung „nicht freigeschaltet“ ([Themenseite](topic-page.md#ergänzungen-text-auf-der-vorderseite-entwurf-fehlende-inhalte)). |
+| `subject` | Fach-ID. Unbekannt oder ohne sichtbares Modul: Meldung „nicht freigeschaltet“. |
+| `module` | Modul-ID. Unbekannt oder für das Profil nicht sichtbar: Meldung „nicht freigeschaltet“. |
 | `lang` | Sprache, nur wenn sie in `languages` des Katalogs steht. Sonst gilt sie nicht ([Sprachen](#sprachen)). |
 | `#<explanation-id>` | nur auf der Themenseite: öffnet die Erklärung, wenn die ID in `explain` des Moduls steht. Auch bei `hashchange`. |
 
@@ -131,7 +131,7 @@ Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sie
 - Jeder Text steht als `"i18n:<key>"`. Die Engine ersetzt die Verweise mit `resolveTexts(raw, t)` ([Sprachen](#sprachen)); Formeln und Zahlen stehen direkt in der Datei.
 - Bildpfade (`image`, `pictures[].src`) gelten relativ zu `app/`, heute `assets/images/<subject>/<name>.svg`. Eingesetzt mit `inlineSvg` ([Bilder (SVG)](cards.md#bilder-svg)).
 - Stufen (`level`) in Quiz und Übungen: `easy`, `medium`, `hard`.
-- Spalte **Art**: *Text* = als Text gesetzt (kein HTML); *HTML* = HTML mit `$…$`-Formeln (`MathTex.html`); *TeX* = eine Formel ([Formeln (KaTeX)](../DESIGN.md#formeln-katex)).
+- Spalte **Art**: *Text* = als Text gesetzt (kein HTML); *HTML* = HTML mit `$…$`-Formeln (`MathTex.html`); *TeX* = eine Formel ([Formeln (KaTeX)](formulas.md)).
 
 ### Lochkarten
 
@@ -200,9 +200,9 @@ Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sie
 | `items: [{ label, tex \| text }]` | – | Text; TeX bzw. HTML | Formel-Liste |
 | `itemsInRow` | – | – | `true` = Formeln nebeneinander |
 | `points: [{ term, text }]` | – | Text, HTML | Stichpunkte „**term**: text“ |
+| `pictures: [{ src, caption?, pcOnly?, captionPcOnly? }]` | – | Pfad, HTML | kleine Bilder; `pcOnly`/`captionPcOnly` blenden Bild bzw. Unterschrift am Handy aus |
 | `explainBtn` | – | – | ID einer Erklärung: ein Knopf, der sie öffnet |
 | `explains: [{ label, explainBtn }]` | – | Text | mehrere Erklärungen als Zeilen (nur ohne `explainBtn`) |
-| `pictures: [{ src, caption?, pcOnly?, captionPcOnly? }]` | – | Pfad, HTML | kleine Bilder; `pcOnly`/`captionPcOnly` blenden Bild bzw. Unterschrift am Handy aus |
 
 ```json
 { "front": "i18n:math.basics.flashcard.arithmetic-rules.title", "section": "arithmetic-rules",
@@ -246,7 +246,7 @@ Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sie
 | `type` | – | Text | Aufgabenart über der Aufgabe („Berechne“) |
 | `question` | eins davon | TeX | Aufgabe als Formel |
 | `questionHtml` | eins davon | HTML ohne KaTeX | Text-Aufgabe; gewinnt vor `question` |
-| `result` / `resultHtml` | – | TeX / HTML | Ergebnis; `resultHtml` gewinnt |
+| `result` / `resultHtml` | eins davon | TeX / HTML | Ergebnis unter „Ergebnis zeigen“; `resultHtml` gewinnt (fehlen beide, zeigt die Übung einen leeren Kasten) |
 | `note` | – | HTML | Tipp; ohne `note` kein Tipp-Knopf |
 | `solution: [{ title, text?, tex? }]` | ja | Text, HTML, TeX | Lösungsweg, ein Schritt je Eintrag. `tex` wird an `\Rightarrow` und an `=` in Zeilen geteilt. |
 
@@ -260,33 +260,50 @@ Ein Fach erscheint auf der Startseite, sobald das Profil eines seiner Module sie
 
 `mock-test.json`, Engine `js/engine/mock-test.js`. Aussehen: [Probetest](mock-test.md).
 
-`{ tests: [Test] }`; ein Test: `{ id, title, lead?, minutes, tasks: [Aufgabe] }`, eine Aufgabe: `{ points, prompt, parts: [Teilaufgabe] }`.
+`{ tests: [Test] }`; ein Test: `{ id, kind?, title, lead?, minutes, tasks: [Aufgabe] }`, eine Aufgabe: `{ points, prompt, parts: [Teilaufgabe] }`.
 
 | Feld | Pflicht | Art | Wirkung |
 |---|---|---|---|
 | `id` | ja | – | eindeutig im Modul; Teil der Text-Schlüssel |
-| `title` | ja | Text | Name des Tests nach seinem Thema („Terme und Gleichungen“) |
+| `kind` | – | `"mixed"` | gemischter Test aus mehreren Themen: steht in der Seitenleiste unter „Gemischte Tests“; ohne `kind` ein Einzelthema |
+| `title` | ja | Text | Name des Tests nach seinem Thema („Terme und Gleichungen“); beim gemischten Test die Themen aufgezählt („Umstellen, lineare Funktionen, binomische Formeln, Wurzeln“) |
 | `lead` | – | Text | Arbeitsauftrag über den Aufgaben |
 | `minutes` | ja | Zahl | Zeit für „Auf Zeit“ |
 | `points` | ja | Zahl | BE der Aufgabe; der Test zählt sie zusammen |
-| `prompt` | ja | Text | Auftrag der Aufgabe im Wortlaut |
-| `parts` | ja | – | Teilaufgaben mit `label` („a“), den Feldern einer [Übung](#übungen) `question`, `result`, `note` (ohne `topic`, `level`, `type`) und `solution`: die Schritte des Lösungswegs (unten) |
+| `prompt` | – | Text | nur was für alle Teilaufgaben gilt („Beachten Sie die Definitionsbedingungen.“); der Auftrag zu a oder b steht in der Teilaufgabe |
+| `parts` | ja | – | Teilaufgaben (unten) |
+
+**Teilaufgabe:** `label` („a“), die Felder einer [Übung](#übungen) `question`, `result`, `note` (ohne `topic`, `level`, `type`), dazu `image`, `resultImage` und `solution`.
+
+| Feld | Pflicht | Art | Wirkung |
+|---|---|---|---|
+| `label` | ja | Text | „a“, die Seite schreibt „a)“ |
+| `prompt` | – | Text | Auftrag nur dieser Teilaufgabe, im Kasten über der Formel |
+| `question` | ja, außer mit `image` | TeX | die Aufgabe als Formel |
+| `image` | – | Pfad | Bild in der Aufgabe unter der Formel, z. B. ein Graph zum Ablesen (`assets/images/<subject>/mock-<test-id>-<Aufgabe>-<Teil>-<was>.svg`) |
+| `note` | – | Text | Tipp (nur „Üben“) |
+| `result` | ja, außer mit `resultImage` | TeX | Ergebnis unter „Ergebnis zeigen“ |
+| `resultImage` | – | Pfad | Bild als Ergebnis, z. B. der fertige Graph bei einer Zeichenaufgabe; steht unter `result` |
+| `solution` | – | Liste | die Schritte des Lösungswegs (unten); ohne `solution` kein „Lösungsweg zeigen“ |
+
+Bilder sind feste SVG-Dateien aus `tools/images/<subject>.py` in der Bildsprache der Lochkarten-Bilder (Koordinatensystem: [Lochkarten-Bilder](cards.md#bilder-svg)); ihre Texte stehen wie dort in `i18n/` (`<subject>.image.<Bild>.<n>`).
 
 **Schritt des Lösungswegs** (Aussehen: [Lösungsweg-Bühne](player.md#lösungsweg-bühne)):
 
 | Feld | Pflicht | Art | Wirkung |
 |---|---|---|---|
 | `title` | ja | Text | Überschrift des Schritts, 2–4 Wörter |
-| `preview` | – | `true` | Vorab-Schritt „Worauf läuft es hinaus?“: `top` und `pattern`, keine Zeilen |
+| `preview` | – | `true` | Vorab-Schritt „Vorab“: `top` und `pattern`, keine Zeilen |
 | `top` | ja | TeX | die ganze Aufgabe, wie der Schritt davor endet |
 | `op` | – | TeX | nur wenn beide Seiten umgeformt werden: Umformung neben `top` bei Gleichungen („\mid -p“) |
 | `pattern` | nur Vorab | Liste TeX | Muster oder Ziel unter der Aufgabe; im Vorab ist auch `top` eine Liste, gleich lang, ein Eintrag je Glied oder Rechenzeichen; die Seite stellt sie spaltengleich untereinander |
 | `lines` | – | Liste TeX | je Handlung eine Zeile |
-| `result` | – | TeX | Ergebnis des Schritts unter der zweiten Linie |
-| `final` | nur letzter Schritt | TeX | Endergebnis im Kasten, ohne Farben |
+| `image` | – | Pfad | Bild des Schritts (SVG, wie `image` der Teilaufgabe), unter den Zeilen; z. B. „bei $n$ starten, Anstieg abtragen“ |
+| `result` | – | TeX | Ergebnis des Schritts unter der zweiten Linie (unter dem Bild, wenn es eines gibt) |
+| `final` | letzter Schritt, außer er hat `image` | TeX | Endergebnis im Kasten, ohne Farben; bei einer Zeichenaufgabe ist das Bild das Ergebnis, der Kasten entfällt oder steht darunter (abgelesener Punkt) |
 | `cards` | ja | Liste Text | Karten des Schritts, Schlüsselwort mit `<b class="st-…">`; Anzahl und Inhalt regelt der Skill `schuelergerecht-erklaeren` |
 
-Farben: In den TeX-Feldern markiert `\st{green}{…}` (auch `red`, `purple`, `blue`, `yellow`) den Teil, um den es im Schritt geht; auf den Karten dieselbe Farbe mit `<b class="st-green">…</b>`.
+Farben: In den TeX-Feldern markiert `\st{green}{…}` (auch `red`, `purple`, `blue`, `yellow`, `orange`, `dark`) den Teil, um den es im Schritt geht; auf den Karten dieselbe Farbe mit `<b class="st-green">…</b>`. In Schritten mit Koordinaten-Bild haben Formel und Karte die Farben des Bildes: Anstieg `orange`, $n$ `green`, $f$ `blue`, $g$ `purple`, gesuchter Punkt `green`, wo $n$ nicht gefärbt ist.
 
 Fester Umbruch `\\` in `top`, `lines`, `result` oder `final`: vorgemerkt für eine Handy-Fassung des Probetests (gibt es noch nicht); die Seite liest ihn als Leerzeichen.
 
@@ -369,7 +386,7 @@ Die Elemente selbst kommen aus [Elementdaten](#elementdaten).
 
 ## Sprachen
 
-Alle Texte stehen in `i18n/de.json` und `i18n/en.json`, flache Schlüssel. Regeln für Schlüssel, HTML und SVG: [Alle Texte zentral in `i18n/`](../DESIGN.md#alle-texte-zentral-in-i18n).
+Alle Texte stehen in `i18n/de.json` und `i18n/en.json`, flache Schlüssel. Regeln für Schlüssel, HTML und SVG: [Alle Texte zentral in `i18n/`](i18n.md#alle-texte-zentral-in-i18n).
 
 **Sprache wählen** (`chooseLanguage` in `js/core/session.js`): `?lang=` → `language` des Profils → `defaultLanguage`. Jede Stufe zählt nur, wenn die Sprache in `languages` des Katalogs steht.
 
@@ -399,10 +416,11 @@ Alle Texte stehen in `i18n/de.json` und `i18n/en.json`, flache Schlüssel. Regel
 | Tipps | `<subject>.<topic>.tip.tip-<n>`, Startseite `start.tips.tip-<n>` |
 | Texte einer Seite | `<subject>.<topic>.text.…` (z. B. `chemistry.periodic-table.text.…`) |
 | Erklärungen | `<subject>.explanation.<id>.…` |
+| Probetest | `<subject>.mock-test.<test-id>.…` |
 | Bildtexte | `<subject>.image.<image>.<n>`, `<subject>.image.word.<name>` |
 | Elemente | `chemistry.element.<Symbol>`, `chemistry.element-group.<key>` |
 
-**Formeln in Texten** ([Formeln (KaTeX)](../DESIGN.md#formeln-katex), [Schreibregeln](../DESIGN.md#schreibregeln)):
+**Formeln in Texten** ([Formeln (KaTeX)](formulas.md), [Schreibregeln](formulas.md#schreibregeln)):
 - In HTML-Feldern steht eine Formel als `$…$`; TeX-Felder sind ganz Formel.
 - Ein Wort in einer Formel: `\htmlData{i18n=<key>}{}`. KaTeX schreibt daraus `data-i18n`, `setMath` füllt das Wort danach mit `translateDom`.
 - Schreibweise je Sprache über Makros aus `math.formula.divided`, `.comma`, `.lcm`, `.gcd` (`loadMath` in `js/core/math.js`).

@@ -74,6 +74,7 @@
     "moreSpace": "i18n:physics.explanation.particles.caption.more-space",
     "winterAir": "i18n:physics.explanation.particles.caption.winter-air",
     "iceTop": "i18n:physics.explanation.particles.caption.ice-top",
-    "bottom4": "i18n:physics.explanation.particles.caption.bottom4"
+    "bottom4": "i18n:physics.explanation.particles.caption.bottom4",
+    "celsius": "i18n:physics.explanation.particles.caption.celsius"
   }
 }

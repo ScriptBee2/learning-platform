@@ -1,4 +1,4 @@
-import { drawTools } from "../engine/draw.js";
+import { drawTools, linear, splitTwo } from "../engine/draw.js";
 
 const N_WATER = 1.33;                  // refractive index of water (not shown)
 
@@ -9,19 +9,21 @@ const PC = {
   ray: { in: 140, torch: 162, out: 175 }, arc: 60,
   glass: {                              // the pencil in the glass
     x: 200, y: 40, w: 200, h: 290, water: 150,
-    pencil: [230, 20, 290], low: [372, 300], lowTo: 322,
-    label: { x: 420, y: 155, cls: "note label-start" }
+    // part under water: starts as the straight continuation (low), then looks bent towards the surface (lowTo)
+    pencil: [230, 20, 290], low: [359, 300], lowTo: [392, 270],
+    label: { x: 420, y: 155, cls: "note text-start" }
   },
   cart: {                               // hand cart
-    scale: 1, axle: 70, speed: 110, start: { x: 120, y: 30 }, stopY: 300,
+    scale: 1, speed: 110, start: { x: 120, y: 30 }, stopY: 300,
     road: { x: 80, cls: "note small" }
   },
   vertical: { torch: 38, start: 60, end: 320 },
   eyeScene: {                           // that is why the pencil looks bent
     top: { x: 150, y: 40 }, tip: { x: 250, y: 300 }, eye: { x: 540, y: 60 },
-    seen: { dx: 18, dy: 4, lines: false }, really: { dx: -20, dy: 24 }
+    seen: { dx: 40, dy: 4, lines: false }, really: { dx: -20, dy: 24 },   // right of the ray, not on it
+    normal: 60                                                           // normal at the exit: this far up, half as far down
   },
-  rule: { x: 420, y: 300 }
+  rule: { x: 420, y: 300, cls: "note text-start" }                       // right of the end of the ray
 };
 const PHONE = {
   viewBox: "0 0 260 270",
@@ -30,19 +32,20 @@ const PHONE = {
   ray: { in: 95, torch: 117, out: 140 }, arc: 40,
   glass: {
     x: 70, y: 30, w: 120, h: 196, water: 105,
-    pencil: [88, 12, 124], low: [173, 205], lowTo: 143,
+    pencil: [88, 12, 124], low: [163, 205], lowTo: [182, 188],
     label: { x: 130, y: 254, cls: "note" }   // below the glass instead of beside it
   },
   cart: {
-    scale: 0.7, axle: 49, speed: 80, start: { x: 40, y: 25 }, stopY: 245,
+    scale: 0.7, speed: 80, start: { x: 40, y: 25 }, stopY: 245,
     road: { x: 8, cls: "note small text-start" }
   },
   vertical: { torch: 38, start: 60, end: 262 },
   eyeScene: {
     top: { x: 70, y: 22 }, tip: { x: 118, y: 236 }, eye: { x: 222, y: 42 },
-    seen: { dx: 40, dy: 0, lines: true }, really: { dx: -20, dy: 24 }   // right of the ray, not on it
+    seen: { dx: 40, dy: 0, lines: true }, really: { dx: -20, dy: 24 },  // right of the ray, not on it
+    normal: 40
   },
-  rule: { x: 205, y: 258 }              // below the end of the ray
+  rule: { x: 205, y: 258, cls: "note" }  // below the end of the ray
 };
 
 // hand cart: axle of length 70, drives in direction th (angle to the normal, downwards); k shrinks it
@@ -53,15 +56,6 @@ function cart(D, c, th, k, parent) {
   D.el("line", { x1: -AXLE / 2, y1: 0, x2: AXLE / 2, y2: 0, class: "cart__axle" }, g);
   D.el("circle", { cx: -AXLE / 2, cy: 0, r: 9, class: "cart__wheel" }, g);
   D.el("circle", { cx: AXLE / 2, cy: 0, r: 9, class: "cart__wheel" }, g);
-}
-
-// text on two lines, broken at the middle word boundary
-function twoLines(D, text, attrs) {
-  const node = D.txt("", attrs), words = text.split(" "), half = Math.ceil(words.length / 2);
-  [words.slice(0, half).join(" "), words.slice(half).join(" ")].forEach((line, n) => {
-    D.el("tspan", { x: attrs.x, dy: n ? "1.2em" : 0 }, node).textContent = line;
-  });
-  return node;
 }
 
 const SAND_FACTOR = 0.55;
@@ -98,7 +92,10 @@ function scenes(M) {
         D.el("line", { x1: G.pencil[0], y1: G.pencil[1], x2: G.pencil[2], y2: G.water, class: "pencil" });
         const low = D.el("line", { x1: G.pencil[2], y1: G.water, x2: G.low[0], y2: G.low[1], class: "pencil" });
         await D.wait(900);
-        await D.tween(900, t => low.setAttribute("x2", G.low[0] - (G.low[0] - G.lowTo) * t));
+        await D.tween(900, t => {
+          low.setAttribute("x2", G.low[0] + (G.lowTo[0] - G.low[0]) * t);
+          low.setAttribute("y2", G.low[1] + (G.lowTo[1] - G.low[1]) * t);
+        });
         D.fadeIn(D.txt(D.t("looksBent"), { class: G.label.cls, x: G.label.x, y: G.label.y, opacity: 0 }));
       }
     },
@@ -122,13 +119,14 @@ function scenes(M) {
           if (c.y > C.stopY) return;
           const dirX = Math.sin(th), dirY = Math.cos(th), perpY = -dirX;
           const speed = y => (y > SURF ? SAND_FACTOR : 1) * C.speed;
-          const v1 = speed(c.y + perpY * C.axle / 2), v2 = speed(c.y - perpY * C.axle / 2);
+          const axle = AXLE * C.scale;
+          const v1 = speed(c.y + perpY * axle / 2), v2 = speed(c.y - perpY * axle / 2);
           c = { x: c.x + dirX * (v1 + v2) / 2 * dt, y: c.y + dirY * (v1 + v2) / 2 * dt };
-          th += (v2 - v1) / C.axle * dt;
+          th += (v2 - v1) / axle * dt;
           path += ` L${c.x} ${c.y}`;
           track.setAttribute("d", path);
           redraw();
-        }, t => t);
+        }, linear);
       }
     },
     {
@@ -179,6 +177,9 @@ function scenes(M) {
         D.el("line", { x1: top.x, y1: top.y, x2: cross.x, y2: SURF, class: "pencil" });
         D.el("line", { x1: cross.x, y1: SURF, x2: tip.x, y2: tip.y, class: "pencil" });
         D.eye({ x: eyePos.x + 14, y: eyePos.y - 10 }, exit);
+        // the normal at the exit (the light bends away from it), its name on the left: the ray leaves to the right
+        D.normalLine(exit, SURF - E.normal, SURF + E.normal / 2);
+        D.txt(D.t("normal"), { class: "note small text-end", x: exit.x - 8, y: SURF - E.normal + 12 });
         await D.wait(400);
         await D.beam(tip, exit, 700); D.arrow(tip, exit);
         await D.beam(exit, eyePos, 700); D.arrow(exit, eyePos);
@@ -189,8 +190,8 @@ function scenes(M) {
         await D.tween(700, t => { back.setAttribute("x2", exit.x + (seen.x - exit.x) * t); back.setAttribute("y2", exit.y + (seen.y - exit.y) * t); });
         const ghost = D.el("line", { x1: cross.x, y1: SURF, x2: seen.x, y2: seen.y, class: "pencil pencil--seen", opacity: 0 });
         await D.fadeIn(ghost, 500);
-        const seenAt = { class: "note small label-start", x: seen.x + E.seen.dx, y: seen.y + E.seen.dy, opacity: 0 };
-        D.fadeIn(E.seen.lines ? twoLines(D, D.t("seenHere"), seenAt) : D.txt(D.t("seenHere"), seenAt));
+        const seenAt = { class: "note small text-start", x: seen.x + E.seen.dx, y: seen.y + E.seen.dy, opacity: 0 };
+        D.fadeIn(D.rows(E.seen.lines ? splitTwo(D.t("seenHere")) : [D.t("seenHere")], seenAt));
         D.fadeIn(D.txt(D.t("reallyHere"), { class: "note small", x: tip.x + E.really.dx, y: tip.y + E.really.dy, opacity: 0 }));
         D.cheer();
       }
@@ -201,7 +202,7 @@ function scenes(M) {
         scene(D, true);
         angles(D, 50);
         await lightIn(D, 50, undefined, 0);
-        D.fadeIn(D.txt(D.t("towardsNormal"), { class: "note", x: M.rule.x, y: M.rule.y, opacity: 0 }));
+        D.fadeIn(D.txt(D.t("towardsNormal"), { class: M.rule.cls, x: M.rule.x, y: M.rule.y, opacity: 0 }));
         D.cheer();
       }
     }

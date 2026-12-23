@@ -1,0 +1,23 @@
+{
+  "title": "i18n:math.explanation.rearrange-factor.title",
+  "subtitle": "i18n:math.explanation.rearrange-factor.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.rearrange-factor.scene-1.heading",
+      "text": "i18n:math.explanation.rearrange-factor.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-factor.scene-2.heading",
+      "text": "i18n:math.explanation.rearrange-factor.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-factor.scene-3.heading",
+      "text": "i18n:math.explanation.rearrange-factor.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-factor.scene-4.heading",
+      "text": "i18n:math.explanation.rearrange-factor.scene-4.text"
+    }
+  ],
+  "labels": {}
+}

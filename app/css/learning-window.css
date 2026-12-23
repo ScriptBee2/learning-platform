@@ -48,7 +48,7 @@
   align-items: center;
   justify-content: space-between;
   gap: var(--gap-beside);
-  padding: var(--learn-head-inner);
+  padding: var(--learn-window-head-inner);
 }
 .learn-dots {
   display: var(--learn-dots-display);

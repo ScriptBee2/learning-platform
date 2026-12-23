@@ -29,11 +29,11 @@
 }
 .bond-bar__hint {
   color: var(--bond-bar-hint-font);
-  font-weight: 600;
+  font-weight: var(--weight-choice);
 }
 .bond-bar__plus {
   color: var(--bond-bar-plus-font);
-  font-weight: 800;
+  font-weight: var(--weight-heading);
 }
 .bond-pick {
   display: inline-flex;
@@ -47,11 +47,11 @@
   border-radius: var(--bond-pick-radius);
   color: var(--bond-pick-font);
   font-size: var(--bond-pick-size);
-  font-weight: 800;
+  font-weight: var(--weight-heading);
 }
 .bond-pick__remove {
   opacity: var(--bond-pick-remove-pale);
-  font-weight: 600;
+  font-weight: var(--weight-choice);
 }
 .bond-bar__go { min-width: var(--bond-bar-go-width); }
 .bond-bar__finish { display: var(--bond-bar-finish-display); }

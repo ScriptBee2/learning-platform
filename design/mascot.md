@@ -1,13 +1,29 @@
 # Maskottchen
 
 Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md).
-Beschreibt: `css/base.css` (Größen, Ebene), `lib/hamster/`, `lib/nacho/`.
+Beschreibt: Größen und Ebene der Figuren (`css/values/mascot.css`), Lage am Handy (`css/base.css`), `lib/hamster/`, `lib/nacho/`.
 **Werte:** `css/values/mascot.css`.
 **Inhalte:** Tipps aus `data/content/<subject>/<level>/<topic>/tips.json` (Startseite: `data/content/start/tips.json`), Texte unter `<subject>.<topic>.tip.…` bzw. `start.tips.…`; Ergebnis und Begrüßung: `mascot.…`, `welcome.…`. Aufbau der Datei: [data.md](data.md#tipps).
 
-Fertige Bausteine, alle mit derselben Schnittstelle: Hamster (`lib/hamster/`), Katze Nacho (`lib/nacho/`), Fisch (`lib/fish/`), Schildkröte (`lib/turtle/`). Jede Figur hat ihre eigene Begrüßung (`mascot.greeting.<type>`). Welche Figur erscheint und wie sie heißt, steht im Profil (`mascot.type`, `name`); `js/core/mascot.js` lädt sie. **Ohne Namen im Profil** heißt die Figur wie ihre Art (`mascot.name.<type>`; de: „Hamster“, „Nacho“, „Fisch“, „Schildkröte“; en: „Hamster“, „Nacho“, „Fish“, „Turtle“); dieser Name steht dann überall, wo `{name}` vorkommt (Begrüßung, `mascot.open`, `mascot.tipTitle`). Es gibt keine zweite Fassung der Texte ohne Namen. **Titel an die Figur:** Bei Begrüßung und Tipp bekommt die Figur als Titel nur den Namen, ohne Doppelpunkt (`mascot.tipTitle` = „{name}“); den Trenner zum Text setzt das Modul selbst (sichtbar und für Vorleseprogramme). **Ordner beim Umbau:** Im alten Code heißen zwei Ordner noch deutsch (`lib/fisch/`, `lib/schildkroete/`); die neue App bekommt unveränderte Kopien aller vier Module unter `app/lib/` mit den englischen Namen oben. Die Module werden nicht hier geändert; ihre Farben stehen im Modul. Generierte Bilder dienen nur als Vorlage, nie als Grafik.
+Fertige Bausteine, alle mit derselben Schnittstelle: Hamster (`lib/hamster/`), Katze Nacho (`lib/nacho/`), Fisch (`lib/fish/`), Schildkröte (`lib/turtle/`). Jede Figur hat ihre eigene Begrüßung (`mascot.greeting.<type>`). Welche Figur erscheint und wie sie heißt, steht im Profil (`mascot.type`, `name`); `js/core/mascot.js` lädt sie. **Ohne Namen im Profil** heißt die Figur wie ihre Art (`mascot.name.<type>`; de: „Hamster“, „Nacho“, „Fisch“, „Schildkröte“; en: „Hamster“, „Nacho“, „Fish“, „Turtle“); dieser Name steht dann überall, wo `{name}` vorkommt (Begrüßung, `mascot.open`, `mascot.tipTitle`). Es gibt keine zweite Fassung der Texte ohne Namen. **Titel an die Figur:** Bei Begrüßung und Tipp bekommt die Figur als Titel nur den Namen, ohne Doppelpunkt (`mascot.tipTitle` = „{name}“); den Trenner zum Text setzt das Modul selbst (sichtbar und für Vorleseprogramme). Die Module werden nicht hier geändert; ihre Farben stehen im Modul. Generierte Bilder dienen nur als Vorlage, nie als Grafik.
 
-**Größen und Ebene** (`css/base.css`): `--mascot-size` 150 px (Ergebnis), `--mascot-tip-size` 120 px (Tipp-Maskottchen am PC), `--mascot-z` = `--z-float`, Stimmungs-Schrift `--mascot-label-color` (= `--text`). Wer eine Größe ändern will, setzt `--mascot-size` am Container. Die Module lesen eigene Variablen (z. B. `--hamster-size`, `--hamster-tip-size`, `--hamster-z`, `--hamster-label-color`); diese werden **an den Elementen der Figur** auf die allgemeinen gelegt (`.hamster-wrap, .hamster-stage, .hamster-tip { --hamster-size: var(--mascot-size); … }`, ebenso für die anderen Figuren), nie am `body` oder `:root`. Nur so kommt ein `--mascot-size` an, das weiter unten (Erzähler, Spiel, Willkommensseite) gesetzt wird.
+**Größen und Ebene** (`css/values/mascot.css`, an `:root`):
+
+| Variable | Wert | wofür |
+|---|---|---|
+| `--mascot-size` | 150px | Figur im Ergebnis |
+| `--mascot-tip-size` | 120px; Handy 76px, Startseite am Handy (`.page--start`) 96px | Tipp-Maskottchen |
+| `--mascot-z` | `--z-float` | Ebene |
+| `--mascot-label-color` | `--text` | Stimmungs-Schrift |
+
+Wer eine Größe ändern will, setzt `--mascot-size` am Container. Die Module lesen eigene Variablen; diese werden **an den Elementen der Figur** auf die allgemeinen gelegt (`.hamster-wrap, .hamster-stage, .hamster-tip { --hamster-size: var(--mascot-size); … }`, ebenso für die anderen Figuren), nie am `body` oder `:root`. Nur so kommt ein `--mascot-size` an, das weiter unten (Erzähler, Spiel, Willkommensseite) gesetzt wird.
+
+| Variable des Moduls (Hamster) | gelegt auf |
+|---|---|
+| `--hamster-size` | `--mascot-size` |
+| `--hamster-tip-size` | `--mascot-tip-size` |
+| `--hamster-z` | `--mascot-z` |
+| `--hamster-label-color` | `--mascot-label-color` |
 
 - **Tipp-Maskottchen** auf jeder Lernseite (Typ `tips` im Katalog) und auf der Startseite mit Profil (`js/pages/start.js`; nicht auf der Willkommensseite ohne `id`; auf allen Seiten letztes Kind des `body`; die Startseite hält keinen Platz dafür frei); nicht auf der Fachseite:
   - PC: fest **unten links** (8 px vom Rand, auf der Unterkante), 120 px. Fisch und Schildkröte schauen nach rechts.

@@ -1,0 +1,23 @@
+{
+  "title": "i18n:math.explanation.power-negative.title",
+  "subtitle": "i18n:math.explanation.power-negative.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.power-negative.scene-1.heading",
+      "text": "i18n:math.explanation.power-negative.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-negative.scene-2.heading",
+      "text": "i18n:math.explanation.power-negative.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-negative.scene-3.heading",
+      "text": "i18n:math.explanation.power-negative.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-negative.scene-4.heading",
+      "text": "i18n:math.explanation.power-negative.scene-4.text"
+    }
+  ],
+  "labels": {}
+}

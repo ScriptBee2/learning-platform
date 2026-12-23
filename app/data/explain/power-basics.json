@@ -1,0 +1,23 @@
+{
+  "title": "i18n:math.explanation.power-basics.title",
+  "subtitle": "i18n:math.explanation.power-basics.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.power-basics.scene-1.heading",
+      "text": "i18n:math.explanation.power-basics.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-basics.scene-2.heading",
+      "text": "i18n:math.explanation.power-basics.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-basics.scene-3.heading",
+      "text": "i18n:math.explanation.power-basics.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-basics.scene-4.heading",
+      "text": "i18n:math.explanation.power-basics.scene-4.text"
+    }
+  ],
+  "labels": {}
+}

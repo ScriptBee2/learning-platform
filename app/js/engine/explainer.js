@@ -2,7 +2,7 @@
 // Steps and titles from data/explain/<id>.json, texts from i18n. Opened by .sbs-button, .sbs-row or data-explain,
 // and by an anchor #<id> on the page of its topic.
 // The stage drawings are code of each explanation (js/explain/<id>.js), loaded and played by stage.js.
-import { cloneTemplate, setAccent, translateDom, make } from "../core/dom.js";
+import { cloneTemplate, setAccent, translateDom, make, inlineSvg } from "../core/dom.js";
 import { fetchJson } from "../core/paths.js";
 import { resolveTexts } from "../core/i18n.js";
 import { MathTex, setMath } from "../core/math.js";
@@ -181,16 +181,22 @@ function showExplanation(data, stage, ctx, { onBack = null, accent, onClose, set
 // A worked solution (mock-test.json field solution [{ title, top, …, cards }], texts resolved) as an explanation
 // (mock test, design/mock-test.md): the stage is the solution stage, HTML instead of the SVG (design/player.md,
 // „Lösungsweg-Bühne“); the card shows the cards of the step. title, subtitle: the head of the dialog.
+// The pictures of the steps (field image) are loaded before the dialog opens; one that fails is left out
+// (inlineSvg reports it).
 export async function openWorkedSolution(solution, ctx, { title, subtitle = "" }) {
   // a solution without steps or a step without top or cards is not shown (js-regelwerk 2.4)
   if (!Array.isArray(solution) || !solution.length) throw new Error("worked solution without steps");
   const broken = solution.findIndex(step => !isSolutionStep(step) || !Array.isArray(step.cards) || !step.cards.length);
   if (broken >= 0) throw new Error(`worked solution: step ${broken + 1} is not { title, top, cards }`);
   let narrator = null;
-  // the first working step (not the preview) shows its task dark
-  const firstWorking = solution.findIndex(step => !step.preview);
   // no phone version yet: a fixed break \\ in the data is read as a space (design/data.md, „Probetest“)
   const lines = tex => [`\\displaystyle ${String(tex).split(BREAK).join(" ")}`];
+  const pictures = await Promise.all(solution.map(async step => {
+    if (typeof step.image !== "string") return null;
+    const picture = await inlineSvg(step.image);
+    if (picture) translateDom(picture, ctx.t);
+    return picture;
+  }));
   const stage = {
     count: solution.length,
     wide: false,
@@ -198,11 +204,13 @@ export async function openWorkedSolution(solution, ctx, { title, subtitle = "" }
       const host = svg.parentElement;
       svg.setAttribute("hidden", "");   // an SVG element has no .hidden property
       host.querySelector(":scope > .expl-lines")?.remove();
-      host.append(solutionLines(host, solution[index], {
-        first: index === firstWorking,
+      const board = solutionLines(host, solution[index], {
         toLines: row => [solutionLine(row)],
         top: lines,
-      }));
+        picture: pictures[index],
+      });
+      translateDom(board, ctx.t);   // words in formulas: \htmlData{i18n=<key>}{}
+      host.append(board);
       narrator?.cheer();
     },
     stop() {},

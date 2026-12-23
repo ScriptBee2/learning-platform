@@ -1,6 +1,6 @@
 // Level C: the YAML head of DESIGN.md (design values for design tools) must match the CSS variables of app/: the CSS is
 // the source, the head a copy. Whoever changes app/css/theme.css or app/css/base.css updates the head in the same commit.
-// Plus: every CSS variable the design guidelines name exists in the code of app/ or in a variable table.
+// Plus: every CSS variable the design guidelines name exists in the code of app/ or in a variable table, and is read.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
@@ -102,6 +102,26 @@ test("every CSS variable named in the design guidelines exists in the code of ap
   // prefixes alone (`--sp-`, `--fs-` …) name a family, not a variable
   const missing = [...named].filter(name => !set.has(name) && !tables.has(name) && !/^(sp|r|fs|z|c|st|ico|shadow)-?$/.test(name));
   assert.deepEqual(missing, [], `The design files name variables that exist neither in app/ nor in a variable table: ${missing.map(n => "--" + n).join(", ")}`);
+});
+
+// A variable the guidelines name but no code reads is dead: the guidelines promise a look the page does not have, and
+// whoever builds after them sets a value that changes nothing. Read means var(--x) in CSS, JS or HTML, or
+// getPropertyValue("--x") in JS.
+const UNREAD = {
+  "rule-card-fold": "DESIGN.md › Farben: exists in theme.css on purpose, the core says it is not used",
+  "r-2xl": "DESIGN.md › Formen, Schatten, Ebenen, Bewegung: radius of the scale, the core says it is unused for now",
+};
+
+test("every CSS variable named in the design guidelines is read somewhere in app/, not only set", () => {
+  const text = designText();
+  const named = new Set([...text.matchAll(/(?<=[`(])--([a-z][a-z0-9-]*[a-z0-9])(?![a-z0-9-]*…)/g)].map(([, name]) => name));
+  const code = ["app/css", "app/lib", "app/js", "app/html"].flatMap(f => files(f, [".css", ".js", ".html"])).concat("app/index.html").map(read).join("\n");
+  const readVars = new Set([...code.matchAll(/(?:var\(\s*|getPropertyValue\(\s*["'])--([a-z][a-z0-9-]*)/g)].map(([, name]) => name));
+  assert.ok(named.size > 500 && readVars.size > 500, `reader found too little: ${named.size} named, ${readVars.size} read`);
+  const dead = [...named].filter(name => !readVars.has(name) && !Object.hasOwn(UNREAD, name) && !/^(sp|r|fs|z|c|st|ico|shadow)-?$/.test(name));
+  assert.deepEqual(dead, [], `The design files name variables that no code in app/ reads: ${dead.map(n => "--" + n).join(", ")}`);
+  const stale = Object.keys(UNREAD).filter(name => readVars.has(name) || !named.has(name));
+  assert.deepEqual(stale, [], `UNREAD lists variables that are read now or no longer named: ${stale.join(", ")}`);
 });
 
 test("every variable of a design variable table is defined only once per class", () => {

@@ -1,0 +1,25 @@
+{
+  "title": "i18n:math.explanation.power-quotient.title",
+  "subtitle": "i18n:math.explanation.power-quotient.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.power-quotient.scene-1.heading",
+      "text": "i18n:math.explanation.power-quotient.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-quotient.scene-2.heading",
+      "text": "i18n:math.explanation.power-quotient.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-quotient.scene-3.heading",
+      "text": "i18n:math.explanation.power-quotient.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-quotient.scene-4.heading",
+      "text": "i18n:math.explanation.power-quotient.scene-4.text"
+    }
+  ],
+  "labels": {
+    "divided": "i18n:math.image.word.divided"
+  }
+}

@@ -4,41 +4,32 @@
   "scenes": [
     {
       "title": "i18n:math.explanation.binomial-formulas.scene-1.heading",
-      "text": "i18n:math.explanation.binomial-formulas.scene-1.text",
-      "viewBox": "0 43 435 246",
-      "phoneViewBox": "0 0 252 262"
+      "text": "i18n:math.explanation.binomial-formulas.scene-1.text"
     },
     {
       "title": "i18n:math.explanation.binomial-formulas.scene-2.heading",
-      "text": "i18n:math.explanation.binomial-formulas.scene-2.text",
-      "viewBox": "24 14 536 304",
-      "phoneViewBox": "0 0 260 270"
+      "text": "i18n:math.explanation.binomial-formulas.scene-2.text"
     },
     {
       "title": "i18n:math.explanation.binomial-formulas.scene-3.heading",
-      "text": "i18n:math.explanation.binomial-formulas.scene-3.text",
-      "viewBox": "9 14 536 304",
-      "phoneViewBox": "2 0 255 265"
+      "text": "i18n:math.explanation.binomial-formulas.scene-3.text"
     },
     {
       "title": "i18n:math.explanation.binomial-formulas.scene-4.heading",
-      "text": "i18n:math.explanation.binomial-formulas.scene-4.text",
-      "viewBox": "0 4 563 319",
-      "phoneViewBox": "0 0 260 270"
+      "text": "i18n:math.explanation.binomial-formulas.scene-4.text"
     },
     {
       "title": "i18n:math.explanation.binomial-formulas.scene-5.heading",
-      "text": "i18n:math.explanation.binomial-formulas.scene-5.text",
-      "viewBox": "35 16 520 295",
-      "phoneViewBox": "6 0 254 263"
+      "text": "i18n:math.explanation.binomial-formulas.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.binomial-formulas.scene-6.heading",
+      "text": "i18n:math.explanation.binomial-formulas.scene-6.text"
+    },
+    {
+      "title": "i18n:math.explanation.binomial-formulas.scene-7.heading",
+      "text": "i18n:math.explanation.binomial-formulas.scene-7.text"
     }
   ],
-  "labels": {
-    "tagExpand": "i18n:math.explanation.binomial-formulas.caption.tag-expand",
-    "tagMinus": "i18n:math.explanation.binomial-formulas.caption.tag-minus",
-    "tagFactorize": "i18n:math.explanation.binomial-formulas.caption.tag-factorize",
-    "directly": "i18n:math.explanation.binomial-formulas.caption.directly",
-    "withFormula": "i18n:math.explanation.binomial-formulas.caption.with-formula",
-    "bothWays": "i18n:math.explanation.binomial-formulas.caption.both-ways"
-  }
+  "labels": {}
 }

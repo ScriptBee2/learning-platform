@@ -107,6 +107,7 @@
   --sidebar-w: 260px;
   --topic-head-h: 0px;    /* set by JS after measuring */
   --bottombar-h: 0px;     /* set by JS after measuring */
+  --bond-bar-h: 0px;      /* set by JS after measuring (bond bar of the periodic table) */
 
   /* focus ring (DESIGN.md: Barrierefreiheit) */
   --focus-ring: 3px solid var(--cyan);
@@ -151,6 +152,9 @@ h1, h2, h3 {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* formula with the punctuation mark after it (math.js): never split */
+.math-glue { white-space: nowrap; }
 
 /* ---------- Page frame ---------- */
 .page { padding: var(--page-pad); }
@@ -206,7 +210,7 @@ h1, h2, h3 {
   position: var(--nav-buttons-position);
   top: var(--nav-buttons-top);
   left: var(--nav-buttons-left);
-  align-self: var(--nav-buttons-self);
+  align-self: var(--nav-buttons-self-vertical);
   margin-bottom: var(--nav-buttons-gap-bottom);
   z-index: var(--z-back);
   display: flex;
@@ -468,7 +472,7 @@ strong { color: var(--text-strong); }
 .marker b { color: var(--marker-bold); font-weight: var(--weight-heading); }
 .tip {
   position: relative;
-  cursor: var(--tip-pointer);
+  cursor: var(--tip-cursor);
 }
 .tip__bubble {
   position: absolute;
@@ -541,7 +545,7 @@ strong { color: var(--text-strong); }
 .page--topic {
   display: flex;
   flex-direction: column;
-  padding: var(--page-border) var(--space-right) var(--space-bottom) var(--page-border);
+  padding: var(--page-top) var(--space-right) var(--space-bottom) var(--page-border);
 }
 .page--fit {
   height: 100dvh;
@@ -552,23 +556,24 @@ strong { color: var(--text-strong); }
   flex: 1;
   min-height: 0;
 }
+/* PC: grid signs | title | empty, the title centred and never under the signs; phone: row */
 .topic-head {
   display: var(--topic-head-display);
+  grid-template-columns: var(--topic-head-columns);
   position: var(--topic-head-position);
   top: 0;
   z-index: var(--z-back);
   align-items: center;
   gap: var(--gap-button);
-  padding: var(--pad-handy-head-vertical) var(--pad-handy-head-side);
+  margin-bottom: var(--gap-page-title-topic);
+  padding: var(--topic-head-pad-vertical) var(--topic-head-pad-side);
   background: var(--head-fill);
   backdrop-filter: var(--head-blur);
   border-bottom: var(--head-line);
 }
 .topbar {
   flex: var(--topbar-flex);
-  margin-bottom: var(--gap-page-title-topic);
   min-width: 0;
-  padding: 0 var(--topbar-page);
   text-align: var(--topbar-text);
 }
 .topbar__row {

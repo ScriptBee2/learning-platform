@@ -19,7 +19,7 @@ button.btn                               Zeile, mittig
 | `.btn` | `--btn-border` | border | 1px solid `--neutral` | wie PC |
 | `.btn` | `--btn-font` | color | `--text` | wie PC |
 | `.btn` | `--btn-size` | font-size | `--fs-md` | wie PC |
-| `.btn` | `--btn-weight` | font-weight | 600 | wie PC |
+| `.btn` | `--btn-weight` | font-weight | `--weight-choice` | wie PC |
 | `.btn` | `--btn-radius` | border-radius | `--r-md` | wie PC |
 | `.btn` | `--btn-fill-hover` | background bei :hover (nicht an `:disabled`) | `--surface-hover` | – |
 | `.btn` | `--btn-border-hover` | border-color bei :hover | `--text-muted` | – |
@@ -28,7 +28,7 @@ button.btn                               Zeile, mittig
 | `.btn--primary` | `--btn-fill` | | Akzent 30 % | wie PC |
 | `.btn--primary` | `--btn-border` | | 1px solid Akzent-Rand | wie PC |
 | `.btn--primary` | `--btn-font` | | `--accent-text` | wie PC |
-| `.btn--primary` | `--btn-weight` | | 700 | wie PC |
+| `.btn--primary` | `--btn-weight` | | `--weight-bold` | wie PC |
 | `.btn--primary` | `--btn-fill-hover` | | Akzent 42 % | – |
 | `.btn--primary` | `--btn-border-hover` | | `--accent` | – |
 | `.btn--primary` | `--btn-border-color` | | Akzent-Rand | wie PC |
@@ -56,7 +56,7 @@ button.learn-button                        Zeile, mittig
 | `.learn-button` | `--lb-border` | border | – | 2px solid `--border-strong` |
 | `.learn-button` | `--lb-font` | color | – | `--text-strong` |
 | `.learn-button` | `--lb-size` | font-size | – | `--fs-md` |
-| `.learn-button` | `--lb-weight` | font-weight | – | 700 |
+| `.learn-button` | `--lb-weight` | font-weight | – | `--weight-bold` |
 | `.learn-button` | `--lb-radius` | border-radius | – | `--r-pill` |
 | `.learn-button` | `--lb-width` | width | – | 100% |
 | `.learn-button` | `--lb-height` | min-height | – | `--control-height` |
@@ -119,7 +119,7 @@ button.head-link | button.exercise-link       Zeile, mittig
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
 | `.head-link, .exercise-link` | `--link-height` | height | `--control-height` | wie PC |
-| `.head-link, .exercise-link` | `--link-weight` | font-weight | 700 | wie PC |
+| `.head-link, .exercise-link` | `--link-weight` | font-weight | `--weight-bold` | wie PC |
 | `.head-link, .exercise-link` | `--link-fill` | background | transparent | wie PC |
 | `.head-link, .exercise-link` | `--link-border` | border | none | wie PC |
 | `.head-link` | `--link-size` | font-size | `--fs-sm` | wie PC |
@@ -172,7 +172,7 @@ ul.sbs-rows                            Spalte (Abstand davor wie beim Erklär-Kn
 | `.sbs-row` | `--sbs-row-border-hover` | border-color bei :hover | `--accent` | – |
 | `.sbs-row` | `--sbs-row-border-color` | border-color in Ruhe | `--neutral` | wie PC |
 | `.sbs-row` | `--sbs-row-font` | color | `--text-strong` | wie PC |
-| `.sbs-row` | `--sbs-row-weight` | font-weight (Größe erbt `--fs-md`) | 600 | wie PC |
+| `.sbs-row` | `--sbs-row-weight` | font-weight (Größe erbt `--fs-md`) | `--weight-choice` | wie PC |
 | `.sbs-row` | `--sbs-row-width` | width (Text links) | 100% | wie PC |
 | `.sbs-dot` | `--sbs-dot` | width und height | 36px | wie PC |
 | `.sbs-dot` | `--sbs-dot-radius` | border-radius | 50% | wie PC |
@@ -234,7 +234,7 @@ span.tip[data-tip]                       (Begriff)
 | `.badge` | `--badge-font` | color | `--text-muted` | wie PC |
 | `.marker, .badge` | `--pill-size` | font-size | `--fs-sm` | wie PC |
 | `.marker, .badge` | `--pill-radius` | border-radius | `--r-pill` | wie PC |
-| `.marker, .badge` | `--pill-weight` | font-weight | 600 | wie PC |
+| `.marker, .badge` | `--pill-weight` | font-weight | `--weight-choice` | wie PC |
 | `.eyebrow` | `--eyebrow-font` | color | `--text-muted` | wie PC |
 | `.eyebrow` | `--eyebrow-size` | font-size (Gewicht 700, `--lh-tight`, `text-transform: uppercase`) | `--fs-xs` | wie PC |
 | `.eyebrow` | `--eyebrow-lock` | letter-spacing | 0.06em | wie PC |
@@ -243,7 +243,7 @@ span.tip[data-tip]                       (Begriff)
 | `.tip__bubble` | `--tip-shadow` | box-shadow | `--shadow-bubble` | wie PC |
 | `.tip__bubble` | `--tip-radius` | border-radius | 16px 16px 16px 6px | wie PC |
 | `.tip__bubble` | `--tip-size` | font-size | `--fs-sm` | wie PC |
-| `.tip__bubble` | `--tip-weight` | font-weight (nie vom Begriff erben) | 400 | wie PC |
+| `.tip__bubble` | `--tip-weight` | font-weight (nie vom Begriff erben) | `--weight-text` | wie PC |
 | `.tip__bubble` | `--tip-row` | line-height | 1.45 | wie PC |
 | `.tip__bubble` | `--tip-text` | text-align (nie vom Begriff erben) | left | wie PC |
 | `.tip__bubble` | `--tip-spelling` | text-transform (nie vom Begriff erben, z. B. aus einer Eyebrow; `letter-spacing: normal` steht fest in der Regel) | none | wie PC |
@@ -251,7 +251,8 @@ span.tip[data-tip]                       (Begriff)
 | `.tip__tail` | `--tip-tail-position` | top (unter der Blase; die Regel liest `top: var(--tip-tail-position)` und `bottom: var(--tip-tail-bottom)` mit Ruhewert auto; `.tip--bottom` stellt `--tip-tail-position: auto` und `--tip-tail-bottom: 100%` um) | 100% | wie PC |
 | `.tip__tail` | `--tip-tail-bottom` | bottom | auto | wie PC |
 | `.tip--bottom .tip__tail` | `--tip-tail-bottom` | | 100% | wie PC |
-| `.tip__tail` | `--tip-tail-left` | left (`.tip--end` stellt nach dem Schema `tip-tail-left`/`-rechts` um: left auto, right 16px) | 16px | wie PC |
+| `.tip__tail` | `--tip-tail-left` | left (`.tip--end` stellt nach dem Schema `tip-tail-left`/`-right` um: left auto, right 16px) | 16px | wie PC |
+| `.tip__tail` | `--tip-tail-right` | right | auto | wie PC |
 | `.tip__tail` | `--tip-tail-width` | width | 20px | wie PC |
 | `.tip__tail` | `--tip-tail-height` | height | 10px | wie PC |
 | `.tip__tail` | `--tip-tail-form` | clip-path | polygon(0 0, 100% 0, 50% 100%) | wie PC |
@@ -276,7 +277,7 @@ span.tip[data-tip]                       (Begriff)
 | `.tip--bottom.tip--end .tip__bubble` | `--tip-radius` | | 16px 6px 16px 16px | wie PC |
 | `.tip--bottom .tip__tail` | `--tip-tail-form` | (sitzt oben an der Blase, zeigt nach oben) | polygon(50% 0, 100% 100%, 0 100%) | wie PC |
 | `.tip__bubble` | `--tip-spread` | width | max-content | wie PC |
-| `.tip` | `--tip-pointer` | cursor (der Begriff sieht sonst aus wie der Text um ihn) | help | wie PC |
+| `.tip` | `--tip-cursor` | cursor (der Begriff sieht sonst aus wie der Text um ihn) | help | wie PC |
 | `.prose` | `--prose-row` | line-height (jede Klasse, die `--prose-row` setzt, liest sie selbst als `line-height`) | `--lh-relaxed` | wie PC |
 
 **Verhalten:** `.tip` öffnet bei :hover, Fokus oder Antippen (`.is-open`, `connectTips` in `js/core/tooltip.js`); nochmal Antippen schließt. Ein Tipp in die offene Blase lässt sie offen: Nur die angetippte Blase (`.is-open`) nimmt Klicks an, bei Hover und Fokus gehen sie hindurch. `.eyebrow` in `--accent-text` an `.rule-card__label`, `.exercise-type`, `.expl-card__step`. `<strong>`: `--text-strong` ohne Farbe. `<b>` färbt nur, wo eine Tabelle es nennt.
@@ -297,6 +298,9 @@ div.overlay                              liegt über (alles), Zeile, mittig (sen
 | `.overlay` | `--overlay-veil` | background | `--backdrop` | wie PC |
 | `.overlay` | `--overlay-blur` | backdrop-filter | blur(3px) | wie PC |
 | `.overlay` | `--overlay-position` | align-items | center | wie PC |
+| `.overlay` | `--overlay-layer` | z-index | `--z-overlay` | wie PC |
+| `.overlay` | `--overlay-top` | top | 0 | wie PC |
+| `.overlay` | `--overlay-bottom` | bottom | 0 | wie PC |
 | `.dialog` | `--window-width` | width | 480px | 100% |
 | `.dialog` | `--window-max` | max-width | 100% | wie PC |
 | `.dialog` | `--window-height` | max-height | 100dvh − 2 × Rand Overlay | wie PC |
@@ -315,7 +319,7 @@ div.overlay                              liegt über (alles), Zeile, mittig (sen
 
 **Verhalten:** `role="dialog" aria-modal="true"` am `.dialog` (nicht am Overlay; bei der Rückfrage an `.learn-confirm__box`), Titel über `aria-labelledby` oder `aria-label`; das Ziel von `aria-labelledby` ist das Element, das nur den Titeltext enthält (das × steht daneben, nicht darin). Schließen per ×, Klick daneben und Escape. Beim Öffnen geht der Fokus in den Dialog (auf ein genanntes Element, sonst auf den Dialog selbst mit `tabindex="-1"`), alle anderen Kinder von `body` sind `inert` (ausgenommen bei einer Ansicht am Handy, `.overlay--view`: die untere Leiste `nav.bottombar` bleibt bedienbar, über sie wechselt man die Ansicht); beim Schließen wird beides zurückgenommen und der Fokus kehrt zum auslösenden Element zurück. Ein Klick daneben schließt nur, wenn auch der Druck (`pointerdown`) auf dem Overlay begann (eine Textmarkierung, die daneben endet, schließt nicht).
 
-**Erklärungen gehören zum Thema.** Eine Erklärung öffnet sich als Erklär-Player auf der Seite ihres Themas. Andere Seiten verlinken per Anker (`periodic-table.html#oktettregel`), Knöpfe auf derselben Seite nutzen `data-explain="…"`.
+**Erklärungen gehören zum Thema.** Eine Erklärung öffnet sich als Erklär-Player auf der Seite ihres Themas. Andere Seiten verlinken auf die Themenseite mit Anker (`html/page.html?view=topic&module=<module-id>#<explanation-id>`, z. B. `#octet-rule`, [data.md](data.md#aufruf-und-url-parameter)), Knöpfe auf derselben Seite nutzen `data-explain="…"`.
 
 ## Lage außerhalb des Flusses
 

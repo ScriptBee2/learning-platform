@@ -1,12 +1,14 @@
-import { chemistryTools, prepareChemistry } from "../engine/molecule.js";
+import { chemistryTools, prepareChemistry, splitAfter } from "../engine/molecule.js";
 
+// Atoms in the colours of their groups of substances (tone: alkali, halogen, noble-gas, nonmetal), as in periods.
 // One layout sheet per stage: PC landscape (600 × 340), phone portrait (260 × 270), as in light-shadow.
-// On the phone two atoms side by side are scaled down (k), names and count lines keep full size.
+// On the phone two atoms side by side are scaled down (k), names and count lines keep full size (makeAtom).
+// sum.x: the three ways side by side (PC), sum.rows: one below the other (phone).
 const PC = {
   cx: 300, single: 150, singleK: 1.5,                   // single atom enlarged
-  ion: { x: [150, 450], y: 150, k: 1.3, step: 40, attract: 330, split: true },
+  ion: { x: [150, 450], y: 150, k: 1.3, step: 40, attract: 300, split: true },
   share: { cy: 160, gap: { Cl: 172, H: 150 }, k: { Cl: 1.4, H: 1.5 }, split: false },
-  sum: { eight: 150, satisfied: 190, cols: true, a: 250, b: 274 }
+  sum: { eight: 150, satisfied: 190, cols: true, x: [120, 300, 480], a: 250, b: 274 }
 };
 const PHONE = {
   viewBox: "0 0 260 270",
@@ -17,43 +19,19 @@ const PHONE = {
   sum: { eight: 100, satisfied: 136, cols: false, rows: [182, 214, 246], a: 118, b: 134 }
 };
 
-// scale the atom down or up by k; name and count line keep full font size below it
-// (when enlarged 10 units more distance, so the name stands below the glowing ring)
-function shrink(A, k) {
-  if (k === 1) return;
-  const labelR = A.rings[A.rings.length - 1].r + (k > 1 ? 10 / k : 0);
-  const place = () => A.g.setAttribute("transform", "translate(" + A.x + " " + A.y + ") scale(" + k + ")");
-  const move = A.moveTo;
-  A.moveTo = (nx, ny) => { move(nx, ny); place(); };
-  place();
-  [[A.sym, 28], [A.count, 52]].forEach(([node, dy]) => {
-    node.setAttribute("transform", "scale(" + 1 / k + ")");
-    node.setAttribute("y", labelR * k + dy);
-  });
-}
-
-// two lines after „:“ or „→“ (the sign stays at the end of the first line)
-function twoLines(D, text, attrs) {
-  const m = text.match(/^(.*?[:→])\s+(.*)$/);
-  if (!m) return D.txt(text, attrs);
-  const node = D.txt("", attrs);
-  [m[1], m[2]].forEach((line, n) => { D.el("tspan", { x: attrs.x, dy: n ? "1.2em" : 0 }, node).textContent = line; });
-  return node;
-}
-
 function scenes(M) {
   const CX = M.cx;
-  const sentence = (D, text, attrs, split) => split ? twoLines(D, text, attrs) : D.txt(text, attrs);
+  // on two lines after „:“ or „→“ (the sign stays at the end of the first line)
+  const sentence = (D, text, attrs, split) => D.textLines(split ? splitAfter(text, ":→") : [text], attrs);
 
   async function shareScene(D, o) {
     const S = M.share, cy = S.cy, k = S.k[o.sym], r = o.r, rk = r * k, gap = S.gap[o.sym];
     const own = [];
     for (let j = 0; j < o.own; j++) own.push(70 + j * (220 / Math.max(1, o.own - 1)));
     const shellsL = o.inner.concat([{ r: r, n: o.own + 1, angles: own.concat([0]) }]);
-    const shellsR = o.inner.concat([{ r: r, n: o.own + 1, angles: own.map(function (a) { return 180 - a; }).concat([180]) }]);
-    const L = D.makeAtom(CX - gap, cy, { sym: o.sym, tone: o.tone, shells: shellsL, dimInner: true });
-    const Rt = D.makeAtom(CX + gap, cy, { sym: o.sym, tone: o.tone, shells: shellsR, dimInner: true });
-    shrink(L, k); shrink(Rt, k);
+    const shellsR = o.inner.concat([{ r: r, n: o.own + 1, angles: own.map(a => 180 - a).concat([180]) }]);
+    const L = D.makeAtom(CX - gap, cy, { sym: o.sym, tone: o.tone, shells: shellsL, dimInner: true, k });
+    const Rt = D.makeAtom(CX + gap, cy, { sym: o.sym, tone: o.tone, shells: shellsR, dimInner: true, k });
     await Promise.all([D.buildAtom(L, true), D.buildAtom(Rt, true)]);
     const top = o.inner.length;
     D.markOuter(L, top); D.markOuter(Rt, top);
@@ -63,9 +41,9 @@ function scenes(M) {
     await D.wait(1100);
     const half = rk * Math.cos(Math.PI / 4);
     const l0 = L.x, r0 = Rt.x;
-    await D.tween(1300, function (t) { L.moveTo(l0 + (CX - half - l0) * t, cy); Rt.moveTo(r0 + (CX + half - r0) * t, cy); });
+    await D.tween(1300, t => { L.moveTo(l0 + (CX - half - l0) * t, cy); Rt.moveTo(r0 + (CX + half - r0) * t, cy); });
     const eL = L.es[top][o.own], eR = Rt.es[top][o.own];
-    await D.tween(900, function (t) { L.setAngle(eL, -45 * t); Rt.setAngle(eR, 180 - 45 * t); });
+    await D.tween(900, t => { L.setAngle(eL, -45 * t); Rt.setAngle(eR, 180 - 45 * t); });
     const pair = D.el("ellipse", { cx: CX, cy: cy, rx: 12 * k, ry: half + 10 * k, class: "pair", opacity: 0 });
     D.svg.insertBefore(pair, D.svg.firstChild);
     await D.fadeIn(pair);
@@ -85,10 +63,9 @@ function scenes(M) {
 
   return [
     {
-      run: async function (D) {
-        const cl = D.makeAtom(CX, M.single, { sym: D.atomLabel("Cl"), tone: "green",
+      run: async D => {
+        const cl = D.makeAtom(CX, M.single, { sym: D.atomLabel("Cl"), tone: "halogen", k: M.singleK,
           shells: [{ n: 2 }, { n: 8 }, { n: 7, angles: [-90, -45, 0, 45, 90, 135, 225] }], seats: [180] });
-        shrink(cl, M.singleK);
         cl.face("neutral");
         await D.buildAtom(cl);
         D.markOuter(cl, 2);
@@ -99,9 +76,8 @@ function scenes(M) {
       }
     },
     {
-      run: async function (D) {
-        const ne = D.makeAtom(CX, M.single, { sym: D.atomLabel("Ne"), tone: "purple", shells: [{ n: 2 }, { n: 8 }] });
-        shrink(ne, M.singleK);
+      run: async D => {
+        const ne = D.makeAtom(CX, M.single, { sym: D.atomLabel("Ne"), tone: "noble-gas", shells: [{ n: 2 }, { n: 8 }], k: M.singleK });
         await D.buildAtom(ne);
         D.markOuter(ne, 1);
         ne.face("happy");
@@ -111,12 +87,11 @@ function scenes(M) {
       }
     },
     {
-      run: async function (D) {
+      run: async D => {
         const I = M.ion, k = I.k;
-        const na = D.makeAtom(I.x[0], I.y, { sym: "Na", tone: "rose", shells: [{ n: 2 }, { n: 8 }, { n: 1, angles: [0] }] });
-        const cl = D.makeAtom(I.x[1], I.y, { sym: "Cl", tone: "green",
+        const na = D.makeAtom(I.x[0], I.y, { sym: "Na", tone: "alkali", shells: [{ n: 2 }, { n: 8 }, { n: 1, angles: [0] }], k });
+        const cl = D.makeAtom(I.x[1], I.y, { sym: "Cl", tone: "halogen", k,
           shells: [{ n: 2 }, { n: 8 }, { n: 7, angles: [-90, -45, 0, 45, 90, 135, 225] }], seats: [180] });
-        shrink(na, k); shrink(cl, k);
         await Promise.all([D.buildAtom(na, true), D.buildAtom(cl, true)]);
         D.markOuter(na, 2); D.markOuter(cl, 2);
         D.fadeIn(cl.seats[0]);
@@ -127,7 +102,7 @@ function scenes(M) {
         const from = [na.x + D.SHELL_RADII[3] * k, na.y], to = [cl.x - D.SHELL_RADII[3] * k, cl.y];
         e.remove();
         const fly = D.el("circle", { cx: from[0], cy: from[1], r: 5, class: "e" });
-        await D.tween(1400, function (t) {
+        await D.tween(1400, t => {
           const x = from[0] + (to[0] - from[0]) * t, y = from[1] - Math.sin(Math.PI * t) * 70;
           fly.setAttribute("cx", x); fly.setAttribute("cy", y);
         });
@@ -136,47 +111,59 @@ function scenes(M) {
         const landed = D.el("circle", { r: 5, class: "e" }, cl.g);
         landed._r = D.SHELL_RADII[3]; cl.setAngle(landed, 180);
         cl.face("happy"); cl.setCount(D.t("outerFull", { cap: 8 }), true);
-        await D.tween(600, function (t) { na.rings[2].el.setAttribute("opacity", 1 - t); });
+        await D.tween(600, t => { na.rings[2].el.setAttribute("opacity", 1 - t); });
         D.markOuter(na, 1);
         na.face("happy"); na.setCount(D.t("outerFull", { cap: 8 }), true);
         D.cheer();
+      }
+    },
+    {
+      // the ions: the picture as the step before ends, then the charges, and plus and minus attract
+      run: async D => {
+        const I = M.ion, k = I.k;
+        const na = D.makeAtom(I.x[0], I.y, { sym: "Na", tone: "alkali", shells: [{ n: 2 }, { n: 8 }, { n: 0 }], k });
+        const cl = D.makeAtom(I.x[1], I.y, { sym: "Cl", tone: "halogen", k,
+          shells: [{ n: 2 }, { n: 8 }, { n: 8, angles: [-90, -45, 0, 45, 90, 135, 180, 225] }] });
+        [na, cl].forEach(A => { D.showAll(A); A.face("happy"); });   // without count lines: room for the sentence
+        na.rings[2].el.setAttribute("opacity", 0);
+        D.markOuter(na, 1); D.markOuter(cl, 2);
         await D.wait(600);
-        const plus = D.txt("+", { class: "charge tone-rose", x: na.x + 38 * k, y: na.y - 38 * k, opacity: 0 });
-        const minus = D.txt("−", { class: "charge tone-green", x: cl.x + 46 * k, y: cl.y - 52 * k, opacity: 0 });
+        const plus = D.txt("+", { class: "charge tone-alkali", x: na.x + 38 * k, y: na.y - 38 * k, opacity: 0 });
+        const minus = D.txt("−", { class: "charge tone-halogen", x: cl.x + 46 * k, y: cl.y - 52 * k, opacity: 0 });
         na.sym.textContent = "Na⁺"; cl.sym.textContent = "Cl⁻";
         D.fadeIn(plus); await D.fadeIn(minus);
         await D.wait(500);
         const nx0 = na.x, cx0 = cl.x;
-        await D.tween(1100, function (t) {
+        await D.tween(1100, t => {
           na.moveTo(nx0 + I.step * t, na.y); cl.moveTo(cx0 - I.step * t, cl.y);
           plus.setAttribute("x", na.x + 38 * k); minus.setAttribute("x", cl.x + 46 * k);
         }, D.ease.back);
-        const n1 = sentence(D, D.t("attract"), { class: "note", x: CX, y: I.attract, opacity: 0 }, I.split);
-        D.fadeIn(n1);
+        await D.fadeIn(sentence(D, D.t("attract"), { class: "note", x: CX, y: I.attract, opacity: 0 }, I.split));
+        D.cheer();
       }
     },
     {
-      run: async function (D) {
-        await shareScene(D, { sym: "Cl", tone: "green", inner: [{ n: 2 }, { n: 8 }], r: D.SHELL_RADII[3], own: 6, cap: 8 });
+      run: async D => {
+        await shareScene(D, { sym: "Cl", tone: "halogen", inner: [{ n: 2 }, { n: 8 }], r: D.SHELL_RADII[3], own: 6, cap: 8 });
       }
     },
     {
-      run: async function (D) {
-        await shareScene(D, { sym: "H", tone: "blue", inner: [], r: 44, own: 0, cap: 2 });
+      run: async D => {
+        await shareScene(D, { sym: "H", tone: "nonmetal", inner: [], r: 44, own: 0, cap: 2 });
       }
     },
     {
-      run: async function (D) {
+      run: async D => {
         const U = M.sum;
         D.txt("8", { class: "octet-eight", x: CX, y: U.eight });
         D.txt(D.t("satisfied"), { class: "note", x: CX, y: U.satisfied });
         const ways = [[D.t("give"), "Na → Na⁺"], [D.t("take"), "Cl → Cl⁻"], [D.t("share"), "Cl–Cl"]];
         for (let i = 0; i < ways.length; i++) {
           const a = U.cols
-            ? D.txt(ways[i][0], { class: "note", x: 120 + i * 180, y: U.a, opacity: 0 })
+            ? D.txt(ways[i][0], { class: "note", x: U.x[i], y: U.a, opacity: 0 })
             : D.txt(ways[i][0], { class: "note text-end", x: U.a, y: U.rows[i], opacity: 0 });
           const b = U.cols
-            ? D.txt(ways[i][1], { class: "note small", x: 120 + i * 180, y: U.b, opacity: 0 })
+            ? D.txt(ways[i][1], { class: "note small", x: U.x[i], y: U.b, opacity: 0 })
             : D.txt(ways[i][1], { class: "note small text-start", x: U.b, y: U.rows[i], opacity: 0 });
           D.fadeIn(a); await D.fadeIn(b, 500);
         }

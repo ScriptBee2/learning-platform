@@ -21,7 +21,7 @@
 .bond-bar__hint { --bond-bar-hint-font: var(--text-muted); }
 .bond-bar__plus { --bond-bar-plus-font: var(--text-muted); }
 .bond-pick {
-  --bond-pick-height: 40px;
+  --bond-pick-height: var(--control-height);
   --bond-pick-fill: var(--accent);
   --bond-pick-font: var(--on-accent);
   --bond-pick-radius: var(--r-md);
@@ -49,7 +49,6 @@
     --bond-bar-inner: var(--sp-2) var(--sp-3) var(--sp-2) var(--sp-4);
   }
   .bond-pick {
-    --bond-pick-height: 44px;
     --bond-pick-size: 1.15rem;
   }
   .bond-pick:hover .bond-pick__remove { --bond-pick-remove-pale: 0.7; }

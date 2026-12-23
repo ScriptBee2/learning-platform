@@ -1,0 +1,39 @@
+{
+  "title": "i18n:math.explanation.simplify-roots-quotient.title",
+  "subtitle": "i18n:math.explanation.simplify-roots-quotient.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.simplify-roots-quotient.scene-1.heading",
+      "text": "i18n:math.explanation.simplify-roots-quotient.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-quotient.scene-2.heading",
+      "text": "i18n:math.explanation.simplify-roots-quotient.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-quotient.scene-3.heading",
+      "text": "i18n:math.explanation.simplify-roots-quotient.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-quotient.scene-4.heading",
+      "text": "i18n:math.explanation.simplify-roots-quotient.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-quotient.scene-5.heading",
+      "text": "i18n:math.explanation.simplify-roots-quotient.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-quotient.scene-6.heading",
+      "text": "i18n:math.explanation.simplify-roots-quotient.scene-6.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-quotient.scene-7.heading",
+      "text": "i18n:math.explanation.simplify-roots-quotient.scene-7.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-quotient.scene-8.heading",
+      "text": "i18n:math.explanation.simplify-roots-quotient.scene-8.text"
+    }
+  ],
+  "labels": {}
+}

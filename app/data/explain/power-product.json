@@ -1,0 +1,23 @@
+{
+  "title": "i18n:math.explanation.power-product.title",
+  "subtitle": "i18n:math.explanation.power-product.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.power-product.scene-1.heading",
+      "text": "i18n:math.explanation.power-product.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-product.scene-2.heading",
+      "text": "i18n:math.explanation.power-product.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-product.scene-3.heading",
+      "text": "i18n:math.explanation.power-product.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-product.scene-4.heading",
+      "text": "i18n:math.explanation.power-product.scene-4.text"
+    }
+  ],
+  "labels": {}
+}

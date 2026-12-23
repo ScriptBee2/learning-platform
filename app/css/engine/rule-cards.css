@@ -170,6 +170,8 @@
   overflow-y: auto;
   padding: var(--gap-title-content) var(--pad-dialog) var(--pad-dialog);
 }
+/* the body scrolls when it is too full; its parts keep their own height instead of being squeezed (button, rows) */
+.bigcard__body > * { flex-shrink: 0; }
 
 /* back of the flash card */
 .key-fact {
@@ -187,7 +189,7 @@
   display: flex;
   flex-direction: var(--formula-list-direction);
   flex-wrap: var(--formula-list-wrap);
-  gap: var(--gap-formula-formula) var(--formula-row-gap);
+  gap: var(--gap-formula-formula) var(--formula-row-gutter);
 }
 :is(.key-fact, p) + .formula-list { margin-top: var(--gap-box); }
 .formula-list li {
@@ -202,6 +204,7 @@
 }
 .formula-list__math {
   overflow-x: auto;
+  overflow-y: hidden;   /* only across: KaTeX fractions stick out a pixel and would get a vertical scroll bar */
   font-size: var(--formula-size);
 }
 .card-list {
@@ -211,7 +214,7 @@
 }
 .card-list li + li { margin-top: var(--list-gap); }
 .card-list strong {
-  font-weight: 700;
+  font-weight: var(--weight-bold);
   color: var(--term-color);
 }
 
@@ -290,7 +293,7 @@
 .rule-detail__condition {
   margin-top: var(--condition-gap);
   font-size: var(--condition-size);
-  font-weight: 400;
+  font-weight: var(--weight-text);
   color: var(--condition-color);
 }
 .steps--lines { list-style: none; }
@@ -315,7 +318,7 @@
 /* text mode (design/cards.md, „Sprach-Themen“): front word and short term, examples, sentence with chips */
 .rc-word {
   font-size: var(--rc-word);
-  font-weight: 400;
+  font-weight: var(--weight-text);
   color: var(--text-strong);
 }
 .rc-rule {
@@ -336,7 +339,7 @@
 }
 .rc-sentence-big {
   font-size: var(--rc-sentence);
-  font-weight: 700;
+  font-weight: var(--weight-bold);
   line-height: 1.9;
   text-align: center;
 }
@@ -345,17 +348,17 @@
   padding: var(--rc-chip-inner);
   border-radius: var(--rc-chip-radius);
   background: var(--rc-chip-fill);
-  color: var(--text-strong);
+  color: var(--on-accent);
 }
 .rc-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--rc-legend-gap);
+  gap: var(--rc-legend-gutter);
 }
 .rc-leg {
   display: flex;
   align-items: center;
-  gap: var(--rc-leg-gap);
+  gap: var(--rc-leg-gutter);
   color: var(--rc-leg-color);
 }
 .rc-leg__dot {

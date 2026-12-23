@@ -54,7 +54,7 @@
 }
 .game-postit--soon { --game-postit-pale: 0.7; }
 .game-postit__badge {
-  --game-badge-fill: color-mix(in srgb, var(--accent) 22%, var(--surface));
+  --game-badge-fill: color-mix(in srgb, var(--accent) 18%, var(--surface));
   --game-badge-size: var(--fs-xs);
 }
 

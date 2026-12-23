@@ -149,3 +149,61 @@ for (const file of designFiles()) {
     assert.equal(list.length, 0, `${list.length} differences in ${file}:\n  ${list.join("\n  ")}`);
   });
 }
+
+// ---------- The other way round: every variable of a value file stands in the design files ----------
+// A value file holds only the tables of its design file (DESIGN.md › Variablen-Tabellen, „Wo was steht“). A variable
+// set there that no table names is a design value nobody can find or check: it slipped in past the guidelines.
+// Without a table row are only the names the guidelines give by a fixed rule:
+//   - layout switches (DESIGN.md › Variablen-Tabellen, „Layout-Wechsel“): <block>-display, -direction …
+//   - stage variables (design/player.md › Bühne: Farben, Werte, Regeln): --<class>-<property>, class from the selector
+const LAYOUT_SWITCH = /-(display|direction|align|justify|columns|areas|area|rows|content-position|content-align|self-horizontal|self-vertical|position|flex|cursor|text|visibility|overflow|outer|inner(-[a-z]+)?|gap(-left|-right|-bottom)?|wrap|gutter|width|top|bottom|left|right)$/;
+const STAGE_PROPERTY = ["fill-opacity", "stroke-opacity", "stop-opacity", "column-gap", "row-gap", "fill", "stroke", "line",
+  "dash", "size", "weight", "opacity", "time", "stop", "glow", "style", "color"];
+const NOT_IN_A_TABLE = {
+  "--page-pad": "DESIGN.md › Größen: page margin read by the rules, an alias of pad-page-topic / pad-page-hub from the table Ränder",
+};
+
+// every variable a table of the design files names: `--x` in any cell (also tables indented in a list), „-y“ after a
+// full name in the same cell (`--pad-page-welcome-top`, `-bottom`), bare names in a column „Variable“ (pad-card)
+function namedInTables() {
+  const named = new Set();
+  for (const file of designFiles()) {
+    const lines = read(file).split("\n").map(l => l.trim());
+    let variableColumn = -1;
+    lines.forEach((line, nr) => {
+      if (!line.startsWith("|")) return;
+      const cells = line.split("|").slice(1, -1).map(c => c.trim());
+      if (/^\|\s*:?-{3}/.test(lines[nr + 1] ?? "")) variableColumn = cells.indexOf("Variable");
+      for (const cell of cells) {
+        let last = null;
+        for (const [, name] of cell.matchAll(/`(--?[a-z][a-z0-9-]*)`/g)) {
+          if (name.startsWith("--")) named.add(last = name);
+          else if (last) named.add(last.replace(/-[a-z0-9]+$/, "") + name);
+        }
+      }
+      if (variableColumn >= 0 && cells[variableColumn])
+        for (const word of cells[variableColumn].split(/[\s·,()]+/)) if (/^[a-z][a-z0-9-]*$/.test(word)) named.add("--" + word);
+    });
+  }
+  return named;
+}
+
+test("every variable a value file sets stands in a table of the design files or follows a naming rule", () => {
+  const named = namedInTables();
+  const classes = selector => [...selector.matchAll(/\.([a-z][a-z0-9_-]*)/gi)].map(([, c]) => c.replace(/__|--/g, "-"));
+  const valueFiles = rules.filter(r => r.file.startsWith("app/css/values/"));
+  const set = new Map();   // variable → { file, selectors of every rule that sets it }
+  for (const r of valueFiles) for (const [property] of r.declarations) {
+    if (!property.startsWith("--")) continue;
+    const entry = set.get(property) ?? { file: r.file, selectors: [] };
+    entry.selectors.push(...r.selectors);
+    set.set(property, entry);
+  }
+  assert.ok(set.size > 1000, `only ${set.size} variables found in app/css/values/`);
+  const loose = [...set].filter(([variable, { file, selectors }]) => !named.has(variable) && !LAYOUT_SWITCH.test(variable) &&
+    !Object.hasOwn(NOT_IN_A_TABLE, variable) &&
+    !(file.endsWith("/player.css") && selectors.some(s => classes(s).some(c => STAGE_PROPERTY.some(p => variable === `--${c}-${p}`)))));
+  assert.deepEqual(loose.map(([v, { file }]) => `${file}: ${v}`), [], "set in a value file, but named in no design table and by no naming rule");
+  const stale = Object.keys(NOT_IN_A_TABLE).filter(v => named.has(v) || !set.has(v));
+  assert.deepEqual(stale, [], "NOT_IN_A_TABLE lists variables that are in a table now or no longer set: " + stale.join(", "));
+});

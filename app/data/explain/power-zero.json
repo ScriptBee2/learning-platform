@@ -1,0 +1,15 @@
+{
+  "title": "i18n:math.explanation.power-zero.title",
+  "subtitle": "i18n:math.explanation.power-zero.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.power-zero.scene-1.heading",
+      "text": "i18n:math.explanation.power-zero.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.power-zero.scene-2.heading",
+      "text": "i18n:math.explanation.power-zero.scene-2.text"
+    }
+  ],
+  "labels": {}
+}

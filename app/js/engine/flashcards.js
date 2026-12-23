@@ -82,9 +82,9 @@ function openCard(card, accent, ctx) {
       // the player opens instead of the card; its „Zurück“ in the first step leads back to the card.
       // The card closes only once the explanation is loaded; if loading fails, it stays (warning from ctx)
       const open = id => ctx.openExplanation(id, { onBack: reopen, accent, beforeOpen: () => entry.close() });
+      if (card.pictures.length) body.append(pictures(card.pictures, t));
       if (card.explain) body.append(explainButton(card.explain, t, open));
       else if (card.explains.length) body.append(explainRows(card.explains, t, open));
-      if (card.pictures.length) body.append(pictures(card.pictures, t));
     },
   });
 }

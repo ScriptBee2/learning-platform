@@ -1,6 +1,6 @@
 # Lernkarten, Karte im Dialog, Text-Modus, Bilder
 
-Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md).
+Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [steps.md](steps.md).
 Beschreibt: `css/engine/flashcards.css`, `css/engine/rule-cards.css` (Dialog, Text-Modus).
 **Werte:** `css/values/cards.css`.
 **Inhalte:** `data/content/<subject>/<level>/<topic>/flashcards.json`, Texte unter `<subject>.<topic>.flashcard.…`; Rückseite aus der Lochkarte (`data/content/<subject>/<level>/<topic>/rule-cards.json`). Oberfläche: `flashcards.…`, `card.…`. Aufbau der Datei: [data.md](data.md#lernkarten).
@@ -14,7 +14,7 @@ div.card-box                             Bezugsrahmen; oben Luft zum Herausziehe
   div.card-box__cards                    Spalte; Höhe aus der Anzahl (`--n`, setzt JS als `style`); PC: schneidet unten hinter der Front ab · Handy: läuft unten in einen Verlauf aus
     button.card-box__card  (je Karte)    Block, volle Breite, überlappt die vorige Karte (`margin-top: calc(var(--card-step) - var(--card-h))`, die erste 0); Farbe über `--accent`
       span.card-box__sheet               liegt über (oben `--sheet-top`, links, rechts und unten 0): die Karte selbst, Kopfstreifen und Linien
-      span.card-box__tab                 liegt über (oben 0; ungerade Karten links 10 px, gerade rechts 10 px): Reiter; reicht 3 px in den Kopfstreifen und deckt dort die Kartenkante ab, Reiter und Streifen sind ein Stück (heute `::after`)
+      span.card-box__tab                 liegt über (oben 0; ungerade Karten links 10 px, gerade rechts 10 px): Reiter; reicht 3 px in den Kopfstreifen und deckt dort die Kartenkante ab, Reiter und Streifen sind ein Stück
       span.card-box__peek                liegt über (links 14 px, oben 34 px), nur bei Hover/Fokus: „Karte öffnen →“ · nur PC
   div.card-box__front                    nur PC; Zeile, mittig; schiebt sich 22 px über die unteren Kartenenden, liegt davor
     div.card-box__label                  Messing-Etikett: Zeile, mittig
@@ -44,7 +44,7 @@ div.card-box                             Bezugsrahmen; oben Luft zum Herausziehe
 | `.card-box__tab` | `--tab-inner` | padding | 3px 9px 0 | 7px 16px 0 |
 | `.card-box__tab` | `--tab-border` | border oben, links, rechts (unten keiner) | 1.5px solid `--sidebar-edge` | wie PC |
 | `.card-box__tab` | `--tab-radius` | border-radius | 8px 8px 0 0 | wie PC |
-| `.card-box__tab` | `--tab-font` | font-size (Gewicht 700, Farbe `--accent-text`; eine Zeile, zu lang mit …, höchstens 94 % breit) | `--fs-sm` | 1.02rem |
+| `.card-box__tab` | `--tab-size` | font-size (Gewicht 700, Farbe `--accent-text`; eine Zeile, zu lang mit …, höchstens 94 % breit) | `--fs-sm` | 1.02rem |
 | `.card-box__peek` | `--peek-font` | font (Kalam 700, Farbe `--accent-text`) | `--fs-sm` | – |
 | `.card-box__front` | `--front-height` | height | 46px | – |
 | `.card-box__front` | `--front-fill` | background | `--wood-face` | – |
@@ -94,11 +94,11 @@ div.bigcard__body                        Spalte
       span.formula-list__label         z. B. „Beispiel“ (eigene Zeile über der Formel)
       span.formula-list__math            scrollt quer
   ul.card-list                           optional · Spalte, Punkte mit Aufzählungszeichen (•), eingerückt (Einrückung von Listen)
-  button.sbs-button  oder  ul.sbs-rows
-  div.card-example.card-example--images  optional, Zeile (Handy: Spalte)
-    div.card-example__item  (je Bild)    Spalte, mittig, füllt den Rest; darin `svg` (viewBox aus der SVG-Datei selbst, siehe „Bilder einsetzen“ unten; PC `width: auto`, Höhe 80 px, Breite aus dem Seitenverhältnis, höchstens die Zelle), Handy volle Breite
+  div.card-example.card-example--images  optional, Spalte
+    div.card-example__item  (je Bild)    Spalte, mittig, füllt den Rest; darin `svg` (viewBox aus der SVG-Datei selbst, siehe „Bilder einsetzen“ unten; Maße aus der Tabelle)
       (Bild)
       span.card-example__cap
+  button.sbs-button  oder  ul.sbs-rows
 ```
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
@@ -108,22 +108,22 @@ div.bigcard__body                        Spalte
 | `.bigcard__title` | `--title-fill` | background | Akzent 30 % | wie PC |
 | `.bigcard__title` | `--title-size` | font-size | `--fs-2xl` | wie PC |
 | `.bigcard__title` | `--title-font` | color | `--accent-text` | wie PC |
-| `.bigcard__title` | `--title-weight` | font-weight | 800 | wie PC |
+| `.bigcard__title` | `--title-weight` | font-weight | `--weight-heading` | wie PC |
 | `.bigcard__title` | `--title-top` | padding-top zusätzlich | 0 | env(safe-area-inset-top) |
 | `.key-fact` | `--key-fact-fill` | background | `--surface-sunken` | wie PC |
 | `.key-fact` | `--key-fact-line` | border-left | 4px solid `--accent` | wie PC |
-| `.key-fact` | `--key-fact-size` | font-size | `--fs-lg` | wie PC |
-| `.key-fact` | `--key-fact-weight` | font-weight | 600 | wie PC |
+| `.key-fact` | `--key-fact-size` | font-size | `--fs-md` | wie PC |
+| `.key-fact` | `--key-fact-weight` | font-weight | `--weight-text` | wie PC |
 | `.key-fact` | `--key-fact-color` | color | erbt (`--text`) | wie PC |
 | `.key-fact` | `--key-fact-radius` | border-radius | 0 `--r-md` `--r-md` 0 | wie PC |
 | `.formula-list__label` | `--label-size` | font-size | `--fs-sm` | wie PC |
-| `.formula-list__label` | `--label-weight` | font-weight | 600 | wie PC |
+| `.formula-list__label` | `--label-weight` | font-weight | `--weight-choice` | wie PC |
 | `.formula-list__label` | `--label-color` | color | `--text-muted` | wie PC |
 | `.card-list` | `--prose-row` | | `--lh-relaxed` | wie PC |
 | `.formula-list__math` | `--formula-size` | font-size | `--fs-lg` | wie PC |
-| `.card-example--images` | `--image-height` | height der Bilder | 80px | auto |
-| `.card-example--images` | `--image-max` | max-height der Bilder | none | 190px |
-| `.card-example--images` | `--image-width` | width der Bilder (dazu immer `max-width: 100%`) | auto | 100% |
+| `.card-example--images` | `--image-height` | height der Bilder | auto | wie PC |
+| `.card-example--images` | `--image-max` | max-height der Bilder | 150px | wie PC |
+| `.card-example--images` | `--image-width` | width der Bilder (dazu immer `max-width: 100%`) | 80% | wie PC |
 | `.card-example--images` | `--images-line` | border-top | 1px solid `--border` | wie PC |
 | `.card-example__cap` | `--cap-size` | font-size | `--fs-sm` | wie PC |
 | `.card-example__cap` | `--cap-color` | color | `--text-muted` | wie PC |
@@ -215,17 +215,17 @@ div.bigcard__body.rule-detail            Spalte (Kasten → Kasten: `gap-box`)
 |---|---|---|---|---|
 | `.rule-detail .math-block` | `--block-fill` | background | `--surface-sunken` | wie PC |
 | `.rule-detail .math-block` | `--block-radius` | border-radius | `--r-md` | wie PC |
-| `.rule-detail .math-block` | `--block-inner` | padding (oben/unten · seitlich) | `--sp-5` · `pad-box` | wie PC |
+| `.rule-detail .math-block` | `--block-inner` | padding (oben/unten · seitlich) (keine Beziehung passt) | `--sp-5` · `pad-box` | wie PC |
 | `.rule-detail .math-block` | `--block-size` | font-size | `--fs-xl` | wie PC |
 | `.rule-detail .math-block` | `--block-color` | color | `--text-strong` | wie PC |
-| `.rule-detail__condition` | `--condition-gap` | margin-top (Formel → Bedingung) | `--sp-2` | wie PC |
+| `.rule-detail__condition` | `--condition-gap` | margin-top (Formel → Bedingung) (keine Beziehung passt) | `--sp-2` | wie PC |
 | `.rule-detail__condition` | `--condition-size` | font-size (Gewicht 400) | `--fs-sm` | wie PC |
 | `.rule-detail__condition` | `--condition-color` | color | `--text-muted` | wie PC |
-| `.steps--lines li` | `--line-inner` | padding oben/unten (seitlich 0) | `--sp-2` | wie PC |
-| `.steps--lines li` | `--line-gutter` | gap Nummer → Text | `--sp-3` | wie PC |
+| `.steps--lines li` | `--line-inner` | padding oben/unten (seitlich 0) (keine Beziehung passt) | `--sp-2` | wie PC |
+| `.steps--lines li` | `--line-gutter` | gap Nummer → Text (keine Beziehung passt) | `--sp-3` | wie PC |
 | `.steps--lines li` | `--line-rule` | border-bottom (nicht am letzten `li`) | 1px solid `--border` | wie PC |
 | `.steps--lines .steps__num` | `--num-size` | width und height, Kreis | 1.5rem | wie PC |
-| `.steps--lines .steps__num` | `--num-fill` | background | Akzent 25 % auf transparent | wie PC |
+| `.steps--lines .steps__num` | `--num-fill` | background | Akzent 18 % auf transparent | wie PC |
 | `.steps--lines .steps__num` | `--num-font` | font-size (Gewicht 700) | `--fs-xs` | wie PC |
 | `.steps--lines .steps__num` | `--num-color` | color | `--text-strong` | wie PC |
 | `.steps--lines .steps__num` | `--num-border` | border | none | wie PC |
@@ -263,12 +263,12 @@ div.rc-sentence-big                          der Satz groß, Text mittig
 |---|---|---|---|---|
 | `.rc-word` | `--rc-word` | font-size (Gewicht 400, Farbe `--text-strong`) | `--fs-lg` | wie PC |
 | `.rc-rule` | `--rc-rule` | font-size (Farbe `--text-muted`) | `--fs-sm` | wie PC |
-| `.rc-ex` | `--rc-ex-gutter` | gap | `--sp-2` | wie PC |
+| `.rc-ex` | `--rc-ex-gutter` | gap (keine Beziehung passt) | `--sp-2` | wie PC |
 | `.rc-ex b` | `--rc-ex-word` | color | `--accent-text` | wie PC |
 | `.rc-ex span` | `--rc-ex-note` | font-size (Farbe `--text-muted`) | `--fs-sm` | wie PC |
 | `.rc-sentence-big` | `--rc-sentence` | font-size (Gewicht 700, line-height 1.9) | `--fs-xl` | wie PC |
-| `.rc-chip` | `--rc-chip-fill` | background (Schrift `--text-strong`) | `--accent` | wie PC |
-| `.rc-chip` | `--rc-chip-inner` | padding | 2px 9px | wie PC |
+| `.rc-chip` | `--rc-chip-fill` | background (Schrift `--on-accent`) | `--accent` | wie PC |
+| `.rc-chip` | `--rc-chip-inner` | padding (keine Beziehung passt) | 2px 9px | wie PC |
 | `.rc-chip` | `--rc-chip-radius` | border-radius | 7px | wie PC |
 | `.rc-leg__dot` | `--rc-dot` | width und height (Radius 4px, Fläche `--accent`) | 14px | wie PC |
 
@@ -285,7 +285,7 @@ div.rc-sentence-big                          der Satz groß, Text mittig
 - Lochkarten-Bilder liegen in `assets/images/`, gezeichnet von `python3 tools/images/chemistry.py` bzw. `math.py` mit dem gemeinsamen Werkzeugkasten `tools/images/draw.py` (Palette mit fester Bedeutung, nie von Hand ändern). viewBox etwa 480 × 155, Schrift 22–24 Einheiten (auf der Karte gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte.
 - Schrift der Seite („Lern Sans“). Symbole mittig nach ihrer echten Tinte (gemessen mit `tools/images/font.mjs`), Elektronenpunkte immer mit `DOT_GAP` zum Buchstabenrand.
 - **Abstände konsistent:** Zwischen Teilen, die nebeneinander stehen, liegt überall derselbe Abstand, im Skript berechnet (`row()`, `GAP` in `tools/images/math.py`). Was gewölbt oder schmal ist (Klammer, Doppelpunkt), wird so gesetzt, dass der Abstand gleich **wirkt**. Zeilen stehen genau untereinander. Vor dem Abgeben im Browser ansehen, in jeder Sprache.
-- Jeder Text im SVG ist leer und trägt `data-i18n` ([Texte und Sprachen](../DESIGN.md#texte-und-sprachen)). Jedes Bild gibt es nur einmal.
+- Jeder Text im SVG ist leer und trägt `data-i18n` ([Texte und Sprachen](i18n.md)). Jedes Bild gibt es nur einmal.
 
 ## Lage außerhalb des Flusses
 
@@ -351,14 +351,14 @@ Werte: die von `.rc-ex` (Tabelle im Text-Modus). Das Wort hat die Grundschrift (
 | `.card-list li + li` | `--list-gap` | margin-top | `gap-text-text` | wie PC |
 | `.card-list strong` | `--term-color` | color (Gewicht 700) | `--text-strong` | wie PC |
 
-Reihenfolge der Rückseite: `keyFact` → `intro` → `ul.formula-list` → `ul.card-list` → Erklär-Knopf bzw. `ul.sbs-rows` → Bilder.
+Reihenfolge der Rückseite: `keyFact` → `intro` → `ul.formula-list` → `ul.card-list` → Bilder → Erklär-Knopf bzw. `ul.sbs-rows`.
 
 
 **Bilder der Lernkarte (`pictures`, `itemsInRow`, `pcOnly`, `captionPcOnly`):**
 
 ```
 ul.formula-list.formula-list--row      nur mit `itemsInRow`: Zeile mit Umbruch statt Spalte; jedes `li` bleibt Spalte (Label über der Formel)
-  div.card-example.card-example--images  optional (`pictures`) · Linie oben · Zeile (Handy: Spalte)
+  div.card-example.card-example--images  optional (`pictures`) · Linie oben · Spalte
     div.card-example__item  (je Bild)    Spalte, mittig, füllt den Rest (`flex: 1`); mit `pcOnly`: zusätzlich `card-example__item--pc-only`, fällt am Handy weg
       svg                                eingesetzt aus `src` (siehe unten)
       span.card-example__cap             optional (`caption`); mit `captionPcOnly`: zusätzlich `card-example__cap--pc-only`, fällt am Handy weg (das Wort steht schon im Bild)
@@ -366,26 +366,26 @@ ul.formula-list.formula-list--row      nur mit `itemsInRow`: Zeile mit Umbruch s
 
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
-| `.formula-list--row` | `--formula-row-gap` | column-gap (Gruppe → Gruppe nebeneinander; Zeilen weiter `gap-formula-formula`) | `--sp-8` | wie PC |
-| `.card-example--images` | `--images-direction` | flex-direction | row | column |
+| `.formula-list--row` | `--formula-row-gutter` | column-gap (Gruppe → Gruppe nebeneinander; Zeilen weiter `gap-formula-formula`) (keine Beziehung passt) | `--sp-8` | wie PC |
+| `.card-example--images` | `--images-direction` | flex-direction | column | wie PC |
 | `.card-example--images` | `--images-gutter` | gap Bild → Bild | `gap-image` | wie PC |
 | `.card-example--images` | `--images-above` | margin-top (Inhalt → Linie) | `gap-box` | wie PC |
-| `.card-example--images` | `--images-below-line` | padding-top (Linie → Bilder) | `--sp-5` | wie PC |
+| `.card-example--images` | `--images-below-line` | padding-top (Linie → Bilder) (keine Beziehung passt) | `--sp-5` | wie PC |
 | `.card-example__item` | `--item-gutter` | gap Bild → Unterschrift | `gap-below` | wie PC |
 | `.card-example__item--pc-only`, `.card-example__cap--pc-only` | `--pc-only-display` | display | (wie sonst) | none |
 
-**Bilder einsetzen:** Das SVG wird als Datei geholt (je Adresse einmal) und direkt ins HTML gesetzt, nicht als `<img>`, damit die Übersetzung seine Texte erreicht. Vor dem Einsetzen: IDs mit einem Vorsatz je Bild eindeutig machen (auch `url(#…)` und `href="#…"`), `script` entfernen, `aria-hidden="true"` und `focusable="false"` setzen. Das Seitenverhältnis steht in der `viewBox` der Datei selbst (jedes Bild hat eine, keines hat `width`/`height`); eine eigene Liste gibt es nicht. Lädt ein Bild nicht, fällt sein ganzes `div.card-example__item` weg (mit Unterschrift), wie die Figur der Lochkarte. Das Original setzt daraus zusätzlich `aspect-ratio` als Inline-Stil; in Chromium ist das nicht nötig (dort reicht die viewBox), Firefox und Safari sind ungeprüft.
+**Bilder einsetzen:** Das SVG wird als Datei geholt (je Adresse einmal) und direkt ins HTML gesetzt, nicht als `<img>`, damit die Übersetzung seine Texte erreicht. Vor dem Einsetzen: IDs mit einem Vorsatz je Bild eindeutig machen (auch `url(#…)` und `href="#…"`), `script` entfernen, `aria-hidden="true"` und `focusable="false"` setzen. Das Seitenverhältnis steht in der `viewBox` der Datei selbst (jedes Bild hat eine, keines hat `width`/`height`); eine eigene Liste gibt es nicht. Lädt ein Bild nicht, fällt sein ganzes `div.card-example__item` weg (mit Unterschrift), wie die Figur der Lochkarte. Kein `aspect-ratio` als Inline-Stil: In Chromium reicht die viewBox, Firefox und Safari sind ungeprüft.
 
 
 **Legende der Farben und Satz (Text-Modus):**
 
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
-| `.rc-legend` | `--rc-legend-gap` | gap (Zeile → Zeile · Eintrag → Eintrag) | `--sp-2` · `--sp-4` | wie PC |
-| `.rc-leg` | `--rc-leg-gap` | gap Punkt → Name | `gap-beside` | wie PC |
+| `.rc-legend` | `--rc-legend-gutter` | gap (Zeile → Zeile · Eintrag → Eintrag) (keine Beziehung passt) | `--sp-2` · `--sp-4` | wie PC |
+| `.rc-leg` | `--rc-leg-gutter` | gap Punkt → Name | `gap-beside` | wie PC |
 | `.rc-leg` | `--rc-leg-color` | color | `--text` | wie PC |
 | `.rc-leg__dot` | `--rc-dot-radius` | border-radius | 4px | wie PC |
-| `.rc-chip` | `--rc-chip-side` | margin links und rechts | 1px | wie PC |
+| `.rc-chip` | `--rc-chip-side` | margin links und rechts (keine Beziehung passt) | 1px | wie PC |
 
 Der Satz: die Wörter mit je einem Leerzeichen dazwischen, **am Ende setzt der Code einen Punkt** (die Wörter in den Daten haben keinen).
 

@@ -5,20 +5,20 @@
     {
       "title": "i18n:physics.explanation.light-mirror.scene-1.heading",
       "text": "i18n:physics.explanation.light-mirror.scene-1.text",
-      "viewBox": "74 40 513 291",
+      "viewBox": "74 22 513 291",
       "phoneViewBox": "5 10 250 260"
     },
     {
       "title": "i18n:physics.explanation.light-mirror.scene-2.heading",
       "text": "i18n:physics.explanation.light-mirror.scene-2.text",
-      "viewBox": "72 33 517 293",
-      "phoneViewBox": "0 0 260 270"
+      "viewBox": "49 2 551 312",
+      "phoneViewBox": "3 8 252 262"
     },
     {
       "title": "i18n:physics.explanation.light-mirror.scene-3.heading",
       "text": "i18n:physics.explanation.light-mirror.scene-3.text",
       "viewBox": "26 0 574 325",
-      "phoneViewBox": "0 0 260 270"
+      "phoneViewBox": "3 8 252 262"
     },
     {
       "title": "i18n:physics.explanation.light-mirror.scene-4.heading",

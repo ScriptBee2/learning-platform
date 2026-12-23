@@ -1,0 +1,41 @@
+{
+  "title": "i18n:math.explanation.rearrange-reciprocal.title",
+  "subtitle": "i18n:math.explanation.rearrange-reciprocal.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.rearrange-reciprocal.scene-1.heading",
+      "text": "i18n:math.explanation.rearrange-reciprocal.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-reciprocal.scene-2.heading",
+      "text": "i18n:math.explanation.rearrange-reciprocal.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-reciprocal.scene-3.heading",
+      "text": "i18n:math.explanation.rearrange-reciprocal.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-reciprocal.scene-4.heading",
+      "text": "i18n:math.explanation.rearrange-reciprocal.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-reciprocal.scene-5.heading",
+      "text": "i18n:math.explanation.rearrange-reciprocal.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-reciprocal.scene-6.heading",
+      "text": "i18n:math.explanation.rearrange-reciprocal.scene-6.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-reciprocal.scene-7.heading",
+      "text": "i18n:math.explanation.rearrange-reciprocal.scene-7.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-reciprocal.scene-8.heading",
+      "text": "i18n:math.explanation.rearrange-reciprocal.scene-8.text"
+    }
+  ],
+  "labels": {
+    "reciprocal": "i18n:math.explanation.rearrange-reciprocal.caption.reciprocal"
+  }
+}

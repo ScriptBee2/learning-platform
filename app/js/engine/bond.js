@@ -37,6 +37,7 @@ export function mount(slot, data, ctx) {
   let picks = [];   // symbols, at most two, oldest first
   let film = null;  // { entry } of the open film dialog
   let done = null;
+  let barSize = null;   // ResizeObserver of the bar: --bond-bar-h, the room the table keeps free below
 
   const elementOf = symbol => ctx.main.elements.find(element => element.symbol === symbol);
 
@@ -145,6 +146,9 @@ export function mount(slot, data, ctx) {
   function finish() {
     closeFilm();
     ctx.main.unpick();
+    barSize?.disconnect();
+    barSize = null;
+    document.documentElement.style.removeProperty("--bond-bar-h");
     bar?.remove();
     bar = null;
     picks = [];
@@ -166,6 +170,10 @@ export function mount(slot, data, ctx) {
         after?.();
       });
       document.querySelector("main.container").after(bar);   // a child of body, after the main part
+      barSize = new ResizeObserver(() => {
+        document.documentElement.style.setProperty("--bond-bar-h", `${bar.offsetHeight}px`);
+      });
+      barSize.observe(bar);
       ctx.main.pick({ pickable: isMainGroup, onPick });
       update();
       pauseTips(ctx.tips, PHONE.matches);   // phone: hint and tip mascot give way to the bar

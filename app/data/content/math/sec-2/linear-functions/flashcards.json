@@ -1,0 +1,100 @@
+{
+  "cards": [
+    {
+      "front": "i18n:math.linear-functions.flashcard.function-term.title",
+      "section": "function-term",
+      "keyFact": "i18n:math.linear-functions.flashcard.function-term.key-fact",
+      "items": [
+        {
+          "label": "i18n:math.linear-functions.flashcard.function-term.formula-1.title",
+          "tex": "f(x) = mx + n"
+        },
+        {
+          "label": "i18n:math.linear-functions.flashcard.function-term.formula-2.title",
+          "tex": "f(x) = 2x - 4:\\; m = 2,\\; n = -4"
+        },
+        {
+          "label": "i18n:math.linear-functions.flashcard.function-term.formula-3.title",
+          "tex": "m > 0 \\;\\nearrow \\qquad m < 0 \\;\\searrow"
+        }
+      ],
+      "explainBtn": "linear-function-term"
+    },
+    {
+      "front": "i18n:math.linear-functions.flashcard.points.title",
+      "section": "points",
+      "keyFact": "i18n:math.linear-functions.flashcard.points.key-fact",
+      "items": [
+        {
+          "label": "i18n:math.linear-functions.flashcard.points.formula-1.title",
+          "tex": "2 \\cdot 3 - 4 = 2 \\;\\checkmark"
+        },
+        {
+          "label": "i18n:math.linear-functions.flashcard.points.formula-2.title",
+          "tex": "2 \\cdot 1 - 4 = -2 \\neq 1"
+        }
+      ],
+      "explainBtn": "linear-points"
+    },
+    {
+      "front": "i18n:math.linear-functions.flashcard.slope.title",
+      "section": "slope",
+      "keyFact": "i18n:math.linear-functions.flashcard.slope.key-fact",
+      "items": [
+        {
+          "label": "i18n:math.linear-functions.flashcard.slope.formula-1.title",
+          "tex": "m = \\dfrac{y_2 - y_1}{x_2 - x_1}"
+        },
+        {
+          "label": "i18n:math.linear-functions.flashcard.slope.formula-2.title",
+          "tex": "\\begin{aligned} &P(1 \\mid -2),\\; Q(4 \\mid 4) \\\\ &m = \\dfrac{4 - (-2)}{4 - 1} = 2 \\end{aligned}"
+        }
+      ],
+      "explainBtn": "linear-slope"
+    },
+    {
+      "front": "i18n:math.linear-functions.flashcard.zero.title",
+      "section": "zero",
+      "keyFact": "i18n:math.linear-functions.flashcard.zero.key-fact",
+      "items": [
+        {
+          "label": "i18n:math.linear-functions.flashcard.zero.formula-1.title",
+          "tex": "2x - 4 = 0 \\;\\Rightarrow\\; x = 2"
+        },
+        {
+          "label": "i18n:math.linear-functions.flashcard.zero.formula-2.title",
+          "tex": "N(2 \\mid 0)"
+        }
+      ],
+      "explainBtn": "linear-zero"
+    },
+    {
+      "front": "i18n:math.linear-functions.flashcard.parallel.title",
+      "section": "parallel",
+      "keyFact": "i18n:math.linear-functions.flashcard.parallel.key-fact",
+      "items": [
+        {
+          "label": "i18n:math.linear-functions.flashcard.parallel.formula-1.title",
+          "tex": "f(x) = 2x - 4 \\qquad h(x) = 2x + 3"
+        }
+      ],
+      "explainBtn": "linear-parallel"
+    },
+    {
+      "front": "i18n:math.linear-functions.flashcard.intersection.title",
+      "section": "intersection",
+      "keyFact": "i18n:math.linear-functions.flashcard.intersection.key-fact",
+      "items": [
+        {
+          "label": "i18n:math.linear-functions.flashcard.intersection.formula-1.title",
+          "tex": "2x - 4 = -x + 5 \\;\\Rightarrow\\; x = 3"
+        },
+        {
+          "label": "i18n:math.linear-functions.flashcard.intersection.formula-2.title",
+          "tex": "S(3 \\mid 2)"
+        }
+      ],
+      "explainBtn": "linear-intersection"
+    }
+  ]
+}

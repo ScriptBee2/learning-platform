@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 284" data-width="full" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <line x1="132.0" y1="250.0" x2="132.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="168.0" y1="250.0" x2="168.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="204.0" y1="250.0" x2="204.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="240.0" y1="250.0" x2="240.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="276.0" y1="250.0" x2="276.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="312.0" y1="250.0" x2="312.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="348.0" y1="250.0" x2="348.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="250.0" x2="348.0" y2="250.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="214.0" x2="348.0" y2="214.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="178.0" x2="348.0" y2="178.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="142.0" x2="348.0" y2="142.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="106.0" x2="348.0" y2="106.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="70.0" x2="348.0" y2="70.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="34.0" x2="348.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g stroke="#1e293b" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="122.0" y1="214.0" x2="366.0" y2="214.0"/><path d="M356.0 208.0 L366.0 214.0 L356.0 220.0"/><line x1="240.0" y1="260.0" x2="240.0" y2="16.0"/><path d="M234.0 26.0 L240.0 16.0 L246.0 26.0"/></g>
+  <text x="366.0" y="202.0" fill="#1e293b" font-size="24" font-style="italic" font-weight="700" text-anchor="end" data-i18n="math.image.linear-m-n.1"></text>
+  <text x="252.0" y="30.0" fill="#1e293b" font-size="24" font-style="italic" font-weight="700" text-anchor="start" data-i18n="math.image.linear-m-n.2"></text>
+  <text x="132.0" y="238.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-m-n.3"></text>
+  <text x="168.0" y="238.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-m-n.4"></text>
+  <text x="204.0" y="238.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-m-n.5"></text>
+  <text x="276.0" y="238.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-m-n.6"></text>
+  <text x="312.0" y="238.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-m-n.7"></text>
+  <text x="348.0" y="238.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-m-n.8"></text>
+  <text x="230.0" y="257.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-m-n.9"></text>
+  <text x="230.0" y="185.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-m-n.10"></text>
+  <text x="230.0" y="149.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-m-n.11"></text>
+  <text x="230.0" y="113.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-m-n.12"></text>
+  <text x="230.0" y="77.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-m-n.13"></text>
+  <text x="230.0" y="41.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-m-n.14"></text>
+  <path d="M240.0 178.0 L276.0 178.0 L276.0 106.0" fill="none" stroke="#b45309" stroke-width="3.5" stroke-dasharray="9 6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="204.0" y1="250.0" x2="312.0" y2="34.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="240.0" cy="178.0" r="7" fill="#047857" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="202.0" y="186.5" fill="#047857" font-size="24" font-weight="700" text-anchor="end" data-i18n="math.image.linear-m-n.15"></text>
+  <text x="258.0" y="206.5" fill="#b45309" font-size="24" font-weight="700" data-i18n="math.image.linear-m-n.16"></text>
+  <text x="290.0" y="150.5" fill="#b45309" font-size="24" font-weight="700" text-anchor="start" data-i18n="math.image.linear-m-n.17"></text>
+  <text x="324.0" y="46.5" fill="#1d4ed8" font-size="24" font-weight="700" text-anchor="start" data-i18n="math.image.linear-m-n.18"></text>
+</svg>

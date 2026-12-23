@@ -3,137 +3,124 @@
     {
       "front": "i18n:math.term-transformation.flashcard.factor-out.title",
       "section": "factor-out",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:math.term-transformation.flashcard.factor-out.formula-1.title",
-          "tex": "ab + ac = a(b + c)"
+          "label": "i18n:math.term-transformation.flashcard.factor-out.factor-out-common",
+          "explainBtn": "factor-out-common"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.factor-out.formula-2.title",
-          "tex": "6x^3 + 4x^2 = 2x^2(3x + 2)"
+          "label": "i18n:math.term-transformation.flashcard.factor-out.factor-out-lowest-power",
+          "explainBtn": "factor-out-lowest-power"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.factor-out.formula-3.title",
-          "tex": "-a^2 + 2a = -a(a - 2)"
+          "label": "i18n:math.term-transformation.flashcard.factor-out.factor-out-negative",
+          "explainBtn": "factor-out-negative"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.factor-out.formula-4.title",
-          "tex": "x(a+b) + y(a+b) = (a+b)(x+y)"
+          "label": "i18n:math.term-transformation.flashcard.factor-out.factor-out-bracket",
+          "explainBtn": "factor-out-bracket"
         }
       ]
     },
     {
       "front": "i18n:math.term-transformation.flashcard.expand.title",
       "section": "expand",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:math.term-transformation.flashcard.expand.formula-1.title",
-          "tex": "a(b + c) = ab + ac"
+          "label": "i18n:math.term-transformation.flashcard.expand.expand-distributive",
+          "explainBtn": "expand-distributive"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.expand.formula-2.title",
-          "tex": "(a+b)(c+d) = ac+ad+bc+bd"
+          "label": "i18n:math.term-transformation.flashcard.expand.expand-double-bracket",
+          "explainBtn": "expand-double-bracket"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.expand.formula-3.title",
-          "tex": "(a+b)^2 = a^2+2ab+b^2"
-        },
-        {
-          "label": "i18n:math.term-transformation.flashcard.expand.formula-4.title",
-          "tex": "(a-b)^2 = a^2-2ab+b^2"
-        },
-        {
-          "label": "i18n:math.term-transformation.flashcard.expand.formula-5.title",
-          "tex": "(a+b)(a-b) = a^2-b^2"
+          "label": "i18n:math.term-transformation.flashcard.expand.binomial-formulas",
+          "explainBtn": "binomial-formulas-terms"
         }
       ]
     },
     {
       "front": "i18n:math.term-transformation.flashcard.factorize.title",
       "section": "factorize",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:math.term-transformation.flashcard.factorize.formula-1.title",
-          "tex": "15x^3 - 5x = 5x(3x^2-1)"
+          "label": "i18n:math.term-transformation.flashcard.factorize.factor-out-common",
+          "explainBtn": "factor-out-common"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.factorize.formula-2.title",
-          "tex": "a^2 - b^2 = (a+b)(a-b)"
+          "label": "i18n:math.term-transformation.flashcard.factorize.factorize-difference-squares",
+          "explainBtn": "factorize-difference-squares"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.factorize.formula-3.title",
-          "tex": "a^2+2ab+b^2 = (a+b)^2"
+          "label": "i18n:math.term-transformation.flashcard.factorize.factorize-perfect-square",
+          "explainBtn": "factorize-perfect-square"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.factorize.formula-4.title",
-          "tex": "a^2-2ab+b^2 = (a-b)^2"
-        },
-        {
-          "label": "i18n:math.term-transformation.flashcard.factorize.formula-5.title",
-          "tex": "2x^3-8x = 2x(x+2)(x-2)"
+          "label": "i18n:math.term-transformation.flashcard.factorize.factorize-multiple",
+          "explainBtn": "factorize-multiple"
         }
       ]
     },
     {
       "front": "i18n:math.term-transformation.flashcard.algebraic-fractions.title",
       "section": "algebraic-fractions",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.formula-1.title",
-          "tex": "\\frac{x(x+2)}{x(x-1)} = \\frac{x+2}{x-1}"
+          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.fraction-terms-cancel",
+          "explainBtn": "fraction-terms-cancel"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.formula-2.title",
-          "tex": "\\frac{x^2-4}{x^2-2x} = \\frac{(x+2)(x-2)}{x(x-2)} = \\frac{x+2}{x}"
+          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.fraction-terms-factorize",
+          "explainBtn": "fraction-terms-factorize"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.formula-3.title",
-          "text": "i18n:math.term-transformation.flashcard.algebraic-fractions.formula-3.text"
+          "label": "i18n:math.term-transformation.flashcard.algebraic-fractions.fraction-terms-domain",
+          "explainBtn": "fraction-terms-domain"
         }
       ]
     },
     {
       "front": "i18n:math.term-transformation.flashcard.simplify-roots.title",
       "section": "simplify-roots",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:math.term-transformation.flashcard.simplify-roots.formula-1.title",
-          "tex": "\\sqrt{a \\cdot b} = \\sqrt{a} \\cdot \\sqrt{b}"
+          "label": "i18n:math.term-transformation.flashcard.simplify-roots.simplify-roots-split",
+          "explainBtn": "simplify-roots-split"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.simplify-roots.formula-2.title",
-          "tex": "\\sqrt{48p^{18}} = 4p^9\\sqrt{3}"
+          "label": "i18n:math.term-transformation.flashcard.simplify-roots.simplify-roots-even-power",
+          "explainBtn": "simplify-roots-even-power"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.simplify-roots.formula-3.title",
-          "tex": "\\sqrt{\\frac{a}{b}} = \\frac{\\sqrt{a}}{\\sqrt{b}}"
+          "label": "i18n:math.term-transformation.flashcard.simplify-roots.simplify-roots-quotient",
+          "explainBtn": "simplify-roots-quotient"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.simplify-roots.formula-4.title",
-          "tex": "\\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}"
+          "label": "i18n:math.term-transformation.flashcard.simplify-roots.simplify-roots-rationalise",
+          "explainBtn": "simplify-roots-rationalise"
         }
       ]
     },
     {
       "front": "i18n:math.term-transformation.flashcard.rearrange-formula.title",
       "section": "rearrange-formula",
-      "explainBtn": "rearrange-formula",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.formula-1.title",
-          "tex": "a \\cdot x = b \\;\\Rightarrow\\; x = \\frac{b}{a}"
+          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.rearrange-factor",
+          "explainBtn": "rearrange-factor"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.formula-2.title",
-          "tex": "y = \\frac{a}{x} \\;\\Rightarrow\\; x = \\frac{a}{y}"
+          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.rearrange-denominator",
+          "explainBtn": "rearrange-denominator"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.formula-3.title",
-          "tex": "y = \\frac{a}{x} \\;\\Rightarrow\\; \\frac{1}{y} = \\frac{x}{a}"
+          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.rearrange-reciprocal",
+          "explainBtn": "rearrange-reciprocal"
         },
         {
-          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.formula-4.title",
-          "tex": "p = ax - bx = x(a-b) \\;\\Rightarrow\\; x = \\frac{p}{a-b}"
+          "label": "i18n:math.term-transformation.flashcard.rearrange-formula.rearrange-factor-out",
+          "explainBtn": "rearrange-factor-out"
         }
       ]
     }

@@ -5,6 +5,27 @@ import { categoryClass } from "../../lib/periodic-table/periodic-table.js";
 
 const SHELL_RADII = [0, 22, 40, 58, 76];
 const ROMAN = { 1: "I", 2: "II", 13: "III", 14: "IV", 15: "V", 16: "VI", 17: "VII", 18: "VIII" };
+const MAIN_GROUPS = [1, 2, 13, 14, 15, 16, 17, 18];
+// angles of the outer electrons when they come one by one: first one per side, then the second of each side
+const SLOTS = [-90, 0, 90, 180, -45, 45, 135, 225];
+
+// Lines of a text, for SVG text that has to break (pure, without drawing):
+// wrapWords(text, max): at word boundaries, at most max characters a line; max 0 or a short text: one line.
+// splitAfter(text, signs): two lines after the first of the signs (the sign stays at the end of line 1), otherwise one.
+export function wrapWords(text, max) {
+  if (!max || text.length <= max) return [text];
+  const lines = [];
+  for (const word of text.split(" ")) {
+    const last = lines.length - 1;
+    if (last >= 0 && (lines[last] + " " + word).length <= max) lines[last] += " " + word;
+    else lines.push(word);
+  }
+  return lines;
+}
+export function splitAfter(text, signs) {
+  const at = Math.min(...[...signs].map(sign => text.indexOf(sign)).filter(i => i >= 0));
+  return Number.isFinite(at) ? [text.slice(0, at + 1).trim(), text.slice(at + 1).trim()] : [text];
+}
 
 // prepare of an explanation: the elements and their names in the language of the page
 export async function prepareChemistry(t) {
@@ -180,8 +201,20 @@ export function chemistryTools({ el, txt, tween, wait, polar, ease, elements, el
     return sym + "  (" + elementNames[sym] + ")";
   }
 
+  // SVG text of several lines (from wrapWords, splitAfter or a list), each a tspan below the other;
+  // middle: the block centred on attrs.y, otherwise line 1 on attrs.y
+  function textLines(lines, attrs, { middle = false } = {}) {
+    const node = txt(lines.length === 1 ? lines[0] : "", attrs);
+    if (lines.length > 1) {
+      lines.forEach((line, n) => {
+        el("tspan", { x: attrs.x, dy: n ? "1.2em" : middle ? (-(lines.length - 1) * 0.6) + "em" : 0 }, node).textContent = line;
+      });
+    }
+    return node;
+  }
+
   return {
-    SHELL_RADII, ROMAN, atomLabel,
+    SHELL_RADII, ROMAN, MAIN_GROUPS, SLOTS, atomLabel, textLines,
     makeAtom, popCore, popElectron, drawShell, buildAtom, showAll, markOuter, miniTable, lewis, lewisPos
   };
 }

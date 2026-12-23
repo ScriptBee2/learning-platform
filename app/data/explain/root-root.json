@@ -1,0 +1,27 @@
+{
+  "title": "i18n:math.explanation.root-root.title",
+  "subtitle": "i18n:math.explanation.root-root.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.root-root.scene-1.heading",
+      "text": "i18n:math.explanation.root-root.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-root.scene-2.heading",
+      "text": "i18n:math.explanation.root-root.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-root.scene-3.heading",
+      "text": "i18n:math.explanation.root-root.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-root.scene-4.heading",
+      "text": "i18n:math.explanation.root-root.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-root.scene-5.heading",
+      "text": "i18n:math.explanation.root-root.scene-5.text"
+    }
+  ],
+  "labels": {}
+}

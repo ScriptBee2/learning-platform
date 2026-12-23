@@ -1,6 +1,6 @@
 # Start- und Fachseite
 
-Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md).
+Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [mascot.md](mascot.md).
 Beschreibt: `css/pages.css`.
 **Werte:** `css/values/start-and-subject-pages.css`.
 **Inhalte:** Fächer und Module aus `data/catalog.json`, sichtbar nach `profiles/<id>.json` (Aufbau: [data.md](data.md#katalog) und [data.md](data.md#profile)). Texte unter `start.…`, `hub.…` und den Katalog-Schlüsseln in `i18n/`.
@@ -61,6 +61,7 @@ body.page.page--hub.page--start          Spalte, mittig (Handy: Spalte, oben, Te
 | `.choice--postit` | `--postit-height` | height | 220px | auto |
 | `.choice--postit` | `--postit-fill` | background | Akzent 30 % auf `--paper` | wie PC |
 | `.choice--postit` | `--postit-radius` | border-radius | 2px | wie PC |
+| `.choice--postit` | `--choice-border` | border (kein Rand aus `.choice`) | none | wie PC |
 | `.choice--postit` | `--postit-shadow` | box-shadow | `--shadow-postit` | wie PC |
 | `.choice--postit` | `--postit-lift` | transform bei :hover/:focus-within des Stapels | translate(-4px, -4px) rotate(-2deg) | none |
 | `.choice--postit` | `--strip-height` | height von `.choice__strip`, oben im Rand von `.choice__content` | 18px | wie PC |
@@ -146,7 +147,7 @@ body.page.page--hub.page--welcome        Spalte, mittig
             svg                          Symbol, 62 % der Fläche
           b.sheet__name                  Name
           span.sheet__text               Satz
-      div.sheet__figures                 liegt über: Zeile, gleichmäßig verteilt (`space-evenly`), unten bündig; nicht vorgelesen
+      div.sheet__figures                 liegt über: Zeile, gleich verteilt, unten bündig; nicht vorgelesen
         div  (je Figur, 4×)              Platz in Figurgröße; darin die Figur ([Maskottchen](mascot.md), „Wo welche Figur was tut“)
 ```
 | Klasse | Variable | wirkt auf | PC | Handy |
@@ -237,7 +238,7 @@ Titel, Text und Badge tragen den Rand Karte zur Kartenkante (als `margin`); Band
 | `.hero__title` | `--title-color` | color | `--ink` | wie PC |
 | `.hero__subtitle` | `--subtitle-size` | font-size | `--fs-lg` | wie PC |
 | `.hero__subtitle` | `--subtitle-color` | color | `--text-muted` | wie PC |
-| `.hero__subtitle` | `--subtitle-top` | margin-top (Titel → Satz) | `--sp-2` | wie PC |
+| `.hero__subtitle` | `--subtitle-top` | margin-top (Titel → Satz) (keine Beziehung passt) | `--sp-2` | wie PC |
 | `.choice--card` | `--card-width` | width | 250px | 100% |
 | `.choice--card` | `--card-height` | min-height (Karofläche bleibt unter dem Text frei) | 230px | 96px |
 | `.choice--card` | `--card-radius` | border-radius | 4px | wie PC |
@@ -279,7 +280,7 @@ Badges `.badge` nur im Lehrer-Profil: Klasse des Moduls und bei Entwürfen „En
 | `.page--start` | `--page-start-text` | text-align | start | wie PC |
 | `.hero` | `--hero-text` | text-align | center | wie PC |
 | `.page--subject .hero` | `--hero-text` | | – | left |
-| `.choices` | `--choices-gutter` | gap (Post-its) | `--sp-12` `--sp-18` | `--sp-6` |
+| `.choices` | `--choices-gutter` | gap (Post-its) (keine Beziehung passt) | `--sp-12` `--sp-18` | `--sp-6` |
 | `.choices--cards` | `--choices-gutter` | gap (Karteikarten) | `gap-index-card` | `gap-index-card` |
 | `.choice__content` | `--choice-content-gutter` | gap (Icon → Titel auf dem Post-it) | `gap-below` | `gap-beside` |
 | `.choice--card` | `--choice-card-text` | text-align | center | left |
@@ -292,11 +293,12 @@ Badges `.badge` nur im Lehrer-Profil: Klasse des Moduls und bei Entwürfen „En
 | `.choice__text` | `--choice-text-gap-left` | margin-left | `pad-card` | `gap-line-left` |
 | `.choice__text` | `--choice-text-gap-right` | margin-right | `pad-card` | 0 |
 | `.choice__text` | `--choice-text-gap-bottom` | margin-bottom (als letztes Kind; vor dem Badge 0) | `pad-card` | 0 |
-| `.choice__badges` | `--choice-badges-gap` | gap (Badge → Badge) | `gap-beside` | wie PC |
-| `.choice__badges` | `--choice-badge-gap` | margin-top | `gap-text-text` | wie PC |
-| `.choice__badges` | `--choice-badge-gap-left` | margin-left | `pad-card` | `gap-line-left` |
-| `.choice__badges` | `--choice-badge-gap-right` | margin-right | `pad-card` | 0 |
-| `.choice__badges` | `--choice-badge-gap-bottom` | margin-bottom | `pad-card` | 0 |
+| `.choice__text:has(+ .choice__badges)` | `--choice-text-gap-bottom` | | 0 | wie PC |
+| `.choice__badges` | `--choice-badges-gutter` | gap (Badge → Badge) | `gap-beside` | wie PC |
+| `.choice__badges` | `--choice-badges-gap` | margin-top | `gap-text-text` | wie PC |
+| `.choice__badges` | `--choice-badges-gap-left` | margin-left | `pad-card` | `gap-line-left` |
+| `.choice__badges` | `--choice-badges-gap-right` | margin-right | `pad-card` | 0 |
+| `.choice__badges` | `--choice-badges-gap-bottom` | margin-bottom | `pad-card` | 0 |
 | `.page--subject` | `--page-subject-gutter` | gap (Zeile · Spalte) | 0 | 0 `gap-button` |
 | `.welcome` | `--welcome-gutter` | gap | `gap-welcome-columns` | 0 (am Handy tragen die Einzelabstände) |
 | `.sheet` | `--sheet-gap` | margin-top | 0 | `gap-welcome-columns` |

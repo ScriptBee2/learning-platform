@@ -41,56 +41,64 @@
     {
       "front": "i18n:math.basics.flashcard.power-laws.title",
       "section": "powers",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:math.basics.flashcard.power-laws.formula-1.title",
-          "tex": "a^m \\cdot a^n = a^{m+n}"
+          "label": "i18n:math.basics.flashcard.power-laws.basics",
+          "explainBtn": "power-basics"
         },
         {
-          "label": "i18n:math.basics.flashcard.power-laws.formula-2.title",
-          "tex": "a^m \\div a^n = a^{m-n}"
+          "label": "i18n:math.basics.flashcard.power-laws.product",
+          "explainBtn": "power-product"
         },
         {
-          "label": "i18n:math.basics.flashcard.power-laws.formula-3.title",
-          "tex": "(a^m)^n = a^{m \\cdot n}"
+          "label": "i18n:math.basics.flashcard.power-laws.quotient",
+          "explainBtn": "power-quotient"
         },
         {
-          "label": "i18n:math.basics.flashcard.power-laws.formula-4.title",
-          "tex": "a^n \\cdot b^n = (a \\cdot b)^n"
+          "label": "i18n:math.basics.flashcard.power-laws.power",
+          "explainBtn": "power-power"
         },
         {
-          "label": "i18n:math.basics.flashcard.power-laws.formula-5.title",
-          "tex": "a^0 = 1 \\qquad a^{-n} = \\frac{1}{a^n}"
+          "label": "i18n:math.basics.flashcard.power-laws.negative",
+          "explainBtn": "power-negative"
         },
         {
-          "label": "i18n:math.basics.flashcard.power-laws.formula-6.title",
-          "text": "i18n:math.basics.flashcard.power-laws.formula-6.text"
+          "label": "i18n:math.basics.flashcard.power-laws.zero",
+          "explainBtn": "power-zero"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.power-laws.same-exponent",
+          "explainBtn": "power-same-exponent"
         }
       ]
     },
     {
       "front": "i18n:math.basics.flashcard.roots.title",
       "section": "roots",
-      "items": [
+      "explains": [
         {
-          "label": "i18n:math.basics.flashcard.roots.formula-1.title",
-          "tex": "\\sqrt{9} = 3, \\;\\htmlData{i18n=math.basics.flashcard.roots.formula-1.formula.word-1}{}\\; 3^2 = 9"
+          "label": "i18n:math.basics.flashcard.roots.basics",
+          "explainBtn": "root-basics"
         },
         {
-          "label": "i18n:math.basics.flashcard.roots.formula-2.title",
-          "tex": "\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{a \\cdot b}"
+          "label": "i18n:math.basics.flashcard.roots.multiply",
+          "explainBtn": "root-multiply"
         },
         {
-          "label": "i18n:math.basics.flashcard.roots.formula-3.title",
-          "tex": "\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}"
+          "label": "i18n:math.basics.flashcard.roots.divide",
+          "explainBtn": "root-divide"
         },
         {
-          "label": "i18n:math.basics.flashcard.roots.formula-4.title",
-          "tex": "\\sqrt[n]{a^m} = a^{\\frac{m}{n}}"
+          "label": "i18n:math.basics.flashcard.roots.power",
+          "explainBtn": "root-power"
         },
         {
-          "label": "i18n:math.basics.flashcard.roots.formula-5.title",
-          "tex": "\\sqrt{9 + 16} = 5, \\;\\htmlData{i18n=math.basics.flashcard.roots.formula-5.formula.word-1}{}\\; \\sqrt{9} + \\sqrt{16} = 7"
+          "label": "i18n:math.basics.flashcard.roots.root",
+          "explainBtn": "root-root"
+        },
+        {
+          "label": "i18n:math.basics.flashcard.roots.as-power",
+          "explainBtn": "root-as-power"
         }
       ]
     },

@@ -1,0 +1,27 @@
+{
+  "title": "i18n:math.explanation.rearrange-denominator.title",
+  "subtitle": "i18n:math.explanation.rearrange-denominator.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.rearrange-denominator.scene-1.heading",
+      "text": "i18n:math.explanation.rearrange-denominator.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-denominator.scene-2.heading",
+      "text": "i18n:math.explanation.rearrange-denominator.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-denominator.scene-3.heading",
+      "text": "i18n:math.explanation.rearrange-denominator.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-denominator.scene-4.heading",
+      "text": "i18n:math.explanation.rearrange-denominator.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.rearrange-denominator.scene-5.heading",
+      "text": "i18n:math.explanation.rearrange-denominator.scene-5.text"
+    }
+  ],
+  "labels": {}
+}

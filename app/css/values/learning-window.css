@@ -33,7 +33,7 @@
 .learn-title { --learn-title-display: none; }
 .learn-window__head {
   --learn-window-head-display: flex;
-  --learn-head-inner: var(--pad-title-bar-top) var(--pad-x-corner) 0 var(--pad-title-bar-left);
+  --learn-window-head-inner: var(--pad-title-bar-top) var(--pad-x-corner) 0 var(--pad-title-bar-left);
 }
 .learn-window__content { --content-top: var(--gap-title-content); }
 .exercise .learn-dots { --learn-dots-display: none; }
@@ -138,10 +138,10 @@
     --level-font: var(--accent-text);
     --level-size: var(--fs-sm);
     --level-radius: var(--r-pill);
-    --level-weight: 700;
+    --level-weight: var(--weight-bold);
   }
   .learn-window__head {
-    --learn-head-inner: var(--pad-learn-head-top) var(--pad-learn-head-side) var(--pad-learn-head-bottom);
+    --learn-window-head-inner: var(--pad-learn-head-top) var(--pad-learn-head-side) var(--pad-learn-head-bottom);
   }
   .learn-window__head:not(:has(.learn-dot)) { --learn-window-head-display: none; }
   .learn-window:not(:has(.learn-dot)) .learn-window__content { --content-top: var(--sp-5); }

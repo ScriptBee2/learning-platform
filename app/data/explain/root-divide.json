@@ -1,0 +1,27 @@
+{
+  "title": "i18n:math.explanation.root-divide.title",
+  "subtitle": "i18n:math.explanation.root-divide.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.root-divide.scene-1.heading",
+      "text": "i18n:math.explanation.root-divide.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-divide.scene-2.heading",
+      "text": "i18n:math.explanation.root-divide.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-divide.scene-3.heading",
+      "text": "i18n:math.explanation.root-divide.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-divide.scene-4.heading",
+      "text": "i18n:math.explanation.root-divide.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-divide.scene-5.heading",
+      "text": "i18n:math.explanation.root-divide.scene-5.text"
+    }
+  ],
+  "labels": {}
+}

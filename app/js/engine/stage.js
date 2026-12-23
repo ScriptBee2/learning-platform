@@ -11,7 +11,10 @@ const SVG_NS = "http://www.w3.org/2000/svg";
 const PC_VIEWBOX = viewBoxOf(STAGE_SIZE.pc);   // landscape stage; a phone version brings its own
 // reduced motion (DESIGN.md, „Formen, Schatten, Ebenen, Bewegung“): every movement jumps to its end, the reading pauses stay real time
 const MOTION_REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)");
-const FIELDS = ["accent", "scenes", "phone", "tools", "wide", "prepare"];
+const FIELDS = ["accent", "scenes", "phone", "tools", "wide", "prepare", "zoom"];
+// zoom: how long the finished picture stays large before the stage turns to the rows (design/player.md,
+// „Bild und Rechnung umschalten“); a reading pause, real time also with reduced motion
+const ZOOM_DELAY = 1500;
 
 const easeInOut = t => 0.5 - Math.cos(Math.PI * t) / 2;
 const easeBack = t => { const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
@@ -52,6 +55,49 @@ export async function loadStage(id, ctx, crops = []) {
   return makeStage(id, module.default, ctx, crops);
 }
 
+// Picture and rows of a step with a picture beside its rows (sceneLines in js/explain/katex-lines.js), PC only
+// (design/player.md, „Bild und Rechnung umschalten“): the stage shows the picture large ("picture") or the rows large
+// ("calc"), as data-view on div.expl-stage; the button .expl-zoom in the same cell of the player and a tap on the
+// picture switch. host: div.expl-stage; t: page translator. Listeners on the dialog only (they go with it).
+// A stage outside the player (without the button) still switches by itself and by a tap on the picture.
+function stageZoom(host, t) {
+  const button = host.parentElement?.querySelector(":scope > .expl-zoom") ?? null;
+  let touched = false;   // the child has switched in this step: no switch of its own any more
+  const show = view => {
+    host.dataset.view = view;
+    button?.setAttribute("aria-label", t(view === "picture" ? "explainer.show-calc" : "explainer.show-picture"));
+  };
+  const toggle = () => {
+    if (!host.dataset.view) return;
+    touched = true;
+    show(host.dataset.view === "picture" ? "calc" : "picture");
+  };
+  button?.addEventListener("click", toggle);
+  host.addEventListener("click", event => {
+    if (event.target.closest(".expl-lines__image")) toggle();
+  });
+  return {
+    // a new step (also ↻): on = the explanation has zoom and this is the PC; the step starts with the picture large
+    start(on) {
+      touched = false;
+      host.classList.toggle("expl-stage--zoom", on);
+      this.update();
+    },
+    // only a step with a picture beside its rows can switch; called at the start and at the end of the scene
+    update() {
+      const picture = host.classList.contains("expl-stage--zoom") &&
+        Boolean(host.querySelector(":scope > .expl-lines--beside > .expl-lines__image"));
+      if (button) button.hidden = !picture;
+      if (!picture) delete host.dataset.view;
+      else if (!host.dataset.view) show("picture");
+    },
+    // the drawing is done: after the pause the rows large, unless the child has switched
+    done() {
+      if (!touched && host.dataset.view === "picture") show("calc");
+    },
+  };
+}
+
 // the stage of one explanation; id only names it in warnings
 async function makeStage(id, description, ctx, crops = []) {
   if (!description || !Array.isArray(description.scenes)) throw new Error(`explanation ${id}: no scenes`);
@@ -65,9 +111,17 @@ async function makeStage(id, description, ctx, crops = []) {
   const prepared = prepare ? await prepare(ctx.t) : {};
   const t = labelTranslator(ctx.labels);
   let token = 0;   // a scene stops as soon as the token changes (next scene, close)
+  let zoom = null;   // stageZoom of the dialog, made at the first scene that needs it
 
   function play(svg, index) {
     const myToken = ++token;
+    // the stage box; a step in the layout of the solution stage (sceneLines in js/explain/katex-lines.js) has hidden
+    // the SVG or moved it into its frame as the picture: the SVG goes back, the frame goes
+    const host = svg.closest(".expl-stage") ?? svg.parentElement;
+    host.querySelector(":scope > .expl-lines")?.remove();
+    if (svg.parentElement !== host) host.prepend(svg);
+    svg.removeAttribute("hidden");
+    svg.style.removeProperty("--expl-lines-image-width");
     svg.replaceChildren();
     const onPhone = PHONE.matches && Boolean(phone);
     const crop = crops[index] ?? {};
@@ -76,7 +130,11 @@ async function makeStage(id, description, ctx, crops = []) {
     // measures a scene from its start to its end)
     svg.dataset.scene = String(index);
     delete svg.dataset.sceneDone;
-    svg.parentElement.classList.toggle("expl-stage--tall", onPhone);
+    host.classList.toggle("expl-stage--tall", onPhone);
+    const zooms = Boolean(description.zoom) && !onPhone;
+    if (zooms) zoom ??= stageZoom(host, ctx.t);
+    delete host.dataset.view;   // every step starts with the picture large
+    zoom?.start(zooms);
 
     const el = (tag, attrs = {}, parent = svg) => {
       const node = document.createElementNS(SVG_NS, tag);
@@ -125,12 +183,18 @@ async function makeStage(id, description, ctx, crops = []) {
       return picture;
     };
 
-    const base = { svg, ease: { io: easeInOut, back: easeBack },
+    const base = { svg, stage: host, ease: { io: easeInOut, back: easeBack },
       el, txt, tween, wait, fadeIn, fadeOut, polar, sparkle, cheer, calm, image, t, ...prepared };
     const D = tools ? { ...base, ...tools(base) } : base;
     const scene = (onPhone ? phone.scenes : scenes)[index];
-    Promise.resolve(scene.run(D)).then(() => {
-      if (myToken === token) svg.dataset.sceneDone = "";
+    const running = Promise.resolve(scene.run(D));
+    zoom?.update();   // the scene has laid out its step (sceneLines runs before its first wait)
+    running.then(() => {
+      if (myToken !== token) return;
+      svg.dataset.sceneDone = "";
+      if (!zoom) return;
+      zoom.update();
+      wait(ZOOM_DELAY).then(() => zoom.done());   // never goes on once the player turns the page
     }, error => {
       if (myToken === token) console.warn(`explanation ${id}, scene ${index + 1}:`, error);
     });

@@ -84,7 +84,6 @@ colors:
   draw-amber-200: "#fde68a"
   draw-amber-600: "#d97706"
   draw-amber-700: "#b45309"
-  draw-mark: "#a14a07"
   draw-orange-500: "#f97316"
   draw-red-500: "#ef4444"
   draw-red-600: "#dc2626"
@@ -170,32 +169,60 @@ Dieser Kern gilt immer und wird immer zuerst gelesen. Die Bausteine stehen einze
 |---|---|
 | Knopf, Auswahl, Chip, Tooltip, Dialog | `design/base-components.md` |
 | Start- oder Fachseite, Willkommensseite ohne `id` | `design/start-and-subject-pages.md`, `design/mascot.md` |
-| Themenseite: Kopf, Kapitel, Lochkarten, Seitenleiste, untere Leiste | `design/base-components.md`, `design/topic-page.md` |
-| Lernkarten-Kasten, Karte im Dialog, Text-Modus, Lochkarten-Bilder | `design/base-components.md`, `design/cards.md` |
+| Themenseite: Kopf, Kapitel, Lochkarten, Seitenleiste, untere Leiste | `design/base-components.md`, `design/topic-page.md`, `design/cards.md` |
+| Lernkarten-Kasten, Karte im Dialog, Text-Modus, Lochkarten-Bilder | `design/base-components.md`, `design/steps.md`, `design/cards.md` |
 | Quiz | `design/base-components.md`, `design/learning-window.md`, `design/quiz.md` |
 | Übung und Lösungsweg | `design/base-components.md`, `design/learning-window.md`, `design/steps.md`, `design/exercise.md` |
-| Spiele-Auswahl und Spielrahmen | `design/base-components.md`, `design/games.md` |
-| Probetest | `design/base-components.md`, `design/topic-page.md`, `design/learning-window.md`, `design/player.md`, `design/mock-test.md` |
-| Periodensystem (Tafel, Element-Blatt, Bindungsfilm) | `design/base-components.md`, `design/topic-page.md`, `design/periodic-table.md` |
+| Spiele-Auswahl und Spielrahmen | `design/base-components.md`, `design/topic-page.md`, `design/learning-window.md`, `design/mascot.md`, `design/games.md` |
+| Probetest | `design/base-components.md`, `design/topic-page.md`, `design/learning-window.md`, `design/steps.md`, `design/player.md`, `design/mock-test.md` |
+| Periodensystem (Tafel, Element-Blatt, Bindungsfilm) | `design/base-components.md`, `design/topic-page.md`, `design/player.md`, `design/periodic-table.md` |
 | Erklär-Player | `design/base-components.md`, `design/steps.md`, `design/player.md` |
 | Maskottchen | `design/mascot.md` |
-| Neues Thema | `design/new-topic.md` |
-| Daten: Katalog, Profile, Inhalte, Texte; neues Thema | `design/data.md` |
+| Neues Thema | `design/new-topic.md`, `design/data.md`, `design/formulas.md`, `design/i18n.md` |
+| Daten: Katalog, Profile, Inhalte, Texte | `design/data.md`, `design/i18n.md` |
+| Formeln in Inhalten, Texten oder Bühnen (Mathe, Physik, Chemie) | `design/formulas.md` |
+| Sichtbare Texte schreiben, übersetzen oder verweisen (`i18n/`, `data-i18n`) | `design/i18n.md` |
+| Chemie-Inhalte: Formeln, Ionen, Elemente, Bindungen | `design/chemistry.md`, `design/formulas.md` |
 
 ## Grundsätze
 
 1. **Einpassen statt anhängen.** Neues wird aus vorhandenen Tokens, Abstandsregeln und Bausteinen gebaut. Passt nichts, wird die Regel oder der Baustein für alle erweitert, nicht nur für das neue Teil. Nach jeder Änderung wird aufgeräumt: Was überflüssig oder doppelt wird, kommt raus, auch im Handy-CSS. Fürs Handy wird eine Variable umgestellt, kein Wert nachgeschoben.
-2. **Layout nur aus Flex, Grid, `padding`, `margin` und `gap`.** Jeder Abstand ist ein Wert aus [Abstände nach Beziehung](#abstände). Nicht für Abstände: `line-height`, `min-height`, feste Höhen, `position`, `transform`, negative `margin`, Pseudo-Elemente als Platzhalter. Was aussieht wie ein Teil (Kopfband, Lochstreifen, Nummer, Linie), ist ein eigenes Element im Fluss. `position` nur für die Liste [Lage außerhalb des Flusses](#lage-außerhalb-des-flusses).
+2. **Layout nur aus Flex, Grid, `padding`, `margin` und `gap`.** Jeder Abstand ist ein Wert aus [Abstände nach Beziehung](#abstände) oder, wo keine Beziehung passt, ein eigener Wert des Bausteins mit dem Vermerk „(keine Beziehung passt)“. Nicht für Abstände: `line-height`, `min-height`, feste Höhen, `position`, `transform`, negative `margin`, Pseudo-Elemente als Platzhalter. Was aussieht wie ein Teil (Kopfband, Lochstreifen, Nummer, Linie), ist ein eigenes Element im Fluss. `position` nur für die Liste [Lage außerhalb des Flusses](#lage-außerhalb-des-flusses) und `position: relative` als Bezugsrahmen ([Lage: Bild und Baum](#lage-bild-und-baum)).
 3. **Statisch, ohne Build-Schritt.** GitHub Pages, lokal `npm run serve` (Port 8087). `file://` geht nicht: Inhalte kommen per `fetch()`, Code ist in ES-Modulen. Keine npm-Abhängigkeiten.
-4. **Eine Quelle für jedes Design-Mittel.** Farben und Schatten nur in `css/theme.css`; Tokens (Abstände, Schriftgrößen, Radien, Ebenen) in `css/base.css`. **Alle Werte der Variablen-Tabellen stehen in einer Werte-Datei je Design-Datei** (`css/values/<design-file>.css`, z. B. `design/quiz.md` → `css/values/quiz.css`); die übrigen CSS-Dateien enthalten nur Regeln, die Variablen lesen, und keine Zahl, Länge oder Farbe, die Gestaltung trägt ([Variablen-Tabellen](#variablen-tabellen)). **Ausnahme CSS-Mechanik:** direkt in der Regel stehen `0` (jede Einheit), `100%`, `auto`, `none`, `1fr`, `inherit`, `currentColor`; Flex-Kurzformen aus 0 und 1 und `order` −1/0/1; `50%` als Radius eines Kreises; `grid-area: 1 / 1` zum Stapeln; Zustände (`display: none`, `visibility: hidden`, `opacity` 0/1, `pointer-events`); Barrierefreiheits-Technik (sr-only: `1px`, `inset(50%)`; reduzierte Bewegung `0.01ms`); ±1px als Ausgleich für Rahmen. Probe: Würde man den Wert aus gestalterischen Gründen je anders wählen? Dann gehört er in die Werte-Datei (Längen ≠ 0, Farben, Dauern, Gewichte, Größen, Deckkraft zwischen 0 und 1). Wechselt ein Wert zwischen PC und Handy, ist er immer eine Variable der Werte-Datei (Layout-Wechsel), auch wenn beide Werte neutral sind. Zustände sind Klassen oder Attribute (`[hidden]`), keine Variablen. Kein `!important` (außer `[hidden]` und reduzierter Bewegung), keine ID-Selektoren.
-5. **Eigene Farbwerte** (Hex) außerhalb von `css/theme.css` nur in: Spielen (`lib/games/<id>/`) und den Maskottchen-Modulen (`lib/`), jeweils als Variablen oben in der Datei. Gibt es den Wert als Token, verweist die Variable darauf. Die Farben der Bühnen (`--draw-…`) und der Stoffgruppen (`--c-alkali` …) sind Tokens in `css/theme.css` ([Bühne: Farben, Werte, Regeln](design/player.md#bühne-farben-werte-regeln-cssengineexplainercss)).
+4. **Eine Quelle für jedes Design-Mittel.** Farben und Schatten nur in `css/theme.css`; Tokens (Abstände, Schriftgrößen, Radien, Ebenen) in `css/base.css`. **Alle Werte der Variablen-Tabellen stehen in einer Werte-Datei je Design-Datei** (`css/values/<design-file>.css`, z. B. `design/quiz.md` → `css/values/quiz.css`); die übrigen CSS-Dateien enthalten nur Regeln, die Variablen lesen, und keine Zahl, Länge oder Farbe, die Gestaltung trägt ([Variablen-Tabellen](#variablen-tabellen)).
+
+   **Ausnahmen CSS-Mechanik** (stehen direkt in der Regel):
+   - `0` (jede Einheit), `100%`, `auto`, `none`, `1fr`, `inherit`, `currentColor`
+   - Flex-Kurzformen aus 0 und 1 und `order` −1/0/1
+   - `50%` als Radius eines Kreises
+   - `grid-area: 1 / 1` zum Stapeln
+   - Zustände (`display: none`, `visibility: hidden`, `opacity` 0/1, `pointer-events`)
+   - Barrierefreiheits-Technik (sr-only: `1px`, `inset(50%)`; reduzierte Bewegung `0.01ms`)
+   - ±1px als Ausgleich für Rahmen
+
+   Probe: Würde man den Wert aus gestalterischen Gründen je anders wählen? Dann gehört er in die Werte-Datei (Längen ≠ 0, Farben, Dauern, Gewichte, Größen, Deckkraft zwischen 0 und 1). Wechselt ein Wert zwischen PC und Handy, ist er immer eine Variable der Werte-Datei (Layout-Wechsel), auch wenn beide Werte neutral sind. Zustände sind Klassen oder Attribute (`[hidden]`), keine Variablen. Keine ID-Selektoren. Kein `!important`; Ausnahmen:
+   - `[hidden]`
+   - reduzierte Bewegung
+5. **Eigene Farbwerte** (Hex) außerhalb von `css/theme.css` nur in: Spielen (`lib/games/<id>/`, dazu `color` der Kisten in `games.json`, [data.md](design/data.md#spiele)) und den Maskottchen-Modulen (`lib/`), jeweils als Variablen oben in der Datei. Gibt es den Wert als Token, verweist die Variable darauf. Die Farben der Bühnen (`--draw-…`) und der Stoffgruppen (`--c-alkali` …) sind Tokens in `css/theme.css` ([Bühne: Farben, Werte, Regeln](design/player.md#bühne-farben-werte-regeln-cssengineexplainercss)).
 6. **Gezeichnete Teile sind fertige Bausteine** (Liste: [Fertige Bausteine](#fertige-bausteine)): Sie werden eingebunden, nicht nachgebaut.
-7. **Inhalt getrennt von Logik.** Aufbau, Formeln und Fragen als JSON in `data/content/`, **alle Texte in `i18n/`** ([Texte und Sprachen](#texte-und-sprachen)), Verhalten in `js/`. Was es gibt und wer es sieht: `data/catalog.json` und `profiles/` (siehe [design/data.md](design/data.md#katalog)). Woher ein Baustein seine Inhalte holt, steht in der Zeile **Inhalte** oben in seiner Datei in `design/`. Ausnahmen mit Inhalt im Code: Bühnen des Players (`js/explain/`) und Spiele (`lib/games/<id>/`); Lochkarten-Bilder sind SVG in `assets/images/`.
-8. **Formeln immer mit KaTeX**, in allen Fächern: Rechnungen, Größen und Einheiten in Physik, Summenformeln, Ionen und Reaktionsgleichungen in Chemie, auch einfache wie MgCl₂ ([Formeln](#formeln-katex)). Unicode-Formeln nur in Bildern (SVG) und in der Sprechblase des Maskottchens.
+7. **Inhalt getrennt von Logik.** Aufbau, Formeln und Fragen als JSON in `data/content/`, **alle Texte in `i18n/`** ([Texte und Sprachen](design/i18n.md)), Verhalten in `js/`. Was es gibt und wer es sieht: `data/catalog.json` und `profiles/` (siehe [design/data.md](design/data.md#katalog)). Woher ein Baustein seine Inhalte holt, steht in der Zeile **Inhalte** oben in seiner Datei in `design/`. Lochkarten-Bilder sind SVG in `assets/images/`. Ausnahmen mit Inhalt im Code:
+   - Bühnen des Players (`js/explain/`)
+   - Zeichnungen der Spiele (`lib/games/<id>/`; Wörter und Fragen der Spiele in `games.json`)
+8. **Formeln immer mit KaTeX**, in allen Fächern: Rechnungen, Größen und Einheiten in Physik, Summenformeln, Ionen und Reaktionsgleichungen in Chemie, auch einfache wie MgCl₂ ([Formeln](design/formulas.md)). Ausnahmen, nur dort Unicode-Formeln:
+   - Bilder (SVG)
+   - Sprechblase des Maskottchens
+   - Bindungsfilm (lib, [Periodensystem](design/periodic-table.md#entscheidungen))
 9. **Helles Papier-Design:** Papiergrund mit Heftlinien, darauf Karten, Zettel und Blätter aus Papier und Holz. Ruhige Flächen, eine Akzentfarbe je Baustein (Ausnahmen: [Akzentfarbe](#akzentfarbe)).
 10. **Code auf Englisch, nach Programmier-Standard.** Datei- und Ordnernamen, CSS-Klassen, IDs, CSS-Variablen, JS-Namen, `data-`-Attribute, JSON-Schlüssel, die Schlüssel der Texte in `i18n/` (z. B. `math.basics.punch-card.…`), die IDs von Fächern, Themen und Modulen und Kommentare sind englisch. Deutsch sind nur die Texte selbst (die Werte in `i18n/de.json`) und diese Richtlinien. Schreibweise: US-Englisch (`color`, `factorize`); Namen für Handlungen mit dem Verb vorn wie ein Funktionsname (`add-fractions`, `calculate-speed`), Fachbegriffe als Hauptwort bleiben (`order-of-operations`); Stufen `sec-2`, `os-grade-5`, `os-grade-6`.
 
-**Nicht erlaubt (überall):** Inline-`style` außer `--accent`/`--accent-text` (über `setAccent`), Werten, die JS zur Laufzeit berechnet (Grid-Positionen, Spiel-Positionen, Animationsdauer), und Laufzeit-Variablen der Bühne (`--fs`, `--heat`, `--expl-image-width`) · neue Knopf-Varianten im Seiten-CSS · eigene `@keyframes` für Dialoge.
+**Nicht erlaubt (überall):**
+- neue Knopf-Varianten im Seiten-CSS
+- eigene `@keyframes` für Dialoge
+- Inline-`style`. Ausnahmen:
+  - `--accent`/`--accent-text` (über `setAccent`)
+  - Werte, die JS zur Laufzeit berechnet (Grid-Positionen, Spiel-Positionen, Animationsdauer, `--n`, `--columns`, `--expl-lines-columns`, `--expl-lines-image-width`)
+  - die Schräglage `--tilt` (reihum aus `TILT`)
+  - Laufzeit-Variablen der Bühne (`--fs`, `--heat`, `--expl-image-width`)
 
 ## Dateistruktur
 
@@ -272,7 +299,6 @@ Alle Werte sind CSS-Variablen auf `:root`. **Im Seiten-CSS keine eigenen Hex-Far
 | `--sidebar-edge` | Kante von Seitenleiste, Leiste, Karteikarten und Lernkarten |
 | `--card-rule`, `--card-grid` | Linien der Lernkarten / Linien des Karo-Papiers (`--checks`) |
 | `--rule-card-edge`, `--rule-card-fold-shade` | Rand und Eselsohr der Lochkarte (`--rule-card-fold` gibt es in `theme.css`, es wird nicht benutzt) |
-| `--mark` | Hervorhebung `<b>` im Erklär-Player (#a14a07, eigene Bühnen-Farbe, nur an `.expl-dialog` gesetzt; im Lösungsweg steht `<b>` nur im Satz, dort gilt `.exercise-step-explain b` mit `--accent-text`) |
 | `--neutral` | neutrales Grau: Rand von Kontur-Knöpfen (`.btn`, `.sbs-row`), Basis für graue Mischungen |
 | `--line-control` | 2-px-Rand von Auswahl-Elementen (`.choice`, `.chip`) |
 | `--backdrop`, `--backdrop-soft` | Schleier hinter Dialogen / hinter der Rückfrage |
@@ -321,15 +347,15 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 
 ### Abstände
 
-**Skala (4-px-Raster):** `--sp-1` 4 · `--sp-2` 8 · `--sp-3` 12 · `--sp-4` 16 · `--sp-5` 20 · `--sp-6` 24 · `--sp-8` 32 · `--sp-10` 40 · `--sp-12` 48 · `--sp-16` 64 · `--sp-18` 72 px. Andere Werte gibt es für Abstände nicht (Ausnahmen: `gap-term` 0.3em, wirkt wie ein Leerzeichen; die Willkommensseite, deren Abstände mit der Fensterhöhe wachsen (`clamp`), damit sie ohne Scrollen passt; sonst nur fertige Bausteine, siehe unten).
+**Skala (4-px-Raster):** `--sp-1` 4 · `--sp-2` 8 · `--sp-3` 12 · `--sp-4` 16 · `--sp-5` 20 · `--sp-6` 24 · `--sp-8` 32 · `--sp-10` 40 · `--sp-12` 48 · `--sp-16` 64 · `--sp-18` 72 px. Andere Werte gibt es für Abstände nicht (Ausnahmen: die Willkommensseite mit Blatt und Wunsch-Zettel, deren Abstände mit der Fensterhöhe wachsen (`clamp`), damit sie ohne Scrollen passt, am Handy mit eigenen festen Werten; `gap-bars` 3px, feine Balken der Stufenkarte; sonst nur fertige Bausteine, siehe unten).
 
 **Ausgangslage:** Alle Elemente starten ohne Browser-Ränder: `*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }`, dazu `button, input { font: inherit; color: inherit; }`, `button { cursor: pointer; }`, `a { color: inherit; }`; `body` hat `--fs-md`, `--lh-normal`, `--text` (`css/base.css`). Jede Knopf-Klasse setzt Fläche und Rand selbst; ohne eigene Zeile gilt `text-align: center` (`.sbs-row`, `.choice`, Lochkarte: left), `.bottombar__tab` hat keinen Rand, das × `line-height: 1`. `h1`–`h3` stehen immer mit einer Klasse, die die Größe setzt (`h1.hero__title` `--fs-hero` auch auf der Startseite, wo nur das Logo darin steht; `h3.eyebrow` über `.eyebrow`); Links ohne eigene Klasse sind unterstrichen (Links mit Klasse, z. B. `a.choice`, `a.back`, nie); Listen mit Klasse setzen `list-style: none` in ihrer Klasse (`.card-list` behält die Punkte). Jeder Abstand kommt danach nur aus diesen Tabellen.
 
 **Gemessen wird vom Rand:** von der Innenkante eines Behälters bis zur Außenkante seines Inhalts, zwischen zwei Teilen von Kante zu Kante. Die Zeilenhöhe von Text zählt zum Text, nicht zum Abstand.
 
-**Abstände nach Beziehung.** Jede Beziehung hat genau einen Wert, und **nur diese Tabelle nennt Abstände**. Die Baustein-Dateien in `design/` beschreiben Aufbau und Reihenfolge; welcher Abstand zwischen zwei Teilen gilt, ergibt sich aus der Beziehung hier. Wer etwas Neues baut, sucht die Beziehung und nimmt ihren Wert. Passt keine, kommt eine neue Zeile dazu.
+**Abstände nach Beziehung.** Jede Beziehung hat genau einen Wert. Die Baustein-Dateien in `design/` beschreiben Aufbau und Reihenfolge; welcher Abstand zwischen zwei Teilen gilt, ergibt sich aus der Beziehung hier, und ihre Tabellen nennen dafür den Namen der Zeile (z. B. `gap-text-text`). Wer etwas Neues baut, sucht die Beziehung und nimmt ihren Wert. Gilt eine neue Beziehung für mehrere Bausteine, kommt eine neue Zeile dazu. **Passt keine Beziehung**, darf die Tabelle des Bausteins einen eigenen Wert nennen; Pflicht ist dann der Vermerk „(keine Beziehung passt)“ in der Spalte „wirkt auf“. Ein eigener Abstand ohne diesen Vermerk ist ein Fehler.
 
-**Namen:** Jede Zeile der beiden Tabellen ist eine Variable an `:root` (ausgenommen die, deren Zeile ausdrücklich einen anderen Ort nennt: `pad-title-bar-left` an `.dialog`, `pad-overlay-top` an `.overlay`, damit örtliche Umstellungen dort ankommen), die der Handy-Teil der CSS umstellt. Ihren Namen nennt die Spalte „Variable“ (in der CSS mit zwei Strichen davor); mehrere Namen in einer Zelle gehören zu den Werten in derselben Reihenfolge („senkrecht“ = oben und unten). **Passen zwei Zeilen**, gilt die mit dem größeren Teil: Kasten vor Formel, Formel vor Text, Titel vor Text. Fehlt die Spalte „niedriges Handy“, gilt dort der Handy-Wert, außer die Zelle nennt „(niedrig …)“.
+**Namen:** Jede Zeile der beiden Tabellen ist eine Variable an `:root` (ausgenommen die, deren Zeile ausdrücklich einen anderen Ort nennt: `pad-title-bar-left` an `.dialog`, `pad-overlay-top` an `.overlay`, damit örtliche Umstellungen dort ankommen; ohne Variable nur „Rote Linie → Inhalt“, dort gilt der Rand des Behälters), die der Handy-Teil der CSS umstellt. Ihren Namen nennt die Spalte „Variable“ (in der CSS mit zwei Strichen davor); mehrere Namen in einer Zelle gehören zu den Werten in derselben Reihenfolge („senkrecht“ = oben und unten). **Passen zwei Zeilen**, gilt die mit dem größeren Teil: Kasten vor Formel, Formel vor Text, Titel vor Text. Fehlt die Spalte „niedriges Handy“, gilt dort der Handy-Wert, außer die Zelle nennt „(niedrig …)“.
 
 **Ränder (Inhalt → Rand des Behälters, `padding`)**
 
@@ -342,18 +368,18 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 | **Pille** zur Anzeige (Marke, Badge, Stufen-Pille): oben/unten · seitlich | pad-pill-vertical · pad-pill-side | `--sp-1` · `--sp-3` | gleich | gleich |
 | **Knopf** seitlich (Höhe: Bedienhöhe; auch `.learn-button` (nur Handy) und `.qz-next` am PC als Pille; in einer Textkarte unter 400 px `--sp-3`; Varianten stellen die Variable örtlich um: `.btn--sm` `pad-button: var(--pad-pill-button)`, runde Knöpfe `pad-button: 0`, in der Textkarte unter 400 px `@container (max-width: 400px) { .expl-dialog .expl-nav { pad-button: var(--sp-3) } }`, die Query trifft die Kinder der Textkarte) | pad-button | `--sp-4` | `--sp-4` | `--sp-4` |
 | **Text-Knopf** seitlich (`.head-link`, `.exercise-link`) | pad-text-button | 0 | 0 | 0 |
-| **Erklär-Knopf** (`.sbs-button`): oben/unten · links · rechts | pad-explain-button-vertical · pad-explain-button-left · pad-explain-button-right | `--sp-2` · `--sp-3` · `--sp-4` | gleich | gleich |
+| **Erklär-Knopf** (`.sbs-button`): oben/unten · links · rechts | pad-explain-button-vertical · pad-explain-button-left · pad-explain-button-right | `--sp-3` · `--sp-3` · `--sp-4` | gleich | gleich |
 | **Formel-Block** (`.katex-display`): oben/unten · seitlich | pad-formula-block-vertical · pad-formula-block-side | `--sp-1` · 0 | gleich | gleich |
 | **Erklärzeile** (`.sbs-row`): oben, unten, rechts · links (die Höhe ergibt sich aus dem Punkt 34 px + Rand) | pad-explain-line · pad-explain-line-left | `--sp-2` · `--sp-4` | gleich | gleich |
 | **Runder Knopf** seitlich (×, am Handy `.learn-round` und `.qz-next`; die Lösungsweg-Knöpfe sind `.btn` und stellen nur am Handy `pad-button: 0` örtlich um) | pad-round-button | 0 | 0 | 0 |
 | **Pillen-Knopf** seitlich (Chip, `.btn--sm`; Höhe: Bedienhöhe) | pad-pill-button | `--sp-3` | `--sp-3` | `--sp-3` |
 | **Titelzeile** mit × (Dialog, Lern-Fenster, Erklär-Player): oben · links · rechts · unten | pad-title-bar-top · pad-title-bar-left · (pad-x-corner) · pad-title-bar-bottom | `--sp-3` · Dialog (am `.dialog` abgeleitet: `var(--pad-dialog)`) · × → Ecke · 0 (farbige Titelzeile der Karte im Dialog: unten wie oben, die Fläche endet darunter; Titel → Inhalt zählt ab ihrer Unterkante) | gleich | gleich |
 | **Titelzeile** ohne × (Lern-Fenster am Handy, `.learn-title`): oben · seitlich · unten (zur Linie) | pad-learn-title-top · pad-learn-title-side · pad-learn-title-bottom | – | `--sp-5` · Ansicht · `--sp-2` | `--sp-3` · Ansicht · `--sp-2` |
-| **Kopf des Lern-Fensters am Handy** (Punkte, Beenden): oben · seitlich · unten. Auf dem Startschirm fällt der Kopf weg; dann trägt der Inhalt oben den Rand Ansicht. Am PC ist der Kopf eine Titelzeile mit × | pad-learn-head-top · pad-learn-head-side · pad-learn-head-bottom | – | 0 · Ansicht · 0 | gleich |
+| **Kopf des Lern-Fensters am Handy** (Punkte, Beenden): oben · seitlich · unten. Auf dem Startschirm fällt der Kopf weg; dann trägt der Inhalt oben `--sp-5` (`--content-top`, [Fenster](design/learning-window.md#fenster)). Am PC ist der Kopf eine Titelzeile mit × | pad-learn-head-top · pad-learn-head-side · pad-learn-head-bottom | – | 0 · Ansicht · 0 | gleich |
 | **× → Ecke** (die Titelzeile hat rechts nur diesen Rand) | pad-x-corner | `--sp-3` | `--sp-3` | `--sp-3` |
 | **Seite**: Start- und Fachseite | pad-page-hub | `--sp-8` | `--sp-4` | `--sp-4` |
 | **Seite**: Willkommensseite (oben/unten · seitlich; Variablen `--pad-page-welcome-top`, `-bottom`, `-side`) | pad-page-welcome | clamp(16px, 4vh, 40px) · `--sp-8` | `--sp-6` oben, `--sp-8` unten · `--sp-4` | wie Handy |
-| **Blatt** der Willkommensseite (oben · rechts · unten · links; Variablen `--pad-sheet-top`, `-right`, `-bottom`, `-left` an `.sheet`) | pad-sheet | clamp(28px, 5vh, 44px) · clamp(24px, 3vw, 44px) · 0.95 × Figurgröße · `--sheet-border` + clamp(20px, 2vw, 26px) | 22px · 16px · 0.95 × Figurgröße · 46px | wie Handy |
+| **Blatt** der Willkommensseite (oben · rechts · unten · links; an `.sheet`) | pad-sheet-top · pad-sheet-right · pad-sheet-bottom · pad-sheet-left | clamp(28px, 5vh, 44px) · clamp(24px, 3vw, 44px) · 0.95 × Figurgröße · `--sheet-border` + clamp(20px, 2vw, 26px) | 22px · 16px · 0.95 × Figurgröße · 46px | wie Handy |
 | **Wunsch-Zettel** (oben · seitlich · unten; Variablen `--pad-wish-note-top`, `-side`, `-bottom`) | pad-wish-note | 14px · 20px · 12px | wie PC | wie PC |
 | **Seite**: Themenseite (am Handy trägt nur `.container` den Rand; Handy-Kopf und Leiste gehen über die volle Breite) | pad-page-topic | `--sp-4` | `--sp-4` | `--sp-4` |
 | **Handy-Kopfzeile**: oben/unten · seitlich | pad-handy-head-vertical · pad-handy-head-side | – | `--sp-2` · `--sp-4` | `--sp-1` · `--sp-4` |
@@ -377,7 +403,7 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 | Kärtchen → Kärtchen (Erklär-Player; Kärtchen → Merkkasten als Mindestabstand) | gap-small-card | `--sp-2` | `--sp-2` |
 | Text → Merkkasten (Erklär-Player, ohne Kärtchen; Mindestabstand) | gap-text-note-box | `--sp-5` | `--sp-5` |
 | Text ↔ Formel (auch Term → Frage im Quiz, Formelliste → Liste in der Lernkarte) | gap-text-formula | `--sp-3` | `--sp-3` |
-| Formel → Formel (Beispiele, Rechenzeilen, Gruppe → Gruppe in `.formula-list`) | gap-formula-formula | `--sp-4` | `--sp-4` |
+| Formel → Formel (Beispiele, Rechenzeilen, Gruppe → Gruppe in `.formula-list`) | gap-formula-formula | `--sp-6` | `--sp-6` |
 | Umbruch innerhalb einer Formel-Kette | gap-formula-wrap | `--sp-2` | `--sp-2` |
 | Formel oder Text ↔ Bild, Bild → Bild | gap-image | `--sp-4` | `--sp-4` |
 | Kasten → Kasten, Inhalt → Kasten, Kasten → Inhalt darunter (auch Liste, Formelliste oder Satz → Erklär-Knopf, Inhalt → Linie über den Beispielbildern, Merksatz → Satz, Erinnerung → Satz, Text → Kärtchen im Player) | gap-box | `--sp-4` | `--sp-4` |
@@ -390,12 +416,11 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 | Einrückung von Listen (`.prose` und `.card-list`; in `.prose` nur `ul`/`ol` ohne Klasse; `.formula-list` und `.sbs-rows` nicht, dort gilt auch kein Abstand `li + li` aus `.prose`) | indent-list | `--sp-5` | `--sp-5` |
 | Einrückung von Rechenzeilen (Lösungsweg) | indent-calculation | `--sp-4` | `--sp-4` |
 | Linie unter einem Titel → Titel und Linie → Inhalt darunter (Panel-Titel der Seitenleiste; auch Titel → Linie am Startschirm, dort gilt Linie → Inhalt aber `gap-section`; nicht `.learn-title`, dort gilt `pad-learn-title-bottom`; ohne Linie entfällt der Abstand) | gap-line-title | `--sp-2` | `--sp-2` |
-| Linie über der Navigation: Inhalt → Linie · Linie → Knöpfe (fehlt die Linie, Lösungsweg am Handy, gilt nur Linie → Knöpfe als `padding-top` der Navigation, Inhalt → Linie entfällt) | gap-content-line · gap-line-buttons | mindestens `--sp-6` · `--sp-3` | gleich |
+| Linie über der Navigation: Inhalt → Linie · Linie → Knöpfe (fehlt die Linie, Lösungsweg am Handy, gilt nur Linie → Knöpfe als `padding-top` der Navigation, Inhalt → Linie entfällt) | gap-content-line · gap-line-buttons | `--sp-4` · `--sp-3` | gleich |
 | Linie links → Text (geht links vor dem Rand Kasten; Merksatz, Erinnerung, Tipp, Ergebnis; rote Linie → Titel, Text und Badge der Karteikarte am Handy) | gap-line-left | `--sp-4` | `--sp-4` |
 | Kopfband → rote Linie (nur Blatt; bei der Karteikarte liegen Band und Linie direkt aneinander) | gap-band-line | `--sp-4` | `--sp-4` (niedrig `--sp-3`) |
 | Blatt → Blatt (zweites Blatt im Lösungsweg am Handy) | gap-sheet-sheet | – | 0 |
 | Quiz-Streifen → Kopf des Lern-Fensters (der Kopf trägt darunter seinen Rand oben) | gap-strip-head | 0 | – |
-| Linie über den Beispielbildern → Bilder | gap-line-images | `--sp-3` | `--sp-3` |
 | Rote Linie → Inhalt | – (Rand des Behälters) | Rand des Behälters oben | gleich |
 | Knopf → Knopf, Feld → Feld (auch Hauptknopf → Zeile der Text-Knöpfe in der Übung, Schild → Haus, Schilder → Titel im Handy-Kopf und auf der Fachseite am Handy; in `.expl-nav` als Mindestabstand) | gap-button | `--sp-3` | `--sp-3` |
 | Kleine Zeichen nebeneinander (Punkte; nicht die Balken der Stufenkarte, nicht die Löcher, die sind gleich verteilt) | gap-mark | `--sp-2` | `--sp-2` |
@@ -415,25 +440,25 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 | Kapitel → Kapitel | gap-chapter | `--sp-10` | `--sp-4` |
 | Panel → Panel (Seitenleiste) | gap-panel | `--sp-8` | – |
 | Seitentitel → Inhalt: Start- und Fachseite | gap-page-title-hub | `--sp-10` | `--sp-5` |
-| Seitentitel → Inhalt: Themenseite, getragen als `margin-bottom` von `.topbar` (nicht von `.container`). Am Handy steht der Titel im festen Kopf und dieser Abstand ist 0; Kopf → Hinweis ist dort nur der Rand oben von `.container` (`pad-page-topic`) | gap-page-title-topic | `--sp-6` | 0 |
+| Seitentitel → Inhalt: Themenseite, getragen als `margin-bottom` von `.topic-head` (nicht von `.container`). Am Handy ist dieser Abstand 0; Kopf → Hinweis ist dort nur der Rand oben von `.container` (`pad-page-topic`) | gap-page-title-topic | `--sp-6` | 0 |
 | Seitentitel → Hinweis daneben (Topbar am PC) | gap-page-title-notice | `--sp-6` | – |
 | Bühne ↔ Textkarte (Erklär-Player) | gap-stage-text-card | `--sp-4` | `--sp-4` |
 
 ### Größen
 
-- **Bedienhöhe** `--control-height` (PC 44 px, Handy 52 px, niedriges Handy 52 px): Höhe aller Bedienelemente (Knöpfe, Text-Knöpfe, Chips, ×, Felder der Holzschilder, Durchmesser runder Knöpfe). Karten zum Antippen (`.choice`, Lochkarte) und Leisten-Tabs haben sie als `min-height` (mindestens; nennt die Tabelle mehr, z. B. Lochkarte am PC 108 px, gilt die Tabelle). Ausgenommen: fertige Bausteine (× und „Noch ein Tipp“ der Tipp-Blase behalten die Maße des Moduls) und die Erklärzeile `.sbs-row` (Höhe aus dem Inhalt: Punkt 34 + Rand 2 × 8 + Rahmen 2 × 1 = 52 px).
+- **Bedienhöhe** `--control-height` (PC 44 px, Handy 52 px, niedriges Handy 52 px): Höhe aller Bedienelemente (Knöpfe, Text-Knöpfe, Chips, Felder der Holzschilder, Durchmesser runder Knöpfe). Karten zum Antippen (`.choice`, Lochkarte) und Leisten-Tabs haben sie als `min-height` (mindestens; nennt die Tabelle mehr, z. B. Lochkarte am PC 108 px, gilt die Tabelle). Ausgenommen: das × `.close` (36 px, kleines Zeichen in der Ecke, [Knöpfe](design/base-components.md#knöpfe)), fertige Bausteine (× und „Noch ein Tipp“ der Tipp-Blase behalten die Maße des Moduls) und die Erklärzeile `.sbs-row` (Höhe aus dem Inhalt: Punkt 34 + Rand 2 × 8 + Rahmen 2 × 1 = 52 px).
 - **`min-height` nur so:** wie unter „Lage: Bild und Baum“ (antippbare Fläche, freigehaltener Platz eines Knopfs, `100dvh` für senkrecht mittige Seiten). Nie für Abstände.
 - **Sonst ergibt sich jede Höhe aus Inhalt und `padding`.** Feste Größen stehen in der Tabelle des Bausteins.
 - **`--page-pad`** ist der Rand Seite, getragen als `padding` von `.page` (Start- und Fachseite rundum; Themenseite oben und links, rechts `--space-right`, unten `space-bottom`; `.container` hat am PC kein eigenes `padding`): `:root` `var(--pad-page-topic)`, `.page--hub` `var(--pad-page-hub)`; auf der Themenseite liest die Regel statt dessen `--page-border` (Handy 0, dort trägt `.container` den Rand); `--page-pad` selbst wird nicht umgestellt.
-- **Nur zum Rechnen:** `--topic-head-h` (Höhe des Handy-Kopfs) und `--bottombar-h` (Höhe der unteren Leiste mit Safe-Area) setzt JS nach dem Messen (Startwert `0px` an `:root`). Sie dienen für `top`, `scroll-margin` und Platz unten, nie als `height`.
+- **Nur zum Rechnen:** `--topic-head-h` (Höhe des Handy-Kopfs), `--bottombar-h` (Höhe der unteren Leiste mit Safe-Area) und `--bond-bar-h` (Höhe der Bindungsleiste, [Periodensystem](design/periodic-table.md#bindungsleiste-seite)) setzt JS nach dem Messen (Startwert `0px` an `:root`). Sie dienen für `top`, `scroll-margin` und Platz unten, nie als `height`.
 
 ### Fertige Bausteine
 
-Holzschilder, Maskottchen mit Sprechblase, Lochkarten-Bilder, der Lernkarten-Kasten und die Strich-Icons der Panels, Leisten-Tabs und Fächer (`ICONS` in `js/core/icons.js`; Schlüssel englisch: `cards`, `pencil`, `quiz`, `dice`, `punch-card`, `bond`, `table`, Katalog) sind gezeichnet und fertig. Sie werden eingebunden, nicht nachgebaut. Ihre eigenen Maße gelten nur in ihnen.
+Holzschilder, Maskottchen mit Sprechblase, Lochkarten-Bilder, der Lernkarten-Kasten und die Strich-Icons der Panels, Leisten-Tabs und Fächer (`ICONS` in `js/core/icons.js`; Schlüssel englisch: `cards`, `pencil`, `quiz`, `dice`, `punch-card`, `bond`, `table`, Katalog) sind gezeichnet und fertig. Sie werden eingebunden, nicht nachgebaut. Ihre eigenen Maße gelten nur in ihnen. Ebenso die lib `lib/periodic-table/` (Tafel, Element-Blatt, Bindungsfilm): eigene Werte außerhalb der Skalen, Akzent-Stufen, Ebenen, Bedienhöhe, Fokusring und Unicode-Formeln im Film ([Periodensystem](design/periodic-table.md#entscheidungen)).
 
 ### Lage: Bild und Baum
 
-Die Baustein-Dateien in `design/` zeigen jeden Baustein als **Bild** (was wo steht), als **Baum** (wie es gebaut ist) und als **Variablen-Tabelle** (wie es aussieht, [Variablen-Tabellen](#variablen-tabellen)). Abstände stehen nur in „Abstände nach Beziehung“ oben.
+Die Baustein-Dateien in `design/` zeigen jeden Baustein als **Bild** (was wo steht), als **Baum** (wie es gebaut ist) und als **Variablen-Tabelle** (wie es aussieht, [Variablen-Tabellen](#variablen-tabellen)). Abstände kommen aus „Abstände nach Beziehung“ oben; eigene Werte nur mit dem Vermerk „(keine Beziehung passt)“.
 
 - Reihenfolge im Baum = Reihenfolge im HTML = Reihenfolge auf dem Bildschirm. Ausnahme: In einem Raster mit Bereichen bestimmt der Bereich die Lage (Karteikarte am PC: Titel im HTML nach dem Icon, auf dem Bildschirm im Kopfband darüber).
 - Jedes sichtbare Teil ist ein Element im Baum, auch Streifen, Löcher und Ecken. Nichts wird gemalt (kein `::before`/`::after`, kein Verlauf als Teil). Erlaubt bleiben: Linien an der Kante eines Behälters als `border`, Muster als Hintergrund (`--checks-cross`, `--checks-long`, Heftlinien der Seite), Aufzählungszeichen von Listen (`list-style`) und ein Verlauf als Fläche eines Elements, wenn die Tabelle ihn nennt (Eselsohr).
@@ -442,7 +467,7 @@ Die Baustein-Dateien in `design/` zeigen jeden Baustein als **Bild** (was wo ste
 - Ein Behälter, dessen Kinder den Rand selbst tragen (Dialog: Titelzeile und Inhalt), hat kein `padding`.
 - `min-height` nur als Mindesthöhe antippbarer Flächen (`--control-height` oder eine Mindesthöhe aus der Tabelle), für den freigehaltenen Platz eines Knopfs, der erst später erscheint, und als `100dvh` für Seiten, die senkrecht mittig stehen. Nie für Abstände.
 - Ein Behälter, in dem etwas „liegt über“, hat `position: relative` (Bezugsrahmen).
-- Werte in den Variablen-Tabellen sind nie Abstände zwischen Teilen. Erlaubt sind dort nur Lage-Maße von „liegt über“-Teilen, Höhen, Breiten, die Safe-Area und **abgeleitete Maße**: ein Rand aus der Abstandstabelle plus die Größe eines Teils (`--space-right`, `--tip-top`/`--tip-bottom`; `--window-top` ist ein Lage-Maß des oben verankerten Fensters). Ihr Abstandsanteil nennt die Beziehung, nie eine eigene Zahl. Höhen, Breiten und Lage-Maße dürfen eigene Zahlen haben (800px, 7vh, 2 × `--sp-16` Luft um die Karte).
+- Abstände zwischen Teilen nennen in den Variablen-Tabellen die Beziehung (Name der Zeile der Abstandstabelle); eine eigene Zahl nur mit dem Vermerk „(keine Beziehung passt)“. Außerdem erlaubt sind dort Lage-Maße von „liegt über“-Teilen, Höhen, Breiten, die Safe-Area und **abgeleitete Maße**: ein Rand aus der Abstandstabelle plus die Größe eines Teils (`--space-right`, `--tip-top`/`--tip-bottom`; `--window-top` ist ein Lage-Maß des oben verankerten Fensters). Ihr Abstandsanteil nennt die Beziehung, nie eine eigene Zahl. Höhen, Breiten und Lage-Maße dürfen eigene Zahlen haben (800px, 7vh, 2 × `--sp-16` Luft um die Karte).
 - Wörter in den Bäumen kommen nur aus dieser Tabelle. Ein Teil, das nur auf einem Gerät da ist, heißt „nur PC“ oder „nur Handy“ (`display: none` auf dem anderen).
 
 | Lage-Wort | CSS | steht an |
@@ -457,6 +482,9 @@ Die Baustein-Dateien in `design/` zeigen jeden Baustein als **Bild** (was wo ste
 | verteilt | `justify-content: space-between` | Behälter |
 | gleich verteilt | `justify-content: space-evenly` | Behälter |
 | unten bündig | `align-items: flex-end` | Behälter |
+| senkrecht mittig (am Behälter) | in einer Zeile und im Raster `align-items: center` (gilt für alle Kinder); in einer Spalte `justify-content: center`. Steht das Wort neben „Zeile“, „Raster“ oder „Spalte“ desselben Teils, gilt diese Zeile, sonst die des Elements unten | Behälter |
+| links, rechts (an einer Spalte) | `align-items: flex-start` bzw. `flex-end`: die Kinder sind so breit wie ihr Inhalt und stehen links bzw. rechts | Behälter |
+| schneidet ab | `overflow: hidden` (was übersteht, ist nicht zu sehen; kein Scrollen) | Behälter |
 | füllt den Rest | `flex: 1 1 0; min-height: 0` (Spalte: Höhe, Zeile: Breite), wenn der Behälter eine feste Höhe hat; in einer Zeile immer `flex: 1 1 0; min-width: 0` (die Breite ist dort immer fest). Hat eine Spalte keine feste Höhe (nur Inhalt, `min-height`, `height: auto` oder eine Rasterzelle ohne feste Zeile), `flex: 1 1 auto`: das Element wächst mit seinem Inhalt und füllt nur den freien Platz | Element |
 | senkrecht mittig | `align-self: center` (in einer Zeile und im Raster) | Element |
 | steht mittig | `margin-inline: auto` (in einer Spalte; hat das Element eine Höchstbreite, dazu `width: 100%`) bzw. `justify-self: center` (im Raster) | Element |
@@ -466,6 +494,8 @@ Die Baustein-Dateien in `design/` zeigen jeden Baustein als **Bild** (was wo ste
 | unten angeschlagen | `margin-top: auto`. Gilt zusätzlich ein Mindestabstand („mindestens `--sp-6`“), trägt ihn das Element selbst als `padding-top`, wenn es keine Fläche, Linie oder `min-height` hat (z. B. `.exercise-actions`: das Teil davor wechselt je nach Zustand); sonst trägt ihn das Teil davor als `margin-bottom` | Element |
 | Text mittig | `text-align: center` | Element |
 | Text links | `text-align: left` (überschreibt ein geerbtes „Text mittig“) | Element |
+| Text rechts | `text-align: right` | Element |
+| füllt die Breite | `align-self: stretch` (in einer Spalte, deren Kinder sonst nur so breit sind wie ihr Inhalt, z. B. „links“) | Element |
 | eingerückt (…) | `padding-left` mit dem Wert der genannten Zeile der Abstandstabelle | Element |
 | füllt die Zelle | `align-self: stretch; justify-self: stretch` (im Raster) | Element |
 | füllt den Rest und schrumpft | `flex: 1 1 0; min-height: 0`, auch in einem Behälter, der „scrollt“ | Element |
@@ -477,12 +507,13 @@ Die Baustein-Dateien in `design/` zeigen jeden Baustein als **Bild** (was wo ste
 | fällt weg (…) | `display: none` unter der Bedingung in der Klammer | Element |
 | Bereich x | `grid-area: x` im Raster des Behälters | Element |
 | Block | `display: block` (Bilder: keine Lücke unter der Grundlinie); gilt ohne Nennung für jedes Icon-`svg` und jedes `img` | Element |
+| gedreht | `rotate` (siehe unten) | Element |
 
-Kein Lage-Wort heißt: normal im Fluss, volle Breite in einer Spalte. **Rangfolge**, wenn zwei Wörter dieselbe Eigenschaft setzen: das speziellere gewinnt (Grundlinie, unten bündig, gleich verteilt); „mittig“ setzt dann nur noch die andere Achse. Das Lage-Wort „gedreht“ (schief liegende Zettel und Karten) heißt die eigene Eigenschaft `rotate`, damit es sich nicht mit dem Heben bei Hover überschreibt; Drehen als Zustand (Pfeil, Griff) und Vergrößern bleiben in `transform`. Wörter, die sagen, was ein Teil ist (Knopf, rund, gedreht, Bezugsrahmen, Block im Fluss), beschreiben nur. Was hinter „←“, nach einem Doppelpunkt oder in Anführungszeichen steht, beschreibt nur den Inhalt (Text, Figur, Klebestreifen) und ist kein Lage-Wort.
+Kein Lage-Wort heißt: normal im Fluss, volle Breite in einer Spalte. **Rangfolge**, wenn zwei Wörter dieselbe Eigenschaft setzen: das speziellere gewinnt (Grundlinie, unten bündig, gleich verteilt); „mittig“ setzt dann nur noch die andere Achse. Das Lage-Wort „gedreht“ (schief liegende Zettel und Karten) heißt die eigene Eigenschaft `rotate`, damit es sich nicht mit dem Heben bei Hover überschreibt; Drehen als Zustand (Pfeil, Griff) und Vergrößern bleiben in `transform`. Wörter, die sagen, was ein Teil ist (Knopf, rund, Bezugsrahmen, Block im Fluss), beschreiben nur. Was hinter „←“, nach einem Doppelpunkt oder in Anführungszeichen steht, beschreibt nur den Inhalt (Text, Figur, Klebestreifen) und ist kein Lage-Wort.
 
 ### Lage außerhalb des Flusses
 
-Ebenen (`z-index`) stehen hier und unter „Ebenen“ als Token; die Regel schreibt das Token direkt (`z-index: var(--z-bottombar)`), ohne eigene Tabellenzeile.
+Ebenen (`z-index`) stehen hier und unter „Ebenen“ als Token; die Regel schreibt das Token direkt (`z-index: var(--z-bottombar)`), ohne eigene Tabellenzeile; nennt eine Tabelle eine Zeile `--…-layer` (`.overlay`, `.tip__bubble`, `.mock-test__picker-list`), liest die Regel diese Variable.
 
 | Teil | Lage |
 |---|---|
@@ -505,7 +536,7 @@ Dazu ohne Platzbedarf: Hover-Anheben, Schräglage und das Hinausfahren der Seite
 
 Rückfall: Segoe UI, Systemschrift. Stärken (Grundregel; nennt eine Tabelle ein Gewicht, gilt die Tabelle): 400 Text · 600 Kontur-Knöpfe, Auswahl, Quizfrage · 700 Hauptknöpfe, Text-Knöpfe, Eyebrows (Pillen `.marker`/`.badge` und `.formula-list__label` der Lernkarte: 600, die Stufen-Pille `.learn-title__level` 700, siehe Tabellen; Beschreibungen in einer Auswahl wie `.level-card__desc`: 400) · 800 Überschriften (`h1`–`h3`), Dialog- und Kartentitel. Eine Klasse geht vor dem Element: `h3.eyebrow` hat 700.
 
-**Handschrift Kalam** (OFL, lokal in `css/base.css` per `@font-face` aus `assets/fonts/kalam/`: `kalam-400-latin.woff2`, `kalam-400-latin-ext.woff2`, `kalam-700-latin.woff2`, `kalam-700-latin-ext.woff2`, je mit `unicode-range` (Latin: `U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD`; Latin-Erweitert: `U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF`); `font-display: swap`; nie von Google Fonts; kein Token, die Regeln schreiben `'Kalam', cursive` direkt), immer **700**: Holzschilder, Titel der Fachseite, Titel der Post-its und Karteikarten, Kapitel-Streifen auf dem Handy, Lernkarten-Kasten (Etikett, „Karte öffnen →“). Sonst nirgends: nicht in Fenstern, Dialogen, Knöpfen mit Rahmen oder Texten. Die Startseite hat statt eines Titels das Logo.
+**Handschrift Kalam** (OFL, lokal in `css/base.css` per `@font-face` aus `assets/fonts/kalam/`: `kalam-400-latin.woff2`, `kalam-400-latin-ext.woff2`, `kalam-700-latin.woff2`, `kalam-700-latin-ext.woff2`, je mit `unicode-range` (Latin: `U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD`; Latin-Erweitert: `U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF`); `font-display: swap`; nie von Google Fonts; Token `--font-hand`), immer **700**: Holzschilder, Titel der Fachseite, Titel der Post-its und Karteikarten, Kapitel-Streifen auf dem Handy, Lernkarten-Kasten (Etikett, „Karte öffnen →“), Willkommensseite (Satz, Blatt-Titel, Namen). Sonst nirgends: nicht in Fenstern, Dialogen, Knöpfen mit Rahmen oder Texten. Die Startseite hat statt eines Titels das Logo.
 
 **Tokens für Schrift und Fokus** (`:root` in `css/base.css`; die Tabellen verweisen nur auf diese Namen):
 
@@ -519,7 +550,7 @@ Rückfall: Segoe UI, Systemschrift. Stärken (Grundregel; nennt eine Tabelle ein
 | `--focus-ring` | 3px solid `--cyan` | `outline` bei `:focus-visible` (alle Elemente) |
 | `--focus-offset` | 2px | `outline-offset` bei `:focus-visible` |
 
-Formeln setzt KaTeX in seiner eigenen Schrift, Größen siehe [Formeln](#formeln-katex), „Größen“.
+Formeln setzt KaTeX in seiner eigenen Schrift, Größen siehe [Größen (KaTeX)](design/formulas.md#größen-katex).
 
 | Token | Größe | Verwendung |
 |---|---|---|
@@ -532,14 +563,23 @@ Formeln setzt KaTeX in seiner eigenen Schrift, Größen siehe [Formeln](#formeln
 | `--fs-3xl` | 24–32 px | Seitentitel |
 | `--fs-hero` | 32–56 px | Titel der Fachseite |
 
-Schriftgrößen immer aus dieser Skala. Ausnahmen: Werte, die eine Tabelle ausdrücklich nennt (z. B. Ergebnis-Kasten der Übung am Handy 1.3rem, Kapitel-Titel am Handy), Größe relativ zum Text drumherum (`em`, z. B. KaTeX), große Zeichen (✓, ×), Zeichnungen (SVG).
+Schriftgrößen immer aus dieser Skala. Ausnahmen:
+- Werte, die eine Tabelle ausdrücklich nennt (z. B. Ergebnis-Kasten der Übung am Handy 1.3rem, Kapitel-Titel am Handy)
+- Größe relativ zum Text drumherum (`em`, z. B. KaTeX)
+- große Zeichen (✓, ×)
+- Zeichnungen (SVG)
 
-Zeilenhöhe (eigene Werte nur, wo eine Tabelle sie nennt: Tooltip-Blase 1.45, Handschrift-Titel 1.1 (`.hero__title`; Zettel-Titel 1.15), Text der Zettel 1.4 (Karteikarte am Handy 1.35), Quizfrage 1.4 (Handy 1.35), `line-height: 1` an × und Nummern-Kreisen; ohne Tabellenzeile steht sie direkt in der Regel: `--lh-tight` an `.btn` (mit allen Varianten), `.bigcard__title` und `h1`–`h3`, sonst nur, wo eine Tabelle es nennt; `.choice`, `.chip`, `.bottombar__tab`, Lochkarte und `.sbs-row` erben `--lh-normal`): `--lh-tight` (1.2) Knöpfe und Titel, `--lh-normal` (1.5) Oberfläche, `--lh-relaxed` (1.65) Erklärtexte, Merksätze und Sätze im Lösungsweg. Zeilenhöhe ist nie ein Mittel für Abstand.
+**Zeilenhöhe:** `--lh-tight` (1.2) Knöpfe und Titel, `--lh-normal` (1.5) Oberfläche, `--lh-relaxed` (1.65) Erklärtexte, Merksätze und Sätze im Lösungsweg. Zeilenhöhe ist nie ein Mittel für Abstand. Ohne Tabellenzeile steht sie direkt in der Regel: `--lh-tight` an `.btn` (mit allen Varianten), `.bigcard__title` und `h1`–`h3`, sonst nur, wo eine Tabelle es nennt; `.choice`, `.chip`, `.bottombar__tab`, Lochkarte und `.sbs-row` erben `--lh-normal`. Eigene Werte nur, wo eine Tabelle sie nennt:
+- Tooltip-Blase 1.45
+- Handschrift-Titel 1.1 (`.hero__title`; Zettel-Titel 1.15)
+- Text der Zettel 1.4 (Karteikarte am Handy 1.35)
+- Quizfrage 1.4 (Handy 1.35)
+- `line-height: 1` an × und Nummern-Kreisen
 
 ### Maße, Grenzen, Handy
 
-- Feste Maße, die mehrfach vorkommen oder auf dem Handy anders sein müssen, stehen als Variable: global in `base.css` (`--content-max` 1100 px, `--text-measure` 460 px (Zeilenlänge der Texte in Spielen), `--sidebar-w` 260 px, `--page-pad` = Seitenrand, `--topic-head-h` = Höhe der Handy-Kopfzeile, `--bottombar-h` = Höhe der unteren Leiste mit Safe-Area), sonst oben im Baustein (`--window-width`, `--game-height` …). Fürs Handy wird die Variable umgestellt, nicht die Regel wiederholt. Abgeleitete Maße mit `calc()` aus der Variable.
-- **Grenzen der Seite:** Handy bis 600 px (`max-width: 600px`, in JS `PHONE` aus `js/core/phone.js`); niedrige Handys `(max-width: 600px) and (max-height: 760px)` – dort nur Abstände und Größen enger, Aufbau gleich; Seitenleiste startet zugeklappt unter 900 px; 601–1180 px nur für das Raster der Startseite. Nur-PC-Regeln stehen in `@media not (max-width: 600px)`.
+- Feste Maße, die mehrfach vorkommen oder auf dem Handy anders sein müssen, stehen als Variable: global in `base.css` (`--content-max` 1100 px, `--text-measure` 460 px (Zeilenlänge der Texte in Spielen), `--sidebar-w` 260 px, `--page-pad` = Seitenrand, `--topic-head-h` = Höhe der Handy-Kopfzeile, `--bottombar-h` = Höhe der unteren Leiste mit Safe-Area, `--bond-bar-h` = Höhe der Bindungsleiste), sonst oben im Baustein (`--window-width`, `--game-height` …). Fürs Handy wird die Variable umgestellt, nicht die Regel wiederholt. Abgeleitete Maße mit `calc()` aus der Variable.
+- **Grenzen der Seite:** Handy bis 600 px (`max-width: 600px`, in JS `PHONE` aus `js/core/phone.js`); niedrige Handys `(max-width: 600px) and (max-height: 760px)` – dort nur Abstände und Größen enger, Aufbau gleich; Seitenleiste startet zugeklappt bis 900 px (`max-width: 900px`, in JS `NARROW` aus `js/core/phone.js`); 601–900 px dazu für Willkommensseite, Kopf der Themenseite und Tafel; 601–1180 px nur für das Raster der Startseite. Nur-PC-Regeln stehen in `@media not (max-width: 600px)`.
 - Eigene Grenzen haben nur der Erklär-Player ([Player](design/player.md)) und die Maskottchen-Module. Keine weiteren erfinden.
 - Geprüft wird bei 1366 × 768, 1280 × 900, 390 × 844, 375 × 667 und 360 × 640.
 
@@ -606,7 +646,7 @@ Alles, was ein Baustein zeigt, steht als **Variable an seiner Klasse**. Die Rege
 - **Regel-Dateien** (`base.css`, `pages.css`, `learning-window.css`, `css/engine/…`): nur Regeln, die Variablen lesen (`background: var(--btn-fill)`), dazu Layout-Wörter (`display: flex`, `position: absolute`). Keine Zahl, keine Länge, keine Farbe; Abstände nur als Variable aus der [Abstandstabelle](#abstände).
 - **In der CSS steht nur, was die Tabellen sagen.** Was keine Tabelle und keine Regel dieser Richtlinien nennt, gibt es in der CSS nicht. Fehlt ein Wert, wird zuerst die Tabelle ergänzt, dann die Werte-Datei.
 
-**Layout-Wechsel** (was ein Baum mit „PC: … · Handy: …“, „nur PC“ oder „nur Handy“ beschreibt, und jede Eigenschaft, die eine Variante, ein Zustand oder das Handy umstellt, ohne dass eine Tabelle sie nennt) haben keine eigene Tabellenzeile. Ihre Variablen heißen fest nach diesem Schema, der Ruhewert ist der PC-Teil des Baums, das Handy stellt nur die Variable um: `<block>-display` (display; „nur PC“/„nur Handy“: none), `<block>-direction` (flex-direction), `<block>-align` (align-items), `<block>-justify` (justify-content), `<block>-columns` und `<block>-areas` (grid-template-columns, grid-template-areas), `<block>-area` (grid-area), `<block>-rows` (grid-template-rows), `<block>-content-position` (align-content), `<block>-content-align` (justify-items), `<block>-self-horizontal` und `<block>-self-vertical` (justify-self, align-self), `<block>-position` (position), `<block>-flex` (flex), `<block>-cursor` (cursor), `<block>-text` (text-align), `<block>-visibility` (visibility), `<block>-overflow` (overflow), `<block>-outer` (margin-left: auto für „rechts außen“), `<block>-inner`, `<block>-inner-top` … (padding, auch „trägt den Rand“ nur auf einem Gerät oder „Rand 0“ einer Variante), `<block>-gap` (margin-top, wenn sich je Gerät die Beziehung zum Teil davor ändert, weil eins wegfällt), `<block>-gap-left`, `-gap-right`, `-gap-bottom` (margin-left, -right, -bottom), `<block>-wrap` (flex-wrap), `<block>-gutter` (gap, wenn die Kinder je Gerät eine andere Beziehung haben, z. B. untereinander am PC, nebeneinander am Handy), `<block>-width` (width). Namen, die eine Tabelle schon vergibt (z. B. `--sidebar-position` für transform), behalten ihre Bedeutung aus der Tabelle. `<block>` ist der Klassenname ohne Punkt (trägt ein Element mehrere, die, die nur dieses Teil benennt, nicht der allgemeine Baustein: `body.page.page--hub.page--start` → `page-start`, `page--topic` statt `page--with-sidebar`/`page--scroll`, `div.paper.exercise-stage` → `exercise-stage`, `button.qz-next.learn-round` → `qz-next`, `button.learn-quit.head-link` → `learn-quit`; ein Element ohne Klasse: Block des Eltern-Elements plus Tag, z. B. `expl-steps-section`), mit `__` und `--` als ein Bindestrich (`.choice__content` → `choice-content-direction`). Ebenso Lage-Maße von „liegt über“-Teilen: `<block>-top`, `-bottom`, `-left`, `-right`. Die Regel gilt ohne Ausnahme: kein Kurzname (also nicht nur „band“ oder „dots“), sondern immer der Block aus dem Klassennamen.
+**Layout-Wechsel** (was ein Baum mit „PC: … · Handy: …“, „nur PC“ oder „nur Handy“ beschreibt, und jede Eigenschaft, die eine Variante, ein Zustand oder das Handy umstellt, ohne dass eine Tabelle sie nennt) haben keine eigene Tabellenzeile. Ihre Variablen heißen fest nach diesem Schema, der Ruhewert ist der PC-Teil des Baums, das Handy stellt nur die Variable um: `<block>-display` (display; „nur PC“/„nur Handy“: none), `<block>-direction` (flex-direction), `<block>-align` (align-items), `<block>-justify` (justify-content), `<block>-columns` und `<block>-areas` (grid-template-columns, grid-template-areas), `<block>-area` (grid-area), `<block>-rows` (grid-template-rows), `<block>-content-position` (align-content), `<block>-content-align` (justify-items), `<block>-self-horizontal` und `<block>-self-vertical` (justify-self, align-self), `<block>-position` (position), `<block>-flex` (flex), `<block>-cursor` (cursor), `<block>-text` (text-align), `<block>-visibility` (visibility), `<block>-overflow` (overflow), `<block>-outer` (margin-left: auto für „rechts außen“), `<block>-inner`, `<block>-inner-top` … (padding, auch „trägt den Rand“ nur auf einem Gerät oder „Rand 0“ einer Variante), `<block>-gap` (margin-top, wenn sich je Gerät die Beziehung zum Teil davor ändert, weil eins wegfällt), `<block>-gap-left`, `-gap-right`, `-gap-bottom` (margin-left, -right, -bottom), `<block>-wrap` (flex-wrap), `<block>-gutter` (gap, wenn die Kinder je Gerät eine andere Beziehung haben, z. B. untereinander am PC, nebeneinander am Handy), `<block>-width` (width). Namen, die eine Tabelle schon vergibt (z. B. `--sidebar-position` für transform), behalten ihre Bedeutung aus der Tabelle. `<block>` ist der Klassenname ohne Punkt (trägt ein Element mehrere, die, die nur dieses Teil benennt, nicht der allgemeine Baustein: `body.page.page--hub.page--start` → `page-start`, `page--topic` statt `page--with-sidebar`/`page--scroll`, `div.paper.exercise-stage` → `exercise-stage`, `button.qz-next.learn-round` → `qz-next`, `button.learn-quit.head-link` → `learn-quit`; ein Element ohne Klasse: Block des Eltern-Elements plus Tag, z. B. `expl-steps-section`), mit `__` und `--` als ein Bindestrich (`.choice__content` → `choice-content-direction`). Ebenso Lage-Maße von „liegt über“-Teilen: `<block>-top`, `-bottom`, `-left`, `-right`. Für diese Layout-Wechsel gilt die Regel ohne Ausnahme: kein Kurzname (also nicht nur „band“ oder „dots“), sondern immer der Block aus dem Klassennamen.
 
 Beispiel:
 
@@ -631,11 +671,11 @@ Beispiel:
 | wirkt auf | die CSS-Eigenschaft, die sie liest |
 | PC, Handy | gültige CSS-Werte, oder ein Verweis in Worten („wie `.x`“, „aus JS“, „– (Handy: `.learn-round`)“, eine Rechnung in Worten, „Farbe N %“ = `color-mix(in srgb, Farbe N%, transparent)`). „–“: gilt dort nicht (die Regel steht nur im Teil des anderen Geräts; lebt der Baustein auf beiden, gilt dort der Ruhewert). „wie PC“: Handy überschreibt nicht. Eine Variable, die nur ein Zustand setzt, hat in Ruhe den Wert ohne Wirkung (`none`, `0px`; Ebene `--z-overlay`) |
 
-„Akzent 30 %“ und „Akzent-Rand“ sind die Stufen aus [Akzentfarbe](#akzentfarbe) und stehen für den `color-mix()`-Ausdruck von dort. Abstände stehen nie in diesen Tabellen.
+„Akzent 30 %“ und „Akzent-Rand“ sind die Stufen aus [Akzentfarbe](#akzentfarbe) und stehen für den `color-mix()`-Ausdruck von dort. Abstände nennen in diesen Tabellen die Beziehung; eigene Werte nur mit dem Vermerk „(keine Beziehung passt)“ ([Abstände](#abstände)).
 
 ### Regeln für das Handy (bis 600 px)
 
-- Bedienhöhe 52 px für alles Antippbare, auch das ×.
+- Bedienhöhe 52 px für alles Antippbare; das × bleibt 36 px.
 - **Kein Hover am Handy.** Hover-Zeilen mit „–“ am Handy bedeuten: Der Handy-Teil stellt die Variable auf den Wert ohne Hover zurück (z. B. `--btn-fill-hover: var(--btn-fill)`). Nennt eine Hover-Zeile einen Handy-Wert (`--card-lift: none`), gilt dieser. **Randfarben:** Die Ruhe-Variable für den Rand ist die Kurzform `border` und taugt nicht zum Zurückstellen. Darum hat jede Klasse mit einer Rand-Hover-Zeile (`--…-border-hover`, wirkt auf `border-color`) eine eigene Zeile für die Randfarbe in Ruhe (`--…-border-color`); am Handy gilt `--…-border-hover: var(--…-border-color)`. Eine Variante, die den Rand umfärbt, setzt auch ihre `--…-border-color`.
 - Was nicht passt, scrollt im Inhalt, nie die ganze Seite unter der Leiste. Ausnahme: Scroll-Seiten (`body.page--scroll`, z. B. die Themenseite) scrollen als Ganzes. Scroll-Seiten haben unten Platz für Leiste und Maskottchen (`--bottombar-h` + 120px, Zeile „Platz unten“; trägt `body`).
 - Am PC ändert sich durch Handy-Teile nichts (dort `display: none`).
@@ -643,96 +683,20 @@ Beispiel:
 
 ## Formeln (KaTeX)
 
-KaTeX 0.19 liegt in `lib/katex/` und wird mit `renderToString` über die Helfer in `js/core/math.js` gesetzt:
-
-| Helfer | Ergebnis | Wofür |
-|---|---|---|
-| `MathTex.tex(src, true)` | eigene Zeile, zentriert | Hauptformel (`.math-block`), Herleitungen |
-| `MathTex.big(src)` | in der Zeile, volle Größe (`\displaystyle`) | Lochkarten, Beispielzeilen, Lernkarten; Übung: Aufgabe, Rechenzeilen, Regel, Ergebnis |
-| `MathTex.html(text)` | Text mit `$…$`-Formeln, klein in der Zeile | Erklärtexte, Tipp und Satz in der Übung |
-| `MathTex.html(text, true)` | wie oben, Formeln in voller Größe | Quizfragen, -antworten und der Term `.qz-term` (als `$…$`) |
-
-### Schreibregeln
-
-- **Malpunkt** `\cdot`, nie `*` oder `×`. **Geteilt** in den Daten immer `\div`; das Makro setzt es je Sprache (Deutsch `12 : 4`, Englisch `12 ÷ 4`).
-- **Minus** einfach `-`.
-- **Brüche** `\frac{a}{b}`; die Größe bestimmt der Helfer. `\dfrac` nur in Tabellen (`array`), sonst werden Zähler und Nenner winzig.
-- **Dezimalzahlen** `0\komma5` (Deutsch `0{,}5`, Englisch `0.5`). Tausender: `100\,000`.
-- **Wörter in Formeln** nie direkt (auch nicht in `\text{…}`), sondern `\htmlData{i18n=<schlüssel>}{}`; das Wort steht in `i18n/`. `\text{…}` nur für Zeichen ohne Sprache.
-- **kgV und ggT** als `\kgV(3, 6)` und `\ggT(12, 18)` (Englisch LCM/HCF). Im Fließtext normal: „kgV“.
-- **Klammern um hohe Ausdrücke** `\left( … \right)`. **Herleitungen** mit `\begin{aligned} … &= … \\ &= … \end{aligned}`. **Fragezeichen** im Quiz `= {?}`.
-- **Mehrere Formeln untereinander** als `<ul class="math-lines">`, nie mit `<br>`.
-- **Umstellen** (Lösungsweg einer Übung): `Gleichung \quad | Operation \;\Rightarrow\; neue Gleichung`, z. B. `3x = 12 \quad | \div 3 \;\Rightarrow\; x = 4`. Höchstens ein Folgepfeil je Schritt. Seiten tauschen ist kein eigener Pfeil: bei `| \div (b - a)` direkt `x = \frac{c}{b - a}` schreiben.
-- **Termketten** (Lösungsweg einer Übung): Schritt 1 beginnt mit der Aufgabe (`q = …`), jeder weitere Schritt mit `= …`, anschließend an das letzte Glied des Schritts davor. Zwei Glieder in einem Schritt nur, wenn das zweite reines Ausrechnen des gerade Hingeschriebenen ist.
-- Ein Ausdruck ist **ein** TeX-String, kein Mischen von HTML und Formelteilen. In JS-Strings jeden Backslash verdoppeln.
-- **Bedingungen** (`für $a \neq 0$`) stehen nur an der Formel einer langen Lochkarte. In Übungen, Quiz und kurzen Lochkarten keine Bedingungen.
-- **Einheiten** (Physik) mit schmalem Abstand und aufrecht: `5\,\text{m/s}`, `12\,\text{km}`. Größen kursiv wie Variablen: `v = \frac{s}{t}`.
-- **Chemische Formeln** mit der KaTeX-Erweiterung mhchem: `\ce{MgCl2}`, `\ce{Na+}`, `\ce{Mg^2+}`, `\ce{2H2 + O2 -> 2H2O}`, Gleichgewicht `\ce{<=>}`. Die Erweiterung liegt lokal in `lib/katex/` (nie von einem fremden Server); noch ist sie nicht eingebunden.
-- Ausnahme Unicode: Bilder (SVG, dort setzt KaTeX nicht) und die Sprechblase des Maskottchens (reiner Text), z. B. `(a − b)²`, H₂O.
-
-### Größen
-
-KaTeX-Standard ist zu klein und zu dünn. `base.css` setzt (nicht entfernen):
-
-| Klasse | Variable | wirkt auf | PC | Handy |
-|---|---|---|---|---|
-| `.katex` | `--katex-size` | font-size (jede Formel, relativ zur Umgebung) | 1.1em | wie PC |
-| `.katex .msupsub .katex-sizing.reset-size6.size3` | `--katex-high` | font-size (Hochzahlen und Indizes, statt 70 %) | 0.8em | wie PC |
-| `.katex .msupsub .mfrac .katex-sizing.reset-size3.size1` | `--katex-high-fraction` | font-size (Brüche im Exponenten) | 0.9em | wie PC |
-| `.katex .katex-root .katex-sizing.reset-size6.size1` | `--katex-root` | font-size (Wurzelexponent) | 0.7em | wie PC |
-| `.math-lines` | `--math-lines-size` | font-size (Formeln zum Lesen und Vergleichen: Beispiele, Lernkarten, Antworten) | `--fs-lg` | wie PC |
-
-`.katex-display`: `margin: 0`, `padding` aus `pad-formula-block-vertical` und `-seitlich`, waagerecht scrollbar.
-
-```
-div.math-block                           Text mittig: eine Hauptformel (MathTex.tex(src, true)); Schriftgröße und Farbe erben
-ul.math-lines                            Spalte
-  li  (je Zeile)                         Zeile mit Umbruch, Grundlinie
-```
-Ziel: Hochzahlen mindestens 14 px. Bausteine dürfen KaTeX relativ vergrößern (`em`, z. B. Quiz-Term).
-
-**Makros** (`formulaMacros` in `js/core/math.js`, Texte aus `i18n/` unter `math.formula.…`):
-
-| Makro | Deutsch | Englisch |
-|---|---|---|
-| `\div` | `\mathbin{:}` | `\div` (÷) |
-| `\komma` | `{,}` | `.` |
-| `\kgV` | `\operatorname{kgV}` | `\operatorname{LCM}` |
-| `\ggT` | `\operatorname{ggT}` | `\operatorname{HCF}` |
+Jede Formel setzt KaTeX ([Grundsätze](#grundsätze)); Helfer, Schreibregeln, Größen und Makros stehen in [Formeln (KaTeX)](design/formulas.md).
 
 ## Texte und Sprachen
 
-### Schreiben
-
-- Deutsch, **Du-Form**, kurze Sätze, ein Gedanke pro Satz.
-- Anführungszeichen „so“, Auslassung …, Pfeil →, Gedankenstriche sparsam.
-- Knöpfe nennen die Handlung: „Quiz starten“, „Ergebnis zeigen“, „Lösungsweg zeigen“, „Weiter →“, „Nochmal“, „Fertig“.
-- Quiz-Fragen sind kurz und gleich gebaut („Was tust du?“); die Antworten sind kurze Werkzeuge oder Ergebnisse.
-
-### Alle Texte zentral in `i18n/`
-
-**Jeder Text der Seite steht genau einmal je Sprache, in `i18n/de.json` bzw. `i18n/en.json`.** Wer `de.json` übersetzt, hat die ganze Seite übersetzt. Das gilt für alles: Oberfläche, Katalog, Lochkarten, Lernkarten, Quiz, Übungen, Tipps, Spiele, Erklärungen, Bildtexte, Elementnamen.
-
-- **Keine Sprachkopien** (`*.de.json`, `.de.svg`). Jede Daten-Datei und jedes Bild gibt es einmal.
-- **Daten verweisen nur:** `"i18n:<key>"`.
-- **Lesbare Schlüssel:** `<subject>.<topic>.<area>.<entry>.<field>`, z. B. `math.basics.punch-card.multiply-before-add.key-fact`. Bereiche: `punch-card`, `flashcard`, `quiz`, `exercise`, `tip`, `game`, `text`. Was Themen teilen, hängt am Fach: `<subject>.explanation.<id>.…`, `<subject>.image.<image>.<n>`, `<subject>.image.word.<name>`, `chemistry.element.<Symbol>`.
-- **SVG:** jeder `<text>` ist leer und trägt `data-i18n="<subject>.image.…"`.
-- **HTML:** `data-i18n="key"`, `data-i18n-html` (mit Markup), `data-i18n-attr="aria-label:key"`.
-- **Formeln werden nicht übersetzt**; nur die Schreibweise wechselt über Makros ([Formeln](#formeln-katex)). Wörter in Formeln unter `….formula.word-<n>`.
-- **Neue Texte** zuerst in `de.json`, dann in `en.json`. Fehlt ein englischer Inhaltstext, zeigt die Seite den deutschen; Oberflächentexte braucht jede Sprache vollständig.
-- `npm test` prüft: keine Sprachkopien, jeder Schlüssel existiert, kein Inhaltsschlüssel ungenutzt, SVG-Texte leer, Platzhalter `{name}` gleich in jeder Sprache.
+Jeder sichtbare Text steht einmal je Sprache in `i18n/`, Deutsch in Du-Form; Schreiben, Schlüssel und Verweise aus Daten, HTML und SVG stehen in [Texte und Sprachen](design/i18n.md).
 
 ## Chemie-Notation
 
-- Summenformeln, Ionen und Reaktionsgleichungen mit KaTeX nach den [Schreibregeln](#schreibregeln) (`\ce{H2O}`, `\ce{Na+}`), überall außer in Bildern. In Bildern (SVG) als Unicode-Text: H₂O, CO₂, Na⁺, Cl⁻, Mg²⁺. Viele Formeln in Texten stehen noch als Unicode und werden nach und nach umgestellt.
-- Elementsymbole mit großem Anfangsbuchstaben, Elementnamen auf Deutsch („Natrium“). Ein einzelnes Elementsymbol im Fließtext („das Element Na“) ist ein Wort, keine Formel.
-- Bindungsstriche: in KaTeX `\ce{Cl-Cl}`, `\ce{O=O}`, `\ce{N#N}`; in Bildern Cl–Cl (Halbgeviertstrich), O=O, N≡N.
-- Farben der Stoffgruppen nur über `data-category` und die Tokens `--c-alkali` … aus `css/theme.css`.
+Formeln, Ionen, Elemente und Bindungsstriche in Chemie schreibt [Chemie-Notation](design/chemistry.md) vor.
 
 ## Barrierefreiheit
 
 - Alles Klickbare ist ein `<button>` oder `<a>`, nie ein `<div>` mit Klick-Handler. Ausnahme: der Kapitel-Kopf `header.rule-section__head` am Handy (JS setzt `role="button"`, `tabindex="0"`, `aria-expanded`), weil er am PC kein Knopf ist.
-- Sichtbarer Fokus global aus `:focus-visible`: Ring 3 px `--cyan`, Abstand 2 px. Nicht entfernen, außer bei Lochkarten: Sie zeigen den Fokus als farbigen Umriss wie beim Hover.
+- Sichtbarer Fokus global aus `:focus-visible`: Ring 3 px `--cyan`, Abstand 2 px. Nicht entfernen, außer bei Lochkarten: Sie zeigen den Fokus als farbigen Umriss wie beim Hover (eigene Fokus-Regeln hat sonst nur die lib des Periodensystems, [Fertige Bausteine](#fertige-bausteine)).
 - Dialoge: Fokus beim Öffnen auf das ×, in Ansichten ohne × auf die erste Wahl. Ausnahme Startschirm von Quiz und Übung: Fokus auf dem ersten Chip bzw. der ersten freien Stufe ([Lern-Fenster](design/learning-window.md)). Escape schließt.
 - Farbe nie als einzige Information: Antworten haben zusätzlich ✓ und ✗. Die Fortschrittspunkte unterscheiden richtig und falsch zusätzlich durch die Form (voll / Ring).
 - Kontrast: Schrift mindestens 4,5:1 (ab 24 px oder 18,66 px fett 3:1).

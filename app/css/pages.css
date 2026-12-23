@@ -390,12 +390,12 @@
   grid-area: badge;
   display: flex;
   flex-wrap: wrap;
-  gap: var(--choice-badges-gap);
+  gap: var(--choice-badges-gutter);
   justify-self: var(--badge-self-horizontal);
-  margin-top: var(--choice-badge-gap);
-  margin-left: var(--choice-badge-gap-left);
-  margin-right: var(--choice-badge-gap-right);
-  margin-bottom: var(--choice-badge-gap-bottom);
+  margin-top: var(--choice-badges-gap);
+  margin-left: var(--choice-badges-gap-left);
+  margin-right: var(--choice-badges-gap-right);
+  margin-bottom: var(--choice-badges-gap-bottom);
 }
 
 /* =====================================================================

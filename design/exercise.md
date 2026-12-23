@@ -1,6 +1,6 @@
 # Übung und Lösungsweg
 
-Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [learning-window.md](learning-window.md), [steps.md](steps.md).
+Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [learning-window.md](learning-window.md), [steps.md](steps.md), [mascot.md](mascot.md).
 Beschreibt: `css/engine/exercises.css`.
 **Werte:** `css/values/exercise.css`.
 **Inhalte:** `data/content/<subject>/<level>/<topic>/exercises.json`, Texte unter `<subject>.<topic>.exercise.…`. Oberfläche: `exercises.…`. Aufbau der Datei: [data.md](data.md#übungen).
@@ -174,7 +174,7 @@ div.learn-window__content                 Spalte, füllt den Rest
 | `.exercise-solution .expl-narrator` | `--narrator` | width und height des Rahmens und der Figur darin (`.expl-narrator .mascot-narrator`, immer gleich groß) | 64px | 40px |
 | `.exercise-solution .expl-narrator` | `--mascot-size` | Größe der Figur (die Figur-Variablen leiten sich daraus ab, [Maskottchen](mascot.md)) | `--narrator` | wie PC |
 | `.exercise-solution .expl-card__title` | `--step-title` | font-size | `--fs-xl` | `--fs-lg` |
-| `.exercise-solution .expl-card__title` | `--step-title-weight` | font-weight | 400 | 700 |
+| `.exercise-solution .expl-card__title` | `--step-title-weight` | font-weight | `--weight-text` | `--weight-bold` |
 | `.exercise-solution .expl-card` | `--divider-line` | border-top (nur hier gelesen, nach `border`; im Player gibt es die Regel nicht) | none | 2px dashed Akzent-Rand |
 | `.exercise-solution .expl-card` | `--text-card-fill` | (auf dem Blatt kein Kasten) | none | wie PC |
 | `.exercise-solution .expl-card` | `--text-card-border` | | none | wie PC |

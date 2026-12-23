@@ -6,13 +6,14 @@
 # (number, operator, bricks), right of the = the result as a stack. Numbers, operators and brackets are normal
 # characters in one size (SIZE), not drawn and not enlarged. Only bricks, fraction bars and arrows are drawn.
 import draw as D
-from draw import text, TEXT
+from draw import text, TEXT, MUTED, OK, ORANGE_T
 
 # Colours from the page palette (css/theme.css): brick = palette colour lightened, frame = dark step (--…-text)
 BRICKS = {"red": ("#fcbcbc", "#f87171", "#991b1b"),           # (face, studs, frame): --red, --red-text
           "yellow": ("#fde2a0", "#fbbf24", "#854d0e"),        # --yellow, --yellow-text
           "blue": ("#bfdbfe", "#60a5fa", "#1d4ed8"),          # --blue, --blue-text
-          "purple": ("#e9d5ff", "#c084fc", "#7e22ce")}        # --purple, --purple-text (fourth colour for fractions)
+          "purple": ("#e9d5ff", "#c084fc", "#7e22ce"),        # --purple, --purple-text (fourth colour for fractions)
+          "orange": ("#fed7aa", "#fb923c", "#9a3412")}        # --orange, --orange-text (second base b, same exponent)
 GREY = "#94a3b8"                                              # empty place
 FORBIDDEN = "#b91c1c"                                         # „not possible“ (image palette: NO)
 # Sign bricks: minus red, plus blue (not green: in the images green means „right“)
@@ -208,7 +209,7 @@ def scale_up():
     b += arc_arrow(left + 42, right - 42, bar + 72, -32) + times_number(300, bar + 126, "2")
     # Higher than the other images (arrows above and below): full width instead of a fixed height, otherwise
     # bricks and font would be much smaller than on the other cards
-    D.svg("scale-up.svg", 600, 270, b, attr='data-width="full"')
+    D.svg("scale-up.svg", 600, 280, b, attr='data-width="full"')
 
 
 def p_product(numerator, denominator):
@@ -345,11 +346,12 @@ def power_power():
 
 
 def same_exponent():
-    # red³ · blue³ = (red · blue) · (red · blue) · (red · blue): one red and one blue brick make a pair.
+    # red³ · orange³ = (red · orange) · (red · orange) · (red · orange): one red and one orange brick make a pair
+    # (base a red, base b orange, as in the explanation power-same-exponent).
     right = []
     for i in range(3):
-        right += ([P_TIMES] if i else []) + [P_OPEN] + factors(["red", "blue"]) + [P_CLOSE]
-    row("same-exponent.svg", [p_power("red", "3"), P_TIMES, p_power("blue", "3"), P_EQUALS] + right, height=110)
+        right += ([P_TIMES] if i else []) + [P_OPEN] + factors(["red", "orange"]) + [P_CLOSE]
+    row("same-exponent.svg", [p_power("red", "3"), P_TIMES, p_power("orange", "3"), P_EQUALS] + right, height=110)
 
 
 def negative_exponent():
@@ -558,10 +560,207 @@ def binomial_reverse():
         height=150)
 
 
+# Linear functions: coordinate system with a grid of whole units (UNIT, the same in every image, so the cards look
+# alike). Line f always blue, a second line g purple, the slope triangle orange (step), n green, the point that is
+# asked for (zero, point of intersection) green where n is not colored (the same piece keeps its color in every step). Points written as on the cards: (2 | 0), in every
+# language. All images 480 wide with data-width="full" (a coordinate system is too small at the card height).
+UNIT = 36
+LINE_F, LINE_G = "#1d4ed8", "#7e22ce"                         # --blue-text, --purple-text
+GRID = "#e2e8f0"                                              # image palette: EMPTY
+TICK, LABEL = 20, 24                                          # font sizes: axis numbers, labels
+
+
+def num(v):
+    """Number as on the cards: minus sign − instead of the hyphen."""
+    return str(v).replace("-", "−")
+
+
+class Coord:
+    """Coordinate system from xs[0] to xs[1] and ys[0] to ys[1] (whole numbers), centred in an image 480 wide."""
+    def __init__(self, xs, ys, width=480, pad=34):
+        self.xs, self.ys = xs, ys
+        self.w, self.h = width, (ys[1] - ys[0]) * UNIT + 2 * pad
+        self.ox = (width - (xs[1] - xs[0]) * UNIT) / 2 - xs[0] * UNIT
+        self.oy = pad + ys[1] * UNIT
+
+    def px(self, x):
+        return self.ox + x * UNIT
+
+    def py(self, y):
+        return self.oy - y * UNIT
+
+    def frame(self):
+        """Grid, axes with arrows, names x and y, numbers at every unit except 0 (no room beside −1)."""
+        (x0, x1), (y0, y1) = self.xs, self.ys
+        s = ""
+        for x in range(x0, x1 + 1):
+            s += f'  <line x1="{self.px(x):.1f}" y1="{self.py(y0):.1f}" x2="{self.px(x):.1f}" y2="{self.py(y1):.1f}" stroke="{GRID}" stroke-width="1.5"/>\n'
+        for y in range(y0, y1 + 1):
+            s += f'  <line x1="{self.px(x0):.1f}" y1="{self.py(y):.1f}" x2="{self.px(x1):.1f}" y2="{self.py(y):.1f}" stroke="{GRID}" stroke-width="1.5"/>\n'
+        ax0, ax1 = self.px(x0) - 10, self.px(x1) + 18             # axes reach a bit beyond the grid, arrow at the end
+        ay0, ay1 = self.py(y0) + 10, self.py(y1) - 18
+        oy, ox = self.py(0), self.px(0)
+        s += f'  <g stroke="{TEXT}" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">'
+        s += f'<line x1="{ax0:.1f}" y1="{oy:.1f}" x2="{ax1:.1f}" y2="{oy:.1f}"/><path d="M{ax1 - 10:.1f} {oy - 6:.1f} L{ax1:.1f} {oy:.1f} L{ax1 - 10:.1f} {oy + 6:.1f}"/>'
+        s += f'<line x1="{ox:.1f}" y1="{ay0:.1f}" x2="{ox:.1f}" y2="{ay1:.1f}"/><path d="M{ox - 6:.1f} {ay1 + 10:.1f} L{ox:.1f} {ay1:.1f} L{ox + 6:.1f} {ay1 + 10:.1f}"/></g>\n'
+        s += text(ax1, oy - 12, "x", TEXT, LABEL, 700, "end", italic=True)              # names beside the arrows,
+        s += text(ox + 12, ay1 + 14, "y", TEXT, LABEL, 700, "start", italic=True)       # away from the numbers
+        for x in range(x0, x1 + 1):
+            if x:
+                s += text(self.px(x), oy + 24, num(x), MUTED, TICK, 600)
+        for y in range(y0, y1 + 1):
+            if y:
+                s += text(ox - 10, D.baseline(self.py(y), "1", TICK, 600), num(y), MUTED, TICK, 600, "end")
+        return s
+
+    def line(self, m, n, colour):
+        """Graph of y = m·x + n, cut off at the edge of the grid."""
+        (x0, x1), (y0, y1) = self.xs, self.ys
+        ends = []
+        for x in (x0, x1):
+            y = m * x + n
+            if y0 <= y <= y1:
+                ends.append((x, y))
+        if m:
+            for y in (y0, y1):
+                x = (y - n) / m
+                if x0 < x < x1:
+                    ends.append((x, y))
+        ends.sort()
+        (a, fa), (b, fb) = ends[0], ends[-1]
+        return f'  <line x1="{self.px(a):.1f}" y1="{self.py(fa):.1f}" x2="{self.px(b):.1f}" y2="{self.py(fb):.1f}" stroke="{colour}" stroke-width="4" stroke-linecap="round"/>\n'
+
+    def point(self, x, y, colour):
+        return f'  <circle cx="{self.px(x):.1f}" cy="{self.py(y):.1f}" r="7" fill="{colour}" stroke="#ffffff" stroke-width="2.5"/>\n'
+
+    def triangle(self, x, m, n, run=1):
+        """Slope triangle on y = m·x + n: from x run units to the right, then up (or down) to the line again."""
+        a, b = (self.px(x), self.py(m * x + n)), (self.px(x + run), self.py(m * x + n))
+        c = (self.px(x + run), self.py(m * (x + run) + n))
+        return (f'  <path d="M{a[0]:.1f} {a[1]:.1f} L{b[0]:.1f} {b[1]:.1f} L{c[0]:.1f} {c[1]:.1f}" fill="none" stroke="{ORANGE_T}" '
+                f'stroke-width="3.5" stroke-dasharray="9 6" stroke-linecap="round" stroke-linejoin="round"/>\n')
+
+    def label(self, x, y, t, colour, anchor=None, dx=0, dy=0):
+        """Label at the point (x | y) of the grid, moved by dx, dy (pixels), vertically centred."""
+        return text(self.px(x) + dx, D.baseline(self.py(y) + dy, "1", LABEL, 700), t, colour, LABEL, 700, anchor)
+
+    def svg(self, name, body):
+        D.svg(name, self.w, self.h, self.frame() + body, attr='data-width="full"')
+
+
+def linear_m_n():
+    # f(x) = 2x + 1: the line starts at n = 1 on the y-axis; 1 to the right, m = 2 up (slope triangle).
+    k = Coord((-3, 3), (-1, 5))
+    b = k.triangle(0, 2, 1) + k.line(2, 1, LINE_F) + k.point(0, 1, OK)
+    b += k.label(0, 1, "n = 1", OK, "end", dx=-38)                   # left of the numbers of the y-axis
+    b += k.label(0.5, 1, "1", ORANGE_T, dy=20)
+    b += k.label(1, 2, "m = 2", ORANGE_T, "start", dx=14)
+    b += k.label(2, 5, "f", LINE_F, "start", dx=12, dy=4)
+    k.svg("linear-m-n.svg", b)
+
+
+def linear_slope():
+    # Gradient from two points of f(x) = 2x + 1: P₁(1 | 3), P₂(3 | 7); 3 − 1 = 2 across, 7 − 3 = 4 up, m = 4 : 2 = 2.
+    k = Coord((-1, 5), (0, 8))
+    b = k.triangle(1, 2, 1, run=2) + k.line(2, 1, LINE_F) + k.point(1, 3, TEXT) + k.point(3, 7, TEXT)
+    b += k.label(1, 3, "P₁", TEXT, "end", dx=-6, dy=-20)
+    b += k.label(3, 7, "P₂", TEXT, "end", dx=-14)
+    b += k.label(1, 3, "3 − 1 = 2", ORANGE_T, "start", dx=10, dy=22)
+    b += k.label(3, 5, "7 − 3 = 4", ORANGE_T, "start", dx=14)
+    k.svg("linear-slope.svg", b)
+
+
+def linear_zero():
+    # f(x) = 2x − 4: crosses the x-axis at the zero (2 | 0), the y-axis at (0 | −4).
+    k = Coord((-2, 5), (-5, 2))
+    b = k.line(2, -4, LINE_F) + k.point(2, 0, OK) + k.point(0, -4, TEXT)   # the zero is asked for: n stays black
+    b += k.label(2, 0, "(2 | 0)", OK, "start", dx=14, dy=-18)
+    b += k.label(0, -4, "(0 | −4)", TEXT, "start", dx=14)
+    b += k.label(3, 2, "f", LINE_F, "start", dx=12, dy=4)
+    k.svg("linear-zero.svg", b)
+
+
+def linear_parallel():
+    # f(x) = 2x + 1 and g(x) = 2x − 3 through P(2 | 1): the same triangle (1 across, 2 up) on both lines.
+    k = Coord((-2, 4), (-3, 5))
+    b = k.triangle(0, 2, 1) + k.triangle(2, 2, -3) + k.line(2, 1, LINE_F) + k.line(2, -3, LINE_G) + k.point(2, 1, TEXT)
+    b += k.label(2, 1, "P", TEXT, "end", dx=-12)
+    b += k.label(1, 2, "2", ORANGE_T, "start", dx=12)
+    b += k.label(3, 2, "2", ORANGE_T, "start", dx=12)
+    b += k.label(2, 5, "f", LINE_F, "start", dx=12, dy=4)
+    b += k.label(4, 5, "g", LINE_G, "start", dx=12, dy=4)
+    k.svg("linear-parallel.svg", b)
+
+
+def linear_intersection():
+    # f(x) = 2x + 1 and g(x) = −x + 4 cross at S(1 | 3).
+    k = Coord((-2, 5), (-1, 6))
+    b = k.line(2, 1, LINE_F) + k.line(-1, 4, LINE_G) + k.point(1, 3, OK)
+    b += k.label(1, 3, "S(1 | 3)", OK, "start", dx=16, dy=-6)
+    b += k.label(2.5, 6, "f", LINE_F, "start", dx=12, dy=4)
+    b += k.label(-2, 6, "g", LINE_G, "end", dx=-12, dy=4)
+    k.svg("linear-intersection.svg", b)
+
+
+# Mock test „mixed-test“ (data/content/math/sec-2/mock-test/mock-test.json): pictures of the drawing and reading
+# tasks, in the picture language of the linear-* cards. Name: mock-mixed-test-<task>-<part>-<what>.svg.
+def mock_task_2c():
+    # f(x) = ½x − 3: start at n = −3, gradient ½ (2 across, 1 up), the line; check: the zero 6 of part b
+    k = Coord((-2, 8), (-4, 2))
+    start = k.point(0, -3, OK) + k.label(0, -3, "n = −3", OK, "end", dx=-38)
+    slope = k.triangle(0, 0.5, -3, run=2) + k.label(1, -3, "2", ORANGE_T, dy=20) + k.label(2, -2.5, "1", ORANGE_T, "start", dx=12)
+    k.svg("mock-mixed-test-2-c-start.svg", start)
+    k.svg("mock-mixed-test-2-c-slope.svg", slope + start + k.point(2, -2, TEXT))
+    line = k.line(0.5, -3, LINE_F) + k.label(7.5, 0.75, "f", LINE_F, "end", dx=-4, dy=-24)
+    zero = k.point(6, 0, TEXT) + k.label(6, 0, "(6 | 0)", TEXT, "end", dx=-12, dy=-20)   # n is green here: the point stays black
+    k.svg("mock-mixed-test-2-c-graph.svg", slope + line + start + k.point(2, -2, TEXT) + zero)
+
+
+def mock_task_3(part, name, m, n, xs, ys, run, end, colour, rise_dy=0):
+    # reading m and n off a given line: the bare graph (task), then n, then the slope triangle from n
+    k = Coord(xs, ys)
+    line = k.line(m, n, colour) + k.label(*end, name, colour, "start" if end[0] > 0 else "end", dx=10 if end[0] > 0 else -10, dy=4)
+    start = k.point(0, n, OK) + k.label(0, n, f"n = {num(n)}", OK, "end", dx=-38)
+    rise = m * run
+    up = rise > 0                                                     # across label below the triangle if it goes up
+    marks = (k.label(run / 2, n, num(run), ORANGE_T, dy=20 if up else -18)
+             + k.label(run, n + rise / 2, num(int(rise)), ORANGE_T, "start", dx=12, dy=rise_dy) + k.point(run, n + rise, TEXT))
+    k.svg(f"mock-mixed-test-3-{part}-task.svg", line)
+    k.svg(f"mock-mixed-test-3-{part}-start.svg", line + start)
+    k.svg(f"mock-mixed-test-3-{part}-slope.svg", k.triangle(0, m, n, run=run) + line + start + marks)
+
+
+def mock_task_3a():
+    mock_task_3("a", "f", -2, 3, (-2, 4), (-3, 5), 1, (-1, 5), LINE_F)
+
+
+def mock_task_3b():
+    mock_task_3("b", "g", 1.5, -2, (-2, 4), (-4, 4), 2, (4, 4), LINE_G, rise_dy=26)  # „3“ away from the x-axis numbers
+
+
+def mock_task_6b():
+    # f(x) = ½x + 1 and g(x) = −x + 4 drawn one after the other, they cross at S(2 | 2)
+    k = Coord((-1, 5), (-1, 5))
+    f = k.line(0.5, 1, LINE_F) + k.label(5, 3.5, "f", LINE_F, "start", dx=10)
+    g = k.line(-1, 4, LINE_G) + k.label(-1, 5, "g", LINE_G, "end", dx=-10, dy=4)
+    # first the triangle, then the line over it, then points and labels (as in linear_m_n)
+    f_tri = k.triangle(0, 0.5, 1, run=2)
+    f_marks = (k.label(1, 1, "2", ORANGE_T, dy=20) + k.label(2, 1.5, "1", ORANGE_T, "start", dx=12)
+               + k.point(0, 1, OK) + k.label(0, 1, "n = 1", OK, "end", dx=-38) + k.point(2, 2, TEXT))
+    g_tri = k.triangle(0, -1, 4)
+    g_marks = (k.label(0.5, 4, "1", ORANGE_T, dy=-18) + k.label(1, 3.5, "−1", ORANGE_T, "start", dx=12)
+               + k.point(0, 4, OK) + k.label(0, 4, "n = 4", OK, "end", dx=-38) + k.point(1, 3, TEXT))
+    k.svg("mock-mixed-test-6-b-f.svg", f_tri + f + f_marks)
+    k.svg("mock-mixed-test-6-b-g.svg", f + g_tri + g + g_marks)
+    k.svg("mock-mixed-test-6-b-graph.svg", f + g + k.point(2, 2, TEXT) + k.label(2, 2, "S(2 | 2)", TEXT, "start", dx=16, dy=8))   # n is green here: S stays black
+
+
 if __name__ == "__main__":
     D.run("math", [multiply_before_add, brackets_first, signs, division_by_zero, scale_up, add,
                    multiply, divide, power, power_product, power_quotient, exponent_zero,
                    power_power, same_exponent,
                    negative_exponent, root,
                    root_times, root_divided, root_power, root_root, root_as_power,
-                   binomial_1, binomial_2, binomial_3, binomial_reverse])
+                   binomial_1, binomial_2, binomial_3, binomial_reverse,
+                   linear_m_n, linear_slope, linear_zero, linear_parallel, linear_intersection,
+                   mock_task_2c, mock_task_3a, mock_task_3b, mock_task_6b])

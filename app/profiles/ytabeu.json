@@ -2,6 +2,8 @@
   "modules": [
     "math-sec-2-basics",
     "math-sec-2-term-transformation",
+    "math-sec-2-linear-functions",
+    "math-sec-2-mock-test",
     "chemistry-sec-2-periodic-table",
     "chemistry-sec-2-bond-types"
   ],

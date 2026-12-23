@@ -31,6 +31,7 @@
   --postit-height: 220px;
   --postit-fill: color-mix(in srgb, var(--accent) 30%, var(--paper));
   --postit-radius: 2px;
+  --choice-border: none;
   --postit-shadow: var(--shadow-postit);
   --postit-lift: translate(-4px, -4px) rotate(-2deg);
   --strip-height: 18px;
@@ -293,11 +294,11 @@
    last child carries the card padding below */
 .choice__badges {
   --badge-self-horizontal: center;
-  --choice-badges-gap: var(--gap-beside);
-  --choice-badge-gap: var(--gap-text-text);
-  --choice-badge-gap-left: var(--pad-card);
-  --choice-badge-gap-right: var(--pad-card);
-  --choice-badge-gap-bottom: var(--pad-card);
+  --choice-badges-gutter: var(--gap-beside);
+  --choice-badges-gap: var(--gap-text-text);
+  --choice-badges-gap-left: var(--pad-card);
+  --choice-badges-gap-right: var(--pad-card);
+  --choice-badges-gap-bottom: var(--pad-card);
 }
 
 /* =====================================================================
@@ -431,8 +432,8 @@
   }
   .choice__badges {
     --badge-self-horizontal: start;
-    --choice-badge-gap-left: var(--gap-line-left);
-    --choice-badge-gap-right: 0px;
-    --choice-badge-gap-bottom: 0px;
+    --choice-badges-gap-left: var(--gap-line-left);
+    --choice-badges-gap-right: 0px;
+    --choice-badges-gap-bottom: 0px;
   }
 }

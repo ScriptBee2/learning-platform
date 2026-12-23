@@ -11,18 +11,18 @@
   --sheet-radius: var(--r-sm);
 }
 .mock-test__sheet .paper__content {
-  --mock-test-content-gap: var(--gap-section);
+  --mock-test-content-gutter: var(--gap-section);
   --mock-test-blur: none;
 }
 .mock-test__head {
-  --mock-test-head-gap: var(--gap-box);
+  --mock-test-head-gutter: var(--gap-box);
   --mock-test-head-line: 1.5px solid var(--sidebar-edge);
   --mock-test-head-inner: var(--gap-title-content) 0;
   --mock-test-head-fill: var(--paper);
 }
 .mock-test__title { --mock-test-title: var(--fs-xl); }
 .mock-test__meta {
-  --mock-test-meta-gap: var(--gap-below);
+  --mock-test-meta-gutter: var(--gap-below);
   --mock-test-meta-size: var(--fs-sm);
   --mock-test-meta-color: var(--text-muted);
 }
@@ -36,19 +36,21 @@
   --mock-test-lead-size: var(--fs-sm);
   --mock-test-lead-color: var(--text-muted);
 }
-.mock-test__task { --mock-test-task-gap: var(--gap-title-content); }
+.mock-test__task { --mock-test-task-gutter: var(--gap-title-content); }
 .mock-test__parts {
   --mock-test-parts-columns: repeat(2, 1fr);
-  --mock-test-parts-gap: var(--gap-box);
+  --mock-test-parts-gutter: var(--gap-box);
 }
 .mock-test__part {
   --mock-test-part-border: 1.5px dashed var(--sidebar-edge);
   --mock-test-part-radius: var(--r-sm);
   --mock-test-part-inner: var(--pad-box);
-  --mock-test-part-gap: var(--gap-section);
+  --mock-test-part-gutter: var(--gap-section);
 }
 .mock-test__question { --mock-test-question-size: var(--fs-lg); }
-.mock-test__actions { --mock-test-actions-gap: var(--gap-button); }
+.mock-test__image,
+.mock-test__result-image { --mock-test-image-width: 360px; }
+.mock-test__actions { --mock-test-actions-gutter: var(--gap-button); }
 .mock-test__actions .exercise-link {
   --link-size: var(--fs-sm);
   --link-weight: var(--weight-choice);
@@ -63,7 +65,7 @@
   --mock-test-result-fill: color-mix(in srgb, var(--accent) 10%, var(--paper));
   --mock-test-result-radius: var(--r-sm);
   --mock-test-result-inner: var(--pad-explain-line) var(--pad-explain-line-left);
-  --mock-test-result-gap: var(--gap-eyebrow);
+  --mock-test-result-gutter: var(--gap-eyebrow);
 }
 .mock-test[data-state="waiting"] .mock-test__sheet .paper__content { --mock-test-blur: blur(6px); }
 .mock-test__start {
@@ -76,13 +78,13 @@
   --mock-test-start-shadow: var(--shadow-md);
   --mock-test-start-radius: var(--r-lg);
   --mock-test-start-inner: var(--pad-dialog);
-  --mock-test-start-gap: var(--gap-text-text);
+  --mock-test-start-gutter: var(--gap-text-text);
 }
 .mock-test__start-title { --mock-test-start-title: var(--fs-xl); }
 .mock-test__start-summary { --mock-test-start-summary-color: var(--text-muted); }
-.mock-test__list { --mock-test-list-gap: var(--gap-small-card); }
+.mock-test__list { --mock-test-list-gutter: var(--gap-small-card); }
 .mock-test__picker-list {
-  --mock-test-picker-list-gap: var(--gap-small-card);
+  --mock-test-picker-list-gutter: var(--gap-small-card);
   --mock-test-picker-list-inner: var(--pad-explain-line);
   --mock-test-picker-list-fill: var(--paper);
   --mock-test-picker-list-shadow: var(--shadow-md);
@@ -104,4 +106,40 @@
   .mock-test__parts { --mock-test-parts-columns: 1fr; }
   .mock-test__start { --mock-test-start-top: var(--sp-12); }
   .mock-test__start-box { --mock-test-start-inner: var(--pad-sheet); }
+  .mock-test__actions .exercise-link { --link-font-hover: var(--link-font); }
+}
+
+/* mock test locked on the phone: mascot hint (design/mock-test.md, „Am Handy gesperrt“) */
+.overlay:has(> .mock-test-phone) {
+  --overlay-veil: var(--backdrop-soft);
+  --overlay-blur: none;
+}
+.mock-test-phone {
+  --mock-test-phone-right: 6px;
+  --mock-test-phone-bottom: 6px;
+  --mock-test-phone-left: var(--sp-4);
+  --mock-test-phone-gutter: var(--sp-3);
+}
+.mock-test-phone__figure { --mascot-size: 120px; }
+.mock-test-phone__bubble {
+  --mock-test-phone-bubble-fill: var(--paper);
+  --mock-test-phone-bubble-radius: var(--r-lg);
+  --mock-test-phone-bubble-shadow: var(--shadow-md);
+  --mock-test-phone-bubble-inner: var(--sp-3) var(--sp-4);
+  --mock-test-phone-bubble-gutter: var(--gap-eyebrow);
+  --mock-test-phone-tail-right: 26px;
+  --mock-test-phone-tail-size: 10px;
+  --mock-test-phone-tail-bottom: calc(-1 * var(--mock-test-phone-tail-size));
+}
+.mock-test-phone__name { --eyebrow-font: var(--amber-text); }
+.mock-test-phone__text {
+  --mock-test-phone-text-size: var(--fs-md);
+  --mock-test-phone-text-color: var(--text-strong);
+}
+.mock-test-phone__ok {
+  --mock-test-phone-ok-gap: var(--sp-2);
+  --mock-test-phone-ok-fill: var(--yellow);
+  --mock-test-phone-ok-font: var(--on-accent);
+  --mock-test-phone-ok-size: var(--fs-sm);
+  --mock-test-phone-ok-inner: var(--sp-2) var(--sp-4);
 }

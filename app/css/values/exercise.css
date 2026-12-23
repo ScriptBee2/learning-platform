@@ -41,7 +41,7 @@
 .exercise-solution .expl-narrator { --narrator: 64px; --mascot-size: var(--narrator); }
 .exercise-solution .expl-card__title {
   --step-title: var(--fs-xl);
-  --step-title-weight: 400;
+  --step-title-weight: var(--weight-text);
 }
 .exercise-solution .expl-card {
   --divider-line: none;
@@ -133,7 +133,7 @@
   .exercise-solution .expl-narrator { --narrator: 40px; }
   .exercise-solution .expl-card__title {
     --step-title: var(--fs-lg);
-    --step-title-weight: 700;
+    --step-title-weight: var(--weight-bold);
   }
   .exercise-solution .expl-card {
     --divider-line: 2px dashed color-mix(in srgb, var(--accent-text) 40%, transparent);

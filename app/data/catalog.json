@@ -71,6 +71,19 @@
         "multiply-fractions",
         "divide-fractions",
         "combine-fractions",
+        "power-basics",
+        "power-product",
+        "power-quotient",
+        "power-power",
+        "power-negative",
+        "power-zero",
+        "power-same-exponent",
+        "root-basics",
+        "root-multiply",
+        "root-divide",
+        "root-power",
+        "root-root",
+        "root-as-power",
         "binomial-formulas"
       ]
     },
@@ -102,7 +115,63 @@
         }
       ],
       "explain": [
-        "rearrange-formula"
+        "factor-out-common",
+        "factor-out-lowest-power",
+        "factor-out-negative",
+        "factor-out-bracket",
+        "expand-distributive",
+        "expand-double-bracket",
+        "binomial-formulas-terms",
+        "factorize-difference-squares",
+        "factorize-perfect-square",
+        "factorize-multiple",
+        "fraction-terms-cancel",
+        "fraction-terms-factorize",
+        "fraction-terms-domain",
+        "simplify-roots-split",
+        "simplify-roots-even-power",
+        "simplify-roots-quotient",
+        "simplify-roots-rationalise",
+        "rearrange-factor",
+        "rearrange-denominator",
+        "rearrange-reciprocal",
+        "rearrange-factor-out"
+      ]
+    },
+    {
+      "id": "math-sec-2-linear-functions",
+      "subject": "math",
+      "level": "sec-2",
+      "topic": "linear-functions",
+      "title": "i18n:math.linear-functions.module.title",
+      "pageTitle": "i18n:math.linear-functions.module.page-title",
+      "text": "i18n:math.linear-functions.module.text",
+      "icon": "assets/icons/math-linear-functions.svg",
+      "draft": false,
+      "types": [
+        {
+          "type": "rule-cards"
+        },
+        {
+          "type": "flashcards"
+        },
+        {
+          "type": "exercises"
+        },
+        {
+          "type": "quiz"
+        },
+        {
+          "type": "tips"
+        }
+      ],
+      "explain": [
+        "linear-function-term",
+        "linear-points",
+        "linear-slope",
+        "linear-zero",
+        "linear-parallel",
+        "linear-intersection"
       ]
     },
     {
@@ -114,7 +183,7 @@
       "pageTitle": "i18n:math.mock-test.module.page-title",
       "text": "i18n:math.mock-test.module.text",
       "icon": "assets/icons/math-mock-test.svg",
-      "draft": true,
+      "draft": false,
       "types": [
         {
           "type": "mock-test"

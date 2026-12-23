@@ -112,7 +112,7 @@ h2.expl-dialog__title {
 .expl-steps section > p + .steps--cards { margin-top: var(--gap-box); }
 /* the note box sits at the bottom, at least its gap below the text or the cards */
 .expl-steps section > .hint { margin-top: auto; }
-.expl-steps section > :has(+ .hint) { margin-bottom: var(--hint-gap); }
+.expl-steps section > :has(+ .hint) { margin-bottom: var(--hint-gap-bottom); }
 .steps--cards li, .hint {
   display: flex;
   align-items: flex-start;
@@ -368,24 +368,9 @@ h2.expl-dialog__title {
 .expl-stage .guide {
   stroke: var(--guide-stroke);
 }
-.expl-stage .area-label {
-  font-family: var(--font);
-  text-anchor: middle;
-  dominant-baseline: central;
-  fill: var(--area-label-fill);
-  font-size: var(--area-label-size);
-  font-weight: var(--area-label-weight);
-}
-.expl-stage .area-label--nr {
-  font-size: var(--area-label-nr-size);
-  font-weight: var(--area-label-nr-weight);
-}
-.expl-stage .formula {
-  font-family: var(--font);
-  dominant-baseline: central;
-  fill: var(--formula-fill);
-  font-size: var(--formula-size);
-  font-weight: var(--formula-weight);
+.expl-stage .area-ghost {
+  fill: none;
+  stroke: var(--area-ghost-stroke);
 }
 .expl-stage .formula-tag {
   font-family: var(--font);
@@ -701,9 +686,6 @@ h2.expl-dialog__title {
   stroke: var(--cart-track-stroke);
   stroke-width: var(--cart-track-line);
   stroke-dasharray: var(--cart-track-dash);
-}
-.expl-stage .label-start {
-  text-anchor: start;
 }
 .expl-stage .lens {
   fill: var(--lens-fill);
@@ -1131,8 +1113,8 @@ h2.expl-dialog__title {
   display: grid;
   grid-template-columns: auto auto auto;
   align-items: center;
-  column-gap: var(--expl-lines-grid-column-gap);
-  row-gap: var(--expl-lines-grid-row-gap);
+  column-gap: var(--expl-lines-grid-column-gutter);
+  row-gap: var(--expl-lines-grid-row-gutter);
 }
 .expl-lines__left {
   text-align: right;
@@ -1152,7 +1134,7 @@ h2.expl-dialog__title {
   justify-content: center;
   align-content: center;
   justify-items: center;
-  gap: var(--expl-lines-solution-gap);
+  gap: var(--expl-lines-solution-gutter);
 }
 .expl-lines--preview {
   display: grid;
@@ -1161,7 +1143,7 @@ h2.expl-dialog__title {
   align-content: center;
   align-items: center;
   justify-items: center;
-  row-gap: var(--expl-lines-solution-gap);
+  row-gap: var(--expl-lines-solution-gutter);
 }
 .expl-lines--preview .expl-lines__top,
 .expl-lines--preview .expl-lines__pattern {
@@ -1185,7 +1167,7 @@ h2.expl-dialog__title {
   grid-template-columns: auto auto;
   align-items: center;
   justify-items: center;
-  column-gap: var(--expl-lines-op-gap);
+  column-gap: var(--expl-lines-op-gutter);
 }
 .expl-lines__op {
   grid-column: 2;
@@ -1193,14 +1175,116 @@ h2.expl-dialog__title {
 }
 .expl-lines__rule {
   width: var(--expl-lines-rule-width);
+  min-width: var(--expl-lines-rule-min-width);
   border: 0;
   border-top: var(--expl-lines-rule-border);
+}
+.expl-lines__image {
+  display: flex;
+  justify-content: center;
+}
+.expl-lines__image svg {
+  height: var(--expl-lines-image-height);
+  width: auto;
+  max-width: 100%;
 }
 .expl-lines__final {
   background: var(--expl-lines-final-fill);
   border: var(--expl-lines-final-border);
   border-radius: var(--expl-lines-final-radius);
-  padding: var(--expl-lines-final-pad);
+  padding: var(--expl-lines-final-inner);
+}
+/* a step of a flashcard in the layout of the solution stage (sceneLines in js/explain/katex-lines.js): the picture
+   is the stage SVG, one unit of its viewBox one pixel; beside: picture on the left, the rows on the right */
+.expl-lines--drawn .expl-lines__image svg {
+  width: var(--expl-lines-image-width);
+  height: auto;
+}
+.expl-lines--beside {
+  grid-template-columns: auto max-content;
+  align-items: center;
+  column-gap: var(--expl-lines-beside-gutter);
+}
+.expl-lines__calc {
+  display: grid;
+  grid-template-columns: max-content;
+  justify-items: center;
+  gap: var(--expl-lines-solution-gutter);
+}
+/* switch picture | rows on the PC (design/player.md, „Bild und Rechnung umschalten“; js/engine/stage.js): the stage
+   shows the picture large (data-view="picture") or the rows large ("calc"); the picture fills its box, centred in it,
+   box and rows glide between the sizes. The button lies in the corner of the stage, in the same cell of .expl. */
+.expl-stage--zoom,
+.expl-zoom {
+  grid-area: 1 / 1;
+}
+.expl-stage--zoom {
+  container-type: size;
+}
+.expl-zoom {
+  justify-self: end;
+  align-self: start;
+  margin: var(--expl-zoom-offset);
+  z-index: var(--z-raised);
+}
+.expl-zoom__formula {
+  font-family: var(--expl-zoom-formula-font);
+  font-style: var(--expl-zoom-formula-style);
+  font-weight: var(--expl-zoom-formula-weight);
+  font-size: var(--expl-zoom-formula-size);
+}
+.expl-zoom__picture {
+  width: var(--expl-zoom-icon);
+  height: var(--expl-zoom-icon);
+}
+.expl-stage[data-view="calc"] + .expl-zoom .expl-zoom__formula,
+.expl-stage[data-view="picture"] + .expl-zoom .expl-zoom__picture {
+  display: none;
+}
+.expl-stage--zoom > .expl-lines--beside {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: stretch;
+}
+.expl-stage--zoom .expl-lines__image {
+  align-self: start;
+  align-items: center;
+  width: var(--expl-stage-zoom-box-width);
+  height: var(--expl-stage-zoom-box-height);
+  cursor: pointer;
+  transition: width var(--expl-stage-zoom-time) ease, height var(--expl-stage-zoom-time) ease;
+}
+.expl-stage--zoom .expl-lines--drawn .expl-lines__image svg {
+  width: 100%;
+  height: 100%;
+}
+.expl-stage--zoom .expl-lines__calc {
+  align-self: center;
+  justify-self: center;
+  font-size: var(--expl-stage-zoom-calc-size);
+  transition: font-size var(--expl-stage-zoom-time) ease;
+}
+/* on the phone such a step can be taller than the stage may be: the stage scrolls, the text card stays */
+.expl-stage--tall:has(> .expl-lines--solution) {
+  max-height: var(--stage-height);
+  overflow-y: auto;
+  align-items: safe center;
+}
+.expl-stage--tall > .expl-lines--solution {
+  height: auto;
+}
+/* a label in a picture (texLabel): KaTeX in a foreignObject, anchored at its start, middle or end */
+.expl-stage .expl-label {
+  overflow: visible;
+  pointer-events: none;
+}
+.expl-lines--label {
+  white-space: nowrap;
+}
+.expl-lines--start {
+  justify-content: flex-start;
+}
+.expl-lines--end {
+  justify-content: flex-end;
 }
 .expl-stage--tall .expl-lines {
   font-size: var(--expl-lines-size);
@@ -1257,13 +1341,6 @@ h2.expl-dialog__title {
   fill: var(--tier-green-fill);
   stroke: var(--tier-green-stroke);
 }
-.expl-stage .tier-name {
-  font-family: var(--font);
-  text-anchor: middle;
-  dominant-baseline: central;
-  font-size: var(--tier-name-size);
-  font-weight: var(--tier-name-weight);
-}
 .expl-steps .st-red {
   color: var(--st-red-color);
 }
@@ -1285,4 +1362,128 @@ h2.expl-dialog__title {
 .expl-stage .note.note--accent {
   font-weight: var(--note-weight);
 }
+.expl-steps .st-orange {
+  color: var(--st-orange-color);
+}
+/* coordinate plane (js/explain/coordinate-plane.js) */
+.expl-stage .coord__grid {
+  stroke: var(--coord-grid-stroke);
+  stroke-width: var(--coord-grid-line);
+}
+.expl-stage .coord__axis {
+  fill: none;
+  stroke: var(--coord-axis-stroke);
+  stroke-width: var(--coord-axis-line);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.expl-stage .coord__line {
+  stroke-width: var(--coord-line-line);
+  stroke-linecap: round;
+}
+.expl-stage .coord__line--blue { stroke: var(--coord-line-blue-stroke); }
+.expl-stage .coord__line--purple { stroke: var(--coord-line-purple-stroke); }
+.expl-stage .coord__line--orange { stroke: var(--coord-line-orange-stroke); }
+.expl-stage .coord__line--green { stroke: var(--coord-line-green-stroke); }
+.expl-stage .coord__line--yellow { stroke: var(--coord-line-yellow-stroke); }
+.expl-stage .coord__line--red { stroke: var(--coord-line-red-stroke); }
+.expl-stage .coord__line--dark { stroke: var(--coord-line-dark-stroke); }
+.expl-stage .coord__step {
+  fill: none;
+  stroke: var(--coord-step-stroke);
+  stroke-width: var(--coord-step-line);
+  stroke-dasharray: var(--coord-step-dash);
+  stroke-linecap: round;
+}
+.expl-stage .coord__point {
+  stroke: var(--coord-point-stroke);
+  stroke-width: var(--coord-point-line);
+}
+.expl-stage .coord__point--blue { fill: var(--coord-point-blue-fill); }
+.expl-stage .coord__point--purple { fill: var(--coord-point-purple-fill); }
+.expl-stage .coord__point--orange { fill: var(--coord-point-orange-fill); }
+.expl-stage .coord__point--green { fill: var(--coord-point-green-fill); }
+.expl-stage .coord__point--yellow { fill: var(--coord-point-yellow-fill); }
+.expl-stage .coord__point--red { fill: var(--coord-point-red-fill); }
+.expl-stage .coord__point--dark { fill: var(--coord-point-dark-fill); }
+/* root bricks (js/explain/root-basics.js, also root-multiply, root-divide): picture language of the rule-card
+   pictures root*.svg (tools/images/math.py, „Roots“) */
+.expl-stage .root-brick {
+  fill: var(--root-brick-fill);
+  stroke: var(--root-brick-stroke);
+  stroke-width: var(--root-brick-line);
+}
+.expl-stage .root-brick__stud {
+  fill: var(--root-brick-stud-fill);
+  stroke: var(--root-brick-stud-stroke);
+  stroke-width: var(--root-brick-stud-line);
+}
+.expl-stage .root-sign {
+  fill: none;
+  stroke: var(--root-sign-stroke);
+  stroke-width: var(--root-sign-line);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.expl-stage .root-bar {
+  stroke: var(--root-bar-stroke);
+  stroke-width: var(--root-bar-line);
+  stroke-linecap: round;
+}
+.expl-stage .root-char {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--root-char-fill);
+  font-weight: var(--root-char-weight);
+}
+.expl-stage .root-side {
+  stroke: var(--root-side-stroke);
+  stroke-width: var(--root-side-line);
+  stroke-linecap: round;
+}
+/* bricks (js/explain/bricks.js) */
+.expl-stage .bricks__body {
+  fill: var(--bricks-body-fill);
+  stroke: var(--bricks-body-stroke);
+  stroke-width: var(--bricks-body-line);
+}
+.expl-stage .bricks__stud {
+  fill: var(--bricks-stud-fill);
+  stroke: var(--bricks-stud-stroke);
+  stroke-width: var(--bricks-stud-line);
+}
+.expl-stage .bricks__piece.is-gone {
+  opacity: var(--bricks-piece-opacity);
+}
+.expl-stage .bricks__cross {
+  stroke: var(--bricks-cross-stroke);
+  stroke-width: var(--bricks-cross-line);
+  stroke-linecap: round;
+}
+.expl-stage .bricks__bar {
+  stroke: var(--bricks-bar-stroke);
+  stroke-width: var(--bricks-bar-line);
+  stroke-linecap: round;
+}
+.expl-stage .bricks__arc {
+  fill: none;
+  stroke: var(--bricks-arc-stroke);
+  stroke-width: var(--bricks-arc-line);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.expl-stage .bricks__sign {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  font-size: var(--bricks-sign-size);
+  font-weight: var(--bricks-sign-weight);
+}
+.expl-stage .bricks__text--dark { fill: var(--bricks-text-dark-fill); }
+.expl-stage .bricks__text--red { fill: var(--bricks-text-red-fill); }
+.expl-stage .bricks__text--purple { fill: var(--bricks-text-purple-fill); }
+.expl-stage .bricks__text--blue { fill: var(--bricks-text-blue-fill); }
+.expl-stage .bricks__text--green { fill: var(--bricks-text-green-fill); }
+.expl-stage .bricks__text--yellow { fill: var(--bricks-text-yellow-fill); }
+.expl-stage .bricks__text--orange { fill: var(--bricks-text-orange-fill); }
 @keyframes expl-blink { 50% { opacity: 0.25; } }

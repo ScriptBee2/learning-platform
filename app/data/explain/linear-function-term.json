@@ -1,0 +1,50 @@
+{
+  "title": "i18n:math.explanation.linear-function-term.title",
+  "subtitle": "i18n:math.explanation.linear-function-term.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-1.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-2.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-3.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-4.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-5.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-6.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-6.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-7.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-7.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-8.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-8.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-9.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-9.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-function-term.scene-10.heading",
+      "text": "i18n:math.explanation.linear-function-term.scene-10.text"
+    }
+  ],
+  "labels": {
+    "point": "i18n:math.image.word.point",
+    "intercept": "i18n:math.image.word.intercept"
+  }
+}

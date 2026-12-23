@@ -13,7 +13,7 @@ const PC = {
   lift: {                                           // how heavy is 1 cm³?
     wood: [70, 280], iron: [380, 280], labelDy: 30, labelDx: [60, 60],
     move: [30, -70], cm3: [[212, 160], [522, 160]], cm3Cls: "note text-start",
-    calc: [[150, 60], [450, 60]]
+    calc: [[300, 50], [300, 92]]                     // both calculations one below the other (too wide side by side)
   },
   formula: { at: [300, 110], rows: [[300, 200], [300, 260]], lines: false },
   swim: {
@@ -51,28 +51,14 @@ const PHONE = {
   }
 };
 
-// labelled calculation, result in colour; twoLines: "= result" on the second line
-function result(D, [x, y], left, right, twoLines) {
-  const node = D.txt("", { class: "calc", x, y, opacity: 0 });
-  if (twoLines) {
-    D.el("tspan", { x }, node).textContent = left;
-    D.el("tspan", { x, dy: "1.3em" }, node).textContent = "= ";
-  } else {
-    D.el("tspan", {}, node).textContent = left + " = ";
-  }
-  D.el("tspan", { class: "calc__result" }, node).textContent = right;
-  return D.fadeIn(node, 500);
-}
-
 // draws draw() shrunk by k, moved by (dx, dy); k = 1 draws it unchanged
 function scaled(D, k, dx, dy, draw) {
-  if (k === 1) return draw();
-  const before = D.svg.childNodes.length, out = draw();
-  const added = [...D.svg.childNodes].slice(before);
-  const g = D.el("g", { transform: `translate(${dx} ${dy}) scale(${k})` });
-  added.forEach(node => g.appendChild(node));
-  return out;
+  return k === 1 ? draw() : D.collect(draw, { transform: `translate(${dx} ${dy}) scale(${k})` }).out;
 }
+
+// a calculation from its parts; signs (divide, times) and numbers with a decimal point come from the labels,
+// as they differ between languages
+function term(...parts) { return parts.join(" "); }
 
 function scenes(M) {
   const SIZE = M.size;
@@ -95,7 +81,7 @@ function scenes(M) {
         for (const cube of big.list) await D.fadeIn(cube, 160);
         ["3", "2", "2"].forEach((n, i) => D.txt(n, { class: "note note--big", x: V.marks[i][0], y: V.marks[i][1] }));
         await D.wait(300);
-        await result(D, V.calc, "3 · 2 · 2", "12 " + D.t("cm3"));
+        await D.calc(V.calc, term("3", D.t("times"), "2", D.t("times"), "2"), "12 " + D.t("cm3"));
       }
     },
     {
@@ -130,19 +116,19 @@ function scenes(M) {
         await Promise.all([lift(wood.list[7]), lift(iron.list[7])]);
         L.cm3.forEach(([x, y]) => D.fadeIn(D.txt("1 " + D.t("cm3"), { class: L.cm3Cls, x, y, opacity: 0 })));
         await D.wait(400);
-        await result(D, L.calc[0], "4 " + D.t("g") + " : 8", "0,5 " + D.t("g"));
-        await result(D, L.calc[1], "64 " + D.t("g") + " : 8", "8 " + D.t("g"));
+        await D.calc(L.calc[0], term("4", D.t("g"), D.t("divide"), "8"), term(D.t("half"), D.t("g"), D.t("perCm3")));
+        await D.calc(L.calc[1], term("64", D.t("g"), D.t("divide"), "8"), term("8", D.t("g"), D.t("perCm3")));
       }
     },
     {
       // the formula
       run: async function (D) {
         const F = M.formula;
-        const formula = D.txt("ρ = m : V", { class: "calc calc--formula", x: F.at[0], y: F.at[1], opacity: 0 });
+        const formula = D.txt(D.t("formula"), { class: "calc calc--formula", x: F.at[0], y: F.at[1], opacity: 0 });
         await D.fadeIn(formula, 500);
         await D.wait(400);
-        await result(D, F.rows[0], D.t("wood") + ": 4 " + D.t("g") + " : 8 " + D.t("cm3"), "0,5 " + D.t("gcm3"), F.lines);
-        await result(D, F.rows[1], D.t("iron") + ": 64 " + D.t("g") + " : 8 " + D.t("cm3"), "8 " + D.t("gcm3"), F.lines);
+        await D.calc(F.rows[0], term(D.t("wood") + ":", "4", D.t("g"), D.t("divide"), "8", D.t("cm3")), term(D.t("half"), D.t("gcm3")), F.lines);
+        await D.calc(F.rows[1], term(D.t("iron") + ":", "64", D.t("g"), D.t("divide"), "8", D.t("cm3")), term("8", D.t("gcm3")), F.lines);
         D.cheer();
       }
     },
@@ -173,13 +159,13 @@ function scenes(M) {
       // the key point
       run: async function (D) {
         const U = M.sum;
-        D.txt("ρ = m : V", { class: "calc calc--formula", x: U.formula[0], y: U.formula[1] });
+        D.txt(D.t("formula"), { class: "calc calc--formula", x: U.formula[0], y: U.formula[1] });
         block(D, U.wood[0], U.wood[1], "wood");
         block(D, U.iron[0], U.iron[1], "iron");
-        D.txt("0,5 " + D.t("gcm3"), { class: "note note--big", x: U.value[0][0], y: U.value[0][1] });
+        D.txt(term(D.t("half"), D.t("gcm3")), { class: "note note--big", x: U.value[0][0], y: U.value[0][1] });
         D.txt("8 " + D.t("gcm3"), { class: "note note--big", x: U.value[1][0], y: U.value[1][1] });
-        D.txt(D.t("light"), { class: "note small", x: U.word[0][0], y: U.word[0][1] });
-        D.txt(D.t("heavy"), { class: "note small", x: U.word[1][0], y: U.word[1][1] });
+        D.txt(D.t("lowDensity"), { class: "note small", x: U.word[0][0], y: U.word[0][1] });
+        D.txt(D.t("highDensity"), { class: "note small", x: U.word[1][0], y: U.word[1][1] });
         D.cheer();
       }
     }

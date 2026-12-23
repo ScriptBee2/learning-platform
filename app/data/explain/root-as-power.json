@@ -1,0 +1,23 @@
+{
+  "title": "i18n:math.explanation.root-as-power.title",
+  "subtitle": "i18n:math.explanation.root-as-power.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.root-as-power.scene-1.heading",
+      "text": "i18n:math.explanation.root-as-power.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-as-power.scene-2.heading",
+      "text": "i18n:math.explanation.root-as-power.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-as-power.scene-3.heading",
+      "text": "i18n:math.explanation.root-as-power.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-as-power.scene-4.heading",
+      "text": "i18n:math.explanation.root-as-power.scene-4.text"
+    }
+  ],
+  "labels": {}
+}

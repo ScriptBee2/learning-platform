@@ -45,9 +45,13 @@ function render(src, displayMode) {
   });
 }
 
-// '$…$' inside a text; the text itself is trusted HTML from i18n
+// '$…$' inside a text; the text itself is trusted HTML from i18n. A punctuation mark right after the formula
+// is glued to it, so it never starts a new line on its own.
 const inText = (text, big) =>
-  String(text).replace(/\$([^$]+)\$/g, (match, src) => render(big ? `\\displaystyle ${src}` : src, false));
+  String(text).replace(/\$([^$]+)\$([.,;:!?]*)/g, (match, src, mark) => {
+    const formula = render(big ? `\\displaystyle ${src}` : src, false);
+    return mark ? `<span class="math-glue">${formula}${mark}</span>` : formula;
+  });
 
 export const MathTex = {
   tex: (src, display = false) => render(src, display),

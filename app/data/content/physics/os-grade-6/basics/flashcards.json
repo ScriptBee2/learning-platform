@@ -4,35 +4,8 @@
       "front": "i18n:physics.basics.flashcard.light-shadow.title",
       "section": "light",
       "keyFact": "i18n:physics.basics.flashcard.light-shadow.key-fact",
-      "points": [
-        {
-          "term": "i18n:physics.basics.flashcard.light-shadow.point-1.term",
-          "text": "i18n:physics.basics.flashcard.light-shadow.point-1.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-shadow.point-2.term",
-          "text": "i18n:physics.basics.flashcard.light-shadow.point-2.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-shadow.point-3.term",
-          "text": "i18n:physics.basics.flashcard.light-shadow.point-3.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-shadow.point-4.term",
-          "text": "i18n:physics.basics.flashcard.light-shadow.point-4.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-shadow.point-5.term",
-          "text": "i18n:physics.basics.flashcard.light-shadow.point-5.text"
-        }
-      ],
       "explainBtn": "light-shadow",
       "pictures": [
-        {
-          "src": "assets/images/physics/light-source.svg",
-          "caption": "i18n:physics.basics.flashcard.light-shadow.image-1.caption",
-          "pcOnly": true
-        },
         {
           "src": "assets/images/physics/shadow.svg",
           "caption": "i18n:physics.basics.flashcard.light-shadow.image-2.caption",
@@ -44,28 +17,6 @@
       "front": "i18n:physics.basics.flashcard.light-mirror.title",
       "section": "light",
       "keyFact": "i18n:physics.basics.flashcard.light-mirror.key-fact",
-      "points": [
-        {
-          "term": "i18n:physics.basics.flashcard.light-mirror.point-1.term",
-          "text": "i18n:physics.basics.flashcard.light-mirror.point-1.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-mirror.point-2.term",
-          "text": "i18n:physics.basics.flashcard.light-mirror.point-2.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-mirror.point-3.term",
-          "text": "i18n:physics.basics.flashcard.light-mirror.point-3.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-mirror.point-4.term",
-          "text": "i18n:physics.basics.flashcard.light-mirror.point-4.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-mirror.point-5.term",
-          "text": "i18n:physics.basics.flashcard.light-mirror.point-5.text"
-        }
-      ],
       "explainBtn": "light-mirror",
       "pictures": [
         {
@@ -79,37 +30,11 @@
       "front": "i18n:physics.basics.flashcard.light-refraction.title",
       "section": "light",
       "keyFact": "i18n:physics.basics.flashcard.light-refraction.key-fact",
-      "points": [
-        {
-          "term": "i18n:physics.basics.flashcard.light-refraction.point-1.term",
-          "text": "i18n:physics.basics.flashcard.light-refraction.point-1.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-refraction.point-2.term",
-          "text": "i18n:physics.basics.flashcard.light-refraction.point-2.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-refraction.point-3.term",
-          "text": "i18n:physics.basics.flashcard.light-refraction.point-3.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-refraction.point-4.term",
-          "text": "i18n:physics.basics.flashcard.light-refraction.point-4.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-refraction.point-5.term",
-          "text": "i18n:physics.basics.flashcard.light-refraction.point-5.text"
-        }
-      ],
       "explainBtn": "light-refraction",
       "pictures": [
         {
           "src": "assets/images/physics/refraction.svg",
           "caption": "i18n:physics.basics.flashcard.light-refraction.image-1.caption"
-        },
-        {
-          "src": "assets/images/physics/stift-in-glass.svg",
-          "caption": "i18n:physics.basics.flashcard.light-refraction.image-2.caption"
         }
       ]
     },
@@ -117,39 +42,12 @@
       "front": "i18n:physics.basics.flashcard.light-lens.title",
       "section": "light",
       "keyFact": "i18n:physics.basics.flashcard.light-lens.key-fact",
-      "points": [
-        {
-          "term": "i18n:physics.basics.flashcard.light-lens.point-1.term",
-          "text": "i18n:physics.basics.flashcard.light-lens.point-1.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-lens.point-2.term",
-          "text": "i18n:physics.basics.flashcard.light-lens.point-2.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-lens.point-3.term",
-          "text": "i18n:physics.basics.flashcard.light-lens.point-3.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-lens.point-4.term",
-          "text": "i18n:physics.basics.flashcard.light-lens.point-4.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.light-lens.point-5.term",
-          "text": "i18n:physics.basics.flashcard.light-lens.point-5.text"
-        }
-      ],
       "explainBtn": "light-lens",
       "pictures": [
         {
           "src": "assets/images/physics/converging-lens.svg",
           "caption": "i18n:physics.basics.flashcard.light-lens.image-1.caption",
           "captionPcOnly": true
-        },
-        {
-          "src": "assets/images/physics/magnifier.svg",
-          "caption": "i18n:physics.basics.flashcard.light-lens.image-2.caption",
-          "pcOnly": true
         }
       ]
     },
@@ -157,40 +55,11 @@
       "front": "i18n:physics.basics.flashcard.motion.title",
       "section": "motion",
       "keyFact": "i18n:physics.basics.flashcard.motion.key-fact",
-      "items": [
-        {
-          "label": "i18n:physics.basics.flashcard.motion.formula-1.title",
-          "tex": "v = s : t"
-        }
-      ],
-      "points": [
-        {
-          "term": "i18n:physics.basics.flashcard.motion.point-1.term",
-          "text": "i18n:physics.basics.flashcard.motion.point-1.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.motion.point-2.term",
-          "text": "i18n:physics.basics.flashcard.motion.point-2.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.motion.point-3.term",
-          "text": "i18n:physics.basics.flashcard.motion.point-3.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.motion.point-4.term",
-          "text": "i18n:physics.basics.flashcard.motion.point-4.text"
-        }
-      ],
       "explainBtn": "speed",
       "pictures": [
         {
           "src": "assets/images/physics/basics-speed.svg",
           "caption": "i18n:physics.basics.flashcard.motion.image-1.caption"
-        },
-        {
-          "src": "assets/images/physics/basics-kinds-of-motion.svg",
-          "caption": "i18n:physics.basics.flashcard.motion.image-2.caption",
-          "pcOnly": true
         }
       ]
     },
@@ -198,40 +67,11 @@
       "front": "i18n:physics.basics.flashcard.density.title",
       "section": "density",
       "keyFact": "i18n:physics.basics.flashcard.density.key-fact",
-      "items": [
-        {
-          "label": "i18n:physics.basics.flashcard.density.formula-1.title",
-          "tex": "V = a \\cdot b \\cdot c"
-        },
-        {
-          "label": "i18n:physics.basics.flashcard.density.formula-2.title",
-          "tex": "\\rho = m : V"
-        }
-      ],
-      "itemsInRow": true,
-      "points": [
-        {
-          "term": "i18n:physics.basics.flashcard.density.point-1.term",
-          "text": "i18n:physics.basics.flashcard.density.point-1.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.density.point-2.term",
-          "text": "i18n:physics.basics.flashcard.density.point-2.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.density.point-3.term",
-          "text": "i18n:physics.basics.flashcard.density.point-3.text"
-        }
-      ],
       "explainBtn": "density",
       "pictures": [
         {
-          "src": "assets/images/physics/basics-cuboid.svg",
+          "src": "assets/images/physics/basics-density.svg",
           "caption": "i18n:physics.basics.flashcard.density.image-1.caption"
-        },
-        {
-          "src": "assets/images/physics/basics-float.svg",
-          "caption": "i18n:physics.basics.flashcard.density.image-2.caption"
         }
       ]
     },
@@ -239,33 +79,10 @@
       "front": "i18n:physics.basics.flashcard.temperature.title",
       "section": "temperature",
       "keyFact": "i18n:physics.basics.flashcard.temperature.key-fact",
-      "points": [
-        {
-          "term": "i18n:physics.basics.flashcard.temperature.point-1.term",
-          "text": "i18n:physics.basics.flashcard.temperature.point-1.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.temperature.point-2.term",
-          "text": "i18n:physics.basics.flashcard.temperature.point-2.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.temperature.point-3.term",
-          "text": "i18n:physics.basics.flashcard.temperature.point-3.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.temperature.point-4.term",
-          "text": "i18n:physics.basics.flashcard.temperature.point-4.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.temperature.point-5.term",
-          "text": "i18n:physics.basics.flashcard.temperature.point-5.text"
-        }
-      ],
       "explainBtn": "particles",
       "pictures": [
         {
-          "src": "assets/images/physics/basics-thermometer.svg",
-          "caption": "i18n:physics.basics.flashcard.temperature.image-1.caption"
+          "src": "assets/images/physics/basics-thermometer.svg"
         },
         {
           "src": "assets/images/physics/basics-particles.svg",
@@ -277,28 +94,6 @@
       "front": "i18n:physics.basics.flashcard.circuits.title",
       "section": "electricity",
       "keyFact": "i18n:physics.basics.flashcard.circuits.key-fact",
-      "points": [
-        {
-          "term": "i18n:physics.basics.flashcard.circuits.point-1.term",
-          "text": "i18n:physics.basics.flashcard.circuits.point-1.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.circuits.point-2.term",
-          "text": "i18n:physics.basics.flashcard.circuits.point-2.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.circuits.point-3.term",
-          "text": "i18n:physics.basics.flashcard.circuits.point-3.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.circuits.point-4.term",
-          "text": "i18n:physics.basics.flashcard.circuits.point-4.text"
-        },
-        {
-          "term": "i18n:physics.basics.flashcard.circuits.point-5.term",
-          "text": "i18n:physics.basics.flashcard.circuits.point-5.text"
-        }
-      ],
       "explainBtn": "circuit",
       "pictures": [
         {

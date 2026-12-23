@@ -1,0 +1,27 @@
+{
+  "title": "i18n:math.explanation.root-power.title",
+  "subtitle": "i18n:math.explanation.root-power.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.root-power.scene-1.heading",
+      "text": "i18n:math.explanation.root-power.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-power.scene-2.heading",
+      "text": "i18n:math.explanation.root-power.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-power.scene-3.heading",
+      "text": "i18n:math.explanation.root-power.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-power.scene-4.heading",
+      "text": "i18n:math.explanation.root-power.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.root-power.scene-5.heading",
+      "text": "i18n:math.explanation.root-power.scene-5.text"
+    }
+  ],
+  "labels": {}
+}

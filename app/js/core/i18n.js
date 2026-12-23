@@ -1,4 +1,4 @@
-// All texts come from i18n/<lang>.json, with German as fallback (DESIGN.md: Texte und Sprachen). No DOM here.
+// All texts come from i18n/<lang>.json, with German as fallback (design/i18n.md). No DOM here.
 // German is loaded first and on its own, so the error display has texts even when catalog.json is missing.
 import { fetchJson } from "./paths.js";
 

@@ -1,0 +1,46 @@
+{
+  "title": "i18n:math.explanation.linear-parallel.title",
+  "subtitle": "i18n:math.explanation.linear-parallel.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-1.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-2.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-3.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-4.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-5.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-6.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-6.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-7.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-7.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-8.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-8.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-parallel.scene-9.heading",
+      "text": "i18n:math.explanation.linear-parallel.scene-9.text"
+    }
+  ],
+  "labels": {
+    "point": "i18n:math.image.word.point",
+    "intercept": "i18n:math.image.word.intercept"
+  }
+}

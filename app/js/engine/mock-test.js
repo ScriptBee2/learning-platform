@@ -2,7 +2,7 @@
 // choice „timed“ or „practice“; timed runs a clock and shows results only when done; practice shows tips and results
 // at once. Result first, then the worked solution of the exercises (openSolution). The tests: list in the sidebar
 // (PC) and a picker over the sheet (phone). Nothing is stored: a reload starts with the choice again.
-import { cloneTemplate, translateDom, loadTemplates } from "../core/dom.js";
+import { cloneTemplate, translateDom, loadTemplates, inlineSvg } from "../core/dom.js";
 import { url } from "../core/paths.js";
 import { resolveTexts } from "../core/i18n.js";
 import { MathTex, setMath } from "../core/math.js";
@@ -14,6 +14,8 @@ export const MAIN = {
   frame: "scroll",
 };
 
+// groups of the tests in the sidebar, in this order; a test without "kind" is a single topic
+const GROUPS = ["topic", "mixed"];
 const SECOND = 1000;
 const clock = ms => {
   const total = Math.max(0, Math.round(ms / SECOND));
@@ -92,11 +94,29 @@ export async function mount(container, raw, ctx) {
     clockEl.textContent = clock(left);
   };
 
+  // a picture of the part (field image or resultImage): the box is shown at once, the picture comes when it is
+  // loaded; one that fails is left out (inlineSvg reports it)
+  const picture = (holder, path) => {
+    if (typeof path !== "string") return;
+    holder.hidden = false;
+    inlineSvg(path).then(svg => {
+      if (!svg) return holder.remove();
+      translateDom(svg, t);
+      holder.append(svg);
+    });
+  };
+
   const part = (item, number) => {
     const box = cloneTemplate("mock-test-part").firstElementChild;
     translateDom(box, t);
     box.querySelector(".mock-test__label").textContent = `${item.label})`;
-    setMath(box.querySelector(".mock-test__question"), MathTex.big(item.question), t);
+    const partPrompt = box.querySelector(".mock-test__part-prompt");
+    if (item.prompt) partPrompt.textContent = item.prompt;
+    else partPrompt.remove();
+    const question = box.querySelector(".mock-test__question");
+    if (item.question) setMath(question, MathTex.big(item.question), t);
+    else question.remove();   // a reading task: only the picture
+    picture(box.querySelector(".mock-test__image"), item.image);
     const tipButton = box.querySelector(".mock-test__tip-button");
     const tip = box.querySelector(".mock-test__tip");
     tipButton.textContent = `💡 ${t("exercises.hint")}`;
@@ -111,13 +131,18 @@ export async function mount(container, raw, ctx) {
     const resultButton = box.querySelector(".mock-test__result-button");
     const result = box.querySelector(".mock-test__result");
     const solution = box.querySelector(".mock-test__solution");
-    setMath(result.querySelector(".mock-test__result-formula"), MathTex.big(item.result), t);
+    const resultFormula = result.querySelector(".mock-test__result-formula");
+    if (item.result) setMath(resultFormula, MathTex.big(item.result), t);
+    else resultFormula.remove();   // a drawing task: only the picture
+    picture(result.querySelector(".mock-test__result-image"), item.resultImage);
     solution.textContent = `${t("exercises.show-solution")} →`;
+    // a part without a worked solution yet: the result only, no link to the solution
+    const worked = Array.isArray(item.solution) && item.solution.length > 0;
     resultButton.addEventListener("click", () => {
       result.hidden = false;
-      solution.hidden = false;
+      solution.hidden = !worked;
       resultButton.hidden = true;
-      solution.focus();
+      if (worked) solution.focus();
     });
     solution.addEventListener("click", async () => {
       solution.disabled = true;
@@ -152,13 +177,16 @@ export async function mount(container, raw, ctx) {
       const section = cloneTemplate("mock-test-task").firstElementChild;
       section.querySelector(".mock-test__number").textContent = t("mock-test.task", { n: n + 1 });
       section.querySelector(".mock-test__points").textContent = t("mock-test.points", { points: task.points });
-      section.querySelector(".mock-test__prompt").textContent = task.prompt;
+      // the task's prompt only says what holds for all its parts; without one the line is left out
+      const prompt = section.querySelector(".mock-test__prompt");
+      if (task.prompt) prompt.textContent = task.prompt;
+      else prompt.remove();
       section.querySelector(".mock-test__parts").append(...task.parts.map(item => part(item, n + 1)));
       content.append(section);
     });
     setState("waiting");
     for (const list of lists) {
-      list.querySelectorAll(".level-card").forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)));
+      list.querySelectorAll(".level-card").forEach(button => button.setAttribute("aria-pressed", String(Number(button.dataset.test) === index)));
     }
     if (pickerButton) {
       pickerButton.querySelector(".level-card__name").textContent = test.title;
@@ -180,25 +208,32 @@ export async function mount(container, raw, ctx) {
   });
   stop.addEventListener("click", () => finish(false));
 
-  // the tests: a list in the sidebar (PC) and the picker over the sheet (phone), also for a single test
+  // the tests: in the sidebar (PC) one panel per group (single topics, mixed tests), and the picker over the
+  // sheet (phone), also for a single test
   const lists = [];
   let pickerButton = null;
-  let panel = null;
-  {
-    panel = cloneTemplate("panel").firstElementChild;
-    panel.dataset.block = "mock-test";
-    const title = panel.querySelector(".panel__title");
+  const panel = document.createDocumentFragment();
+  for (const kind of GROUPS) {
+    const members = tests.map((test, i) => [test, i]).filter(([test]) => (test.kind ?? "topic") === kind);
+    if (!members.length) continue;
+    const group = cloneTemplate("panel").firstElementChild;
+    group.dataset.block = "mock-test";
+    const title = group.querySelector(".panel__title");
     title.innerHTML = iconSvg("pencil");
-    title.append(t("mock-test.tests"));
+    title.append(t(`mock-test.group.${kind}`));
     const list = document.createElement("div");
     list.className = "mock-test__list";
-    list.append(...tests.map((test, i) => {
+    list.append(...members.map(([test, i]) => {
       const button = card(test, null, t);
+      button.dataset.test = i;
       button.addEventListener("click", () => show(i));
       return button;
     }));
-    panel.append(list);
+    group.append(list);
+    panel.append(group);
     lists.push(list);
+  }
+  {
 
     const picker = root.querySelector(".mock-test__picker");
     picker.hidden = false;
@@ -213,6 +248,7 @@ export async function mount(container, raw, ctx) {
     };
     pickerList.append(...tests.map((test, i) => {
       const button = card(test, null, t);
+      button.dataset.test = i;
       button.addEventListener("click", () => {
         setOpen(false);
         show(i);

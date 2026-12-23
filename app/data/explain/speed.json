@@ -48,6 +48,9 @@
     "min": "i18n:physics.explanation.speed.caption.min",
     "car": "i18n:physics.explanation.speed.caption.car",
     "bus": "i18n:physics.explanation.speed.caption.bus",
-    "pause": "i18n:physics.explanation.speed.caption.pause"
+    "pause": "i18n:physics.explanation.speed.caption.pause",
+    "divide": "i18n:physics.explanation.speed.caption.divide",
+    "times": "i18n:physics.explanation.speed.caption.times",
+    "formula": "i18n:physics.explanation.speed.caption.formula"
   }
 }

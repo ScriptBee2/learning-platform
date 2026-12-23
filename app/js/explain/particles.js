@@ -1,7 +1,4 @@
-import { drawTools } from "../engine/draw.js";
-
-const linear = t => t;
-const LONG = 600000;   // particles keep moving until you click on
+import { drawTools, linear } from "../engine/draw.js";
 
 // One layout sheet per stage: PC landscape (600 × 340), phone portrait (260 × 270), as in light-shadow.
 // On the phone the particles are smaller (r 7 instead of 9), the text stays the same size.
@@ -67,18 +64,17 @@ const PHONE = {
   }
 };
 
-// lets particles move; speedAt(seconds) gives the speed, onFrame(seconds) for further changes
-function animate(D, groups, speedAt, onFrame) {
-  let last = 0;
-  return D.tween(LONG, t => {
-    const seconds = t * LONG / 1000, dt = Math.min(0.05, seconds - last);
-    last = seconds;
+// lets particles move until the next step: moves = [[group, speedAt(seconds)], …],
+// onFrame(seconds) for further changes
+function animate(D, moves, onFrame) {
+  return D.loop((seconds, dt) => {
     if (onFrame) onFrame(seconds);
-    for (const group of groups) group.step(dt, speedAt(seconds));
-  }, linear);
+    for (const [group, speedAt] of moves) group.step(dt, speedAt(seconds));
+  });
 }
 
-function scenes(M) {
+// random: source of chance for the places and directions of the particles
+function scenes(M, random = Math.random) {
   const R = M.r;
 
   return [
@@ -92,11 +88,12 @@ function scenes(M) {
         ];
         const thermo = D.thermometer(T.x, T.top, T.bottom, -10, 110, marks);
         const value = D.txt("", { class: "calc", x: T.value[0], y: T.value[1] });
+        const show = c => { thermo.set(c); value.textContent = D.t("celsius", { n: Math.round(c) }); };
         thermo.set(-10);
         await D.wait(500);
-        await D.tween(3000, t => { const c = -10 + 110 * t; thermo.set(c); value.textContent = Math.round(c) + " °C"; });
+        await D.tween(3000, t => show(-10 + 110 * t));
         await D.wait(300);
-        await D.tween(1200, t => { const c = 100 - 80 * t; thermo.set(c); value.textContent = Math.round(c) + " °C"; });
+        await D.tween(1200, t => show(100 - 80 * t));
       }
     },
     {
@@ -104,10 +101,10 @@ function scenes(M) {
       run: async function (D) {
         const box = M.tiny.box;
         D.vessel(box);
-        const gas = D.particles(box, "gas", { n: M.tiny.n, r: R });
+        const gas = D.particles(box, "gas", { n: M.tiny.n, r: R }, undefined, random);
         gas.setHeat(0.4);
         D.txt(D.t("tiny"), { class: "note small", x: M.tiny.label[0], y: M.tiny.label[1] });
-        await animate(D, [gas], () => 40);
+        await animate(D, [[gas, () => 40]]);
       }
     },
     {
@@ -115,10 +112,10 @@ function scenes(M) {
       run: async function (D) {
         const W = M.warmer, box = W.box;
         D.vessel(box);
-        const gas = D.particles(box, "gas", { n: W.n, r: R });
+        const gas = D.particles(box, "gas", { n: W.n, r: R }, undefined, random);
         const thermo = D.thermometer(W.thermo[0], W.thermo[1], W.thermo[2], 0, 100, [{ c: 10, text: D.t("cold") }, { c: 90, text: D.t("warm") }]);
         const heatAt = s => s < 1 ? 0 : s < 6 ? (s - 1) / 5 : s < 7 ? 1 : s < 10 ? 1 - (s - 7) / 3 * 0.8 : 0.2;
-        await animate(D, [gas], s => 20 + 260 * heatAt(s), s => { const h = heatAt(s); gas.setHeat(h); thermo.set(h * 100); });
+        await animate(D, [[gas, s => 20 + 260 * heatAt(s)]], s => { const h = heatAt(s); gas.setHeat(h); thermo.set(h * 100); });
       }
     },
     {
@@ -126,9 +123,9 @@ function scenes(M) {
       run: async function (D) {
         const S = M.states, boxes = S.boxes;
         boxes.forEach(box => D.vessel(box));
-        const solid = D.particles(boxes[0], "solid", { ...S.solid, r: R });
-        const liquid = D.particles(boxes[1], "liquid", { n: S.liquid, fill: 0.55, r: R });
-        const gas = D.particles(boxes[2], "gas", { n: S.gas, r: R });
+        const solid = D.particles(boxes[0], "solid", { ...S.solid, r: R }, undefined, random);
+        const liquid = D.particles(boxes[1], "liquid", { n: S.liquid, fill: 0.55, r: R }, undefined, random);
+        const gas = D.particles(boxes[2], "gas", { n: S.gas, r: R }, undefined, random);
         solid.setHeat(0); liquid.setHeat(0.45); gas.setHeat(1);
         [["solid", "ice"], ["liquid", "water"], ["gas", "steam"]].forEach(([state, example], k) => {
           const name = S.name(boxes[k]), ex = S.example(boxes[k]);
@@ -136,11 +133,7 @@ function scenes(M) {
           D.txt(D.t(example), { class: ex.cls, x: ex.x, y: ex.y });
         });
         D.txt(D.t("warmer"), { class: "note small", x: S.hint[0], y: S.hint[1] });
-        let last = 0;
-        await D.tween(LONG, t => {
-          const s = t * LONG / 1000, dt = Math.min(0.05, s - last); last = s;
-          solid.step(dt, 40); liquid.step(dt, 40); gas.step(dt, 220);
-        }, linear);
+        await animate(D, [[solid, () => 40], [liquid, () => 40], [gas, () => 220]]);
       }
     },
     {
@@ -148,11 +141,14 @@ function scenes(M) {
       run: async function (D) {
         const E = M.expand;
         const outline = D.el("rect", { class: "expand-outline", rx: 6 });
-        const solid = D.particles(E.box, "solid", { cols: E.cols, rows: E.rows, spacing: E.spacing, r: R });
+        const solid = D.particles(E.box, "solid", { cols: E.cols, rows: E.rows, spacing: E.spacing, r: R }, undefined, random);
+        // the outline of the cold substance stays, faint, to compare with
+        const cold = solid.bounds();
+        D.el("rect", { class: "expand-outline", rx: 6, opacity: 0.45, x: cold.x - 8, y: cold.y - 8, width: cold.w + 16, height: cold.h + 16 });
         const thermo = D.thermometer(E.thermo[0], E.thermo[1], E.thermo[2], 0, 100, []);
         const label = D.txt(D.t("cold"), { class: E.label.cls, x: E.label.x, y: E.label.y });
         const heatAt = s => s < 1 ? 0 : s < 5 ? (s - 1) / 4 : 1;
-        await animate(D, [solid], s => 20 + 160 * heatAt(s), s => {
+        await animate(D, [[solid, s => 20 + 160 * heatAt(s)]], s => {
           const h = heatAt(s);
           solid.setHeat(h); solid.setSpacing(E.spacing + E.grow * h); thermo.set(h * 100);
           const b = solid.bounds();
@@ -183,8 +179,8 @@ function scenes(M) {
         const bonds = D.el("g", { opacity: 0 });
         ice.forEach((a, i) => ice.slice(i + 1).forEach(b => { if (Math.abs(Math.hypot(a.x - b.x, a.y - b.y) - side) < 1) D.el("line", { x1: a.x, y1: a.y, x2: b.x, y2: b.y, class: "ice-bond" }, bonds); }));
         const parts = ice.map(target => ({
-          target, x: box.x + r + Math.random() * (box.w - 2 * r), y: waterTop + r + Math.random() * (bottom - waterTop - 2 * r),
-          vx: Math.random() - 0.5, vy: Math.random() - 0.5, node: D.el("circle", { r, class: "particle" })
+          target, x: box.x + r + random() * (box.w - 2 * r), y: waterTop + r + random() * (bottom - waterTop - 2 * r),
+          vx: random() - 0.5, vy: random() - 0.5, node: D.el("circle", { r, class: "particle" })
         }));
         parts.forEach(p => D.setParticleHeat(p.node, 0.35));
         const level = (y, text, cls) => {
@@ -211,11 +207,9 @@ function scenes(M) {
         level(iceTop, D.t("iceLevel"), "level-line--ice");
         D.fadeIn(D.txt(D.t("moreSpace"), { class: I.title.cls, x: I.title.x, y: I.title.y, opacity: 0 }));
         D.cheer();
-        last = 0;
-        await D.tween(LONG, t => {
-          const sec = t * LONG / 1000;
+        await D.loop(sec => {
           parts.forEach(p => { p.node.setAttribute("cx", p.target.x + Math.sin(sec * 9 + p.vx * 9) * 1.5); p.node.setAttribute("cy", p.target.y + Math.sin(sec * 11 + p.vy * 9) * 1.5); });
-        }, linear);
+        });
       }
     },
     {
@@ -238,15 +232,14 @@ function scenes(M) {
         await D.wait(600);
         await D.tween(2200, t => ice.setAttribute("height", L.ice * t));
         D.fadeIn(D.txt(D.t("iceTop"), { class: "note note--big", x: (L.left + L.right) / 2, y: top + L.iceLabel, opacity: 0 }));
-        D.fadeIn(D.txt("0 °C", { class: "note text-start", x: L.zero[0], y: top + L.zero[1], opacity: 0 }));
+        D.fadeIn(D.txt(D.t("celsius", { n: 0 }), { class: "note text-start", x: L.zero[0], y: top + L.zero[1], opacity: 0 }));
         await D.wait(400);
         D.fadeIn(D.txt(D.t("bottom4"), { class: "note note--big text-start", x: L.four[0], y: L.four[1], opacity: 0 }));
         D.cheer();
-        await D.tween(LONG, t => {
-          const sec = t * LONG / 1000;
+        await D.loop(sec => {
           fishes[0].setAttribute("transform", `translate(${f1.cx + Math.sin(sec * 0.8) * f1.amp} ${f1.cy + Math.sin(sec * 1.7) * 4}) scale(${Math.cos(sec * 0.8) > 0 ? -1 : 1} 1)`);
           fishes[1].setAttribute("transform", `translate(${f2.cx + Math.sin(sec * 0.6 + 2) * f2.amp} ${f2.cy + Math.sin(sec * 1.3) * 4}) scale(${Math.cos(sec * 0.6 + 2) > 0 ? -1 : 1} 1)`);
-        }, linear);
+        });
       }
     },
     {
@@ -254,18 +247,15 @@ function scenes(M) {
       run: async function (D) {
         const U = M.sum, boxes = U.boxes;
         boxes.forEach(box => D.vessel(box));
-        const cold = D.particles(boxes[0], "gas", { n: U.n, r: R }), warm = D.particles(boxes[1], "gas", { n: U.n, r: R });
+        const cold = D.particles(boxes[0], "gas", { n: U.n, r: R }, undefined, random);
+        const warm = D.particles(boxes[1], "gas", { n: U.n, r: R }, undefined, random);
         cold.setHeat(0); warm.setHeat(1);
         D.txt(D.t("cold"), { class: "note note--big", x: U.name[0][0], y: U.name[0][1] });
         D.txt(D.t("warm"), { class: "note note--big", x: U.name[1][0], y: U.name[1][1] });
         D.txt(D.t("slow"), { class: "note", x: U.word[0][0], y: U.word[0][1] });
         D.txt(D.t("fast"), { class: "note", x: U.word[1][0], y: U.word[1][1] });
         D.cheer();
-        let last = 0;
-        await D.tween(LONG, t => {
-          const s = t * LONG / 1000, dt = Math.min(0.05, s - last); last = s;
-          cold.step(dt, 25); warm.step(dt, 240);
-        }, linear);
+        await animate(D, [[cold, () => 25], [warm, () => 240]]);
       }
     }
   ];

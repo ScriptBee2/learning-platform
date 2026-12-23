@@ -1,0 +1,2119 @@
+{
+  "tasks": [
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.read-m-n",
+      "question": "f(x) = 3x - 2",
+      "note": "i18n:math.linear-functions.exercise.function-term-001.note",
+      "result": "m = 3;\\quad n = -2",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-001.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-001.solution-1.text",
+          "tex": "f(x) = 3x - 2 = 3 \\cdot x + (-2)"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-001.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-001.solution-2.text",
+          "tex": "m = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-001.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-001.solution-3.text",
+          "tex": "n = -2"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.read-m-n",
+      "question": "f(x) = -2x + 5",
+      "note": "i18n:math.linear-functions.exercise.function-term-002.note",
+      "result": "m = -2;\\quad n = 5",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-002.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-002.solution-1.text",
+          "tex": "f(x) = -2x + 5 = -2 \\cdot x + 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-002.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-002.solution-2.text",
+          "tex": "m = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-002.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-002.solution-3.text",
+          "tex": "n = 5"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.read-m-n",
+      "question": "f(x) = x + 4",
+      "note": "i18n:math.linear-functions.exercise.function-term-003.note",
+      "result": "m = 1;\\quad n = 4",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-003.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-003.solution-1.text",
+          "tex": "f(x) = x + 4 = 1 \\cdot x + 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-003.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-003.solution-2.text",
+          "tex": "m = 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-003.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-003.solution-3.text",
+          "tex": "n = 4"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.read-m-n",
+      "question": "f(x) = 7 - 3x",
+      "note": "i18n:math.linear-functions.exercise.function-term-004.note",
+      "result": "m = -3;\\quad n = 7",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-004.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-004.solution-1.text",
+          "tex": "f(x) = 7 - 3x = -3x + 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-004.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-004.solution-2.text",
+          "tex": "= -3 \\cdot x + 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-004.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-004.solution-3.text",
+          "tex": "m = -3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-004.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-004.solution-4.text",
+          "tex": "n = 7"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.read-m-n",
+      "question": "f(x) = \\frac{1}{2}x - 1",
+      "note": "i18n:math.linear-functions.exercise.function-term-005.note",
+      "result": "m = \\frac{1}{2};\\quad n = -1",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-005.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-005.solution-1.text",
+          "tex": "f(x) = \\frac{1}{2}x - 1 = \\frac{1}{2} \\cdot x + (-1)"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-005.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-005.solution-2.text",
+          "tex": "m = \\frac{1}{2}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-005.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-005.solution-3.text",
+          "tex": "n = -1"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.read-m-n",
+      "question": "f(x) = 2(x - 3) + 1",
+      "note": "i18n:math.linear-functions.exercise.function-term-006.note",
+      "result": "m = 2;\\quad n = -5",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-006.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-006.solution-1.text",
+          "tex": "f(x) = 2(x - 3) + 1 = 2x - 6 + 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-006.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-006.solution-2.text",
+          "tex": "= 2x - 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-006.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-006.solution-3.text",
+          "tex": "= 2 \\cdot x + (-5)"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-006.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-006.solution-4.text",
+          "tex": "m = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-006.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-006.solution-5.text",
+          "tex": "n = -5"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.read-m-n",
+      "question": "3x + y = 6",
+      "note": "i18n:math.linear-functions.exercise.function-term-007.note",
+      "result": "m = -3;\\quad n = 6",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-007.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-007.solution-1.text",
+          "tex": "3x + y = 6 \\quad | -3x \\;\\Rightarrow\\; y = -3x + 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-007.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-007.solution-2.text",
+          "tex": "y = -3x + 6 = -3 \\cdot x + 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-007.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-007.solution-3.text",
+          "tex": "m = -3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-007.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-007.solution-4.text",
+          "tex": "n = 6"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.monotony",
+      "question": "f(x) = 2x - 3",
+      "note": "i18n:math.linear-functions.exercise.function-term-008.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.function-term-008.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-008.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-008.solution-1.text",
+          "tex": "m = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-008.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-008.solution-2.text",
+          "tex": "m = 2 > 0"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.monotony",
+      "question": "f(x) = -3x + 4",
+      "note": "i18n:math.linear-functions.exercise.function-term-009.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.function-term-009.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-009.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-009.solution-1.text",
+          "tex": "m = -3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-009.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-009.solution-2.text",
+          "tex": "m = -3 < 0"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.monotony",
+      "question": "f(x) = 5 - 2x",
+      "note": "i18n:math.linear-functions.exercise.function-term-010.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.function-term-010.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-010.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-010.solution-1.text",
+          "tex": "f(x) = 5 - 2x = -2x + 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-010.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-010.solution-2.text",
+          "tex": "m = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-010.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-010.solution-3.text",
+          "tex": "m = -2 < 0"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.monotony",
+      "question": "f(x) = -4 + x",
+      "note": "i18n:math.linear-functions.exercise.function-term-011.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.function-term-011.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-011.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-011.solution-1.text",
+          "tex": "f(x) = -4 + x = x - 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-011.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-011.solution-2.text",
+          "tex": "m = 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-011.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-011.solution-3.text",
+          "tex": "m = 1 > 0"
+        }
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.monotony",
+      "question": "2x - y = 1",
+      "note": "i18n:math.linear-functions.exercise.function-term-012.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.function-term-012.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-012.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-012.solution-1.text",
+          "tex": "2x - y = 1 \\quad | -2x \\;\\Rightarrow\\; -y = -2x + 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-012.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-012.solution-2.text",
+          "tex": "-y = -2x + 1 \\quad | \\div (-1) \\;\\Rightarrow\\; y = 2x - 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-012.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-012.solution-3.text",
+          "tex": "m = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.function-term-012.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.function-term-012.solution-4.text",
+          "tex": "m = 2 > 0"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.point-test",
+      "question": "f(x) = 3x + 1;\\quad P(2 \\mid 7)",
+      "note": "i18n:math.linear-functions.exercise.points-001.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.points-001.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-001.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-001.solution-1.text",
+          "tex": "f(2) = 3 \\cdot 2 + 1 = 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-001.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-001.solution-2.text",
+          "tex": "7 = 7"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.point-test",
+      "question": "f(x) = -2x + 4;\\quad P(3 \\mid 2)",
+      "note": "i18n:math.linear-functions.exercise.points-002.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.points-002.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-002.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-002.solution-1.text",
+          "tex": "f(3) = -2 \\cdot 3 + 4 = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-002.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-002.solution-2.text",
+          "tex": "-2 \\neq 2"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.point-test",
+      "question": "f(x) = 0\\komma5x - 2;\\quad P(6 \\mid 1)",
+      "note": "i18n:math.linear-functions.exercise.points-003.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.points-003.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-003.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-003.solution-1.text",
+          "tex": "f(6) = 0\\komma5 \\cdot 6 - 2 = 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-003.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-003.solution-2.text",
+          "tex": "1 = 1"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.point-test",
+      "question": "f(x) = -3x + 2;\\quad P(-2 \\mid -4)",
+      "note": "i18n:math.linear-functions.exercise.points-004.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.points-004.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-004.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-004.solution-1.text",
+          "tex": "f(-2) = -3 \\cdot (-2) + 2 = 8"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-004.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-004.solution-2.text",
+          "tex": "8 \\neq -4"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.missing-coordinate",
+      "question": "f(x) = 2x + 3;\\quad P(4 \\mid y)",
+      "note": "i18n:math.linear-functions.exercise.points-005.note",
+      "result": "P(4 \\mid 11)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-005.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-005.solution-1.text",
+          "tex": "f(4) = 2 \\cdot 4 + 3 = 11"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-005.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-005.solution-2.text",
+          "tex": "P(4 \\mid 11)"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.missing-coordinate",
+      "question": "f(x) = -x + 6;\\quad P(2 \\mid y)",
+      "note": "i18n:math.linear-functions.exercise.points-006.note",
+      "result": "P(2 \\mid 4)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-006.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-006.solution-1.text",
+          "tex": "f(2) = -2 + 6 = 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-006.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-006.solution-2.text",
+          "tex": "P(2 \\mid 4)"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.missing-coordinate",
+      "question": "f(x) = \\frac{1}{3}x + 2;\\quad P(-6 \\mid y)",
+      "note": "i18n:math.linear-functions.exercise.points-007.note",
+      "result": "P(-6 \\mid 0)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-007.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-007.solution-1.text",
+          "tex": "f(-6) = \\frac{1}{3} \\cdot (-6) + 2 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-007.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-007.solution-2.text",
+          "tex": "P(-6 \\mid 0)"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.missing-coordinate",
+      "question": "f(x) = 2x - 3;\\quad P(x \\mid 7)",
+      "note": "i18n:math.linear-functions.exercise.points-008.note",
+      "result": "P(5 \\mid 7)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-008.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-008.solution-1.text",
+          "tex": "2x - 3 = 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-008.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-008.solution-2.text",
+          "tex": "2x - 3 = 7 \\quad | +3 \\;\\Rightarrow\\; 2x = 10"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-008.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.points-008.solution-3.text",
+          "tex": "2x = 10 \\quad | \\div 2 \\;\\Rightarrow\\; x = 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-008.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.points-008.solution-4.text",
+          "tex": "P(5 \\mid 7)"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.missing-coordinate",
+      "question": "f(x) = -3x + 4;\\quad P(x \\mid 10)",
+      "note": "i18n:math.linear-functions.exercise.points-009.note",
+      "result": "P(-2 \\mid 10)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-009.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-009.solution-1.text",
+          "tex": "-3x + 4 = 10"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-009.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-009.solution-2.text",
+          "tex": "-3x + 4 = 10 \\quad | -4 \\;\\Rightarrow\\; -3x = 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-009.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.points-009.solution-3.text",
+          "tex": "-3x = 6 \\quad | \\div (-3) \\;\\Rightarrow\\; x = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-009.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.points-009.solution-4.text",
+          "tex": "P(-2 \\mid 10)"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.missing-coordinate",
+      "question": "f(x) = 4x + 1;\\quad P(x \\mid 3)",
+      "note": "i18n:math.linear-functions.exercise.points-010.note",
+      "result": "P(0\\komma5 \\mid 3)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-010.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-010.solution-1.text",
+          "tex": "4x + 1 = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-010.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-010.solution-2.text",
+          "tex": "4x + 1 = 3 \\quad | -1 \\;\\Rightarrow\\; 4x = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-010.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.points-010.solution-3.text",
+          "tex": "4x = 2 \\quad | \\div 4 \\;\\Rightarrow\\; x = 0\\komma5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-010.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.points-010.solution-4.text",
+          "tex": "P(0\\komma5 \\mid 3)"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.missing-coordinate",
+      "question": "f(x) = 0\\komma5x - 1;\\quad P(x \\mid -3)",
+      "note": "i18n:math.linear-functions.exercise.points-011.note",
+      "result": "P(-4 \\mid -3)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-011.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-011.solution-1.text",
+          "tex": "0\\komma5x - 1 = -3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-011.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-011.solution-2.text",
+          "tex": "0\\komma5x - 1 = -3 \\quad | +1 \\;\\Rightarrow\\; 0\\komma5x = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-011.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.points-011.solution-3.text",
+          "tex": "0\\komma5x = -2 \\quad | \\div 0\\komma5 \\;\\Rightarrow\\; x = -4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-011.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.points-011.solution-4.text",
+          "tex": "P(-4 \\mid -3)"
+        }
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.point-test",
+      "question": "2x - y = 3;\\quad P(4 \\mid 5)",
+      "note": "i18n:math.linear-functions.exercise.points-012.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.points-012.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.points-012.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.points-012.solution-1.text",
+          "tex": "2x - y = 3 \\quad | -2x \\;\\Rightarrow\\; -y = -2x + 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-012.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.points-012.solution-2.text",
+          "tex": "-y = -2x + 3 \\quad | \\div (-1) \\;\\Rightarrow\\; y = 2x - 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-012.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.points-012.solution-3.text",
+          "tex": "y = 2 \\cdot 4 - 3 = 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.points-012.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.points-012.solution-4.text",
+          "tex": "5 = 5"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.slope",
+      "question": "P(1 \\mid 2);\\quad Q(3 \\mid 8)",
+      "note": "i18n:math.linear-functions.exercise.slope-001.note",
+      "result": "m = 3",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-001.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-001.solution-1.text",
+          "tex": "m = \\frac{y_2 - y_1}{x_2 - x_1}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-001.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-001.solution-2.text",
+          "tex": "= \\frac{8 - 2}{3 - 1}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-001.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-001.solution-3.text",
+          "tex": "= \\frac{6}{2} = 3"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.slope",
+      "question": "P(0 \\mid 5);\\quad Q(2 \\mid 1)",
+      "note": "i18n:math.linear-functions.exercise.slope-002.note",
+      "result": "m = -2",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-002.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-002.solution-1.text",
+          "tex": "m = \\frac{y_2 - y_1}{x_2 - x_1}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-002.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-002.solution-2.text",
+          "tex": "= \\frac{1 - 5}{2 - 0}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-002.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-002.solution-3.text",
+          "tex": "= \\frac{-4}{2} = -2"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.slope",
+      "question": "P(-2 \\mid 5);\\quad Q(4 \\mid -1)",
+      "note": "i18n:math.linear-functions.exercise.slope-003.note",
+      "result": "m = -1",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-003.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-003.solution-1.text",
+          "tex": "m = \\frac{y_2 - y_1}{x_2 - x_1}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-003.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-003.solution-2.text",
+          "tex": "= \\frac{-1 - 5}{4 - (-2)}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-003.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-003.solution-3.text",
+          "tex": "= \\frac{-6}{6} = -1"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.slope",
+      "question": "P(2 \\mid 1);\\quad Q(6 \\mid 3)",
+      "note": "i18n:math.linear-functions.exercise.slope-004.note",
+      "result": "m = 0\\komma5",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-004.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-004.solution-1.text",
+          "tex": "m = \\frac{y_2 - y_1}{x_2 - x_1}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-004.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-004.solution-2.text",
+          "tex": "= \\frac{3 - 1}{6 - 2}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-004.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-004.solution-3.text",
+          "tex": "= \\frac{2}{4} = 0\\komma5"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.slope",
+      "question": "P(-1 \\mid -4);\\quad Q(2 \\mid -2)",
+      "note": "i18n:math.linear-functions.exercise.slope-005.note",
+      "result": "m = \\frac{2}{3}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-005.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-005.solution-1.text",
+          "tex": "m = \\frac{y_2 - y_1}{x_2 - x_1}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-005.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-005.solution-2.text",
+          "tex": "= \\frac{-2 - (-4)}{2 - (-1)}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-005.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-005.solution-3.text",
+          "tex": "= \\frac{2}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.slope",
+      "question": "P(-3 \\mid 2);\\quad Q(1 \\mid -4)",
+      "note": "i18n:math.linear-functions.exercise.slope-006.note",
+      "result": "m = -1\\komma5",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-006.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-006.solution-1.text",
+          "tex": "m = \\frac{y_2 - y_1}{x_2 - x_1}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-006.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-006.solution-2.text",
+          "tex": "= \\frac{-4 - 2}{1 - (-3)}"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-006.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-006.solution-3.text",
+          "tex": "= \\frac{-6}{4} = -1\\komma5"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.equation",
+      "question": "m = 2;\\quad P(3 \\mid 5)",
+      "note": "i18n:math.linear-functions.exercise.slope-007.note",
+      "result": "f(x) = 2x - 1",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-007.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-007.solution-1.text",
+          "tex": "f(x) = 2x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-007.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-007.solution-2.text",
+          "tex": "5 = 2 \\cdot 3 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-007.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-007.solution-3.text",
+          "tex": "5 = 6 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-007.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-007.solution-4.text",
+          "tex": "5 = 6 + n \\quad | -6 \\;\\Rightarrow\\; n = -1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-007.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-007.solution-5.text",
+          "tex": "f(x) = 2x - 1"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.equation",
+      "question": "m = -3;\\quad P(1 \\mid 4)",
+      "note": "i18n:math.linear-functions.exercise.slope-008.note",
+      "result": "f(x) = -3x + 7",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-008.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-008.solution-1.text",
+          "tex": "f(x) = -3x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-008.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-008.solution-2.text",
+          "tex": "4 = -3 \\cdot 1 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-008.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-008.solution-3.text",
+          "tex": "4 = -3 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-008.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-008.solution-4.text",
+          "tex": "4 = -3 + n \\quad | +3 \\;\\Rightarrow\\; n = 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-008.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-008.solution-5.text",
+          "tex": "f(x) = -3x + 7"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.equation",
+      "question": "m = \\frac{1}{2};\\quad P(4 \\mid 1)",
+      "note": "i18n:math.linear-functions.exercise.slope-009.note",
+      "result": "f(x) = \\frac{1}{2}x - 1",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-009.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-009.solution-1.text",
+          "tex": "f(x) = \\frac{1}{2}x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-009.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-009.solution-2.text",
+          "tex": "1 = \\frac{1}{2} \\cdot 4 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-009.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-009.solution-3.text",
+          "tex": "1 = 2 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-009.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-009.solution-4.text",
+          "tex": "1 = 2 + n \\quad | -2 \\;\\Rightarrow\\; n = -1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-009.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-009.solution-5.text",
+          "tex": "f(x) = \\frac{1}{2}x - 1"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.equation",
+      "question": "P(1 \\mid 3);\\quad Q(4 \\mid 9)",
+      "note": "i18n:math.linear-functions.exercise.slope-010.note",
+      "result": "f(x) = 2x + 1",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-010.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-010.solution-1.text",
+          "tex": "m = \\frac{9 - 3}{4 - 1} = \\frac{6}{3} = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-010.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-010.solution-2.text",
+          "tex": "f(x) = 2x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-010.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-010.solution-3.text",
+          "tex": "3 = 2 \\cdot 1 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-010.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-010.solution-4.text",
+          "tex": "3 = 2 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-010.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-010.solution-5.text",
+          "tex": "3 = 2 + n \\quad | -2 \\;\\Rightarrow\\; n = 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-010.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-010.solution-6.text",
+          "tex": "f(x) = 2x + 1"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.equation",
+      "question": "P(-2 \\mid 7);\\quad Q(2 \\mid -1)",
+      "note": "i18n:math.linear-functions.exercise.slope-011.note",
+      "result": "f(x) = -2x + 3",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-011.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-011.solution-1.text",
+          "tex": "m = \\frac{-1 - 7}{2 - (-2)} = \\frac{-8}{4} = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-011.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-011.solution-2.text",
+          "tex": "f(x) = -2x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-011.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-011.solution-3.text",
+          "tex": "7 = -2 \\cdot (-2) + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-011.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-011.solution-4.text",
+          "tex": "7 = 4 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-011.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-011.solution-5.text",
+          "tex": "7 = 4 + n \\quad | -4 \\;\\Rightarrow\\; n = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-011.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-011.solution-6.text",
+          "tex": "f(x) = -2x + 3"
+        }
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.equation",
+      "question": "P(2 \\mid 0);\\quad Q(6 \\mid 2)",
+      "note": "i18n:math.linear-functions.exercise.slope-012.note",
+      "result": "f(x) = 0\\komma5x - 1",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-012.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-012.solution-1.text",
+          "tex": "m = \\frac{2 - 0}{6 - 2} = \\frac{2}{4} = 0\\komma5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-012.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-012.solution-2.text",
+          "tex": "f(x) = 0\\komma5x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-012.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-012.solution-3.text",
+          "tex": "0 = 0\\komma5 \\cdot 2 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-012.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-012.solution-4.text",
+          "tex": "0 = 1 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-012.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-012.solution-5.text",
+          "tex": "0 = 1 + n \\quad | -1 \\;\\Rightarrow\\; n = -1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.slope-012.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.slope-012.solution-6.text",
+          "tex": "f(x) = 0\\komma5x - 1"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "f(x) = 2x - 6",
+      "note": "i18n:math.linear-functions.exercise.zero-001.note",
+      "result": "x = 3",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-001.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-001.solution-1.text",
+          "tex": "2x - 6 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-001.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-001.solution-2.text",
+          "tex": "2x - 6 = 0 \\quad | +6 \\;\\Rightarrow\\; 2x = 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-001.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-001.solution-3.text",
+          "tex": "2x = 6 \\quad | \\div 2 \\;\\Rightarrow\\; x = 3"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "f(x) = -x + 4",
+      "note": "i18n:math.linear-functions.exercise.zero-002.note",
+      "result": "x = 4",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-002.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-002.solution-1.text",
+          "tex": "-x + 4 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-002.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-002.solution-2.text",
+          "tex": "-x + 4 = 0 \\quad | -4 \\;\\Rightarrow\\; -x = -4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-002.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-002.solution-3.text",
+          "tex": "-x = -4 \\quad | \\div (-1) \\;\\Rightarrow\\; x = 4"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "f(x) = 3x + 12",
+      "note": "i18n:math.linear-functions.exercise.zero-003.note",
+      "result": "x = -4",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-003.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-003.solution-1.text",
+          "tex": "3x + 12 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-003.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-003.solution-2.text",
+          "tex": "3x + 12 = 0 \\quad | -12 \\;\\Rightarrow\\; 3x = -12"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-003.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-003.solution-3.text",
+          "tex": "3x = -12 \\quad | \\div 3 \\;\\Rightarrow\\; x = -4"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "f(x) = -4x + 10",
+      "note": "i18n:math.linear-functions.exercise.zero-004.note",
+      "result": "x = 2\\komma5",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-004.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-004.solution-1.text",
+          "tex": "-4x + 10 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-004.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-004.solution-2.text",
+          "tex": "-4x + 10 = 0 \\quad | -10 \\;\\Rightarrow\\; -4x = -10"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-004.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-004.solution-3.text",
+          "tex": "-4x = -10 \\quad | \\div (-4) \\;\\Rightarrow\\; x = 2\\komma5"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "f(x) = 0\\komma5x + 2",
+      "note": "i18n:math.linear-functions.exercise.zero-005.note",
+      "result": "x = -4",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-005.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-005.solution-1.text",
+          "tex": "0\\komma5x + 2 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-005.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-005.solution-2.text",
+          "tex": "0\\komma5x + 2 = 0 \\quad | -2 \\;\\Rightarrow\\; 0\\komma5x = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-005.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-005.solution-3.text",
+          "tex": "0\\komma5x = -2 \\quad | \\div 0\\komma5 \\;\\Rightarrow\\; x = -4"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "f(x) = 3x + 2",
+      "note": "i18n:math.linear-functions.exercise.zero-006.note",
+      "result": "x = -\\frac{2}{3}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-006.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-006.solution-1.text",
+          "tex": "3x + 2 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-006.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-006.solution-2.text",
+          "tex": "3x + 2 = 0 \\quad | -2 \\;\\Rightarrow\\; 3x = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-006.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-006.solution-3.text",
+          "tex": "3x = -2 \\quad | \\div 3 \\;\\Rightarrow\\; x = -\\frac{2}{3}"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "f(x) = 5 - 2x",
+      "note": "i18n:math.linear-functions.exercise.zero-007.note",
+      "result": "x = 2\\komma5",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-007.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-007.solution-1.text",
+          "tex": "f(x) = 5 - 2x = -2x + 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-007.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-007.solution-2.text",
+          "tex": "-2x + 5 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-007.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-007.solution-3.text",
+          "tex": "-2x + 5 = 0 \\quad | -5 \\;\\Rightarrow\\; -2x = -5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-007.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-007.solution-4.text",
+          "tex": "-2x = -5 \\quad | \\div (-2) \\;\\Rightarrow\\; x = 2\\komma5"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "4x - 2y = 8",
+      "note": "i18n:math.linear-functions.exercise.zero-008.note",
+      "result": "x = 2",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-008.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-008.solution-1.text",
+          "tex": "4x - 2y = 8 \\quad | -4x \\;\\Rightarrow\\; -2y = -4x + 8"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-008.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-008.solution-2.text",
+          "tex": "-2y = -4x + 8 \\quad | \\div (-2) \\;\\Rightarrow\\; y = 2x - 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-008.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-008.solution-3.text",
+          "tex": "2x - 4 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-008.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-008.solution-4.text",
+          "tex": "2x - 4 = 0 \\quad | +4 \\;\\Rightarrow\\; 2x = 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-008.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-008.solution-5.text",
+          "tex": "2x = 4 \\quad | \\div 2 \\;\\Rightarrow\\; x = 2"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.zero",
+      "question": "f(x) = 3(x + 2) - 9",
+      "note": "i18n:math.linear-functions.exercise.zero-009.note",
+      "result": "x = 1",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-009.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-009.solution-1.text",
+          "tex": "f(x) = 3(x + 2) - 9 = 3x + 6 - 9"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-009.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-009.solution-2.text",
+          "tex": "= 3x - 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-009.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-009.solution-3.text",
+          "tex": "3x - 3 = 0"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-009.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-009.solution-4.text",
+          "tex": "3x - 3 = 0 \\quad | +3 \\;\\Rightarrow\\; 3x = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-009.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-009.solution-5.text",
+          "tex": "3x = 3 \\quad | \\div 3 \\;\\Rightarrow\\; x = 1"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.y-intercept",
+      "question": "f(x) = 3x - 4",
+      "note": "i18n:math.linear-functions.exercise.zero-010.note",
+      "result": "S_y(0 \\mid -4)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-010.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-010.solution-1.text",
+          "tex": "f(0) = 3 \\cdot 0 - 4 = -4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-010.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-010.solution-2.text",
+          "tex": "S_y(0 \\mid -4)"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.y-intercept",
+      "question": "f(x) = -2x + 7",
+      "note": "i18n:math.linear-functions.exercise.zero-011.note",
+      "result": "S_y(0 \\mid 7)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-011.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-011.solution-1.text",
+          "tex": "f(0) = -2 \\cdot 0 + 7 = 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-011.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-011.solution-2.text",
+          "tex": "S_y(0 \\mid 7)"
+        }
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.y-intercept",
+      "question": "f(x) = 2(x + 3)",
+      "note": "i18n:math.linear-functions.exercise.zero-012.note",
+      "result": "S_y(0 \\mid 6)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-012.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-012.solution-1.text",
+          "tex": "f(0) = 2 \\cdot (0 + 3) = 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.zero-012.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.zero-012.solution-2.text",
+          "tex": "S_y(0 \\mid 6)"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.check-parallel",
+      "question": "f(x) = 2x + 1;\\quad g(x) = 2x - 3",
+      "note": "i18n:math.linear-functions.exercise.parallel-001.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.parallel-001.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-001.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-001.solution-1.text",
+          "tex": "m_f = 2;\\quad m_g = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-001.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-001.solution-2.text",
+          "tex": "2 = 2"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.check-parallel",
+      "question": "f(x) = 3x + 2;\\quad g(x) = 2x + 3",
+      "note": "i18n:math.linear-functions.exercise.parallel-002.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.parallel-002.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-002.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-002.solution-1.text",
+          "tex": "m_f = 3;\\quad m_g = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-002.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-002.solution-2.text",
+          "tex": "3 \\neq 2"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.check-parallel",
+      "question": "f(x) = 4 - x;\\quad g(x) = -x + 1",
+      "note": "i18n:math.linear-functions.exercise.parallel-003.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.parallel-003.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-003.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-003.solution-1.text",
+          "tex": "f(x) = 4 - x = -x + 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-003.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-003.solution-2.text",
+          "tex": "m_f = -1;\\quad m_g = -1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-003.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-003.solution-3.text",
+          "tex": "-1 = -1"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.check-parallel",
+      "question": "f(x) = 3x + 1;\\quad g(x) = -3x + 1",
+      "note": "i18n:math.linear-functions.exercise.parallel-004.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.parallel-004.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-004.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-004.solution-1.text",
+          "tex": "m_f = 3;\\quad m_g = -3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-004.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-004.solution-2.text",
+          "tex": "3 \\neq -3"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.check-parallel",
+      "question": "f(x) = \\frac{1}{2}x + 1;\\quad g(x) = 0\\komma5x - 2",
+      "note": "i18n:math.linear-functions.exercise.parallel-005.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.parallel-005.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-005.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-005.solution-1.text",
+          "tex": "m_f = \\frac{1}{2};\\quad m_g = 0\\komma5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-005.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-005.solution-2.text",
+          "tex": "\\frac{1}{2} = 0\\komma5"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.check-parallel",
+      "question": "f(x) = 2x + 1;\\quad g\\colon 4x - 2y = 6",
+      "note": "i18n:math.linear-functions.exercise.parallel-006.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.parallel-006.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-006.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-006.solution-1.text",
+          "tex": "4x - 2y = 6 \\quad | -4x \\;\\Rightarrow\\; -2y = -4x + 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-006.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-006.solution-2.text",
+          "tex": "-2y = -4x + 6 \\quad | \\div (-2) \\;\\Rightarrow\\; y = 2x - 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-006.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-006.solution-3.text",
+          "tex": "m_f = 2;\\quad m_g = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-006.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-006.solution-4.text",
+          "tex": "2 = 2"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.parallel-line",
+      "question": "g(x) = 3x - 1;\\quad P(2 \\mid 4)",
+      "note": "i18n:math.linear-functions.exercise.parallel-007.note",
+      "result": "h(x) = 3x - 2",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-007.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-007.solution-1.text",
+          "tex": "h(x) = 3x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-007.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-007.solution-2.text",
+          "tex": "4 = 3 \\cdot 2 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-007.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-007.solution-3.text",
+          "tex": "4 = 6 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-007.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-007.solution-4.text",
+          "tex": "4 = 6 + n \\quad | -6 \\;\\Rightarrow\\; n = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-007.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-007.solution-5.text",
+          "tex": "h(x) = 3x - 2"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.parallel-line",
+      "question": "g(x) = -2x + 5;\\quad P(1 \\mid 1)",
+      "note": "i18n:math.linear-functions.exercise.parallel-008.note",
+      "result": "h(x) = -2x + 3",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-008.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-008.solution-1.text",
+          "tex": "h(x) = -2x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-008.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-008.solution-2.text",
+          "tex": "1 = -2 \\cdot 1 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-008.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-008.solution-3.text",
+          "tex": "1 = -2 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-008.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-008.solution-4.text",
+          "tex": "1 = -2 + n \\quad | +2 \\;\\Rightarrow\\; n = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-008.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-008.solution-5.text",
+          "tex": "h(x) = -2x + 3"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.parallel-line",
+      "question": "g(x) = x + 4;\\quad P(3 \\mid 1)",
+      "note": "i18n:math.linear-functions.exercise.parallel-009.note",
+      "result": "h(x) = x - 2",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-009.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-009.solution-1.text",
+          "tex": "h(x) = x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-009.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-009.solution-2.text",
+          "tex": "1 = 1 \\cdot 3 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-009.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-009.solution-3.text",
+          "tex": "1 = 3 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-009.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-009.solution-4.text",
+          "tex": "1 = 3 + n \\quad | -3 \\;\\Rightarrow\\; n = -2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-009.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-009.solution-5.text",
+          "tex": "h(x) = x - 2"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.parallel-line",
+      "question": "g(x) = -\\frac{1}{2}x + 2;\\quad P(4 \\mid 3)",
+      "note": "i18n:math.linear-functions.exercise.parallel-010.note",
+      "result": "h(x) = -\\frac{1}{2}x + 5",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-010.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-010.solution-1.text",
+          "tex": "h(x) = -\\frac{1}{2}x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-010.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-010.solution-2.text",
+          "tex": "3 = -\\frac{1}{2} \\cdot 4 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-010.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-010.solution-3.text",
+          "tex": "3 = -2 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-010.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-010.solution-4.text",
+          "tex": "3 = -2 + n \\quad | +2 \\;\\Rightarrow\\; n = 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-010.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-010.solution-5.text",
+          "tex": "h(x) = -\\frac{1}{2}x + 5"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.parallel-line",
+      "question": "g(x) = 4 - 3x;\\quad P(-2 \\mid 1)",
+      "note": "i18n:math.linear-functions.exercise.parallel-011.note",
+      "result": "h(x) = -3x - 5",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-011.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-011.solution-1.text",
+          "tex": "g(x) = 4 - 3x = -3x + 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-011.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-011.solution-2.text",
+          "tex": "h(x) = -3x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-011.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-011.solution-3.text",
+          "tex": "1 = -3 \\cdot (-2) + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-011.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-011.solution-4.text",
+          "tex": "1 = 6 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-011.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-011.solution-5.text",
+          "tex": "1 = 6 + n \\quad | -6 \\;\\Rightarrow\\; n = -5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-011.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-011.solution-6.text",
+          "tex": "h(x) = -3x - 5"
+        }
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.parallel-line",
+      "question": "g\\colon 2x + y = 3;\\quad P(1 \\mid 4)",
+      "note": "i18n:math.linear-functions.exercise.parallel-012.note",
+      "result": "h(x) = -2x + 6",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-012.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-012.solution-1.text",
+          "tex": "2x + y = 3 \\quad | -2x \\;\\Rightarrow\\; y = -2x + 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-012.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-012.solution-2.text",
+          "tex": "h(x) = -2x + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-012.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-012.solution-3.text",
+          "tex": "4 = -2 \\cdot 1 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-012.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-012.solution-4.text",
+          "tex": "4 = -2 + n"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-012.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-012.solution-5.text",
+          "tex": "4 = -2 + n \\quad | +2 \\;\\Rightarrow\\; n = 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.parallel-012.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.parallel-012.solution-6.text",
+          "tex": "h(x) = -2x + 6"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 2x + 1;\\quad g(x) = -x + 7",
+      "note": "i18n:math.linear-functions.exercise.intersection-001.note",
+      "result": "S(2 \\mid 5)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-001.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-001.solution-1.text",
+          "tex": "2x + 1 = -x + 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-001.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-001.solution-2.text",
+          "tex": "2x + 1 = -x + 7 \\quad | +x \\;\\Rightarrow\\; 3x + 1 = 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-001.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-001.solution-3.text",
+          "tex": "3x + 1 = 7 \\quad | -1 \\;\\Rightarrow\\; 3x = 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-001.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-001.solution-4.text",
+          "tex": "3x = 6 \\quad | \\div 3 \\;\\Rightarrow\\; x = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-001.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-001.solution-5.text",
+          "tex": "f(2) = 2 \\cdot 2 + 1 = 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-001.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-001.solution-6.text",
+          "tex": "S(2 \\mid 5)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 3x - 2;\\quad g(x) = x + 4",
+      "note": "i18n:math.linear-functions.exercise.intersection-002.note",
+      "result": "S(3 \\mid 7)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-002.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-002.solution-1.text",
+          "tex": "3x - 2 = x + 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-002.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-002.solution-2.text",
+          "tex": "3x - 2 = x + 4 \\quad | -x \\;\\Rightarrow\\; 2x - 2 = 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-002.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-002.solution-3.text",
+          "tex": "2x - 2 = 4 \\quad | +2 \\;\\Rightarrow\\; 2x = 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-002.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-002.solution-4.text",
+          "tex": "2x = 6 \\quad | \\div 2 \\;\\Rightarrow\\; x = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-002.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-002.solution-5.text",
+          "tex": "f(3) = 3 \\cdot 3 - 2 = 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-002.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-002.solution-6.text",
+          "tex": "S(3 \\mid 7)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "easy",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 4x - 5;\\quad g(x) = 2x + 3",
+      "note": "i18n:math.linear-functions.exercise.intersection-003.note",
+      "result": "S(4 \\mid 11)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-003.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-003.solution-1.text",
+          "tex": "4x - 5 = 2x + 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-003.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-003.solution-2.text",
+          "tex": "4x - 5 = 2x + 3 \\quad | -2x \\;\\Rightarrow\\; 2x - 5 = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-003.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-003.solution-3.text",
+          "tex": "2x - 5 = 3 \\quad | +5 \\;\\Rightarrow\\; 2x = 8"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-003.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-003.solution-4.text",
+          "tex": "2x = 8 \\quad | \\div 2 \\;\\Rightarrow\\; x = 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-003.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-003.solution-5.text",
+          "tex": "f(4) = 4 \\cdot 4 - 5 = 11"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-003.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-003.solution-6.text",
+          "tex": "S(4 \\mid 11)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = -2x + 3;\\quad g(x) = x - 6",
+      "note": "i18n:math.linear-functions.exercise.intersection-004.note",
+      "result": "S(3 \\mid -3)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-004.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-004.solution-1.text",
+          "tex": "-2x + 3 = x - 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-004.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-004.solution-2.text",
+          "tex": "-2x + 3 = x - 6 \\quad | -x \\;\\Rightarrow\\; -3x + 3 = -6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-004.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-004.solution-3.text",
+          "tex": "-3x + 3 = -6 \\quad | -3 \\;\\Rightarrow\\; -3x = -9"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-004.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-004.solution-4.text",
+          "tex": "-3x = -9 \\quad | \\div (-3) \\;\\Rightarrow\\; x = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-004.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-004.solution-5.text",
+          "tex": "f(3) = -2 \\cdot 3 + 3 = -3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-004.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-004.solution-6.text",
+          "tex": "S(3 \\mid -3)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 5x + 2;\\quad g(x) = 2x - 7",
+      "note": "i18n:math.linear-functions.exercise.intersection-005.note",
+      "result": "S(-3 \\mid -13)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-005.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-005.solution-1.text",
+          "tex": "5x + 2 = 2x - 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-005.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-005.solution-2.text",
+          "tex": "5x + 2 = 2x - 7 \\quad | -2x \\;\\Rightarrow\\; 3x + 2 = -7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-005.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-005.solution-3.text",
+          "tex": "3x + 2 = -7 \\quad | -2 \\;\\Rightarrow\\; 3x = -9"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-005.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-005.solution-4.text",
+          "tex": "3x = -9 \\quad | \\div 3 \\;\\Rightarrow\\; x = -3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-005.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-005.solution-5.text",
+          "tex": "f(-3) = 5 \\cdot (-3) + 2 = -13"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-005.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-005.solution-6.text",
+          "tex": "S(-3 \\mid -13)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 0\\komma5x + 1;\\quad g(x) = -x + 4",
+      "note": "i18n:math.linear-functions.exercise.intersection-006.note",
+      "result": "S(2 \\mid 2)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-006.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-006.solution-1.text",
+          "tex": "0\\komma5x + 1 = -x + 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-006.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-006.solution-2.text",
+          "tex": "0\\komma5x + 1 = -x + 4 \\quad | +x \\;\\Rightarrow\\; 1\\komma5x + 1 = 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-006.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-006.solution-3.text",
+          "tex": "1\\komma5x + 1 = 4 \\quad | -1 \\;\\Rightarrow\\; 1\\komma5x = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-006.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-006.solution-4.text",
+          "tex": "1\\komma5x = 3 \\quad | \\div 1\\komma5 \\;\\Rightarrow\\; x = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-006.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-006.solution-5.text",
+          "tex": "f(2) = 0\\komma5 \\cdot 2 + 1 = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-006.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-006.solution-6.text",
+          "tex": "S(2 \\mid 2)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 3x;\\quad g(x) = -x + 8",
+      "note": "i18n:math.linear-functions.exercise.intersection-007.note",
+      "result": "S(2 \\mid 6)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-007.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-007.solution-1.text",
+          "tex": "3x = -x + 8"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-007.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-007.solution-2.text",
+          "tex": "3x = -x + 8 \\quad | +x \\;\\Rightarrow\\; 4x = 8"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-007.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-007.solution-3.text",
+          "tex": "4x = 8 \\quad | \\div 4 \\;\\Rightarrow\\; x = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-007.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-007.solution-4.text",
+          "tex": "f(2) = 3 \\cdot 2 = 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-007.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-007.solution-5.text",
+          "tex": "S(2 \\mid 6)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 3x - 1;\\quad g(x) = 3x + 2",
+      "note": "i18n:math.linear-functions.exercise.intersection-008.note",
+      "result": "\\htmlData{i18n=math.linear-functions.exercise.intersection-008.result.word-1}{}",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-008.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-008.solution-1.text",
+          "tex": "3x - 1 = 3x + 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-008.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-008.solution-2.text",
+          "tex": "3x - 1 = 3x + 2 \\quad | -3x \\;\\Rightarrow\\; -1 = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-008.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-008.solution-3.text",
+          "tex": "-1 \\neq 2"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 2x + 3;\\quad g(x) = -2x + 4",
+      "note": "i18n:math.linear-functions.exercise.intersection-009.note",
+      "result": "S(0\\komma25 \\mid 3\\komma5)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-009.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-009.solution-1.text",
+          "tex": "2x + 3 = -2x + 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-009.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-009.solution-2.text",
+          "tex": "2x + 3 = -2x + 4 \\quad | +2x \\;\\Rightarrow\\; 4x + 3 = 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-009.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-009.solution-3.text",
+          "tex": "4x + 3 = 4 \\quad | -3 \\;\\Rightarrow\\; 4x = 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-009.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-009.solution-4.text",
+          "tex": "4x = 1 \\quad | \\div 4 \\;\\Rightarrow\\; x = 0\\komma25"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-009.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-009.solution-5.text",
+          "tex": "f(0\\komma25) = 2 \\cdot 0\\komma25 + 3 = 3\\komma5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-009.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-009.solution-6.text",
+          "tex": "S(0\\komma25 \\mid 3\\komma5)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = -x + 2;\\quad g(x) = 2x - 7",
+      "note": "i18n:math.linear-functions.exercise.intersection-010.note",
+      "result": "S(3 \\mid -1)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-010.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-010.solution-1.text",
+          "tex": "-x + 2 = 2x - 7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-010.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-010.solution-2.text",
+          "tex": "-x + 2 = 2x - 7 \\quad | -2x \\;\\Rightarrow\\; -3x + 2 = -7"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-010.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-010.solution-3.text",
+          "tex": "-3x + 2 = -7 \\quad | -2 \\;\\Rightarrow\\; -3x = -9"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-010.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-010.solution-4.text",
+          "tex": "-3x = -9 \\quad | \\div (-3) \\;\\Rightarrow\\; x = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-010.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-010.solution-5.text",
+          "tex": "f(3) = -3 + 2 = -1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-010.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-010.solution-6.text",
+          "tex": "S(3 \\mid -1)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 2x - 1;\\quad g\\colon x + y = 5",
+      "note": "i18n:math.linear-functions.exercise.intersection-011.note",
+      "result": "S(2 \\mid 3)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-011.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-011.solution-1.text",
+          "tex": "x + y = 5 \\quad | -x \\;\\Rightarrow\\; y = -x + 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-011.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-011.solution-2.text",
+          "tex": "2x - 1 = -x + 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-011.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-011.solution-3.text",
+          "tex": "2x - 1 = -x + 5 \\quad | +x \\;\\Rightarrow\\; 3x - 1 = 5"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-011.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-011.solution-4.text",
+          "tex": "3x - 1 = 5 \\quad | +1 \\;\\Rightarrow\\; 3x = 6"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-011.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-011.solution-5.text",
+          "tex": "3x = 6 \\quad | \\div 3 \\;\\Rightarrow\\; x = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-011.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-011.solution-6.text",
+          "tex": "f(2) = 2 \\cdot 2 - 1 = 3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-011.solution-7.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-011.solution-7.text",
+          "tex": "S(2 \\mid 3)"
+        }
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "type": "i18n:math.linear-functions.exercise.kind.intersection",
+      "question": "f(x) = 4 - 2x;\\quad g(x) = x + 1",
+      "note": "i18n:math.linear-functions.exercise.intersection-012.note",
+      "result": "S(1 \\mid 2)",
+      "solution": [
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-012.solution-1.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-012.solution-1.text",
+          "tex": "f(x) = 4 - 2x = -2x + 4"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-012.solution-2.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-012.solution-2.text",
+          "tex": "-2x + 4 = x + 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-012.solution-3.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-012.solution-3.text",
+          "tex": "-2x + 4 = x + 1 \\quad | -x \\;\\Rightarrow\\; -3x + 4 = 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-012.solution-4.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-012.solution-4.text",
+          "tex": "-3x + 4 = 1 \\quad | -4 \\;\\Rightarrow\\; -3x = -3"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-012.solution-5.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-012.solution-5.text",
+          "tex": "-3x = -3 \\quad | \\div (-3) \\;\\Rightarrow\\; x = 1"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-012.solution-6.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-012.solution-6.text",
+          "tex": "f(1) = -2 \\cdot 1 + 4 = 2"
+        },
+        {
+          "title": "i18n:math.linear-functions.exercise.intersection-012.solution-7.heading",
+          "text": "i18n:math.linear-functions.exercise.intersection-012.solution-7.text",
+          "tex": "S(1 \\mid 2)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 # Spiele: Auswahl und Rahmen
 
-Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md).
+Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [topic-page.md](topic-page.md), [learning-window.md](learning-window.md), [mascot.md](mascot.md).
 Beschreibt: `css/engine/games.css`.
 **Werte:** `css/values/games.css`.
-**Inhalte:** Auswahl aus `data/content/<subject>/<level>/<topic>/games.json`, Texte unter `<subject>.<topic>.game.…`; Rahmen: `games.…`. Der Inhalt eines Spiels steht in seinem Paket `lib/games/<id>/` (z. B. `research-lab-experiments.js`), seine Texte ebenfalls in `i18n/`. Aufbau der Datei: [data.md](data.md#spiele).
+**Inhalte:** Auswahl aus `data/content/<subject>/<level>/<topic>/games.json`, Texte unter `<subject>.<topic>.game.…`; Rahmen: `games.…`. Wörter, Fragen und Themen eines Spiels stehen in `games.json`; Zeichnungen und Bewegung in seinem Paket `lib/games/<id>/` (z. B. `research-lab-experiments.js`), seine Texte ebenfalls in `i18n/`. Aufbau der Datei: [data.md](data.md#spiele).
 
 ## Spiele: Auswahl und Rahmen (`css/engine/games.css`, `js/engine/games.js`, `html/templates/games.html`)
 
@@ -56,15 +56,15 @@ Abstände: Titelzeile → Titel `gap-title-content`, Titel → Raster `gap-secti
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
 | `.dialog.game-choose` | `--window-width` | | 560px | 100% |
-| `.game-choose__head h2` | `--game-choose-title` | font-size (Gewicht 800) | erbt (h2) | `--fs-xl` |
+| `.game-choose__head h2` | `--game-choose-title` | font-size (Gewicht 800) | inherit (vom Dialog: `--fs-md`) | `--fs-xl` |
 | `.game-choose__head h2` | `--game-choose-line` | border-bottom | none | 1px solid `--border` |
 | `.game-choose__head .panel__icon` | `--game-choose-icon` | width und height | – | 1em |
 | `.game-choose__head .panel__icon` | `--game-choose-icon-color` | color | – | `--accent-text` |
-| `.game-grid` | `--game-grid-gutter` | gap | `--sp-12` | 20px |
+| `.game-grid` | `--game-grid-gutter` | gap (keine Beziehung passt) | `--sp-12` | 20px |
 | `.game-postit` | `--game-postit-width` | width | 190px | 100% |
 | `.game-postit` | `--game-postit-height` | min-height | auto | 84px |
-| `.game-postit` | `--game-postit-inner` | padding (oben samt Streifen) | `--sp-8` `--sp-4` `--sp-5` | 22px `--sp-5` 10px |
-| `.game-postit` | `--game-postit-gutter` | gap Icon → Titel | `--sp-2` | `--sp-4` |
+| `.game-postit` | `--game-postit-inner` | padding (oben samt Streifen) (keine Beziehung passt) | `--sp-8` `--sp-4` `--sp-5` | 22px `--sp-5` 10px |
+| `.game-postit` | `--game-postit-gutter` | gap Icon → Titel (keine Beziehung passt) | `--sp-2` | `--sp-4` |
 | `.game-postit` | `--game-postit-fill` | background | `--surface` | wie PC |
 | `.game-postit` | `--game-postit-border` | border | 1px solid `--border` | wie PC |
 | `.game-postit` | `--game-postit-radius` | border-radius | `--r-md` | wie PC |
@@ -77,10 +77,10 @@ Abstände: Titelzeile → Titel `gap-title-content`, Titel → Raster `gap-secti
 | `.game-postit__strip` | `--game-strip-height` | height | 14px | 10px |
 | `.game-postit__strip` | `--game-strip-fill` | background | `--accent` | wie PC |
 | `.game-postit__icon` | `--game-postit-icon` | font-size (line-height 1) | 36px | wie PC |
-| `.game-postit__title` | `--game-postit-title` | font-size (Gewicht 800) | `--fs-lg` | wie PC |
+| `.game-postit__title` | `--game-postit-title` | font-size (Handschrift `--font-hand`, Gewicht 700) | `--fs-lg` | wie PC |
 | `.game-postit__title` | `--game-postit-title-color` | color | `--text-strong` | wie PC |
 | `.game-postit--soon` | `--game-postit-pale` | opacity | 0.7 | wie PC |
-| `.game-postit__badge` | `--game-badge-fill` | background (Pille, Rand Pille) | Akzent 22 % auf `--surface` | wie PC |
+| `.game-postit__badge` | `--game-badge-fill` | background (Pille, Rand Pille) | Akzent 18 % auf `--surface` | wie PC |
 | `.game-postit__badge` | `--game-badge-size` | font-size (Gewicht 700) | `--fs-xs` | wie PC |
 
 **Verhalten:** Fokus beim Öffnen auf dem ×. Klick auf ein Post-it öffnet das Spiel, die Auswahl schließt sich; am Handy übernimmt das Spiel die Ansicht, und wenn es sich schließt, kommt die Auswahl zurück. „Bald“ ist nicht klickbar. Kein Hover am Handy.
@@ -148,18 +148,18 @@ div.overlay.game-<id>  (Handy: .overlay--view)
 | `.game-hud--goal .game-hud__target` | `--game-hud-title` | font-size (Gewicht 700) | – (Ruhewert an `.game-hud__target`: `--fs-xl`) | `--fs-sm` |
 | `.game-hud--goal .game-hud__target` | `--game-hud-title-color` | color (`b` darin: `--accent-text`) | – (Ruhewert an `.game-hud__target`: `--text-strong`) | – (Ruhewert an `.game-hud__target`: `--text-strong`) |
 | `.game-hud--goal` | `--game-hud-gutter` | gap Ziel → Punkte (Handy) | – | `gap-beside` |
-| `.game-hud__right` | `--game-hud-gutter` | gap | `--sp-5` | – |
+| `.game-hud__right` | `--game-hud-gutter` | gap (keine Beziehung passt) | `--sp-5` | – |
 | `.game-hud__right` | `--game-hud-size` | font-size | `--fs-lg` | – |
 | `.game-hud__score` | `--game-score-color` | color (`b` darin: `--text-strong`) | `--text-muted` | wie PC |
-| `.game-hud__score` | `--game-score-sign-inner` | padding (Schild) | 0 | 3px 10px |
+| `.game-hud__score` | `--game-score-sign-inner` | padding (Schild) (keine Beziehung passt) | 0 | 3px 10px |
 | `.game-hud__score` | `--game-score-sign-radius` | border-radius | 0 | `--r-pill` |
 | `.game-hud__score` | `--game-score-sign-fill` | background | none | `--surface` 92 % auf transparent |
 | `.game-hud__score` | `--game-score-sign-shadow` | box-shadow | none | `--shadow-sm` |
 | `.game-hud__score` | `--game-score-size` | font-size | erbt | `--fs-sm` |
 | `.game-head` | `--game-head-line` | border-bottom | – | 1px solid `--border` |
 | `.game-head__name` | `--game-head-name` | font-size (Gewicht 800, line-height 1.5) | – | `--fs-xl` |
-| `.game-head__name .panel__icon` | `--game-head-icon-color` | color (Größe 1em) | – | `--green-text` |
-| `.game-screen` | `--game-screen-gutter` | gap | `--sp-3` | wie PC |
+| `.game-head__name .panel__icon` | `--game-head-icon-color` | color (Größe 1em; fest grün wie das Spiele-Panel, denn der Akzent des Fensters ist der des Spiels) | – | `--green-text` |
+| `.game-screen` | `--game-screen-gutter` | gap (keine Beziehung passt) | `--sp-3` | wie PC |
 | `.game-screen h2` | `--game-screen-title` | font-size | `--fs-2xl` | wie PC |
 | `.game-screen h2` | `--game-screen-title-color` | color | `--text-strong` | wie PC |
 | `.game-screen p` | `--game-screen-text` | color (Breite höchstens `--text-measure`) | `--text-muted` | wie PC |

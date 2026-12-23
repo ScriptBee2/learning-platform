@@ -1,6 +1,6 @@
 # Themenseite
 
-Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [cards.md](cards.md).
+Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [cards.md](cards.md), [mascot.md](mascot.md).
 Beschreibt: `css/base.css` (Kopf, Seitenleiste, Leiste), `css/engine/rule-cards.css`.
 **Werte:** `css/values/topic-page.css`.
 **Inhalte:** Lochkarten aus `data/content/<subject>/<level>/<topic>/rule-cards.json`, Texte unter `<subject>.<topic>.punch-card.…`; Bilder in `assets/images/<subject>/`. Leiste und Seitenleiste: `bottombar.…`, `sidebar.…`. Aufbau der Datei: [data.md](data.md#lochkarten).
@@ -12,7 +12,7 @@ Abstände nach [Abstände](../DESIGN.md#abstände) (Beziehung in Klammern, wo si
 **PC**
 ```
 ┌───────────────────────────────────────────────────────┬──────────┐
-│ [zurück][⌂]  Mathematik Grundlagen 👉 Karte antippen    │ Seiten-  │   ← Schilder liegen fest oben links; Titel und Hinweis stehen als Gruppe mittig über der Fläche links der Seitenleiste
+│ [zurück][⌂]  Mathematik Grundlagen 👉 Karte antippen    │ Seiten-  │   ← bleibt oben stehen; Raster Schilder | Titel | leer: Titel und Hinweis mittig, nie unter den Schildern
 │                                                       │ leiste   │
 │  ● Rechenregeln                                       │          │
 │  ...                                                  │          │
@@ -28,12 +28,11 @@ Abstände nach [Abstände](../DESIGN.md#abstände) (Beziehung in Klammern, wo si
 ```
 ```
 body.page.page--scroll.page--topic.page--with-sidebar   Spalte
-  div.topic-head                         PC: keine eigene Box (display: contents)
-                                         Handy: Zeile, bleibt oben stehen (sticky)
-    div.nav-buttons                      Zeile · PC: fest oben links (position)
+  div.topic-head                         bleibt oben stehen (sticky) · PC: Raster 1fr auto 1fr · Handy: Zeile
+    div.nav-buttons                      Zeile, PC in Spalte 1
       a.back
       a.home
-    header.topbar                        PC: Text mittig (über die ganze Fläche links der Seitenleiste) · Handy: füllt den Rest, Text links
+    header.topbar                        PC: Spalte 2, Text mittig · Handy: füllt den Rest, Text links
       div.topbar__row                    Zeile mit Umbruch, Grundlinie (PC mittig)
         h1.topbar__title
         span.topbar__hint                nur PC; fehlt, wenn der Hauptteil keinen Hinweis hat (`MAIN` ohne `hint`, z. B. Probetest)
@@ -47,23 +46,29 @@ body.page.page--scroll.page--topic.page--with-sidebar   Spalte
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
 | `.nav-buttons` | `--sign-height` | Höhe des Holz-Bilds im Feld | 40px | 36px |
-| `.page--topic .topbar` | `--topbar-page` | padding links und rechts (hält am schmalen PC die festen Schilder frei; beidseitig, damit der Titel mittig bleibt; `--signs-width` 128px an `:root` = Zurück- und Haus-Schild, längste Sprache) | 0; 601–900 px: calc(var(--signs-width) + var(--sp-3)) | 0 |
 | `.topbar__title` | `--topbar-title` | font-size | `--fs-3xl` | `--fs-xl` |
 | `.topbar__title` | `--topbar-rows` | -webkit-line-clamp (`-webkit-box-orient: vertical` und `.topbar` `min-width: 0` stehen immer; das Handy stellt nach dem Schema `topbar-title-display: -webkit-box` und `topbar-title-overflow: hidden` um) | none | 2 |
-| `.topbar__title` | `--topbar-weight` | font-weight | 800 | wie PC |
+| `.topbar__title` | `--topbar-weight` | font-weight | `--weight-heading` | wie PC |
 | `.topbar__title` | `--topbar-color` | color | `--text` | wie PC |
 | `.topbar__hint, .pages-notice` | `--notice-size` | font-size | `--fs-sm` | wie PC |
 | `.topbar__hint, .pages-notice` | `--notice-color` | color | `--text-muted` | wie PC |
 | `.container` | `--content-width` | max-width | `--content-max` | none |
 | `.container` | `--container-inner` | padding oben und seitlich (unten trägt `body` den Platz unten) | 0 | `--pad-page-topic` |
 | `.page--with-sidebar` | `--space-right` | padding-right | calc(var(--page-pad) + var(--sidebar-w)); 601–900 px: var(--page-pad) (die Seitenleiste hält keinen Platz frei, aufgeklappt liegt sie über dem Inhalt) | 0 (am Handy trägt nur `.container` den Rand) |
-| `.page--topic` | `--page-border` | padding oben, links (die Regel: `padding: var(--page-border) var(--space-right) var(--space-bottom) var(--page-border)`, ersetzt das `padding` von `.page`) | var(--page-pad) | 0 |
+| `.page--topic` | `--page-border` | padding links (die Regel: `padding: var(--page-top) var(--space-right) var(--space-bottom) var(--page-border)`, ersetzt das `padding` von `.page`) | var(--page-pad) | 0 |
+| `.page--topic` | `--page-top` | padding oben (den Rest trägt der Kopf als Rand oben, damit er beim Scrollen Abstand zum Fensterrand hat) | calc(var(--page-pad) - var(--sp-3)) | 0 |
 | `.page--with-sidebar:has(.sidebar--collapsed)` | `--space-right` | | var(--page-pad) | 0 |
-| `.topic-head` | `--head-fill` | background | – | `--bg` 94 % |
-| `.topic-head` | `--head-blur` | backdrop-filter | – | blur(6px) |
-| `.topic-head` | `--head-line` | border-bottom | – | 1px solid `--border` |
+| `.topic-head` | `--topic-head-display` | display | grid | flex |
+| `.topic-head` | `--topic-head-columns` | grid-template-columns (Schilder, Titel, leer; die äußeren gleich breit, so steht der Titel mittig und nie unter den Schildern) | 1fr auto 1fr | – |
+| `.topic-head` | `--topic-head-position` | position | sticky | wie PC |
+| `.topic-head` | `--topic-head-pad-vertical` | padding oben und unten | `--sp-3` | `--pad-handy-head-vertical` |
+| `.topic-head` | `--topic-head-pad-side` | padding links und rechts | 0px | `--pad-handy-head-side` |
+| `.topic-head` | `--head-fill` | background | color-mix(in srgb, var(--bg) 94%, transparent) | wie PC |
+| `.topic-head` | `--head-blur` | backdrop-filter | blur(6px) | wie PC |
+| `.topic-head` | `--head-line` | border-bottom | 1px solid var(--border) | wie PC |
+| `.topic-head .nav-buttons` | `--nav-buttons-position` | position (auf der Fachseite fest oben links) | static | wie PC |
 
-**Kopf am PC:** `.nav-buttons` liegt über (fest, oben `--sp-4`, links `--sp-4`) und hält keinen Platz frei; der Titel steht über den Rand Seite oben mittig, unabhängig davon. **Holzschilder** `a.back` (Pfeilform, „zurück“) und `a.home` (Haus): fertiger Baustein aus `js/parts/back-arrow.js`, je in einem Feld in `--control-height` (das `a` selbst ist das Feld: Zeile, `height: var(--control-height)`, das Bild senkrecht mittig). Breite des Felds = Breite des Bilds (SVG mit `width: auto`, Seitenverhältnis aus seiner `viewBox`; Haus 124 × 124, „zurück“ je nach Wortlänge; bei 36 px Höhe etwa: zurück 64 px, Haus 36 px). Die Fachseite hat nur das Schild, die Startseite keins.
+**Kopf am PC:** die ganze Zeile bleibt oben stehen; die Schilder stehen im Raster links, senkrecht mittig zum Titel. **Holzschilder** `a.back` (Pfeilform, „zurück“) und `a.home` (Haus): fertiger Baustein aus `js/parts/back-arrow.js`, je in einem Feld in `--control-height` (das `a` selbst ist das Feld: Zeile, `height: var(--control-height)`, das Bild senkrecht mittig). Breite des Felds = Breite des Bilds (SVG mit `width: auto`, Seitenverhältnis aus seiner `viewBox`; Haus 124 × 124, „zurück“ je nach Wortlänge; bei 36 px Höhe etwa: zurück 64 px, Haus 36 px). Die Fachseite hat nur das Schild, die Startseite keins.
 
 ## Themenseite: Kapitel und Lochkarten (`css/engine/rule-cards.css`)
 
@@ -127,7 +132,7 @@ section.rule-section.accent-<x>  (je Kapitel)      Spalte
 | `.rule-section__dot` | `--dot-fill` | background | `--accent` | – |
 | `.rule-section__title` | `--chapter-title` | font-size | `--fs-xl` | 1.45rem |
 | `.rule-section__title` | `--chapter-font` | font-family | `--font` | `--font-hand` |
-| `.rule-section__title` | `--chapter-weight` | font-weight | 800 | 700 |
+| `.rule-section__title` | `--chapter-weight` | font-weight | `--weight-heading` | `--weight-bold` |
 | `.rule-section__title` | `--chapter-color` | color | `--text` | `--ink` |
 | `.rule-section__title` | `--chapter-row` | line-height | `--lh-tight` | erbt (`--lh-normal`) |
 | `.rule-section__count` | `--count-size` | font-size (Gewicht 700) | – | `--fs-sm` |
@@ -142,6 +147,9 @@ section.rule-section.accent-<x>  (je Kapitel)      Spalte
 | `.rule-card:focus-visible` | `--punch-card-border` | | color-mix(in srgb, var(--accent) 50%, var(--accent-text)) | wie PC |
 
 Der Fokus der Lochkarte ist dieser farbige Rand: `.rule-card:focus-visible` hat keinen Fokusring (`outline: none`). Der Rand-Wert muss wie der Ruhewert `--rule-card-edge` ein `color-mix` sein: Chrome blendet beim Übergang zwischen einem `color-mix` und einer festen Farbe sonst über falsche Farben (kurz rot oder grün).
+
+| Klasse | Variable | wirkt auf | PC | Handy |
+|---|---|---|---|---|
 | `.rule-card` | `--punch-card-lift` | transform bei :hover | translateY(-3px) | – |
 | `.rule-card` | `--punch-card-shadow` | letzter Eintrag der `filter`-Liste nach den vier Umriss-Schatten | drop-shadow(0 0 0 transparent) | wie PC |
 | `.rule-card:hover` | `--punch-card-shadow` | | drop-shadow(var(--shadow-md)) (`0 8px 20px` schwarz 18 %) | – |
@@ -161,7 +169,7 @@ Der Fokus der Lochkarte ist dieser farbige Rand: `.rule-card:focus-visible` hat 
 | `.rule-card__label` | `--eyebrow-font` | | `--accent-text` | wie PC |
 | `.rule-card__formula` | `--formula-size` | font-size | `--fs-lg` | wie PC |
 | `.rule-card__formula` | `--formula-color` | color | `--text-strong` | wie PC |
-| `.rule-card__formula` | `--formula-inner` | padding oben und unten (seitlich 0) | 4px | wie PC |
+| `.rule-card__formula` | `--formula-inner` | padding oben und unten (seitlich 0) (keine Beziehung passt) | 4px | wie PC |
 | `.rule-card__formula` | `--formula-row` | line-height | erbt | wie PC |
 | `.rule-card__formula` | `--rule-card-formula-direction` | flex-direction | row | wie PC |
 | `.rule-card__formula` | `--rule-card-formula-overflow` | overflow | visible | wie PC |
@@ -173,7 +181,7 @@ Der Fokus der Lochkarte ist dieser farbige Rand: `.rule-card:focus-visible` hat 
 
 ## Seitenleiste (PC)
 
-Die Seitenleiste zeigt die Panels und, wenn der Hauptteil eins mitbringt, dessen Feld zuerst (Probetest: „Tests“). Bleibt sie leer, fallen Seitenleiste und untere Leiste ganz weg, `body` ohne `page--with-sidebar`; ebenso fällt die untere Leiste weg, wenn sie nur den ersten Reiter hätte.
+Die Seitenleiste zeigt die Panels und, wenn der Hauptteil eins mitbringt, dessen Felder zuerst (Probetest: „Einzelthemen“ und „Gemischte Tests“, [Liste der Tests](mock-test.md#liste-der-tests)). Bleibt sie leer, fallen Seitenleiste und untere Leiste ganz weg, `body` ohne `page--with-sidebar`; ebenso fällt die untere Leiste weg, wenn sie nur den ersten Reiter hätte.
 
 ```
           ┌───────────────────────┐
@@ -239,7 +247,7 @@ aside.sidebar#sidebar                    liegt über (fest rechts, top 0, bottom
 | `.sidebar__toggle` | `--grip-shadow` | box-shadow | `--shadow-handle` | – |
 | `.panel__title` | `--panel-title` | font-size | `--fs-lg` | wie PC |
 | `.panel__title` | `--panel-icon` | width und height des SVG | 20px | wie PC |
-| `.panel__title` | `--panel-weight` | font-weight | 800 | wie PC |
+| `.panel__title` | `--panel-weight` | font-weight | `--weight-heading` | wie PC |
 | `.panel__title` | `--panel-color` | color | `--text` | wie PC |
 | `.panel__title svg` | `--panel-icon-color` | color | `--text-muted` | wie PC |
 | `.panel__title` | `--panel-line` | border-bottom | 1px solid `--border` | wie PC |
@@ -288,7 +296,6 @@ div.overlay.overlay--view             liegt über (zwischen Handy-Kopf und Leist
 | `.overlay--view, .overlay--view-fixed` | `--overlay-veil` | | – | `--bg` |
 | `.overlay--view, .overlay--view-fixed` | `--overlay-blur` | | – | none |
 | `.overlay--view, .overlay--view-fixed` | `--overlay-position` | align-items (das Fenster füllt die Ansicht; `.overlay:has(> .learn-window)` bleibt oben verankert) | – | stretch |
-| `.overlay` | `--overlay-layer` | z-index | `--z-overlay` | wie PC |
 | `.overlay--view, .overlay--view-fixed` | `--overlay-layer` | z-index | – | `--z-sidebar` |
 | `.overlay--view, .overlay--view-fixed` | `--overlay-top` | top (unter dem Handy-Kopf; Ruhewert am `.overlay`: 0) | – | `--topic-head-h` |
 | `.overlay--view, .overlay--view-fixed` | `--overlay-bottom` | bottom (über der Leiste; Ruhewert am `.overlay`: 0) | – | `--bottombar-h` |
@@ -320,8 +327,8 @@ div.overlay.overlay--view             liegt über (zwischen Handy-Kopf und Leist
 |---|---|---|---|---|
 | `.nav-buttons` | `--nav-buttons-top` | top | `--sp-4` | – (im Fluss) |
 | `.nav-buttons` | `--nav-buttons-left` | left | `--sp-4` | – |
-| `.page--hub[data-state="unavailable"] .nav-buttons` | `--nav-buttons-self` | align-self (Meldung „nicht freigeschaltet“: Schild links oben, nicht mittig) | – | flex-start |
-| `.page--hub[data-state="unavailable"] .nav-buttons` | `--nav-buttons-gap-bottom` | margin-bottom | – | `--sp-4` |
+| `.page--hub[data-state="unavailable"] .nav-buttons` | `--nav-buttons-self-vertical` | align-self (Meldung „nicht freigeschaltet“: Schild links oben, nicht mittig) | – | flex-start |
+| `.page--hub[data-state="unavailable"] .nav-buttons` | `--nav-buttons-gap-bottom` | margin-bottom (keine Beziehung passt) | – | `--sp-4` |
 | `.nav-buttons` | `--sign-face` | fill `.sign-face` | `--wood-face` | wie PC |
 | `.nav-buttons` | `--sign-edge` | fill `.sign-edge` | `--wood-edge` | wie PC |
 | `.nav-buttons` | `--sign-door` | fill `.sign-door` | `--wood-edge` | wie PC |
@@ -356,4 +363,4 @@ span.rule-card__formula.rule-card__formula--text   füllt den Rest; Spalte, link
 
 **Entwurf (`draft: true`).** Ein Entwurf ist nur für Profile mit `"*"` (Lehrer) sichtbar, auch wenn er in der Liste eines Schülers steht. Startseite: Das Fach erscheint, sobald eines seiner Module sichtbar ist, ohne Badge. Fachseite: Die Karteikarte des Entwurfs trägt das Badge „Entwurf“ (`card.draft`); die Fachseite lädt keine Inhalte und sieht deshalb gleich aus, ob die Inhaltsdateien da sind oder nicht. Sieht ein Profil auf der Fachseite kein Modul, oder öffnet es ein Thema, das es nicht sehen darf: Meldung „nicht freigeschaltet“. Sie gilt auch für ein unbekanntes Fach, ein unbekanntes Modul und einen unbekannten `view`. Aufbau: `body.page.page--hub`, oben links `div.nav-buttons > a.back` (Holzschild zur Startseite, ohne Haus), dann `header.hero` mit `h1.hero__title` (`start.title`) und `p.hero__subtitle` (`unavailable.text`), Template `unavailable`, `body[data-state="unavailable"]`; Titel und Satz senkrecht und waagerecht mittig wie die [Fehleranzeige](start-and-subject-pages.md#fehleranzeige-ladefehler-csspagescss) (dieselbe Regel, beide Zustände), das Holzschild steht oben links wie auf der Fachseite. Die Fehleranzeige bleibt für echte Ladefehler, z. B. fehlende Inhaltsdateien.
 
-**Fehlen Inhaltsdateien** eines Themas (z. B. ein Entwurf, der erst im Katalog steht), kann die Themenseite nicht gebaut werden: Sie zeigt die Fehleranzeige ([Fehleranzeige](start-and-subject-pages.md#fehleranzeige-ladefehler-csspagescss)), wie bei jedem Ladefehler. Eine eigene Ansicht „noch leer“ gibt es nicht. (Im Original steht dort nur ein fester zweisprachiger Satz ohne Titel; die Fehleranzeige der Design-Dateien ersetzt ihn.)
+**Fehlen Inhaltsdateien** eines Themas (z. B. ein Entwurf, der erst im Katalog steht), kann die Themenseite nicht gebaut werden: Sie zeigt die Fehleranzeige ([Fehleranzeige](start-and-subject-pages.md#fehleranzeige-ladefehler-csspagescss)), wie bei jedem Ladefehler. Eine eigene Ansicht „noch leer“ gibt es nicht.

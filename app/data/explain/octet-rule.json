@@ -5,7 +5,7 @@
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-1.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-1.text",
-      "viewBox": "52 40 496 281",
+      "viewBox": "52 39 496 281",
       "phoneViewBox": "11 22 239 248"
     },
     {
@@ -17,25 +17,31 @@
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-3.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-3.text",
-      "viewBox": "11 11 580 329",
+      "viewBox": "54 41 494 280",
       "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-4.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-4.text",
-      "viewBox": "15 16 570 323",
-      "phoneViewBox": "0 0 260 270"
+      "viewBox": "50 41 527 299",
+      "phoneViewBox": "15 19 241 251"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-5.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-5.text",
-      "viewBox": "42 32 516 293",
+      "viewBox": "15 16 570 323",
       "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-6.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-6.text",
-      "viewBox": "53 22 481 273",
+      "viewBox": "42 32 516 293",
+      "phoneViewBox": "0 0 260 270"
+    },
+    {
+      "title": "i18n:chemistry.explanation.octet-rule.scene-7.heading",
+      "text": "i18n:chemistry.explanation.octet-rule.scene-7.text",
+      "viewBox": "54 23 481 273",
       "phoneViewBox": "0 0 260 270"
     }
   ],

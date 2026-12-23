@@ -15,7 +15,7 @@
 }
 .expl-steps section { --expl-steps-section-display: none; }
 .expl-steps section.on { --expl-steps-section-display: flex; }
-.expl-steps b { --bold-color: var(--mark); }
+.expl-steps b { --bold-color: var(--text-strong); }
 .steps--cards li, .hint {
   --small-card-fill: var(--surface);
   --small-card-border: 1px solid var(--neutral);
@@ -31,11 +31,11 @@
 }
 .expl-card__title {
   --step-title: var(--fs-xl);
-  --step-title-weight: 700;
+  --step-title-weight: var(--weight-bold);
 }
 .expl-narrator { --narrator: 64px; --mascot-size: var(--narrator); }
-.expl-steps section > * { --hint-gap: var(--gap-text-note-box); }
-.expl-steps section > .steps--cards { --hint-gap: var(--gap-small-card); }
+.expl-steps section > * { --hint-gap-bottom: var(--gap-text-note-box); }
+.expl-steps section > .steps--cards { --hint-gap-bottom: var(--gap-small-card); }
 .expl-nav { --nav-line: 1px solid var(--border); --expl-nav-gap: var(--gap-content-line); }
 .expl-dots { --dot-size: 9px; --expl-dots-display: flex; }
 .expl-dots span { --dot-fill: var(--border-strong); }

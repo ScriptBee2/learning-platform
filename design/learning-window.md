@@ -1,6 +1,6 @@
 # Lern-Fenster: Fenster, Blatt, Startschirm, Ergebnis, Rückfrage
 
-Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md).
+Teil der Design-Richtlinien. Zuerst den Kern lesen: [DESIGN.md](../DESIGN.md). Braucht außerdem: [base-components.md](base-components.md), [mascot.md](mascot.md).
 Beschreibt: `css/learning-window.css`.
 **Werte:** `css/values/learning-window.css`.
 **Inhalte:** Oberflächentexte des Fensters unter `start.…` (Startschirm), `quiz.…` und `exercises.…` (Rückfrage, Ergebnis), `common.…`. Die Inhalte bringen Quiz und Übung mit.
@@ -54,7 +54,7 @@ div.overlay  (Handy: .overlay--view)
 | `.learn-window` | `--lw-height` | height | min(800px, 100dvh - 2 * max(var(--sp-6), 7vh)) | 100% |
 | `.learn-window` | `--window-top` | margin-top (ersetzt den Overlay-Rand oben; das Overlay steht oben statt mittig) | max(var(--sp-6), 7vh) | 0 |
 | `.learn-window__content` | `--content-top` | padding-top (Titelzeile → Inhalt; die Titelzeile selbst hat unten 0, `.start__title` hat keinen Rand) | `gap-title-content` | wie PC |
-| `.learn-window:not(:has(.learn-dot)) .learn-window__content` | `--content-top` | | – | `--sp-5` (am Handy fällt die Titelzeile weg, solange es keine Punkte gibt: Abstand Handy-Kopf → Inhalt) |
+| `.learn-window:not(:has(.learn-dot)) .learn-window__content` | `--content-top` | (keine Beziehung passt) | – | `--sp-5` (am Handy fällt die Titelzeile weg, solange es keine Punkte gibt: Abstand Handy-Kopf → Inhalt) |
 | `.learn-window__strip` | `--quiz-strip` | height | 6px | – |
 | `.learn-window__strip` | `--quiz-strip-fill` | background | `--accent` | – |
 | `.learn-dots` | `--dot-size` | width und height | 9px | wie PC |
@@ -67,6 +67,8 @@ div.overlay  (Handy: .overlay--view)
 
 In der Übung (nur Handy) sind erledigte Aufgaben `.learn-dot--ok`, die jetzige `.learn-dot--current`; `.learn-dot--no` gibt es dort nicht.
 
+| Klasse | Variable | wirkt auf | PC | Handy |
+|---|---|---|---|---|
 | `.learn-dot--no` | `--dot-fill` | | `--surface` | wie PC |
 | `.learn-dot--no` | `--dot-ring` | | inset 0 0 0 2px `--accent` | wie PC |
 | `.learn-dot--current` | `--dot-fill` | | `--accent` | wie PC |
@@ -75,6 +77,8 @@ In der Übung (nur Handy) sind erledigte Aufgaben `.learn-dot--ok`, die jetzige 
 
 Nach einer Antwort wird der Punkt der Frage sofort `.learn-dot--ok` oder `.learn-dot--no` (nicht erst bei „Weiter“); `.learn-dot--current` trägt dann schon die nächste Frage.
 
+| Klasse | Variable | wirkt auf | PC | Handy |
+|---|---|---|---|---|
 | `.exercise-counter` | `--counter-size` | font-size (Gewicht 400) | `--fs-xs` | – |
 | `.exercise-counter` | `--counter-color` | color | `--text-muted` | – |
 | `.learn-title` | `--lt-line` | border-bottom | – | 1px solid `--border` |
@@ -86,7 +90,7 @@ Nach einer Antwort wird der Punkt der Frage sofort `.learn-dot--ok` oder `.learn
 | `.learn-title__level` | `--level-font` | color | – | `--accent-text` |
 | `.learn-title__level` | `--level-size` | font-size | – | `--fs-sm` |
 | `.learn-title__level` | `--level-radius` | border-radius | – | `--r-pill` |
-| `.learn-title__level` | `--level-weight` | font-weight | – | 700 |
+| `.learn-title__level` | `--level-weight` | font-weight | – | `--weight-bold` |
 
 Die Punkte bleiben in der Akzentfarbe, auch für richtig.
 
@@ -271,5 +275,5 @@ div.learn-confirm                      liegt über (ganzer Schirm), Spalte; dire
 
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
-| `.learn-window__head` | `--learn-head-inner` | padding | `pad-title-bar-top` `pad-x-corner` 0 `pad-title-bar-left` | `pad-learn-head-top` `pad-learn-head-side` `pad-learn-head-bottom` |
+| `.learn-window__head` | `--learn-window-head-inner` | padding | `pad-title-bar-top` `pad-x-corner` 0 `pad-title-bar-left` | `pad-learn-head-top` `pad-learn-head-side` `pad-learn-head-bottom` |
 | `.start__title` | `--start-title-inner-bottom` | padding-bottom (Titel → Linie) | 0 | `gap-line-title` |

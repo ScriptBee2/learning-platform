@@ -1,0 +1,33 @@
+{
+  "title": "i18n:math.explanation.linear-intersection.title",
+  "subtitle": "i18n:math.explanation.linear-intersection.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.linear-intersection.scene-1.heading",
+      "text": "i18n:math.explanation.linear-intersection.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-intersection.scene-2.heading",
+      "text": "i18n:math.explanation.linear-intersection.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-intersection.scene-3.heading",
+      "text": "i18n:math.explanation.linear-intersection.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-intersection.scene-4.heading",
+      "text": "i18n:math.explanation.linear-intersection.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-intersection.scene-5.heading",
+      "text": "i18n:math.explanation.linear-intersection.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.linear-intersection.scene-6.heading",
+      "text": "i18n:math.explanation.linear-intersection.scene-6.text"
+    }
+  ],
+  "labels": {
+    "point": "i18n:math.image.word.point"
+  }
+}

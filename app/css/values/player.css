@@ -1,6 +1,5 @@
 /* Values from design/player.md. The player switches by its own limits, not at 600 px. */
 .expl-dialog {
-  --mark: var(--draw-mark);
   --dialog-height: 540px;
   --expl-flex: 1 1 auto;
   --expl-steps-flex: 1 1 auto;
@@ -77,6 +76,7 @@
   --st-blue: var(--draw-blue-600);
   --st-green: var(--draw-green-vivid);
   --st-yellow: var(--draw-yellow-600);
+  --st-orange: var(--draw-amber-700);
   --expl-lines-dark: var(--text);
   --expl-lines-faded: var(--draw-faded);
 }
@@ -121,10 +121,6 @@
 }
 .expl-stage .note.small {
   --note-fill: var(--text-muted);
-  --note-size: 13px;
-}
-.expl-stage .note.measure-note {
-  --note-fill: var(--text-strong);
   --note-size: 13px;
 }
 .expl-stage .note.text-bold {
@@ -327,19 +323,8 @@
 .expl-stage .guide {
   --guide-stroke: var(--text-muted);
 }
-.expl-stage .area-label {
-  --area-label-fill: var(--on-accent);
-  --area-label-size: 17px;
-  --area-label-weight: var(--weight-bold);
-}
-.expl-stage .area-label--nr {
-  --area-label-nr-size: 22px;
-  --area-label-nr-weight: 900;
-}
-.expl-stage .formula {
-  --formula-fill: var(--text-strong);
-  --formula-size: 20px;
-  --formula-weight: var(--weight-bold);
+.expl-stage .area-ghost {
+  --area-ghost-stroke: var(--text-muted);
 }
 .expl-stage .formula-tag {
   --formula-tag-fill: var(--text-muted);
@@ -1022,33 +1007,67 @@
   --expl-lines-long-size: 21px;
 }
 .expl-lines__grid {
-  --expl-lines-grid-column-gap: 0.35em;
-  --expl-lines-grid-row-gap: 0.75em;
+  --expl-lines-grid-column-gutter: 0.35em;
+  --expl-lines-grid-row-gutter: 0.75em;
 }
 .expl-lines .katex {
   --katex-size: 1em;
 }
 .expl-lines--solution {
-  --expl-lines-solution-gap: var(--sp-3);
+  --expl-lines-solution-gutter: var(--sp-3);
 }
 .expl-lines__top {
   --expl-lines-top-color: var(--expl-lines-faded);
-  --expl-lines-op-gap: var(--sp-4);
+  --expl-lines-op-gutter: var(--sp-4);
 }
-.expl-lines__top--first {
+.expl-lines__top--dark {
   --expl-lines-top-color: var(--expl-lines-dark);
 }
 .expl-lines__rule {
   --expl-lines-rule-border: 2px dashed var(--border-strong);
-  --expl-lines-rule-width: 70%;
+  --expl-lines-rule-width: 100%;
+  --expl-lines-rule-min-width: 8em;
+}
+.expl-lines__image {
+  --expl-lines-image-height: 260px;
+}
+.expl-lines--beside {
+  --expl-lines-beside-gutter: var(--sp-4);
+}
+.expl-stage--zoom {
+  --expl-stage-zoom-room: 196px;
+  --expl-stage-zoom-calc-size: 16px;
+  --expl-stage-zoom-time: 0.6s;
+}
+.expl-stage--zoom[data-view="calc"] {
+  --expl-stage-zoom-calc-size: 1em;
+}
+.expl-stage--zoom .expl-lines__image {
+  --expl-stage-zoom-box-width: calc(100cqw - var(--expl-stage-zoom-room));
+  --expl-stage-zoom-box-height: 100cqh;
+}
+.expl-stage--zoom[data-view="calc"] .expl-lines__image {
+  /* at least a quarter of the stage wide, so a tall picture does not shrink to a stamp */
+  --expl-stage-zoom-box-width: max(25cqw, min(140px, 160px * var(--expl-lines-image-ratio)));
+  --expl-stage-zoom-box-height: calc(max(25cqw, min(140px, 160px * var(--expl-lines-image-ratio))) / var(--expl-lines-image-ratio));
+}
+.expl-zoom {
+  --btn-width: var(--control-height);
+  --pad-button: 0px;
+  --expl-zoom-offset: var(--sp-2);
+  --expl-zoom-icon: 1.25em;
+  --expl-zoom-formula-font: KaTeX_Math, serif;
+  --expl-zoom-formula-style: italic;
+  --expl-zoom-formula-weight: var(--weight-text);
+  --expl-zoom-formula-size: var(--fs-lg);
 }
 .expl-lines__final {
   --expl-lines-final-fill: color-mix(in srgb, var(--success) 10%, transparent);
   --expl-lines-final-border: 2px solid var(--success);
   --expl-lines-final-radius: var(--r-md);
-  --expl-lines-final-pad: var(--sp-2) var(--sp-4);
+  --expl-lines-final-inner: var(--sp-2) var(--sp-4);
 }
-.expl-stage--tall .expl-lines {
+.expl-stage--tall .expl-lines:not(.expl-lines--solution, .expl-lines--label) {
   --expl-lines-size: 23px;
 }
 .expl-stage--tall .expl-lines--long {
@@ -1088,10 +1107,6 @@
   --tier-green-fill: color-mix(in srgb, var(--st-green) 18%, transparent);
   --tier-green-stroke: var(--st-green);
 }
-.expl-stage .tier-name {
-  --tier-name-size: 18px;
-  --tier-name-weight: var(--weight-heading);
-}
 .expl-steps .st-red {
   --st-red-color: var(--st-red);
 }
@@ -1106,6 +1121,9 @@
 }
 .expl-steps .st-yellow {
   --st-yellow-color: var(--st-yellow);
+}
+.expl-steps .st-orange {
+  --st-orange-color: var(--st-orange);
 }
 /* labels on the PC stage: 20 px and black (not on the phone stage); coloured labels keep their colour,
    area texts their size */
@@ -1135,10 +1153,175 @@
   --note-fill: var(--accent-text);
   --note-weight: var(--weight-bold);
 }
+/* coordinate plane (js/explain/coordinate-plane.js): picture language of the rule-card pictures linear-*.svg */
+.expl-stage .coord__grid {
+  --coord-grid-stroke: var(--draw-slate-200);
+  --coord-grid-line: 1.5;
+}
+.expl-stage .coord__axis {
+  --coord-axis-stroke: var(--draw-slate-800);
+  --coord-axis-line: 2.5;
+}
+.expl-stage .coord__line {
+  --coord-line-line: 4;
+}
+.expl-stage .coord__line--blue { --coord-line-blue-stroke: var(--st-blue); }
+.expl-stage .coord__line--purple { --coord-line-purple-stroke: var(--st-purple); }
+.expl-stage .coord__line--orange { --coord-line-orange-stroke: var(--st-orange); }
+.expl-stage .coord__line--green { --coord-line-green-stroke: var(--st-green); }
+.expl-stage .coord__line--yellow { --coord-line-yellow-stroke: var(--st-yellow); }
+.expl-stage .coord__line--red { --coord-line-red-stroke: var(--st-red); }
+.expl-stage .coord__line--dark { --coord-line-dark-stroke: var(--expl-lines-dark); }
+.expl-stage .coord__step {
+  --coord-step-stroke: var(--st-orange);
+  --coord-step-line: 3.5;
+  --coord-step-dash: 9 6;
+}
+.expl-stage .coord__point {
+  --coord-point-stroke: var(--shine);
+  --coord-point-line: 2.5;
+}
+.expl-stage .coord__point--blue { --coord-point-blue-fill: var(--st-blue); }
+.expl-stage .coord__point--purple { --coord-point-purple-fill: var(--st-purple); }
+.expl-stage .coord__point--orange { --coord-point-orange-fill: var(--st-orange); }
+.expl-stage .coord__point--green { --coord-point-green-fill: var(--st-green); }
+.expl-stage .coord__point--yellow { --coord-point-yellow-fill: var(--st-yellow); }
+.expl-stage .coord__point--red { --coord-point-red-fill: var(--st-red); }
+.expl-stage .coord__point--dark { --coord-point-dark-fill: var(--expl-lines-dark); }
 @media (max-width: 860px) and (orientation: portrait), (max-width: 560px) {
   .expl-stage.expl-stage--tall .ray { --ray-line: 1.6; }
   .expl-stage.expl-stage--tall .calc { --calc-size: 20px; }
   .expl-stage.expl-stage--tall .calc--formula { --calc-formula-size: 30px; }
-  .expl-stage.expl-stage--tall .formula { --formula-size: 18px; --formula-big-size: 18px; }
   .expl-stage.expl-stage--tall .col-head { --col-head-size: 12px; }
+  .expl-stage.expl-stage--tall .coord__grid { --coord-grid-line: 1; }
+  .expl-stage.expl-stage--tall .coord__axis { --coord-axis-line: 2; }
+  .expl-stage.expl-stage--tall .coord__line { --coord-line-line: 3; }
+  .expl-stage.expl-stage--tall .coord__step { --coord-step-line: 2.5; --coord-step-dash: 6 4; }
+  .expl-stage.expl-stage--tall .coord__point { --coord-point-line: 2; }
+}
+/* root bricks (js/explain/root-basics.js): colours of the rule-card bricks, red (tools/images/math.py BRICKS) */
+.expl-stage .root-brick {
+  --root-brick-fill: color-mix(in srgb, var(--red) 45%, var(--shine));
+  --root-brick-stroke: var(--red-text);
+  --root-brick-line: 2.5;
+}
+.expl-stage .root-brick__stud {
+  --root-brick-stud-fill: var(--red);
+  --root-brick-stud-stroke: var(--red-text);
+  --root-brick-stud-line: 2.5;
+}
+.expl-stage .root-sign {
+  --root-sign-stroke: var(--draw-slate-800);
+  --root-sign-line: 3.5;
+}
+.expl-stage .root-bar {
+  --root-bar-stroke: var(--draw-slate-800);
+  --root-bar-line: 5;
+}
+.expl-stage .root-char {
+  --root-char-fill: var(--draw-slate-800);
+  --root-char-weight: var(--weight-heading);
+}
+.expl-stage .root-side {
+  --root-side-stroke: var(--st-red);
+  --root-side-line: 3;
+}
+/* bricks (js/explain/bricks.js): picture language of the rule-card pictures of powers and roots (tools/images/math.py) */
+.expl-stage .bricks__piece--red .bricks__body {
+  --bricks-body-fill: color-mix(in srgb, var(--red) 45%, var(--paper));
+  --bricks-body-stroke: var(--red-text);
+}
+.expl-stage .bricks__piece--red .bricks__stud {
+  --bricks-stud-fill: var(--red);
+  --bricks-stud-stroke: var(--red-text);
+}
+.expl-stage .bricks__piece--yellow .bricks__body {
+  --bricks-body-fill: color-mix(in srgb, var(--yellow) 45%, var(--paper));
+  --bricks-body-stroke: var(--yellow-text);
+}
+.expl-stage .bricks__piece--yellow .bricks__stud {
+  --bricks-stud-fill: var(--yellow);
+  --bricks-stud-stroke: var(--yellow-text);
+}
+.expl-stage .bricks__piece--blue .bricks__body {
+  --bricks-body-fill: color-mix(in srgb, var(--blue) 45%, var(--paper));
+  --bricks-body-stroke: var(--blue-text);
+}
+.expl-stage .bricks__piece--blue .bricks__stud {
+  --bricks-stud-fill: var(--blue);
+  --bricks-stud-stroke: var(--blue-text);
+}
+.expl-stage .bricks__piece--purple .bricks__body {
+  --bricks-body-fill: color-mix(in srgb, var(--purple) 45%, var(--paper));
+  --bricks-body-stroke: var(--purple-text);
+}
+.expl-stage .bricks__piece--purple .bricks__stud {
+  --bricks-stud-fill: var(--purple);
+  --bricks-stud-stroke: var(--purple-text);
+}
+.expl-stage .bricks__piece--orange .bricks__body {
+  --bricks-body-fill: color-mix(in srgb, var(--orange) 45%, var(--paper));
+  --bricks-body-stroke: var(--orange-text);
+}
+.expl-stage .bricks__piece--orange .bricks__stud {
+  --bricks-stud-fill: var(--orange);
+  --bricks-stud-stroke: var(--orange-text);
+}
+.expl-stage .bricks__piece--green .bricks__body {
+  --bricks-body-fill: color-mix(in srgb, var(--green) 45%, var(--paper));
+  --bricks-body-stroke: var(--green-text);
+}
+.expl-stage .bricks__piece--green .bricks__stud {
+  --bricks-stud-fill: var(--green);
+  --bricks-stud-stroke: var(--green-text);
+}
+.expl-stage .bricks__body {
+  --bricks-body-line: 2.5;
+}
+.expl-stage .bricks__stud {
+  --bricks-stud-line: 2.5;
+}
+.expl-stage .bricks__piece.is-gone {
+  --bricks-piece-opacity: 0.4;
+}
+.expl-stage .bricks__cross {
+  --bricks-cross-stroke: var(--st-red);
+  --bricks-cross-line: 4;
+}
+.expl-stage .bricks__cross--dark {
+  --bricks-cross-stroke: var(--expl-lines-dark);
+}
+.expl-stage .bricks__bar {
+  --bricks-bar-stroke: var(--text);
+  --bricks-bar-line: 4;
+}
+.expl-stage .bricks__arc {
+  --bricks-arc-stroke: var(--text);
+  --bricks-arc-line: 3.5;
+}
+.expl-stage .bricks__sign {
+  --bricks-sign-size: 32px;
+  --bricks-sign-weight: var(--weight-heading);
+}
+.expl-stage .bricks__text--dark { --bricks-text-dark-fill: var(--expl-lines-dark); }
+.expl-stage .bricks__text--red { --bricks-text-red-fill: var(--st-red); }
+.expl-stage .bricks__text--purple { --bricks-text-purple-fill: var(--st-purple); }
+.expl-stage .bricks__text--blue { --bricks-text-blue-fill: var(--st-blue); }
+.expl-stage .bricks__text--green { --bricks-text-green-fill: var(--st-green); }
+.expl-stage .bricks__text--yellow { --bricks-text-yellow-fill: var(--st-yellow); }
+.expl-stage .bricks__text--orange { --bricks-text-orange-fill: var(--st-orange); }
+.expl-stage--tall .bricks__body {
+  --bricks-body-line: 1.8;
+}
+.expl-stage--tall .bricks__stud {
+  --bricks-stud-line: 1.8;
+}
+.expl-stage--tall .bricks__cross {
+  --bricks-cross-line: 3;
+}
+.expl-stage--tall .bricks__bar {
+  --bricks-bar-line: 3;
+}
+.expl-stage--tall .bricks__sign {
+  --bricks-sign-size: 22px;
 }

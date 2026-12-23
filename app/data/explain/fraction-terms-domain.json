@@ -1,0 +1,35 @@
+{
+  "title": "i18n:math.explanation.fraction-terms-domain.title",
+  "subtitle": "i18n:math.explanation.fraction-terms-domain.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.fraction-terms-domain.scene-1.heading",
+      "text": "i18n:math.explanation.fraction-terms-domain.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.fraction-terms-domain.scene-2.heading",
+      "text": "i18n:math.explanation.fraction-terms-domain.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.fraction-terms-domain.scene-3.heading",
+      "text": "i18n:math.explanation.fraction-terms-domain.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.fraction-terms-domain.scene-4.heading",
+      "text": "i18n:math.explanation.fraction-terms-domain.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.fraction-terms-domain.scene-5.heading",
+      "text": "i18n:math.explanation.fraction-terms-domain.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.fraction-terms-domain.scene-6.heading",
+      "text": "i18n:math.explanation.fraction-terms-domain.scene-6.text"
+    }
+  ],
+  "labels": {
+    "denominator": "i18n:math.explanation.fraction-terms-domain.caption.denominator",
+    "or": "i18n:math.explanation.fraction-terms-domain.caption.or",
+    "setSeparator": "i18n:math.explanation.fraction-terms-domain.caption.set-separator"
+  }
+}

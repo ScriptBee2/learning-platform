@@ -67,7 +67,7 @@ button.game-postit { cursor: pointer; }
   line-height: 1;
 }
 .game-postit__title {
-  font-family: 'Kalam', cursive;
+  font-family: var(--font-hand);
   font-size: var(--game-postit-title);
   font-weight: var(--weight-bold);
   color: var(--game-postit-title-color);

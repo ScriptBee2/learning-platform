@@ -98,7 +98,7 @@ div.paper.qz-stage
 `.qz-opt__mark` ist das SVG selbst. ✓ und ✗: `viewBox 0 0 24 24`, Strich 2.2, runde Enden, `currentColor`: ✓ `M5 12.5l4.5 4.5L19 7.5`, ✗ `M7 7l10 10M17 7L7 17`.
 
 **Verhalten**
-- 10 Fragen je Runde; dieselbe Frage oder derselbe Term kommt in einer Runde nicht zweimal.
+- Bis zu 10 Fragen je Runde (`ROUND`); Wiederholungs-Schutz siehe [Richtige Antwort und Reihenfolge](#richtige-antwort-und-reihenfolge-a-fixed).
 - Nach dem Antippen sind alle Antworten gesperrt. Gewählte und richtige Antwort bleiben voll sichtbar, alle anderen bekommen `.qz-opt--dim`.
 - **Kein Rückmeldungs-Satz, keine Erklärung.**
 - Nach einer richtigen Antwort geht es von selbst weiter (PC 0,9 s, Handy 1,3 s). Nach einer falschen verliert `.qz-next` sein `hidden`. `.qz-foot` hält den Platz frei, damit nichts springt.

@@ -50,7 +50,7 @@
   border-bottom: none;
   border-radius: var(--tab-radius);
   color: var(--accent-text);
-  font-size: var(--tab-font);
+  font-size: var(--tab-size);
   font-weight: var(--weight-bold);
   white-space: nowrap;
   overflow: hidden;

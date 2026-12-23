@@ -11,6 +11,16 @@
       <div class="expl-stage">
         <svg viewBox="0 0 600 340" role="img" data-i18n-attr="aria-label:explainer.stage"></svg>
       </div>
+      <!-- switch picture | rows (design/player.md, „Bild und Rechnung umschalten“): in the corner of the stage (same grid cell),
+           only steps with a coordinate plane on the PC -->
+      <button class="btn expl-zoom" type="button" hidden>
+        <span class="expl-zoom__formula" aria-hidden="true">f(x)</span>
+        <svg class="expl-zoom__picture" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="16" rx="2.5"/>
+          <circle cx="9" cy="9.5" r="1.8"/>
+          <path d="M3.5 18l5.5-5.5 3.5 3.5 2.5-2.5 5.5 5.5"/>
+        </svg>
+      </button>
       <div class="expl-card">
         <div class="expl-card__head">
           <div class="expl-narrator" aria-hidden="true"></div>

@@ -60,7 +60,7 @@ Hilfsfunktionen des Codes; ein Test, der nur durch einen fehlenden Selektor rot 
 app/tests/
   logic/        A   eine Datei je Modul (profile, profile-id, session, i18n, navigation, random, bond)
   data/         B   Katalog, Texte, Farben, Erklärungen, Quizfragen, Periodensystem
-  design/       C   design-head, design-links, design-values
+  design/       C   design-head, design-links, design-values, design-rules
   flows/        D   start, subject, error, topic, card-content, quiz-answers, explanations, games, periodic-table
   cross-page/   E   pages (Liste PAGES), dialogs (Liste DIALOGS), engine-contract, layout; C design-computed
   tools/        F   clock, find-chrome
@@ -259,7 +259,7 @@ Nur für Läufe von Hand, nie in einer Testdatei setzen.
 | `data/explanations` | Texte und Bilder jeder Erklärung | |
 | `data/quiz` | jede Quizfrage hat Stufe, Frage, zwei verschiedene Antworten, `a` gültig | |
 | `data/periodic-table` | Bibliothek ohne App-Code und `fetch`; jeder Text in jeder Sprache | |
-| `design/*` | YAML-Kopf, Variablen-Tabellen und Links der Design-Richtlinien gegen `app/css` | |
+| `design/*` | YAML-Kopf, Variablen-Tabellen und Links der Design-Richtlinien gegen `app/css`; jede genannte Variable wird gelesen; jede Variable einer Werte-Datei steht in einer Tabelle oder folgt einer Namensregel; Regel-Dateien ohne Zahlenwerte, ohne ID-Selektoren und `!important` | Zahlen, die die Design-Dateien selbst nennen (Liste `KNOWN` in `design-rules`) |
 | `cross-page/design-computed` | jeder Tabellenwert, den eine Ansicht zeigt, ist der berechnete Wert (PC, Handy) | Zustände wie Hover und Fokus; nicht getroffene Zeilen werden nur gemeldet |
 | `cross-page/layout` | nichts abgeschnitten, keine Formel abgeschnitten, kein Bedienelement verdeckt, Bedienhöhe am Handy | Spiele |
 | `flows/start`, `subject`, `error` | Start- und Willkommensseite, Durchstich Start → Fach → Thema, Entwurf-Badge, Fehleranzeige | |

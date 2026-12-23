@@ -1,4 +1,4 @@
-import { drawTools } from "../engine/draw.js";
+import { drawTools, linear } from "../engine/draw.js";
 
 // One layout sheet per stage: PC landscape (600 × 340), phone portrait (260 × 270), as in light-shadow.
 const PC = {
@@ -19,7 +19,6 @@ const PHONE = {
   formula: [130, 50]
 };
 const ROAD_KM = 100;
-const linear = t => t;
 
 function units(D) { return { h: D.t("h"), min: D.t("min") }; }
 function km(D, n) { return n + " " + D.t("km"); }
@@ -30,13 +29,8 @@ function drive(D, vehicle, clock, a, b, h0, h1, ms) {
   return D.tween(ms, t => { vehicle.at(a + (b - a) * t); clock.set(h0 + (h1 - h0) * t); }, linear);
 }
 
-// big calculation at the top, the result in blue
-function result(D, [x, y], left, right) {
-  const node = D.txt("", { class: "calc", x, y, opacity: 0 });
-  D.el("tspan", {}, node).textContent = left + " = ";
-  D.el("tspan", { class: "calc__result" }, node).textContent = right;
-  return D.fadeIn(node, 500);
-}
+// a calculation from its parts; the signs (divide, times) come from the labels, as they differ between languages
+function term(...parts) { return parts.join(" "); }
 
 function scenes(M) {
   const SCALE = M.scale, ROAD_Y = M.roadY;
@@ -82,7 +76,7 @@ function scenes(M) {
         pieces.setAttribute("opacity", 0);
         await D.fadeIn(pieces, 900);
         await D.wait(500);
-        await result(D, M.calc.perHour, km(D, 60) + " : " + hours(D, 2), km(D, 30).replace(D.t("km"), D.t("kmh")));
+        await D.calc(M.calc.perHour, term(km(D, 60), D.t("divide"), hours(D, 2)), "30 " + D.t("kmh"));
         D.cheer();
       }
     },
@@ -99,7 +93,7 @@ function scenes(M) {
           D.fadeIn(piece, 300);
         }
         await D.wait(300);
-        await result(D, M.calc.longer, "3 · " + km(D, 30), km(D, 90));
+        await D.calc(M.calc.longer, term("3", D.t("times"), km(D, 30)), km(D, 90));
       }
     },
     {
@@ -114,7 +108,7 @@ function scenes(M) {
         pause.setAttribute("opacity", 1);
         await drive(D, bus, clock, 30, 60, 2, 3, 1500);
         D.brace(SCALE, 0, 60, ROAD_Y + 30, km(D, 60));
-        await result(D, M.calc.pause, km(D, 60) + " : " + hours(D, 3), "20 " + D.t("kmh"));
+        await D.calc(M.calc.pause, term(km(D, 60), D.t("divide"), hours(D, 3)), "20 " + D.t("kmh"));
       }
     },
     {
@@ -123,7 +117,7 @@ function scenes(M) {
         route(D, true);
         D.hourPieces(SCALE, ROAD_Y, 2, 30, 0, 0, hours(D, 1), km(D, 30));
         D.vehicle(SCALE, "bus", ROAD_Y).at(60);
-        const formula = D.txt("v = s : t", { class: "calc calc--formula", x: M.formula[0], y: M.formula[1], opacity: 0 });
+        const formula = D.txt(D.t("formula"), { class: "calc calc--formula", x: M.formula[0], y: M.formula[1], opacity: 0 });
         await D.fadeIn(formula, 500);
         D.cheer();
       }

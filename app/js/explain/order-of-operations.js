@@ -1,75 +1,70 @@
-import { katexLines } from "./katex-lines.js";
-// Order of operations with coloured numbers: each tier has a colour (bracket, power, point, line). What a
-// row is calculating right now, and its result, carries the colour of that tier. Each row calculates only one tier.
-// One layout sheet per stage: PC landscape (600 × 340), phone portrait (260 × 270).
-const PC = {
-  cx: 300, middle: 170,
-  // stairs: four tiers side by side, each one lower
-  stairs: { x0: 30, dx: 138, width: 130, y0: 60, dy: 55, floor: 300, label: 34, across: false }
+import { brickExplanation } from "./bricks.js";
+import { texLabel, textTex } from "./katex-lines.js";
+// Order of operations with colored numbers: each tier has a color (bracket, power, point, line). The sign a row
+// calculates next carries the color of its tier (a bracket or a power: the whole of it), and so does its result.
+// One task, worked out one tier per step (bracket, power, point, line), then all steps together in one piece. As in
+// the mock test: on top the task, all grey but the part of this tier; in the middle only that part, worked out;
+// below the task with its result. A number that is not needed in a row any more is black again.
+// Every scene in the layout of the solution stage (S.board, sceneLines in katex-lines.js): the task on top, the rows,
+// the result (only the number: it stands centred in its own box, not under the „=“ of the rows). The first scene
+// (overview) is only the picture of the four tiers, the last scene ends in the box.
+// stairs: four bars below each other, each further right, the name of the tier inside (units of the picture = px).
+const SHEET = {
+  picture: [330, 242],
+  stairs: { x0: 10, dx: 30, width: 220, y0: 10, dy: 58, height: 48 }
 };
-const PHONE = {
-  viewBox: "0 0 260 270",
-  cx: 130, middle: 135,
-  // stairs across: four bars below each other, each further right, label inside the bar
-  stairs: { x0: 10, dx: 30, width: 150, y0: 30, dy: 56, height: 46, across: true }
-};
-let M = PC;   // current layout sheet, set by scenes()
 
-const TIER = { red: "st-red", purple: "st-purple", blue: "st-blue", green: "st-green" };   // stairs (scene 5)
-
-// Calculation with KaTeX: rows of pieces, e.g. ["= 3 + ", ["blue", "4 · 2"]] (see katex-lines.js)
-const lines = (D, rows, long) => katexLines(D, { width: 2 * M.cx, height: 2 * M.middle }, rows, { long });
-
-async function scene1(D) {
-  await lines(D, [["3 + ", ["blue", "4 · 2"]], ["= 3", ["green", " + "], ["blue", "8"]], ["= ", ["green", "11"]]]);
-  D.cheer();
-}
-
-async function scene2(D) {
-  await lines(D, [[["red", "(3 + 4)"], " · 2"], ["= ", ["red", "7"], ["blue", " · "], "2"], ["= ", ["blue", "14"]]]);
-  D.cheer();
-}
-
-async function scene3(D) {
-  await lines(D, [["2 · ", ["purple", "3²"]], ["= 2", ["blue", " · "], ["purple", "9"]], ["= ", ["blue", "18"]]]);
-  D.cheer();
-}
-
-async function scene4(D) {
-  await lines(D, [
-    [["red", "(2 + 1)"], " · 3² − 4"],
-    ["= ", ["red", "3"], " · ", ["purple", "3²"], " − 4"],
-    ["= ", ["red", "3"], ["blue", " · "], ["purple", "9"], " − 4"],
-    ["= ", ["blue", "27"], ["green", " − "], "4"],
-    ["= ", ["green", "23"]]
-  ], true);
-  D.cheer();
-}
-
-// Remember: the four tiers as stairs, from top to bottom
-async function scene5(D) {
-  const S = M.stairs;
-  const tiers = [["red", "brackets"], ["purple", "powers"], ["blue", "point"], ["green", "line"]];
-  for (let i = 0; i < tiers.length; i++) {
-    const [tier, word] = tiers[i];
-    const g = D.el("g", { opacity: 0 });
-    const x = S.x0 + i * S.dx, y = S.y0 + i * S.dy;
-    const h = S.across ? S.height : S.floor - y;
-    D.el("rect", { x, y, width: S.width, height: h, rx: 8, class: "tier tier--" + tier }, g);
-    D.txt((i + 1) + ". " + D.t(word), { x: x + S.width / 2, y: S.across ? y + h / 2 : y + S.label, class: "tier-name " + TIER[tier] }, g);
-    await D.fadeIn(g, 380);
-    await D.wait(200);
+export default brickExplanation([
+  // Overview: the four tiers as stairs, from top to bottom
+  async ({ D, M, board, cheer }) => {
+    const [width, height] = M.picture;
+    board({}, { picture: `0 0 ${width} ${height}` });
+    const S = M.stairs;
+    const tiers = [["red", "brackets"], ["purple", "powers"], ["blue", "point"], ["green", "line"]];
+    for (const [i, [tier, word]] of tiers.entries()) {
+      const g = D.el("g", { opacity: 0 });
+      const x = S.x0 + i * S.dx, y = S.y0 + i * S.dy;
+      D.el("rect", { x, y, width: S.width, height: S.height, rx: 8, class: "tier tier--" + tier }, g);
+      texLabel(D, x + S.width / 2, y + S.height / 2, textTex((i + 1) + ". " + D.t(word)), { tone: tier, parent: g });
+      await D.fadeIn(g, 380);
+      await D.wait(200);
+    }
+    cheer();
+  },
+  // one task, one tier per step: the bracket …
+  async ({ board, cheer }) => {
+    board({ top: [["red", "(2 + 1)"], " · 3² − 4"], lines: [[["red", "(2 + 1)"], "=", ["red", "3"]]],
+      result: [["red", "3"], " · 3² − 4"] }, { grey: true });
+    cheer();
+  },
+  // … the power …
+  async ({ board, cheer }) => {
+    board({ top: ["3 · ", ["purple", "3²"], " − 4"], lines: [[["purple", "3²"], "=", ["purple", "9"]]],
+      result: ["3 · ", ["purple", "9"], " − 4"] }, { grey: true });
+    cheer();
+  },
+  // … the point …
+  async ({ board, cheer }) => {
+    board({ top: [["blue", "3 · 9"], " − 4"], lines: [[["blue", "3 · 9"], "=", ["blue", "27"]]],
+      result: [["blue", "27"], " − 4"] }, { grey: true });
+    cheer();
+  },
+  // … the line
+  async ({ board, cheer }) => {
+    board({ top: [["green", "27 − 4"]], lines: [[["green", "27 − 4"], "=", ["green", "23"]]], result: [["green", "23"]] }, { grey: true });
+    cheer();
+  },
+  // all together: the same task in one piece, ending in the box
+  async ({ board, cheer }) => {
+    board({
+      top: [["red", "(2 + 1)"], " · 3² − 4"],
+      lines: [
+        ["= 3 · ", ["purple", "3²"], " − 4"],
+        ["= ", ["blue", "3 · 9"], " − 4"],
+        ["= ", ["green", "27 − 4"]]
+      ],
+      final: ["23"]
+    });
+    cheer();
   }
-  D.cheer();
-}
-
-// the same scenes with the layout sheet of the stage
-function scenes(sheet) {
-  return [scene1, scene2, scene3, scene4, scene5].map(scene => ({ run: D => { M = sheet; return scene(D); } }));
-}
-
-export default {
-  accent: "blue",
-  scenes: scenes(PC),
-  phone: { viewBox: PHONE.viewBox, scenes: scenes(PHONE) }
-};
+], { accent: "blue", pc: SHEET, phone: SHEET });

@@ -60,6 +60,7 @@
                   "lines": [
                     "\\st{red}{\\dfrac{8p^5k^2}{3}} = \\dfrac{8}{3}\\st{red}{p^5k^2}"
                   ],
+                  "result": "\\dfrac{16}{9}p^9k^3 - \\dfrac{8}{3}\\st{red}{p^5k^2} + pk",
                   "cards": [
                     "i18n:math.mock-test.terms-and-equations.task-1.a.solution-3.card-1"
                   ]
@@ -571,6 +572,808 @@
                     "i18n:math.mock-test.terms-and-equations.task-3.b.solution-9.card-1",
                     "i18n:math.mock-test.terms-and-equations.task-3.b.solution-9.card-2",
                     "i18n:math.mock-test.terms-and-equations.task-3.b.solution-9.card-3"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mixed-test",
+      "kind": "mixed",
+      "title": "i18n:math.mock-test.mixed-test.title",
+      "lead": "i18n:math.mock-test.mixed-test.lead",
+      "minutes": 60,
+      "tasks": [
+        {
+          "points": 8,
+          "prompt": "i18n:math.mock-test.mixed-test.task-1.prompt",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "i18n:math.mock-test.mixed-test.task-1.a.prompt",
+              "question": "\\frac{100v^2 - 0\\komma 36}{0\\komma 6 - 10v}",
+              "note": "i18n:math.mock-test.mixed-test.task-1.a.note",
+              "result": "-10v - 0\\komma 6 \\quad (v \\neq 0\\komma 06)",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.a.solution-1.heading",
+                  "top": "\\dfrac{100v^2 - 0\\komma 36}{\\st{blue}{0\\komma 6 - 10v}}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.a.solution-2.heading",
+                  "top": "\\dfrac{100v^2 - 0\\komma 36}{\\st{blue}{0\\komma 6 - 10v}}",
+                  "lines": [
+                    "\\st{blue}{0\\komma 6 - 10v} = 0 \\quad \\mid +10v",
+                    "0\\komma 6 = 10v \\quad \\mid :\\, 10",
+                    "v = \\st{red}{0\\komma 06}"
+                  ],
+                  "result": "\\mathbb{D} = \\mathbb{R} \\setminus \\{\\st{red}{0\\komma 06}\\}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-2.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.a.solution-3.heading",
+                  "top": "\\dfrac{\\st{orange}{100v^2} - \\st{green}{0\\komma 36}}{0\\komma 6 - 10v}",
+                  "lines": [
+                    "= \\dfrac{(\\st{orange}{10v})^2 - (\\st{green}{0\\komma 6})^2}{0\\komma 6 - 10v}"
+                  ],
+                  "result": "= \\dfrac{(\\st{orange}{10v} - \\st{green}{0\\komma 6}) \\cdot (\\st{orange}{10v} + \\st{green}{0\\komma 6})}{0\\komma 6 - 10v}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-3.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.a.solution-4.heading",
+                  "top": "\\dfrac{\\st{purple}{(10v - 0\\komma 6)} \\cdot (10v + 0\\komma 6)}{\\st{blue}{0\\komma 6 - 10v}}",
+                  "result": "= \\dfrac{\\st{purple}{(10v - 0\\komma 6)} \\cdot (10v + 0\\komma 6)}{-\\st{purple}{(10v - 0\\komma 6)}}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-4.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-4.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.a.solution-5.heading",
+                  "top": "\\dfrac{\\st{purple}{(10v - 0\\komma 6)} \\cdot (10v + 0\\komma 6)}{-\\st{purple}{(10v - 0\\komma 6)}}",
+                  "lines": [
+                    "= \\dfrac{10v + 0\\komma 6}{-1}"
+                  ],
+                  "final": "-10v - 0\\komma 6 \\quad (v \\neq 0\\komma 06)",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-5.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.a.solution-5.card-2"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "prompt": "i18n:math.mock-test.mixed-test.task-1.b.prompt",
+              "question": "\\frac{2}{x - 3} + \\frac{6}{x^2 - 3x} = \\frac{1}{x}",
+              "note": "i18n:math.mock-test.mixed-test.task-1.b.note",
+              "result": "x = -9, \\quad \\mathbb{L} = \\{-9\\}",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.b.solution-1.heading",
+                  "preview": true,
+                  "top": [
+                    "\\dfrac{2}{\\st{blue}{x - 3}}",
+                    "+",
+                    "\\dfrac{6}{\\st{orange}{x^2 - 3x}}",
+                    "=",
+                    "\\dfrac{1}{\\st{purple}{x}}"
+                  ],
+                  "pattern": [
+                    "",
+                    "",
+                    "\\st{green}{x} = \\ldots",
+                    "",
+                    ""
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.b.solution-2.heading",
+                  "top": "\\dfrac{2}{\\st{blue}{x - 3}} + \\dfrac{6}{\\st{orange}{x^2 - 3x}} = \\dfrac{1}{\\st{purple}{x}}",
+                  "lines": [
+                    "\\st{blue}{x - 3} = 0 \\;\\Rightarrow\\; x = \\st{blue}{3}",
+                    "\\st{orange}{x^2 - 3x} = 0 \\;\\Rightarrow\\; x = \\st{orange}{0}\\;\\htmlData{i18n=math.mock-test.mixed-test.task-1.b.formula.word-1}{}\\;x = \\st{orange}{3}",
+                    "\\st{purple}{x} = 0",
+                    "\\htmlData{i18n=math.mock-test.mixed-test.task-1.b.formula.word-2}{}\\;\\st{red}{0}\\;\\htmlData{i18n=math.mock-test.mixed-test.task-1.b.formula.word-3}{}\\;\\st{red}{3}"
+                  ],
+                  "result": "\\mathbb{D} = \\mathbb{R} \\setminus \\{\\st{red}{0;\\,3}\\}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-2.card-2",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.b.solution-3.heading",
+                  "top": "\\dfrac{2}{\\st{blue}{x - 3}} + \\dfrac{6}{\\st{orange}{x^2 - 3x}} = \\dfrac{1}{\\st{purple}{x}}",
+                  "lines": [
+                    "\\st{blue}{x - 3}",
+                    "\\st{orange}{x^2 - 3x} = \\st{purple}{x} \\cdot \\st{blue}{(x - 3)}",
+                    "\\st{purple}{x}"
+                  ],
+                  "result": "\\st{purple}{x} \\cdot \\st{blue}{(x - 3)}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-3.card-2",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-3.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.b.solution-4.heading",
+                  "top": "\\dfrac{2}{\\st{blue}{x - 3}} + \\dfrac{6}{\\st{purple}{x}\\st{blue}{(x - 3)}} = \\dfrac{1}{\\st{purple}{x}}",
+                  "lines": [
+                    "\\dfrac{2}{x - 3} + \\dfrac{6}{x(x - 3)} = \\dfrac{1}{x} \\quad \\mid \\st{yellow}{\\cdot\\, x(x - 3)}",
+                    "\\dfrac{2 \\cdot \\st{yellow}{x} \\cdot \\st{blue}{(x - 3)}}{\\st{blue}{x - 3}} + \\dfrac{6 \\cdot \\st{purple}{x} \\cdot \\st{blue}{(x - 3)}}{\\st{purple}{x} \\cdot \\st{blue}{(x - 3)}} = \\dfrac{1 \\cdot \\st{purple}{x} \\cdot \\st{yellow}{(x - 3)}}{\\st{purple}{x}}"
+                  ],
+                  "result": "2\\st{yellow}{x} + 6 = 1 \\cdot \\st{yellow}{(x - 3)}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-4.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-4.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.b.solution-5.heading",
+                  "top": "2x + 6 = 1 \\cdot (x - 3)",
+                  "lines": [
+                    "2x + 6 = x - 3 \\quad \\mid \\st{orange}{-x}",
+                    "\\st{orange}{x} + 6 = -3 \\quad \\mid \\st{green}{-6}"
+                  ],
+                  "result": "x = \\st{green}{-9}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-5.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-5.card-2",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-5.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-1.b.solution-6.heading",
+                  "top": "x = \\st{green}{-9}",
+                  "lines": [
+                    "\\htmlData{i18n=math.mock-test.mixed-test.task-1.b.formula.word-4}{}\\;\\st{green}{-9}",
+                    "\\htmlData{i18n=math.mock-test.mixed-test.task-1.b.formula.word-2}{}\\;\\st{red}{0}\\;\\htmlData{i18n=math.mock-test.mixed-test.task-1.b.formula.word-3}{}\\;\\st{red}{3}"
+                  ],
+                  "final": "x = -9, \\quad \\mathbb{L} = \\{-9\\}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-6.card-1",
+                    "i18n:math.mock-test.mixed-test.task-1.b.solution-6.card-2"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "points": 7,
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "i18n:math.mock-test.mixed-test.task-2.a.prompt",
+              "question": "A(-1 \\mid 4),\\quad B(5 \\mid -1)",
+              "note": "i18n:math.mock-test.mixed-test.task-2.a.note",
+              "result": "f(x) = -\\tfrac{5}{6}x + \\tfrac{19}{6}",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-2.a.solution-1.heading",
+                  "top": "A(-1 \\mid 4),\\quad B(5 \\mid -1)",
+                  "result": "f(x) = \\st{orange}{m}x + \\st{green}{n}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-2.a.solution-2.heading",
+                  "top": "A(\\st{purple}{-1} \\mid \\st{blue}{4}),\\quad B(\\st{purple}{5} \\mid \\st{blue}{-1})",
+                  "lines": [
+                    "\\st{orange}{m} = \\dfrac{\\st{blue}{y_B} - \\st{blue}{y_A}}{\\st{purple}{x_B} - \\st{purple}{x_A}}",
+                    "\\st{orange}{m} = \\dfrac{\\st{blue}{-1} - \\st{blue}{4}}{\\st{purple}{5} - (\\st{purple}{-1})}"
+                  ],
+                  "result": "\\st{orange}{m} = -\\dfrac{5}{6}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-2.card-2",
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-2.a.solution-3.heading",
+                  "top": "f(x) = \\st{orange}{-\\dfrac{5}{6}}x + \\st{green}{n},\\quad A(\\st{purple}{-1} \\mid \\st{blue}{4})",
+                  "lines": [
+                    "\\st{blue}{4} = \\st{orange}{-\\dfrac{5}{6}} \\cdot (\\st{purple}{-1}) + \\st{green}{n}",
+                    "4 = \\dfrac{5}{6} + \\st{green}{n} \\quad \\mid \\st{yellow}{-\\tfrac{5}{6}}",
+                    "\\st{green}{n} = \\dfrac{24}{6} - \\dfrac{5}{6}"
+                  ],
+                  "result": "\\st{green}{n} = \\dfrac{19}{6}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-3.card-2",
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-3.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-2.a.solution-4.heading",
+                  "top": "f(x) = -\\dfrac{5}{6}x + \\dfrac{19}{6},\\quad B(\\st{purple}{5} \\mid \\st{blue}{-1})",
+                  "lines": [
+                    "f(\\st{purple}{5}) = -\\dfrac{5}{6} \\cdot \\st{purple}{5} + \\dfrac{19}{6}",
+                    "f(5) = -\\dfrac{25}{6} + \\dfrac{19}{6} = \\st{blue}{-1}"
+                  ],
+                  "final": "f(x) = -\\dfrac{5}{6}x + \\dfrac{19}{6}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-4.card-1",
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-4.card-2",
+                    "i18n:math.mock-test.mixed-test.task-2.a.solution-4.card-3"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "prompt": "i18n:math.mock-test.mixed-test.task-2.b.prompt",
+              "question": "g(x) = \\tfrac{2}{3}x - \\tfrac{5}{4}",
+              "note": "i18n:math.mock-test.mixed-test.task-2.b.note",
+              "result": "x_0 = \\tfrac{15}{8}",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-2.b.solution-1.heading",
+                  "top": "g(x) = \\dfrac{2}{3}x - \\dfrac{5}{4}",
+                  "result": "\\st{blue}{g(x) = 0}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-2.b.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-2.b.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-2.b.solution-2.heading",
+                  "top": "g(x) = \\dfrac{2}{3}\\st{green}{x} - \\dfrac{5}{4}",
+                  "lines": [
+                    "\\st{blue}{0} = \\dfrac{2}{3}\\st{green}{x} - \\dfrac{5}{4} \\quad \\mid \\st{orange}{+\\tfrac{5}{4}}",
+                    "\\dfrac{5}{4} = \\dfrac{2}{3}\\st{green}{x} \\quad \\mid \\st{purple}{\\div\\, \\tfrac{2}{3} \\;\\rightarrow\\; \\cdot\\, \\tfrac{3}{2}}",
+                    "\\dfrac{5}{4} \\cdot \\dfrac{3}{2} = \\st{green}{x}"
+                  ],
+                  "result": "\\st{green}{x_0} = \\dfrac{15}{8}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-2.b.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-2.b.solution-2.card-2",
+                    "i18n:math.mock-test.mixed-test.task-2.b.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-2.b.solution-3.heading",
+                  "top": "g(x) = \\dfrac{2}{3}x - \\dfrac{5}{4},\\quad \\st{green}{x_0} = \\dfrac{15}{8}",
+                  "lines": [
+                    "g\\left(\\st{green}{\\tfrac{15}{8}}\\right) = \\dfrac{2}{3} \\cdot \\st{green}{\\dfrac{15}{8}} - \\dfrac{5}{4}",
+                    "g\\left(\\tfrac{15}{8}\\right) = \\dfrac{5}{4} - \\dfrac{5}{4} = \\st{blue}{0}"
+                  ],
+                  "final": "x_0 = \\dfrac{15}{8}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-2.b.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-2.b.solution-3.card-2"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "points": 7,
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "i18n:math.mock-test.mixed-test.task-3.a.prompt",
+              "question": "g(x) = 5 - \\tfrac{3}{4}x,\\quad P(-4 \\mid 6)",
+              "note": "i18n:math.mock-test.mixed-test.task-3.a.note",
+              "result": "h(x) = -\\tfrac{3}{4}x + 3",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-3.a.solution-1.heading",
+                  "top": "g(x) = 5 - \\dfrac{3}{4}x,\\quad P(-4 \\mid 6)",
+                  "result": "h(x) = \\st{orange}{m}x + \\st{green}{n}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-3.a.solution-2.heading",
+                  "top": "g(x) = 5 \\st{orange}{-\\dfrac{3}{4}}x",
+                  "lines": [
+                    "g(x) = \\st{orange}{-\\dfrac{3}{4}}x + 5"
+                  ],
+                  "result": "\\st{orange}{m} = -\\dfrac{3}{4}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-2.card-2",
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-3.a.solution-3.heading",
+                  "top": "h(x) = \\st{orange}{-\\dfrac{3}{4}}x + \\st{green}{n},\\quad P(\\st{purple}{-4} \\mid \\st{blue}{6})",
+                  "lines": [
+                    "\\st{blue}{6} = \\st{orange}{-\\dfrac{3}{4}} \\cdot (\\st{purple}{-4}) + \\st{green}{n}",
+                    "6 = 3 + \\st{green}{n} \\quad \\mid \\st{yellow}{-3}"
+                  ],
+                  "result": "\\st{green}{n} = 3",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-3.card-2",
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-3.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-3.a.solution-4.heading",
+                  "top": "\\st{orange}{m} = -\\dfrac{3}{4},\\quad \\st{green}{n} = 3",
+                  "final": "h(x) = -\\dfrac{3}{4}x + 3",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-3.a.solution-4.card-1"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "prompt": "i18n:math.mock-test.mixed-test.task-3.b.prompt",
+              "question": "f(x) = 5x - 2,\\quad k(x) = 4 - 2x",
+              "note": "i18n:math.mock-test.mixed-test.task-3.b.note",
+              "result": "S\\left(\\tfrac{6}{7} \\mid \\tfrac{16}{7}\\right)",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-3.b.solution-1.heading",
+                  "top": "f(x) = 5x - 2,\\quad k(x) = 4 - 2x",
+                  "result": "S(\\st{green}{x} \\mid \\st{blue}{y})",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-3.b.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-3.b.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-3.b.solution-2.heading",
+                  "top": "f(x) = \\st{green}{5x - 2},\\quad k(x) = \\st{green}{4 - 2x}",
+                  "lines": [
+                    "5\\st{green}{x} - 2 = 4 - 2\\st{green}{x} \\quad \\mid \\st{orange}{+2x}",
+                    "7\\st{green}{x} - 2 = 4 \\quad \\mid \\st{yellow}{+2}",
+                    "7\\st{green}{x} = 6 \\quad \\mid \\st{purple}{\\div\\, 7}"
+                  ],
+                  "result": "\\st{green}{x} = \\dfrac{6}{7}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-3.b.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-3.b.solution-2.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-3.b.solution-3.heading",
+                  "top": "f(x) = 5x - 2,\\quad \\st{green}{x} = \\dfrac{6}{7}",
+                  "lines": [
+                    "f\\left(\\st{green}{\\tfrac{6}{7}}\\right) = 5 \\cdot \\st{green}{\\dfrac{6}{7}} - 2",
+                    "f\\left(\\tfrac{6}{7}\\right) = \\dfrac{30}{7} - \\dfrac{14}{7}"
+                  ],
+                  "result": "\\st{blue}{y} = \\dfrac{16}{7}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-3.b.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-3.b.solution-3.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-3.b.solution-4.heading",
+                  "top": "k(x) = 4 - 2x,\\quad S\\left(\\st{green}{\\tfrac{6}{7}} \\mid \\st{blue}{\\tfrac{16}{7}}\\right)",
+                  "lines": [
+                    "k\\left(\\st{green}{\\tfrac{6}{7}}\\right) = 4 - 2 \\cdot \\st{green}{\\dfrac{6}{7}}",
+                    "k\\left(\\tfrac{6}{7}\\right) = \\dfrac{28}{7} - \\dfrac{12}{7} = \\st{blue}{\\dfrac{16}{7}}"
+                  ],
+                  "final": "S\\left(\\tfrac{6}{7} \\mid \\tfrac{16}{7}\\right)",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-3.b.solution-4.card-1",
+                    "i18n:math.mock-test.mixed-test.task-3.b.solution-4.card-2"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "points": 8,
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "i18n:math.mock-test.mixed-test.task-4.a.prompt",
+              "question": "3ab^5 - 6a^2b^3 + 3a^3b",
+              "note": "i18n:math.mock-test.mixed-test.task-4.a.note",
+              "result": "3ab(b^2 - a)^2",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.a.solution-1.heading",
+                  "preview": true,
+                  "top": [
+                    "3\\st{blue}{ab^5}",
+                    "\\st{red}{-}",
+                    "6a^2b^3",
+                    "+",
+                    "\\st{green}{3a^3b}"
+                  ],
+                  "pattern": [
+                    "\\st{blue}{a^2}",
+                    "\\st{red}{-}",
+                    "2ab",
+                    "+",
+                    "\\st{green}{b^2}"
+                  ],
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-1.card-2",
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-1.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.a.solution-2.heading",
+                  "top": "\\st{red}{3ab^5} - \\st{red}{6a^2b^3} + \\st{red}{3a^3b}",
+                  "lines": [
+                    "\\st{red}{3ab^5} : 3ab = \\st{yellow}{b^4}",
+                    "\\st{red}{6a^2b^3} : 3ab = \\st{yellow}{2ab^2}",
+                    "\\st{red}{3a^3b} : 3ab = \\st{yellow}{a^2}"
+                  ],
+                  "result": "\\st{red}{3ab}\\left(\\st{yellow}{b^4} - \\st{yellow}{2ab^2} + \\st{yellow}{a^2}\\right)",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-2.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.a.solution-3.heading",
+                  "top": "3ab\\left(\\st{blue}{b^4} - 2ab^2 + a^2\\right)",
+                  "lines": [
+                    "\\sqrt{b^4} = \\st{blue}{b^2}"
+                  ],
+                  "result": "b^4 = (\\st{blue}{b^2})^2",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-3.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.a.solution-4.heading",
+                  "top": "3ab\\left((b^2)^2 - 2ab^2 + \\st{green}{a^2}\\right)",
+                  "lines": [
+                    "\\sqrt{a^2} = \\st{green}{a}"
+                  ],
+                  "result": "3ab\\left((b^2)^2 - 2ab^2 + \\st{green}{a}^2\\right)",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-4.card-1"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.a.solution-5.heading",
+                  "top": "3ab\\left(\\st{blue}{(b^2)}^2 \\st{red}{- 2ab^2} + \\st{green}{a}^2\\right)",
+                  "lines": [
+                    "2 \\cdot \\st{blue}{b^2} \\cdot \\st{green}{a} = \\st{red}{2ab^2}"
+                  ],
+                  "final": "3ab(b^2 - a)^2",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-5.card-1",
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-5.card-2",
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-5.card-3",
+                    "i18n:math.mock-test.mixed-test.task-4.a.solution-5.card-4"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "prompt": "i18n:math.mock-test.mixed-test.task-4.b.prompt",
+              "question": "\\frac{(x - 1)(x + 4)}{6} \\cdot \\frac{12x - 48}{x^2 - 16}",
+              "note": "i18n:math.mock-test.mixed-test.task-4.b.note",
+              "result": "2(x - 1) \\quad (x \\neq \\pm 4)",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.b.solution-1.heading",
+                  "top": "\\dfrac{(x - 1)(x + 4)}{6} \\cdot \\dfrac{12x - 48}{x^2 - 16}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.b.solution-2.heading",
+                  "top": "\\dfrac{(x - 1)(x + 4)}{6} \\cdot \\dfrac{12x - 48}{\\st{blue}{x^2 - 16}}",
+                  "lines": [
+                    "\\st{blue}{x^2 - 16} = 0 \\quad \\mid +16",
+                    "x^2 = 16 \\;\\Rightarrow\\; x = \\st{red}{4}\\;\\htmlData{i18n=math.mock-test.mixed-test.task-4.b.formula.word-1}{}\\;x = \\st{red}{-4}"
+                  ],
+                  "result": "\\htmlData{i18n=math.mock-test.mixed-test.task-4.b.formula.word-2}{}\\;\\st{red}{-4}\\;\\htmlData{i18n=math.mock-test.mixed-test.task-4.b.formula.word-3}{}\\;\\st{red}{4}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-2.card-2",
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.b.solution-3.heading",
+                  "top": "\\dfrac{(x - 1)(x + 4)}{6} \\cdot \\dfrac{\\st{orange}{12x - 48}}{\\st{blue}{x^2 - 16}}",
+                  "lines": [
+                    "\\st{orange}{12x - 48} = 12(x - 4)",
+                    "\\st{blue}{x^2 - 16} = (x + 4)(x - 4)"
+                  ],
+                  "result": "\\dfrac{(x - 1)(x + 4)}{6} \\cdot \\dfrac{12(x - 4)}{(x + 4)(x - 4)}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-3.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-4.b.solution-4.heading",
+                  "top": "\\dfrac{(x - 1)(x + 4)}{6} \\cdot \\dfrac{12(x - 4)}{(x + 4)(x - 4)}",
+                  "lines": [
+                    "\\dfrac{(x - 1) \\cdot \\st{blue}{(x + 4)} \\cdot \\st{orange}{12} \\cdot \\st{purple}{(x - 4)}}{\\st{orange}{6} \\cdot \\st{blue}{(x + 4)} \\cdot \\st{purple}{(x - 4)}}",
+                    "(x - 1) \\cdot \\st{orange}{2}"
+                  ],
+                  "final": "2(x - 1) \\quad (x \\neq \\pm 4)",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-4.card-1",
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-4.card-2",
+                    "i18n:math.mock-test.mixed-test.task-4.b.solution-4.card-3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "points": 5,
+          "prompt": "i18n:math.mock-test.mixed-test.task-5.prompt",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "i18n:math.mock-test.mixed-test.task-5.a.prompt",
+              "question": "C(-5 \\mid 4)",
+              "note": "i18n:math.mock-test.mixed-test.task-5.a.note",
+              "result": "f(-5) = 5 \\neq 4",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-5.a.solution-1.heading",
+                  "top": "f(x) = 3 - \\tfrac{2}{5}x, \\quad C(\\st{purple}{-5} \\mid \\st{blue}{4})",
+                  "result": "f(\\st{purple}{-5}) \\overset{?}{=} \\st{blue}{4}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-5.a.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-5.a.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-5.a.solution-2.heading",
+                  "top": "f(x) = 3 - \\tfrac{2}{5}x, \\quad C(\\st{purple}{-5} \\mid \\st{blue}{4})",
+                  "lines": [
+                    "f(\\st{purple}{-5}) = 3 - \\tfrac{2}{5} \\cdot (\\st{purple}{-5})",
+                    "f(\\st{purple}{-5}) = 3 + 2"
+                  ],
+                  "result": "f(\\st{purple}{-5}) = \\st{orange}{5}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-5.a.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-5.a.solution-2.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-5.a.solution-3.heading",
+                  "top": "f(x) = 3 - \\tfrac{2}{5}x, \\quad C(\\st{purple}{-5} \\mid \\st{blue}{4})",
+                  "lines": [
+                    "\\st{orange}{5} \\neq \\st{blue}{4}"
+                  ],
+                  "final": "C\\;\\htmlData{i18n=math.mock-test.mixed-test.task-5.a.formula.word-1}{}\\;f",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-5.a.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-5.a.solution-3.card-2"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "prompt": "i18n:math.mock-test.mixed-test.task-5.b.prompt",
+              "question": "f(x) = -3",
+              "note": "i18n:math.mock-test.mixed-test.task-5.b.note",
+              "result": "x = 15",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-5.b.solution-1.heading",
+                  "top": "f(x) = 3 - \\tfrac{2}{5}x",
+                  "result": "f(\\st{purple}{?}) = \\st{blue}{-3}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-5.b.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-5.b.solution-1.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-5.b.solution-2.heading",
+                  "top": "f(x) = 3 - \\tfrac{2}{5}x",
+                  "lines": [
+                    "f(x) = \\st{blue}{-3}"
+                  ],
+                  "result": "\\st{orange}{3 - \\tfrac{2}{5}x} = \\st{blue}{-3}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-5.b.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-5.b.solution-2.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-5.b.solution-3.heading",
+                  "top": "3 - \\tfrac{2}{5}x = \\st{blue}{-3}",
+                  "lines": [
+                    "3 - \\tfrac{2}{5}x = -3 \\quad \\mid \\st{orange}{-3}",
+                    "-\\tfrac{2}{5}x = -6 \\quad \\mid \\st{purple}{:\\left(-\\tfrac{2}{5}\\right) \\to \\cdot \\left(-\\tfrac{5}{2}\\right)}",
+                    "x = -6 \\cdot \\left(-\\tfrac{5}{2}\\right)"
+                  ],
+                  "result": "x = 15",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-5.b.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-5.b.solution-3.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-5.b.solution-4.heading",
+                  "top": "f(x) = 3 - \\tfrac{2}{5}x",
+                  "lines": [
+                    "f(15) = 3 - \\tfrac{2}{5} \\cdot 15",
+                    "= 3 - 6",
+                    "= \\st{blue}{-3}"
+                  ],
+                  "final": "x = 15",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-5.b.solution-4.card-1",
+                    "i18n:math.mock-test.mixed-test.task-5.b.solution-4.card-2"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "points": 7,
+          "prompt": "i18n:math.mock-test.mixed-test.task-7.prompt",
+          "parts": [
+            {
+              "label": "a",
+              "prompt": "i18n:math.mock-test.mixed-test.task-7.a.prompt",
+              "question": "\\sqrt{0\\komma\\overline{4}\\,a^6b^{-2}} \\cdot \\sqrt{\\frac{ab^7}{0\\komma 25}}",
+              "note": "i18n:math.mock-test.mixed-test.task-7.a.note",
+              "result": "\\frac{4}{3}a^3b^2\\sqrt{ab}",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.a.solution-1.heading",
+                  "top": "\\sqrt{\\st{orange}{0\\komma\\overline{4}}\\,a^6\\st{purple}{b^{-2}}} \\cdot \\sqrt{\\dfrac{ab^7}{\\st{orange}{0\\komma 25}}}",
+                  "result": "\\st{blue}{\\sqrt{x} \\cdot \\sqrt{y} = \\sqrt{x \\cdot y}}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-1.card-2",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-1.card-3",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-1.card-4"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.a.solution-2.heading",
+                  "top": "\\sqrt{\\st{orange}{0\\komma\\overline{4}}\\,a^6b^{-2}} \\cdot \\sqrt{\\dfrac{ab^7}{\\st{yellow}{0\\komma 25}}}",
+                  "lines": [
+                    "\\st{orange}{0\\komma\\overline{4}} = \\st{orange}{\\tfrac{4}{9}}",
+                    "\\st{yellow}{0\\komma 25} = \\tfrac{25}{100} = \\st{yellow}{\\tfrac{1}{4}}",
+                    "\\dfrac{ab^7}{\\st{yellow}{\\tfrac{1}{4}}} = ab^7 \\cdot \\st{purple}{4} = 4ab^7"
+                  ],
+                  "result": "\\sqrt{\\st{orange}{\\tfrac{4}{9}}\\,a^6b^{-2}} \\cdot \\sqrt{\\st{purple}{4}ab^7}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-2.card-2",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.a.solution-3.heading",
+                  "top": "\\sqrt{\\tfrac{4}{9}\\,a^6b^{-2}} \\cdot \\sqrt{4ab^7}",
+                  "lines": [
+                    "\\sqrt{\\st{orange}{\\tfrac{4}{9} \\cdot 4} \\cdot \\st{blue}{a^6 \\cdot a} \\cdot \\st{purple}{b^{-2} \\cdot b^7}}"
+                  ],
+                  "result": "\\sqrt{\\st{orange}{\\tfrac{16}{9}}\\,\\st{blue}{a^7}\\st{purple}{b^5}}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-3.card-2",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-3.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.a.solution-4.heading",
+                  "top": "\\sqrt{\\st{orange}{\\tfrac{16}{9}}\\,\\st{blue}{a^7}\\st{purple}{b^5}}",
+                  "lines": [
+                    "\\st{blue}{a^7} = \\st{blue}{a^6} \\cdot a",
+                    "\\st{purple}{b^5} = \\st{purple}{b^4} \\cdot b"
+                  ],
+                  "result": "\\sqrt{\\st{orange}{\\tfrac{16}{9}}\\,\\st{blue}{a^6}\\st{purple}{b^4} \\cdot ab}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-4.card-1",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-4.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.a.solution-5.heading",
+                  "top": "\\sqrt{\\st{orange}{\\tfrac{16}{9}}\\,\\st{blue}{a^6}\\st{purple}{b^4} \\cdot \\st{green}{ab}}",
+                  "lines": [
+                    "\\sqrt{\\st{orange}{\\tfrac{16}{9}}} = \\st{orange}{\\tfrac{4}{3}}",
+                    "\\sqrt{\\st{blue}{a^6}} = \\st{blue}{a^3}",
+                    "\\sqrt{\\st{purple}{b^4}} = \\st{purple}{b^2}"
+                  ],
+                  "final": "\\tfrac{4}{3}a^3b^2\\sqrt{ab}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-5.card-1",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-5.card-2",
+                    "i18n:math.mock-test.mixed-test.task-7.a.solution-5.card-3"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "b",
+              "prompt": "i18n:math.mock-test.mixed-test.task-7.b.prompt",
+              "question": "\\frac{12}{\\sqrt{7} - \\sqrt{3}}",
+              "note": "i18n:math.mock-test.mixed-test.task-7.b.note",
+              "result": "3\\left(\\sqrt{7} + \\sqrt{3}\\right)",
+              "solution": [
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.b.solution-1.heading",
+                  "top": "\\dfrac{12}{\\st{blue}{\\sqrt{7} - \\sqrt{3}}}",
+                  "result": "\\dfrac{12}{\\st{blue}{\\sqrt{7} - \\sqrt{3}}} \\cdot \\dfrac{\\st{green}{?}}{\\st{green}{?}}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-1.card-1",
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-1.card-2",
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-1.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.b.solution-2.heading",
+                  "top": "\\dfrac{12}{\\st{blue}{\\sqrt{7} - \\sqrt{3}}}",
+                  "lines": [
+                    "(\\st{blue}{a - b})(\\st{green}{a + b}) = a^2 - b^2",
+                    "\\dfrac{12}{\\st{blue}{(\\sqrt{7} - \\sqrt{3})}} \\cdot \\dfrac{\\st{green}{(\\sqrt{7} + \\sqrt{3})}}{\\st{green}{(\\sqrt{7} + \\sqrt{3})}}"
+                  ],
+                  "result": "\\dfrac{12\\st{green}{(\\sqrt{7} + \\sqrt{3})}}{\\st{blue}{(\\sqrt{7} - \\sqrt{3})}\\st{green}{(\\sqrt{7} + \\sqrt{3})}}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-2.card-1",
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-2.card-2",
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-2.card-3"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.b.solution-3.heading",
+                  "top": "\\dfrac{12(\\sqrt{7} + \\sqrt{3})}{\\st{blue}{(\\sqrt{7} - \\sqrt{3})}\\st{green}{(\\sqrt{7} + \\sqrt{3})}}",
+                  "lines": [
+                    "\\st{blue}{(\\sqrt{7} - \\sqrt{3})}\\st{green}{(\\sqrt{7} + \\sqrt{3})} = (\\sqrt{7})^2 - (\\sqrt{3})^2",
+                    "= 7 - 3",
+                    "= \\st{orange}{4}"
+                  ],
+                  "result": "\\dfrac{12(\\sqrt{7} + \\sqrt{3})}{\\st{orange}{4}}",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-3.card-1",
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-3.card-2"
+                  ]
+                },
+                {
+                  "title": "i18n:math.mock-test.mixed-test.task-7.b.solution-4.heading",
+                  "top": "\\dfrac{\\st{orange}{12}(\\sqrt{7} + \\sqrt{3})}{\\st{orange}{4}}",
+                  "lines": [
+                    "\\st{orange}{12} : \\st{orange}{4} = 3"
+                  ],
+                  "final": "3\\left(\\sqrt{7} + \\sqrt{3}\\right)",
+                  "cards": [
+                    "i18n:math.mock-test.mixed-test.task-7.b.solution-4.card-1"
                   ]
                 }
               ]

@@ -36,7 +36,7 @@
   --tab-inner: 3px 9px 0;
   --tab-border: 1.5px solid var(--sidebar-edge);
   --tab-radius: 8px 8px 0 0;
-  --tab-font: var(--fs-sm);
+  --tab-size: var(--fs-sm);
   --tab-max: 94%;
   --tab-into-strip: 3px;
   --tab-side: 10px;
@@ -83,31 +83,31 @@
   --title-fill: color-mix(in srgb, var(--accent) 30%, var(--surface));
   --title-size: var(--fs-2xl);
   --title-font: var(--accent-text);
-  --title-weight: 800;
+  --title-weight: var(--weight-heading);
   --title-top: 0px;
 }
 .key-fact {
   --key-fact-fill: var(--surface-sunken);
   --key-fact-line: 4px solid var(--accent);
-  --key-fact-size: var(--fs-lg);
-  --key-fact-weight: 600;
+  --key-fact-size: var(--fs-md);
+  --key-fact-weight: var(--weight-text);
   --key-fact-color: inherit;
   --key-fact-radius: 0 var(--r-md) var(--r-md) 0;
 }
 .formula-list__label {
   --label-size: var(--fs-sm);
-  --label-weight: 600;
+  --label-weight: var(--weight-choice);
   --label-color: var(--text-muted);
 }
 .formula-list {
   --formula-list-direction: column;
   --formula-list-wrap: nowrap;
-  --formula-row-gap: var(--gap-formula-formula);
+  --formula-row-gutter: var(--gap-formula-formula);
 }
 .formula-list--row {
   --formula-list-direction: row;
   --formula-list-wrap: wrap;
-  --formula-row-gap: var(--sp-8);
+  --formula-row-gutter: var(--sp-8);
 }
 .card-list {
   --list-indent: var(--indent-list);
@@ -118,11 +118,11 @@
 .card-list strong { --term-color: var(--text-strong); }
 .formula-list__math { --formula-size: var(--fs-lg); }
 .card-example--images {
-  --image-height: 80px;
-  --image-max: none;
-  --image-width: auto;
+  --image-height: auto;
+  --image-max: 150px;
+  --image-width: 80%;
   --images-line: 1px solid var(--border);
-  --images-direction: row;
+  --images-direction: column;
   --images-gutter: var(--gap-image);
   --images-above: var(--gap-box);
   --images-below-line: var(--sp-5);
@@ -182,7 +182,7 @@
 }
 .steps--lines .steps__num {
   --num-size: 1.5rem;
-  --num-fill: color-mix(in srgb, var(--accent) 25%, transparent);
+  --num-fill: color-mix(in srgb, var(--accent) 18%, transparent);
   --num-font: var(--fs-xs);
   --num-color: var(--text-strong);
   --num-border: none;
@@ -203,9 +203,9 @@
   --rc-chip-inner: 2px 9px;
   --rc-chip-radius: 7px;
 }
-.rc-legend { --rc-legend-gap: var(--sp-2) var(--sp-4); }
+.rc-legend { --rc-legend-gutter: var(--sp-2) var(--sp-4); }
 .rc-leg {
-  --rc-leg-gap: var(--gap-beside);
+  --rc-leg-gutter: var(--gap-beside);
   --rc-leg-color: var(--text);
 }
 .rc-leg__dot {
@@ -237,7 +237,7 @@
   .card-box__tab {
     --tab-height: 38px;
     --tab-inner: 7px 16px 0;
-    --tab-font: 1.02rem;
+    --tab-size: 1.02rem;
   }
   .card-box__peek { --card-box-peek-display: none; }
   .card-box__front { --card-box-front-display: none; }
@@ -247,11 +247,5 @@
     --dialog-radius: 0px;
   }
   .bigcard__title { --title-top: env(safe-area-inset-top); }
-  .card-example--images {
-    --image-height: auto;
-    --image-max: 190px;
-    --image-width: 100%;
-    --images-direction: column;
-  }
   .card-example__item--pc-only, .card-example__cap--pc-only { --pc-only-display: none; }
 }

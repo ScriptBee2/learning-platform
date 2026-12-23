@@ -1,0 +1,1185 @@
+{
+  "questions": [
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "term": "f(x) = -3x + 2",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$-3$",
+        "$2$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "term": "f(x) = 4x - 1",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$4$",
+        "$-1$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "term": "f(x) = \\frac{1}{2}x + 3",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$3$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "term": "f(x) = 5 - 2x",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$-2$",
+        "$5$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "term": "f(x) = -7 + 3x",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$3$",
+        "$-7$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "term": "f(x) = 4",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$0$",
+        "$4$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "hard",
+      "term": "2x + y = 6",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$-2$",
+        "$2$",
+        "$6$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "hard",
+      "term": "-3x + y = -4",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$3$",
+        "$-3$",
+        "$-4$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "hard",
+      "term": "x + 2y = 4",
+      "question": "i18n:math.linear-functions.quiz.question.gradient",
+      "options": [
+        "$-\\frac{1}{2}$",
+        "$1$",
+        "$4$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "term": "f(x) = 2x - 5",
+      "question": "i18n:math.linear-functions.quiz.question.n-value",
+      "options": [
+        "$-5$",
+        "$2$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "term": "f(x) = 3 - x",
+      "question": "i18n:math.linear-functions.quiz.question.n-value",
+      "options": [
+        "$3$",
+        "$-1$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "hard",
+      "term": "3x + 3y = 6",
+      "question": "i18n:math.linear-functions.quiz.question.n-value",
+      "options": [
+        "$2$",
+        "$6$",
+        "$-1$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "term": "f(x) = 2x - 3",
+      "question": "i18n:math.linear-functions.quiz.question.monotony",
+      "options": [
+        "i18n:math.linear-functions.quiz.increasing",
+        "i18n:math.linear-functions.quiz.decreasing"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "term": "f(x) = -2x + 5",
+      "question": "i18n:math.linear-functions.quiz.question.monotony",
+      "options": [
+        "i18n:math.linear-functions.quiz.decreasing",
+        "i18n:math.linear-functions.quiz.increasing"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "term": "f(x) = 4 - x",
+      "question": "i18n:math.linear-functions.quiz.question.monotony",
+      "options": [
+        "i18n:math.linear-functions.quiz.decreasing",
+        "i18n:math.linear-functions.quiz.increasing"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "term": "f(x) = -2",
+      "question": "i18n:math.linear-functions.quiz.question.monotony",
+      "options": [
+        "i18n:math.linear-functions.quiz.constant",
+        "i18n:math.linear-functions.quiz.decreasing"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "hard",
+      "term": "x + 2y = 6",
+      "question": "i18n:math.linear-functions.quiz.question.monotony",
+      "options": [
+        "i18n:math.linear-functions.quiz.decreasing",
+        "i18n:math.linear-functions.quiz.increasing"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "easy",
+      "term": "m = 3,\\; n = -1",
+      "question": "i18n:math.linear-functions.quiz.question.equation-m-n",
+      "options": [
+        "$f(x) = 3x - 1$",
+        "$f(x) = -x + 3$"
+      ]
+    },
+    {
+      "topic": "function-term",
+      "level": "medium",
+      "term": "m = -1,\\; n = 4",
+      "question": "i18n:math.linear-functions.quiz.question.equation-m-n",
+      "options": [
+        "$f(x) = -x + 4$",
+        "$f(x) = 4x - 1$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "f(x) = 2x - 1",
+      "question": "i18n:math.linear-functions.quiz.question.which-point",
+      "options": [
+        "$P(3 \\mid 5)$",
+        "$P(5 \\mid 3)$",
+        "$P(0 \\mid 2)$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "f(x) = 3x + 1",
+      "question": "i18n:math.linear-functions.quiz.question.which-point",
+      "options": [
+        "$P(2 \\mid 7)$",
+        "$P(7 \\mid 2)$",
+        "$P(0 \\mid 3)$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "f(x) = -2x + 4",
+      "question": "i18n:math.linear-functions.quiz.question.which-point",
+      "options": [
+        "$P(-1 \\mid 6)$",
+        "$P(6 \\mid -1)$",
+        "$P(-1 \\mid 2)$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "hard",
+      "term": "f(x) = \\frac{1}{2}x - 1",
+      "question": "i18n:math.linear-functions.quiz.question.which-point",
+      "options": [
+        "$P(-4 \\mid -3)$",
+        "$P(-3 \\mid -4)$",
+        "$P(0 \\mid \\frac{1}{2})$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 2x - 1 \\\\ f(3) = \\;? \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.value",
+      "options": [
+        "$5$",
+        "$2$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 3x + 2 \\\\ f(5) = \\;? \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.value",
+      "options": [
+        "$17$",
+        "$1$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = -2x + 5 \\\\ f(-3) = \\;? \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.value",
+      "options": [
+        "$11$",
+        "$-1$",
+        "$4$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = \\frac{1}{2}x + 3 \\\\ f(4) = \\;? \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.value",
+      "options": [
+        "$5$",
+        "$2$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = -3x - 2 \\\\ f(-2) = \\;? \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.value",
+      "options": [
+        "$4$",
+        "$-8$",
+        "$0$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 2x - 1 \\\\ f(x) = 7 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.x-for-y",
+      "options": [
+        "$x = 4$",
+        "$x = 13$",
+        "$x = 6$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 3x + 2 \\\\ f(x) = 11 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.x-for-y",
+      "options": [
+        "$x = 3$",
+        "$x = 35$",
+        "$x = 6$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = -2x + 6 \\\\ f(x) = 0 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.x-for-y",
+      "options": [
+        "$x = 3$",
+        "$x = 6$",
+        "$x = -3$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = 4x - 3 \\\\ f(x) = -11 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.x-for-y",
+      "options": [
+        "$x = -2$",
+        "$x = -47$",
+        "$x = -\\frac{7}{2}$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = \\frac{1}{2}x - 2 \\\\ f(x) = 3 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.x-for-y",
+      "options": [
+        "$x = 10$",
+        "$x = \\frac{5}{2}$",
+        "$x = -\\frac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 3x + 2 \\\\ P(2 \\mid \\;?) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.missing-coordinate",
+      "options": [
+        "$8$",
+        "$0$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = 2x - 4 \\\\ P(\\;? \\mid 6) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.missing-coordinate",
+      "options": [
+        "$5$",
+        "$8$",
+        "$1$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = -2x + 3 \\\\ P(-2 \\mid \\;?) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.missing-coordinate",
+      "options": [
+        "$7$",
+        "$-1$",
+        "$\\frac{5}{2}$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = -2x + 1 \\\\ P(\\;? \\mid 7) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.missing-coordinate",
+      "options": [
+        "$-3$",
+        "$-13$",
+        "$-4$"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 2x + 1 \\\\ P(5 \\mid 2) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.on-graph",
+      "options": [
+        "i18n:math.linear-functions.quiz.no",
+        "i18n:math.linear-functions.quiz.yes"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 3x - 1 \\\\ P(5 \\mid 2) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.on-graph",
+      "options": [
+        "i18n:math.linear-functions.quiz.no",
+        "i18n:math.linear-functions.quiz.yes"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = -3x + 4 \\\\ P(-2 \\mid -2) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.on-graph",
+      "options": [
+        "i18n:math.linear-functions.quiz.no",
+        "i18n:math.linear-functions.quiz.yes"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = -2x + 3 \\\\ P(-1 \\mid 5) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.on-graph",
+      "options": [
+        "i18n:math.linear-functions.quiz.yes",
+        "i18n:math.linear-functions.quiz.no"
+      ]
+    },
+    {
+      "topic": "points",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = -2x + 1 \\\\ P(-3 \\mid 7) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.on-graph",
+      "options": [
+        "i18n:math.linear-functions.quiz.yes",
+        "i18n:math.linear-functions.quiz.no"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "term": "\\begin{gathered} P(1 \\mid 2) \\\\ Q(3 \\mid 8) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-two-points",
+      "options": [
+        "$3$",
+        "$\\frac{1}{3}$",
+        "$-3$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "term": "\\begin{gathered} P(0 \\mid 1) \\\\ Q(2 \\mid 5) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-two-points",
+      "options": [
+        "$2$",
+        "$\\frac{1}{2}$",
+        "$-2$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "term": "\\begin{gathered} P(1 \\mid 5) \\\\ Q(4 \\mid -1) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-two-points",
+      "options": [
+        "$-2$",
+        "$-\\frac{1}{2}$",
+        "$2$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "term": "\\begin{gathered} P(-1 \\mid 3) \\\\ Q(2 \\mid -3) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-two-points",
+      "options": [
+        "$-2$",
+        "$-6$",
+        "$-\\frac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "term": "\\begin{gathered} P(-1 \\mid 1) \\\\ Q(3 \\mid 9) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-two-points",
+      "options": [
+        "$2$",
+        "$\\frac{1}{2}$",
+        "$4$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "term": "\\begin{gathered} P(-3 \\mid -4) \\\\ Q(1 \\mid 2) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-two-points",
+      "options": [
+        "$\\frac{3}{2}$",
+        "$1$",
+        "$\\frac{2}{3}$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "term": "\\begin{gathered} P(2 \\mid 3) \\\\ Q(6 \\mid 1) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-two-points",
+      "options": [
+        "$-\\frac{1}{2}$",
+        "$-2$",
+        "$\\frac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "term": "\\Delta x = 2,\\; \\Delta y = 6",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-triangle",
+      "options": [
+        "$3$",
+        "$\\frac{1}{3}$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "term": "\\Delta x = 4,\\; \\Delta y = 2",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-triangle",
+      "options": [
+        "$\\frac{1}{2}$",
+        "$2$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "term": "\\Delta x = 3,\\; \\Delta y = -6",
+      "question": "i18n:math.linear-functions.quiz.question.gradient-triangle",
+      "options": [
+        "$-2$",
+        "$-\\frac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 3x + n \\\\ P(2 \\mid 4) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.n-from-point",
+      "options": [
+        "$n = -2$",
+        "$n = 10$",
+        "$n = 4$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = -2x + n \\\\ P(3 \\mid 1) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.n-from-point",
+      "options": [
+        "$n = 7$",
+        "$n = -5$",
+        "$n = 1$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = \\frac{1}{2}x + n \\\\ P(-4 \\mid 1) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.n-from-point",
+      "options": [
+        "$n = 3$",
+        "$n = -1$",
+        "$n = 1$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "easy",
+      "term": "m = 2,\\; P(1 \\mid 5)",
+      "question": "i18n:math.linear-functions.quiz.question.equation-point-gradient",
+      "options": [
+        "$f(x) = 2x + 3$",
+        "$f(x) = 2x + 5$",
+        "$f(x) = 2x + 7$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "term": "m = -3,\\; P(2 \\mid 1)",
+      "question": "i18n:math.linear-functions.quiz.question.equation-point-gradient",
+      "options": [
+        "$f(x) = -3x + 7$",
+        "$f(x) = -3x + 1$",
+        "$f(x) = -3x - 5$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "term": "m = \\frac{1}{2},\\; P(4 \\mid 1)",
+      "question": "i18n:math.linear-functions.quiz.question.equation-point-gradient",
+      "options": [
+        "$f(x) = \\frac{1}{2}x - 1$",
+        "$f(x) = \\frac{1}{2}x + 1$",
+        "$f(x) = \\frac{1}{2}x + 3$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "medium",
+      "term": "\\begin{gathered} P(1 \\mid 3) \\\\ Q(3 \\mid 7) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.equation-two-points",
+      "options": [
+        "$f(x) = 2x + 1$",
+        "$f(x) = \\frac{1}{2}x + \\frac{5}{2}$",
+        "$f(x) = 2x + 3$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "term": "\\begin{gathered} P(-1 \\mid 5) \\\\ Q(2 \\mid -1) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.equation-two-points",
+      "options": [
+        "$f(x) = -2x + 3$",
+        "$f(x) = -2x + 7$",
+        "$f(x) = -\\frac{1}{2}x + \\frac{9}{2}$"
+      ]
+    },
+    {
+      "topic": "slope",
+      "level": "hard",
+      "term": "\\begin{gathered} P(2 \\mid 1) \\\\ Q(4 \\mid 2) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.equation-two-points",
+      "options": [
+        "$f(x) = \\frac{1}{2}x$",
+        "$f(x) = 2x - 3$",
+        "$f(x) = \\frac{1}{2}x + 1$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "term": "f(x) = 2x - 6",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "$x = 3$",
+        "$x = -3$",
+        "$x = -6$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "term": "f(x) = 3x - 12",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "$x = 4$",
+        "$x = -4$",
+        "$x = 9$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "term": "f(x) = -2x + 8",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "$x = 4$",
+        "$x = -4$",
+        "$x = 8$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "term": "f(x) = 3x + 2",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "$x = -\\frac{2}{3}$",
+        "$x = \\frac{2}{3}$",
+        "$x = 2$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "term": "f(x) = \\frac{1}{2}x - 2",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "$x = 4$",
+        "$x = 1$",
+        "$x = -4$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "term": "f(x) = 4x",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "$x = 0$",
+        "$x = 4$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "hard",
+      "term": "f(x) = 4",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "i18n:math.linear-functions.quiz.no-zero",
+        "$x = 4$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "hard",
+      "term": "f(x) = -3x - 5",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "$x = -\\frac{5}{3}$",
+        "$x = \\frac{5}{3}$",
+        "$x = -5$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "hard",
+      "term": "2x + y = 6",
+      "question": "i18n:math.linear-functions.quiz.question.zero",
+      "options": [
+        "$x = 3$",
+        "$x = -3$",
+        "$x = 6$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "term": "f(x) = 2x - 6",
+      "question": "i18n:math.linear-functions.quiz.question.x-axis-point",
+      "options": [
+        "$(3 \\mid 0)$",
+        "$(0 \\mid 3)$",
+        "$(0 \\mid -6)$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "term": "f(x) = -x + 5",
+      "question": "i18n:math.linear-functions.quiz.question.x-axis-point",
+      "options": [
+        "$(5 \\mid 0)$",
+        "$(0 \\mid 5)$",
+        "$(-5 \\mid 0)$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "hard",
+      "term": "f(x) = 4x + 6",
+      "question": "i18n:math.linear-functions.quiz.question.x-axis-point",
+      "options": [
+        "$(-\\frac{3}{2} \\mid 0)$",
+        "$(\\frac{3}{2} \\mid 0)$",
+        "$(0 \\mid -\\frac{3}{2})$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "term": "f(x) = 2x + 5",
+      "question": "i18n:math.linear-functions.quiz.question.y-axis-point",
+      "options": [
+        "$(0 \\mid 5)$",
+        "$(5 \\mid 0)$",
+        "$(0 \\mid 2)$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "easy",
+      "term": "f(x) = -3x - 1",
+      "question": "i18n:math.linear-functions.quiz.question.y-axis-point",
+      "options": [
+        "$(0 \\mid -1)$",
+        "$(-1 \\mid 0)$",
+        "$(0 \\mid -3)$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "medium",
+      "term": "f(x) = 7 - x",
+      "question": "i18n:math.linear-functions.quiz.question.y-axis-point",
+      "options": [
+        "$(0 \\mid 7)$",
+        "$(7 \\mid 0)$"
+      ]
+    },
+    {
+      "topic": "zero",
+      "level": "hard",
+      "term": "4x + 2y = 6",
+      "question": "i18n:math.linear-functions.quiz.question.y-axis-point",
+      "options": [
+        "$(0 \\mid 3)$",
+        "$(0 \\mid 6)$",
+        "$(0 \\mid -2)$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "term": "g(x) = 2x + 1",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-to",
+      "options": [
+        "$h(x) = 2x - 3$",
+        "$h(x) = 5x + 1$",
+        "$h(x) = x + 2$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "term": "g(x) = -3x + 4",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-to",
+      "options": [
+        "$h(x) = -3x + 1$",
+        "$h(x) = 2x + 4$",
+        "$h(x) = 4x - 3$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "term": "g(x) = \\frac{1}{2}x - 2",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-to",
+      "options": [
+        "$h(x) = \\frac{1}{2}x + 5$",
+        "$h(x) = 2x - 2$",
+        "$h(x) = -2x + \\frac{1}{2}$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "term": "g(x) = -x",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-to",
+      "options": [
+        "$h(x) = -x + 6$",
+        "$h(x) = x$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "term": "\\begin{gathered} g(x) = 2x + 1 \\\\ h(x) = 2x - 4 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-check",
+      "options": [
+        "i18n:math.linear-functions.quiz.parallel-yes-same-m",
+        "i18n:math.linear-functions.quiz.parallel-no-other-n"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "term": "\\begin{gathered} g(x) = 3x + 2 \\\\ h(x) = -x + 2 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-check",
+      "options": [
+        "i18n:math.linear-functions.quiz.parallel-no-other-m",
+        "i18n:math.linear-functions.quiz.parallel-yes-same-n"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "term": "\\begin{gathered} g(x) = -2x + 5 \\\\ h(x) = 2x + 5 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-check",
+      "options": [
+        "i18n:math.linear-functions.quiz.parallel-no-other-m",
+        "i18n:math.linear-functions.quiz.parallel-yes-same-n",
+        "i18n:math.linear-functions.quiz.parallel-yes-same-m"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "term": "\\begin{gathered} g(x) = 3x - 1 \\\\ h(x) = 4 + 3x \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-check",
+      "options": [
+        "i18n:math.linear-functions.quiz.parallel-yes-same-m",
+        "i18n:math.linear-functions.quiz.parallel-no-other-n"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "term": "\\begin{gathered} g(x) = \\frac{1}{2}x + 1 \\\\ h(x) = 0{,}5x - 3 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-check",
+      "options": [
+        "i18n:math.linear-functions.quiz.parallel-yes-same-m",
+        "i18n:math.linear-functions.quiz.parallel-no-other-n"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "term": "\\begin{gathered} g(x) = -2x + 1 \\\\ 2x + y = 3 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-check",
+      "options": [
+        "i18n:math.linear-functions.quiz.parallel-yes-same-m",
+        "i18n:math.linear-functions.quiz.parallel-no-other-m",
+        "i18n:math.linear-functions.quiz.parallel-no-other-n"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "easy",
+      "term": "g(x) = -3x + 2",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-gradient",
+      "options": [
+        "$-3$",
+        "$2$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "term": "g(x) = \\frac{2}{3}x - 1",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-gradient",
+      "options": [
+        "$\\frac{2}{3}$",
+        "$-1$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "term": "\\begin{gathered} g(x) = 2x + 1 \\\\ P(1 \\mid 7) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-through",
+      "options": [
+        "$h(x) = 2x + 5$",
+        "$h(x) = 2x + 1$",
+        "$h(x) = 2x + 7$",
+        "$h(x) = 2x + 9$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "medium",
+      "term": "\\begin{gathered} g(x) = -x + 3 \\\\ P(2 \\mid 5) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-through",
+      "options": [
+        "$h(x) = -x + 7$",
+        "$h(x) = -x + 3$",
+        "$h(x) = -x + 5$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "term": "\\begin{gathered} g(x) = 3x - 2 \\\\ P(-1 \\mid 4) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-through",
+      "options": [
+        "$h(x) = 3x + 7$",
+        "$h(x) = 3x - 2$",
+        "$h(x) = 3x + 1$",
+        "$h(x) = 3x + 4$"
+      ]
+    },
+    {
+      "topic": "parallel",
+      "level": "hard",
+      "term": "\\begin{gathered} g(x) = \\frac{1}{2}x + 2 \\\\ P(4 \\mid -1) \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.parallel-through",
+      "options": [
+        "$h(x) = \\frac{1}{2}x - 3$",
+        "$h(x) = \\frac{1}{2}x + 2$",
+        "$h(x) = \\frac{1}{2}x + 1$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 2x + 1 \\\\ g(x) = -x + 7 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(2 \\mid 5)$",
+        "$x = 2$",
+        "$S(5 \\mid 2)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = x + 2 \\\\ g(x) = 3x - 2 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(2 \\mid 4)$",
+        "$x = 2$",
+        "$S(4 \\mid 2)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 2x + 3 \\\\ g(x) = -x + 3 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(0 \\mid 3)$",
+        "i18n:math.linear-functions.quiz.no-intersection",
+        "$x = 0$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = 3x - 2 \\\\ g(x) = x + 4 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(3 \\mid 7)$",
+        "$x = 3$",
+        "$S(7 \\mid 3)$",
+        "$S(\\frac{3}{2} \\mid \\frac{5}{2})$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = -2x + 5 \\\\ g(x) = x - 4 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(3 \\mid -1)$",
+        "$x = 3$",
+        "$S(-1 \\mid 3)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = 2x + 1 \\\\ g(x) = 2x - 3 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "i18n:math.linear-functions.quiz.no-intersection",
+        "$S(0 \\mid 1)$",
+        "i18n:math.linear-functions.quiz.infinitely-many"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = 4x - 1 \\\\ g(x) = x + 5 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(2 \\mid 7)$",
+        "$x = 2$",
+        "$S(\\frac{6}{5} \\mid \\frac{19}{5})$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = 3x - 2 \\\\ g(x) = x + 3 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(\\frac{5}{2} \\mid \\frac{11}{2})$",
+        "$x = \\frac{5}{2}$",
+        "$S(\\frac{5}{4} \\mid \\frac{7}{4})$",
+        "$S(\\frac{11}{2} \\mid \\frac{5}{2})$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = \\frac{1}{2}x + 1 \\\\ g(x) = -x + 7 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(4 \\mid 3)$",
+        "$x = 4$",
+        "$S(3 \\mid 4)$",
+        "$S(-12 \\mid -5)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = -3x + 2 \\\\ g(x) = -3x + 5 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "i18n:math.linear-functions.quiz.no-intersection",
+        "i18n:math.linear-functions.quiz.infinitely-many",
+        "$S(0 \\mid 2)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = -2x + 1 \\\\ g(x) = 3x - 9 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(2 \\mid -3)$",
+        "$x = 2$",
+        "$S(-3 \\mid 2)$",
+        "$S(-10 \\mid 21)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = x + 1 \\\\ g(x) = -x + 5 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(2 \\mid 3)$",
+        "$x = 2$",
+        "$S(3 \\mid 2)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "easy",
+      "term": "\\begin{gathered} f(x) = 3x \\\\ g(x) = x + 4 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(2 \\mid 6)$",
+        "$x = 2$",
+        "$S(6 \\mid 2)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = -x + 2 \\\\ g(x) = 2x - 7 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(3 \\mid -1)$",
+        "$x = 3$",
+        "$S(-1 \\mid 3)$",
+        "$S(-9 \\mid 11)$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "medium",
+      "term": "\\begin{gathered} f(x) = 2x - 1 \\\\ g(x) = 2x + 5 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "i18n:math.linear-functions.quiz.no-intersection",
+        "$S(0 \\mid -1)$",
+        "i18n:math.linear-functions.quiz.infinitely-many"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = 2x + 3 \\\\ g(x) = -2x + 5 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(\\frac{1}{2} \\mid 4)$",
+        "$x = \\frac{1}{2}$",
+        "$S(4 \\mid \\frac{1}{2})$"
+      ]
+    },
+    {
+      "topic": "intersection",
+      "level": "hard",
+      "term": "\\begin{gathered} f(x) = 0{,}5x - 1 \\\\ g(x) = -1{,}5x + 3 \\end{gathered}",
+      "question": "i18n:math.linear-functions.quiz.question.intersection",
+      "options": [
+        "$S(2 \\mid 0)$",
+        "$x = 2$",
+        "$S(0 \\mid 2)$",
+        "$S(-4 \\mid -3)$"
+      ]
+    }
+  ]
+}

@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 490 202" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" text-anchor="middle">
   <!-- Glas mit Wasser und Strohhalm -->
-  <rect x="62" y="80" width="116" height="78" fill="#bfdbfe"/>
+  <path d="M96 6 L128 80 L170 136" fill="none" stroke="#ef4444" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="62" y="80" width="116" height="80" fill="#bfdbfe" opacity="0.55"/>
   <line x1="62" y1="80" x2="178" y2="80" stroke="#3b82f6" stroke-width="2"/>
-  <line x1="106" y1="2" x2="128" y2="80" stroke="#ef4444" stroke-width="7" stroke-linecap="round"/>
-  <line x1="131" y1="80" x2="164" y2="146" stroke="#ef4444" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
   <path d="M60 30 L60 158 Q60 162 64 162 L176 162 Q180 162 180 158 L180 30" fill="none" stroke="#475569" stroke-width="3"/>
   <text x="120" y="190" fill="#1e293b" data-i18n="physics.image.refraction.1"></text>
   <!-- Lichtstrahl: Luft → Wasser -->

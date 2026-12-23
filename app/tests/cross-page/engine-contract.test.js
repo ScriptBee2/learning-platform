@@ -38,14 +38,15 @@ test("the engines are found: at least two main parts and five panels", () => {
   assert.ok(panels().length >= 5, `panels: ${panels().map(([f]) => f)}`);
 });
 
-test("every main part has MAIN with tab, hint and frame, and a mount function", () => {
+test("every main part has MAIN with tab and frame (hint optional, design/topic-page.md), and a mount function", () => {
   const wrong = [];
   for (const [file, { MAIN, mount }] of mains()) {
     if (mount !== "function") wrong.push(`${file}: no mount()`);
     for (const field of Object.keys(MAIN)) if (!MAIN_FIELDS.includes(field)) wrong.push(`${file}: unknown field ${field}`);
     if (typeof MAIN.tab?.label !== "string") wrong.push(`${file}: tab.label missing`);
     if (!contracts.icons.includes(MAIN.tab?.icon)) wrong.push(`${file}: tab.icon "${MAIN.tab?.icon}" is not an icon`);
-    if (typeof MAIN.hint !== "string") wrong.push(`${file}: hint missing`);
+    // without a hint the page shows none (design/topic-page.md: e.g. the mock test)
+    if (!["undefined", "string"].includes(typeof MAIN.hint)) wrong.push(`${file}: hint is not a text key`);
     if (!["scroll", "fit"].includes(MAIN.frame)) wrong.push(`${file}: frame "${MAIN.frame}" is neither scroll nor fit`);
     if (!["undefined", "boolean"].includes(typeof MAIN.notice)) wrong.push(`${file}: notice is not true/false`);
   }

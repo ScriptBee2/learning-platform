@@ -1,13 +1,80 @@
 // Toolbox for physics explanations. Light: lamp, wall, body, rays, shadow, mirror, refraction, lens;
 // motion: road, vehicles, clock, hour pieces; density: cubes, balance, water tank;
-// temperature: thermometer, particles; electricity: wires, lamp, battery, switch, flowing current.
-// Labels come translated from the explanation (D.t); there is no text here. Colours come from classes.
+// temperature: thermometer, particles; electricity: wires, lamp, battery, switch, flowing current;
+// shared helpers: text on two lines, calculation with result, collecting drawn parts, endless loop.
+// Labels and units come translated from the explanation (D.t); the only text set here is the sign "+" of the battery.
+// Colours come from classes.
 
 const LAMP_R = 22;
+const LONG = 600000;   // an endless loop runs this long (until the next step)
 
-export function drawTools({ el, txt, tween, svg }) {
+// even motion for D.tween (no easing)
+export const linear = t => t;
+
+// a text split for two lines: after ":" or "–", before "=", otherwise at the middle word boundary
+export function splitTwo(text) {
+  const colon = text.match(/^(.*?[:–])\s+(.*)$/);
+  if (colon) return [colon[1], colon[2]];
+  const equals = text.match(/^(.*?)\s+(=.*)$/);
+  if (equals) return [equals[1], equals[2]];
+  const words = text.split(" "), half = Math.ceil(words.length / 2);
+  return [words.slice(0, half).join(" "), words.slice(half).join(" ")];
+}
+
+export function drawTools({ el, txt, tween, fadeIn, svg }) {
   function label(text, x, y, cls) {
     if (text) txt(text, { class: "note small " + (cls || ""), x, y });
+  }
+
+  // --- shared helpers ---
+
+  // puts rows (list of texts) into node, one below the other at the x of the node; centre: the block centred on its y
+  function setRows(node, rows, centre = false) {
+    while (node.firstChild) node.removeChild(node.firstChild);
+    const x = node.getAttribute("x");
+    rows.forEach((row, n) => {
+      const first = centre ? -(rows.length - 1) * 0.6 + "em" : 0;
+      el("tspan", { x, dy: n ? "1.2em" : first }, node).textContent = row;
+    });
+    return node;
+  }
+
+  // text in rows (list of texts), see setRows
+  function rows(list, attrs, parent, centre = false) {
+    return setRows(txt("", attrs, parent), list, centre);
+  }
+
+  // calculation "left = right" with the result in colour, fades in; twoLines: "= right" on the second line
+  function calc([x, y], left, right, twoLines = false) {
+    const node = txt("", { class: "calc", x, y, opacity: 0 });
+    if (twoLines) {
+      el("tspan", { x }, node).textContent = left;
+      el("tspan", { x, dy: "1.3em" }, node).textContent = "= ";
+    } else {
+      el("tspan", {}, node).textContent = left + " = ";
+    }
+    el("tspan", { class: "calc__result" }, node).textContent = right;
+    return fadeIn(node, 500);
+  }
+
+  // runs draw() and collects everything it added to the stage into a new group with attrs
+  // (e.g. opacity 0 to fade it in together, or a transform); returns { g, out } (out: what draw returned)
+  function collect(draw, attrs = {}) {
+    const before = new Set(svg.children);
+    const out = draw();
+    const g = el("g", attrs);
+    for (const node of [...svg.children]) if (!before.has(node) && node !== g) g.append(node);
+    return { g, out };
+  }
+
+  // runs until the next step; frame(seconds, dt) is called every frame (dt at most 0.05 s)
+  function loop(frame) {
+    let last = 0;
+    return tween(LONG, t => {
+      const seconds = t * LONG / 1000, dt = Math.min(0.05, seconds - last);
+      last = seconds;
+      frame(seconds, dt);
+    }, linear);
   }
 
   function lamp(x, y, text) {
@@ -30,11 +97,11 @@ export function drawTools({ el, txt, tween, svg }) {
     return { x, top, bottom };
   }
 
-  // body as a circle; the group allows moving it (moveTo)
+  // body as a circle, its name inside (not on the rays around it); the group allows moving it (moveTo)
   function ball(x, y, r, text) {
     const g = el("g", { class: "body" });
     const circle = el("circle", { cx: x, cy: y, r }, g);
-    const name = text ? txt(text, { class: "note small", x, y: y + r + 20 }, g) : null;
+    const name = text ? txt(text, { class: "note small", x, y: y + 6 }, g) : null;
     const b = { x, y, r, g };
     b.moveTo = nx => { b.x = nx; circle.setAttribute("cx", nx); if (name) name.setAttribute("x", nx); };
     return b;
@@ -425,20 +492,21 @@ export function drawTools({ el, txt, tween, svg }) {
   //   "solid"  fixed places in a grid (cols · rows), trembling on the spot; spacing = distance
   //   "liquid" close together at the bottom (up to fill · height), sliding past each other
   //   "gas"    flying freely through the whole box
-  // step(dt, speed) moves them (speed in px/s), setHeat(heat) colours them, setSpacing(s) for "solid"
-  function particles(box, kind, options, parent) {
+  // step(dt, speed) moves them (speed in px/s), setHeat(heat) colours them, setSpacing(s) for "solid";
+  // random: source of chance (start places, directions)
+  function particles(box, kind, options, parent, random = Math.random) {
     const { n = 12, cols = 4, rows = 3, spacing = 24, fill = 0.5, r = 9 } = options;
     const g = el("g", {}, parent), list = [];
     let gap = spacing, time = 0;
     const count = kind === "solid" ? cols * rows : n;
     for (let k = 0; k < count; k++) {
-      const p = { node: el("circle", { r, class: "particle" }, g), phase: Math.random() * 6.3, phase2: Math.random() * 6.3,
+      const p = { node: el("circle", { r, class: "particle" }, g), phase: random() * 6.3, phase2: random() * 6.3,
         col: k % cols, row: Math.floor(k / cols) };
-      const angle = Math.random() * Math.PI * 2;
+      const angle = random() * Math.PI * 2;
       p.vx = Math.cos(angle); p.vy = Math.sin(angle);
       const minY = kind === "liquid" ? box.y + box.h * (1 - fill) : box.y;
-      p.x = box.x + r + Math.random() * (box.w - 2 * r);
-      p.y = minY + r + Math.random() * (box.y + box.h - minY - 2 * r);
+      p.x = box.x + r + random() * (box.w - 2 * r);
+      p.y = minY + r + random() * (box.y + box.h - minY - 2 * r);
       list.push(p);
     }
     function home(p) {
@@ -455,7 +523,7 @@ export function drawTools({ el, txt, tween, svg }) {
         } else {
           const minY = kind === "liquid" ? box.y + box.h * (1 - fill) : box.y;
           if (kind === "liquid") {            // change the direction a little at random
-            const turn = (Math.random() - 0.5) * 4 * dt, c = Math.cos(turn), s = Math.sin(turn);
+            const turn = (random() - 0.5) * 4 * dt, c = Math.cos(turn), s = Math.sin(turn);
             [p.vx, p.vy] = [p.vx * c - p.vy * s, p.vx * s + p.vy * c];
           }
           p.x += p.vx * speed * dt; p.y += p.vy * speed * dt;
@@ -553,7 +621,8 @@ export function drawTools({ el, txt, tween, svg }) {
     return { g, step };
   }
 
-  return { lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc,
+  return { rows, setRows, calc, collect, loop,
+    lamp, wall, ball, ray, rays, shadowSpan, shade, shadowCone, mirror, rough, fromNormal, beam, arrow, torch, normal, angleArc,
     belowNormal, refracted, water, normalLine, eye, sun, lens, axis, lensRay, beamPath, objectArrow, hotSpot,
     street, place, vehicle, clock, hourPieces, brace, cubes, balance, tank,
     thermometer, setParticleHeat, particles, vessel,

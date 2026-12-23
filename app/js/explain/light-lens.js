@@ -8,9 +8,10 @@ const PC = {
   heights: [-80, -40, 0, 40, 80],            // heights of the parallel rays above/below the axis
   x: [20, 580],                              // axis and rays from … to
   thickLabel: 40, thinLabel: 24, thickDy: 24,
-  idea: "100 0 400 340",                     // step 1 and start of step 2: crop around the lens
-  focus: { box: "100 0 400 340", dy: 58 },   // steps 3 and 7: the same crop, "focus" lower, below the rays
-  crop: { stronger: "30 31 490 278", sun: "15 20 490 278" },   // steps 4 and 5: only the used part of the stage
+  // own crops, all in the proportions of the stage (600 : 340), so the stage keeps its height in every step
+  idea: "30 25 468 265",                     // step 1 and start of step 2: crop around the lens
+  focus: { box: "20 25 540 306", dy: 58 },   // steps 3 and 7: lens, focus and focal length, "focus" lower, below the rays
+  crop: { stronger: "0 31 530 300", sun: "15 20 490 278" },   // steps 4 and 5: only the used part of the stage
   // "bends twice": height of the ray, slope in the glass and after it (exaggerated so the bends show),
   // width of the zoom crop, font size relative to the full stage width
   kink: { h: -60, inner: 0.3, outside: 0.8, w: 110, fs: 20, full: 600 },
@@ -72,10 +73,10 @@ function scenes(M) {
         const lens = D.lens(LENS_X, AXIS, HALF, THICK, D.t("lens"));
         lens.setAttribute("opacity", 0);
         await D.fadeIn(lens, 700);
-        D.fadeIn(D.txt(D.t("thick"), { class: "note label-start", x: LENS_X + M.thickLabel, y: AXIS + M.thickDy, opacity: 0 }));   // below the axis, not on the line
+        D.fadeIn(D.txt(D.t("thick"), { class: "note text-start", x: LENS_X + M.thickLabel, y: AXIS + M.thickDy, opacity: 0 }));   // below the axis, not on the line
         await D.wait(400);
-        D.fadeIn(D.txt(D.t("thin"), { class: "note label-start", x: LENS_X + M.thinLabel, y: AXIS - HALF + 18, opacity: 0 }));
-        D.fadeIn(D.txt(D.t("thin"), { class: "note label-start", x: LENS_X + M.thinLabel, y: AXIS + HALF - 6, opacity: 0 }));
+        D.fadeIn(D.txt(D.t("thin"), { class: "note text-start", x: LENS_X + M.thinLabel, y: AXIS - HALF + 18, opacity: 0 }));
+        D.fadeIn(D.txt(D.t("thin"), { class: "note text-start", x: LENS_X + M.thinLabel, y: AXIS + HALF - 6, opacity: 0 }));
       }
     },
     {
@@ -122,12 +123,11 @@ function scenes(M) {
         D.lens(LENS_X, AXIS, HALF, THICK, D.t("lens"));
         await rays(D, FOCAL, THICK, 1600);
         focusPoint(D, FOCAL, D.t("focus"), undefined, LENS_X, M.focus.dy);
-        focalLength(D, FOCAL, D.t("focalLength"));
         D.cheer();
       }
     },
     {
-      // thicker = stronger
+      // thicker = stronger: the focal length gets shorter
       run: async function (D) {
         if (M.crop.stronger) D.svg.setAttribute("viewBox", M.crop.stronger);
         D.axis(AXIS, X0, X1);
@@ -138,6 +138,7 @@ function scenes(M) {
           D.lens(LENS_X, AXIS, HALF, thick, "", live);
           rays(D, focal, thick, 0, live);
           focusPoint(D, focal, D.t("focus"), live, LENS_X, M.focus.dy);
+          focalLength(D, focal, D.t("focalLength"), live);
         };
         const [from, to, back] = M.thickRange;
         draw(from);
@@ -166,7 +167,7 @@ function scenes(M) {
         const G = M.magnifier, LX = G.lensX;
         D.axis(AXIS, X0, X1);
         D.lens(LX, AXIS, HALF, THICK, D.t("magnifier"));
-        focusPoint(D, FOCAL, undefined, undefined, LX);
+        focusPoint(D, FOCAL, D.t("focus"), undefined, LX);
         const near = G.near, size = G.size;                          // object closer than the focus
         const imageDist = 1 / (1 / FOCAL - 1 / near);                // negative: image on the same side
         const imageX = LX + imageDist, imageSize = size * -imageDist / near;

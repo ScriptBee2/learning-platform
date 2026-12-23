@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 356" data-width="full" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <line x1="132.0" y1="322.0" x2="132.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="168.0" y1="322.0" x2="168.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="204.0" y1="322.0" x2="204.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="240.0" y1="322.0" x2="240.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="276.0" y1="322.0" x2="276.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="312.0" y1="322.0" x2="312.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="348.0" y1="322.0" x2="348.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="322.0" x2="348.0" y2="322.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="286.0" x2="348.0" y2="286.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="250.0" x2="348.0" y2="250.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="214.0" x2="348.0" y2="214.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="178.0" x2="348.0" y2="178.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="142.0" x2="348.0" y2="142.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="106.0" x2="348.0" y2="106.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="70.0" x2="348.0" y2="70.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="132.0" y1="34.0" x2="348.0" y2="34.0" stroke="#e2e8f0" stroke-width="1.5"/>
+  <g stroke="#1e293b" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="122.0" y1="322.0" x2="366.0" y2="322.0"/><path d="M356.0 316.0 L366.0 322.0 L356.0 328.0"/><line x1="168.0" y1="332.0" x2="168.0" y2="16.0"/><path d="M162.0 26.0 L168.0 16.0 L174.0 26.0"/></g>
+  <text x="366.0" y="310.0" fill="#1e293b" font-size="24" font-style="italic" font-weight="700" text-anchor="end" data-i18n="math.image.linear-slope.1"></text>
+  <text x="180.0" y="30.0" fill="#1e293b" font-size="24" font-style="italic" font-weight="700" text-anchor="start" data-i18n="math.image.linear-slope.2"></text>
+  <text x="132.0" y="346.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-slope.3"></text>
+  <text x="204.0" y="346.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-slope.4"></text>
+  <text x="240.0" y="346.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-slope.5"></text>
+  <text x="276.0" y="346.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-slope.6"></text>
+  <text x="312.0" y="346.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-slope.7"></text>
+  <text x="348.0" y="346.0" fill="#64748b" font-size="20" font-weight="600" data-i18n="math.image.linear-slope.8"></text>
+  <text x="158.0" y="293.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-slope.9"></text>
+  <text x="158.0" y="257.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-slope.10"></text>
+  <text x="158.0" y="221.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-slope.11"></text>
+  <text x="158.0" y="185.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-slope.12"></text>
+  <text x="158.0" y="149.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-slope.13"></text>
+  <text x="158.0" y="113.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-slope.14"></text>
+  <text x="158.0" y="77.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-slope.15"></text>
+  <text x="158.0" y="41.5" fill="#64748b" font-size="20" font-weight="600" text-anchor="end" data-i18n="math.image.linear-slope.16"></text>
+  <path d="M204.0 214.0 L276.0 214.0 L276.0 70.0" fill="none" stroke="#b45309" stroke-width="3.5" stroke-dasharray="9 6" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="150.0" y1="322.0" x2="294.0" y2="34.0" stroke="#1d4ed8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="204.0" cy="214.0" r="7" fill="#1e293b" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="276.0" cy="70.0" r="7" fill="#1e293b" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="198.0" y="202.5" fill="#1e293b" font-size="24" font-weight="700" text-anchor="end" data-i18n="math.image.linear-slope.17"></text>
+  <text x="262.0" y="78.5" fill="#1e293b" font-size="24" font-weight="700" text-anchor="end" data-i18n="math.image.linear-slope.18"></text>
+  <text x="214.0" y="244.5" fill="#b45309" font-size="24" font-weight="700" text-anchor="start" data-i18n="math.image.linear-slope.19"></text>
+  <text x="290.0" y="150.5" fill="#b45309" font-size="24" font-weight="700" text-anchor="start" data-i18n="math.image.linear-slope.20"></text>
+</svg>

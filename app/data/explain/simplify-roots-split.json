@@ -1,0 +1,39 @@
+{
+  "title": "i18n:math.explanation.simplify-roots-split.title",
+  "subtitle": "i18n:math.explanation.simplify-roots-split.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:math.explanation.simplify-roots-split.scene-1.heading",
+      "text": "i18n:math.explanation.simplify-roots-split.scene-1.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-split.scene-2.heading",
+      "text": "i18n:math.explanation.simplify-roots-split.scene-2.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-split.scene-3.heading",
+      "text": "i18n:math.explanation.simplify-roots-split.scene-3.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-split.scene-4.heading",
+      "text": "i18n:math.explanation.simplify-roots-split.scene-4.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-split.scene-5.heading",
+      "text": "i18n:math.explanation.simplify-roots-split.scene-5.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-split.scene-6.heading",
+      "text": "i18n:math.explanation.simplify-roots-split.scene-6.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-split.scene-7.heading",
+      "text": "i18n:math.explanation.simplify-roots-split.scene-7.text"
+    },
+    {
+      "title": "i18n:math.explanation.simplify-roots-split.scene-8.heading",
+      "text": "i18n:math.explanation.simplify-roots-split.scene-8.text"
+    }
+  ],
+  "labels": {}
+}

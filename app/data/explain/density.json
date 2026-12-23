@@ -17,7 +17,7 @@
     {
       "title": "i18n:physics.explanation.density.scene-3.heading",
       "text": "i18n:physics.explanation.density.scene-3.text",
-      "viewBox": "42 20 548 311",
+      "viewBox": "32 9 568 322",
       "phoneViewBox": "5 0 249 259"
     },
     {
@@ -50,7 +50,12 @@
     "water": "i18n:physics.explanation.density.caption.water",
     "floats": "i18n:physics.explanation.density.caption.floats",
     "sinks": "i18n:physics.explanation.density.caption.sinks",
-    "light": "i18n:physics.explanation.density.caption.light",
-    "heavy": "i18n:physics.explanation.density.caption.heavy"
+    "divide": "i18n:physics.explanation.density.caption.divide",
+    "times": "i18n:physics.explanation.density.caption.times",
+    "formula": "i18n:physics.explanation.density.caption.formula",
+    "half": "i18n:physics.explanation.density.caption.half",
+    "perCm3": "i18n:physics.explanation.density.caption.per-cm3",
+    "lowDensity": "i18n:physics.explanation.density.caption.low-density",
+    "highDensity": "i18n:physics.explanation.density.caption.high-density"
   }
 }
