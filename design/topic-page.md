@@ -45,7 +45,7 @@ body.page.page--scroll.page--topic.page--with-sidebar   Spalte
 ```
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
-| `.nav-buttons` | `--sign-height` | Höhe des Holz-Bilds im Feld | 40px | 36px |
+| `.nav-buttons` | `--sign-height` | Höhe des Holz-Bilds im Feld | 40px | 44px |
 | `.topbar__title` | `--topbar-title` | font-size | `--fs-3xl` | `--fs-xl` |
 | `.topbar__title` | `--topbar-rows` | -webkit-line-clamp (`-webkit-box-orient: vertical` und `.topbar` `min-width: 0` stehen immer; das Handy stellt nach dem Schema `topbar-title-display: -webkit-box` und `topbar-title-overflow: hidden` um) | none | 2 |
 | `.topbar__title` | `--topbar-weight` | font-weight | `--weight-heading` | wie PC |

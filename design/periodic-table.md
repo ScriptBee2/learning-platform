@@ -131,7 +131,7 @@ Abstände: alle als Variablen der lib in der Tabelle. Am Handy ist der Spaltenab
 | `.view-switch` | `--view-switch-inner` | padding | – | 3px |
 | `.view-switch__option` | `--view-switch-option-height` | min-height | – | 38px (niedrig 32px) |
 | `.view-switch__option` | `--view-switch-option-size` | font-size (Gewicht 700) | – | 0.95rem |
-| `.view-switch__option` | `--view-switch-option-font` | color | – | `--text-muted` |
+| `.view-switch__option` | `--view-switch-option-font` | color (Kontrast mindestens 4,5 : 1 auf dem Grund des Umschalters) | – | `--text` |
 | `.view-switch__option` | `--view-switch-option-fill` | background | – | none |
 | `.view-switch__option` | `--view-switch-option-radius` | border-radius | – | `--r-pill` |
 | `.view-switch__option[aria-pressed="true"]` | `--view-switch-option-fill` | | – | `--surface` |
@@ -528,7 +528,7 @@ div.overlay.overlay--view-fixed
       button.close.close--on-accent      rechts außen; nur PC
     div.bond-film__body                  PC: Raster (Spalten 1fr 280px), Zellen senkrecht mittig · Handy: Spalte, füllt den Rest; Blatt mit Band (`hidden` in der Stopp-Ansicht)
       div.expl-stage.bond-film__stage    Seitenverhältnis 420/380 · Handy: füllt den Rest (ohne Seitenverhältnis)
-        svg  role="img"                  Block, volle Breite und Höhe; viewBox 0 0 420 380
+        svg  role="img"                  Block, volle Breite und Höhe; viewBox 0 0 420 380 · Handy: Kamera folgt der Zeichnung (siehe Verhalten)
       div.bond-film__side                Spalte · Handy: Höhe aus dem Inhalt
         p.bond-film__caption  aria-live="polite"   feste Höhe (Zeilen aus der Tabelle), Kasten
         div.bond-film__end               Spalte, mittig, Text mittig; unsichtbar bis zum Ende (`.is-shown`)
@@ -637,6 +637,7 @@ Unverändert aus dem Player: `.e`, `.seat` (blinkt), `.atom-core` (Farbe über `
 - Der Satz wechselt mit dem Film; jeder Satz bleibt mindestens 1800 ms + 55 ms je Zeichen stehen. Am Ende blendet das Ergebnis ein (0.5 s).
 - „Nochmal ansehen“ spielt den Film neu. „Andere Elemente“, ×, „Beenden“ (Handy), Escape und Klick daneben gehen zurück zur Wahl; die Wahl bleibt stehen.
 - Bühne (`viewBox 0 0 420 380`, Mitte y 185): Atom mit Außenschale r 52 (Periode 1: r 34), 8 Plätze (H: 2) je ±16° (H ±22°) um oben/rechts/unten/links, Elektronen r 5, freie Plätze r 5.5, Kern r 17 mit Gesicht (traurig → froh, wenn voll), Symbol r + 24 darunter. Ionen: Elektron fliegt im Bogen (1100 ms), Metall-Ion schrumpft auf 70 %, Nichtmetall auf 88 %, Pfeile → ←, dann rücken sie zusammen. Elektronenpaar: je ein Elektron in die Mitte (800 ms), Paar als Ellipse, wird zum Strich (900 ms). Metall: 6 Atome (2 × 3) geben ihre Elektronen ins Elektronengas ab. Alle Bewegung über das eigene `tween` mit Abbruch (`stop()`).
+- Kamera am Handy (bis 600 px, `follow: PHONE`): Die viewBox folgt dem Rahmen der Zeichnung (`getBBox`) mit 22 Rand, im Seitenverhältnis 420 : 380, nie schmaler als 300. Sie gleitet ruhig hin (je 1/60 s 6 % des Wegs), bei weniger Bewegung springt sie. Am PC bleibt die ganze Fläche 0 0 420 380.
 - Formel im Film und im Chip: Unicode-Text (`₂`, `⁺`).
 
 ## Lage außerhalb des Flusses

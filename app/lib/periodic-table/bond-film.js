@@ -2,14 +2,20 @@
 // Atoms with faces as in the player stage; shared pairs become lines at the end.
 // say(html) shows the sentence below the stage (texts contain <b>), done() after the end (the page shows the result).
 // reducedMotion: every movement jumps to its end, the reading pauses for the sentences stay.
+// follow (a MediaQueryList, e.g. the phone limit): while it matches, a calm camera follows the drawing
+// (the viewBox moves to what is drawn, with a margin, never narrower than CAMERA.min); otherwise the whole surface.
 import { valence, isMetal, bondsNeeded, electronsTaken, charge } from "./bond.js";
 
 const NS = "http://www.w3.org/2000/svg";
 const WIDTH = 420, HEIGHT = 380, MIDDLE_Y = 185;
+// camera: narrowest view (viewBox units), margin around the drawing, share of the way per 1/60 s
+const CAMERA = { min: 300, pad: 22, speed: 0.06 };
 const kebab = key => key.replace(/[A-Z]/g, c => "-" + c.toLowerCase());
 
-export function createBondFilm(svg, plan, { t, name, say: show, done, reducedMotion = false }) {
-  svg.setAttribute("viewBox", `0 0 ${WIDTH} ${HEIGHT}`);
+export function createBondFilm(svg, plan, { t, name, say: show, done, reducedMotion = false, follow = null }) {
+  const FULL = [0, 0, WIDTH, HEIGHT];
+  const setView = box => svg.setAttribute("viewBox", box.map(v => +v.toFixed(1)).join(" "));
+  setView(FULL);
   let token = 0;
   const frames = new Set();
   const frame = callback => {
@@ -434,11 +440,37 @@ export function createBondFilm(svg, plan, { t, name, say: show, done, reducedMot
     await say(t("film.cov.end"));
   }
 
+  // the camera: the bounding box of the drawing plus margin, in the proportions of the surface
+  function camera(alive) {
+    let view = null, last = performance.now();
+    const target = () => {
+      let b;
+      try { b = svg.getBBox(); } catch { return null; }
+      if (!b.width) return null;
+      let w = Math.max(CAMERA.min, b.width + 2 * CAMERA.pad, (b.height + 2 * CAMERA.pad) * WIDTH / HEIGHT);
+      const h = w * HEIGHT / WIDTH;
+      return [b.x + b.width / 2 - w / 2, b.y + b.height / 2 - h / 2, w, h];
+    };
+    (function tick(now) {
+      if (!alive()) return;
+      const goal = follow?.matches ? target() : FULL;
+      if (goal) {
+        const k = reducedMotion || !view ? 1 : 1 - Math.pow(1 - CAMERA.speed, (now - last) / (1000 / 60));
+        view = view ? view.map((v, i) => v + (goal[i] - v) * k) : goal;
+        setView(view);
+      }
+      last = now;
+      frame(tick);
+    })(last);
+  }
+
   async function play() {
     stop();
     readUntil = 0;
     while (svg.firstChild) svg.firstChild.remove();
     const mine = token, alive = () => mine === token;
+    setView(FULL);
+    if (follow) camera(alive);
     if (plan.kind === "metallic") await playMetallic(alive);
     else if (plan.kind === "ionic") await playIonic(alive);
     else if (plan.kind === "covalent") await playCovalent(alive);

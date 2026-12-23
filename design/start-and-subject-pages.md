@@ -223,7 +223,7 @@ body.page.page--hub.page--subject           Spalte, mittig (Handy: Raster, `alig
       span.choice__line                 PC: Bereich line, füllt die Zelle (`align-self: stretch; justify-self: stretch`) · Handy: liegt über (rechts neben dem Band, oben und unten 0, `grid-area: auto`)
       div.choice__icon                   PC: Bereich icon, steht mittig · Handy: Bereich head, steht mittig, senkrecht mittig (über dem Band)
       h2.choice__title                   PC: Bereich head, steht mittig, senkrecht mittig (über dem Band) · Handy: Bereich title
-      p.choice__text                     Bereich text
+      p.choice__text                     Bereich text · `text-wrap: pretty` (kein einzelnes Wort allein in der letzten Zeile)
       span.choice__badges                nur Lehrer-Profil · Bereich badge · eine Zeile Badges, Badge → Badge `gap-beside` · PC: steht mittig
         span.badge.badge--level          Klasse des Moduls (`level.<level>`: „Klasse 5“, „Klasse 6“, „Sek II“)
         span.badge.badge--draft          nur Entwürfe („Entwurf“)

@@ -202,7 +202,7 @@
    ===================================================================== */
 @media (max-width: 600px) {
   .nav-buttons {
-    --sign-height: 36px;
+    --sign-height: 44px;
     --nav-buttons-position: static;
   }
   /* „not unlocked“: the sign stays top left, the centred message below it */

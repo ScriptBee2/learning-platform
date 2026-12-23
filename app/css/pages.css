@@ -377,6 +377,7 @@
 
 .choice__text {
   grid-area: text;
+  text-wrap: pretty;
   margin-top: var(--choice-text-gap);
   margin-left: var(--choice-text-gap-left);
   margin-right: var(--choice-text-gap-right);

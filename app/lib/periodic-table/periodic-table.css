@@ -230,7 +230,7 @@
   .view-switch__option {
     --view-switch-option-height: 38px;
     --view-switch-option-size: 0.95rem;
-    --view-switch-option-font: var(--text-muted);
+    --view-switch-option-font: var(--text);
     --view-switch-option-fill: none;
     --view-switch-option-radius: var(--r-pill);
   }

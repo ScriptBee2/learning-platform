@@ -112,6 +112,7 @@ export function mount(slot, data, ctx) {
         t: libT,
         name,
         reducedMotion: MOTION_REDUCED.matches,
+        follow: PHONE,
         say: html => {
           setMath(caption, MathTex.html(html), ctx.t);
           caption.classList.remove("is-in");
