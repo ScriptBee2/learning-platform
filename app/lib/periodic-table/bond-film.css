@@ -159,6 +159,10 @@
   --sym-halo: var(--paper);
   --sym-halo-line: 6px;
 }
+.bond-film__stage .sym__charge {
+  --sym-charge-size: 0.7em;
+  --sym-charge-shift: 0.45em;
+}
 .bond-film__stage .pull {
   --pull-stroke: var(--text-muted);
   --pull-line: 2.5;
@@ -443,6 +447,10 @@
   stroke: var(--sym-halo);
   stroke-width: var(--sym-halo-line);
   stroke-linejoin: round;
+}
+.bond-film__stage .sym__charge {
+  font-size: var(--sym-charge-size);
+  baseline-shift: var(--sym-charge-shift);
 }
 .bond-film__stage .pull {
   fill: none;

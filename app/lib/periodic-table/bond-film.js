@@ -4,7 +4,7 @@
 // reducedMotion: every movement jumps to its end, the reading pauses for the sentences stay.
 // follow (a MediaQueryList, e.g. the phone limit): while it matches, a calm camera follows the drawing
 // (the viewBox moves to what is drawn, with a margin, never narrower than CAMERA.min); otherwise the whole surface.
-import { valence, isMetal, bondsNeeded, electronsTaken, charge } from "./bond.js";
+import { valence, isMetal, bondsNeeded, electronsTaken } from "./bond.js";
 
 const NS = "http://www.w3.org/2000/svg";
 const WIDTH = 420, HEIGHT = 380, MIDDLE_Y = 185;
@@ -112,6 +112,9 @@ export function createBondFilm(svg, plan, { t, name, say: show, done, reducedMot
     atom.moveTo = (nx, ny) => {
       atom.x = nx; atom.y = ny;
       g.setAttribute("transform", `translate(${nx} ${ny}) scale(${atom.k})`);
+      // the name keeps its size when the atom shrinks: below the ring, scaled back
+      atom.sym.setAttribute("y", radius * atom.k + 24);
+      atom.sym.setAttribute("transform", `scale(${1 / atom.k})`);
     };
     atom.scale = k => { atom.k = k; atom.moveTo(atom.x, atom.y); };
     atom.own = () => atom.slots.filter(s => s.e).length;
@@ -153,7 +156,11 @@ export function createBondFilm(svg, plan, { t, name, say: show, done, reducedMot
     const q = polar(nonmetal.radius, target.angle);
     target.e = node("circle", { cx: q[0], cy: q[1], r: 5, class: "e" }, nonmetal.g);
   }
-  const ionLabel = (atom, q) => { atom.sym.textContent = atom.element.symbol + charge(Math.abs(q), q); };
+  // ion name: symbol, the charge raised as a normal sign („Mg“ + „2+“), not as a Unicode superscript
+  const ionLabel = (atom, q) => {
+    atom.sym.textContent = atom.element.symbol;
+    if (q) node("tspan", { class: "sym__charge" }, atom.sym).textContent = (Math.abs(q) > 1 ? Math.abs(q) : "") + (q > 0 ? "+" : "−");
+  };
 
   // After the exchange: the metal ion shrinks clearly (outer shell gone), the non-metal only a little;
   // then plus and minus attract and move together. No lines: a line would be a shared pair.
@@ -313,13 +320,15 @@ export function createBondFilm(svg, plan, { t, name, say: show, done, reducedMot
   async function playMetallic(alive) {
     const [a, b] = pairOf;
     const atoms = [];
+    // lattice 2 × 3 atoms, on the phone 2 × 2 (bigger with the camera); the gas reaches 16 beyond the outer atoms
+    const cols = follow?.matches ? 2 : 3, gasWidth = (cols - 1) * 128 + 2 * 52 + 32, gasX = (WIDTH - gasWidth) / 2;
     for (let r = 0; r < 2; r++) {
-      for (let c = 0; c < 3; c++) {
-        atoms.push(makeAtom((r + c) % 2 ? b : a, WIDTH / 2 + (c - 1) * 128, MIDDLE_Y + (r - .5) * 140 - 12));
+      for (let c = 0; c < cols; c++) {
+        atoms.push(makeAtom((r + c) % 2 ? b : a, WIDTH / 2 + (c - (cols - 1) / 2) * 128, MIDDLE_Y + (r - .5) * 140 - 12));
       }
     }
     const gas = document.createElementNS(NS, "rect");
-    for (const [k, v] of Object.entries({ x: 14, y: MIDDLE_Y - 152, width: WIDTH - 28, height: 280, rx: 36, class: "gas", opacity: 0 })) gas.setAttribute(k, v);
+    for (const [k, v] of Object.entries({ x: gasX, y: MIDDLE_Y - 152, width: gasWidth, height: 280, rx: 36, class: "gas", opacity: 0 })) gas.setAttribute(k, v);
     svg.insertBefore(gas, svg.firstChild);
     await say(plan.elements.length === 1
       ? t("film.metal.start-one", { a: name(a.symbol), n: electrons(valence(a)) })
@@ -340,7 +349,7 @@ export function createBondFilm(svg, plan, { t, name, say: show, done, reducedMot
     }
     fadeIn(gas, 900);
     if (!reducedMotion) {
-      const mine = token, box = [26, MIDDLE_Y - 140, WIDTH - 26, MIDDLE_Y + 116];
+      const mine = token, box = [gasX + 12, MIDDLE_Y - 140, gasX + gasWidth - 12, MIDDLE_Y + 116];
       (function drift() {
         if (mine !== token) return;
         for (const f of free) {

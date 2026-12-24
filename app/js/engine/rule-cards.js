@@ -65,11 +65,12 @@ function card(rule, section, ctx) {
     parts.push(make("span", "rc-rule", rule.rule ?? ""));
     front.replaceWith(...parts);
   } else if (rule.cardText) {
-    // plain text instead of the formula (design/topic-page.md, „Ergänzungen“): one line per \n, no KaTeX, no HTML
+    // text instead of the formula (design/topic-page.md, „Ergänzungen“): one line per \n, no HTML;
+    // a chemical formula in $…$ is set with KaTeX (design/chemistry.md)
     front.classList.add("rule-card__formula--text");
     rule.cardText.split("\n").forEach((line, i) => {
       if (i > 0) front.append(make("br"));
-      front.append(line);
+      front.append(line.includes("$") ? setMath(make("span"), MathTex.html(line), ctx.t) : line);
     });
   } else if (rule.card) {
     setMath(front, MathTex.big(rule.card), ctx.t);
@@ -89,7 +90,7 @@ function wordExamples(examples, t) {
   const list = make("ul", "rc-ex");
   for (const example of examples) {
     const li = setMath(make("li"), MathTex.html(example.word ?? ""), t);
-    if (example.note) li.append(" ", make("span", null, `— ${example.note}`));
+    if (example.note) li.append(" ", setMath(make("span"), MathTex.html(`— ${example.note}`), t));
     list.append(li);
   }
   return list;

@@ -6,7 +6,7 @@ Beschreibt: wie Formeln, Ionen, Elemente und Bindungen in Chemie geschrieben wer
 
 ## Schreibweise
 
-- Summenformeln, Ionen und Reaktionsgleichungen mit KaTeX nach den [Schreibregeln](formulas.md#schreibregeln) (`\mathrm{H_2O}`, `\mathrm{Na^+}`), überall außer in Bildern. In Bildern (SVG) als Unicode-Text: H₂O, CO₂, Na⁺, Cl⁻, Mg²⁺. Viele Formeln in Texten stehen noch als Unicode und werden nach und nach umgestellt.
+- Summenformeln, Ionen und Reaktionsgleichungen mit KaTeX nach den [Schreibregeln](formulas.md#schreibregeln) (`\mathrm{H_2O}`, `\mathrm{Na^+}`), überall außer in Bildern. In Bildern (SVG) als Unicode-Text: H₂O, CO₂, Na⁺, Cl⁻, Mg²⁺.
 - Elementsymbole mit großem Anfangsbuchstaben, Elementnamen auf Deutsch („Natrium“). Ein einzelnes Elementsymbol im Fließtext („das Element Na“) ist ein Wort, keine Formel.
 - Bindungsstriche: in KaTeX `\mathrm{Cl{-}Cl}`, `\mathrm{O{=}O}`, `\mathrm{N{\equiv}N}`; in Bildern Cl–Cl (Halbgeviertstrich), O=O, N≡N.
 - Farben der Stoffgruppen nur über `data-category` und die Tokens `--c-alkali` … aus `css/theme.css`.

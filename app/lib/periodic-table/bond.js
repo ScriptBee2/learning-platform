@@ -3,13 +3,9 @@
 import { isMainGroup } from "./periodic-table.js";
 
 const SUB_DIGITS = "₀₁₂₃₄₅₆₇₈₉";
-const SUP_DIGITS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 
 // Unicode subscript for a count in a formula (1 is not written)
 const subscript = n => n === 1 ? "" : String(n).split("").map(d => SUB_DIGITS[d]).join("");
-// Unicode charge: 1 → "⁺", 2 → "²⁺", -3 → "³⁻"
-export const charge = (n, sign) => n === 0 ? ""
-  : (n === 1 ? "" : String(n).split("").map(d => SUP_DIGITS[d]).join("")) + (sign > 0 ? "⁺" : "⁻");
 
 // Outer electrons (He has 2)
 export const valence = element => element.number === 2 ? 2 : element.group <= 2 ? element.group : element.group - 10;

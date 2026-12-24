@@ -345,7 +345,7 @@ section.rule-detail__box
   h3.eyebrow                             „Beispiel“ (genau eines) bzw. „Beispiele“
   ul.rc-ex                               Spalte
     li  (je Beispiel)                    `word`, dann „ — note“
-      span                               „— “ + `note`; fehlt bei leerer Notiz
+      span                               „— “ + `note` (KaTeX für Formeln in `$…$`); fehlt bei leerer Notiz
 ```
 
 Werte: die von `.rc-ex` (Tabelle im Text-Modus). Das Wort hat die Grundschrift (`--fs-md`, Gewicht 400, `--text`).

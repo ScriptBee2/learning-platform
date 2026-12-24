@@ -346,7 +346,7 @@ div.overlay.overlay--view             liegt über (zwischen Handy-Kopf und Leist
 
 ## Ergänzungen: Text auf der Vorderseite, Entwurf, fehlende Inhalte
 
-**Text statt Formel (`cardText`).** Hat eine Lochkarte `cardText` statt `card` (Chemie, Physik), steht der Text im selben `span.rule-card__formula`, mit der Zusatzklasse `rule-card__formula--text`. Jede Zeile der Daten (`\n`) beginnt eine neue Zeile. Der Text ist reiner Text ohne KaTeX und ohne HTML (als Text setzen, Zeilen mit `<br>` oder je Zeile ein Element). Gibt es beide Felder, gilt `cardText`.
+**Text statt Formel (`cardText`).** Hat eine Lochkarte `cardText` statt `card` (Chemie, Physik), steht der Text im selben `span.rule-card__formula`, mit der Zusatzklasse `rule-card__formula--text`. Jede Zeile der Daten (`\n`) beginnt eine neue Zeile. Der Text ist reiner Text ohne HTML (als Text setzen, Zeilen mit `<br>` oder je Zeile ein Element). Nur Formeln in `$…$` setzt KaTeX (Chemie-Formeln nach [Chemie-Notation](chemistry.md#schreibweise)); eine solche Zeile steht in einem eigenen `span`. Gibt es beide Felder, gilt `cardText`.
 
 ```
 span.rule-card__formula.rule-card__formula--text   füllt den Rest; Spalte, links, senkrecht mittig; bricht um, scrollt nie

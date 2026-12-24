@@ -115,14 +115,16 @@ def row(name, parts, width=600, height=150, attr=""):
     D.svg(name, width, height, _place(parts, width), attr=attr)
 
 
-def rows(name, lines, width=600, spacing=80, top=48):
+def rows(name, lines, width=600, spacing=80, top=48, divider=True):
     """Several calculation rows one below the other (built alike, so they line up exactly), a thin line
-    between them."""
+    between them (divider=False: one calculation going on in the next row, no line)."""
     global MID
     b = ""
+    widest = max(sum(w for w, _ in parts) + GAP * (len(parts) - 1) for parts in lines)
+    width = max(width, round(widest) + 2 * 24)                # long rows: a wider image instead of cut off
     for i, parts in enumerate(lines):
         MID = top + i * spacing
-        if i:
+        if i and divider:
             y = MID - spacing / 2
             b += f'  <line x1="60" y1="{y}" x2="{width - 60}" y2="{y}" stroke="#e2ddd2" stroke-width="2"/>\n'
         b += _place(parts, width)
@@ -315,14 +317,16 @@ def power():
 
 def power_product():
     # red² · red³ = (red · red) · (red · red · red): 2 bricks and 3 bricks are 5 bricks (without „= red⁵“, too small).
-    row("power-product.svg", [p_power("red", "2"), P_TIMES, p_power("red", "3"), P_EQUALS, P_OPEN] + factors(["red"] * 2)
-        + [P_CLOSE, P_TIMES, P_OPEN] + factors(["red"] * 3) + [P_CLOSE], height=110)
+    # Two rows (from the = on in the second), so the bricks stay as large as in the fraction images.
+    rows("power-product.svg", [[p_power("red", "2"), P_TIMES, p_power("red", "3")],
+                               [P_EQUALS, P_OPEN] + factors(["red"] * 2) + [P_CLOSE, P_TIMES, P_OPEN] + factors(["red"] * 3) + [P_CLOSE]],
+         spacing=80, top=60, divider=False)
 
 
 def power_quotient():
-    # 5 bricks over 2 bricks: two pairs cancel, 3 bricks are left.
-    row("power-quotient.svg", [p_factor_fraction(factors(["red"] * 5, gone=2), factors(["red"] * 2, gone=2)), P_EQUALS]
-        + factors(["red"] * 3), height=150)
+    # 3 bricks over 1 brick: one pair cancels, 2 bricks are left.
+    row("power-quotient.svg", [p_factor_fraction(factors(["red"] * 3, gone=1), factors(["red"] * 1, gone=1)), P_EQUALS]
+        + factors(["red"] * 2), height=150)
 
 
 def exponent_zero():
@@ -338,20 +342,20 @@ def p_exponent(n):
 
 
 def power_power():
-    # (red²)³ = (red · red) · (red · red) · (red · red): three times 2 bricks, so 6 bricks.
+    # (red²)² = (red · red) · (red · red): twice 2 bricks, so 4 bricks. Two rows (from the = on).
     right = []
-    for i in range(3):
+    for i in range(2):
         right += ([P_TIMES] if i else []) + [P_OPEN] + factors(["red"] * 2) + [P_CLOSE]
-    row("power-power.svg", [P_OPEN, p_power("red", "2"), P_CLOSE, p_exponent("3"), P_EQUALS] + right, height=110)
+    rows("power-power.svg", [[P_OPEN, p_power("red", "2"), P_CLOSE, p_exponent("2")], [P_EQUALS] + right],
+         spacing=80, top=60, divider=False)
 
 
 def same_exponent():
-    # red³ · orange³ = (red · orange) · (red · orange) · (red · orange): one red and one orange brick make a pair
-    # (base a red, base b orange, as in the explanation power-same-exponent).
+    # blue² · red² = (blue · red) · (blue · red): one blue and one red brick make a pair (two clearly different bases).
     right = []
-    for i in range(3):
-        right += ([P_TIMES] if i else []) + [P_OPEN] + factors(["red", "orange"]) + [P_CLOSE]
-    row("same-exponent.svg", [p_power("red", "3"), P_TIMES, p_power("orange", "3"), P_EQUALS] + right, height=110)
+    for i in range(2):
+        right += ([P_TIMES] if i else []) + [P_OPEN] + factors(["blue", "red"]) + [P_CLOSE]
+    row("same-exponent.svg", [p_power("blue", "2"), P_TIMES, p_power("red", "2"), P_EQUALS] + right, height=110)
 
 
 def negative_exponent():
@@ -822,59 +826,6 @@ def linear_no_intersection():
     k.svg("linear-no-intersection.svg", b, PLANE_ATTR)
 
 
-# Mock test „mixed-test“ (data/content/math/sec-2/mock-test/mock-test.json): pictures of the drawing and reading
-# tasks, in the picture language of the linear-* cards. Name: mock-mixed-test-<task>-<part>-<what>.svg.
-def mock_task_2c():
-    # f(x) = ½x − 3: start at n = −3, gradient ½ (2 across, 1 up), the line; check: the zero 6 of part b
-    k = Coord((-2, 8), (-4, 2))
-    start = k.point(0, -3, OK) + k.label(0, -3, "n = −3", OK, "end", dx=-38)
-    slope = k.triangle(0, 0.5, -3, run=2) + k.label(1, -3, "2", ORANGE_T, dy=20) + k.label(2, -2.5, "1", ORANGE_T, "start", dx=12)
-    k.svg("mock-mixed-test-2-c-start.svg", start)
-    k.svg("mock-mixed-test-2-c-slope.svg", slope + start + k.point(2, -2, TEXT))
-    line = k.line(0.5, -3, LINE_F) + k.label(7.5, 0.75, "f", LINE_F, "end", dx=-4, dy=-24)
-    zero = k.point(6, 0, TEXT) + k.label(6, 0, "(6 | 0)", TEXT, "end", dx=-12, dy=-20)   # n is green here: the point stays black
-    k.svg("mock-mixed-test-2-c-graph.svg", slope + line + start + k.point(2, -2, TEXT) + zero)
-
-
-def mock_task_3(part, name, m, n, xs, ys, run, end, colour, rise_dy=0):
-    # reading m and n off a given line: the bare graph (task), then n, then the slope triangle from n
-    k = Coord(xs, ys)
-    line = k.line(m, n, colour) + k.label(*end, name, colour, "start" if end[0] > 0 else "end", dx=10 if end[0] > 0 else -10, dy=4)
-    start = k.point(0, n, OK) + k.label(0, n, f"n = {num(n)}", OK, "end", dx=-38)
-    rise = m * run
-    up = rise > 0                                                     # across label below the triangle if it goes up
-    marks = (k.label(run / 2, n, num(run), ORANGE_T, dy=20 if up else -18)
-             + k.label(run, n + rise / 2, num(int(rise)), ORANGE_T, "start", dx=12, dy=rise_dy) + k.point(run, n + rise, TEXT))
-    k.svg(f"mock-mixed-test-3-{part}-task.svg", line)
-    k.svg(f"mock-mixed-test-3-{part}-start.svg", line + start)
-    k.svg(f"mock-mixed-test-3-{part}-slope.svg", k.triangle(0, m, n, run=run) + line + start + marks)
-
-
-def mock_task_3a():
-    mock_task_3("a", "f", -2, 3, (-2, 4), (-3, 5), 1, (-1, 5), LINE_F)
-
-
-def mock_task_3b():
-    mock_task_3("b", "g", 1.5, -2, (-2, 4), (-4, 4), 2, (4, 4), LINE_G, rise_dy=26)  # „3“ away from the x-axis numbers
-
-
-def mock_task_6b():
-    # f(x) = ½x + 1 and g(x) = −x + 4 drawn one after the other, they cross at S(2 | 2)
-    k = Coord((-1, 5), (-1, 5))
-    f = k.line(0.5, 1, LINE_F) + k.label(5, 3.5, "f", LINE_F, "start", dx=10)
-    g = k.line(-1, 4, LINE_G) + k.label(-1, 5, "g", LINE_G, "end", dx=-10, dy=4)
-    # first the triangle, then the line over it, then points and labels (as in linear_m_n)
-    f_tri = k.triangle(0, 0.5, 1, run=2)
-    f_marks = (k.label(1, 1, "2", ORANGE_T, dy=20) + k.label(2, 1.5, "1", ORANGE_T, "start", dx=12)
-               + k.point(0, 1, OK) + k.label(0, 1, "n = 1", OK, "end", dx=-38) + k.point(2, 2, TEXT))
-    g_tri = k.triangle(0, -1, 4)
-    g_marks = (k.label(0.5, 4, "1", ORANGE_T, dy=-18) + k.label(1, 3.5, "−1", ORANGE_T, "start", dx=12)
-               + k.point(0, 4, OK) + k.label(0, 4, "n = 4", OK, "end", dx=-38) + k.point(1, 3, TEXT))
-    k.svg("mock-mixed-test-6-b-f.svg", f_tri + f + f_marks)
-    k.svg("mock-mixed-test-6-b-g.svg", f + g_tri + g + g_marks)
-    k.svg("mock-mixed-test-6-b-graph.svg", f + g + k.point(2, 2, TEXT) + k.label(2, 2, "S(2 | 2)", TEXT, "start", dx=16, dy=8))   # n is green here: S stays black
-
-
 if __name__ == "__main__":
     D.run("math", [multiply_before_add, brackets_first, signs, division_by_zero, scale_up, add,
                    multiply, divide, power, power_product, power_quotient, exponent_zero,
@@ -885,5 +836,4 @@ if __name__ == "__main__":
                    linear_m_n, linear_draw_graph, linear_special_cases, linear_slope, linear_monotonic,
                    linear_point_and_gradient, linear_two_points, linear_parallel_through_point, linear_point_test,
                    linear_function_value, linear_x_for_y, linear_zero, linear_calculate_zero, linear_y_intercept,
-                   linear_parallel, linear_calculate_intersection, linear_no_intersection,
-                   mock_task_2c, mock_task_3a, mock_task_3b, mock_task_6b])
+                   linear_parallel, linear_calculate_intersection, linear_no_intersection])

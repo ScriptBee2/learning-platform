@@ -88,8 +88,6 @@ test("every data-i18n key in the images of app/assets/images exists in every lan
 // [module id from data/catalog.json, reason]
 const GERMAN_ONLY = [
   ["german-os-grade-5-basics", "German lessons, content not translated yet (decision open)"],
-  ["physics-os-grade-6-basics", "content not translated yet (decision open)"],
-  ["physics-os-grade-6-motion", "content not translated yet (decision open)"],
 ];
 
 function references(value, found = []) {
