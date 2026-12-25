@@ -148,6 +148,24 @@
   --image-height: auto;
   --image-width: 260px;
 }
+/* ---------- Lernkarte mit Bild (Vorderseite: Bild → Satz → Knopf) ---------- */
+.card-front__image svg {
+  --card-front-image-max: 190px;
+}
+.card-front__image svg[data-width="full"] {
+  --card-front-image-max: none;
+}
+.card-front__words {
+  --card-front-words-line: 3px solid var(--accent);
+  --card-front-words-size: var(--fs-lg);
+  --card-front-words-row: var(--lh-relaxed);
+}
+.card-front .st-red { --card-front-st-red: var(--draw-red-600); }
+.card-front .st-blue { --card-front-st-blue: var(--draw-blue-600); }
+.card-front .st-green { --card-front-st-green: var(--draw-green-vivid); }
+.card-front .st-yellow { --card-front-st-yellow: var(--draw-yellow-600); }
+.card-front .st-orange { --card-front-st-orange: var(--draw-amber-600); }
+.card-front .st-cyan { --card-front-st-cyan: var(--draw-cyan-600); }
 .rule-detail__words {
   --words-line: 3px solid var(--accent);
   --words-size: var(--fs-lg);

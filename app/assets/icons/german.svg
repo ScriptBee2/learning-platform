@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M12 6C10.4 4.8 8.2 4 6 4H3v13h3c2.2 0 4.4.8 6 2"/>
-  <path d="M12 6c1.6-1.2 3.8-2 6-2h3v13h-3c-2.2 0-4.4.8-6 2"/>
-  <path d="M12 6v13"/>
-</svg>
+<svg overflow="visible" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><!-- Deutsch: Kritzel-Stil. Linien currentColor, Marker .icon-marker (Fläche, Keilspitze), Aussparung .icon-cutout (Farben aus der CSS) --><defs><filter id="kritzel"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="1"/><feDisplacementMap in="SourceGraphic" scale="1.2"/></filter><filter id="marker" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="1.4 .35" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="1.3"/></filter></defs><path d="M3.25 20.60 Q13.74 18.73 24.11 16.17 L21.47 10.78 Q10.75 12.28 0.11 14.27 Z" class="icon-marker" stroke="none" filter="url(#marker)"/><g filter="url(#kritzel)"><path d="M12 2l5 7-2.5 9.5h-5L7 9z"/><circle cx="12" cy="9" r="1.1"/><path d="M12 10.2v5M9 21.5h6"/></g></svg>

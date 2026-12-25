@@ -54,6 +54,9 @@
 .expl-dialog {
   --electron: var(--yellow);
   --electron-stroke: var(--amber-text);
+  --electron-inner: var(--draw-stone-300);
+  --electron-inner-stroke: var(--draw-stone-400);
+  --electron-bond-stroke: var(--draw-green-900);
   --ring: var(--draw-slate-600);
   --pt-row: var(--cyan);
   --pt-col: var(--amber);
@@ -97,10 +100,25 @@
   --e-stroke: var(--electron-stroke);
   --e-line: 1.5;
 }
+.expl-stage .e.inner {
+  --e-fill: var(--electron-inner);
+  --e-stroke: var(--electron-inner-stroke);
+}
+.expl-stage .e.bond {
+  --e-fill: var(--st-green);
+  --e-stroke: var(--electron-bond-stroke);
+}
 .expl-stage .seat {
   --seat-stroke: var(--electron);
   --seat-line: 1.6;
   --seat-dash: 2.5 2.5;
+  --seat-fill: none;
+}
+.expl-stage .seat.open {
+  --seat-stroke: var(--st-yellow);
+  --seat-line: 2.5;
+  --seat-dash: 4 3;
+  --seat-fill: color-mix(in srgb, var(--electron) 28%, var(--surface));
 }
 .expl-stage .sym {
   --sym-fill: var(--text);
@@ -150,6 +168,9 @@
 .expl-stage .tone-green {
   --tone: var(--atom-green);
 }
+.expl-stage .tone-red {
+  --tone: var(--st-red);
+}
 .expl-stage .tone-rose {
   --tone: var(--atom-rose);
 }
@@ -194,6 +215,32 @@
   --octet-eight-size: 120px;
   --octet-eight-weight: 900;
   --octet-eight-opacity: 0.9;
+}
+.expl-stage .octet-eight--goal {
+  --octet-eight-size: 80px;
+}
+.expl-stage .sum-card {
+  --sum-card-fill: var(--paper);
+  --sum-card-stroke: var(--border);
+  --sum-card-line: 1.5;
+}
+.expl-stage .sum-chip {
+  --sum-chip-fill: color-mix(in srgb, var(--sum-chip-tone) 14%, var(--surface));
+}
+.expl-stage .sum-chip__pair {
+  --sum-chip-pair-line: 2;
+}
+.expl-stage .sum-chip__text {
+  --sum-chip-text-size: 15px;
+}
+.expl-stage .sum-chip--red {
+  --sum-chip-tone: var(--st-red);
+}
+.expl-stage .sum-chip--green {
+  --sum-chip-tone: var(--st-green);
+}
+.expl-stage .sum-chip--blue {
+  --sum-chip-tone: var(--st-blue);
 }
 .expl-stage .spark {
   --spark-fill: var(--spark);
@@ -1125,6 +1172,15 @@
 }
 .expl-steps .st-orange {
   --st-orange-color: var(--st-orange);
+}
+.expl-steps .st-cyan {
+  --st-cyan-color: var(--accent);
+}
+.expl-steps .tone-alkali {
+  --tone-alkali-color: var(--c-alkali);
+}
+.expl-steps .tone-halogen {
+  --tone-halogen-color: var(--c-halogen);
 }
 /* labels on the PC stage: 20 px and black (not on the phone stage); coloured labels keep their colour,
    area texts their size */

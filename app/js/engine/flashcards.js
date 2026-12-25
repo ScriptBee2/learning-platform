@@ -15,6 +15,9 @@ function adapt(raw, t) {
     front: card.front,
     section: card.section,
     keyFact: card.keyFact,
+    picture: card.picture ?? null,
+    words: card.words ?? null,
+    soon: card.explainSoon === true,
     intro: card.intro,
     items: card.items ?? [],
     itemsInRow: card.itemsInRow === true,
@@ -44,6 +47,25 @@ function pictures(list, t) {
   return row;
 }
 
+// front with a picture (design/cards.md, „Lernkarte mit Bild“): picture → sentence with a line → button.
+// explainSoon: the explanation is not written yet, the button stands there locked
+function fillFront(body, card, t, open) {
+  body.classList.add("card-front");
+  const image = make("div", "card-front__image");
+  inlineSvg(card.picture).then(svg => {
+    if (!svg) return image.remove();
+    translateDom(svg, t);
+    image.append(svg);
+  });
+  body.append(image, setMath(make("p", "card-front__words"), MathTex.html(card.words), t));
+  if (card.explain) body.append(explainButton(card.explain, t, open));
+  else if (card.soon) {
+    const button = explainButton("", t, () => {});
+    button.disabled = true;
+    body.append(button);
+  }
+}
+
 function openCard(card, accent, ctx) {
   const { t } = ctx;
   const reopen = () => openCard(card, accent, ctx);
@@ -53,6 +75,10 @@ function openCard(card, accent, ctx) {
     bodyClass: "prose",
     t,
     fill(body) {
+      // the player opens instead of the card; its „Zurück“ in the first step leads back to the card.
+      // The card closes only once the explanation is loaded; if loading fails, it stays (warning from ctx)
+      const open = id => ctx.openExplanation(id, { onBack: reopen, accent, beforeOpen: () => entry.close() });
+      if (card.words) return fillFront(body, card, t, open);
       if (card.keyFact) body.append(setMath(make("p", "key-fact"), MathTex.html(card.keyFact), t));
       if (card.intro) body.append(setMath(make("p"), MathTex.html(card.intro), t));
       if (card.items.length) {
@@ -79,9 +105,6 @@ function openCard(card, accent, ctx) {
         }
         body.append(list);
       }
-      // the player opens instead of the card; its „Zurück“ in the first step leads back to the card.
-      // The card closes only once the explanation is loaded; if loading fails, it stays (warning from ctx)
-      const open = id => ctx.openExplanation(id, { onBack: reopen, accent, beforeOpen: () => entry.close() });
       if (card.pictures.length) body.append(pictures(card.pictures, t));
       if (card.explain) body.append(explainButton(card.explain, t, open));
       else if (card.explains.length) body.append(explainRows(card.explains, t, open));

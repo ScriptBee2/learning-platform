@@ -52,12 +52,14 @@ export function explainRows(rows, t, open) {
 function stepHtml(html, t) {
   const holder = make("div");
   setMath(holder, MathTex.html(html), t);
-  for (const list of holder.querySelectorAll("ol")) {
+  // ol: cards with numbers (an order, e.g. a calculation); ul: cards without order, an empty small circle instead
+  for (const list of holder.querySelectorAll("ol, ul")) {
+    const ordered = list.tagName === "OL";
     list.className = "steps steps--cards";
     [...list.children].forEach((li, index) => {
       const text = make("span", "steps__text");
       text.append(...li.childNodes);
-      li.append(make("span", "steps__num", String(index + 1)), text);
+      li.append(ordered ? make("span", "steps__num", String(index + 1)) : make("span", "steps__num steps__num--dot"), text);
     });
   }
   for (const hint of holder.querySelectorAll("p.hint")) {

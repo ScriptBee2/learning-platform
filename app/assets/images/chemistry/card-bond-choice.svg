@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 274" data-width="full" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <g transform="translate(6 3)">
+  <text x="0.0" y="15.0" fill="#92400e" font-size="15" font-weight="700" text-anchor="start" data-i18n="chemistry.image.word.card-metals"></text>
+  <text x="0.0" y="33.0" fill="#475569" font-size="13" text-anchor="start" data-i18n="chemistry.image.word.card-metals-do"></text>
+  <text x="426.0" y="15.0" fill="#155e75" font-size="15" font-weight="700" text-anchor="end" data-i18n="chemistry.image.word.card-nonmetals"></text>
+  <text x="426.0" y="33.0" fill="#475569" font-size="13" text-anchor="end" data-i18n="chemistry.image.word.card-nonmetals-do"></text>
+  <rect x="0" y="56" width="38" height="38" rx="10" fill="#fbe3ba" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="18.8" y="80.0" fill="#92400e" font-size="14" font-weight="700" data-i18n="chemistry.image.card-bond-choice.1"></text>
+  <text x="46.4" y="78.5" fill="#64748b" font-size="15" font-weight="700" data-i18n="chemistry.image.card-bond-choice.2"></text>
+  <rect x="54" y="56" width="38" height="38" rx="10" fill="#c6f0f2" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="72.8" y="80.0" fill="#155e75" font-size="14" font-weight="700" data-i18n="chemistry.image.card-bond-choice.3"></text>
+  <path d="M98 75 H116" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M112 69 l7 6 l-7 6" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="126" y="52" width="300" height="48" rx="12" fill="#e4ecf5" stroke="#60a5fa" stroke-width="1.8"/>
+  <text x="138.0" y="72.0" fill="#1d4ed8" font-size="17" font-weight="700" text-anchor="start" data-i18n="chemistry.image.word.card-ionic"></text>
+  <text x="138.0" y="91.0" fill="#475569" font-size="13" text-anchor="start" data-i18n="chemistry.image.word.card-ionic-how"></text>
+  <rect x="322" y="58" width="96" height="20" rx="10" fill="#b6d4f7"/>
+  <text x="370.0" y="72.5" fill="#1d4ed8" font-size="12.5" font-weight="700" data-i18n="chemistry.image.word.card-ionic-tag"></text>
+  <rect x="0" y="118" width="38" height="38" rx="10" fill="#c6f0f2" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="18.8" y="142.0" fill="#155e75" font-size="14" font-weight="700" data-i18n="chemistry.image.card-bond-choice.4"></text>
+  <text x="46.4" y="140.5" fill="#64748b" font-size="15" font-weight="700" data-i18n="chemistry.image.card-bond-choice.5"></text>
+  <rect x="54" y="118" width="38" height="38" rx="10" fill="#c6f0f2" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="72.8" y="142.0" fill="#155e75" font-size="14" font-weight="700" data-i18n="chemistry.image.card-bond-choice.6"></text>
+  <path d="M98 137 H116" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M112 131 l7 6 l-7 6" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="126" y="114" width="300" height="48" rx="12" fill="#daf4f3" stroke="#22d3ee" stroke-width="1.8"/>
+  <text x="138.0" y="134.0" fill="#155e75" font-size="17" font-weight="700" text-anchor="start" data-i18n="chemistry.image.word.card-covalent"></text>
+  <text x="138.0" y="153.0" fill="#475569" font-size="13" text-anchor="start" data-i18n="chemistry.image.word.card-covalent-how"></text>
+  <rect x="322" y="120" width="96" height="20" rx="10" fill="#9ae8f1"/>
+  <text x="370.0" y="134.5" fill="#155e75" font-size="12.5" font-weight="700" data-i18n="chemistry.image.word.card-covalent-tag"></text>
+  <rect x="0" y="180" width="38" height="38" rx="10" fill="#fbe3ba" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="18.8" y="204.0" fill="#92400e" font-size="14" font-weight="700" data-i18n="chemistry.image.card-bond-choice.7"></text>
+  <text x="46.4" y="202.5" fill="#64748b" font-size="15" font-weight="700" data-i18n="chemistry.image.card-bond-choice.8"></text>
+  <rect x="54" y="180" width="38" height="38" rx="10" fill="#fbe3ba" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="72.8" y="204.0" fill="#92400e" font-size="14" font-weight="700" data-i18n="chemistry.image.card-bond-choice.9"></text>
+  <path d="M98 199 H116" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M112 193 l7 6 l-7 6" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="126" y="176" width="300" height="48" rx="12" fill="#fdf1d3" stroke="#fbbf24" stroke-width="1.8"/>
+  <text x="138.0" y="196.0" fill="#854d0e" font-size="17" font-weight="700" text-anchor="start" data-i18n="chemistry.image.word.card-metallic"></text>
+  <text x="138.0" y="215.0" fill="#475569" font-size="13" text-anchor="start" data-i18n="chemistry.image.word.card-metallic-how"></text>
+  <rect x="322" y="182" width="96" height="20" rx="10" fill="#fcdf96"/>
+  <text x="370.0" y="196.5" fill="#854d0e" font-size="12.5" font-weight="700" data-i18n="chemistry.image.word.card-metallic-tag"></text>
+  <path d="M0 240 H426" stroke="#e7dccb" stroke-width="1.5"/>
+  <text x="0.0" y="262.0" fill="#1e293b" font-size="13" font-weight="700" text-anchor="start" data-i18n="chemistry.image.word.card-check"></text>
+  <text x="140.0" y="262.0" fill="#155e75" font-size="13" data-i18n="chemistry.image.word.card-range-1"></text>
+  <text x="265.0" y="262.0" fill="#155e75" font-size="13" font-weight="700" data-i18n="chemistry.image.word.card-range-2"></text>
+  <text x="375.0" y="262.0" fill="#1d4ed8" font-size="13" font-weight="700" data-i18n="chemistry.image.word.card-range-3"></text>
+  </g>
+</svg>

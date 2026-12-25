@@ -386,3 +386,39 @@
 .rule-detail .st-orange {
   color: var(--rule-st-orange);
 }
+
+/* flash card with a picture (design/cards.md, „Lernkarte mit Bild“): picture → sentence with a line → button */
+.card-front__image {
+  display: flex;
+  justify-content: center;
+}
+.card-front__image svg {
+  width: 100%;
+  height: auto;
+  max-height: var(--card-front-image-max);
+}
+.card-front__words {
+  margin-top: var(--gap-image);
+  padding-left: var(--gap-line-left);
+  border-left: var(--card-front-words-line);
+  font-size: var(--card-front-words-size);
+  line-height: var(--card-front-words-row);
+}
+.card-front .st-red {
+  color: var(--card-front-st-red);
+}
+.card-front .st-blue {
+  color: var(--card-front-st-blue);
+}
+.card-front .st-green {
+  color: var(--card-front-st-green);
+}
+.card-front .st-yellow {
+  color: var(--card-front-st-yellow);
+}
+.card-front .st-orange {
+  color: var(--card-front-st-orange);
+}
+.card-front .st-cyan {
+  color: var(--card-front-st-cyan);
+}

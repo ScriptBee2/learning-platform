@@ -139,6 +139,8 @@ h2.expl-dialog__title {
   line-height: 1;
 }
 .steps__text { flex: 1 1 auto; }
+/* list without order (ul in the text): an empty small circle instead of the number, on the first line */
+.steps__num--dot { margin-top: var(--num-offset); }
 .expl-nav {
   display: flex;
   flex-wrap: wrap;
@@ -179,7 +181,7 @@ h2.expl-dialog__title {
   stroke-width: var(--e-line);
 }
 .expl-stage .seat {
-  fill: none;
+  fill: var(--seat-fill);
   animation: expl-blink 1s ease-in-out infinite;
   stroke: var(--seat-stroke);
   stroke-width: var(--seat-line);
@@ -242,6 +244,28 @@ h2.expl-dialog__title {
   font-size: var(--octet-eight-size);
   font-weight: var(--octet-eight-weight);
   opacity: var(--octet-eight-opacity);
+}
+/* summary of the octet rule: two cards with chips (what happens to the electrons) */
+.expl-stage .sum-card {
+  fill: var(--sum-card-fill);
+  stroke: var(--sum-card-stroke);
+  stroke-width: var(--sum-card-line);
+}
+.expl-stage .sum-chip {
+  fill: var(--sum-chip-fill);
+}
+.expl-stage :is(.sum-chip__text, .sum-chip__dot) {
+  fill: var(--sum-chip-tone);
+}
+.expl-stage .sum-chip__text {
+  font-family: var(--font);
+  text-anchor: middle;
+  font-size: var(--sum-chip-text-size);
+  font-weight: var(--weight-bold);
+}
+.expl-stage .sum-chip__pair {
+  stroke: var(--sum-chip-tone);
+  stroke-width: var(--sum-chip-pair-line);
 }
 .expl-stage .spark {
   fill: var(--spark-fill);
@@ -1382,6 +1406,15 @@ h2.expl-dialog__title {
 }
 .expl-steps .st-orange {
   color: var(--st-orange-color);
+}
+.expl-steps .st-cyan {
+  color: var(--st-cyan-color);
+}
+.expl-steps .tone-alkali {
+  color: var(--tone-alkali-color);
+}
+.expl-steps .tone-halogen {
+  color: var(--tone-halogen-color);
 }
 /* coordinate plane (js/explain/coordinate-plane.js) */
 .expl-stage .coord__grid {

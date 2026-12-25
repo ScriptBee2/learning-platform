@@ -17,9 +17,9 @@ div.expl-card                            Spalte    ← Textkarte (im Player rech
   div.expl-steps                     füllt den Rest, scrollt (breiter Player: `flex: 1 1 auto; min-height: 0`; schmaler Player: `flex: 1 1 0`; der Player ist fest hoch, `--dialog-height`); Raster (eine Zelle: alle Schritte liegen übereinander in `grid-area: 1 / 1`; nur `.on` wird gezeigt, die anderen `display: none`)
     section.on  (der jetzige Schritt)   Spalte (so hoch wie die Zelle, darum wirkt „unten angeschlagen“ am Merkkasten); alle `section` stehen in derselben Zelle (`grid-area: 1 / 1`, `.expl-steps` ist ein Raster; im Lösungsweg am Handy eine Spalte, Schema `expl-steps-display: flex`); nur der jetzige Schritt wird gezeigt, die übrigen haben `expl-steps-section-display: none` (Schema: none, `.on` flex). Die Höhe springt trotzdem nicht, weil der Player fest hoch ist; scrollen muss nur ein Schritt, der selbst zu lang ist
       p  (Text)
-      ol.steps.steps--cards   Spalte
+      ol.steps.steps--cards   Spalte  (im Text `<ol>`: Kärtchen mit Reihenfolge, z. B. eine Rechnung; im Text `<ul>`: Kärtchen ohne Reihenfolge, z. B. Fachbegriffe in Chemie, dann `ul.steps.steps--cards`)
         li  (je Kärtchen)            Zeile
-          span.steps__num          1, 2, 3 … · Zeile, mittig
+          span.steps__num          1, 2, 3 … · Zeile, mittig; bei `ul`: `span.steps__num.steps__num--dot`, leer, kleiner Kreis mit dem Rahmen von `.steps__num`, oben auf Höhe der ersten Zeile
           span.steps__text        füllt den Rest
       p.hint                         Merkkasten, unten angeschlagen · Zeile
         span.steps__num            „!“ · Zeile, mittig
@@ -52,6 +52,8 @@ Die Spalten heißen wie im Player „breit“ und „schmal“ (eigene Grenzen d
 | `.steps__num` | `--num-fill` | background | transparent | wie breit |
 | `.steps__num` | `--num-font` | font-size (Gewicht 700, `line-height: 1`) | `--fs-sm` | wie breit |
 | `.steps__num` | `--num-color` | color | `--text` | wie breit |
+| `.steps__num--dot` | `--num-size` | width und height, leerer Kreis | 10px | wie breit |
+| `.steps__num--dot` | `--num-offset` | margin-top (Kreis mittig zur ersten Zeile) | calc((`--fs-md` × `--lh-relaxed` − 10px) / 2) | wie breit |
 | `.expl-card__title` | `--step-title` | font-size | `--fs-xl` | wie breit |
 | `.expl-card__title` | `--step-title-weight` | font-weight | `--weight-bold` | wie breit |
 | `.expl-narrator` | `--narrator` | width und height des Rahmens und der Figur darin (`.expl-narrator .mascot-narrator`, immer gleich groß) | 64px | wie breit |

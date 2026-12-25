@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M4 3v17h17"/>
-  <path d="M5 18L20 6"/>
-  <path d="M11 13.2h5v-4"/>
-</svg>
+<svg overflow="visible" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><!-- Lineare Funktionen: Kritzel-Stil. Linien currentColor, Marker .icon-marker (Fläche, Keilspitze), Aussparung .icon-cutout (Farben aus der CSS) --><defs><filter id="kritzel"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="2"/><feDisplacementMap in="SourceGraphic" scale="1.1"/></filter><filter id="marker" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="1.4 .35" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="1.3"/></filter></defs><path d="M1.53 12.10 Q12.50 14.14 23.58 15.48 L23.01 9.51 Q11.96 7.05 0.82 5.07 Z" class="icon-marker" stroke="none" filter="url(#marker)"/><g filter="url(#kritzel)"><path d="M3 3h18v18H3z" stroke-width="1"/><path d="M7.5 3v18M12 3v18M16.5 3v18M3 7.5h18M3 12h18M3 16.5h18" stroke-width=".5" opacity=".6"/><path d="M3 19.5L21 6"/></g></svg>

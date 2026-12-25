@@ -261,7 +261,7 @@
       "title": "i18n:german.basics.module.title",
       "pageTitle": "i18n:german.basics.module.page-title",
       "text": "i18n:german.basics.module.text",
-      "icon": "assets/icons/german.svg",
+      "icon": "assets/icons/german-basics.svg",
       "draft": false,
       "types": [
         {
@@ -289,7 +289,7 @@
       "topic": "basics",
       "title": "i18n:english.basics.module.title",
       "text": "i18n:english.basics.module.text",
-      "icon": "assets/icons/english.svg",
+      "icon": "assets/icons/english-basics.svg",
       "draft": true,
       "types": [
         {
@@ -315,7 +315,7 @@
       "title": "i18n:physics.basics.module.title",
       "pageTitle": "i18n:physics.basics.module.page-title",
       "text": "i18n:physics.basics.module.text",
-      "icon": "assets/icons/physics.svg",
+      "icon": "assets/icons/physics-basics.svg",
       "types": [
         {
           "type": "rule-cards"

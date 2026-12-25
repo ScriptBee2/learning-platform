@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 186" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
+  <circle cx="70" cy="80" r="44" fill="#fffdf5" stroke="#22d3ee" stroke-width="9" stroke-opacity="0.25"/>
+  <circle cx="70" cy="80" r="44" fill="none" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="70" cy="80" r="15" fill="#f87171"/>
+  <circle cx="65.2" cy="76.8" r="1.9" fill="#1e293b"/>
+  <circle cx="74.8" cy="76.8" r="1.9" fill="#1e293b"/>
+  <path d="M64.6 83.2 Q70.0 89.6 75.4 83.2" fill="none" stroke="#1e293b" stroke-width="1.9" stroke-linecap="round"/>
+  <circle cx="220" cy="80" r="56" fill="#fffdf5" stroke="#22d3ee" stroke-width="9" stroke-opacity="0.25"/>
+  <circle cx="220" cy="80" r="56" fill="none" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="220" cy="80" r="17" fill="#60a5fa"/>
+  <circle cx="214.5" cy="76.4" r="2.2" fill="#1e293b"/>
+  <circle cx="225.5" cy="76.4" r="2.2" fill="#1e293b"/>
+  <path d="M213.9 83.6 Q220.0 90.9 226.1 83.6" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="198.6" cy="28.3" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <circle cx="241.4" cy="28.3" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <circle cx="271.7" cy="58.6" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <circle cx="271.7" cy="101.4" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <circle cx="241.4" cy="131.7" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <circle cx="198.6" cy="131.7" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <circle cx="168.3" cy="101.4" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <circle cx="168.3" cy="58.6" r="6" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+  <text x="69.8" y="175.5" fill="#1e293b" font-size="20" font-weight="700" data-i18n="chemistry.image.card-ionic.1"></text>
+  <text x="219.8" y="175.5" fill="#1e293b" font-size="20" font-weight="700" data-i18n="chemistry.image.card-ionic.2"></text>
+</svg>

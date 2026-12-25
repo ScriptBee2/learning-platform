@@ -3,131 +3,37 @@
     {
       "front": "i18n:chemistry.bond-types.flashcard.octet-rule.title",
       "section": "basics",
-      "keyFact": "i18n:chemistry.bond-types.flashcard.octet-rule.key-fact",
-      "points": [
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.octet-rule.point-1.term",
-          "text": "i18n:chemistry.bond-types.flashcard.octet-rule.point-1.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.octet-rule.point-2.term",
-          "text": "i18n:chemistry.bond-types.flashcard.octet-rule.point-2.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.octet-rule.point-3.term",
-          "text": "i18n:chemistry.bond-types.flashcard.octet-rule.point-3.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.octet-rule.point-4.term",
-          "text": "i18n:chemistry.bond-types.flashcard.octet-rule.point-4.text"
-        }
-      ],
+      "picture": "assets/images/chemistry/card-octet.svg",
+      "words": "i18n:chemistry.bond-types.flashcard.octet-rule.words",
       "explainBtn": "octet-rule"
     },
     {
       "front": "i18n:chemistry.bond-types.flashcard.ionic-bond.title",
       "section": "ion",
-      "keyFact": "i18n:chemistry.bond-types.flashcard.ionic-bond.key-fact",
-      "points": [
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-1.term",
-          "text": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-1.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-2.term",
-          "text": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-2.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-3.term",
-          "text": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-3.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-4.term",
-          "text": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-4.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-5.term",
-          "text": "i18n:chemistry.bond-types.flashcard.ionic-bond.point-5.text"
-        }
-      ]
+      "picture": "assets/images/chemistry/card-ionic.svg",
+      "words": "i18n:chemistry.bond-types.flashcard.ionic-bond.words",
+      "explainSoon": true
     },
     {
       "front": "i18n:chemistry.bond-types.flashcard.covalent-bond.title",
       "section": "atom",
-      "keyFact": "i18n:chemistry.bond-types.flashcard.covalent-bond.key-fact",
-      "points": [
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-1.term",
-          "text": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-1.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-2.term",
-          "text": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-2.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-3.term",
-          "text": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-3.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-4.term",
-          "text": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-4.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-5.term",
-          "text": "i18n:chemistry.bond-types.flashcard.covalent-bond.point-5.text"
-        }
-      ],
+      "picture": "assets/images/chemistry/card-covalent.svg",
+      "words": "i18n:chemistry.bond-types.flashcard.covalent-bond.words",
       "explainBtn": "octet-rule"
     },
     {
       "front": "i18n:chemistry.bond-types.flashcard.metallic-bond.title",
       "section": "metal",
-      "keyFact": "i18n:chemistry.bond-types.flashcard.metallic-bond.key-fact",
-      "points": [
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.metallic-bond.point-1.term",
-          "text": "i18n:chemistry.bond-types.flashcard.metallic-bond.point-1.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.metallic-bond.point-2.term",
-          "text": "i18n:chemistry.bond-types.flashcard.metallic-bond.point-2.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.metallic-bond.point-3.term",
-          "text": "i18n:chemistry.bond-types.flashcard.metallic-bond.point-3.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.metallic-bond.point-4.term",
-          "text": "i18n:chemistry.bond-types.flashcard.metallic-bond.point-4.text"
-        }
-      ]
+      "picture": "assets/images/chemistry/card-metallic.svg",
+      "words": "i18n:chemistry.bond-types.flashcard.metallic-bond.words",
+      "explainSoon": true
     },
     {
       "front": "i18n:chemistry.bond-types.flashcard.which-bond.title",
       "section": "which",
-      "keyFact": "i18n:chemistry.bond-types.flashcard.which-bond.key-fact",
-      "points": [
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.which-bond.point-1.term",
-          "text": "i18n:chemistry.bond-types.flashcard.which-bond.point-1.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.which-bond.point-2.term",
-          "text": "i18n:chemistry.bond-types.flashcard.which-bond.point-2.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.which-bond.point-3.term",
-          "text": "i18n:chemistry.bond-types.flashcard.which-bond.point-3.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.which-bond.point-4.term",
-          "text": "i18n:chemistry.bond-types.flashcard.which-bond.point-4.text"
-        },
-        {
-          "term": "i18n:chemistry.bond-types.flashcard.which-bond.point-5.term",
-          "text": "i18n:chemistry.bond-types.flashcard.which-bond.point-5.text"
-        }
-      ]
+      "picture": "assets/images/chemistry/card-bond-choice.svg",
+      "words": "i18n:chemistry.bond-types.flashcard.which-bond.words",
+      "explainSoon": true
     }
   ]
 }

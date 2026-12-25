@@ -130,6 +130,33 @@ div.bigcard__body                        Spalte
 
 Alle Fächer gleich, keine Größen-Klasse. Am Handy füllt die Karte den ganzen Schirm (Overlay-Rand 0).
 
+### Lernkarte mit Bild
+
+Heute die Lernkarten der Chemie. Hat eine Karte in den Daten `words` (dazu `picture`), zeigt sie statt der Rückseite oben nur: **Bild → ein Satz → Knopf**. Keine Stichpunkte, kein grauer Kasten: Die Einzelheiten stehen in der Schritt-für-Schritt-Erklärung. Satz und Abstände wie auf der Rückseite der Lochkarte (Strich nur so hoch wie der Text).
+```
+div.bigcard__body.card-front             Spalte
+  div.card-front__image                  mittig; darin `svg` aus `picture`: volle Breite, Höhe nach der viewBox, höchstens die Höhe aus der Tabelle (breite Bilder füllen die Breite, hohe werden begrenzt)
+  p.card-front__words                    der Satz (`words`), Strich links · Abstand nach oben `gap-image`
+  button.sbs-button                      „Schritt für Schritt“ (`explainBtn`) · Abstand `gap-box`; gibt es die Erklärung noch nicht (`explainSoon: true`), steht er gesperrt da (`:disabled`, Deckkraft `--btn-locked`)
+```
+| Klasse | Variable | wirkt auf | PC | Handy |
+|---|---|---|---|---|
+| `.card-front__image svg` | `--card-front-image-max` | max-height (dazu `width: 100%`, `height: auto`) | 190px | wie PC |
+| `.card-front__image svg[data-width="full"]` | `--card-front-image-max` | (breite Bilder mit viel Text, heute „Welche Bindung?“: immer volle Breite) | none | wie PC |
+| `.card-front__words` | `--card-front-words-line` | border-left | 3px solid `--accent` | wie PC |
+| `.card-front__words` | `--card-front-words-size` | font-size | `--fs-lg` | wie PC |
+| `.card-front__words` | `--card-front-words-row` | line-height | `--lh-relaxed` | wie PC |
+| `.card-front .st-red` | `--card-front-st-red` | color | `--draw-red-600` | wie PC |
+| `.card-front .st-blue` | `--card-front-st-blue` | color | `--draw-blue-600` | wie PC |
+| `.card-front .st-green` | `--card-front-st-green` | color | `--draw-green-vivid` | wie PC |
+| `.card-front .st-yellow` | `--card-front-st-yellow` | color | `--draw-yellow-600` | wie PC |
+| `.card-front .st-orange` | `--card-front-st-orange` | color | `--draw-amber-600` | wie PC |
+| `.card-front .st-cyan` | `--card-front-st-cyan` | color | `--draw-cyan-600` | wie PC |
+
+**Farbige Schlagwörter:** Ein Wort im Satz ist so gefärbt wie sein Ding im Bild (`<b class="st-…">`), nur was man im Bild in dieser Farbe sieht, höchstens zwei bis drei Wörter. Die Töne sind heller als auf der Lochkarte, passend zu den freundlichen Bildern.
+
+**Bilder** (`tools/images/chemistry.py`, `flashcards()`, Dateien `card-….svg`): freundlicher als die Lochkarten-Bilder. Außenschalen leuchten cyan wie in der Oktettregel, innere Elektronen grau, die Bindung ein grüner Strich, Atomkerne in der Farbe ihrer Stoffgruppe mit Gesicht wie auf der Bühne. Die Lewis-Schreibweise steht hier im Kartenstil (Symbol im hellen Kreis, gelbe Punkte); in den Erklärungen bleibt sie wie im Schulbuch. Das Schalenmodell zeigt alle Elektronen gelb (es geht um das ganze Modell).
+
 **Rückseite der Lochkarte: Bild → Merksatz → Beispiel. Mehr nicht.**
 ```
 ┌────────────────────────────────────┐

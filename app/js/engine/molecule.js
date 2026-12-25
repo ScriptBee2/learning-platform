@@ -34,14 +34,22 @@ export async function prepareChemistry(t) {
   return { elements, elementNames };
 }
 
-export function chemistryTools({ el, txt, tween, wait, polar, ease, elements, elementNames }) {
+export function chemistryTools({ svg, el, txt, tween, wait, polar, ease, elements, elementNames }) {
   const back = ease.back;
+  // o.valence (octet rule): electrons in their own layer above every line of every atom (moved to the end of the
+  // drawing at each new atom), inner shells grey (class inner), the free place clearly (seat open)
+  const electronLayer = () => {
+    const layer = svg.querySelector(":scope > g.e-layer") || el("g", { class: "e-layer" });
+    svg.appendChild(layer);
+    return layer;
+  };
 
   function makeAtom(x, y, o) {
     // o.k: atom larger or smaller; name and count line keep the normal font size
     const k = o.k || 1, place = (nx, ny) => "translate(" + nx + " " + ny + ")" + (k === 1 ? "" : " scale(" + k + ")");
     const g = el("g", { class: "tone-" + categoryClass(o.tone), transform: place(x, y) });
-    const A = { g, x, y, k, rings: [], es: [], seats: [] };
+    const eg = o.valence ? el("g", { transform: place(x, y) }, electronLayer()) : g;
+    const A = { g, eg, x, y, k, rings: [], es: [], seats: [], valence: !!o.valence };
     o.shells.forEach((s, i) => {
       const r = s.r || SHELL_RADII[i + 1];
       const dim = o.dimInner && i < o.shells.length - 1;
@@ -52,7 +60,10 @@ export function chemistryTools({ el, txt, tween, wait, polar, ease, elements, el
       const angles = s.angles || Array.from({ length: s.n }, (_, k) => -90 + (s.n === 2 ? 180 : 360 / s.n) * k + (s.n === 8 ? 22.5 : 0));
       const es = angles.map(a => {
         const p = polar(r, a);
-        const e = el("circle", { cx: p[0], cy: p[1], r: 0, class: "e", opacity: dim ? 0.3 : 1 }, g);
+        const inner = o.valence && i < o.shells.length - 1;
+        const e = o.valence
+          ? el("circle", { cx: p[0], cy: p[1], r: 0, class: "e" + (inner ? " inner" : "") }, eg)
+          : el("circle", { cx: p[0], cy: p[1], r: 0, class: "e", opacity: dim ? 0.3 : 1 }, g);
         e._a = a;
         e._r = r;
         return e;
@@ -62,7 +73,7 @@ export function chemistryTools({ el, txt, tween, wait, polar, ease, elements, el
     });
     (o.seats || []).forEach(a => {
       const r = A.rings[A.rings.length - 1].r, p = polar(r, a);
-      A.seats.push(el("circle", { cx: p[0], cy: p[1], r: 5.5, class: "seat", opacity: 0 }, g));
+      A.seats.push(el("circle", { cx: p[0], cy: p[1], r: o.valence ? 6.5 : 5.5, class: "seat" + (o.valence ? " open" : ""), opacity: 0 }, eg));
     });
     const core = el("g", { transform: "scale(0)" }, g);
     el("circle", { r: 14, class: "atom-core" }, core);
@@ -85,6 +96,7 @@ export function chemistryTools({ el, txt, tween, wait, polar, ease, elements, el
       A.x = nx;
       A.y = ny;
       g.setAttribute("transform", place(nx, ny));
+      if (eg !== g) eg.setAttribute("transform", place(nx, ny));
     };
     A.setAngle = (e, a) => {
       const p = polar(e._r, a);
@@ -121,8 +133,10 @@ export function chemistryTools({ el, txt, tween, wait, polar, ease, elements, el
     A.rings.forEach(r => { r.el.style.strokeDashoffset = 0; });
     A.es.forEach(es => es.forEach(e => e.setAttribute("r", 5)));
   }
+  // ring i glows; with o.valence its electrons are the valence electrons (yellow), the ones inside grey
   function markOuter(A, i) {
     A.rings.forEach((r, k) => r.el.classList.toggle("outer", k === i));
+    if (A.valence && i >= 0) A.es.forEach((es, k) => es.forEach(e => e.classList.toggle("inner", k < i)));
   }
 
   function miniTable(o = {}) {

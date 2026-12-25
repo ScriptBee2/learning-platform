@@ -50,8 +50,16 @@
   --choice-content-gutter: var(--gap-below);   /* Icon → Titel auf dem Post-it am PC */
 }
 .choice--postit .choice__content { --content-text: center; }
-.choice--postit .choice__icon { --postit-icon: 46px; }
-.choice__icon { --icon-color: var(--accent-text); }
+.choice--postit .choice__icon {
+  --postit-icon: 46px;
+  --icon-marker: var(--accent);
+  --icon-cutout: var(--postit-fill);
+}
+.choice__icon {
+  --icon-color: var(--text);
+  --icon-marker: color-mix(in srgb, var(--accent) 45%, var(--paper));
+  --icon-cutout: var(--paper);
+}
 
 .choice__title {
   --title-family: var(--font-hand);
@@ -379,7 +387,11 @@
     --tilt-factor: 0.5;
   }
   .choices--cards { --choices-width: none; }
-  .choice--card .choice__icon { --card-icon: 34px; }
+  .choice--card .choice__icon {
+    --card-icon: 34px;
+    --icon-marker: var(--accent);
+    --icon-cutout: color-mix(in srgb, var(--accent) 30%, var(--paper));
+  }
   .choice__text { --text-row: 1.35; }
 
   /* subject page: layout switches */

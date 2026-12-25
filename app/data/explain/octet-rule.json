@@ -5,58 +5,52 @@
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-1.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-1.text",
-      "viewBox": "52 39 496 281",
-      "phoneViewBox": "11 22 239 248"
+      "viewBox": "109 40 390 221",
+      "phoneViewBox": "62 67 141 146"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-2.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-2.text",
-      "viewBox": "103 71 395 224",
-      "phoneViewBox": "43 77 174 181"
+      "viewBox": "124 71 352 199",
+      "phoneViewBox": "64 88 132 137"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-3.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-3.text",
-      "viewBox": "54 41 494 280",
-      "phoneViewBox": "0 0 260 270"
+      "viewBox": "71 40 455 258",
+      "phoneViewBox": "45 67 169 176"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-4.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-4.text",
-      "viewBox": "50 41 527 299",
-      "phoneViewBox": "15 19 241 251"
+      "viewBox": "39 40 529 300",
+      "phoneViewBox": "7 12 249 258"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-5.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-5.text",
-      "viewBox": "15 16 570 323",
+      "viewBox": "30 6 541 306",
       "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-6.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-6.text",
-      "viewBox": "42 32 516 293",
+      "viewBox": "68 28 464 263",
       "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.octet-rule.scene-7.heading",
       "text": "i18n:chemistry.explanation.octet-rule.scene-7.text",
-      "viewBox": "54 23 481 273",
+      "viewBox": "2 2 597 338",
       "phoneViewBox": "0 0 260 270"
     }
   ],
   "labels": {
-    "outerShellSeven": "i18n:chemistry.explanation.octet-rule.caption.outer-shell-seven",
-    "outerShellFull": "i18n:chemistry.explanation.octet-rule.caption.outer-shell-full",
-    "outer": "i18n:chemistry.explanation.octet-rule.caption.outer",
-    "outerFull": "i18n:chemistry.explanation.octet-rule.caption.outer-full",
     "attract": "i18n:chemistry.explanation.octet-rule.caption.attract",
-    "satisfied": "i18n:chemistry.explanation.octet-rule.caption.satisfied",
-    "give": "i18n:chemistry.explanation.octet-rule.caption.give",
-    "take": "i18n:chemistry.explanation.octet-rule.caption.take",
-    "share": "i18n:chemistry.explanation.octet-rule.caption.share",
     "sharedPair": "i18n:chemistry.explanation.octet-rule.caption.shared-pair",
-    "eachAtomOwnShared": "i18n:chemistry.explanation.octet-rule.caption.each-atom-own-shared",
-    "eachAtomShared": "i18n:chemistry.explanation.octet-rule.caption.each-atom-shared"
+    "goal": "i18n:chemistry.explanation.octet-rule.caption.goal",
+    "eightMeans": "i18n:chemistry.explanation.octet-rule.caption.eight-means",
+    "ionic": "i18n:chemistry.explanation.octet-rule.caption.ionic",
+    "covalent": "i18n:chemistry.explanation.octet-rule.caption.covalent"
   }
 }

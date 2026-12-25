@@ -104,6 +104,8 @@
 .choice--postit .choice__content { text-align: var(--content-text); }
 
 .choice__icon { color: var(--icon-color); }
+.choice__icon .icon-marker { fill: var(--icon-marker); }
+.choice__icon .icon-cutout { fill: var(--icon-cutout); }
 .choice--postit .choice__icon svg {
   width: var(--postit-icon);
   height: var(--postit-icon);

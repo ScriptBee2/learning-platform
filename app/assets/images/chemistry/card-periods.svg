@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 228" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
+  <rect x="388" y="54" width="44" height="170" rx="8" fill="#e0f2fe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="164.0" y="74.0" fill="#64748b" font-size="14" font-weight="700" data-i18n="chemistry.image.card-periods.1"></text>
+  <text x="205.0" y="74.0" fill="#64748b" font-size="14" font-weight="700" data-i18n="chemistry.image.card-periods.2"></text>
+  <text x="246.0" y="74.0" fill="#64748b" font-size="14" font-weight="700" data-i18n="chemistry.image.card-periods.3"></text>
+  <text x="287.0" y="74.0" fill="#64748b" font-size="14" font-weight="700" data-i18n="chemistry.image.card-periods.4"></text>
+  <text x="328.0" y="74.0" fill="#64748b" font-size="14" font-weight="700" data-i18n="chemistry.image.card-periods.5"></text>
+  <text x="369.0" y="74.0" fill="#64748b" font-size="14" font-weight="700" data-i18n="chemistry.image.card-periods.6"></text>
+  <text x="410.0" y="74.0" fill="#64748b" font-size="14" font-weight="700" data-i18n="chemistry.image.card-periods.7"></text>
+  <text x="451.0" y="74.0" fill="#64748b" font-size="14" font-weight="700" data-i18n="chemistry.image.card-periods.8"></text>
+  <rect x="146" y="84" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="433" y="84" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="146" y="119" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="187" y="119" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="228" y="119" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="269" y="119" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="310" y="119" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="351" y="119" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="392" y="119" width="36" height="30" rx="5" fill="#bae6fd"/>
+  <rect x="433" y="119" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="146" y="154" width="36" height="30" rx="5" fill="#fde68a"/>
+  <rect x="187" y="154" width="36" height="30" rx="5" fill="#fde68a"/>
+  <rect x="228" y="154" width="36" height="30" rx="5" fill="#fde68a"/>
+  <rect x="269" y="154" width="36" height="30" rx="5" fill="#fde68a"/>
+  <rect x="310" y="154" width="36" height="30" rx="5" fill="#fde68a"/>
+  <rect x="351" y="154" width="36" height="30" rx="5" fill="#fde68a"/>
+  <rect x="392" y="154" width="36" height="30" rx="5" fill="#fde68a"/>
+  <rect x="433" y="154" width="36" height="30" rx="5" fill="#fde68a"/>
+  <rect x="146" y="189" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="187" y="189" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="228" y="189" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="269" y="189" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="310" y="189" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="351" y="189" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="392" y="189" width="36" height="30" rx="5" fill="#bae6fd"/>
+  <rect x="433" y="189" width="36" height="30" rx="5" fill="#e5e7eb"/>
+  <rect x="142" y="150" width="331" height="38" rx="8" fill="none" stroke="#d97706" stroke-width="2.5"/>
+  <rect x="146" y="154" width="36" height="30" rx="5" fill="#d97706"/>
+  <text x="163.9" y="174.0" fill="#ffffff" font-size="15" font-weight="700" data-i18n="chemistry.image.card-periods.9"></text>
+  <rect x="392" y="154" width="36" height="30" rx="5" fill="#2563eb"/>
+  <text x="410.4" y="174.0" fill="#ffffff" font-size="15" font-weight="700" data-i18n="chemistry.image.card-periods.10"></text>
+  <text x="132.0" y="166.0" fill="#d97706" font-size="17" font-weight="700" text-anchor="end" data-i18n="chemistry.image.word.card-period"></text>
+  <text x="132.0" y="185.0" fill="#d97706" font-size="15" text-anchor="end" data-i18n="chemistry.image.word.card-shells"></text>
+  <text x="476.0" y="20.0" fill="#2563eb" font-size="17" font-weight="700" text-anchor="end" data-i18n="chemistry.image.word.card-group"></text>
+  <text x="476.0" y="40.0" fill="#2563eb" font-size="15" text-anchor="end" data-i18n="chemistry.image.word.card-outer"></text>
+</svg>

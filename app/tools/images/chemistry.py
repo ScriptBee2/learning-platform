@@ -353,5 +353,146 @@ def which_bond():
     svg("en-difference.svg", 490, 150, b)
 
 
+# ---------- Fronts of the flash cards (design/cards.md, „Lernkarte im Dialog“: Vorderseite mit Bild) ----------
+# Friendlier than the punch cards: outer shells glow cyan as in the octet rule, inner electrons grey, the bond green,
+# nuclei in the colour of their group with a face as on the stage. Colours: tokens of app/css/theme.css.
+GLOW = "#22d3ee"; INNER = "#d6d1c8"; INNER_S = "#a8a29e"; BOND = "#03bc03"; PAPER = "#fffdf5"
+ALKALI = "#f87171"; HALOGEN = "#60a5fa"; HALOGEN_T = "#1d4ed8"
+PERIOD = "#d97706"; PERIOD_L = "#fde68a"; GROUP = "#2563eb"; GROUP_M = "#bae6fd"; GROUP_L = "#e0f2fe"; CELL = "#e5e7eb"
+BOND_BLUE, BOND_BLUE_T = "#60a5fa", "#1d4ed8"; BOND_CYAN, BOND_CYAN_T = "#22d3ee", "#155e75"
+BOND_YELLOW, BOND_YELLOW_T = "#fbbf24", "#854d0e"; AMBER, AMBER_T = "#f59e0b", "#92400e"; SOFT = "#475569"
+
+
+def wc(k):
+    """Word of the flash card images (key chemistry.image.word.card-<k>)"""
+    return D.word("chemistry.image.word.card-" + k)
+
+
+def mix(color, a, base=(253, 250, 244)):
+    """color over the page surface with share a (as color-mix in the CSS)"""
+    c = [int(color[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#%02x%02x%02x" % tuple(round(x * a + y * (1 - a)) for x, y in zip(c, base))
+
+
+def face(cx, cy, r, fill):
+    """nucleus with a smiling face, as makeAtom on the stage"""
+    k = r / 14
+    return (f'  <circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}"/>\n'
+            f'  <circle cx="{cx - 4.5 * k:.1f}" cy="{cy - 3 * k:.1f}" r="{1.8 * k:.1f}" fill="{TEXT}"/>\n'
+            f'  <circle cx="{cx + 4.5 * k:.1f}" cy="{cy - 3 * k:.1f}" r="{1.8 * k:.1f}" fill="{TEXT}"/>\n'
+            f'  <path d="M{cx - 5 * k:.1f} {cy + 3 * k:.1f} Q{cx:.1f} {cy + 9 * k:.1f} {cx + 5 * k:.1f} {cy + 3 * k:.1f}" fill="none" '
+            f'stroke="{TEXT}" stroke-width="{1.8 * k:.1f}" stroke-linecap="round"/>\n')
+
+
+def glow_ring(cx, cy, r, width=3):
+    """outer shell: cyan with a soft glow (a wide light ring below)"""
+    return (f'  <circle cx="{cx}" cy="{cy}" r="{r}" fill="{PAPER}" stroke="{GLOW}" stroke-width="{width + 6}" stroke-opacity="0.25"/>\n'
+            f'  <circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{GLOW}" stroke-width="{width}"/>\n')
+
+
+def ring_electrons(cx, cy, r, angles, er, inner=False):
+    s = ""
+    for a in angles:
+        x, y = cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a))
+        fill, stroke = (INNER, INNER_S) if inner else (E_FILL, E_STROKE)
+        s += f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{er}" fill="{fill}" stroke="{stroke}" stroke-width="1.5"/>\n'
+    return s
+
+
+def flashcards():
+    # Period & main group: part of the table, period 3 (orange, Na) and main group VII (blue, Cl), labels outside
+    cw, ch, g, x0, y0 = 36, 30, 5, 146, 84
+    b = ""
+    gx = x0 + 6 * (cw + g)
+    b += f'  <rect x="{gx - 4}" y="{y0 - 30}" width="{cw + 8}" height="{4 * (ch + g) + 30}" rx="8" fill="{GROUP_L}" stroke="{GROUP}" stroke-width="2.5"/>\n'
+    for i, numeral in enumerate(("I", "II", "III", "IV", "V", "VI", "VII", "VIII")):
+        b += text(x0 + i * (cw + g) + cw / 2, y0 - 10, numeral, MUTED, 14, 700)
+    for r_ in range(4):
+        for i in range(8):
+            if r_ == 0 and 0 < i < 7:
+                continue
+            fill = PERIOD_L if r_ == 2 else GROUP_M if i == 6 else CELL
+            b += f'  <rect x="{x0 + i * (cw + g)}" y="{y0 + r_ * (ch + g)}" width="{cw}" height="{ch}" rx="5" fill="{fill}"/>\n'
+    ry = y0 + 2 * (ch + g)
+    b += f'  <rect x="{x0 - 4}" y="{ry - 4}" width="{8 * (cw + g) - g + 8}" height="{ch + 8}" rx="8" fill="none" stroke="{PERIOD}" stroke-width="2.5"/>\n'
+    b += f'  <rect x="{x0}" y="{ry}" width="{cw}" height="{ch}" rx="5" fill="{PERIOD}"/>\n' + symbol(x0 + cw / 2, ry + ch / 2, "Na", "#ffffff", 15)
+    b += f'  <rect x="{gx}" y="{ry}" width="{cw}" height="{ch}" rx="5" fill="{GROUP}"/>\n' + symbol(gx + cw / 2, ry + ch / 2, "Cl", "#ffffff", 15)
+    b += text(x0 - 14, ry + 12, wc("period"), PERIOD, 17, 700, "end") + text(x0 - 14, ry + 31, wc("shells"), PERIOD, 15, None, "end")
+    b += text(476, 20, wc("group"), GROUP, 17, 700, "end") + text(476, 40, wc("outer"), GROUP, 15, None, "end")
+    svg("card-periods.svg", 480, 228, b)
+
+    # Lewis notation in the friendly look of the card (the explanation draws it as in the school book):
+    # symbol in a light circle of its group colour, pairs yellow, the bond a green bar
+    b = ""
+    for cx, sides in ((70, (-90, 90, 180)), (250, (-90, 90, 0))):
+        b += f'  <circle cx="{cx}" cy="70" r="30" fill="{mix(HALOGEN, 0.25)}" stroke="{HALOGEN}" stroke-width="2"/>\n'
+        b += symbol(cx, 70, "Cl", HALOGEN_T, 26)
+        for a in sides:
+            for off in (-9, 9):
+                ra = math.radians(a)
+                x = cx + 44 * math.cos(ra) - off * math.sin(ra); y = 70 + 44 * math.sin(ra) + off * math.cos(ra)
+                b += f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="5.5" fill="{E_FILL}" stroke="{E_STROKE}" stroke-width="1.5"/>\n'
+    b += f'  <rect x="114" y="65" width="92" height="10" rx="5" fill="{BOND}"/>\n'
+    b += text(160, 150, wc("chlorine"), SOFT, 16)
+    svg("card-lewis.svg", 320, 160, b)
+
+    # Octet rule: neon with a full outer shell, as in the explanation
+    b = glow_ring(120, 92, 70) + f'  <circle cx="120" cy="92" r="40" fill="none" stroke="{RING}" stroke-width="3"/>\n'
+    b += face(120, 92, 24, PURPLE)
+    b += ring_electrons(120, 92, 40, (-90, 90), 8, inner=True)
+    b += ring_electrons(120, 92, 70, [-67.5 + 45 * k for k in range(8)], 8.5)
+    b += text(120, 204, wc("neon"), TEXT, 22, 700)
+    svg("card-octet.svg", 240, 214, b)
+
+    # Ionic bond: the end of the bond film (Na⁺ and Cl⁻), outer shells glowing
+    b = glow_ring(70, 80, 44) + face(70, 80, 15, ALKALI)
+    b += glow_ring(220, 80, 56) + face(220, 80, 17, HALOGEN)
+    b += ring_electrons(220, 80, 56, [-112.5, -67.5, -22.5, 22.5, 67.5, 112.5, 157.5, 202.5], 6)
+    b += symbol(70, 168, "Na⁺", TEXT, 20) + symbol(220, 168, "Cl⁻", TEXT, 20)
+    svg("card-ionic.svg", 290, 186, b)
+
+    # Covalent bond: Cl–Cl, the shared pair as a green bar
+    b = f'  <line x1="140" y1="80" x2="200" y2="80" stroke="{BOND}" stroke-width="7" stroke-linecap="round"/>\n'
+    for cx, angles in ((84, (-60, -120, 165, 195, 120, 60)), (256, (-120, -60, 15, -15, 60, 120))):
+        b += glow_ring(cx, 80, 56) + face(cx, 80, 17, HALOGEN)
+        b += ring_electrons(cx, 80, 56, angles, 6)
+        b += symbol(cx, 168, "Cl", TEXT, 20)
+    svg("card-covalent.svg", 340, 186, b)
+
+    # Metallic bond: six Na⁺ in the electron gas, the electrons between them
+    b = f'  <rect x="8" y="8" width="264" height="194" rx="26" fill="#fdf2cc" stroke="#fcd34d" stroke-width="2" stroke-dasharray="6 5"/>\n'
+    for row, y in enumerate((52, 140)):
+        for col, x in enumerate((52, 140, 228)):
+            b += glow_ring(x, y, 30, 2.5) + face(x, y, 11, ALKALI) + symbol(x, y + 44, "Na⁺", TEXT, 13)
+    for x, y in ((96, 34), (184, 76), (96, 118), (184, 162), (22, 96), (258, 108)):
+        b += f'  <circle cx="{x}" cy="{y}" r="5" fill="{E_FILL}" stroke="{E_STROKE}" stroke-width="1.5"/>\n'
+    svg("card-metallic.svg", 280, 210, b)
+
+    # Which bond? elements → bond, a tag with the ΔEN, below the three ranges of the ΔEN (narrow, so the text stays
+    # readable on the phone too)
+    R = 426
+    b = text(0, 15, wc("metals"), AMBER_T, 15, 700, "start") + text(0, 33, wc("metals-do"), SOFT, 13, None, "start")
+    b += text(R, 15, wc("nonmetals"), BOND_CYAN_T, 15, 700, "end") + text(R, 33, wc("nonmetals-do"), SOFT, 13, None, "end")
+    def chip(x, y, metal):
+        c, ct, lbl = (AMBER, AMBER_T, "M") if metal else (BOND_CYAN, BOND_CYAN_T, "NM")
+        return f'  <rect x="{x}" y="{y}" width="38" height="38" rx="10" fill="{mix(c, 0.25)}" stroke="{c}" stroke-width="1.5"/>\n' + symbol(x + 19, y + 19, lbl, ct, 14)
+    rows = [(True, False, BOND_BLUE, BOND_BLUE_T, "ionic"), (False, False, BOND_CYAN, BOND_CYAN_T, "covalent"),
+            (True, True, BOND_YELLOW, BOND_YELLOW_T, "metallic")]
+    for i, (m1, m2, c, ct, key) in enumerate(rows):
+        y = 52 + i * 62
+        b += chip(0, y + 4, m1) + symbol(46, y + 23, "+", MUTED, 15) + chip(54, y + 4, m2)
+        b += (f'  <path d="M98 {y + 23} H116" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round"/>\n'
+              f'  <path d="M112 {y + 17} l7 6 l-7 6" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>\n')
+        b += f'  <rect x="126" y="{y}" width="{R - 126}" height="48" rx="12" fill="{mix(c, 0.16)}" stroke="{c}" stroke-width="1.8"/>\n'
+        b += text(138, y + 20, wc(key), ct, 17, 700, "start") + text(138, y + 39, wc(key + "-how"), SOFT, 13, None, "start")
+        b += f'  <rect x="{R - 104}" y="{y + 6}" width="96" height="20" rx="10" fill="{mix(c, 0.45)}"/>\n' + text(R - 56, y + 20.5, wc(key + "-tag"), ct, 12.5, 700)
+    y = 52 + 3 * 62 + 2
+    b += f'  <path d="M0 {y} H{R}" stroke="#e7dccb" stroke-width="1.5"/>\n'
+    b += text(0, y + 22, wc("check"), TEXT, 13, 700, "start")
+    for x, key, ct, wt in ((140, "range-1", BOND_CYAN_T, None), (265, "range-2", BOND_CYAN_T, 700), (375, "range-3", BOND_BLUE_T, 700)):
+        b += text(x, y + 22, wc(key), ct, 13, wt)
+    D.svg("card-bond-choice.svg", R + 12, y + 34, attr='data-width="full"', body= f'  <g transform="translate(6 3)">\n{b}  </g>\n')
+
+
 if __name__ == "__main__":
-    D.run("chemistry", (basics, ionic, covalent, metallic, which_bond))
+    D.run("chemistry", (basics, ionic, covalent, metallic, which_bond, flashcards))

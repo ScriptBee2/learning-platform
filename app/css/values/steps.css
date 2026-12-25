@@ -29,6 +29,10 @@
   --num-font: var(--fs-sm);
   --num-color: var(--text);
 }
+.steps__num--dot {
+  --num-size: 10px;
+  --num-offset: calc((var(--fs-md) * var(--lh-relaxed) - 10px) / 2);
+}
 .expl-card__title {
   --step-title: var(--fs-xl);
   --step-title-weight: var(--weight-bold);

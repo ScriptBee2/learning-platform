@@ -68,7 +68,11 @@ body.page.page--hub.page--start          Spalte, mittig (Handy: Spalte, oben, Te
 | `.choice__strip` | `--strip-fill` | background | Akzent 42 % auf `--paper` | wie PC |
 | `.choice--postit .choice__content` | `--content-text` | text-align | center | left |
 | `.choice--postit .choice__icon` | `--postit-icon` | width und height des SVG | 46px | 36px |
-| `.choice__icon` | `--icon-color` | color | `--accent-text` | wie PC |
+| `.choice--postit .choice__icon` | `--icon-marker` | fill von `.icon-marker` (Marker auf dem Zettel) | `--accent` | wie PC |
+| `.choice--postit .choice__icon` | `--icon-cutout` | fill von `.icon-cutout` | `--postit-fill` | wie PC |
+| `.choice__icon` | `--icon-color` | color (Linien) | `--text` | wie PC |
+| `.choice__icon` | `--icon-marker` | fill von `.icon-marker` (Marker auf der Karteikarte) | Akzent 45 % auf `--paper` | wie PC |
+| `.choice__icon` | `--icon-cutout` | fill von `.icon-cutout` (Flächen, die den Grund zeigen) | `--paper` | wie PC |
 | `.choice__title` | `--title-family` | font-family (Gewicht 700) | `--font-hand` | wie PC |
 | `.choice__title` | `--title-color` | color | `--ink` | wie PC |
 | `.choice__title` | `--title-row` | line-height | 1.15 | wie PC |
@@ -85,6 +89,8 @@ body.page.page--hub.page--start          Spalte, mittig (Handy: Spalte, oben, Te
 | `.stack__sheet:nth-child(2)` | `--stack-position-hover` | transform bei `.stack:is(:hover, :focus-within)` | translate(15px, 2px) rotate(4.5deg) | – |
 
 Logo `assets/logo/nubnub.svg`.
+
+**Icons** (`assets/icons/*.svg`, Fach und Thema, eingesetzt als Inline-SVG) sind im Kritzel-Stil: Viewbox 24 × 24 (`overflow="visible"`, der Marker ragt seitlich über das Icon hinaus), Linien in `currentColor` (1.6, rund), darunter ein Marker-Strich `path.icon-marker` (Fläche wie ein Textmarker mit Keilspitze: schräg abgeschnittene Enden, Filter `#marker` für unruhige Kanten), die Linien in einer Gruppe mit Filter `#kritzel` (feTurbulence + feDisplacementMap, leicht zittrig). Schrift im Icon: `Kalam` 700. Farben kommen aus der CSS (`--icon-color`, `--icon-marker`, `--icon-cutout`), nie fest im SVG.
 
 ## Fehleranzeige (Ladefehler, `css/pages.css`)
 
@@ -254,6 +260,8 @@ Titel, Text und Badge tragen den Rand Karte zur Kartenkante (als `margin`); Band
 | `.choice__band` | `--band-fill` | background | Akzent 30 % auf `--paper` | wie PC |
 | `.choice__line` | `--line-fill` | background | `--paper-red` | wie PC |
 | `.choice--card .choice__icon` | `--card-icon` | width und height des SVG | 46px | 34px |
+| `.choice--card .choice__icon` | `--icon-marker` | fill von `.icon-marker` (Handy: Icon liegt auf dem Band) | – | `--accent` |
+| `.choice--card .choice__icon` | `--icon-cutout` | fill von `.icon-cutout` | – | Akzent 30 % auf `--paper` (Farbe des Bands) |
 | `.choice--card .choice__title` | `--card-title` | font-size | `--fs-2xl` | wie PC |
 | `.choice__text` | `--text-color` | color | `--text-muted` | wie PC |
 | `.choice__text` | `--text-size` | font-size | `--fs-sm` | wie PC |
