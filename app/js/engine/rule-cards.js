@@ -246,7 +246,14 @@ export const MAIN = {
   frame: "scroll",
 };
 
+// hole and corner are drawn once per page; every card refers to them with <use>
+function addSprite() {
+  if (document.querySelector(".rule-card-sprite")) return;
+  document.body.append(cloneTemplate("rule-card-sprite"));
+}
+
 export function mount(slot, raw, ctx) {
+  addSprite();
   const sections = adapt(raw, ctx.t);
   const built = sections.map(section => chapter(section, ctx));
   slot.append(...built);

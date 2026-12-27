@@ -76,7 +76,7 @@ body.page.page--scroll.page--topic.page--with-sidebar   Spalte
 ```
   ● Rechenregeln
   ┌─┬──────────────────┐◣ ┌─┬──────────────────┐◣ ┌─┬──────────────────┐◣
-  │○│ PUNKT VOR STRICH │  │○│ KLAMMERN ZUERST  │  │○│ VORZEICHEN       │    ← Lochstreifen | Inhalt, Eselsohr oben rechts
+  │○│ PUNKT VOR STRICH │  │○│ KLAMMERN ZUERST  │  │○│ VORZEICHEN       │    ← Lochstreifen | Inhalt, eingerollte Ecke oben rechts
   │○│ a + b·c = …      │  │○│ (a+b)·c ≠ …      │  │○│ (−a)·(−b) = a·b  │
   │○│                  │  │○│                  │  │○│                  │
   └─┴──────────────────┘  └─┴──────────────────┘  └─┴──────────────────┘
@@ -110,14 +110,17 @@ section.rule-section.accent-<x>  (je Kapitel)      Spalte
       span.rule-section__count                    nur Handy: „4 Karten“
       svg.rule-section__arrow                      nur Handy
   div.rule-grid                                    Raster (Spalten aus der Tabelle) · Handy: fällt weg, wenn zu (.is-closed)
-    button.rule-card  (je Karte)                   Spalte; Umriss und Höhe (Tabelle)
-      span.rule-card__sheet                        Raster (Spalten 22px 1fr), füllt den Rest; Ecke abgeschnitten (Tabelle)
-        span.rule-card__strip                   Spalte, gleich verteilt (`space-evenly`; die Mitten liegen dadurch etwa bei 25 / 50 / 75 % der Höhe), mittig
-          span.rule-card__hole  (3×)
-        span.rule-card__content                     Spalte; trägt den Rand Karte
+    button.rule-card  (je Karte)                   Zeile; Höhe (Tabelle)
+      span.rule-card__sheet                        Raster (Spalten 22px 1fr), füllt den Rest; Umriss und Schatten um das Papier
+        svg.rule-card__paper                       liegt unter dem Inhalt, ganze Fläche: Papier, Lochstreifen und drei Löcher; oben rechts ausgeschnitten (Maske, „Lochkarte als SVG“)
+          rect.rule-card__strip                    Streifen, 22 px breit, volle Höhe
+          rect.rule-card__strip-shade              1 px dunkle Kante rechts am Streifen
+          rect.rule-card__strip-light              1 px helle Kante daneben
+          svg > use(#punch-hole)  (3×)             Mitte 11 px von links, bei 28 / 50 / 72 % der Höhe
+        span.rule-card__content                    Spalte 2; trägt den Rand Karte
           span.eyebrow.rule-card__label
           span.rule-card__formula                  füllt den Rest (die Fläche unter der Eyebrow bis unten), Zeile: die Formel steht darin senkrecht mittig
-      span.rule-card__corner                         liegt über (oben rechts): die umgeknickte Hälfte, ein Dreieck
+      svg.rule-card__corner > use(#punch-corner)   liegt über (oben rechts): die eingerollte Ecke mit ihren Schatten
 ```
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
@@ -142,7 +145,7 @@ section.rule-section.accent-<x>  (je Kapitel)      Spalte
 | `.rule-grid` | `--grid-columns` | grid-template-columns | repeat(auto-fill, 260px) | 1fr |
 | `.rule-card` | `--punch-card-height` | min-height | 108px | `--control-height` |
 | `.rule-card` | `--punch-card-button` | background und border des Knopfs (Fläche und Rand trägt `.rule-card__sheet`; `text-align: left` steht fest in der Regel) | none | wie PC |
-| `.rule-card` | `--punch-card-border` | Farbe des Umrisses (`filter: drop-shadow` 1px in vier Richtungen, folgt der Ecke) | `--rule-card-edge` | wie PC |
+| `.rule-card` | `--punch-card-border` | Farbe des Umrisses von `.rule-card__sheet` (`filter: drop-shadow` 1px in vier Richtungen, folgt dem Ausschnitt) der Kante der Rolle und des Rings in jedem Loch (je 1 px) | `--rule-card-edge` | wie PC |
 | `.rule-card:hover` | `--punch-card-border` | (am Handy zurückgestellt; Hover gibt es dort nicht) | color-mix(in srgb, var(--accent) 50%, var(--accent-text)) | `--rule-card-edge` |
 | `.rule-card:focus-visible` | `--punch-card-border` | | color-mix(in srgb, var(--accent) 50%, var(--accent-text)) | wie PC |
 
@@ -151,21 +154,27 @@ Der Fokus der Lochkarte ist dieser farbige Rand: `.rule-card:focus-visible` hat 
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
 | `.rule-card` | `--punch-card-lift` | transform bei :hover | translateY(-3px) | – |
-| `.rule-card` | `--punch-card-shadow` | letzter Eintrag der `filter`-Liste nach den vier Umriss-Schatten | drop-shadow(0 0 0 transparent) | wie PC |
-| `.rule-card:hover` | `--punch-card-shadow` | | drop-shadow(var(--shadow-md)) (`0 8px 20px` schwarz 18 %) | – |
-| `.rule-card__sheet` | `--punch-card-fill` | background | `--surface` | wie PC |
-| `.rule-card__sheet` | `--punch-card-radius` | border-radius | 10px 0 10px 10px | wie PC |
-| `.rule-card__sheet` | `--punch-card-overhang` | overflow (der Streifen folgt der Rundung links) | hidden | wie PC |
-| `.rule-card__sheet` | `--punch-card-corner` | clip-path | polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%) | wie PC |
-| `.rule-card__strip` | `--punch-strip-fill` | background | Akzent 18 % auf `--surface` | wie PC |
-| `.rule-card__hole` | `--hole-size` | width und height, Kreis | 10px | wie PC |
-| `.rule-card__hole` | `--hole-fill` | background | `--bg` | wie PC |
-| `.rule-card__hole` | `--hole-border` | box-shadow (innen) | inset 0 0 0 1px `--rule-card-edge` | wie PC |
-| `.rule-card__corner` | `--corner-size` | width und height (Schnitt 22px plus 1px Umriss je Seite) | 24px | wie PC |
-| `.rule-card__corner` | `--corner-form` | clip-path (untere linke Hälfte und 8 px darüber hinaus nach links und unten, damit der Schatten stehen bleibt; nichts jenseits der Schräge) | polygon(0 0, 100% 100%, 100% calc(100% + 8px), -8px calc(100% + 8px), -8px 0) | wie PC |
-| `.rule-card__corner` | `--corner-fill` | background (Verlauf: Knick dunkler, zur Ecke heller) | linear-gradient(225deg, transparent 50%, var(--rule-card-fold-shade) 50%, color-mix(in srgb, var(--bg) 57%, transparent) 62%) | wie PC |
-| `.rule-card__corner` | `--corner-radius` | border-radius | 0 0 0 4px | wie PC |
-| `.rule-card__corner` | `--corner-shadow` | box-shadow (sehr sanft nach links unten; die Form `--corner-form` lässt ihn stehen) | `--rule-card-fold-shadow` | wie PC |
+| `.rule-card` | `--punch-card-shadow` | letzter Eintrag der `filter`-Liste von `.rule-card__sheet` nach den vier Umriss-Schatten | drop-shadow(0 2px 2px rgba(90, 70, 40, 0.14)) drop-shadow(0 8px 12px rgba(90, 70, 40, 0.13)) | wie PC |
+| `.rule-card:hover` | `--punch-card-shadow` | (am Handy wie in Ruhe) | drop-shadow(0 4px 4px rgba(90, 70, 40, 0.16)) drop-shadow(0 14px 18px rgba(90, 70, 40, 0.16)) | wie in Ruhe |
+| `.rule-card` | `--punch-strip-fill` | fill von Streifen und Rolle (die Rückseite der Karte hat die Farbe des Streifens) | Akzent 18 % auf `--surface` | wie PC |
+| `.rule-card` | `--corner-size` | Seite des Eck-Quadrats (Maske des Papiers) | 70px | wie PC |
+| `.rule-card` | `--corner-overhang` | top und right von `svg.rule-card__corner` (ragt ein Viertel hinaus: Platz für den Schatten) | calc(var(--corner-size) / -4) | wie PC |
+| `.rule-card` | `--corner-box` | width und height von `svg.rule-card__corner` | calc(var(--corner-size) * 1.5) | wie PC |
+| `.rule-card__sheet` | `--punch-card-fill` | background von `.rule-card__paper` (Papier, von oben nach unten dunkler; Verlauf als Fläche) | linear-gradient(180deg, var(--surface), color-mix(in srgb, var(--surface) 45%, var(--bg))) | wie PC |
+| `.rule-card__sheet` | `--punch-card-radius` | border-radius von `.rule-card__paper` | 10px | wie PC |
+| `.rule-card__sheet` | `--punch-card-columns` | grid-template-columns | 22px 1fr | wie PC |
+| `.rule-card__sheet` | `--punch-card-content-column` | grid-column von `.rule-card__content` (das SVG liegt absolut und belegt keine Spalte) | 2 | wie PC |
+| `.rule-card__sheet` | `--punch-card-mask-lower` | mask von `.rule-card__paper`, erster Teil: unterer Teil (die Datei für das Eck-Quadrat steht als dritter Teil fest in der Regel, „Lochkarte als SVG“) | linear-gradient(#000 0 0) left bottom / 100% calc(100% - var(--corner-size) + 1px) no-repeat | wie PC |
+| `.rule-card__sheet` | `--punch-card-mask-upper` | mask, zweiter Teil: oberer linker Teil | linear-gradient(#000 0 0) left top / calc(100% - var(--corner-size) + 1px) var(--corner-size) no-repeat | wie PC |
+| `.rule-card__paper` | `--strip-shade` | fill der dunklen Kante am Streifen | `--black` 9 % | wie PC |
+| `.rule-card__paper` | `--strip-light` | fill der hellen Kante | `--shine` 80 % | wie PC |
+| `.rule-card, .rule-card-sprite` | `--hole-deep` | Loch: Verlauf innen (oben, wo das Licht nicht hinkommt) | color-mix(in srgb, var(--bg) 87%, var(--black)) | wie PC |
+| `.rule-card, .rule-card-sprite` | `--hole-mid` | Loch: Verlauf Mitte | color-mix(in srgb, var(--bg) 96%, var(--black)) | wie PC |
+| `.rule-card, .rule-card-sprite` | `--hole-rim` | Loch: Verlauf außen | `--bg` | wie PC |
+| `.rule-card, .rule-card-sprite` | `--hole-shade` | Loch: Bogen oben (Schatten der Lochkante) | `--black` 25 % | wie PC |
+| `.rule-card, .rule-card-sprite` | `--hole-light` | Loch: Bogen unten (Licht auf der Lochkante) | `--shine` 90 % | wie PC |
+| `.rule-card, .rule-card-sprite` | `--corner-shadow` | Farbe aller Schatten der Ecke (warm wie der Kartenschatten) | rgb(90, 70, 40) | wie PC |
+| `.rule-card, .rule-card-sprite` | `--corner-fold` | helle Linie am Knick | `--shine` 60 % | wie PC |
 | `.rule-card__label` | `--eyebrow-font` | | `--accent-text` | wie PC |
 | `.rule-card__formula` | `--formula-size` | font-size | `--fs-lg` | wie PC |
 | `.rule-card__formula` | `--formula-color` | color | `--text-strong` | wie PC |
@@ -173,6 +182,26 @@ Der Fokus der Lochkarte ist dieser farbige Rand: `.rule-card:focus-visible` hat 
 | `.rule-card__formula` | `--formula-row` | line-height | erbt | wie PC |
 | `.rule-card__formula` | `--rule-card-formula-direction` | flex-direction | row | wie PC |
 | `.rule-card__formula` | `--rule-card-formula-overflow` | overflow | visible | wie PC |
+
+### Lochkarte als SVG
+
+Die Karte besteht aus drei Bereichen in einem Stück, ohne Nähte: **links** der Streifen mit fester Breite und runden Löchern (Lage in Prozent der Höhe), **Mitte** das Papier, das in Breite und Höhe mitwächst, **rechts oben** die eingerollte Ecke in fester Größe. Der Text bleibt HTML über dem SVG.
+
+```
+  ┌─┬───────────────────────────╮ ⟋◣   ← Ecke: --corner-size im Quadrat, Rolle in Streifenfarbe, Schatten weich und warm
+  │◦│ EYEBROW                    ╲│
+  │◦│ Formel                      │    ← Papier: Verlauf von --surface nach unten etwas dunkler
+  │◦│                             │
+  └─┴─────────────────────────────┘
+   ↑ Streifen 22 px, Löcher bei 28 / 50 / 72 %
+```
+
+- **Gezeichnete Teile einmal je Seite:** `template#rule-card-sprite` (in `html/templates/rule-cards.html`) enthält `symbol#punch-hole` und `symbol#punch-corner`. `js/engine/rule-cards.js` hängt es beim ersten Einhängen einmal an `body`; jede Karte bindet die Teile mit `<use>` ein.
+- **Farbe der Rolle:** Die Rolle ist zweischichtig: unten die Fläche in `--punch-strip-fill` (kommt über `<use>` von der Karte, also je Fach), darüber Licht und Schatten nur als Schwarz mit Transparenz (`#punch-curl-shade`). So hat jedes Fach seine Farbe bei gleicher Rundung.
+- **Form der Ecke:** im Quadrat 1600 × 1600 gezeichnet (nachgemessen an einer Vorlage mit Karo-Hintergrund): Die Kante biegt sich von oben links ein, der Knick läuft gerade von (402, 98) nach (1420, 668), die Spitze ist abgerundet, rechts endet der Ausschnitt bei y = 1110. Dieselbe Kante bilden die Maske des Papiers (`assets/images/ui/punch-card-corner-mask.svg`, behält den Teil unter der Kante) und die Ausschnitte für die Schatten.
+- **Maske des Papiers:** drei Teile, die sich zu genau einer Fläche ergänzen (unterer Teil, oberer linker Teil, Eck-Quadrat ohne die Rolle), je 1 px überlappend. Die Adresse der Datei steht in der Regel selbst, nicht in einer Variablen: Ein `url()` in einer Variablen löst der Browser gegen die Seite auf statt gegen die CSS-Datei. Nicht `mask-composite: exclude` mit einer ganzen Fläche: das lässt im Ausschnitt einen Hauch Papier stehen, man sieht dann den Umriss der alten Ecke.
+- **Schatten der Ecke:** neben der Karte ein breiter, stark verwischter Schatten entlang der Kante, der zu beiden Enden ausläuft (dort liegt das Papier noch auf), dazu der Schatten der Rolle leicht nach rechts unten; auf dem Papier der Schatten unter der Rolle. Keine harte Schicht an der Kante. Die Zeichenfläche ragt über das Quadrat hinaus, damit kein Schatten am Rand abgeschnitten wird.
+- **Umriss:** nur um das Papier: Fläche und Maske trägt `.rule-card__paper`, den Filter (Umriss und Schatten) sein Elternteil `.rule-card__sheet`. Nie beides auf einem Element: Der Browser filtert zuerst und maskiert danach, die Maske schnitte Umriss und Schatten außerhalb der Karte ab. Nicht auf der ganzen Karte, sonst würde der Umriss um die weichen Schatten der Ecke gezogen. Die Rolle und jedes Loch haben eine eigene 1-px-Kante in derselben Farbe (Loch: Ring innen am Rand), beide färben sich beim Darüberfahren mit.
 
 **Verhalten**
 - Karten einer Reihe sind gleich hoch. Zu lange Formeln verkleinert der Inhalt selbst (in den Daten ohne `\displaystyle` geschrieben), das CSS tut nichts; im Text-Modus brechen sie um; nie abgeschnitten, nie Scrollbalken.
@@ -319,7 +348,9 @@ div.overlay.overlay--view             liegt über (zwischen Handy-Kopf und Leist
 | `.bottombar` | fest unten |
 | `.topic-head` (Handy) | `sticky` oben, `--z-back` |
 | `.rule-section__head` (Handy) | `sticky` unter dem Handy-Kopf (`top: var(--topic-head-h)`), `--z-raised` |
-| `.rule-card__corner` | oben rechts auf der Lochkarte, `top: -1px; right: -1px` (deckt den Umriss am Schnitt) |
+| `.rule-card__corner` | oben rechts auf der Lochkarte, ragt je ein Viertel von `--corner-size` oben und rechts hinaus (`top` und `right`: `calc(var(--corner-size) / -4)`), Größe 1,5 × `--corner-size`; `pointer-events: none` |
+| `.rule-card__paper` | `position: absolute; inset: 0` in `.rule-card__sheet`, unter dem Inhalt |
+| `.rule-card-sprite` | `position: absolute`, Größe 0 (nur Vorrat für `<use>`) |
 
 ## Weitere Werte (Kopf, Holzschilder, Kapitel)
 

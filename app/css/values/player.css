@@ -267,6 +267,25 @@
 .expl-stage .glow {
   --glow-glow: drop-shadow(0 0 6px color-mix(in srgb, var(--electron) 95%, transparent));
 }
+.expl-stage .ion-bg {
+  --ion-bg-fill: var(--paper);
+}
+.expl-stage .ion-ring {
+  --ion-ring-stroke: var(--cyan);
+}
+.expl-stage .ion-sign {
+  --ion-sign-stroke: var(--paper);
+}
+.expl-stage .lattice-frame {
+  --lattice-frame-fill: color-mix(in srgb, var(--electron) 14%, transparent);
+  --lattice-frame-stroke: color-mix(in srgb, var(--electron) 60%, transparent);
+  --lattice-frame-line: 2;
+  --lattice-frame-dash: 6 6;
+}
+.expl-stage .pull {
+  --pull-stroke: color-mix(in srgb, var(--text) 55%, transparent);
+  --pull-line: 2.5;
+}
 .expl-stage .vline {
   --vline-stroke: var(--text);
   --vline-line: 3.5;
@@ -1181,6 +1200,9 @@
 }
 .expl-steps .tone-halogen {
   --tone-halogen-color: var(--c-halogen);
+}
+.expl-steps .tone-metal {
+  --tone-metal-color: var(--c-metal-text);
 }
 /* labels on the PC stage: 20 px and black (not on the phone stage); coloured labels keep their colour,
    area texts their size */

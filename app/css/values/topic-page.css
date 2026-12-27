@@ -105,29 +105,35 @@
   --punch-card-button: none;
   --punch-card-border: var(--rule-card-edge);
   --punch-card-lift: translateY(-3px);
-  --punch-card-shadow: drop-shadow(0 0 0 transparent);
+  --punch-card-shadow: drop-shadow(0 2px 2px rgba(90, 70, 40, 0.14)) drop-shadow(0 8px 12px rgba(90, 70, 40, 0.13));
+  --punch-strip-fill: color-mix(in srgb, var(--accent) 18%, var(--surface));
+  --corner-size: 70px;
+  --corner-overhang: calc(var(--corner-size) / -4);
+  --corner-box: calc(var(--corner-size) * 1.5);
 }
-.rule-card:hover { --punch-card-border: color-mix(in srgb, var(--accent) 50%, var(--accent-text)); --punch-card-shadow: drop-shadow(var(--shadow-md)); }
+.rule-card:hover { --punch-card-border: color-mix(in srgb, var(--accent) 50%, var(--accent-text)); --punch-card-shadow: drop-shadow(0 4px 4px rgba(90, 70, 40, 0.16)) drop-shadow(0 14px 18px rgba(90, 70, 40, 0.16)); }
 .rule-card:focus-visible { --punch-card-border: color-mix(in srgb, var(--accent) 50%, var(--accent-text)); }
 .rule-card__sheet {
-  --punch-card-fill: var(--surface);
-  --punch-card-radius: 10px 0 10px 10px;
-  --punch-card-overhang: hidden;
-  --punch-card-corner: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
+  --punch-card-fill: linear-gradient(180deg, var(--surface), color-mix(in srgb, var(--surface) 45%, var(--bg)));
+  --punch-card-radius: 10px;
   --punch-card-columns: 22px 1fr;
+  --punch-card-content-column: 2;
+  /* mask of .rule-card__paper, two of its three pieces (the third, the corner square, is a file: css/engine/rule-cards.css) */
+  --punch-card-mask-lower: linear-gradient(#000 0 0) left bottom / 100% calc(100% - var(--corner-size) + 1px) no-repeat;
+  --punch-card-mask-upper: linear-gradient(#000 0 0) left top / calc(100% - var(--corner-size) + 1px) var(--corner-size) no-repeat;
 }
-.rule-card__strip { --punch-strip-fill: color-mix(in srgb, var(--accent) 18%, var(--surface)); }
-.rule-card__hole {
-  --hole-size: 10px;
-  --hole-fill: var(--bg);
-  --hole-border: inset 0 0 0 1px var(--rule-card-edge);
+.rule-card__paper {
+  --strip-shade: color-mix(in srgb, var(--black) 9%, transparent);
+  --strip-light: color-mix(in srgb, var(--shine) 80%, transparent);
 }
-.rule-card__corner {
-  --corner-size: 24px;
-  --corner-form: polygon(0 0, 100% 100%, 100% calc(100% + 8px), -8px calc(100% + 8px), -8px 0);
-  --corner-fill: linear-gradient(225deg, transparent 50%, var(--rule-card-fold-shade) 50%, color-mix(in srgb, var(--bg) 57%, transparent) 62%);
-  --corner-radius: 0 0 0 4px;
-  --corner-shadow: var(--rule-card-fold-shadow);
+.rule-card, .rule-card-sprite {
+  --hole-deep: color-mix(in srgb, var(--bg) 87%, var(--black));
+  --hole-mid: color-mix(in srgb, var(--bg) 96%, var(--black));
+  --hole-rim: var(--bg);
+  --hole-shade: color-mix(in srgb, var(--black) 25%, transparent);
+  --hole-light: color-mix(in srgb, var(--shine) 90%, transparent);
+  --corner-shadow: rgb(90, 70, 40);
+  --corner-fold: color-mix(in srgb, var(--shine) 60%, transparent);
 }
 .rule-card__label { --eyebrow-font: var(--accent-text); }
 .rule-card__formula {
@@ -279,7 +285,7 @@
   .rule-section.is-closed .rule-grid { --rule-grid-display: none; }
   .rule-grid { --grid-columns: 1fr; }
   .rule-card { --punch-card-height: var(--control-height); }
-  .rule-card:hover { --punch-card-border: var(--rule-card-edge); --punch-card-shadow: drop-shadow(0 0 0 transparent); }
+  .rule-card:hover { --punch-card-border: var(--rule-card-edge); --punch-card-shadow: drop-shadow(0 2px 2px rgba(90, 70, 40, 0.14)) drop-shadow(0 8px 12px rgba(90, 70, 40, 0.13)); }
   .rule-card:focus-visible { --punch-card-border: color-mix(in srgb, var(--accent) 50%, var(--accent-text)); }
   .rule-card { --punch-card-lift: none; }
 

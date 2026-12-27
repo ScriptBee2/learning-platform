@@ -1,0 +1,56 @@
+{
+  "title": "i18n:chemistry.explanation.ionic-bond.title",
+  "subtitle": "i18n:chemistry.explanation.ionic-bond.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:chemistry.explanation.ionic-bond.scene-1.heading",
+      "text": "i18n:chemistry.explanation.ionic-bond.scene-1.text",
+      "viewBox": "59 30 489 277",
+      "phoneViewBox": "10 3 239 249"
+    },
+    {
+      "title": "i18n:chemistry.explanation.ionic-bond.scene-2.heading",
+      "text": "i18n:chemistry.explanation.ionic-bond.scene-2.text",
+      "viewBox": "59 30 489 277",
+      "phoneViewBox": "10 3 239 249"
+    },
+    {
+      "title": "i18n:chemistry.explanation.ionic-bond.scene-3.heading",
+      "text": "i18n:chemistry.explanation.ionic-bond.scene-3.text",
+      "viewBox": "79 37 468 265",
+      "phoneViewBox": "6 0 249 258"
+    },
+    {
+      "title": "i18n:chemistry.explanation.ionic-bond.scene-4.heading",
+      "text": "i18n:chemistry.explanation.ionic-bond.scene-4.text",
+      "viewBox": "21 12 558 316",
+      "phoneViewBox": "4 4 252 262"
+    },
+    {
+      "title": "i18n:chemistry.explanation.ionic-bond.scene-5.heading",
+      "text": "i18n:chemistry.explanation.ionic-bond.scene-5.text",
+      "viewBox": "22 9 568 322",
+      "phoneViewBox": "4 4 254 264"
+    },
+    {
+      "title": "i18n:chemistry.explanation.ionic-bond.scene-6.heading",
+      "text": "i18n:chemistry.explanation.ionic-bond.scene-6.text",
+      "viewBox": "49 28 501 284",
+      "phoneViewBox": "0 0 260 270"
+    },
+    {
+      "title": "i18n:chemistry.explanation.ionic-bond.scene-7.heading",
+      "text": "i18n:chemistry.explanation.ionic-bond.scene-7.text",
+      "viewBox": "2 2 596 338",
+      "phoneViewBox": "0 0 260 270"
+    }
+  ],
+  "labels": {
+    "metalAtom": "i18n:chemistry.explanation.ionic-bond.caption.metalAtom",
+    "nonmetalAtom": "i18n:chemistry.explanation.ionic-bond.caption.nonmetalAtom",
+    "atoms": "i18n:chemistry.explanation.ionic-bond.caption.atoms",
+    "ions": "i18n:chemistry.explanation.ionic-bond.caption.ions",
+    "lattice": "i18n:chemistry.explanation.ionic-bond.caption.lattice",
+    "latticeLines": "i18n:chemistry.explanation.ionic-bond.caption.latticeLines"
+  }
+}

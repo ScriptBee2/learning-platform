@@ -17,22 +17,68 @@
   </section>
 </template>
 
-<!-- one punch card: sheet (punched strip with three holes | label and formula), folded corner -->
+<!-- one punch card: sheet (drawn paper: punched strip with three holes | label and formula), curled corner on top -->
 <template id="rule-card">
   <button class="rule-card" type="button">
     <span class="rule-card__sheet">
-      <span class="rule-card__strip" aria-hidden="true">
-        <span class="rule-card__hole"></span>
-        <span class="rule-card__hole"></span>
-        <span class="rule-card__hole"></span>
-      </span>
+      <svg class="rule-card__paper" aria-hidden="true" focusable="false">
+        <rect class="rule-card__strip" width="22" height="100%"/>
+        <rect class="rule-card__strip-shade" x="22" width="1" height="100%"/>
+        <rect class="rule-card__strip-light" x="23" width="1" height="100%"/>
+        <svg x="11" y="28%" overflow="visible"><use href="#punch-hole"/></svg>
+        <svg x="11" y="50%" overflow="visible"><use href="#punch-hole"/></svg>
+        <svg x="11" y="72%" overflow="visible"><use href="#punch-hole"/></svg>
+      </svg>
       <span class="rule-card__content">
         <span class="eyebrow rule-card__label"></span>
         <span class="rule-card__formula"></span>
       </span>
     </span>
-    <span class="rule-card__corner" aria-hidden="true"></span>
+    <svg class="rule-card__corner" aria-hidden="true" focusable="false"><use href="#punch-corner"/></svg>
   </button>
+</template>
+
+<!-- drawn parts of the punch card, once per page (design/topic-page.md, „Lochkarte als SVG“): hole and curled corner.
+     The corner is drawn in a 1600 × 1600 square (the card's corner, --corner-size); the 400 around it give the shadow room. -->
+<template id="rule-card-sprite">
+  <svg class="rule-card-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="punch-hole-fill" cx=".5" cy=".3" r=".75">
+        <stop class="rule-card-sprite__hole-deep" offset="0"/><stop class="rule-card-sprite__hole-mid" offset=".55"/><stop class="rule-card-sprite__hole-rim" offset="1"/>
+      </radialGradient>
+      <symbol id="punch-hole" overflow="visible">
+        <circle r="5.2" fill="url(#punch-hole-fill)"/>
+        <path class="rule-card-sprite__hole-shade" d="M-4.6 -1.8 A5 5 0 0 1 4.6 -1.8" fill="none" stroke-width="1.1"/>
+        <path class="rule-card-sprite__hole-light" d="M-4.4 2.6 A5 5 0 0 0 4.4 2.6" fill="none" stroke-width="1.1"/>
+        <circle class="rule-card-sprite__hole-edge" r="4.7" fill="none" stroke-width="1"/>
+      </symbol>
+      <!-- outside: the table beside the card; sheet: what is left of the card -->
+      <clipPath id="punch-outside"><path clip-rule="evenodd" d="M-400 -400 H2000 V2000 H-400 Z M0 0 C96 2 250 29 402 98 L1420 668 C1465 692 1500 740 1530 800 C1560 860 1584 930 1592 990 C1597 1035 1600 1075 1600 1110 L1600 2000 L-400 2000 L-400 0 Z"/></clipPath>
+      <clipPath id="punch-sheet"><path d="M0 0 C96 2 250 29 402 98 L1420 668 C1465 692 1500 740 1530 800 C1560 860 1584 930 1592 990 C1597 1035 1600 1075 1600 1110 L1600 2000 L-400 2000 L-400 0 Z"/></clipPath>
+      <filter id="punch-blur-160" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="160"/></filter><filter id="punch-blur-130" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="130"/></filter><filter id="punch-blur-100" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="100"/></filter><filter id="punch-blur-60" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter><filter id="punch-blur-40" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter><filter id="punch-blur-30" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="30"/></filter>
+      <!-- light and shade across the curl, from the fold to the tip; laid over the strip colour -->
+      <linearGradient id="punch-curl-shade" gradientUnits="userSpaceOnUse" x1="402" y1="98" x2="146.2" y2="551.9"><stop offset="0" stop-opacity="0.079"/><stop offset=".03" stop-opacity="0.126"/><stop offset=".058" stop-opacity="0.186"/><stop offset=".086" stop-opacity="0.241"/><stop offset=".115" stop-opacity="0.296"/><stop offset=".144" stop-opacity="0.328"/><stop offset=".173" stop-opacity="0.289"/><stop offset=".2" stop-opacity="0.237"/><stop offset=".23" stop-opacity="0.194"/><stop offset=".26" stop-opacity="0.154"/><stop offset=".29" stop-opacity="0.119"/><stop offset=".32" stop-opacity="0.087"/><stop offset=".345" stop-opacity="0.059"/><stop offset=".375" stop-opacity="0.04"/><stop offset=".40" stop-opacity="0.024"/><stop offset=".43" stop-opacity="0.012"/><stop offset=".49" stop-opacity="0"/><stop offset=".55" stop-opacity="0.012"/><stop offset=".605" stop-opacity="0.04"/><stop offset=".66" stop-opacity="0.071"/><stop offset=".72" stop-opacity="0.111"/><stop offset=".777" stop-opacity="0.154"/><stop offset=".835" stop-opacity="0.206"/><stop offset=".89" stop-opacity="0.261"/><stop offset=".95" stop-opacity="0.32"/><stop offset="1" stop-opacity="0.352"/></linearGradient>
+      <!-- the shadow beside the card fades out towards both ends of the edge, where the paper still lies flat -->
+      <radialGradient id="punch-taper-fill" cx="1150" cy="520" r="950" gradientUnits="userSpaceOnUse"><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <mask id="punch-taper" maskUnits="userSpaceOnUse" x="-400" y="-400" width="2400" height="2400"><rect x="-400" y="-400" width="2400" height="2400" fill="url(#punch-taper-fill)"/></mask>
+      <symbol id="punch-corner" viewBox="-400 -400 2400 2400" overflow="visible">
+        <g class="rule-card-sprite__shadow" clip-path="url(#punch-outside)">
+          <path d="M0 0 C96 2 250 29 402 98 L1420 668 C1465 692 1500 740 1530 800 C1560 860 1584 930 1592 990 C1597 1035 1600 1075 1600 1110" fill="none" stroke-opacity=".28" stroke-width="160" stroke-linecap="round" filter="url(#punch-blur-160)" mask="url(#punch-taper)"/>
+          <path d="M402 98 L1420 668 C1380 664 1320 668 1260 690 C1150 740 1040 810 947 887 C902 927 853 911 838 853 C825 800 730 600 670 450 C610 300 500 180 402 98 Z" transform="translate(60 80)" stroke="none" fill-opacity=".34" filter="url(#punch-blur-100)"/>
+          <path d="M1480 730 C1545 830 1585 920 1600 1110" fill="none" stroke-opacity=".3" stroke-width="40" stroke-linecap="round" filter="url(#punch-blur-60)"/>
+        </g>
+        <g class="rule-card-sprite__shadow" clip-path="url(#punch-sheet)">
+          <path d="M860 860 L1250 745 C1300 715 1360 700 1440 700 L1300 560 L800 700 Z" stroke="none" fill-opacity=".45" filter="url(#punch-blur-130)"/>
+          <path d="M402 98 C500 180 610 300 670 450 C730 600 825 800 838 853" fill="none" stroke-opacity=".12" stroke-width="40" filter="url(#punch-blur-30)"/>
+          <ellipse cx="1130" cy="790" rx="120" ry="40" transform="rotate(-30 1130 790)" stroke="none" fill-opacity=".3" filter="url(#punch-blur-40)"/>
+        </g>
+        <path class="rule-card-sprite__curl" d="M402 98 L1420 668 C1380 664 1320 668 1260 690 C1150 740 1040 810 947 887 C902 927 853 911 838 853 C825 800 730 600 670 450 C610 300 500 180 402 98 Z"/>
+        <path d="M402 98 L1420 668 C1380 664 1320 668 1260 690 C1150 740 1040 810 947 887 C902 927 853 911 838 853 C825 800 730 600 670 450 C610 300 500 180 402 98 Z" fill="url(#punch-curl-shade)"/>
+        <path class="rule-card-sprite__fold" d="M408 105 L1410 670" stroke-width="14"/>
+        <path class="rule-card-sprite__curl-edge" d="M402 98 L1420 668 C1380 664 1320 668 1260 690 C1150 740 1040 810 947 887 C902 927 853 911 838 853 C825 800 730 600 670 450 C610 300 500 180 402 98 Z"/>
+      </symbol>
+    </defs>
+  </svg>
 </template>
 
 <!-- a box on the back of the punch card (examples, why, colors): eyebrow, then its content -->

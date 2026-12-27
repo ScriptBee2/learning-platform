@@ -12,28 +12,21 @@
       "section": "ion",
       "picture": "assets/images/chemistry/card-ionic.svg",
       "words": "i18n:chemistry.bond-types.flashcard.ionic-bond.words",
-      "explainSoon": true
+      "explainBtn": "ionic-bond"
     },
     {
       "front": "i18n:chemistry.bond-types.flashcard.covalent-bond.title",
       "section": "atom",
       "picture": "assets/images/chemistry/card-covalent.svg",
       "words": "i18n:chemistry.bond-types.flashcard.covalent-bond.words",
-      "explainBtn": "octet-rule"
+      "explainBtn": "covalent-bond"
     },
     {
       "front": "i18n:chemistry.bond-types.flashcard.metallic-bond.title",
       "section": "metal",
       "picture": "assets/images/chemistry/card-metallic.svg",
       "words": "i18n:chemistry.bond-types.flashcard.metallic-bond.words",
-      "explainSoon": true
-    },
-    {
-      "front": "i18n:chemistry.bond-types.flashcard.which-bond.title",
-      "section": "which",
-      "picture": "assets/images/chemistry/card-bond-choice.svg",
-      "words": "i18n:chemistry.bond-types.flashcard.which-bond.words",
-      "explainSoon": true
+      "explainBtn": "metallic-bond"
     }
   ]
 }

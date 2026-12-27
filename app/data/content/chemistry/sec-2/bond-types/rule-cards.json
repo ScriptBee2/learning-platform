@@ -6,6 +6,26 @@
       "accent": "green",
       "rules": [
         {
+          "label": "i18n:chemistry.bond-types.punch-card.bond-types.title",
+          "cardText": "i18n:chemistry.bond-types.punch-card.bond-types.card",
+          "image": "assets/images/chemistry/card-bond-choice.svg",
+          "keyFact": "i18n:chemistry.bond-types.punch-card.bond-types.key-fact",
+          "examples": [
+            {
+              "word": "i18n:chemistry.bond-types.punch-card.bond-types.example-1.word",
+              "note": "i18n:chemistry.bond-types.punch-card.bond-types.example-1.note"
+            },
+            {
+              "word": "i18n:chemistry.bond-types.punch-card.bond-types.example-2.word",
+              "note": "i18n:chemistry.bond-types.punch-card.bond-types.example-2.note"
+            },
+            {
+              "word": "i18n:chemistry.bond-types.punch-card.bond-types.example-3.word",
+              "note": "i18n:chemistry.bond-types.punch-card.bond-types.example-3.note"
+            }
+          ]
+        },
+        {
           "label": "i18n:chemistry.bond-types.punch-card.octet-rule.title",
           "cardText": "i18n:chemistry.bond-types.punch-card.octet-rule.card",
           "image": "assets/images/chemistry/octet.svg",
@@ -22,42 +42,6 @@
             {
               "word": "i18n:chemistry.bond-types.punch-card.octet-rule.example-3.word",
               "note": "i18n:chemistry.bond-types.punch-card.octet-rule.example-3.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.title",
-          "cardText": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.card",
-          "image": "assets/images/chemistry/outer-electrons.svg",
-          "keyFact": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.key-fact",
-          "examples": [
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.example-1.word",
-              "note": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.example-1.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.example-2.word",
-              "note": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.example-2.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.example-3.word",
-              "note": "i18n:chemistry.bond-types.punch-card.read-outer-electrons.example-3.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:chemistry.bond-types.punch-card.metal-or-nonmetal.title",
-          "cardText": "i18n:chemistry.bond-types.punch-card.metal-or-nonmetal.card",
-          "image": "assets/images/chemistry/metal-nonmetal.svg",
-          "keyFact": "i18n:chemistry.bond-types.punch-card.metal-or-nonmetal.key-fact",
-          "examples": [
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.metal-or-nonmetal.example-1.word",
-              "note": "i18n:chemistry.bond-types.punch-card.metal-or-nonmetal.example-1.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.metal-or-nonmetal.example-2.word",
-              "note": "i18n:chemistry.bond-types.punch-card.metal-or-nonmetal.example-2.note"
             }
           ]
         },
@@ -117,46 +101,6 @@
           ]
         },
         {
-          "label": "i18n:chemistry.bond-types.punch-card.read-charge.title",
-          "cardText": "i18n:chemistry.bond-types.punch-card.read-charge.card",
-          "image": "assets/images/chemistry/charge.svg",
-          "keyFact": "i18n:chemistry.bond-types.punch-card.read-charge.key-fact",
-          "examples": [
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.read-charge.example-1.word",
-              "note": "i18n:chemistry.bond-types.punch-card.read-charge.example-1.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.read-charge.example-2.word",
-              "note": "i18n:chemistry.bond-types.punch-card.read-charge.example-2.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.read-charge.example-3.word",
-              "note": "i18n:chemistry.bond-types.punch-card.read-charge.example-3.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:chemistry.bond-types.punch-card.empirical-formula.title",
-          "cardText": "i18n:chemistry.bond-types.punch-card.empirical-formula.card",
-          "image": "assets/images/chemistry/empirical-formula.svg",
-          "keyFact": "i18n:chemistry.bond-types.punch-card.empirical-formula.key-fact",
-          "examples": [
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.empirical-formula.example-1.word",
-              "note": "i18n:chemistry.bond-types.punch-card.empirical-formula.example-1.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.empirical-formula.example-2.word",
-              "note": "i18n:chemistry.bond-types.punch-card.empirical-formula.example-2.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.empirical-formula.example-3.word",
-              "note": "i18n:chemistry.bond-types.punch-card.empirical-formula.example-3.note"
-            }
-          ]
-        },
-        {
           "label": "i18n:chemistry.bond-types.punch-card.ionic-lattice.title",
           "cardText": "i18n:chemistry.bond-types.punch-card.ionic-lattice.card",
           "image": "assets/images/chemistry/ionic-lattice.svg",
@@ -192,50 +136,6 @@
             {
               "word": "i18n:chemistry.bond-types.punch-card.shared-electron-pair.example-2.word",
               "note": "i18n:chemistry.bond-types.punch-card.shared-electron-pair.example-2.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:chemistry.bond-types.punch-card.how-many-bonds.title",
-          "cardText": "i18n:chemistry.bond-types.punch-card.how-many-bonds.card",
-          "image": "assets/images/chemistry/how-many-bonds.svg",
-          "keyFact": "i18n:chemistry.bond-types.punch-card.how-many-bonds.key-fact",
-          "examples": [
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.how-many-bonds.example-1.word",
-              "note": "i18n:chemistry.bond-types.punch-card.how-many-bonds.example-1.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.how-many-bonds.example-2.word",
-              "note": "i18n:chemistry.bond-types.punch-card.how-many-bonds.example-2.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.how-many-bonds.example-3.word",
-              "note": "i18n:chemistry.bond-types.punch-card.how-many-bonds.example-3.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.how-many-bonds.example-4.word",
-              "note": "i18n:chemistry.bond-types.punch-card.how-many-bonds.example-4.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:chemistry.bond-types.punch-card.single-double-triple.title",
-          "cardText": "i18n:chemistry.bond-types.punch-card.single-double-triple.card",
-          "image": "assets/images/chemistry/multiple-bond.svg",
-          "keyFact": "i18n:chemistry.bond-types.punch-card.single-double-triple.key-fact",
-          "examples": [
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.single-double-triple.example-1.word",
-              "note": "i18n:chemistry.bond-types.punch-card.single-double-triple.example-1.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.single-double-triple.example-2.word",
-              "note": "i18n:chemistry.bond-types.punch-card.single-double-triple.example-2.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.single-double-triple.example-3.word",
-              "note": "i18n:chemistry.bond-types.punch-card.single-double-triple.example-3.note"
             }
           ]
         },
@@ -287,6 +187,18 @@
       "accent": "yellow",
       "rules": [
         {
+          "label": "i18n:chemistry.bond-types.punch-card.give-electrons.title",
+          "cardText": "i18n:chemistry.bond-types.punch-card.give-electrons.card",
+          "image": "assets/images/chemistry/give-electrons.svg",
+          "keyFact": "i18n:chemistry.bond-types.punch-card.give-electrons.key-fact",
+          "examples": [
+            {
+              "word": "i18n:chemistry.bond-types.punch-card.give-electrons.example-1.word",
+              "note": "i18n:chemistry.bond-types.punch-card.give-electrons.example-1.note"
+            }
+          ]
+        },
+        {
           "label": "i18n:chemistry.bond-types.punch-card.electron-gas.title",
           "cardText": "i18n:chemistry.bond-types.punch-card.electron-gas.card",
           "image": "assets/images/chemistry/electron-gas.svg",
@@ -319,53 +231,6 @@
             {
               "word": "i18n:chemistry.bond-types.punch-card.properties-of-metals.example-3.word",
               "note": "i18n:chemistry.bond-types.punch-card.properties-of-metals.example-3.note"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "which",
-      "title": "i18n:chemistry.bond-types.punch-card.chapter-which.heading",
-      "accent": "orange",
-      "rules": [
-        {
-          "label": "i18n:chemistry.bond-types.punch-card.by-elements.title",
-          "cardText": "i18n:chemistry.bond-types.punch-card.by-elements.card",
-          "image": "assets/images/chemistry/by-elements.svg",
-          "keyFact": "i18n:chemistry.bond-types.punch-card.by-elements.key-fact",
-          "examples": [
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.by-elements.example-1.word",
-              "note": "i18n:chemistry.bond-types.punch-card.by-elements.example-1.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.by-elements.example-2.word",
-              "note": "i18n:chemistry.bond-types.punch-card.by-elements.example-2.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.by-elements.example-3.word",
-              "note": "i18n:chemistry.bond-types.punch-card.by-elements.example-3.note"
-            }
-          ]
-        },
-        {
-          "label": "i18n:chemistry.bond-types.punch-card.by-en-difference.title",
-          "cardText": "i18n:chemistry.bond-types.punch-card.by-en-difference.card",
-          "image": "assets/images/chemistry/en-difference.svg",
-          "keyFact": "i18n:chemistry.bond-types.punch-card.by-en-difference.key-fact",
-          "examples": [
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.by-en-difference.example-1.word",
-              "note": "i18n:chemistry.bond-types.punch-card.by-en-difference.example-1.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.by-en-difference.example-2.word",
-              "note": "i18n:chemistry.bond-types.punch-card.by-en-difference.example-2.note"
-            },
-            {
-              "word": "i18n:chemistry.bond-types.punch-card.by-en-difference.example-3.word",
-              "note": "i18n:chemistry.bond-types.punch-card.by-en-difference.example-3.note"
             }
           ]
         }

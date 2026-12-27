@@ -298,6 +298,31 @@ h2.expl-dialog__title {
 .expl-stage .glow {
   filter: var(--glow-glow);
 }
+.expl-stage .ion-bg {
+  fill: var(--ion-bg-fill);
+}
+.expl-stage .ion-ring {
+  fill: none;
+  stroke: var(--ion-ring-stroke);
+}
+.expl-stage .ion-sign {
+  fill: none;
+  stroke-linecap: round;
+  stroke: var(--ion-sign-stroke);
+}
+.expl-stage .lattice-frame {
+  fill: var(--lattice-frame-fill);
+  stroke: var(--lattice-frame-stroke);
+  stroke-width: var(--lattice-frame-line);
+  stroke-dasharray: var(--lattice-frame-dash);
+}
+.expl-stage .pull {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke: var(--pull-stroke);
+  stroke-width: var(--pull-line);
+}
 .expl-stage .vline {
   stroke-linecap: round;
   stroke: var(--vline-stroke);
@@ -1415,6 +1440,9 @@ h2.expl-dialog__title {
 }
 .expl-steps .tone-halogen {
   color: var(--tone-halogen-color);
+}
+.expl-steps .tone-metal {
+  color: var(--tone-metal-color);
 }
 /* coordinate plane (js/explain/coordinate-plane.js) */
 .expl-stage .coord__grid {

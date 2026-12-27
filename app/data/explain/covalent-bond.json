@@ -1,0 +1,42 @@
+{
+  "title": "i18n:chemistry.explanation.covalent-bond.title",
+  "subtitle": "i18n:chemistry.explanation.covalent-bond.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:chemistry.explanation.covalent-bond.scene-1.heading",
+      "text": "i18n:chemistry.explanation.covalent-bond.scene-1.text",
+      "viewBox": "30 28 541 306",
+      "phoneViewBox": "12 6 236 245"
+    },
+    {
+      "title": "i18n:chemistry.explanation.covalent-bond.scene-2.heading",
+      "text": "i18n:chemistry.explanation.covalent-bond.scene-2.text",
+      "viewBox": "30 7 541 306",
+      "phoneViewBox": "0 0 260 270"
+    },
+    {
+      "title": "i18n:chemistry.explanation.covalent-bond.scene-3.heading",
+      "text": "i18n:chemistry.explanation.covalent-bond.scene-3.text",
+      "viewBox": "75 53 450 255",
+      "phoneViewBox": "2 4 255 265"
+    },
+    {
+      "title": "i18n:chemistry.explanation.covalent-bond.scene-4.heading",
+      "text": "i18n:chemistry.explanation.covalent-bond.scene-4.text",
+      "viewBox": "0 2 586 332",
+      "phoneViewBox": "0 0 260 270"
+    },
+    {
+      "title": "i18n:chemistry.explanation.covalent-bond.scene-5.heading",
+      "text": "i18n:chemistry.explanation.covalent-bond.scene-5.text",
+      "viewBox": "2 2 596 338",
+      "phoneViewBox": "0 0 260 270"
+    }
+  ],
+  "labels": {
+    "nonmetalAtom": "i18n:chemistry.explanation.covalent-bond.caption.nonmetalAtom",
+    "atoms": "i18n:chemistry.explanation.covalent-bond.caption.atoms",
+    "molecule": "i18n:chemistry.explanation.covalent-bond.caption.molecule",
+    "water": "i18n:chemistry.explanation.covalent-bond.caption.water"
+  }
+}

@@ -5,352 +5,17 @@
 # Rules (design/cards.md, „Bilder (SVG)“):
 #   - Font of the page („Lern Sans“); the image stands directly in the page (inlineSvg in js/core/dom.js).
 #   - Symbols (element symbols, charges) sit centred in circles or at their point by their real ink.
-#   - Electron dots around a Lewis symbol: always DOT_GAP between the letter's edge and the dot, on every side.
 # The ink is measured by tools/images/font.mjs in the browser; the values live in tools/images/font-sizes.json and
 # are measured again automatically for new texts.
 import math
 import draw as D
 from draw import text, symbol
 
-from draw import TEXT, MUTED, RING, E_FILL, E_STROKE, ROSE, GREEN, PURPLE, CYAN, BLUE, METAL, METALLOID, EMPTY, OK, NO, CYAN_T, METAL_T, ORANGE_T
-MG = "#fb923c"
-
-DOT_R = 4.2            # electron in the Lewis symbol
-DOT_GAP = 5            # letter edge → dot edge
-PAIR = 6               # half the distance between the two dots of a pair
-
-def w(k):
-    """Word from i18n/<language>.json (key chemistry.image.word.<k>)"""
-    return D.word("chemistry.image.word." + k)
+from draw import TEXT, MUTED, RING, E_FILL, E_STROKE, PURPLE, CYAN
 
 
-def svg(name, w_, h, body):
-    D.svg(name, w_, h, body, defs='<marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto">'
-          f'<path d="M0 0 L10 5 L0 10 Z" fill="{MUTED}"/></marker>'
-          '<marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto">'
-          f'<path d="M0 0 L10 5 L0 10 Z" fill="{ORANGE_T}"/></marker>')
-
-
-def e(x, y, r=5.5, faint=False):
-    extra = ' opacity="0.5"' if faint else ""
-    return f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{E_FILL}" stroke="{E_STROKE}" stroke-width="1.4"{extra}/>\n'
-
-
-def seat(x, y, r=5.5):
-    return f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="none" stroke="{NO}" stroke-width="1.8" stroke-dasharray="3 2.5"/>\n'
-
-
-def atom(cx, cy, core, sym, shells, rings, outer_seats=0, core_r=16, seat_angle=None):
-    """shells: electrons per shell (inside → outside); inner shells faint. Empty seats outside dashed red.
-    seat_angle: angle (degrees, 0 = right, 180 = left) where the last empty seat should sit."""
-    s = ""
-    for i, (n, r) in enumerate(zip(shells, rings)):
-        outer = i == len(shells) - 1
-        s += f'  <circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{RING}" stroke-width="{2 if outer else 1.2}"{"" if outer else " opacity=\"0.45\""}/>\n'
-        total = n + (outer_seats if outer else 0)
-        start = -math.pi / 2
-        if outer and seat_angle is not None and total:
-            start = math.radians(seat_angle) - 2 * math.pi * (total - 1) / total
-        for k in range(total):
-            a = start + 2 * math.pi * k / total
-            x, y = cx + r * math.cos(a), cy + r * math.sin(a)
-            s += (e(x, y) if outer else e(x, y, 3.8, True)) if k < n else seat(x, y)
-    s += f'  <circle cx="{cx}" cy="{cy}" r="{core_r}" fill="{core}"/>\n'
-    s += symbol(cx, cy, sym, TEXT, 16)
-    return s
-
-
-def dot(x, y, red=False, r=DOT_R):
-    stroke = NO if red else E_STROKE
-    return f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{E_FILL}" stroke="{stroke}" stroke-width="{2.2 if red else 1.2}"/>\n'
-
-
-def lewis(cx, cy, sym, n, size=28, fill=TEXT, red_single=False, **_):
-    """Lewis symbol, middle of the ink on (cx, cy): first one dot each top, right, bottom, left, then pairs.
-    Every dot has DOT_GAP to the letter's edge. red_single: unpaired electrons with a red edge."""
-    l, r, a, d = D.ink(sym, size)
-    y0 = D.baseline(cy, sym, size)
-    half_w = (l + r) / 2
-    gap = DOT_GAP + DOT_R
-    edge = {(0, -1): y0 - a - gap, (0, 1): y0 + d + gap, (1, 0): cx + half_w + gap, (-1, 0): cx - half_w - gap}
-    s = symbol(cx, cy, sym, fill, size)
-    sides = [(0, -1), (1, 0), (0, 1), (-1, 0)]
-    for i, (sx, sy) in enumerate(sides):
-        count = (1 if n > i else 0) + (1 if n - 4 > i else 0)
-        offs = [0] if count == 1 else [-PAIR, PAIR] if count == 2 else []
-        for o in offs:
-            x = (edge[(sx, sy)] if sx else cx) + (o if sy else 0)
-            y = (edge[(sx, sy)] if sy else cy) + (o if sx else 0)
-            s += dot(x, y, red=red_single and count == 1)
-    return s
-
-
-def lewis_free(cx, cy, sym, n, size=30):
-    return lewis(cx, cy, sym, n, size, red_single=True)
-
-
-def ion_circle(cx, cy, z, fill, r=17, size=20):
-    return f'  <circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}"/>\n' + symbol(cx, cy, z, TEXT, size)
-
-
-def arrow(x1, y1, x2, y2, color=MUTED, dash=False, curve=None, width=2.5, marker="p"):
-    m = f'marker-end="url(#{marker})"'
-    d = ' stroke-dasharray="7 6"' if dash else ""
-    if curve:
-        return f'  <path d="M{x1:g} {y1:g} Q{curve[0]:g} {curve[1]:g} {x2:g} {y2:g}" fill="none" stroke="{color}" stroke-width="{width}"{d} {m}/>\n'
-    return f'  <line x1="{x1:g}" y1="{y1:g}" x2="{x2:g}" y2="{y2:g}" stroke="{color}" stroke-width="{width}"{d} {m}/>\n'
-
-
-def grid(x0, y0, cw, ch, fill, border=None):
-    """Main group grid (8 columns, 6 periods; first period only H and He). fill(col, row) → fill colour."""
-    s = ""
-    for row in range(6):
-        for col in range(8):
-            if row == 0 and col not in (0, 7):
-                continue
-            stroke = f' stroke="{TEXT}" stroke-width="2.5"' if border and (col, row) in border else ""
-            s += f'  <rect x="{x0 + col * (cw + 2):g}" y="{y0 + row * (ch + 2):g}" width="{cw}" height="{ch}" rx="3" fill="{fill(col, row)}"{stroke}/>\n'
-    return s
-
-
-# ---------- Basics ----------
-def basics():
-    # Octet rule: neon full and calm, chlorine with one gap wants to get there
-    b = atom(105, 68, PURPLE, "Ne", [2, 8], rings=[30, 54])
-    b += text(105, 150, w("full"), OK, 22, 700)
-    b += atom(370, 68, GREEN, "Cl", [2, 8, 7], rings=[26, 40, 56], outer_seats=1)
-    b += text(370, 150, w("missing-1"), NO, 22, 700)
-    b += arrow(298, 40, 182, 40, curve=(240, 0), dash=True)
-    svg("octet.svg", 480, 160, b)
-
-    # Outer electrons: group = number of dots
-    # four examples as on the card (Na, Mg, O, Cl), so it stays large enough on the phone too
-    b = ""
-    for i, (s_, r_, n) in enumerate([("Na", "I", 1), ("Mg", "II", 2), ("O", "VI", 6), ("Cl", "VII", 7)]):
-        x = 50 + i * 100
-        b += text(x, 30, r_, ORANGE_T, 26, 700)
-        b += lewis(x, 92, s_, n, size=28, d=26, gap=6)
-    svg("outer-electrons.svg", 400, 136, b)
-
-    # Metal or nonmetal: grid with Na and Cl marked; why: metals give, nonmetals take
-    metal = {(0, r) for r in range(1, 6)} | {(1, r) for r in range(1, 6)} | {(2, r) for r in range(2, 6)} | {(3, 4), (3, 5), (4, 5), (5, 5)}
-    metalloid = {(2, 1), (3, 2), (3, 3), (4, 3), (4, 4), (5, 4), (6, 5)}
-    b = grid(8, 8, 25, 21, lambda c, r: METAL if (c, r) in metal else METALLOID if (c, r) in metalloid else CYAN, border={(0, 2), (6, 2)})
-    b += f'  <rect x="262" y="14" width="62" height="44" rx="6" fill="{METAL}"/>\n' + text(293, 44, "Na", TEXT, 24, 700)
-    b += e(338, 36)
-    b += arrow(352, 36, 392, 36)
-    b += text(400, 44, w("gives"), METAL_T, 24, 700, "start")
-    b += f'  <rect x="262" y="88" width="62" height="44" rx="6" fill="{CYAN}"/>\n' + text(293, 118, "Cl", TEXT, 24, 700)
-    b += e(338, 110)
-    b += arrow(392, 110, 352, 110)
-    b += text(400, 118, w("takes"), CYAN_T, 24, 700, "start")
-    svg("metal-nonmetal.svg", 545, 146, b)
-
-    # Electronegativity: to the right more protons, upwards the core is closer → fluorine (top right) pulls hardest
-    b = text(8, 24, w("closer"), ORANGE_T, 22, 700, "start")
-    b += grid(30, 36, 26, 13, lambda c, r: BLUE if (c, r) == (6, 1) else EMPTY)
-    b += text(30 + 6 * 28 + 13, 36 + 15 + 12, "F", "#fff", 12, 700)
-    b += arrow(14, 122, 14, 40, color=ORANGE_T, width=3, marker="o")
-    b += arrow(30, 132, 250, 132, color=ORANGE_T, width=3, marker="o")
-    b += text(140, 155, w("protons"), ORANGE_T, 22, 700)
-    b += atom(360, 70, BLUE, "F", [2, 7], rings=[26, 44], outer_seats=1)
-    b += text(360, 150, w("pulls"), OK, 22, 700)
-    svg("electronegativity.svg", 430, 164, b)
-
-
-# ---------- Ionic bond ----------
-def ionic():
-    # Electrons move: Na gives its one outer electron to Cl, then both are full outside
-    b = atom(95, 72, ROSE, "Na", [2, 8, 0], rings=[24, 38, 54])
-    b += e(95 + 54, 72)
-    b += atom(345, 72, GREEN, "Cl", [2, 8, 7], rings=[24, 38, 54], outer_seats=1, seat_angle=180)
-    b += arrow(156, 62, 280, 64, curve=(218, 4), dash=True, color=ORANGE_T, marker="o")
-    b += text(220, 154, w("both"), OK, 22, 700)
-    svg("electrons-move.svg", 440, 164, b)
-
-    # Cation and anion: count protons and electrons
-    b = ""
-    for x0, sym, p, el, charge, fill in ((20, "Na", 11, 10, "+", ROSE), (250, "Cl", 17, 18, "−", GREEN)):
-        b += ion_circle(x0 + 26, 30, sym, fill, 22, 18)
-        b += f'  <circle cx="{x0 + 18}" cy="84" r="13" fill="#fecaca" stroke="{NO}" stroke-width="1.5"/>\n' + text(x0 + 18, 92, "+", NO, 22, 700)
-        b += text(x0 + 40, 92, str(p), TEXT, 24, 700, "start")
-        b += f'  <circle cx="{x0 + 18}" cy="126" r="13" fill="{E_FILL}" stroke="{E_STROKE}" stroke-width="1.5"/>\n' + text(x0 + 18, 134, "−", TEXT, 22, 700)
-        b += text(x0 + 40, 134, str(el), TEXT, 24, 700, "start")
-        b += f'  <line x1="{x0 + 90}" y1="105" x2="{x0 + 120}" y2="105" stroke="{MUTED}" stroke-width="2.5" marker-end="url(#p)"/>\n'
-        b += text(x0 + 165, 118, sym + ("⁺" if charge == "+" else "⁻"), NO if charge == "+" else CYAN_T, 34, 700)
-    svg("cation-anion.svg", 470, 150, b)
-
-    # Reading the charge: Mg gives 2 → Mg²⁺; O takes 2 → O²⁻
-    b = lewis(60, 54, "Mg", 2, size=28, d=26)
-    b += arrow(110, 54, 160, 54)
-    b += text(220, 66, "Mg²⁺", NO, 34, 700)
-    b += lewis(60, 128, "O", 6, size=28, d=26)
-    b += arrow(110, 128, 160, 128)
-    b += text(220, 140, "O²⁻", CYAN_T, 34, 700)
-    b += text(300, 66, w("gives-2"), METAL_T, 22, 700, "start")
-    b += text(300, 140, w("takes-2"), CYAN_T, 22, 700, "start")
-    svg("charge.svg", 480, 160, b)
-
-    # Empirical formula: Mg gives two electrons, each Cl takes only one → MgCl₂
-    b = ion_circle(80, 80, "Mg", MG, 26, 20)
-    b += ion_circle(260, 34, "Cl", GREEN, 22, 18) + ion_circle(260, 126, "Cl", GREEN, 22, 18)
-    b += e(118, 62) + e(118, 98)
-    b += arrow(130, 58, 228, 38, color=ORANGE_T, marker="o", dash=True)
-    b += arrow(130, 102, 228, 122, color=ORANGE_T, marker="o", dash=True)
-    b += text(400, 92, "MgCl₂", TEXT, 34, 700)
-    svg("empirical-formula.svg", 480, 160, b)
-
-    # Ionic lattice: solid, the ions sit fixed; molten, they move
-    b = ""
-    for r_ in range(3):
-        for c in range(4):
-            plus = (r_ + c) % 2 == 0
-            b += ion_circle(30 + c * 40, 26 + r_ * 40, "+" if plus else "−", ROSE if plus else GREEN, 15, 20)
-    b += text(90, 158, w("solid"), MUTED, 22, 700)
-    loose = [(270, 40, True), (330, 30, False), (390, 52, True), (300, 96, False), (360, 104, True), (420, 92, False)]
-    for x, y, plus in loose:
-        b += ion_circle(x, y, "+" if plus else "−", ROSE if plus else GREEN, 15, 20)
-        b += arrow(x + (-18 if plus else 18), y + 18, x + (-36 if plus else 36), y + 24, color=MUTED, width=2)
-    b += text(345, 158, w("liquid"), OK, 22, 700)
-    svg("ionic-lattice.svg", 470, 168, b)
-
-
-# ---------- Covalent bond ----------
-def covalent():
-    # Shared pair: H–H, each shell holds both electrons → each H counts 2
-    b = f'  <circle cx="120" cy="70" r="50" fill="#dbeafe" fill-opacity="0.5" stroke="{RING}" stroke-width="2"/>\n'
-    b += f'  <circle cx="190" cy="70" r="50" fill="#dbeafe" fill-opacity="0.5" stroke="{RING}" stroke-width="2"/>\n'
-    b += ion_circle(102, 70, "H", BLUE, 16, 18) + ion_circle(208, 70, "H", BLUE, 16, 18)
-    b += e(155, 58) + e(155, 82)
-    b += text(155, 152, w("each-2"), OK, 22, 700)
-    b += arrow(262, 70, 302, 70)
-    b += text(370, 82, "H–H", TEXT, 34, 700)
-    svg("electron-pair.svg", 440, 162, b)
-
-    # How many bonds: red dots = single electrons = bonds
-    b = ""
-    for i, (sym, n) in enumerate([("Cl", 7), ("O", 6), ("N", 5), ("C", 4)]):
-        x = 55 + i * 110
-        b += lewis_free(x, 62, sym, n)
-        b += text(x, 140, str(8 - n), NO, 30, 700)
-    svg("how-many-bonds.svg", 440, 152, b)
-
-    # Multiple bond: shared pairs between the atoms
-    b = ""
-    for row, (sym, pairs, fill, label) in enumerate([("O", 2, CYAN, w("pairs-2")), ("N", 3, BLUE, w("pairs-3"))]):
-        y = 42 + row * 78
-        b += ion_circle(60, y, sym, fill, 22, 22) + ion_circle(190, y, sym, fill, 22, 22)
-        b += f'  <ellipse cx="125" cy="{y}" rx="26" ry="{12 + pairs * 6}" fill="#fef3c7" stroke="{E_STROKE}" stroke-width="1.5" stroke-dasharray="4 3"/>\n'
-        for k in range(pairs):
-            yy = y + (k - (pairs - 1) / 2) * 13
-            b += dot(117, yy, r=4.5) + dot(133, yy, r=4.5)
-        b += text(300, y + 10, sym + ("=" if pairs == 2 else "≡") + sym, TEXT, 30, 700)
-        b += text(370, y + 8, label, ORANGE_T, 22, 700, "start")
-    svg("multiple-bond.svg", 490, 160, b)
-
-    # Polar or nonpolar: the pair sits in the middle or slides to the stronger atom
-    b = ""
-    for row, (l, r_, fl, fr, px, label, fill) in enumerate([("Cl", "Cl", GREEN, GREEN, 150, w("nonpolar"), MUTED),
-                                                          ("H", "Cl", BLUE, GREEN, 186, w("polar"), NO)]):
-        y = 32 + row * 76
-        b += f'  <line x1="70" y1="{y}" x2="230" y2="{y}" stroke="{RING}" stroke-width="2" opacity="0.4"/>\n'
-        b += ion_circle(70, y, l, fl, 24, 20) + ion_circle(230, y, r_, fr, 24, 20)
-        b += e(px - 7, y) + e(px + 7, y)
-        if row == 1:
-            b += text(70, y + 50, "δ+", NO, 22, 700) + text(230, y + 50, "δ−", CYAN_T, 22, 700)
-        b += text(300, y + 8, label, fill, 24, 700, "start")
-    svg("polar.svg", 440, 166, b)
-
-    # Molecules: strong bond inside, only weak forces between the molecules
-    b = ""
-    mol = [(70, 50), (190, 100), (300, 46)]
-    for x, y in mol:
-        b += f'  <line x1="{x - 22}" y1="{y}" x2="{x + 22}" y2="{y}" stroke="{TEXT}" stroke-width="6"/>\n'
-        b += ion_circle(x - 24, y, "", CYAN, 16) + ion_circle(x + 24, y, "", CYAN, 16)
-    for (x1, y1), (x2, y2) in [(mol[0], mol[1]), (mol[1], mol[2])]:
-        ax, ay, bx, by = x1 + 24, y1, x2 - 24, y2
-        dist = math.hypot(bx - ax, by - ay)
-        ux, uy = (bx - ax) / dist, (by - ay) / dist
-        b += (f'  <line x1="{ax + ux * 20:.1f}" y1="{ay + uy * 20:.1f}" x2="{bx - ux * 20:.1f}" y2="{by - uy * 20:.1f}" '
-              f'stroke="{MUTED}" stroke-width="2.5" stroke-dasharray="3 5"/>\n')
-    b += text(70, 98, w("strong"), TEXT, 22, 700)
-    b += text(255, 146, w("weak"), MUTED, 22, 700)
-    svg("molecules.svg", 360, 156, b)
-
-
-# ---------- Metallic bond ----------
-GAS = [(-0.5, -0.45), (0.45, -0.5), (-0.4, 0.5), (0.5, 0.4), (0.05, -0.05)]
-
-
-def metal_lattice(x0, y0, cols, rows, d=40, shift=None, arrows=False):
-    """Atom cores (+) in a grid, electrons spread freely between them. shift: {row: dx} moves rows."""
-    shift = shift or {}
-    s = ""
-    for r_ in range(rows):
-        for c in range(cols):
-            x, y = x0 + c * d + shift.get(r_, 0), y0 + r_ * d
-            s += ion_circle(x, y, "+", METAL, 13, 18)
-    k = 0
-    for r_ in range(rows - 1):
-        for c in range(cols - 1):
-            gx = x0 + (c + 0.5) * d + (shift.get(r_, 0) + shift.get(r_ + 1, 0)) / 2
-            gy = y0 + (r_ + 0.5) * d
-            ox, oy = GAS[k % len(GAS)]
-            k += 1
-            s += e(gx + ox * 10, gy + oy * 10, 4.5)
-            if arrows:
-                s += arrow(gx + ox * 10 + 7, gy + oy * 10, gx + ox * 10 + 20, gy + oy * 10, color=ORANGE_T, width=2, marker="o")
-    return s
-
-
-def metallic():
-    b = metal_lattice(80, 22, 6, 3, d=44)
-    b += text(190, 152, w("gas"), METAL_T, 22, 700)
-    svg("electron-gas.svg", 380, 162, b)
-
-    # Properties: electrons flow (conducts); layers slide, the gas holds them (malleable)
-    b = metal_lattice(26, 26, 4, 3, d=40, arrows=True)
-    b += text(86, 150, w("conducts"), ORANGE_T, 24, 700)
-    b += metal_lattice(236, 26, 4, 3, d=40, shift={0: 20})
-    b += arrow(250, 4, 290, 4, color=MUTED, width=2.5)
-    b += text(296, 150, w("malleable"), METAL_T, 24, 700)
-    svg("metal-properties.svg", 400, 160, b)
-
-
-# ---------- Which bond? ----------
-def which_bond():
-    # By the elements: metal + nonmetal give/take, nonmetals share, metals put into one pot
-    b = ""
-    rows = [((METAL, "M"), (CYAN, "N"), "give-take"), ((CYAN, "N"), (CYAN, "N"), "divide"), ((METAL, "M"), (METAL, "M"), "pot")]
-    for i, ((f1, s1), (f2, s2), key) in enumerate(rows):
-        y = 26 + i * 50
-        b += ion_circle(40, y, s1, f1, 20, 20) + ion_circle(140, y, s2, f2, 20, 20)
-        if key == "give-take":
-            b += e(70, y) + arrow(80, y, 108, y, color=ORANGE_T, marker="o", width=2)
-        elif key == "divide":
-            b += e(84, y) + e(96, y)
-        else:
-            b += e(72, y - 8, 4.5) + e(90, y + 6, 4.5) + e(108, y - 6, 4.5)
-        b += text(190, y + 8, w(key), TEXT, 22, 700, "start")
-    svg("by-elements.svg", 420, 152, b)
-
-    # By the ΔEN: the pair slides further and further until it moves across completely
-    b = ""
-    # three sections of equal width (not to scale), above each an example: the pair moves to the right
-    parts = [(METALLOID, w("nonpolar"), "Cl", "Cl", 0, GREEN), (E_FILL, w("polar"), "H", "Cl", 10, BLUE), (ROSE, w("ions"), "Na⁺", "Cl⁻", 22, ROSE)]
-    for i, (fill, label, l, r_, push, fl) in enumerate(parts):
-        x = 20 + i * 150
-        cx = x + 75
-        b += f'  <rect x="{x}" y="92" width="150" height="16" fill="{fill}"/>\n'
-        if i < 2:
-            b += f'  <line x1="{cx - 40}" y1="46" x2="{cx + 40}" y2="46" stroke="{RING}" stroke-width="2" opacity="0.45"/>\n'
-        b += text(cx, 138, label, TEXT, 22, 700)
-        b += ion_circle(cx - 42, 46, l, fl, 18, 14 if len(l) > 1 else 16)
-        b += ion_circle(cx + 42, 46, r_, GREEN, 18, 14)
-        b += e(cx - 5 + push, 46, 4.5) + e(cx + 5 + push, 46, 4.5)
-    for i, v in enumerate(("number-0-4", "number-1-7")):
-        b += text(170 + i * 150, 86, w(v), MUTED, 18)
-    svg("en-difference.svg", 490, 150, b)
+def svg(name, w_, h, body, attr=""):
+    D.svg(name, w_, h, body, attr=attr)
 
 
 # ---------- Fronts of the flash cards (design/cards.md, „Lernkarte im Dialog“: Vorderseite mit Bild) ----------
@@ -494,5 +159,198 @@ def flashcards():
     D.svg("card-bond-choice.svg", R + 12, y + 34, attr='data-width="full"', body= f'  <g transform="translate(6 3)">\n{b}  </g>\n')
 
 
+# ---------- Backs of the punch cards (design/cards.md, „Rückseite der Lochkarte“) ----------
+# Same style as card-bond-choice.svg: light rounded boxes, one colour family per meaning. Metal amber, non-metal cyan,
+# ionic blue, metallic yellow; plus red, minus blue, electrons yellow everywhere. Width 438 like card-bond-choice.
+BW = 438
+FULL = 'data-width="full"'       # full width of the card like card-bond-choice, so the small texts stay readable
+ARROW_C = "#94a3b8"
+EM_GREEN, EM_GREEN_T = "#4ade80", "#047857"
+PLUS, PLUS_T = "#fb7185", "#b91c1c"
+MINUS, MINUS_T = BOND_BLUE, BOND_BLUE_T
+
+
+def wb(k):
+    """Word of the punch card backs (key chemistry.image.word.back-<k>)"""
+    return D.word("chemistry.image.word.back-" + k)
+
+
+def bbox(x, y, w_, h, c, a=0.16, rx=12, sw=1.8, dash=None):
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    return f'  <rect x="{x}" y="{y}" width="{w_}" height="{h}" rx="{rx}" fill="{mix(c, a)}" stroke="{c}" stroke-width="{sw}"{d}/>\n'
+
+
+def bchip(x, y, sym, c, ct, w_=38, h=38, size=14):
+    return bbox(x, y, w_, h, c, 0.25, 10, 1.5) + symbol(x + w_ / 2, y + h / 2, sym, ct, size)
+
+
+def btag(x, y, w_, label, c, ct, size=12.5):
+    return f'  <rect x="{x}" y="{y}" width="{w_}" height="20" rx="10" fill="{mix(c, 0.45)}"/>\n' + text(x + w_ / 2, y + 14.5, label, ct, size, 700)
+
+
+def barrow(x1, y, x2, c=ARROW_C):
+    return (f'  <path d="M{x1} {y} H{x2}" stroke="{c}" stroke-width="2.5" stroke-linecap="round"/>\n'
+            f'  <path d="M{x2 - 4} {y - 6} l7 6 l-7 6" fill="none" stroke="{c}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>\n')
+
+
+def bel(x, y, r=4.5):
+    return f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{E_FILL}" stroke="{E_STROKE}" stroke-width="1.3"/>\n'
+
+
+def bseat(x, y, r=4.5):
+    return f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="none" stroke="{PLUS_T}" stroke-width="1.4" stroke-dasharray="2.5 2"/>\n'
+
+
+def batom(x, y, sym, c, ct, r=30, n=0, seats=0, core=15, ring=CYAN):
+    """core with symbol, outer ring, n electrons spread evenly, seats empty"""
+    s = f'  <circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{ring}" stroke-width="2.2" stroke-opacity="0.8"/>\n'
+    s += f'  <circle cx="{x}" cy="{y}" r="{core}" fill="{mix(c, 0.35)}" stroke="{c}" stroke-width="1.5"/>\n' + symbol(x, y, sym, ct, 14)
+    tot = n + seats
+    for i in range(tot):
+        a = math.radians(-90 + i * 360 / tot)
+        s += (bel if i < n else bseat)(x + r * math.cos(a), y + r * math.sin(a))
+    return s
+
+
+def bion(x, y, sign, r=15):
+    c, ct = (PLUS, PLUS_T) if sign == "+" else (MINUS, MINUS_T)
+    return f'  <circle cx="{x}" cy="{y}" r="{r}" fill="{mix(c, 0.3)}" stroke="{c}" stroke-width="1.6"/>\n' + symbol(x, y, sign, ct, 17)
+
+
+def bcore(x, y, r=17, size=18):
+    """atomic core of a metal: yellow with a red plus"""
+    return f'  <circle cx="{x}" cy="{y}" r="{r}" fill="{mix(BOND_YELLOW, 0.4)}" stroke="{BOND_YELLOW}" stroke-width="1.6"/>\n' + symbol(x, y, "+", PLUS_T, size)
+
+
+def bfact(x, y, w_, h, title, sub, c, ct, icon=""):
+    """box with a title and a small line below; icon: drawing left of the text (then the text starts further right)"""
+    tx = x + (40 if icon else 14)
+    return bbox(x, y, w_, h, c) + icon + text(tx, y + h / 2 - 3, title, ct, 15, 700, "start") + text(tx, y + h / 2 + 14, sub, SOFT, 12.5, None, "start")
+
+
+def backs():
+    # Octet rule: Cl with 7 → Ar with 8 = noble gas state, stable
+    b = batom(60, 66, "Cl", CYAN, BOND_CYAN_T, 38, 7, 1) + text(60, 128, wb("outer-7"), SOFT, 13)
+    b += barrow(116, 66, 150)
+    b += batom(214, 66, "Ar", EM_GREEN, EM_GREEN_T, 38, 8) + text(214, 128, wb("outer-8"), SOFT, 13)
+    b += bbox(282, 34, 150, 64, EM_GREEN) + text(357, 61, wb("noble-gas"), EM_GREEN_T, 15, 700) + text(357, 83, wb("stable"), SOFT, 13)
+    svg("octet.svg", BW, 142, b, FULL)
+
+    # Electronegativity: the pair sits closer to Cl; bars with the EN values
+    b = f'  <path d="M96 62 H262" stroke="{ARROW_C}" stroke-width="2" stroke-opacity="0.5"/>\n'
+    b += batom(70, 62, "H", BOND_BLUE, BOND_BLUE_T, 26) + batom(300, 62, "Cl", CYAN, BOND_CYAN_T, 38)
+    b += f'  <ellipse cx="224" cy="62" rx="20" ry="13" fill="{mix(BOND_YELLOW, 0.3)}" stroke="{BOND_YELLOW}" stroke-width="1.5"/>\n' + bel(217, 62) + bel(231, 62)
+    b += barrow(190, 30, 236, BOND_CYAN_T) + text(214, 20, wb("pulls-harder"), BOND_CYAN_T, 13, 700)
+    for i, (sym, v, c, ct, key) in enumerate((("H", 2.2, BOND_BLUE, BOND_BLUE_T, "en-h"), ("Cl", 3.2, CYAN, BOND_CYAN_T, "en-cl"))):
+        y = 116 + i * 26
+        b += symbol(24, y, sym, ct, 14) + f'  <rect x="44" y="{y - 8}" width="{v * 90:.0f}" height="16" rx="8" fill="{mix(c, 0.45)}"/>\n'
+        b += text(52 + v * 90, y + 5, wb(key), ct, 13, 700, "start")
+    svg("electronegativity.svg", BW, 156, b, FULL)
+
+    # Electrons move: one electron from Na to Cl
+    b = batom(70, 62, "Na", AMBER, AMBER_T, 32, 1) + batom(330, 62, "Cl", CYAN, BOND_CYAN_T, 38, 7, 1)
+    b += (f'  <path d="M108 44 Q200 0 286 44" fill="none" stroke="{AMBER_T}" stroke-width="2.2" stroke-dasharray="6 5"/>\n'
+          f'  <path d="M280 36 l8 9 l-11 2" fill="none" stroke="{AMBER_T}" stroke-width="2.2" stroke-linecap="round"/>\n')
+    b += bel(200, 22, 5.5)
+    b += btag(14, 112, 112, wb("gives"), AMBER, AMBER_T) + btag(274, 112, 112, wb("takes"), CYAN, BOND_CYAN_T)
+    b += text(200, 126, wb("metal-to-nonmetal"), SOFT, 13)
+    svg("electrons-move.svg", BW, 140, b, FULL)
+
+    # Cation and anion: count protons and electrons
+    b = ""
+    for y, sym, p, n, plus in ((4, "Na", 11, 10, True), (66, "Cl", 17, 18, False)):
+        c, ct = (PLUS, PLUS_T) if plus else (MINUS, MINUS_T)
+        b += bchip(0, y + 5, sym, AMBER if plus else CYAN, AMBER_T if plus else BOND_CYAN_T, 44)
+        b += text(56, y + 22, f"{p} p⁺", PLUS_T, 14, 700, "start") + text(56, y + 40, f"{n} e⁻", MINUS_T, 14, 700, "start")
+        b += barrow(112, y + 24, 134)
+        b += bbox(146, y, BW - 152, 48, c)
+        b += text(160, y + 21, wb("cation" if plus else "anion"), ct, 17, 700, "start")
+        b += text(160, y + 40, wb("gave-1" if plus else "took-1"), SOFT, 13, None, "start")
+        b += btag(BW - 120, y + 6, 106, wb("positive" if plus else "negative"), c, ct)
+    svg("cation-anion.svg", BW, 118, b, FULL)
+
+    # Ionic lattice: lattice and its properties
+    b = bbox(4, 4, 196, 150, BOND_BLUE, 0.12, 16, 1.8, "6 5")
+    for r_ in range(3):
+        for c in range(4):
+            b += bion(40 + c * 41, 38 + r_ * 41, "+" if (r_ + c) % 2 == 0 else "−")
+    for i, key in enumerate(("hard", "brittle", "melt")):
+        b += bfact(216, 4 + i * 51, BW - 222, 46, wb(key), wb(key + "-why"), BOND_BLUE, BOND_BLUE_T)
+    svg("ionic-lattice.svg", BW, 158, b, FULL)
+
+    # Electron pair: two Cl share one pair
+    b = batom(130, 66, "Cl", CYAN, BOND_CYAN_T, 40) + batom(232, 66, "Cl", CYAN, BOND_CYAN_T, 40)
+    for x, y in ((130, 26), (130, 106), (90, 66), (232, 26), (232, 106), (272, 66)):
+        b += bel(x - 7, y) + bel(x + 7, y)
+    b += f'  <ellipse cx="181" cy="66" rx="16" ry="22" fill="{mix(EM_GREEN, 0.25)}" stroke="{EM_GREEN_T}" stroke-width="1.6"/>\n' + bel(181, 57) + bel(181, 75)
+    b += text(181, 134, wb("bonding-pair"), EM_GREEN_T, 13, 700)
+    b += bbox(316, 46, 116, 40, CYAN) + symbol(374, 66, "Cl–Cl", BOND_CYAN_T, 18)
+    svg("electron-pair.svg", BW, 146, b, FULL)
+
+    # Polar or non-polar: the pair in the middle or closer to Cl
+    b = ""
+    for y, left, lc, lct, shift, key, c, ct, polar in ((4, "Cl", CYAN, BOND_CYAN_T, 0, "nonpolar", CYAN, BOND_CYAN_T, False),
+                                                     (70, "H", BOND_BLUE, BOND_BLUE_T, 30, "polar", BOND_BLUE, BOND_BLUE_T, True)):
+        b += bbox(0, y, BW - 6, 58, c, 0.12)
+        b += bchip(14, y + 10, left, lc, lct) + bchip(170, y + 10, "Cl", CYAN, BOND_CYAN_T)
+        b += f'  <path d="M52 {y + 29} H170" stroke="{ARROW_C}" stroke-width="2" stroke-opacity="0.5"/>\n'
+        b += bel(104 + shift, y + 29) + bel(118 + shift, y + 29)
+        if polar:
+            b += text(66, y + 22, "δ+", PLUS_T, 14, 700) + text(222, y + 22, "δ−", MINUS_T, 14, 700)
+        b += text(240, y + 26, wb(key), ct, 15, 700, "start") + text(240, y + 44, wb(key + "-why"), SOFT, 12.5, None, "start")
+    svg("polar.svg", BW, 132, b, FULL)
+
+    # Molecules: single water molecules with space between them
+    b = bbox(4, 4, 196, 150, CYAN, 0.08, 16, 1.5, "6 5")
+    for x, y, rot in ((52, 46, -15), (148, 40, 20), (100, 104, 5), (40, 126, 30), (162, 118, -25)):
+        b += (f'  <g transform="translate({x} {y}) rotate({rot})">\n'
+              f'  <circle cx="-17" cy="13" r="9" fill="{mix(BOND_BLUE, 0.3)}" stroke="{BOND_BLUE}" stroke-width="1.3"/>\n'
+              f'  <circle cx="17" cy="13" r="9" fill="{mix(BOND_BLUE, 0.3)}" stroke="{BOND_BLUE}" stroke-width="1.3"/>\n'
+              f'  <circle cx="0" cy="0" r="15" fill="{mix(CYAN, 0.35)}" stroke="{CYAN}" stroke-width="1.5"/>\n'
+              + symbol(0, 0, "O", BOND_CYAN_T, 13) + '  </g>\n')
+    for i, key in enumerate(("insulator", "low-boiling")):
+        b += bfact(216, 22 + i * 62, BW - 222, 50, wb(key), wb(key + "-why"), CYAN, BOND_CYAN_T)
+    svg("molecules.svg", BW, 158, b, FULL)
+
+    # Giving away electrons: Al → atomic core 3+ and 3 electrons
+    b = batom(64, 62, "Al", BOND_YELLOW, BOND_YELLOW_T, 36, 3) + text(64, 126, wb("metal-atom"), SOFT, 13)
+    b += barrow(116, 62, 150)
+    b += f'  <circle cx="210" cy="62" r="22" fill="{mix(BOND_YELLOW, 0.35)}" stroke="{BOND_YELLOW}" stroke-width="1.6"/>\n' + symbol(210, 62, "Al", BOND_YELLOW_T, 15)
+    b += f'  <circle cx="231" cy="40" r="12" fill="{mix(PLUS, 0.3)}" stroke="{PLUS}" stroke-width="1.3"/>\n' + symbol(231, 40, "3+", PLUS_T, 11)
+    b += text(210, 126, wb("core"), PLUS_T, 13, 700)
+    b += symbol(290, 62, "+", SOFT, 18) + bel(334, 62, 6) + bel(354, 62, 6) + bel(374, 62, 6) + text(354, 126, wb("electrons-3"), MINUS_T, 13, 700)
+    svg("give-electrons.svg", BW, 140, b, FULL)
+
+    # Electron gas: cores in the yellow pot, electrons free; legend with the same signs
+    b = bbox(4, 4, 212, 140, BOND_YELLOW, 0.2, 22, 2, "6 5")
+    for y in (46, 106):
+        for x in (44, 110, 176):
+            b += bcore(x, y)
+    for x, y in ((77, 30), (143, 72), (77, 118), (200, 76), (20, 78), (143, 128), (110, 16)):
+        b += bel(x, y, 5)
+    b += bfact(228, 16, BW - 230, 50, wb("cores"), wb("cores-why"), BOND_YELLOW, BOND_YELLOW_T, bcore(248, 41, 11, 14))
+    b += bfact(228, 82, BW - 230, 50, wb("free-electrons"), wb("free-electrons-why"), BOND_YELLOW, BOND_YELLOW_T, bel(248, 107, 6))
+    svg("electron-gas.svg", BW, 148, b, FULL)
+
+    # Metal lattice: three properties, each with a small picture
+    def cores(x0, y0, shift=0):
+        s = ""
+        for r_ in range(2):
+            for c in range(3):
+                s += bcore(x0 + c * 30 + (shift if r_ == 0 else 0), y0 + r_ * 30, 11, 13)
+        return s
+    def cell(x, key, pic):
+        return (bbox(x, 4, 138, 150, BOND_YELLOW, 0.14, 14) + pic
+                + text(x + 69, 120, wb(key), BOND_YELLOW_T, 15, 700) + text(x + 69, 140, wb(key + "-why"), SOFT, 12))
+    p1 = cores(40, 40) + bel(55, 55) + bel(85, 55) + barrow(30, 86, 110, BOND_YELLOW_T)
+    p2 = cores(176, 44, 14) + barrow(174, 24, 222)
+    p3 = (f'  <rect x="318" y="30" width="64" height="56" rx="8" fill="{mix(BOND_YELLOW, 0.35)}" stroke="{BOND_YELLOW}" stroke-width="1.5"/>\n'
+          '  <path d="M330 76 L352 40" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-opacity="0.9"/>\n'
+          '  <path d="M344 78 L364 46" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-opacity="0.8"/>\n'
+          '  <path d="M394 26 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 z" fill="#fde68a" stroke="#d97706" stroke-width="1"/>\n')
+    b = cell(2, "conductor", p1) + cell(148, "malleable", p2) + cell(294, "shiny", p3)
+    svg("metal-properties.svg", BW, 158, b, FULL)
+
+
 if __name__ == "__main__":
-    D.run("chemistry", (basics, ionic, covalent, metallic, which_bond, flashcards))
+    D.run("chemistry", (backs, flashcards))

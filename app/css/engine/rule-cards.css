@@ -75,48 +75,53 @@
 }
 
 /* ---------- Punch card ---------- */
+/* paper, strip and holes in svg.rule-card__paper (with mask: the corner square keeps only the part below the curl);
+   the curled corner is svg.rule-card__corner on top (design/topic-page.md, „Lochkarte als SVG“) */
 .rule-card {
   position: relative;
   display: flex;
-  flex-direction: column;
   min-height: var(--punch-card-height);
   background: var(--punch-card-button);
   border: var(--punch-card-button);
   text-align: left;
+  transition: transform var(--t-fast);
+}
+.rule-card:hover { transform: var(--punch-card-lift); }
+.rule-card:focus-visible { outline: none; }
+.rule-card__sheet {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--punch-card-columns);
+  flex: 1 1 auto;
   filter:
     drop-shadow(1px 0 0 var(--punch-card-border))
     drop-shadow(-1px 0 0 var(--punch-card-border))
     drop-shadow(0 1px 0 var(--punch-card-border))
     drop-shadow(0 -1px 0 var(--punch-card-border))
     var(--punch-card-shadow);
-  transition: transform var(--t-fast), filter var(--t-fast);
+  transition: filter var(--t-fast);
 }
-.rule-card:hover { transform: var(--punch-card-lift); }
-.rule-card:focus-visible { outline: none; }
-.rule-card__sheet {
-  display: grid;
-  grid-template-columns: var(--punch-card-columns);
-  flex: 1 1 auto;
+/* the paper carries fill and mask; its parent draws border and shadow around what is left
+   (a filter on the masked element itself would be cut off by its own mask) */
+.rule-card__paper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
   background: var(--punch-card-fill);
   border-radius: var(--punch-card-radius);
-  overflow: var(--punch-card-overhang);
-  clip-path: var(--punch-card-corner);
+  /* the file's address stays here: a url() inside a custom property is resolved against the page, not this file */
+  mask:
+    var(--punch-card-mask-lower),
+    var(--punch-card-mask-upper),
+    url("../../assets/images/ui/punch-card-corner-mask.svg") right top / var(--corner-size) var(--corner-size) no-repeat;
 }
-.rule-card__strip {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-evenly;
-  align-items: center;
-  background: var(--punch-strip-fill);
-}
-.rule-card__hole {
-  width: var(--hole-size);
-  height: var(--hole-size);
-  background: var(--hole-fill);
-  border-radius: 50%;
-  box-shadow: var(--hole-border);
-}
+.rule-card__strip { fill: var(--punch-strip-fill); }
+.rule-card__strip-shade { fill: var(--strip-shade); }
+.rule-card__strip-light { fill: var(--strip-light); }
 .rule-card__content {
+  position: relative;
+  grid-column: var(--punch-card-content-column);
   display: flex;
   flex-direction: column;
   gap: var(--gap-eyebrow);
@@ -137,14 +142,30 @@
 }
 .rule-card__corner {
   position: absolute;
-  top: -1px;
-  right: -1px;
-  width: var(--corner-size);
-  height: var(--corner-size);
-  background: var(--corner-fill);
-  border-radius: var(--corner-radius);
-  box-shadow: var(--corner-shadow);
-  clip-path: var(--corner-form);
+  top: var(--corner-overhang);
+  right: var(--corner-overhang);
+  width: var(--corner-box);
+  height: var(--corner-box);
+  overflow: visible;
+  pointer-events: none;
+}
+/* the drawn parts in the sprite: the strip colour and the border come from the card through <use> */
+.rule-card-sprite { position: absolute; }
+.rule-card-sprite__hole-deep { stop-color: var(--hole-deep); }
+.rule-card-sprite__hole-mid { stop-color: var(--hole-mid); }
+.rule-card-sprite__hole-rim { stop-color: var(--hole-rim); }
+.rule-card-sprite__hole-shade { stroke: var(--hole-shade); }
+.rule-card-sprite__hole-light { stroke: var(--hole-light); }
+.rule-card-sprite__shadow { fill: var(--corner-shadow); stroke: var(--corner-shadow); }
+.rule-card-sprite__curl { fill: var(--punch-strip-fill); }
+.rule-card-sprite__fold { stroke: var(--corner-fold); }
+.rule-card-sprite__hole-edge, .rule-card-sprite__curl-edge { transition: stroke var(--t-fast); }
+.rule-card-sprite__hole-edge { stroke: var(--punch-card-border); }
+.rule-card-sprite__curl-edge {
+  fill: none;
+  stroke: var(--punch-card-border);
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
 }
 
 /* ---------- Card in the dialog ---------- */
@@ -385,6 +406,9 @@
 }
 .rule-detail .st-orange {
   color: var(--rule-st-orange);
+}
+.rule-detail .st-cyan {
+  color: var(--rule-st-cyan);
 }
 
 /* flash card with a picture (design/cards.md, „Lernkarte mit Bild“): picture → sentence with a line → button */

@@ -1,0 +1,55 @@
+{
+  "title": "i18n:chemistry.explanation.metallic-bond.title",
+  "subtitle": "i18n:chemistry.explanation.metallic-bond.subtitle",
+  "scenes": [
+    {
+      "title": "i18n:chemistry.explanation.metallic-bond.scene-1.heading",
+      "text": "i18n:chemistry.explanation.metallic-bond.scene-1.text",
+      "viewBox": "59 32 483 274",
+      "phoneViewBox": "2 3 255 265"
+    },
+    {
+      "title": "i18n:chemistry.explanation.metallic-bond.scene-2.heading",
+      "text": "i18n:chemistry.explanation.metallic-bond.scene-2.text",
+      "viewBox": "34 2 531 301",
+      "phoneViewBox": "3 0 255 265"
+    },
+    {
+      "title": "i18n:chemistry.explanation.metallic-bond.scene-3.heading",
+      "text": "i18n:chemistry.explanation.metallic-bond.scene-3.text",
+      "viewBox": "35 20 529 300",
+      "phoneViewBox": "0 0 260 270"
+    },
+    {
+      "title": "i18n:chemistry.explanation.metallic-bond.scene-4.heading",
+      "text": "i18n:chemistry.explanation.metallic-bond.scene-4.text",
+      "viewBox": "35 20 529 300",
+      "phoneViewBox": "0 0 260 270"
+    },
+    {
+      "title": "i18n:chemistry.explanation.metallic-bond.scene-5.heading",
+      "text": "i18n:chemistry.explanation.metallic-bond.scene-5.text",
+      "viewBox": "24 21 524 297",
+      "phoneViewBox": "0 0 260 270"
+    },
+    {
+      "title": "i18n:chemistry.explanation.metallic-bond.scene-6.heading",
+      "text": "i18n:chemistry.explanation.metallic-bond.scene-6.text",
+      "viewBox": "32 18 536 304",
+      "phoneViewBox": "0 0 260 270"
+    },
+    {
+      "title": "i18n:chemistry.explanation.metallic-bond.scene-7.heading",
+      "text": "i18n:chemistry.explanation.metallic-bond.scene-7.text",
+      "viewBox": "2 2 596 338",
+      "phoneViewBox": "0 0 260 270"
+    }
+  ],
+  "labels": {
+    "metalAtom": "i18n:chemistry.explanation.metallic-bond.caption.metalAtom",
+    "core": "i18n:chemistry.explanation.metallic-bond.caption.core",
+    "atoms": "i18n:chemistry.explanation.metallic-bond.caption.atoms",
+    "cores": "i18n:chemistry.explanation.metallic-bond.caption.cores",
+    "lattice": "i18n:chemistry.explanation.metallic-bond.caption.lattice"
+  }
+}

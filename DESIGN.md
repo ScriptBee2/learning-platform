@@ -50,7 +50,6 @@ colors:
   paper: "#fffdf5"
   paper-red: "rgba(239, 68, 68, 0.5)"
   rule-card-fold: "#e8e3d8"
-  rule-card-fold-shade: "#e6dfd3"
   black: "#000"
   draw-slate-50: "#f8fafc"
   draw-slate-200: "#e2e8f0"
@@ -304,7 +303,7 @@ Alle Werte sind CSS-Variablen auf `:root`. **Im Seiten-CSS keine eigenen Hex-Far
 | `--border` / `--border-strong` | Trennlinien / kräftigere Ränder |
 | `--sidebar-edge` | Kante von Seitenleiste, Leiste, Karteikarten und Lernkarten |
 | `--card-rule`, `--card-grid` | Linien der Lernkarten / Linien des Karo-Papiers (`--checks`) |
-| `--rule-card-edge`, `--rule-card-fold-shade` | Rand und Eselsohr der Lochkarte (`--rule-card-fold` gibt es in `theme.css`, es wird nicht benutzt) |
+| `--rule-card-edge` | Rand der Lochkarte, der Löcher und der eingerollten Ecke (`--rule-card-fold` gibt es in `theme.css`, es wird nicht benutzt) |
 | `--neutral` | neutrales Grau: Rand von Kontur-Knöpfen (`.btn`, `.sbs-row`), Basis für graue Mischungen |
 | `--line-control` | 2-px-Rand von Auswahl-Elementen (`.choice`, `.chip`) |
 | `--backdrop`, `--backdrop-soft` | Schleier hinter Dialogen / hinter der Rückfrage |
@@ -346,7 +345,6 @@ Farben, die es als Token gibt, nie als Zahl schreiben, auch nicht in `color-mix(
 | `--shadow-sidebar` / `--shadow-handle` | `-5px 0 16px` schwarz 10 % / `-5px 0 10px` schwarz 8 % |
 | `--shadow-bottombar` | `0 -4px 14px` schwarz 6 % |
 | `--shadow-tab` / `--shadow-tab-calm` | `0 -4px 10px` schwarz 12 % / `0 -2px 6px` schwarz 6 % |
-| `--rule-card-fold-shadow` | `-2px 2px 4px` schwarz 8 % |
 | `--checks` | Kästchen 14 px, Linien 1 px `--card-grid`: `--checks-cross` = `repeating-linear-gradient(transparent 0 13px, var(--card-grid) 13px 14px)`, `--checks-long` = dasselbe mit `90deg`; `--checks` = beide. Die erste Linie liegt bei 13 px (unten bzw. rechts im ersten Kästchen) |
 | Seitenhintergrund | an `body`, steht fest (`background-attachment: fixed`): `--bg`, darüber waagerechte Linien `linear-gradient(var(--paper-line) 1px, transparent 1px)` in `background-size: 100% 28px` (Linie oben in jedem 28-px-Streifen), dazu die senkrechte Randlinie 2 px `--paper-margin` 44 px vom linken Rand (dritte Hintergrundebene an `body`: `linear-gradient(90deg, transparent 44px, var(--paper-margin) 44px 46px, transparent 46px)`) |
 | (Variable) | `--page-pattern` an `body` (`background`): Randlinie, Linien und `--bg` in einem Wert, alles `fixed`; keine `::before`-Linie |
@@ -467,7 +465,7 @@ Holzschilder, Maskottchen mit Sprechblase, Lochkarten-Bilder, der Lernkarten-Kas
 Die Baustein-Dateien in `design/` zeigen jeden Baustein als **Bild** (was wo steht), als **Baum** (wie es gebaut ist) und als **Variablen-Tabelle** (wie es aussieht, [Variablen-Tabellen](#variablen-tabellen)). Abstände kommen aus „Abstände nach Beziehung“ oben; eigene Werte nur mit dem Vermerk „(keine Beziehung passt)“.
 
 - Reihenfolge im Baum = Reihenfolge im HTML = Reihenfolge auf dem Bildschirm. Ausnahme: In einem Raster mit Bereichen bestimmt der Bereich die Lage (Karteikarte am PC: Titel im HTML nach dem Icon, auf dem Bildschirm im Kopfband darüber).
-- Jedes sichtbare Teil ist ein Element im Baum, auch Streifen, Löcher und Ecken. Nichts wird gemalt (kein `::before`/`::after`, kein Verlauf als Teil). Erlaubt bleiben: Linien an der Kante eines Behälters als `border`, Muster als Hintergrund (`--checks-cross`, `--checks-long`, Heftlinien der Seite), Aufzählungszeichen von Listen (`list-style`) und ein Verlauf als Fläche eines Elements, wenn die Tabelle ihn nennt (Eselsohr).
+- Jedes sichtbare Teil ist ein Element im Baum, auch Streifen, Löcher und Ecken. Nichts wird gemalt (kein `::before`/`::after`, kein Verlauf als Teil). Erlaubt bleiben: Linien an der Kante eines Behälters als `border`, Muster als Hintergrund (`--checks-cross`, `--checks-long`, Heftlinien der Seite), Aufzählungszeichen von Listen (`list-style`) und ein Verlauf als Fläche eines Elements, wenn die Tabelle ihn nennt (Papier der Lochkarte). Gezeichnete Teile in einem SVG (Loch und eingerollte Ecke der Lochkarte) sind eigene Elemente.
 - PC und Handy haben dasselbe HTML. Das Handy ändert das Layout eines Behälters oder blendet ein Teil aus („nur PC“, „nur Handy“), aber auch das nur über Variablen (Schema siehe [Variablen-Tabellen](#variablen-tabellen), „Layout-Wechsel“). Regeln für Teile, die es nur auf dem Handy gibt, stehen im Handy-Teil (auch dort liest jede Eigenschaft nur `var(…)`; das ist kein Widerspruch zu „das Handy stellt nur Variablen um“, das für Teile gilt, die es auf beiden Geräten gibt) der CSS.
 - Abstände: Haben alle Kinder eines Behälters dieselbe Beziehung, bekommt der Behälter `gap`. Ist das Teil davor ausgeblendet („nur PC“, „nur Handy“, `hidden`), gilt die Beziehung zum nächsten sichtbaren Teil davor; ist keins da, der Rand des Behälters. Wer einen Mindestabstand vor „unten angeschlagen“ trägt, regelt allein die Zeile „unten angeschlagen“ der Lage-Tabelle. Sonst bekommt jedes Kind `margin-top` mit dem Wert seiner Beziehung zum Teil davor.
 - Ein Behälter, dessen Kinder den Rand selbst tragen (Dialog: Titelzeile und Inhalt), hat kein `padding`.
@@ -591,7 +589,7 @@ Schriftgrößen immer aus dieser Skala. Ausnahmen:
 
 ### Formen, Schatten, Ebenen, Bewegung
 
-- **Radien** (eigene Werte nur, wo eine Tabelle sie nennt: Tooltip-Ecke 6 px, Kärtchen 10 px): `--r-sm` 8 (×, kleine Kästen) · `--r-md` 12 (Knöpfe, Kästen, Auswahl) · `--r-lg` 16 (Bühne) · `--r-xl` 20 (Dialoge) · `--r-2xl` 24 (zurzeit ungenutzt) · `--r-pill` (Chips, Pillen-Knöpfe). Papier-Teile sind fast eckig: Post-it und Kapitel-Streifen 2 px, Blatt 3 px, Karteikarte und Lernkarte 4 px, Lochkarte 10 px (Eselsohr-Ecke 0), Front des Lernkarten-Kastens 4 4 10 10.
+- **Radien** (eigene Werte nur, wo eine Tabelle sie nennt: Tooltip-Ecke 6 px, Kärtchen 10 px): `--r-sm` 8 (×, kleine Kästen) · `--r-md` 12 (Knöpfe, Kästen, Auswahl) · `--r-lg` 16 (Bühne) · `--r-xl` 20 (Dialoge) · `--r-2xl` 24 (zurzeit ungenutzt) · `--r-pill` (Chips, Pillen-Knöpfe). Papier-Teile sind fast eckig: Post-it und Kapitel-Streifen 2 px, Blatt 3 px, Karteikarte und Lernkarte 4 px, Lochkarte 10 px, Front des Lernkarten-Kastens 4 4 10 10.
 - **Schatten** (`theme.css`): `--shadow-sm` aufliegendes Papier · `--shadow-md` angehoben (Hover) · `--shadow-lg` Dialoge · `--shadow-inset` vertiefte Spielflächen. Für einzelne Teile gibt es benannte Schatten (Werte oben); neue Teile nehmen einen davon. Farbige Leuchteffekte mit `color-mix()` aus `--accent` sind erlaubt.
 - **Ebenen** (`z-index`): `--z-raised` 2 · `--z-back` 5 (Kopf, Holzschilder) · `--z-sidebar` 8 (Seitenleiste, Ansichten auf dem Handy) · `--z-float` 9 (Maskottchen über `--mascot-z`) · `--z-bottombar` 10 (untere Leiste) · `--z-overlay` 11 (Dialoge) · `--z-tooltip` 20 (Tooltip, Rückfrage). Keine anderen Zahlen; innerhalb eines Spiels sind kleine Zahlen für die eigene Bühne erlaubt.
 - **Bewegung:** `--t-fast` (0,15 s) für Hover: es gehen die Eigenschaften über, die die Hover-Zeile einer Tabelle umstellt (transform, box-shadow, background, border-color, filter, color). `--t-base` (0,25 s) für Auf- und Zuklappen: Seitenleiste und Kapitel-Pfeil (transform), Platz rechts (padding-right). `prefers-reduced-motion`: alle Übergänge 0,01 ms. Dialoge erscheinen mit der gemeinsamen Animation aus `base.css` (kurz vergrößern, 0,18 s), keine eigenen `@keyframes` für Dialoge. `prefers-reduced-motion` schaltet alles ab.

@@ -211,6 +211,36 @@ export function chemistryTools({ svg, el, txt, tween, wait, polar, ease, element
     return L;
   }
 
+  // an ion or atomic core like the atoms of the bond film (ionic and metallic bond): light disc, full ring, coloured
+  // core (tone), the charge sign ("+", "-" or none) as a white line in the middle. r = radius; everything grows with it
+  function ion(x, y, o) {
+    const r = o.r, k = r / 34, core = 13 * k + 4, h = core * 0.5;
+    const g = el("g", { class: "tone-" + categoryClass(o.tone), transform: `translate(${x} ${y})` });
+    el("circle", { r, class: "ion-bg" }, g);
+    el("circle", { r, class: "ion-ring", "stroke-width": 3.2 * k + 0.6 }, g);
+    el("circle", { r: core, class: "atom-core" }, g);
+    if (o.sign) el("path", { d: `M${-h} 0 H${h}` + (o.sign === "+" ? ` M0 ${-h} V${h}` : ""), class: "ion-sign", "stroke-width": 2.6 * k + 1 }, g);
+    g._x = x; g._y = y;
+    g.moveTo = (nx, ny) => { g._x = nx; g._y = ny; g.setAttribute("transform", `translate(${nx} ${ny})`); };
+    return g;
+  }
+
+  // a quiet arrow with heads at both ends (attraction, repulsion), from distance a to distance b from (x, y) in
+  // direction angle (radians); starts hidden
+  function pull(x, y, angle, a, b) {
+    const c = Math.cos(angle), s = Math.sin(angle), h = 8;
+    const p = d => [x + c * d, y + s * d];
+    const [x1, y1] = p(a), [x2, y2] = p(b);
+    const head = (px, py, dir) => `M${px - dir * c * h - s * h * 0.6} ${py - dir * s * h + c * h * 0.6} L${px} ${py} L${px - dir * c * h + s * h * 0.6} ${py - dir * s * h - c * h * 0.6}`;
+    return el("path", { d: `M${x1} ${y1} L${x2} ${y2} ${head(x1, y1, -1)} ${head(x2, y2, 1)}`, class: "pull", opacity: 0 });
+  }
+
+  // the frame around a lattice of cols × rows (pitch apart, first centre at x0, y0), pad beyond the outer centres
+  function latticeFrame(x0, y0, cols, rows, pitch, pad) {
+    return el("rect", { x: x0 - pad, y: y0 - pad, width: (cols - 1) * pitch + 2 * pad, height: (rows - 1) * pitch + 2 * pad,
+      rx: pad * 0.7, class: "lattice-frame" });
+  }
+
   function atomLabel(sym) {
     return sym + "  (" + elementNames[sym] + ")";
   }
@@ -229,6 +259,6 @@ export function chemistryTools({ svg, el, txt, tween, wait, polar, ease, element
 
   return {
     SHELL_RADII, ROMAN, MAIN_GROUPS, SLOTS, atomLabel, textLines,
-    makeAtom, popCore, popElectron, drawShell, buildAtom, showAll, markOuter, miniTable, lewis, lewisPos
+    makeAtom, popCore, popElectron, drawShell, buildAtom, showAll, markOuter, miniTable, lewis, lewisPos, ion, pull, latticeFrame
   };
 }

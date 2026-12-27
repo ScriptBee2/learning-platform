@@ -1,16 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 156" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
-  <defs><marker id="p" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker><marker id="o" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b45309"/></marker></defs>
-  <line x1="48" y1="50" x2="92" y2="50" stroke="#1e293b" stroke-width="6"/>
-  <circle cx="46" cy="50" r="16" fill="#22d3ee"/>
-  <circle cx="94" cy="50" r="16" fill="#22d3ee"/>
-  <line x1="168" y1="100" x2="212" y2="100" stroke="#1e293b" stroke-width="6"/>
-  <circle cx="166" cy="100" r="16" fill="#22d3ee"/>
-  <circle cx="214" cy="100" r="16" fill="#22d3ee"/>
-  <line x1="278" y1="46" x2="322" y2="46" stroke="#1e293b" stroke-width="6"/>
-  <circle cx="276" cy="46" r="16" fill="#22d3ee"/>
-  <circle cx="324" cy="46" r="16" fill="#22d3ee"/>
-  <line x1="110.4" y1="61.4" x2="149.6" y2="88.6" stroke="#64748b" stroke-width="2.5" stroke-dasharray="3 5"/>
-  <line x1="229.1" y1="86.9" x2="260.9" y2="59.1" stroke="#64748b" stroke-width="2.5" stroke-dasharray="3 5"/>
-  <text x="70.0" y="98.0" fill="#1e293b" font-size="22" font-weight="700" data-i18n="chemistry.image.word.strong"></text>
-  <text x="255.0" y="146.0" fill="#64748b" font-size="22" font-weight="700" data-i18n="chemistry.image.word.weak"></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 438 158" data-width="full" font-family="Lern Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="middle">
+  <rect x="4" y="4" width="196" height="150" rx="16" fill="#ebf7f4" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <g transform="translate(52 46) rotate(-15)">
+  <circle cx="-17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="0" cy="0" r="15" fill="#b0ecf2" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="0.2" y="4.5" fill="#155e75" font-size="13" font-weight="700" data-i18n="chemistry.image.molecules.1"></text>
+  </g>
+  <g transform="translate(148 40) rotate(20)">
+  <circle cx="-17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="0" cy="0" r="15" fill="#b0ecf2" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="0.2" y="4.5" fill="#155e75" font-size="13" font-weight="700" data-i18n="chemistry.image.molecules.2"></text>
+  </g>
+  <g transform="translate(100 104) rotate(5)">
+  <circle cx="-17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="0" cy="0" r="15" fill="#b0ecf2" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="0.2" y="4.5" fill="#155e75" font-size="13" font-weight="700" data-i18n="chemistry.image.molecules.3"></text>
+  </g>
+  <g transform="translate(40 126) rotate(30)">
+  <circle cx="-17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="0" cy="0" r="15" fill="#b0ecf2" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="0.2" y="4.5" fill="#155e75" font-size="13" font-weight="700" data-i18n="chemistry.image.molecules.4"></text>
+  </g>
+  <g transform="translate(162 118) rotate(-25)">
+  <circle cx="-17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="17" cy="13" r="9" fill="#cee0f6" stroke="#60a5fa" stroke-width="1.3"/>
+  <circle cx="0" cy="0" r="15" fill="#b0ecf2" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="0.2" y="4.5" fill="#155e75" font-size="13" font-weight="700" data-i18n="chemistry.image.molecules.5"></text>
+  </g>
+  <rect x="216" y="22" width="216" height="50" rx="12" fill="#daf4f3" stroke="#22d3ee" stroke-width="1.8"/>
+  <text x="230.0" y="44.0" fill="#155e75" font-size="15" font-weight="700" text-anchor="start" data-i18n="chemistry.image.word.back-insulator"></text>
+  <text x="230.0" y="61.0" fill="#475569" font-size="12.5" text-anchor="start" data-i18n="chemistry.image.word.back-insulator-why"></text>
+  <rect x="216" y="84" width="216" height="50" rx="12" fill="#daf4f3" stroke="#22d3ee" stroke-width="1.8"/>
+  <text x="230.0" y="106.0" fill="#155e75" font-size="15" font-weight="700" text-anchor="start" data-i18n="chemistry.image.word.back-low-boiling"></text>
+  <text x="230.0" y="123.0" fill="#475569" font-size="12.5" text-anchor="start" data-i18n="chemistry.image.word.back-low-boiling-why"></text>
 </svg>

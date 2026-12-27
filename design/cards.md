@@ -142,7 +142,7 @@ div.bigcard__body.card-front             Spalte
 | Klasse | Variable | wirkt auf | PC | Handy |
 |---|---|---|---|---|
 | `.card-front__image svg` | `--card-front-image-max` | max-height (dazu `width: 100%`, `height: auto`) | 190px | wie PC |
-| `.card-front__image svg[data-width="full"]` | `--card-front-image-max` | (breite Bilder mit viel Text, heute „Welche Bindung?“: immer volle Breite) | none | wie PC |
+| `.card-front__image svg[data-width="full"]` | `--card-front-image-max` | (breite Bilder mit viel Text: immer volle Breite) | none | wie PC |
 | `.card-front__words` | `--card-front-words-line` | border-left | 3px solid `--accent` | wie PC |
 | `.card-front__words` | `--card-front-words-size` | font-size | `--fs-lg` | wie PC |
 | `.card-front__words` | `--card-front-words-row` | line-height | `--lh-relaxed` | wie PC |
@@ -271,6 +271,7 @@ div.bigcard__body.rule-detail            Spalte (Kasten → Kasten: `gap-box`)
 | `.rule-detail .st-green` | `--rule-st-green` | color | `--green-text` | wie PC |
 | `.rule-detail .st-yellow` | `--rule-st-yellow` | color | `--draw-yellow-600` | wie PC |
 | `.rule-detail .st-orange` | `--rule-st-orange` | color | `--draw-amber-700` | wie PC |
+| `.rule-detail .st-cyan` | `--rule-st-cyan` | color | `--draw-cyan-700` | wie PC |
 | `.steps--lines .steps__num` | `--num-border` | border | none | wie PC |
 | `.rule-detail__box .eyebrow` | `--eyebrow-gap` | margin-bottom (Eyebrow → Inhalt) | `gap-eyebrow` | wie PC |
 | `.rule-detail__box p` | `--prose-row` | line-height | `--lh-relaxed` | wie PC |
@@ -326,7 +327,8 @@ div.rc-sentence-big                          der Satz groß, Text mittig
 ## Bilder (SVG)
 
 - Lochkarten-Bilder liegen in `assets/images/`, gezeichnet von `python3 tools/images/chemistry.py` bzw. `math.py` mit dem gemeinsamen Werkzeugkasten `tools/images/draw.py` (Palette mit fester Bedeutung, nie von Hand ändern). viewBox etwa 480 × 155, Schrift 22–24 Einheiten (auf der Karte gut 15 px), höchstens drei kurze Beschriftungen, Beispiele aus der Karte.
-- Schrift der Seite („Lern Sans“). Symbole mittig nach ihrer echten Tinte (gemessen mit `tools/images/font.mjs`), Elektronenpunkte immer mit `DOT_GAP` zum Buchstabenrand.
+- Schrift der Seite („Lern Sans“). Symbole mittig nach ihrer echten Tinte (gemessen mit `tools/images/font.mjs`).
+- **Chemie, Rückseiten der Bindungsarten** (`backs()` in `tools/images/chemistry.py`): Stil wie das Bild der Karte „Bindungsarten“ (`card-bond-choice.svg`). 438 breit, `data-width="full"`, helle runde Kästen (Fläche 16 %, Rand voll), Titel 15, kleine Zeile 12,5–13. Farben mit fester Bedeutung: Metall Bernstein, Nichtmetall Cyan, Ionen Blau, Metallbindung Gelb (Atomrumpf gelb mit rotem Plus), Plus Rot, Minus Blau, Elektronen Gelb, Edelgas und bindendes Paar Grün. Eine Legende rechts zeigt dasselbe Zeichen wie das Bild. Text hat im Kasten rechts mindestens 10 Einheiten Luft, in Deutsch und Englisch.
 - **Abstände konsistent:** Zwischen Teilen, die nebeneinander stehen, liegt überall derselbe Abstand, im Skript berechnet (`row()`, `GAP` in `tools/images/math.py`). Was gewölbt oder schmal ist (Klammer, Doppelpunkt), wird so gesetzt, dass der Abstand gleich **wirkt**. Zeilen stehen genau untereinander. Vor dem Abgeben im Browser ansehen, in jeder Sprache.
 - Jeder Text im SVG ist leer und trägt `data-i18n` ([Texte und Sprachen](i18n.md)). Jedes Bild gibt es nur einmal.
 

@@ -250,7 +250,10 @@
         }
       ],
       "explain": [
-        "octet-rule"
+        "octet-rule",
+        "ionic-bond",
+        "covalent-bond",
+        "metallic-bond"
       ]
     },
     {
