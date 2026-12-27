@@ -5,31 +5,31 @@
     {
       "title": "i18n:chemistry.explanation.periods.scene-1.heading",
       "text": "i18n:chemistry.explanation.periods.scene-1.text",
-      "viewBox": "0 5 591 335",
-      "phoneViewBox": "0 0 260 270"
+      "viewBox": "78 36 474 268",
+      "phoneViewBox": "1 0 259 269"
     },
     {
       "title": "i18n:chemistry.explanation.periods.scene-2.heading",
       "text": "i18n:chemistry.explanation.periods.scene-2.text",
-      "viewBox": "36 0 564 320",
-      "phoneViewBox": "0 0 260 270"
+      "viewBox": "0 0 600 340",
+      "phoneViewBox": "2 1 256 266"
     },
     {
       "title": "i18n:chemistry.explanation.periods.scene-3.heading",
       "text": "i18n:chemistry.explanation.periods.scene-3.text",
       "viewBox": "0 0 600 340",
-      "phoneViewBox": "3 0 257 267"
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.periods.scene-4.heading",
       "text": "i18n:chemistry.explanation.periods.scene-4.text",
-      "viewBox": "0 0 600 340",
-      "phoneViewBox": "0 0 260 270"
+      "viewBox": "104 15 486 275",
+      "phoneViewBox": "10 0 240 249"
     },
     {
       "title": "i18n:chemistry.explanation.periods.scene-5.heading",
       "text": "i18n:chemistry.explanation.periods.scene-5.text",
-      "viewBox": "27 18 569 322",
+      "viewBox": "107 0 493 279",
       "phoneViewBox": "0 0 260 270"
     },
     {
@@ -40,17 +40,19 @@
     }
   ],
   "labels": {
-    "readLikeBook": "i18n:chemistry.explanation.periods.caption.read-like-book",
-    "period": "i18n:chemistry.explanation.periods.caption.period",
+    "periodName": "i18n:chemistry.explanation.periods.caption.period-name",
+    "shellsEqual": "i18n:chemistry.explanation.periods.caption.shells-equal",
     "shells": "i18n:chemistry.explanation.periods.caption.shells",
-    "mainGroupsNote": "i18n:chemistry.explanation.periods.caption.main-groups-note",
-    "mainGroupOuterOne": "i18n:chemistry.explanation.periods.caption.main-group-outer-one",
-    "mainGroupOuterMany": "i18n:chemistry.explanation.periods.caption.main-group-outer-many",
-    "oneOuterElectron": "i18n:chemistry.explanation.periods.caption.one-outer-electron",
-    "alkaliMetals": "i18n:chemistry.explanation.periods.caption.alkali-metals",
-    "mainGroup": "i18n:chemistry.explanation.periods.caption.main-group",
-    "periodShells": "i18n:chemistry.explanation.periods.caption.period-shells",
-    "mainGroupOuter": "i18n:chemistry.explanation.periods.caption.main-group-outer",
-    "transitionGroups": "i18n:chemistry.explanation.periods.caption.transition-groups"
+    "valenceOne": "i18n:chemistry.explanation.periods.caption.valence-one",
+    "valenceMany": "i18n:chemistry.explanation.periods.caption.valence-many",
+    "metalsWhere": "i18n:chemistry.explanation.periods.caption.metals-where",
+    "nonmetalsWhere": "i18n:chemistry.explanation.periods.caption.nonmetals-where",
+    "enIncreases": "i18n:chemistry.explanation.periods.caption.en-increases",
+    "increases": "i18n:chemistry.explanation.periods.caption.increases",
+    "sumGroup": "i18n:chemistry.explanation.periods.caption.sum-group",
+    "sumPeriod": "i18n:chemistry.explanation.periods.caption.sum-period",
+    "metals": "i18n:chemistry.explanation.periods.caption.metals",
+    "nonmetals": "i18n:chemistry.explanation.periods.caption.nonmetals",
+    "electronegativity": "i18n:chemistry.explanation.periods.caption.electronegativity"
   }
 }

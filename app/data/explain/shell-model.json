@@ -5,45 +5,54 @@
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-1.heading",
       "text": "i18n:chemistry.explanation.shell-model.scene-1.text",
-      "viewBox": "72 24 457 259",
-      "phoneViewBox": "11 0 237 246"
+      "viewBox": "48 33 523 296",
+      "phoneViewBox": "1 10 246 256"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-2.heading",
       "text": "i18n:chemistry.explanation.shell-model.scene-2.text",
-      "viewBox": "0 0 600 340",
-      "phoneViewBox": "10 10 250 260"
+      "viewBox": "62 8 477 270",
+      "phoneViewBox": "15 0 230 239"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-3.heading",
       "text": "i18n:chemistry.explanation.shell-model.scene-3.text",
-      "viewBox": "0 0 600 340",
-      "phoneViewBox": "5 10 250 260"
+      "viewBox": "72 68 456 258",
+      "phoneViewBox": "46 77 169 175"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-4.heading",
       "text": "i18n:chemistry.explanation.shell-model.scene-4.text",
-      "viewBox": "0 0 600 340",
-      "phoneViewBox": "5 10 250 260"
+      "viewBox": "72 68 456 258",
+      "phoneViewBox": "46 77 169 175"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-5.heading",
       "text": "i18n:chemistry.explanation.shell-model.scene-5.text",
-      "viewBox": "51 58 498 282",
-      "phoneViewBox": "35 72 191 198"
+      "viewBox": "7 4 593 336",
+      "phoneViewBox": "0 0 260 270"
     },
     {
       "title": "i18n:chemistry.explanation.shell-model.scene-6.heading",
       "text": "i18n:chemistry.explanation.shell-model.scene-6.text",
-      "viewBox": "0 0 600 340",
+      "viewBox": "7 4 586 332",
       "phoneViewBox": "0 0 260 270"
     }
   ],
   "labels": {
     "atomicNumber": "i18n:chemistry.explanation.shell-model.caption.atomic-number",
     "electrons": "i18n:chemistry.explanation.shell-model.caption.electrons",
-    "shellFull": "i18n:chemistry.explanation.shell-model.caption.shell-full",
     "periodShells": "i18n:chemistry.explanation.shell-model.caption.period-shells",
-    "mainGroupOuter": "i18n:chemistry.explanation.shell-model.caption.main-group-outer"
+    "valenceGroupOne": "i18n:chemistry.explanation.shell-model.caption.valence-group-one",
+    "valenceGroup": "i18n:chemistry.explanation.shell-model.caption.valence-group",
+    "atomCore": "i18n:chemistry.explanation.shell-model.caption.atom-core",
+    "protons": "i18n:chemistry.explanation.shell-model.caption.protons",
+    "neutrons": "i18n:chemistry.explanation.shell-model.caption.neutrons",
+    "atomShellShells": "i18n:chemistry.explanation.shell-model.caption.atom-shell-shells",
+    "atomShell": "i18n:chemistry.explanation.shell-model.caption.atom-shell",
+    "shellsBracket": "i18n:chemistry.explanation.shell-model.caption.shells-bracket",
+    "electronsSign": "i18n:chemistry.explanation.shell-model.caption.electrons-sign",
+    "valenceElectron": "i18n:chemistry.explanation.shell-model.caption.valence-electron",
+    "valenceShell": "i18n:chemistry.explanation.shell-model.caption.valence-shell"
   }
 }

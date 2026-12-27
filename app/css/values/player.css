@@ -58,8 +58,8 @@
   --electron-inner-stroke: var(--draw-stone-400);
   --electron-bond-stroke: var(--draw-green-900);
   --ring: var(--draw-slate-600);
-  --pt-row: var(--cyan);
-  --pt-col: var(--amber);
+  --pt-row: var(--draw-amber-600);
+  --pt-col: var(--st-blue);
   --pt-cell: var(--draw-slate-700);
   --pt-symbol: var(--draw-slate-300);
   --pt-hot: var(--shine);
@@ -336,6 +336,304 @@
 }
 .expl-stage .pt.on .pt-label {
   --pt-label-fill: var(--on-accent);
+}
+.expl-stage .note.text-metal {
+  --note-fill: var(--st-purple);
+}
+.expl-stage .note.text-nonmetal {
+  --note-fill: var(--st-green);
+}
+/* Lewis notation: electron pairs and bonds as lines, arrow, labels */
+.expl-stage .lewis-pair {
+  --lewis-line: var(--st-yellow);
+  --lewis-line-width: 4;
+}
+.expl-stage .lewis-bond {
+  --lewis-line: var(--st-green);
+  --lewis-line-width: 5;
+}
+.expl-stage .lewis-arrow {
+  --lewis-line: var(--text-muted);
+  --lewis-line-width: 3;
+}
+.expl-stage .lewis-label {
+  --lewis-label-fill: var(--text);
+  --lewis-label-size: 20px;
+  --lewis-label-weight: var(--weight-bold);
+}
+.expl-stage .lewis-label--sub {
+  --lewis-label-fill: var(--text-muted);
+  --lewis-label-size: 15px;
+}
+.expl-stage .lewis-label--small {
+  --lewis-label-size: 15px;
+}
+.expl-stage .lewis-label--small.lewis-label--sub {
+  --lewis-label-size: 11px;
+}
+/* atom as a cut sphere (shell model, Vorab): colours of the gradient stops, surfaces, lines and labels */
+.expl-stage .atom3d-stop {
+  --atom3d-stop-opacity: 1;
+}
+.expl-stage .atom3d-stop--shell-1 {
+  --atom3d-stop-color: var(--draw-cyan-50);
+}
+.expl-stage .atom3d-stop--shell-2 {
+  --atom3d-stop-color: var(--draw-cyan-300);
+}
+.expl-stage .atom3d-stop--shell-3 {
+  --atom3d-stop-color: var(--draw-cyan-700);
+}
+.expl-stage .atom3d-stop--cut-1 {
+  --atom3d-stop-color: var(--shine);
+}
+.expl-stage .atom3d-stop--cut-2 {
+  --atom3d-stop-color: var(--draw-slate-200);
+}
+.expl-stage .atom3d-stop--band-1 {
+  --atom3d-stop-color: var(--draw-cyan-50);
+}
+.expl-stage .atom3d-stop--band-2 {
+  --atom3d-stop-color: color-mix(in srgb, var(--draw-cyan-300) 60%, var(--draw-cyan-50));
+}
+.expl-stage .atom3d-stop--proton-1 {
+  --atom3d-stop-color: color-mix(in srgb, var(--draw-red-500) 30%, var(--shine));
+}
+.expl-stage .atom3d-stop--proton-2 {
+  --atom3d-stop-color: var(--draw-red-500);
+}
+.expl-stage .atom3d-stop--proton-3 {
+  --atom3d-stop-color: var(--red-text);
+}
+.expl-stage .atom3d-stop--neutron-1 {
+  --atom3d-stop-color: var(--draw-slate-50);
+}
+.expl-stage .atom3d-stop--neutron-2 {
+  --atom3d-stop-color: color-mix(in srgb, var(--draw-slate-300) 50%, var(--draw-slate-500));
+}
+.expl-stage .atom3d-stop--neutron-3 {
+  --atom3d-stop-color: var(--draw-slate-600);
+}
+.expl-stage .atom3d-stop--electron-1 {
+  --atom3d-stop-color: var(--draw-slate-50);
+}
+.expl-stage .atom3d-stop--electron-2 {
+  --atom3d-stop-color: var(--electron-inner);
+}
+.expl-stage .atom3d-stop--electron-3 {
+  --atom3d-stop-color: color-mix(in srgb, var(--draw-stone-400) 70%, var(--black));
+}
+.expl-stage .atom3d-stop--valence-1 {
+  --atom3d-stop-color: color-mix(in srgb, var(--draw-yellow-200) 40%, var(--shine));
+}
+.expl-stage .atom3d-stop--valence-2 {
+  --atom3d-stop-color: var(--draw-yellow-400);
+}
+.expl-stage .atom3d-stop--valence-3 {
+  --atom3d-stop-color: var(--draw-yellow-700);
+}
+.expl-stage .atom3d-stop--shine-1 {
+  --atom3d-stop-color: var(--shine);
+  --atom3d-stop-opacity: 0.75;
+}
+.expl-stage .atom3d-stop--shine-2 {
+  --atom3d-stop-color: var(--shine);
+  --atom3d-stop-opacity: 0.35;
+}
+.expl-stage .atom3d-stop--shine-3 {
+  --atom3d-stop-color: var(--shine);
+  --atom3d-stop-opacity: 0;
+}
+.expl-stage .atom3d__shadow {
+  --atom3d-shadow-fill: var(--black);
+  --atom3d-shadow-opacity: 0.12;
+}
+.expl-stage .atom3d__band {
+  --atom3d-line: var(--draw-cyan-600);
+  --atom3d-line-width: 1.5;
+}
+.expl-stage .atom3d__cut {
+  --atom3d-line: var(--draw-cyan-300);
+  --atom3d-line-width: 1;
+}
+.expl-stage .atom3d__shell {
+  --atom3d-line: var(--draw-slate-500);
+  --atom3d-line-width: 1.5;
+}
+.expl-stage .atom3d__glow {
+  --atom3d-line: var(--cyan);
+  --atom3d-line-width: 6;
+  --atom3d-line-opacity: 0.35;
+}
+.expl-stage .atom3d__valence {
+  --atom3d-line: var(--draw-cyan-600);
+  --atom3d-line-width: 2.5;
+}
+.expl-stage .atom3d__plus {
+  --atom3d-plus-fill: var(--shine);
+  --atom3d-plus-size: 11px;
+  --atom3d-plus-weight: var(--weight-bold);
+}
+.expl-stage .atom3d-tag--core, .expl-stage .atom3d-tag__text--core {
+  --atom3d-tag-color: var(--st-red);
+}
+.expl-stage .atom3d-tag__text--proton {
+  --atom3d-tag-color: var(--red-text);
+}
+.expl-stage .atom3d-tag__text--neutron {
+  --atom3d-tag-color: var(--draw-slate-500);
+}
+.expl-stage .atom3d-tag--shell, .expl-stage .atom3d-tag__text--shell {
+  --atom3d-tag-color: var(--draw-slate-700);
+}
+.expl-stage .atom3d-tag__text--shell-sub {
+  --atom3d-tag-color: var(--draw-slate-600);
+}
+.expl-stage .atom3d-tag--valence, .expl-stage .atom3d-tag__text--valence {
+  --atom3d-tag-color: var(--st-yellow);
+}
+.expl-stage .atom3d-tag--outer, .expl-stage .atom3d-tag__text--outer {
+  --atom3d-tag-color: var(--draw-cyan-600);
+}
+.expl-stage .atom3d-tag {
+  --atom3d-tag-line: 1.5;
+}
+.expl-stage .atom3d-tag__text {
+  --atom3d-tag-size: 20px;
+  --atom3d-tag-weight: var(--weight-bold);
+}
+.expl-stage .atom3d-tag__text--sub {
+  --atom3d-tag-size: 15px;
+}
+.expl-stage .atom3d-tag__text--small {
+  --atom3d-tag-size: 13px;
+}
+.expl-stage .atom3d-tag__text--small.atom3d-tag__text--sub {
+  --atom3d-tag-size: 11px;
+}
+/* full tile of an element, as in the periodic table (shell model, step 2) */
+.expl-stage .pt-tile__number, .expl-stage .pt-tile__en, .expl-stage .pt-tile__mass, .expl-stage .pt-tile__sym, .expl-stage .pt-tile__name {
+  --pt-tile-fill: var(--draw-slate-900);
+  --pt-tile-weight: var(--weight-bold);
+}
+.expl-stage .pt-tile__number {
+  --pt-tile-size: 16px;
+}
+.expl-stage .pt-tile__en, .expl-stage .pt-tile__name {
+  --pt-tile-size: 11px;
+}
+.expl-stage .pt-tile__mass {
+  --pt-tile-size: 13px;
+}
+.expl-stage .pt-tile__sym {
+  --pt-tile-size: 40px;
+}
+.expl-stage .note.text-number {
+  --note-fill: var(--st-red);
+}
+.expl-stage .note.text-electron {
+  --note-fill: var(--st-yellow);
+}
+/* periodic table in the style of the flashcard (periods): boxes, frames, column heads, symbols, trend arrows */
+.expl-stage .pt-card {
+  --pt-card-fill: var(--draw-slate-300);
+}
+.expl-stage .pt-card--period {
+  --pt-card-fill: var(--pt-row);
+}
+.expl-stage .pt-card--period-light {
+  --pt-card-fill: var(--draw-amber-200);
+}
+.expl-stage .pt-card--group {
+  --pt-card-fill: var(--pt-col);
+}
+.expl-stage .pt-card--group-light {
+  --pt-card-fill: color-mix(in srgb, var(--draw-sky-400) 45%, var(--surface));
+}
+.expl-stage .pt-card--metal {
+  --pt-card-fill: var(--st-purple);
+}
+.expl-stage .pt-card--metal-light {
+  --pt-card-fill: color-mix(in srgb, var(--st-purple) 22%, var(--surface));
+}
+.expl-stage .pt-card--nonmetal {
+  --pt-card-fill: var(--st-green);
+}
+.expl-stage .pt-card--nonmetal-light {
+  --pt-card-fill: color-mix(in srgb, var(--st-green) 28%, var(--surface));
+}
+.expl-stage .pt-card--en-1 {
+  --pt-card-fill: color-mix(in srgb, var(--st-red) 14%, var(--surface));
+}
+.expl-stage .pt-card--en-2 {
+  --pt-card-fill: color-mix(in srgb, var(--st-red) 30%, var(--surface));
+}
+.expl-stage .pt-card--en-3 {
+  --pt-card-fill: color-mix(in srgb, var(--st-red) 48%, var(--surface));
+}
+.expl-stage .pt-card--en-4 {
+  --pt-card-fill: color-mix(in srgb, var(--st-red) 70%, var(--surface));
+}
+.expl-stage .pt-card--en-5 {
+  --pt-card-fill: var(--st-red);
+}
+.expl-stage .pt-card-frame--period {
+  --pt-card-frame-fill: none;
+  --pt-card-frame-stroke: var(--pt-row);
+  --pt-card-frame-line: 2.5;
+}
+.expl-stage .pt-card-frame--group {
+  --pt-card-frame-fill: var(--draw-sky-100);
+  --pt-card-frame-stroke: var(--pt-col);
+  --pt-card-frame-line: 2.5;
+}
+.expl-stage .pt-card__head {
+  --pt-card-head-fill: var(--text-muted);
+  --pt-card-head-size: 14px;
+  --pt-card-head-weight: var(--weight-bold);
+}
+.expl-stage .pt-card__head--group {
+  --pt-card-head-fill: var(--pt-col);
+}
+.expl-stage .pt-card__head--small {
+  --pt-card-head-size: 9px;
+}
+.expl-stage .pt-card__sym {
+  --pt-card-sym-fill: var(--shine);
+  --pt-card-sym-size: 14px;
+  --pt-card-sym-weight: var(--weight-bold);
+}
+.expl-stage .pt-card__sym--small {
+  --pt-card-sym-size: 9px;
+}
+.expl-stage .pt-card__sym--muted {
+  --pt-card-sym-fill: var(--text-muted);
+}
+.expl-stage .pt-card__sym--dark {
+  --pt-card-sym-fill: color-mix(in srgb, var(--st-red) 60%, var(--black));
+}
+.expl-stage .trend-arrow--group {
+  --trend-arrow-fill: var(--pt-col);
+}
+.expl-stage .trend-arrow--period {
+  --trend-arrow-fill: var(--pt-row);
+}
+.expl-stage .trend-arrow--metal {
+  --trend-arrow-fill: var(--st-purple);
+}
+.expl-stage .trend-arrow--nonmetal {
+  --trend-arrow-fill: var(--st-green);
+}
+.expl-stage .trend-arrow--en {
+  --trend-arrow-fill: var(--st-red);
+}
+.expl-stage .trend-arrow__text {
+  --trend-arrow-text-fill: var(--shine);
+  --trend-arrow-text-size: 15px;
+  --trend-arrow-text-weight: var(--weight-bold);
+}
+.expl-stage .trend-arrow__text--small {
+  --trend-arrow-text-size: 10px;
 }
 .expl-stage .pt.dim rect {
   --pt-opacity: 0.35;
@@ -1218,7 +1516,7 @@
   --pause-label-size: 20px;
   --num-done-size: 20px;
 }
-.expl-stage:not(.expl-stage--tall) :is(.note:not(.water-label, .hot-label, .verdict--yes, .verdict--no, .text-row, .text-col, .note--accent), .count:not(.full), .formula-tag, .col-head) {
+.expl-stage:not(.expl-stage--tall) :is(.note:not(.water-label, .hot-label, .verdict--yes, .verdict--no, .text-row, .text-col, .text-metal, .text-nonmetal, .text-number, .text-electron, .note--accent), .count:not(.full), .formula-tag, .col-head) {
   --note-fill: var(--black);
   --count-fill: var(--black);
   --formula-tag-fill: var(--black);

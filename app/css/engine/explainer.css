@@ -360,6 +360,100 @@ h2.expl-dialog__title {
 .expl-stage .pt.on .pt-label {
   fill: var(--pt-label-fill);
 }
+.expl-stage .pt-card {
+  fill: var(--pt-card-fill);
+}
+.expl-stage .pt-card-frame {
+  fill: var(--pt-card-frame-fill);
+  stroke: var(--pt-card-frame-stroke);
+  stroke-width: var(--pt-card-frame-line);
+}
+.expl-stage .pt-card__head {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--pt-card-head-fill);
+  font-size: var(--pt-card-head-size);
+  font-weight: var(--pt-card-head-weight);
+}
+.expl-stage .pt-card__sym {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--pt-card-sym-fill);
+  font-size: var(--pt-card-sym-size);
+  font-weight: var(--pt-card-sym-weight);
+}
+.expl-stage .trend-arrow {
+  fill: var(--trend-arrow-fill);
+}
+.expl-stage .trend-arrow__text {
+  font-family: var(--font);
+  text-anchor: middle;
+  dominant-baseline: central;
+  fill: var(--trend-arrow-text-fill);
+  font-size: var(--trend-arrow-text-size);
+  font-weight: var(--trend-arrow-text-weight);
+}
+.expl-stage :is(.lewis-pair, .lewis-bond, .lewis-arrow) {
+  fill: none;
+  stroke: var(--lewis-line);
+  stroke-width: var(--lewis-line-width);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.expl-stage .lewis-label {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--lewis-label-fill);
+  font-size: var(--lewis-label-size);
+  font-weight: var(--lewis-label-weight);
+}
+.expl-stage .atom3d-stop {
+  stop-color: var(--atom3d-stop-color);
+  stop-opacity: var(--atom3d-stop-opacity);
+}
+.expl-stage .atom3d__shadow {
+  fill: var(--atom3d-shadow-fill);
+  opacity: var(--atom3d-shadow-opacity);
+}
+.expl-stage :is(.atom3d__band, .atom3d__cut, .atom3d__shell, .atom3d__glow, .atom3d__valence) {
+  stroke: var(--atom3d-line);
+  stroke-width: var(--atom3d-line-width);
+  stroke-opacity: var(--atom3d-line-opacity, 1);
+}
+.expl-stage .atom3d__plus {
+  font-family: var(--font);
+  text-anchor: middle;
+  fill: var(--atom3d-plus-fill);
+  font-size: var(--atom3d-plus-size);
+  font-weight: var(--atom3d-plus-weight);
+}
+.expl-stage .atom3d-tag {
+  fill: none;
+  stroke: var(--atom3d-tag-color);
+  stroke-width: var(--atom3d-tag-line);
+}
+.expl-stage .atom3d-tag__text {
+  font-family: var(--font);
+  fill: var(--atom3d-tag-color);
+  font-size: var(--atom3d-tag-size);
+  font-weight: var(--atom3d-tag-weight);
+}
+.expl-stage :is(.pt-tile__number, .pt-tile__en, .pt-tile__mass, .pt-tile__sym, .pt-tile__name) {
+  font-family: var(--font);
+  fill: var(--pt-tile-fill);
+  font-size: var(--pt-tile-size);
+  font-weight: var(--pt-tile-weight);
+}
+.expl-stage .pt-tile__mass {
+  text-anchor: end;
+}
+.expl-stage :is(.pt-tile__sym, .pt-tile__name) {
+  text-anchor: middle;
+}
+.expl-stage .pt-tile__sym {
+  dominant-baseline: central;
+}
 .expl-stage .pt.dim rect {
   opacity: var(--pt-opacity);
 }
