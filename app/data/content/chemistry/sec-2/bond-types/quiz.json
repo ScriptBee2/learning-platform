@@ -55,12 +55,12 @@
     },
     {
       "level": "easy",
-      "question": "i18n:chemistry.bond-types.quiz.basics-003.question",
+      "question": "i18n:chemistry.bond-types.quiz.basics-004.question",
       "options": [
-        "i18n:chemistry.bond-types.quiz.basics-003.answer-1",
-        "i18n:chemistry.bond-types.quiz.basics-003.answer-2",
-        "i18n:chemistry.bond-types.quiz.basics-003.answer-3",
-        "i18n:chemistry.bond-types.quiz.basics-003.answer-4"
+        "i18n:chemistry.bond-types.quiz.basics-004.answer-1",
+        "i18n:chemistry.bond-types.quiz.basics-004.answer-2",
+        "i18n:chemistry.bond-types.quiz.basics-004.answer-3",
+        "i18n:chemistry.bond-types.quiz.basics-004.answer-4"
       ]
     },
     {
@@ -80,8 +80,7 @@
         "i18n:chemistry.bond-types.quiz.ion-002.answer-1",
         "i18n:chemistry.bond-types.quiz.ion-002.answer-2",
         "i18n:chemistry.bond-types.quiz.ion-002.answer-3"
-      ],
-      "fixed": true
+      ]
     },
     {
       "level": "easy",
@@ -190,16 +189,6 @@
     },
     {
       "level": "medium",
-      "question": "i18n:chemistry.bond-types.quiz.ion-006.question",
-      "options": [
-        "i18n:chemistry.bond-types.quiz.ion-006.answer-1",
-        "i18n:chemistry.bond-types.quiz.ion-006.answer-2",
-        "i18n:chemistry.bond-types.quiz.ion-006.answer-3",
-        "i18n:chemistry.bond-types.quiz.ion-006.answer-4"
-      ]
-    },
-    {
-      "level": "medium",
       "question": "i18n:chemistry.bond-types.quiz.ion-007.question",
       "options": [
         "i18n:chemistry.bond-types.quiz.ion-007.answer-1",
@@ -225,17 +214,16 @@
         "i18n:chemistry.bond-types.quiz.atom-004.answer-1",
         "i18n:chemistry.bond-types.quiz.atom-004.answer-2",
         "i18n:chemistry.bond-types.quiz.atom-004.answer-3"
-      ],
-      "fixed": true
+      ]
     },
     {
       "level": "medium",
-      "question": "i18n:chemistry.bond-types.quiz.atom-005.question",
+      "question": "i18n:chemistry.bond-types.quiz.atom-008.question",
       "options": [
-        "i18n:chemistry.bond-types.quiz.atom-005.answer-1",
-        "i18n:chemistry.bond-types.quiz.atom-005.answer-2",
-        "i18n:chemistry.bond-types.quiz.atom-005.answer-3",
-        "i18n:chemistry.bond-types.quiz.atom-005.answer-4"
+        "4",
+        "8",
+        "2",
+        "1"
       ]
     },
     {
@@ -260,22 +248,22 @@
     },
     {
       "level": "medium",
-      "question": "i18n:chemistry.bond-types.quiz.basics-004.question",
+      "question": "i18n:chemistry.bond-types.quiz.metal-006.question",
       "options": [
-        "i18n:chemistry.bond-types.quiz.basics-004.answer-1",
-        "i18n:chemistry.bond-types.quiz.basics-004.answer-2",
-        "i18n:chemistry.bond-types.quiz.basics-004.answer-3",
-        "i18n:chemistry.bond-types.quiz.basics-004.answer-4"
+        "i18n:chemistry.bond-types.quiz.metal-006.answer-1",
+        "i18n:chemistry.bond-types.quiz.metal-006.answer-2",
+        "i18n:chemistry.bond-types.quiz.metal-006.answer-3",
+        "i18n:chemistry.bond-types.quiz.metal-006.answer-4"
       ]
     },
     {
       "level": "medium",
-      "question": "i18n:chemistry.bond-types.quiz.basics-005.question",
+      "question": "i18n:chemistry.bond-types.quiz.basics-007.question",
       "options": [
-        "i18n:chemistry.bond-types.quiz.basics-005.answer-1",
-        "i18n:chemistry.bond-types.quiz.basics-005.answer-2",
-        "i18n:chemistry.bond-types.quiz.basics-005.answer-3",
-        "i18n:chemistry.bond-types.quiz.basics-005.answer-4"
+        "i18n:chemistry.bond-types.quiz.basics-007.answer-1",
+        "i18n:chemistry.bond-types.quiz.basics-007.answer-2",
+        "i18n:chemistry.bond-types.quiz.basics-007.answer-3",
+        "i18n:chemistry.bond-types.quiz.basics-007.answer-4"
       ]
     },
     {
@@ -286,17 +274,6 @@
         "i18n:chemistry.bond-types.quiz.which-007.answer-2",
         "i18n:chemistry.bond-types.quiz.which-007.answer-3",
         "i18n:chemistry.bond-types.quiz.which-007.answer-4"
-      ],
-      "fixed": true
-    },
-    {
-      "level": "hard",
-      "question": "i18n:chemistry.bond-types.quiz.which-008.question",
-      "options": [
-        "i18n:chemistry.bond-types.quiz.which-008.answer-1",
-        "i18n:chemistry.bond-types.quiz.which-008.answer-2",
-        "i18n:chemistry.bond-types.quiz.which-008.answer-3",
-        "i18n:chemistry.bond-types.quiz.which-008.answer-4"
       ]
     },
     {
@@ -321,22 +298,12 @@
     },
     {
       "level": "hard",
-      "question": "i18n:chemistry.bond-types.quiz.atom-007.question",
+      "question": "i18n:chemistry.bond-types.quiz.atom-005.question",
       "options": [
-        "i18n:chemistry.bond-types.quiz.atom-007.answer-1",
-        "5 − 2 = 3",
-        "i18n:chemistry.bond-types.quiz.atom-007.answer-3",
-        "i18n:chemistry.bond-types.quiz.atom-007.answer-4"
-      ]
-    },
-    {
-      "level": "hard",
-      "question": "i18n:chemistry.bond-types.quiz.atom-008.question",
-      "options": [
-        "i18n:chemistry.bond-types.quiz.atom-008.answer-1",
-        "8",
-        "2",
-        "1"
+        "i18n:chemistry.bond-types.quiz.atom-005.answer-1",
+        "i18n:chemistry.bond-types.quiz.atom-005.answer-2",
+        "i18n:chemistry.bond-types.quiz.atom-005.answer-3",
+        "i18n:chemistry.bond-types.quiz.atom-005.answer-4"
       ]
     },
     {
@@ -347,16 +314,6 @@
         "i18n:chemistry.bond-types.quiz.ion-008.answer-2",
         "i18n:chemistry.bond-types.quiz.ion-008.answer-3",
         "i18n:chemistry.bond-types.quiz.ion-008.answer-4"
-      ]
-    },
-    {
-      "level": "hard",
-      "question": "i18n:chemistry.bond-types.quiz.ion-009.question",
-      "options": [
-        "i18n:chemistry.bond-types.quiz.ion-009.answer-1",
-        "i18n:chemistry.bond-types.quiz.ion-009.answer-2",
-        "i18n:chemistry.bond-types.quiz.ion-009.answer-3",
-        "i18n:chemistry.bond-types.quiz.ion-009.answer-4"
       ]
     },
     {
@@ -381,32 +338,12 @@
     },
     {
       "level": "hard",
-      "question": "i18n:chemistry.bond-types.quiz.metal-006.question",
-      "options": [
-        "i18n:chemistry.bond-types.quiz.metal-006.answer-1",
-        "i18n:chemistry.bond-types.quiz.metal-006.answer-2",
-        "i18n:chemistry.bond-types.quiz.metal-006.answer-3",
-        "i18n:chemistry.bond-types.quiz.metal-006.answer-4"
-      ]
-    },
-    {
-      "level": "hard",
       "question": "i18n:chemistry.bond-types.quiz.basics-006.question",
       "options": [
         "i18n:chemistry.bond-types.quiz.basics-006.answer-1",
         "i18n:chemistry.bond-types.quiz.basics-006.answer-2",
         "i18n:chemistry.bond-types.quiz.basics-006.answer-3",
         "i18n:chemistry.bond-types.quiz.basics-006.answer-4"
-      ]
-    },
-    {
-      "level": "hard",
-      "question": "i18n:chemistry.bond-types.quiz.basics-007.question",
-      "options": [
-        "i18n:chemistry.bond-types.quiz.basics-007.answer-1",
-        "i18n:chemistry.bond-types.quiz.basics-007.answer-2",
-        "i18n:chemistry.bond-types.quiz.basics-007.answer-3",
-        "i18n:chemistry.bond-types.quiz.basics-007.answer-4"
       ]
     }
   ]
